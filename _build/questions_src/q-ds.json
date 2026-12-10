@@ -244,7 +244,7 @@
   "subject": "Data Structures",
   "chapter": "Arrays and Dynamic Arrays",
   "difficulty": "medium",
-  "question": "With a 8 byte element size, how many bytes precede element 5?",
+  "question": "With an 8 byte element size, how many bytes precede element 5?",
   "options": [
    "13",
    "48",
@@ -260,7 +260,7 @@
   "subject": "Data Structures",
   "chapter": "Arrays and Dynamic Arrays",
   "difficulty": "medium",
-  "question": "A dynamic array is full at capacity 4 and 1 elements are appended one by one with doubling. What capacity does it end with?",
+  "question": "A dynamic array is full at capacity 4 and 1 element are appended one by one with doubling. What capacity does it end with?",
   "options": [
    "4",
    "5",
@@ -628,7 +628,7 @@
   "subject": "Data Structures",
   "chapter": "Arrays and Dynamic Arrays",
   "difficulty": "medium",
-  "question": "Deleting the element at index 0 of a 11 element array shifts how many values?",
+  "question": "Deleting the element at index 0 of an 11 element array shifts how many values?",
   "options": [
    "10",
    "9",

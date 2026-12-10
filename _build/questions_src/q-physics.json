@@ -1300,15 +1300,15 @@
   "subject": "Physics",
   "chapter": "Motion in 2D and Projectiles",
   "difficulty": "medium",
-  "question": "A ball rolls off a table 5 m high at 15 m/s. How far from the table does it land? Take g = 10 m/s^2?",
+  "question": "A ball rolls off a table 45 m high at 20 m/s. How far from the table does it land? Take g = 10 m/s^2?",
   "options": [
-   "10.61",
-   "15",
-   "16",
-   "30"
+   "180",
+   "60",
+   "120",
+   "42.43"
   ],
   "answer_index": 1,
-  "explanation": "The flight time is sqrt(2(5)/10) and the horizontal distance is 15 times that.",
+  "explanation": "The flight time is sqrt(2(45)/10) and the horizontal distance is 20 times that.",
   "topic_tag": "horizontal launch"
  },
  {
@@ -1316,23 +1316,23 @@
   "subject": "Physics",
   "chapter": "Motion in 2D and Projectiles",
   "difficulty": "medium",
-  "question": "A projectile is launched with equal horizontal and vertical velocity components. What is its launch angle?",
+  "question": "A ball rolls off a table 5 m high at 15 m/s. How far from the table does it land? Take g = 10 m/s^2?",
   "options": [
-   "30 degrees",
-   "60 degrees",
-   "90 degrees",
-   "45 degrees"
+   "10.61",
+   "30",
+   "16",
+   "15"
   ],
   "answer_index": 3,
-  "explanation": "Equal components mean tan(theta) = 1, so the angle is 45 degrees.",
-  "topic_tag": "launch angle"
+  "explanation": "The flight time is sqrt(2(5)/10) and the horizontal distance is 15 times that.",
+  "topic_tag": "horizontal launch"
  },
  {
   "id": "PHY-0084",
   "subject": "Physics",
   "chapter": "Motion in 2D and Projectiles",
   "difficulty": "medium",
-  "question": "For a fixed launch speed on level ground, which angle gives the greatest range?",
+  "question": "A projectile is launched with equal horizontal and vertical velocity components. What is its launch angle?",
   "options": [
    "45 degrees",
    "90 degrees",
@@ -1340,39 +1340,39 @@
    "30 degrees"
   ],
   "answer_index": 0,
-  "explanation": "Range is largest when sin(2 theta) = 1, that is at 45 degrees.",
-  "topic_tag": "projectile range"
+  "explanation": "Equal components mean tan(theta) = 1, so the angle is 45 degrees.",
+  "topic_tag": "launch angle"
  },
  {
   "id": "PHY-0085",
   "subject": "Physics",
   "chapter": "Motion in 2D and Projectiles",
   "difficulty": "medium",
-  "question": "A ball leaves a table 20 m high moving horizontally at 10 m/s. What is its vertical velocity when it lands? Take g = 10 m/s^2?",
+  "question": "For a fixed launch speed on level ground, which angle gives the greatest range?",
   "options": [
-   "10",
-   "20",
-   "14.14",
-   "21"
+   "30 degrees",
+   "45 degrees",
+   "60 degrees",
+   "90 degrees"
   ],
   "answer_index": 1,
-  "explanation": "The vertical speed grows as gt with t = sqrt(2(20)/10), giving 20.0 m/s.",
-  "topic_tag": "horizontal launch"
+  "explanation": "Range is largest when sin(2 theta) = 1, that is at 45 degrees.",
+  "topic_tag": "projectile range"
  },
  {
   "id": "PHY-0086",
   "subject": "Physics",
   "chapter": "Motion in 2D and Projectiles",
   "difficulty": "medium",
-  "question": "A ball leaves a table 5 m high moving horizontally at 15 m/s. What is its vertical velocity when it lands? Take g = 10 m/s^2?",
+  "question": "A ball leaves a table 20 m high moving horizontally at 10 m/s. What is its vertical velocity when it lands? Take g = 10 m/s^2?",
   "options": [
+   "20",
+   "21",
    "10",
-   "7.071",
-   "15",
-   "5"
+   "14.14"
   ],
   "answer_index": 0,
-  "explanation": "The vertical speed grows as gt with t = sqrt(2(5)/10), giving 10.0 m/s.",
+  "explanation": "The vertical speed grows as gt with t = sqrt(2(20)/10), giving 20.0 m/s.",
   "topic_tag": "horizontal launch"
  },
  {
@@ -1380,47 +1380,47 @@
   "subject": "Physics",
   "chapter": "Motion in 2D and Projectiles",
   "difficulty": "medium",
-  "question": "A projectile leaves the ground with a vertical velocity component of 20 m/s. How long is it in the air? Take g = 10 m/s^2?",
+  "question": "A ball leaves a table 45 m high moving horizontally at 20 m/s. What is its vertical velocity when it lands? Take g = 10 m/s^2?",
   "options": [
-   "1",
-   "40",
-   "2",
-   "4"
+   "21.21",
+   "15",
+   "20",
+   "30"
   ],
   "answer_index": 3,
-  "explanation": "It rises for 20/10 s and falls for the same time, so the total is twice that.",
-  "topic_tag": "time of flight"
+  "explanation": "The vertical speed grows as gt with t = sqrt(2(45)/10), giving 30.0 m/s.",
+  "topic_tag": "horizontal launch"
  },
  {
   "id": "PHY-0088",
   "subject": "Physics",
   "chapter": "Motion in 2D and Projectiles",
   "difficulty": "medium",
-  "question": "A projectile leaves the ground with a vertical velocity component of 30 m/s. How long is it in the air? Take g = 10 m/s^2?",
+  "question": "A ball leaves a table 5 m high moving horizontally at 15 m/s. What is its vertical velocity when it lands? Take g = 10 m/s^2?",
   "options": [
-   "6",
-   "3",
-   "60",
-   "1.5"
+   "10",
+   "15",
+   "5",
+   "7.071"
   ],
   "answer_index": 0,
-  "explanation": "It rises for 30/10 s and falls for the same time, so the total is twice that.",
-  "topic_tag": "time of flight"
+  "explanation": "The vertical speed grows as gt with t = sqrt(2(5)/10), giving 10.0 m/s.",
+  "topic_tag": "horizontal launch"
  },
  {
   "id": "PHY-0089",
   "subject": "Physics",
   "chapter": "Motion in 2D and Projectiles",
   "difficulty": "medium",
-  "question": "A projectile leaves the ground with a vertical velocity component of 15 m/s. How long is it in the air? Take g = 10 m/s^2?",
+  "question": "A projectile leaves the ground with a vertical velocity component of 20 m/s. How long is it in the air? Take g = 10 m/s^2?",
   "options": [
-   "0.75",
-   "30",
-   "3",
-   "1.5"
+   "1",
+   "40",
+   "4",
+   "2"
   ],
   "answer_index": 2,
-  "explanation": "It rises for 15/10 s and falls for the same time, so the total is twice that.",
+  "explanation": "It rises for 20/10 s and falls for the same time, so the total is twice that.",
   "topic_tag": "time of flight"
  },
  {
@@ -1428,16 +1428,16 @@
   "subject": "Physics",
   "chapter": "Motion in 2D and Projectiles",
   "difficulty": "medium",
-  "question": "A projectile covers a horizontal range of 240 m in a time of flight of 6 s. What is its horizontal velocity?",
+  "question": "A projectile leaves the ground with a vertical velocity component of 30 m/s. How long is it in the air? Take g = 10 m/s^2?",
   "options": [
-   "80",
-   "40",
-   "1440",
-   "20"
+   "60",
+   "6",
+   "3",
+   "1.5"
   ],
   "answer_index": 1,
-  "explanation": "Horizontal motion is uniform, so the component is 240/6.",
-  "topic_tag": "projectile velocity"
+  "explanation": "It rises for 30/10 s and falls for the same time, so the total is twice that.",
+  "topic_tag": "time of flight"
  },
  {
   "id": "PHY-0091",
@@ -1684,7 +1684,7 @@
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "easy",
-  "question": "What is the weight of a 8 kg body? Take g = 10 m/s^2?",
+  "question": "What is the weight of an 8 kg body? Take g = 10 m/s^2?",
   "options": [
    "80",
    "160",
@@ -2020,31 +2020,31 @@
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "A person of mass 50 kg stands in a lift accelerating upward at 2 m/s^2. What does the floor read? Take g = 10 m/s^2?",
+  "question": "A block slides down a 53 degree incline with friction coefficient 0.5. What is its acceleration? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "600",
-   "500",
-   "100",
-   "400"
+   "5",
+   "8",
+   "3",
+   "11"
   ],
   "answer_index": 0,
-  "explanation": "The normal force is m(g + a) = 50(10 + 2).",
-  "topic_tag": "apparent weight"
+  "explanation": "Along the plane: a = g(sin theta - mu cos theta) = 10(0.8 - 0.5(0.6)).",
+  "topic_tag": "incline with friction"
  },
  {
   "id": "PHY-0128",
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "A person of mass 60 kg stands in a lift accelerating upward at 1 m/s^2. What does the floor read? Take g = 10 m/s^2?",
+  "question": "A person of mass 50 kg stands in a lift accelerating upward at 2 m/s^2. What does the floor read? Take g = 10 m/s^2?",
   "options": [
-   "540",
-   "660",
-   "60",
-   "600"
+   "400",
+   "600",
+   "100",
+   "500"
   ],
   "answer_index": 1,
-  "explanation": "The normal force is m(g + a) = 60(10 + 1).",
+  "explanation": "The normal force is m(g + a) = 50(10 + 2).",
   "topic_tag": "apparent weight"
  },
  {
@@ -2052,19 +2052,35 @@
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "A person of mass 40 kg stands in a lift accelerating upward at 3 m/s^2. What does the floor read? Take g = 10 m/s^2?",
+  "question": "A person of mass 60 kg stands in a lift accelerating upward at 1 m/s^2. What does the floor read? Take g = 10 m/s^2?",
   "options": [
-   "120",
-   "400",
-   "520",
-   "280"
+   "60",
+   "600",
+   "660",
+   "540"
   ],
   "answer_index": 2,
-  "explanation": "The normal force is m(g + a) = 40(10 + 3).",
+  "explanation": "The normal force is m(g + a) = 60(10 + 1).",
   "topic_tag": "apparent weight"
  },
  {
   "id": "PHY-0130",
+  "subject": "Physics",
+  "chapter": "Newton's Laws and Friction",
+  "difficulty": "medium",
+  "question": "A person of mass 40 kg stands in a lift accelerating upward at 3 m/s^2. What does the floor read? Take g = 10 m/s^2?",
+  "options": [
+   "400",
+   "520",
+   "280",
+   "120"
+  ],
+  "answer_index": 1,
+  "explanation": "The normal force is m(g + a) = 40(10 + 3).",
+  "topic_tag": "apparent weight"
+ },
+ {
+  "id": "PHY-0131",
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
@@ -2080,35 +2096,19 @@
   "topic_tag": "friction and motion"
  },
  {
-  "id": "PHY-0131",
+  "id": "PHY-0132",
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
   "question": "A horizontal force of 80 N pushes a 20 kg block against friction of coefficient 0.1. What is its acceleration? Take g = 10 m/s^2?",
   "options": [
-   "5",
    "3",
+   "5",
    "4",
    "1"
   ],
-  "answer_index": 1,
-  "explanation": "The net force is 80 minus mu mg, divided by the mass 20.",
-  "topic_tag": "friction and motion"
- },
- {
-  "id": "PHY-0132",
-  "subject": "Physics",
-  "chapter": "Newton's Laws and Friction",
-  "difficulty": "medium",
-  "question": "A horizontal force of 30 N pushes a 5 kg block against friction of coefficient 0.4. What is its acceleration? Take g = 10 m/s^2?",
-  "options": [
-   "2",
-   "10",
-   "6",
-   "4"
-  ],
   "answer_index": 0,
-  "explanation": "The net force is 30 minus mu mg, divided by the mass 5.",
+  "explanation": "The net force is 80 minus mu mg, divided by the mass 20.",
   "topic_tag": "friction and motion"
  },
  {
@@ -2116,31 +2116,31 @@
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "A 10 kg block rests on a 37 degree incline. What is the normal force from the surface? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
+  "question": "A horizontal force of 30 N pushes a 5 kg block against friction of coefficient 0.4. What is its acceleration? Take g = 10 m/s^2?",
   "options": [
-   "80",
-   "125",
-   "100",
-   "60"
+   "2",
+   "4",
+   "10",
+   "6"
   ],
   "answer_index": 0,
-  "explanation": "On an incline the normal force is mg cos(theta) = 10(10)(0.8).",
-  "topic_tag": "normal force"
+  "explanation": "The net force is 30 minus mu mg, divided by the mass 5.",
+  "topic_tag": "friction and motion"
  },
  {
   "id": "PHY-0134",
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "A 20 kg block rests on a 30 degree incline. What is the normal force from the surface? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
+  "question": "A 10 kg block rests on a 37 degree incline. What is the normal force from the surface? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "200",
-   "230.9",
-   "173.2",
-   "100"
+   "100",
+   "125",
+   "80",
+   "60"
   ],
   "answer_index": 2,
-  "explanation": "On an incline the normal force is mg cos(theta) = 20(10)(0.866).",
+  "explanation": "On an incline the normal force is mg cos(theta) = 10(10)(0.8).",
   "topic_tag": "normal force"
  },
  {
@@ -2148,15 +2148,15 @@
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "A 5 kg block rests on a 53 degree incline. What is the normal force from the surface? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
+  "question": "A 20 kg block rests on a 30 degree incline. What is the normal force from the surface? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "83.33",
-   "30",
-   "40",
-   "50"
+   "230.9",
+   "173.2",
+   "100",
+   "200"
   ],
   "answer_index": 1,
-  "explanation": "On an incline the normal force is mg cos(theta) = 5(10)(0.6).",
+  "explanation": "On an incline the normal force is mg cos(theta) = 20(10)(0.866).",
   "topic_tag": "normal force"
  },
  {
@@ -2164,28 +2164,28 @@
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "A force of 20 N pushes two blocks of 2 kg and 3 kg that touch each other on a smooth floor. What force does the first block exert on the second?",
+  "question": "A 5 kg block rests on a 53 degree incline. What is the normal force from the surface? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "8",
-   "12",
-   "20",
-   "30"
+   "40",
+   "30",
+   "50",
+   "83.33"
   ],
   "answer_index": 1,
-  "explanation": "Both blocks share the acceleration F/(m1 + m2), so the contact force on the second is m2 times that.",
-  "topic_tag": "connected bodies"
+  "explanation": "On an incline the normal force is mg cos(theta) = 5(10)(0.6).",
+  "topic_tag": "normal force"
  },
  {
   "id": "PHY-0137",
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "A force of 50 N pushes two blocks of 4 kg and 6 kg that touch each other on a smooth floor. What force does the first block exert on the second?",
+  "question": "A force of 20 N pushes two blocks of 2 kg and 3 kg that touch each other on a smooth floor. What force does the first block exert on the second?",
   "options": [
+   "12",
+   "20",
    "30",
-   "50",
-   "75",
-   "20"
+   "8"
   ],
   "answer_index": 0,
   "explanation": "Both blocks share the acceleration F/(m1 + m2), so the contact force on the second is m2 times that.",
@@ -2196,12 +2196,12 @@
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "A force of 24 N pushes two blocks of 1 kg and 3 kg that touch each other on a smooth floor. What force does the first block exert on the second?",
+  "question": "A force of 50 N pushes two blocks of 4 kg and 6 kg that touch each other on a smooth floor. What force does the first block exert on the second?",
   "options": [
-   "72",
-   "18",
-   "6",
-   "24"
+   "75",
+   "30",
+   "20",
+   "50"
   ],
   "answer_index": 1,
   "explanation": "Both blocks share the acceleration F/(m1 + m2), so the contact force on the second is m2 times that.",
@@ -2212,28 +2212,28 @@
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "Masses of 2 kg on a smooth table and 3 kg hanging are joined by a string over a pulley. What is the acceleration? Take g = 10 m/s^2?",
+  "question": "A force of 24 N pushes two blocks of 1 kg and 3 kg that touch each other on a smooth floor. What force does the first block exert on the second?",
   "options": [
-   "25",
-   "6",
-   "15",
-   "4"
+   "72",
+   "18",
+   "24",
+   "6"
   ],
   "answer_index": 1,
-  "explanation": "Only the hanging weight drives the system, so a = m2 g/(m1 + m2).",
-  "topic_tag": "pulley systems"
+  "explanation": "Both blocks share the acceleration F/(m1 + m2), so the contact force on the second is m2 times that.",
+  "topic_tag": "connected bodies"
  },
  {
   "id": "PHY-0140",
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "medium",
-  "question": "Masses of 4 kg on a smooth table and 1 kg hanging are joined by a string over a pulley. What is the acceleration? Take g = 10 m/s^2?",
+  "question": "Masses of 2 kg on a smooth table and 3 kg hanging are joined by a string over a pulley. What is the acceleration? Take g = 10 m/s^2?",
   "options": [
-   "8",
-   "2",
-   "12.5",
-   "2.5"
+   "4",
+   "6",
+   "25",
+   "15"
   ],
   "answer_index": 1,
   "explanation": "Only the hanging weight drives the system, so a = m2 g/(m1 + m2).",
@@ -2388,16 +2388,16 @@
   "subject": "Physics",
   "chapter": "Newton's Laws and Friction",
   "difficulty": "hard",
-  "question": "What is the tension in the string of an Atwood machine with masses 6 kg and 4 kg? Take g = 10 m/s^2?",
+  "question": "A 10 kg block is pulled up a 37 degree incline at constant speed by a force parallel to the plane, with friction 0.2. What is that force? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "50",
-   "48",
-   "24",
-   "4"
+   "60",
+   "76",
+   "44",
+   "16"
   ],
   "answer_index": 1,
-  "explanation": "T = 2 m1 m2 g/(m1 + m2) follows from combining the equation of motion with the constraint.",
-  "topic_tag": "pulley systems"
+  "explanation": "At constant speed the pull balances both the weight component and friction: mg(sin + mu cos).",
+  "topic_tag": "incline with friction"
  },
  {
   "id": "PHY-0151",
@@ -3076,11 +3076,27 @@
   "subject": "Physics",
   "chapter": "Work, Energy and Power",
   "difficulty": "hard",
+  "question": "A 10 kg block slides down a 37 degree incline of height 2 m with friction 0.5. How much energy is lost to friction? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
+  "options": [
+   "100",
+   "66.66",
+   "200",
+   "133.3"
+  ],
+  "answer_index": 3,
+  "explanation": "The path length is h/sin37, so friction removes mu mg cos37 times that, that is 1.333 mu mgh.",
+  "topic_tag": "work against friction"
+ },
+ {
+  "id": "PHY-0194",
+  "subject": "Physics",
+  "chapter": "Work, Energy and Power",
+  "difficulty": "hard",
   "question": "A force grows uniformly from zero to 20 N over a displacement of 4 m. How much work is done?",
   "options": [
    "20",
-   "160",
    "80",
+   "160",
    "40"
   ],
   "answer_index": 3,
@@ -3088,35 +3104,19 @@
   "topic_tag": "work"
  },
  {
-  "id": "PHY-0194",
+  "id": "PHY-0195",
   "subject": "Physics",
   "chapter": "Work, Energy and Power",
   "difficulty": "hard",
   "question": "A force grows uniformly from zero to 50 N over a displacement of 6 m. How much work is done?",
   "options": [
    "75",
-   "300",
    "600",
-   "150"
-  ],
-  "answer_index": 3,
-  "explanation": "The force-displacement graph is a triangle, so the work is 50(6)/2.",
-  "topic_tag": "work"
- },
- {
-  "id": "PHY-0195",
-  "subject": "Physics",
-  "chapter": "Work, Energy and Power",
-  "difficulty": "hard",
-  "question": "A force grows uniformly from zero to 10 N over a displacement of 8 m. How much work is done?",
-  "options": [
-   "20",
-   "160",
-   "40",
-   "80"
+   "150",
+   "300"
   ],
   "answer_index": 2,
-  "explanation": "The force-displacement graph is a triangle, so the work is 10(8)/2.",
+  "explanation": "The force-displacement graph is a triangle, so the work is 50(6)/2.",
   "topic_tag": "work"
  },
  {
@@ -3124,28 +3124,28 @@
   "subject": "Physics",
   "chapter": "Work, Energy and Power",
   "difficulty": "hard",
-  "question": "A 2 kg body accelerates uniformly at 3 m/s^2 from rest. What power is delivered at t = 2 s?",
+  "question": "A force grows uniformly from zero to 10 N over a displacement of 8 m. How much work is done?",
   "options": [
-   "72",
-   "36",
-   "12",
-   "18"
+   "160",
+   "40",
+   "80",
+   "20"
   ],
   "answer_index": 1,
-  "explanation": "The force is ma and the speed at time t is at, so P = m a^2 t.",
-  "topic_tag": "power"
+  "explanation": "The force-displacement graph is a triangle, so the work is 10(8)/2.",
+  "topic_tag": "work"
  },
  {
   "id": "PHY-0197",
   "subject": "Physics",
   "chapter": "Work, Energy and Power",
   "difficulty": "hard",
-  "question": "A 5 kg body accelerates uniformly at 2 m/s^2 from rest. What power is delivered at t = 4 s?",
+  "question": "A 2 kg body accelerates uniformly at 3 m/s^2 from rest. What power is delivered at t = 2 s?",
   "options": [
-   "81",
-   "320",
-   "40",
-   "80"
+   "72",
+   "18",
+   "12",
+   "36"
   ],
   "answer_index": 3,
   "explanation": "The force is ma and the speed at time t is at, so P = m a^2 t.",
@@ -3156,12 +3156,12 @@
   "subject": "Physics",
   "chapter": "Work, Energy and Power",
   "difficulty": "hard",
-  "question": "A 4 kg body accelerates uniformly at 5 m/s^2 from rest. What power is delivered at t = 1 s?",
+  "question": "A 5 kg body accelerates uniformly at 2 m/s^2 from rest. What power is delivered at t = 4 s?",
   "options": [
-   "50",
-   "101",
-   "20",
-   "100"
+   "320",
+   "81",
+   "40",
+   "80"
   ],
   "answer_index": 3,
   "explanation": "The force is ma and the speed at time t is at, so P = m a^2 t.",
@@ -3172,26 +3172,26 @@
   "subject": "Physics",
   "chapter": "Work, Energy and Power",
   "difficulty": "hard",
-  "question": "A spring of stiffness 400 N/m is compressed 0.1 m and releases a 1 kg block on a smooth floor. What is the block's speed?",
+  "question": "A 4 kg body accelerates uniformly at 5 m/s^2 from rest. What power is delivered at t = 1 s?",
   "options": [
-   "2.828",
-   "2",
-   "3",
-   "6.325"
+   "50",
+   "100",
+   "101",
+   "20"
   ],
   "answer_index": 1,
-  "explanation": "Setting kx^2/2 equal to mv^2/2 gives v = x sqrt(k/m).",
-  "topic_tag": "elastic energy"
+  "explanation": "The force is ma and the speed at time t is at, so P = m a^2 t.",
+  "topic_tag": "power"
  },
  {
   "id": "PHY-0200",
   "subject": "Physics",
   "chapter": "Work, Energy and Power",
   "difficulty": "hard",
-  "question": "A spring of stiffness 100 N/m is compressed 0.4 m and releases a 4 kg block on a smooth floor. What is the block's speed?",
+  "question": "A spring of stiffness 400 N/m is compressed 0.1 m and releases a 1 kg block on a smooth floor. What is the block's speed?",
   "options": [
    "2",
-   "3.162",
+   "6.325",
    "3",
    "2.828"
   ],
@@ -3492,7 +3492,7 @@
   "subject": "Physics",
   "chapter": "Momentum and Collisions",
   "difficulty": "easy",
-  "question": "A 8 kg body has 50 J of kinetic energy. What is the magnitude of its momentum?",
+  "question": "An 8 kg body has 50 J of kinetic energy. What is the magnitude of its momentum?",
   "options": [
    "800",
    "28.28",
@@ -4420,12 +4420,12 @@
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
-  "question": "At a height of 4800 km above the surface, what is g? Use g = 10 m/s^2 at the surface and Earth radius 6400 km?",
+  "question": "At a height of 6400 km above the surface, what is g? Use g = 10 m/s^2 at the surface and Earth radius 6400 km?",
   "options": [
-   "5.714",
-   "1.837",
-   "3.265",
-   "17.5"
+   "5",
+   "20",
+   "2.5",
+   "3.5"
   ],
   "answer_index": 2,
   "explanation": "g falls as 1/r^2 from the centre, so g' = g(R/(R+h))^2.",
@@ -4436,31 +4436,31 @@
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
-  "question": "A wheel of radius 0.5 m turns at 4 rad/s. What is the acceleration of a point on its rim?",
+  "question": "At a height of 4800 km above the surface, what is g? Use g = 10 m/s^2 at the surface and Earth radius 6400 km?",
   "options": [
-   "4",
-   "32",
-   "2",
-   "8"
+   "17.5",
+   "1.837",
+   "5.714",
+   "3.265"
   ],
   "answer_index": 3,
-  "explanation": "A rim point has centripetal acceleration omega^2 r = (4)^2(0.5).",
-  "topic_tag": "centripetal acceleration"
+  "explanation": "g falls as 1/r^2 from the centre, so g' = g(R/(R+h))^2.",
+  "topic_tag": "gravitational field"
  },
  {
   "id": "PHY-0279",
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
-  "question": "A wheel of radius 2 m turns at 3 rad/s. What is the acceleration of a point on its rim?",
+  "question": "A wheel of radius 0.5 m turns at 4 rad/s. What is the acceleration of a point on its rim?",
   "options": [
-   "18",
-   "6",
-   "9",
-   "4.5"
+   "8",
+   "2",
+   "4",
+   "32"
   ],
   "answer_index": 0,
-  "explanation": "A rim point has centripetal acceleration omega^2 r = (3)^2(2).",
+  "explanation": "A rim point has centripetal acceleration omega^2 r = (4)^2(0.5).",
   "topic_tag": "centripetal acceleration"
  },
  {
@@ -4468,15 +4468,15 @@
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
-  "question": "A wheel of radius 1 m turns at 5 rad/s. What is the acceleration of a point on its rim?",
+  "question": "A wheel of radius 2 m turns at 3 rad/s. What is the acceleration of a point on its rim?",
   "options": [
-   "25",
-   "12.5",
-   "5",
-   "26"
+   "18",
+   "4.5",
+   "6",
+   "9"
   ],
   "answer_index": 0,
-  "explanation": "A rim point has centripetal acceleration omega^2 r = (5)^2(1).",
+  "explanation": "A rim point has centripetal acceleration omega^2 r = (3)^2(2).",
   "topic_tag": "centripetal acceleration"
  },
  {
@@ -4484,31 +4484,31 @@
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
-  "question": "A car of mass 1000 kg rounds a curve of radius 50 m at 20 m/s. What centripetal force acts on it?",
+  "question": "A wheel of radius 1 m turns at 5 rad/s. What is the acceleration of a point on its rim?",
   "options": [
-   "4000",
-   "8000",
-   "400",
-   "20000000"
+   "26",
+   "25",
+   "5",
+   "12.5"
   ],
   "answer_index": 1,
-  "explanation": "The force is mv^2/r = 1000(20)^2/50 newtons.",
-  "topic_tag": "centripetal force"
+  "explanation": "A rim point has centripetal acceleration omega^2 r = (5)^2(1).",
+  "topic_tag": "centripetal acceleration"
  },
  {
   "id": "PHY-0282",
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
-  "question": "A car of mass 800 kg rounds a curve of radius 30 m at 15 m/s. What centripetal force acts on it?",
+  "question": "A car of mass 1000 kg rounds a curve of radius 50 m at 20 m/s. What centripetal force acts on it?",
   "options": [
-   "3000",
-   "6000",
-   "5400000",
+   "4000",
+   "8000",
+   "20000000",
    "400"
   ],
   "answer_index": 1,
-  "explanation": "The force is mv^2/r = 800(15)^2/30 newtons.",
+  "explanation": "The force is mv^2/r = 1000(20)^2/50 newtons.",
   "topic_tag": "centripetal force"
  },
  {
@@ -4516,15 +4516,15 @@
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
-  "question": "A car of mass 1200 kg rounds a curve of radius 40 m at 10 m/s. What centripetal force acts on it?",
+  "question": "A car of mass 800 kg rounds a curve of radius 30 m at 15 m/s. What centripetal force acts on it?",
   "options": [
-   "4800000",
-   "3000",
-   "300",
-   "1500"
+   "5400000",
+   "6000",
+   "400",
+   "3000"
   ],
   "answer_index": 1,
-  "explanation": "The force is mv^2/r = 1200(10)^2/40 newtons.",
+  "explanation": "The force is mv^2/r = 800(15)^2/30 newtons.",
   "topic_tag": "centripetal force"
  },
  {
@@ -4532,31 +4532,31 @@
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
-  "question": "A body makes 10 complete revolutions in 5 s. What is its frequency?",
+  "question": "A car of mass 1200 kg rounds a curve of radius 40 m at 10 m/s. What centripetal force acts on it?",
   "options": [
-   "2",
-   "50",
-   "12.56",
-   "0.5"
+   "3000",
+   "1500",
+   "4800000",
+   "300"
   ],
   "answer_index": 0,
-  "explanation": "Frequency is turns per second: 10/5 Hz.",
-  "topic_tag": "frequency"
+  "explanation": "The force is mv^2/r = 1200(10)^2/40 newtons.",
+  "topic_tag": "centripetal force"
  },
  {
   "id": "PHY-0285",
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
-  "question": "A body makes 30 complete revolutions in 6 s. What is its frequency?",
+  "question": "A body makes 10 complete revolutions in 5 s. What is its frequency?",
   "options": [
-   "31.4",
-   "0.2",
-   "5",
-   "180"
+   "12.56",
+   "0.5",
+   "2",
+   "50"
   ],
   "answer_index": 2,
-  "explanation": "Frequency is turns per second: 30/6 Hz.",
+  "explanation": "Frequency is turns per second: 10/5 Hz.",
   "topic_tag": "frequency"
  },
  {
@@ -4564,15 +4564,15 @@
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
-  "question": "A body makes 5 complete revolutions in 4 s. What is its frequency?",
+  "question": "A body makes 30 complete revolutions in 6 s. What is its frequency?",
   "options": [
-   "7.85",
-   "20",
-   "1.25",
-   "0.8"
+   "31.4",
+   "180",
+   "5",
+   "0.2"
   ],
   "answer_index": 2,
-  "explanation": "Frequency is turns per second: 5/4 Hz.",
+  "explanation": "Frequency is turns per second: 30/6 Hz.",
   "topic_tag": "frequency"
  },
  {
@@ -4580,19 +4580,35 @@
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
+  "question": "A body makes 5 complete revolutions in 4 s. What is its frequency?",
+  "options": [
+   "0.8",
+   "1.25",
+   "20",
+   "7.85"
+  ],
+  "answer_index": 1,
+  "explanation": "Frequency is turns per second: 5/4 Hz.",
+  "topic_tag": "frequency"
+ },
+ {
+  "id": "PHY-0288",
+  "subject": "Physics",
+  "chapter": "Circular Motion and Gravitation",
+  "difficulty": "medium",
   "question": "A string breaks at a tension of 100 N. What is the greatest speed it can give a 1 kg body on a circle of radius 1 m?",
   "options": [
-   "100",
+   "14.14",
    "10",
    "11",
-   "14.14"
+   "100"
   ],
   "answer_index": 1,
   "explanation": "Setting T = mv^2/r gives v = sqrt(Tr/m).",
   "topic_tag": "centripetal force"
  },
  {
-  "id": "PHY-0288",
+  "id": "PHY-0289",
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
@@ -4608,36 +4624,20 @@
   "topic_tag": "centripetal force"
  },
  {
-  "id": "PHY-0289",
+  "id": "PHY-0290",
   "subject": "Physics",
   "chapter": "Circular Motion and Gravitation",
   "difficulty": "medium",
   "question": "A string breaks at a tension of 50 N. What is the greatest speed it can give a 0.5 kg body on a circle of radius 1 m?",
   "options": [
-   "14.14",
-   "10",
    "11",
-   "100"
-  ],
-  "answer_index": 1,
-  "explanation": "Setting T = mv^2/r gives v = sqrt(Tr/m).",
-  "topic_tag": "centripetal force"
- },
- {
-  "id": "PHY-0290",
-  "subject": "Physics",
-  "chapter": "Circular Motion and Gravitation",
-  "difficulty": "medium",
-  "question": "A body moves in a circle of radius 5 m at 10 m/s. What is its angular speed?",
-  "options": [
-   "20",
-   "50",
-   "0.5",
-   "2"
+   "100",
+   "14.14",
+   "10"
   ],
   "answer_index": 3,
-  "explanation": "Angular speed is linear speed over radius: 10/5 rad/s.",
-  "topic_tag": "angular speed"
+  "explanation": "Setting T = mv^2/r gives v = sqrt(Tr/m).",
+  "topic_tag": "centripetal force"
  },
  {
   "id": "PHY-0291",
@@ -5092,15 +5092,15 @@
   "subject": "Physics",
   "chapter": "Oscillations and Waves",
   "difficulty": "easy",
-  "question": "What length must a simple pendulum have for a period of 2 s? Take pi = 3.14 and g = 10 m/s^2.",
+  "question": "What is the period of a simple pendulum of length 10 m? Use pi = 3.14 and g = 10 m/s^2?",
   "options": [
-   "1.014",
-   "0.5",
-   "2",
-   "0.2032"
+   "6.28",
+   "3.14",
+   "7.28",
+   "1"
   ],
   "answer_index": 0,
-  "explanation": "From T = 2(pi)sqrt(L/g), the length is gT^2/(4 pi^2) = 40/39.4.",
+  "explanation": "The period is 2(pi)sqrt(L/g) = 6.28 sqrt(10/10).",
   "topic_tag": "pendulum"
  },
  {
@@ -6420,12 +6420,12 @@
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "Two point charges of 2 microcoulomb and 3 microcoulomb are 0.1 m apart in air. What is the force between them? Take k = 9 x 10^9?",
+  "question": "Two point charges of 4 microcoulomb and 4 microcoulomb are 0.2 m apart in air. What is the force between them? Take k = 9 x 10^9?",
   "options": [
-   "5.4",
-   "0.00054",
-   "0.54",
-   "5.4e6"
+   "3.6",
+   "0.00576",
+   "0.72",
+   "3.6e6"
   ],
   "answer_index": 0,
   "explanation": "Coulomb's law gives kq1q2/r^2 with the charges in coulombs.",
@@ -6433,6 +6433,38 @@
  },
  {
   "id": "PHY-0403",
+  "subject": "Physics",
+  "chapter": "Electrostatics",
+  "difficulty": "easy",
+  "question": "Two point charges of 2 microcoulomb and 3 microcoulomb are 0.1 m apart in air. What is the force between them? Take k = 9 x 10^9?",
+  "options": [
+   "5.4e6",
+   "0.54",
+   "0.00054",
+   "5.4"
+  ],
+  "answer_index": 3,
+  "explanation": "Coulomb's law gives kq1q2/r^2 with the charges in coulombs.",
+  "topic_tag": "coulomb law"
+ },
+ {
+  "id": "PHY-0404",
+  "subject": "Physics",
+  "chapter": "Electrostatics",
+  "difficulty": "easy",
+  "question": "Two point charges of 1 microcoulomb and 2 microcoulomb are 0.2 m apart in air. What is the force between them? Take k = 9 x 10^9?",
+  "options": [
+   "0.09",
+   "4.5e5",
+   "0.00072",
+   "0.45"
+  ],
+  "answer_index": 3,
+  "explanation": "Coulomb's law gives kq1q2/r^2 with the charges in coulombs.",
+  "topic_tag": "coulomb law"
+ },
+ {
+  "id": "PHY-0405",
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
@@ -6448,15 +6480,15 @@
   "topic_tag": "electric field"
  },
  {
-  "id": "PHY-0404",
+  "id": "PHY-0406",
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
   "question": "A charge of 3 microcoulomb experiences a force of 0.06 N. What is the electric field strength there?",
   "options": [
-   "20",
    "1.8e-7",
    "5e-5",
+   "20",
    "20000"
   ],
   "answer_index": 3,
@@ -6464,51 +6496,19 @@
   "topic_tag": "electric field"
  },
  {
-  "id": "PHY-0405",
+  "id": "PHY-0407",
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
   "question": "A charge of 1 microcoulomb experiences a force of 0.01 N. What is the electric field strength there?",
   "options": [
    "1e-8",
+   "10000",
    "10",
-   "0.0001",
-   "10000"
-  ],
-  "answer_index": 3,
-  "explanation": "The field is force per charge: 0.01/(1 x 10^-6).",
-  "topic_tag": "electric field"
- },
- {
-  "id": "PHY-0406",
-  "subject": "Physics",
-  "chapter": "Electrostatics",
-  "difficulty": "easy",
-  "question": "What is the electric field strength 0.3 m from a point charge of 1 microcoulomb? Take k = 9 x 10^9?",
-  "options": [
-   "30000",
-   "50000",
-   "810",
-   "100000"
-  ],
-  "answer_index": 3,
-  "explanation": "A point charge gives E = kq/r^2 = (9 x 10^9)(1 x 10^-6)/0.3^2.",
-  "topic_tag": "electric field"
- },
- {
-  "id": "PHY-0407",
-  "subject": "Physics",
-  "chapter": "Electrostatics",
-  "difficulty": "easy",
-  "question": "What is the electric field strength 0.2 m from a point charge of 2 microcoulomb? Take k = 9 x 10^9?",
-  "options": [
-   "90000",
-   "4.5e5",
-   "720",
-   "2.25e5"
+   "0.0001"
   ],
   "answer_index": 1,
-  "explanation": "A point charge gives E = kq/r^2 = (9 x 10^9)(2 x 10^-6)/0.2^2.",
+  "explanation": "The field is force per charge: 0.01/(1 x 10^-6).",
   "topic_tag": "electric field"
  },
  {
@@ -6516,15 +6516,15 @@
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "What is the electric field strength 0.6 m from a point charge of 4 microcoulomb? Take k = 9 x 10^9?",
+  "question": "What is the electric field strength 0.3 m from a point charge of 1 microcoulomb? Take k = 9 x 10^9?",
   "options": [
    "100000",
-   "12960",
-   "60000",
+   "810",
+   "30000",
    "50000"
   ],
   "answer_index": 0,
-  "explanation": "A point charge gives E = kq/r^2 = (9 x 10^9)(4 x 10^-6)/0.6^2.",
+  "explanation": "A point charge gives E = kq/r^2 = (9 x 10^9)(1 x 10^-6)/0.3^2.",
   "topic_tag": "electric field"
  },
  {
@@ -6532,44 +6532,44 @@
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "What is the potential 0.3 m from a point charge of 1 microcoulomb? Take k = 9 x 10^9?",
+  "question": "What is the electric field strength 0.2 m from a point charge of 2 microcoulomb? Take k = 9 x 10^9?",
   "options": [
-   "30000",
-   "2700",
-   "100000",
-   "15000"
+   "4.5e5",
+   "720",
+   "90000",
+   "2.25e5"
   ],
   "answer_index": 0,
-  "explanation": "The potential of a point charge is kq/r, a scalar.",
-  "topic_tag": "potential"
+  "explanation": "A point charge gives E = kq/r^2 = (9 x 10^9)(2 x 10^-6)/0.2^2.",
+  "topic_tag": "electric field"
  },
  {
   "id": "PHY-0410",
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "What is the potential 0.4 m from a point charge of 2 microcoulomb? Take k = 9 x 10^9?",
+  "question": "What is the electric field strength 0.6 m from a point charge of 4 microcoulomb? Take k = 9 x 10^9?",
   "options": [
-   "1.125e5",
-   "22500",
-   "7200",
-   "45000"
+   "60000",
+   "50000",
+   "12960",
+   "100000"
   ],
   "answer_index": 3,
-  "explanation": "The potential of a point charge is kq/r, a scalar.",
-  "topic_tag": "potential"
+  "explanation": "A point charge gives E = kq/r^2 = (9 x 10^9)(4 x 10^-6)/0.6^2.",
+  "topic_tag": "electric field"
  },
  {
   "id": "PHY-0411",
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "What is the potential 0.5 m from a point charge of 5 microcoulomb? Take k = 9 x 10^9?",
+  "question": "What is the potential 0.3 m from a point charge of 1 microcoulomb? Take k = 9 x 10^9?",
   "options": [
-   "180000",
-   "45000",
-   "22500",
-   "90000"
+   "100000",
+   "15000",
+   "2700",
+   "30000"
   ],
   "answer_index": 3,
   "explanation": "The potential of a point charge is kq/r, a scalar.",
@@ -6580,47 +6580,47 @@
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "A steady current of 2 A flows for 5 s. How much charge passes a point?",
+  "question": "What is the potential 0.4 m from a point charge of 2 microcoulomb? Take k = 9 x 10^9?",
   "options": [
-   "10",
-   "2.5",
-   "0.4",
-   "5"
+   "45000",
+   "7200",
+   "1.125e5",
+   "22500"
   ],
   "answer_index": 0,
-  "explanation": "Charge is current times time: 2(5) coulombs.",
-  "topic_tag": "charge"
+  "explanation": "The potential of a point charge is kq/r, a scalar.",
+  "topic_tag": "potential"
  },
  {
   "id": "PHY-0413",
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "A steady current of 0.5 A flows for 20 s. How much charge passes a point?",
+  "question": "What is the potential 0.5 m from a point charge of 5 microcoulomb? Take k = 9 x 10^9?",
   "options": [
-   "5",
-   "10",
-   "0.025",
-   "40"
+   "45000",
+   "90000",
+   "180000",
+   "22500"
   ],
   "answer_index": 1,
-  "explanation": "Charge is current times time: 0.5(20) coulombs.",
-  "topic_tag": "charge"
+  "explanation": "The potential of a point charge is kq/r, a scalar.",
+  "topic_tag": "potential"
  },
  {
   "id": "PHY-0414",
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "A steady current of 3 A flows for 4 s. How much charge passes a point?",
+  "question": "A steady current of 2 A flows for 5 s. How much charge passes a point?",
   "options": [
-   "6",
-   "0.75",
-   "1.333",
-   "12"
+   "5",
+   "0.4",
+   "2.5",
+   "10"
   ],
   "answer_index": 3,
-  "explanation": "Charge is current times time: 3(4) coulombs.",
+  "explanation": "Charge is current times time: 2(5) coulombs.",
   "topic_tag": "charge"
  },
  {
@@ -6628,47 +6628,47 @@
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "A capacitor of 2 microfarad is charged to 100 V. What charge does it store?",
+  "question": "A steady current of 0.5 A flows for 20 s. How much charge passes a point?",
   "options": [
-   "0.0002",
-   "0.2",
-   "2e-8",
-   "0.0001"
+   "10",
+   "0.025",
+   "40",
+   "5"
   ],
   "answer_index": 0,
-  "explanation": "The charge is CV = (2 x 10^-6)(100) coulombs.",
-  "topic_tag": "capacitance"
+  "explanation": "Charge is current times time: 0.5(20) coulombs.",
+  "topic_tag": "charge"
  },
  {
   "id": "PHY-0416",
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "A capacitor of 5 microfarad is charged to 200 V. What charge does it store?",
+  "question": "A steady current of 3 A flows for 4 s. How much charge passes a point?",
   "options": [
-   "0.001",
-   "1",
-   "2.5e-8",
-   "0.0005"
+   "12",
+   "0.75",
+   "1.333",
+   "6"
   ],
   "answer_index": 0,
-  "explanation": "The charge is CV = (5 x 10^-6)(200) coulombs.",
-  "topic_tag": "capacitance"
+  "explanation": "Charge is current times time: 3(4) coulombs.",
+  "topic_tag": "charge"
  },
  {
   "id": "PHY-0417",
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "A capacitor of 1 microfarad is charged to 50 V. What charge does it store?",
+  "question": "A capacitor of 2 microfarad is charged to 100 V. What charge does it store?",
   "options": [
-   "0.05",
+   "0.2",
    "2e-8",
-   "5e-5",
-   "2.5e-5"
+   "0.0002",
+   "0.0001"
   ],
   "answer_index": 2,
-  "explanation": "The charge is CV = (1 x 10^-6)(50) coulombs.",
+  "explanation": "The charge is CV = (2 x 10^-6)(100) coulombs.",
   "topic_tag": "capacitance"
  },
  {
@@ -6676,15 +6676,15 @@
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "How much energy does a 2 microfarad capacitor store when charged to 100 V?",
+  "question": "A capacitor of 5 microfarad is charged to 200 V. What charge does it store?",
   "options": [
-   "0.04",
-   "0.02",
-   "0.01",
-   "0.0001"
+   "0.0005",
+   "1",
+   "0.001",
+   "2.5e-8"
   ],
   "answer_index": 2,
-  "explanation": "The stored energy is CV^2/2.",
+  "explanation": "The charge is CV = (5 x 10^-6)(200) coulombs.",
   "topic_tag": "capacitance"
  },
  {
@@ -6692,15 +6692,15 @@
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "How much energy does a 1 microfarad capacitor store when charged to 200 V?",
+  "question": "A capacitor of 1 microfarad is charged to 50 V. What charge does it store?",
   "options": [
-   "0.04",
-   "0.0001",
-   "0.08",
-   "0.02"
+   "0.05",
+   "2e-8",
+   "2.5e-5",
+   "5e-5"
   ],
   "answer_index": 3,
-  "explanation": "The stored energy is CV^2/2.",
+  "explanation": "The charge is CV = (1 x 10^-6)(50) coulombs.",
   "topic_tag": "capacitance"
  },
  {
@@ -6708,11 +6708,11 @@
   "subject": "Physics",
   "chapter": "Electrostatics",
   "difficulty": "easy",
-  "question": "How much energy does a 4 microfarad capacitor store when charged to 50 V?",
+  "question": "How much energy does a 2 microfarad capacitor store when charged to 100 V?",
   "options": [
-   "0.005",
    "0.01",
    "0.02",
+   "0.04",
    "0.0001"
   ],
   "answer_index": 0,
