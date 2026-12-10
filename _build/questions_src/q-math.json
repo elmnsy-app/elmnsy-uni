@@ -5660,7 +5660,7 @@
    "0.5403"
   ],
   "answer_index": 2,
-  "explanation": "The integrand is the derivative of sin(x^2), so the integral is sin(11^2).",
+  "explanation": "The integrand is the derivative of sin(x^2), so the integral is sin(1).",
   "topic_tag": "recognising derivatives"
  },
  {
@@ -5668,16 +5668,16 @@
   "subject": "Mathematics (Calculus)",
   "chapter": "Techniques of Integration",
   "difficulty": "easy",
-  "question": "What is the integral of 4x cos(2x^2) from x = 0 to x = 1?",
+  "question": "What is the integral of sec^2(x) from x = 0 to x = pi/4?",
   "options": [
-   "-0.4161",
-   "1.416",
-   "0.4546",
-   "0.9093"
+   "0.7854",
+   "1.414",
+   "0.5",
+   "1"
   ],
   "answer_index": 3,
-  "explanation": "The integrand is the derivative of sin(2x^2), so the integral is sin(21^2).",
-  "topic_tag": "recognising derivatives"
+  "explanation": "The antiderivative of sec^2(x) is tan(x), so the value is tan(pi/4) - tan(0) = 1.",
+  "topic_tag": "trigonometric integrals"
  },
  {
   "id": "MATH-0356",
@@ -5692,7 +5692,7 @@
    "1.99"
   ],
   "answer_index": 2,
-  "explanation": "The integrand is the derivative of sin(3x^2), so the integral is sin(31^2).",
+  "explanation": "The integrand is the derivative of sin(3x^2), so the integral is sin(3) - sin(0) = sin(3).",
   "topic_tag": "recognising derivatives"
  },
  {
@@ -5796,16 +5796,16 @@
   "subject": "Mathematics (Calculus)",
   "chapter": "Techniques of Integration",
   "difficulty": "easy",
-  "question": "What is the integral of 8x/sqrt(x^2 + 4) from x = 0 to x = 1?",
+  "question": "What is the integral of 4/(1 + x^2) from x = 0 to x = 1? Take pi = 3.14.",
   "options": [
-   "2.236",
-   "0.4721",
-   "-0.05279",
-   "1.889"
+   "0.7854",
+   "1.571",
+   "4",
+   "3.14"
   ],
   "answer_index": 3,
-  "explanation": "The integrand is the derivative of sqrt(x^2 + 4), so the integral is sqrt(4 + 1) - sqrt(4).",
-  "topic_tag": "power pattern"
+  "explanation": "The antiderivative of 1/(1 + x^2) is arctan(x), so the integral is 4 arctan(1) = 3.14.",
+  "topic_tag": "trigonometric integrals"
  },
  {
   "id": "MATH-0364",

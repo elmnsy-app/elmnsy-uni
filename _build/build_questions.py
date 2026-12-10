@@ -33,7 +33,25 @@ DISPLAY = {
     "Surgery": "الجراحة",
     "General Surgery": "الجراحة",
     "Pediatrics": "طب الأطفال",
+    "Pharmaceutical Chemistry": "الكيمياء الصيدلانية",
+    "ENT": "أنف وأذن وحنجرة",
+    "Otorhinolaryngology": "أنف وأذن وحنجرة",
+    "Ophthalmology": "الرمد",
     "Paediatrics": "طب الأطفال",
+    "Dermatology": "الجلدية",
+    "Psychiatry": "الطب النفسي",
+    "Orthopedics": "العظام",
+    "Orthopaedics": "العظام",
+    "General Chemistry": "الكيمياء العامة",
+    "Toxicology": "علم السموم",
+    "Analytical Chemistry": "الكيمياء التحليلية",
+    "Anatomy": "التشريح",
+    "Biochemistry": "الكيمياء الحيوية",
+    "Organic Chemistry": "الكيمياء العضوية",
+    "Pharmaceutics": "الصيدلانيات",
+    "Pharmacognosy": "العقاقير الطبية",
+    "Physiology": "الفسيولوجيا",
+    "Mathematics (Calculus)": "الرياضيات (التفاضل والتكامل)",
 }
 
 # أكواد الملفات: بعض المواد بتشترك في نفس بادئة الـ id (PHY للفسيولوجيا والفيزياء)
@@ -46,6 +64,12 @@ def norm_txt(s):
     s = re.sub(r"[\u064B-\u0652\u0670\u0640]", "", s)
     s = re.sub(r"[^\w\u0600-\u06FF ]+", " ", s)
     return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def key_text(s):
+    """مفتاح تكرار السؤال: نفس النص بالحرف بعد توحيد المسافات بس.
+    من غير حذف رموز ولا تشكيل، عشان أسئلة زي x^3+3x و x^3-3x تفضل مختلفة."""
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", str(s or ""))).strip()
 
 
 def slug(name, used, hint=""):
@@ -106,7 +130,7 @@ def main():
             if (subj, qid) in seen_ids:
                 dropped["dup_id"] += 1
                 continue
-            key = norm_txt(subj + "|" + q)
+            key = subj.strip() + "|" + key_text(q)
             if key in seen_q:
                 dropped["dup_text"] += 1
                 continue
