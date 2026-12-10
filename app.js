@@ -484,7 +484,7 @@ function pageLevel(iid, fid, lvn) {
       list.forEach(function (c) {
         var srcs = (c[4] || []).map(function (k) { return doc.src[k]; }).filter(Boolean);
         var prog = fac.p && fac.p[c[5]] ? fac.p[c[5]].n : '';
-        var qb = qbForCourse(c[0]);
+        var qb = qbForCourse(c[0], fac.n);
         html += '<div class="crs v' + (c[3] ? '1' : '0') + '"><div class="body">' +
           '<span class="nm">' + esc(c[0]) + '</span>' +
           '<div class="line2">' +
@@ -544,11 +544,32 @@ function qbTotal() {
 function stripAlWords(n) {
   return n.split(' ').map(function (t) { return (t.length >= 4 && t.indexOf('ال') === 0) ? t.slice(2) : t; }).join(' ');
 }
-function qbForCourse(name) {
+/* المواد اللي اسمها مصطلح علمي عام (تشريح/فسيولوجيا/كيمياء حيوية...) بتتربط بكليات
+   الطب البشري والأسنان والصيدلة والعلاج الطبيعي والعلوم الصحية بس.
+   نفس الاسم في بيطري/زراعة/علوم/تمريض = مفيش شارة، عشان الطالب ما يفتحش أسئلة مش بتاعته. */
+var QB_GENERIC = ['anatomy', 'physiology', 'biochemistry', 'pharmaceutics',
+  'microbiology', 'histology', 'pathology', 'pharmacology'];
+var QB_MED_FAC = ['كليه الطب', 'كليه الطب البشري', 'كليه الاسنان', 'كليه طب الاسنان',
+  'كليه طب الفم والاسنان', 'كليه الصيدله', 'كليه العلاج الطبيعي', 'كليه تكنولوجيا العلوم الصحيه'];
+
+function qbGeneric(name) { return QB_GENERIC.indexOf(norm(name)) >= 0; }
+function qbMedFaculty(facName) {
+  var n = norm(facName || '');
+  if (!n) return false;
+  if (n.indexOf('بيطري') >= 0) return false;
+  for (var i = 0; i < QB_MED_FAC.length; i++) {
+    if (n === QB_MED_FAC[i] || n.indexOf(QB_MED_FAC[i] + ' ') === 0) return true;
+  }
+  return false;
+}
+function qbForCourse(name, facName) {
   if (!S.qbi) return null;
   var n = stripAlWords(norm(name));
   for (var i = 0; i < S.qbi.s.length; i++) {
-    if (stripAlWords(norm(S.qbi.s[i].n)) === n) return S.qbi.s[i];
+    var sub = S.qbi.s[i];
+    if (stripAlWords(norm(sub.n)) !== n) continue;
+    if (qbGeneric(sub.n) && !qbMedFaculty(facName)) continue;
+    return sub;
   }
   return null;
 }
@@ -557,7 +578,9 @@ function qbCoursesFor(subject) {
   var want = stripAlWords(norm(subject.n)), out = [];
   S.idx.c.forEach(function (c) {
     if (out.length >= 8) return;
-    if (stripAlWords(norm(c[0])) === want) out.push(c);
+    if (stripAlWords(norm(c[0])) !== want) return;
+    if (qbGeneric(subject.n) && !qbMedFaculty((S.idx.f[c[2]] || [])[2])) return;
+    out.push(c);
   });
   return out;
 }
@@ -882,7 +905,8 @@ function pageAll() {
     '<input id="aq" type="search" inputmode="search" autocomplete="off" spellcheck="false" placeholder="ابحث باسم الجامعة أو المعهد…" aria-label="ابحث في كل المؤسسات" value="' + esc(st.q) + '">' +
     '</div>' +
     '<div id="achips" class="chips" role="group" aria-label="تصفية حسب النوع"></div>' +
-    '<div class="filterrow"><select id="agov" aria-label="تصفية حسب المحافظة"></select><span id="acount" class="tiny"></span></div>' +
+    '<div class="filterrow"><select id="agov" aria-label="تصفية حسب المحافظة"></select></div>' +
+    '<div class="tiny" id="acount"></div>' +
     '</div><div id="alist"></div>');
   renderAllChips();
   renderGovSelect();
@@ -1043,12 +1067,19 @@ window.addEventListener('beforeinstallprompt', function (e) {
 });
 function wireInstall() {
   var btn = el('install'), foot = document.querySelector('footer');
+  var footSeen = false;
+  function sync() {
+    var bottom = (window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 160);
+    btn.classList.toggle('away', footSeen || bottom);
+  }
   if (foot && 'IntersectionObserver' in window) {
-    // الزر بيلبس على سطر الحقوق في الفوتر، فبيختفي وهو باين
+    // الزر بيلبس على الفوتر وعلى آخر كارت في القوايم الطويلة، فبيختفي في الحالتين
     new IntersectionObserver(function (rows) {
-      rows.forEach(function (r) { btn.classList.toggle('away', r.isIntersecting); });
+      rows.forEach(function (r) { footSeen = r.isIntersecting; sync(); });
     }, { rootMargin: '0px 0px -8px 0px', threshold: 0.05 }).observe(foot);
   }
+  window.addEventListener('scroll', sync, { passive: true });
+  window.addEventListener('resize', sync);
   el('install').addEventListener('click', function () {
     if (!deferredPrompt) { el('install').hidden = true; return; }
     deferredPrompt.prompt();
