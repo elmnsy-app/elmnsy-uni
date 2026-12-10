@@ -26,7 +26,19 @@ for rel in files:
         h = hashlib.sha256(fh.read()).digest()
     hashes[rel] = base64.b64encode(h).decode()
 
-version = "elmnsy-uni-" + hashlib.sha256("".join(hashes.values()).encode()).hexdigest()[:10]
+# ملفات مواد بنك الأسئلة بتتخزن على الجهاز أول ما تتفتح، فمش داخلة في التخزين المسبق،
+# بس بصمتها داخلة في رقم الإصدار: أي تعديل في أسئلة مادة لازم يغيّر الإصدار،
+# وإلا المتصفح يفضل يخدم نسخة قديمة من ملف المادة من الكاش للأبد.
+qfiles = []
+for fn in sorted(os.listdir(os.path.join(ROOT, "questions"))):
+    if fn.endswith(".json") and fn != "index.json":
+        qfiles.append(fn)
+qhash = []
+for fn in qfiles:
+    with open(os.path.join(ROOT, "questions", fn), "rb") as fh:
+        qhash.append(hashlib.sha256(fh.read()).hexdigest())
+
+version = "elmnsy-uni-" + hashlib.sha256(("".join(hashes.values()) + "|" + "|".join(qhash)).encode()).hexdigest()[:10]
 
 manifest = {
     "id": "./index.html",
@@ -198,6 +210,6 @@ with open(os.path.join(ROOT, "sw.js"), "w", encoding="utf-8") as fh:
     fh.write(sw)
 
 print("version", version)
-print("files", len(files))
+print("files", len(files), "| question files hashed", len(qfiles))
 for f in files:
     print("  ", f, os.path.getsize(os.path.join(ROOT, f[2:])))
