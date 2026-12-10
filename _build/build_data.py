@@ -66,7 +66,15 @@ core_path = sorted(glob.glob(os.path.join(BASE, "ELMNSY_core_2026-27-*.json")))[
 cat = json.load(open(cat_path, encoding="utf-8"))
 core = json.load(open(core_path, encoding="utf-8"))
 
-CSRC = cat["sources"]           # معرّف → {url, publisher, kind, academic_year}
+# دفعات التغطية الجديدة (نفس شكل الفهرس) — بتتدمج مع الكتالوج الأساسي
+BATCH_PATHS = sorted(glob.glob(os.path.join(BASE, "ELMNSY_coverage_batch*.json")))
+BATCHES = [json.load(open(b, encoding="utf-8")) for b in BATCH_PATHS]
+DOCS = [cat] + BATCHES
+
+CSRC = {}                       # معرّف → {url, publisher, kind, academic_year}
+for _d in DOCS:
+    for k, v in (_d.get("sources") or {}).items():
+        CSRC.setdefault(k, v)
 CAT_INST = cat["institutions"]
 CORE_ROWS = core["records"]
 
@@ -144,40 +152,75 @@ def faculty_match(fac_short, faculties, program=""):
 # ---------------------------------------------------------------- بناء المؤسسات
 institutions = []
 inst_by_norm = {}
-for i in CAT_INST:
-    rec = {
-        "id": i["id"],
-        "n": i["name"],
-        "t": i.get("type") or "",
-        "w": i.get("website") or "",
-        "al": i.get("aliases") or [],
-        "gap": i.get("gap") or "",
-        "src": cat_src_entries(i.get("source_ids")),
-        "fac": [],
-    }
+dropped_hidden = 0
+dropped_hidden_rows = 0
+
+
+def reg_inst(rec):
     institutions.append(rec)
     for key in [rec["n"]] + rec["al"]:
         inst_by_norm.setdefault(norm(key), rec)
+    return rec
 
-# كليات الفهرس
-for i, ci in enumerate(CAT_INST):
-    inst = institutions[i]
-    for f in ci.get("faculties") or []:
-        inst["fac"].append({
-            "id": f["id"],
-            "n": f["name"],
-            "al": f.get("aliases") or [],
-            "y": f.get("study_years"),
-            "gap": f.get("gap") or "",
-            "src": [src_idx(*x) for x in cat_src_entries(f.get("source_ids"))],
-            "from_core": False,
-            "programs": [],
-            "levels": {},
-        })
 
-# ---------------------------------------------------------------- مقررات الفهرس
-dropped_hidden = 0
-dropped_hidden_rows = 0
+def ensure_inst(ci, doc):
+    inst = inst_by_norm.get(norm(ci.get("name") or ""))
+    if inst is not None:
+        if not inst["t"] and ci.get("type"):
+            inst["t"] = ci["type"]
+        if not inst["w"] and ci.get("website"):
+            inst["w"] = ci["website"]
+        for a in ci.get("aliases") or []:
+            if a and a not in inst["al"]:
+                inst["al"].append(a)
+                inst_by_norm.setdefault(norm(a), inst)
+        return inst
+    iid = ci.get("id") or ("inst_b3_" + hashlib.sha1((ci.get("name") or "").encode()).hexdigest()[:12])
+    return reg_inst({
+        "id": iid,
+        "n": ci.get("name") or "",
+        "t": ci.get("type") or "",
+        "w": ci.get("website") or "",
+        "al": ci.get("aliases") or [],
+        "gap": ci.get("gap") or "",
+        "src": cat_src_entries(ci.get("source_ids")),
+        "fac": [],
+    })
+
+
+def new_fac(f):
+    return {
+        "id": f.get("id") or ("fac_b3_" + hashlib.sha1((f.get("name") or "").encode()).hexdigest()[:12]),
+        "n": f.get("name") or "",
+        "al": f.get("aliases") or [],
+        "y": f.get("study_years"),
+        "gap": f.get("gap") or "",
+        "src": [src_idx(*x) for x in cat_src_entries(f.get("source_ids"))],
+        "from_core": False,
+        "programs": [],
+        "levels": {},
+    }
+
+
+def ensure_fac(inst, f):
+    for cand in inst["fac"]:
+        if cand["id"] == f.get("id"):
+            return cand
+    fn = norm(f.get("name") or "")
+    for cand in inst["fac"]:
+        if norm(cand["n"]) == fn:
+            if not cand["y"] and f.get("study_years"):
+                cand["y"] = f["study_years"]
+            if not cand["gap"] and f.get("gap"):
+                cand["gap"] = f["gap"]
+            for x in cat_src_entries(f.get("source_ids")):
+                gi = src_idx(*x)
+                if gi not in cand["src"]:
+                    cand["src"].append(gi)
+            return cand
+    rec = new_fac(f)
+    inst["fac"].append(rec)
+    return rec
 
 
 def label_pref(fac):
@@ -185,27 +228,6 @@ def label_pref(fac):
         if lv["lb"].startswith("المستوى"):
             return "المستوى"
     return "الفرقة"
-
-
-def add_level_course(fac, lvl_num, lvl_label, course, prog, verified, src_list, note=None):
-    n = lvl_num if lvl_num is not None else 0
-    pref = label_pref(fac)
-    base = default_level_label(n, pref)
-    lv = fac["levels"].setdefault(n, {"n": n, "lb": lvl_label or base, "c": []})
-    if lvl_label and lv["lb"] == base:
-        lv["lb"] = lvl_label
-    name = course.get("name") or ""
-    code = course.get("code") or ""
-    sem = course.get("semester")
-    lv["c"].append({
-        "n": name,
-        "c": code,
-        "s": sem if sem in (1, 2) else 0,
-        "v": 1 if verified else 0,
-        "src": src_list,
-        "prog": prog,
-        "nt": note,
-    })
 
 
 def default_level_label(n, pref="الفرقة"):
@@ -217,57 +239,97 @@ def default_level_label(n, pref="الفرقة"):
 AR_ORD = {1: "الأولى", 2: "الثانية", 3: "الثالثة", 4: "الرابعة", 5: "الخامسة", 6: "السادسة", 7: "السابعة"}
 
 
+def add_level_course(fac, lvl_num, lvl_label, course, prog, verified, src_list, note=None):
+    n = lvl_num if lvl_num is not None else 0
+    pref = label_pref(fac)
+    base = default_level_label(n, pref)
+    lv = fac["levels"].setdefault(n, {"n": n, "lb": lvl_label or base, "c": []})
+    if lvl_label and lv["lb"] == base:
+        lv["lb"] = lvl_label
+    sem = course.get("semester")
+    lv["c"].append({
+        "n": course.get("name") or "",
+        "c": course.get("code") or "",
+        "s": sem if sem in (1, 2) else 0,
+        "v": 1 if verified else 0,
+        "src": src_list,
+        "prog": prog,
+        "nt": note,
+    })
+
+
 def add_program(fac, prog):
     idx = len(fac["programs"])
     fac["programs"].append(prog)
     return idx
 
 
-for ci in CAT_INST:
-    inst = inst_by_norm[norm(ci["name"])]
-    for f in ci.get("faculties") or []:
-        fac = None
-        for cand in inst["fac"]:
-            if cand["id"] == f["id"]:
-                fac = cand
-                break
-        if fac is None:
-            continue
-        for p in f.get("programs") or []:
-            if p.get("student_visible") is False:
-                # قاعدة الفهرس: صفوف حقوق القاهرة موقوفة لحد ما القسم يتحقق
-                dropped_hidden += 1
-                dropped_hidden_rows += sum(len(lv.get("courses") or []) for lv in (p.get("levels") or []))
-                continue
-            verified = (p.get("academic_year_verified") == TARGET_YEAR)
-            srcs = [src_idx(u, k, per) for (u, k, per) in cat_src_entries(p.get("source_ids"))]
-            if not srcs:
-                for sid in p.get("source_ids") or []:
-                    s = CSRC.get(sid)
-                    if s:
-                        srcs = [src_idx(s.get("url") or "", s.get("kind") or "", s.get("academic_year") or "")]
-                        break
-            pidx = add_program(fac, {
-                "n": p.get("name") or "",
-                "v": 1 if verified else 0,
-                "cv": p.get("coverage") or "",
-                "sc": p.get("scope") or "",
-                "gp": p.get("gap") or "",
-                "y": p.get("study_years"),
-                "src": srcs,
-            })
-            for lv in p.get("levels") or []:
-                for co in lv.get("courses") or []:
-                    cs = [src_idx(*x) for x in cat_src_entries([co.get("source_id")])]
-                    add_level_course(
-                        fac, lv.get("number"), lv.get("label"), co, pidx, verified,
-                        cs or srcs, None,
-                    )
+def ensure_program(fac, name):
+    pn = norm(name)
+    for i, pr in enumerate(fac["programs"]):
+        if norm(pr["n"]) == pn:
+            return i
+    return None
+
+
+def ingest(doc):
+    """يدخل مؤسسات/كليات/برامج/مقررات ملف بشكل الفهرس، من غير تكرار."""
+    global dropped_hidden, dropped_hidden_rows
+    for ci in doc.get("institutions") or []:
+        inst = ensure_inst(ci, doc)
+        for f in ci.get("faculties") or []:
+            fac = ensure_fac(inst, f)
+            for p in f.get("programs") or []:
+                if p.get("student_visible") is False:
+                    dropped_hidden += 1
+                    dropped_hidden_rows += sum(len(lv.get("courses") or []) for lv in (p.get("levels") or []))
+                    continue
+                verified = (p.get("academic_year_verified") == TARGET_YEAR)
+                srcs = [src_idx(u, k, per) for (u, k, per) in cat_src_entries(p.get("source_ids"))]
+                if not srcs:
+                    for sid in p.get("source_ids") or []:
+                        sv = CSRC.get(sid)
+                        if sv:
+                            srcs = [src_idx(sv.get("url") or "", sv.get("kind") or "", sv.get("academic_year") or "")]
+                            break
+                pidx = ensure_program(fac, p.get("name") or "")
+                if pidx is None:
+                    pidx = add_program(fac, {
+                        "n": p.get("name") or "",
+                        "v": 1 if verified else 0,
+                        "cv": p.get("coverage") or "",
+                        "sc": p.get("scope") or "",
+                        "gp": p.get("gap") or "",
+                        "y": p.get("study_years"),
+                        "src": srcs,
+                    })
+                else:
+                    pr = fac["programs"][pidx]
+                    if verified:
+                        pr["v"] = 1
+                    if not pr.get("cv") and p.get("coverage"):
+                        pr["cv"] = p["coverage"]
+                    if not pr.get("sc") and p.get("scope"):
+                        pr["sc"] = p["scope"]
+                    for x in srcs:
+                        if x not in pr["src"]:
+                            pr["src"].append(x)
+                for lv in p.get("levels") or []:
+                    for co in lv.get("courses") or []:
+                        cs = [src_idx(*x) for x in cat_src_entries([co.get("source_id")])]
+                        add_level_course(fac, lv.get("number"), lv.get("label"), co, pidx, verified, cs or srcs, None)
+
+
+for _doc in DOCS:
+    ingest(_doc)
 
 # ---------------------------------------------------------------- برامج المعاهد (مستوى المؤسسة)
-for i, ci in enumerate(CAT_INST):
-    inst = institutions[i]
-    ip = []
+for _doc in DOCS:
+  for ci in _doc.get("institutions") or []:
+    inst = inst_by_norm.get(norm(ci.get("name") or ""))
+    if inst is None:
+        continue
+    ip = inst.setdefault("ip", [])
     for p in ci.get("programs") or []:
         if p.get("student_visible") is False:
             continue
@@ -279,7 +341,6 @@ for i, ci in enumerate(CAT_INST):
             "gp": p.get("gap") or "",
             "src": [src_idx(*x) for x in cat_src_entries(p.get("source_ids"))],
         })
-    inst["ip"] = ip
 
 # ---------------------------------------------------------------- مقررات خريطة المواد
 core_plans = {}          # (inst_norm, fac_id) → {plan_id: progIdx}
@@ -362,10 +423,10 @@ def clean_label(lb, n):
 
 
 def course_key(c):
-    nm = norm(c["n"])
+    """مفتاح مركب: الكود (أو الاسم) + الفصل، عشان المادة اللي بتتكرر في الفصلين تفضل في مكانها."""
     if c["c"]:
-        return ("code", norm(c["c"]))
-    return ("name", nm, c["s"])
+        return ("code", norm(c["c"]), c["s"])
+    return ("name", norm(c["n"]), c["s"])
 
 
 STAT = {"verified": 0, "reference": 0, "faculties_with_data": 0, "faculties_levels_only": 0,
@@ -526,6 +587,7 @@ index = {
     "v": 1,
     "yr": TARGET_YEAR,
     "gen": cat.get("checked_on"),
+    "batches": [b.get("batch") for b in BATCHES],
     "rel": cat.get("release_status"),
     "stats": STAT,
     "src": idx_src,
