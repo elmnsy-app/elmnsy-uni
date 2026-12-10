@@ -15,10 +15,14 @@ ROOT = "/downloads/elmnsy-uni"
 SRC = os.path.join(ROOT, "_build", "questions_src")
 OUT = os.path.join(ROOT, "questions")
 DIFF = {"easy": "e", "medium": "m", "hard": "h"}
+ARABIC = re.compile(r"[\u0600-\u06FF]")
+MISSING = []  # مواد من غير اسم عربي: البناء بيرفض لو فيه حاجة هنا
 DIFF_AR = {"easy": "سهل", "medium": "متوسط", "hard": "صعب"}
 # أسماء عربية واضحة في الواجهة للمواد اللي اسمها في الملف إنجليزي (الاسم الأصلي بيفضل محفوظ في src_n)
 DISPLAY = {
     "Pathology": "علم الأمراض",
+    "Plastic Surgery": "جراحة التجميل",
+    "Plastic Surgery and Burns": "جراحة التجميل والحروق",
     "Pharmacology": "علم الأدوية",
     "Microbiology": "علم الأحياء الدقيقة",
     "Parasitology": "علم الطفيليات",
@@ -188,6 +192,9 @@ def main():
                 by_subject[subj]["up"] = up
 
     if True:
+        missing = sorted([x for x in by_subject if not DISPLAY.get(x) and not ARABIC.search(x)])
+        if missing:
+            raise SystemExit("⛔ البناء موقوف: مواد من غير اسم عربي في DISPLAY: " + " · ".join(missing))
         for subj, box in by_subject.items():
             rows_s = box["rows"]
             sid = slug(subj, used_slugs, rows_s[0]["id"])
@@ -201,7 +208,11 @@ def main():
                 chapters[r["ch"]].append(row)
             arabic = sum(len(AR.findall(r["q"])) for r in rows_s)
             lang = "ar" if arabic > len(rows_s) * 6 else "en"
-            shown = DISPLAY.get(subj, subj)
+            shown = DISPLAY.get(subj)
+            if not shown:
+                if ARABIC.search(subj): shown = subj
+                else:
+                    MISSING.append(subj); shown = subj
             payload = {
                 "id": sid, "n": shown, "lang": lang, "up": box["up"],
                 "src": ", ".join(box["files"]),
