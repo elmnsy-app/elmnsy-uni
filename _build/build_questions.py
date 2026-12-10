@@ -16,6 +16,24 @@ SRC = os.path.join(ROOT, "_build", "questions_src")
 OUT = os.path.join(ROOT, "questions")
 DIFF = {"easy": "e", "medium": "m", "hard": "h"}
 DIFF_AR = {"easy": "سهل", "medium": "متوسط", "hard": "صعب"}
+# أسماء عربية واضحة في الواجهة للمواد اللي اسمها في الملف إنجليزي (الاسم الأصلي بيفضل محفوظ في src_n)
+DISPLAY = {
+    "Pathology": "علم الأمراض",
+    "Pharmacology": "علم الأدوية",
+    "Microbiology": "علم الأحياء الدقيقة",
+    "Parasitology": "علم الطفيليات",
+    "Histology": "علم الأنسجة",
+    "Forensic Medicine and Toxicology": "الطب الشرعي والسموم",
+    "Community Medicine": "طب المجتمع",
+    "Internal Medicine": "الباطنة العامة",
+    "General Internal Medicine": "الباطنة العامة",
+    "Medicine": "الباطنة العامة",
+    "Physics": "الفيزياء",
+    "Biophysics": "الفيزياء الحيوية",
+}
+
+# أكواد الملفات: بعض المواد بتشترك في نفس بادئة الـ id (PHY للفسيولوجيا والفيزياء)
+SLUG_OVERRIDE = {"Physics": "phys", "Biophysics": "bio"}
 AR = re.compile(r"[\u0600-\u06FF]")
 
 
@@ -27,6 +45,14 @@ def norm_txt(s):
 
 
 def slug(name, used, hint=""):
+    if name in SLUG_OVERRIDE:
+        s = SLUG_OVERRIDE[name]
+        out, i = s, 2
+        while out in used:
+            out = "%s%d" % (s, i)
+            i += 1
+        used.add(out)
+        return out
     m = re.match(r"([A-Za-z]+)\d*", (hint or "").strip()) or re.match(r"([A-Za-z]+)", name.strip())
     s = (m.group(1).lower() if m else "")
     s = s or hashlib.sha1(name.encode("utf-8")).hexdigest()[:6]
@@ -48,13 +74,14 @@ def main():
     used_slugs = set()
     subjects = []
     report = []
+    # مادة واحدة ممكن تيجي على أكتر من ملف (زي batches المادة نفسها): بنجمّعهم بمفتاح اسم المادة
+    by_subject = {}
+    dropped = {"schema": 0, "dup_id": 0, "dup_text": 0, "empty": 0}
 
     for path in files:
         doc = json.load(open(path, encoding="utf-8"))
         rows = doc if isinstance(doc, list) else (doc.get("questions") or doc.get("items") or [])
         up = datetime.date.fromtimestamp(os.path.getmtime(path)).isoformat()
-        by_subject = {}
-        dropped = {"schema": 0, "dup_id": 0, "dup_text": 0, "empty": 0}
 
         for r in rows:
             subj = str(r.get("subject") or "").strip()
@@ -72,17 +99,19 @@ def main():
                     and d in DIFF):
                 dropped["schema"] += 1
                 continue
-            if qid in seen_ids:
+            if (subj, qid) in seen_ids:
                 dropped["dup_id"] += 1
                 continue
             key = norm_txt(subj + "|" + q)
             if key in seen_q:
                 dropped["dup_text"] += 1
                 continue
-            seen_ids.add(qid)
+            seen_ids.add((subj, qid))
             seen_q.add(key)
 
-            by_subject.setdefault(subj, {"rows": [], "up": up, "file": os.path.basename(path)})
+            box0 = by_subject.setdefault(subj, {"rows": [], "up": up, "files": []})
+            if os.path.basename(path) not in box0["files"]:
+                box0["files"].append(os.path.basename(path))
             by_subject[subj]["rows"].append({
                 "id": qid, "ch": ch, "d": DIFF[d],
                 "q": q, "o": [str(o).strip() for o in opts],
@@ -91,6 +120,7 @@ def main():
             if up > by_subject[subj]["up"]:
                 by_subject[subj]["up"] = up
 
+    if True:
         for subj, box in by_subject.items():
             rows_s = box["rows"]
             sid = slug(subj, used_slugs, rows_s[0]["id"])
@@ -99,12 +129,16 @@ def main():
                 if r["ch"] not in chapters:
                     chapters[r["ch"]] = []
                     order.append(r["ch"])
-                chapters[r["ch"]].append({k: r[k] for k in ("id", "d", "q", "o", "a", "e", "t")})
+                row = {k: r[k] for k in ("d", "q", "o", "a", "e", "t")}
+                row["id"] = sid + ":" + r["id"]
+                chapters[r["ch"]].append(row)
             arabic = sum(len(AR.findall(r["q"])) for r in rows_s)
             lang = "ar" if arabic > len(rows_s) * 6 else "en"
+            shown = DISPLAY.get(subj, subj)
             payload = {
-                "id": sid, "n": subj, "lang": lang, "up": box["up"],
-                "src": box["file"],
+                "id": sid, "n": shown, "lang": lang, "up": box["up"],
+                "src": ", ".join(box["files"]),
+                "src_n": subj,
                 "ch": [{"n": c, "q": chapters[c]} for c in order],
             }
             with open(os.path.join(OUT, sid + ".json"), "w", encoding="utf-8") as fh:
@@ -114,12 +148,12 @@ def main():
             for r in rows_s:
                 counts[r["d"]] += 1
             subjects.append({
-                "id": sid, "n": subj, "lang": lang, "up": box["up"],
+                "id": sid, "n": shown, "src_n": subj, "lang": lang, "up": box["up"],
                 "c": len(rows_s), "chc": len(order),
                 "d": {"easy": counts["e"], "medium": counts["m"], "hard": counts["h"]},
                 "ch": [{"n": c, "c": len(chapters[c])} for c in order],
             })
-            report.append((sid, subj, len(rows_s), len(order), box["up"], lang, box["file"], dropped))
+            report.append((sid, subj, len(rows_s), len(order), box["up"], lang, ", ".join(box["files"]), dropped))
 
     subjects.sort(key=lambda s: (-s["c"], s["n"]))
     index = {

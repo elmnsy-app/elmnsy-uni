@@ -548,11 +548,14 @@ function stripAlWords(n) {
    الطب البشري والأسنان والصيدلة والعلاج الطبيعي والعلوم الصحية بس.
    نفس الاسم في بيطري/زراعة/علوم/تمريض = مفيش شارة، عشان الطالب ما يفتحش أسئلة مش بتاعته. */
 var QB_GENERIC = ['anatomy', 'physiology', 'biochemistry', 'pharmaceutics',
-  'microbiology', 'histology', 'pathology', 'pharmacology'];
+  'microbiology', 'histology', 'pathology', 'pharmacology',
+  'parasitology', 'forensic medicine and toxicology', 'community medicine'];
 var QB_MED_FAC = ['كليه الطب', 'كليه الطب البشري', 'كليه الاسنان', 'كليه طب الاسنان',
   'كليه طب الفم والاسنان', 'كليه الصيدله', 'كليه العلاج الطبيعي', 'كليه تكنولوجيا العلوم الصحيه'];
 
 function qbGeneric(name) { return QB_GENERIC.indexOf(norm(name)) >= 0; }
+/* المادة ممكن يكون اسمها في الواجهة عربي والمصدر إنجليزي: القاعدة بتتطبق على الاتنين */
+function qbIsGeneric(sub) { return qbGeneric(sub.n) || qbGeneric(sub.src_n || ''); }
 function qbMedFaculty(facName) {
   var n = norm(facName || '');
   if (!n) return false;
@@ -568,7 +571,7 @@ function qbForCourse(name, facName) {
   for (var i = 0; i < S.qbi.s.length; i++) {
     var sub = S.qbi.s[i];
     if (stripAlWords(norm(sub.n)) !== n) continue;
-    if (qbGeneric(sub.n) && !qbMedFaculty(facName)) continue;
+    if (qbIsGeneric(sub) && !qbMedFaculty(facName)) continue;
     return sub;
   }
   return null;
@@ -579,7 +582,7 @@ function qbCoursesFor(subject) {
   S.idx.c.forEach(function (c) {
     if (out.length >= 8) return;
     if (stripAlWords(norm(c[0])) !== want) return;
-    if (qbGeneric(subject.n) && !qbMedFaculty((S.idx.f[c[2]] || [])[2])) return;
+    if (qbIsGeneric(subject) && !qbMedFaculty((S.idx.f[c[2]] || [])[2])) return;
     out.push(c);
   });
   return out;
@@ -637,6 +640,7 @@ function pageQSubject(sid) {
       var html = crumb +
         '<div class="card"><h1 style="text-align:start;font-size:22px">' + esc(meta.n) + '</h1>' +
         '<div class="meta-line">' + meta.c + ' سؤال · ' + meta.chc + ' فصل · آخر تحديث ' + esc(arDate(meta.up)) + '</div>' +
+        (meta.src_n && meta.src_n !== meta.n ? '<div class="tiny" style="margin-top:4px">الاسم في الملف: ' + esc(meta.src_n) + '</div>' : '') +
         '<p class="hint" style="margin-bottom:12px">' + (meta.lang === 'en' ? 'أسئلة المادة بالإنجليزي زي ما هي في الملف. ' : '') +
         'الأسئلة تدريب على المادة، مش أسئلة امتحان الكلية.</p>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
