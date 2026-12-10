@@ -165,11 +165,12 @@ h3{font-size:16px;margin:16px 0 8px}
 .btn.ghost{background:rgba(255,255,255,.07);border:1px solid var(--bd);box-shadow:none;color:var(--tx);font-weight:600}
 .btn.small{padding:8px 13px;font-size:13px}
 
-footer{max-width:780px;margin:22px auto 0;padding:18px 14px 96px;text-align:center;color:var(--mut);font-size:12px;border-top:1px solid rgba(255,255,255,.07)}
+footer{max-width:780px;margin:22px auto 0;padding:18px 14px 112px;text-align:center;color:var(--mut);font-size:12px;border-top:1px solid rgba(255,255,255,.07)}
 footer p{margin:3px 0}
 
 #install{
   position:fixed;inset-inline-end:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));
+  transition:opacity .2s,transform .2s;
   padding:11px 16px;border-radius:999px;font-weight:700;font-size:13.5px;color:#fff;
   background:linear-gradient(90deg,var(--ac),var(--ac2));box-shadow:0 8px 24px rgba(124,92,255,.45);z-index:60;
 }
@@ -244,9 +245,16 @@ table.cov td.n{font-variant-numeric:tabular-nums}
 .qb-score{font-size:36px;font-weight:900;text-align:center;margin:8px 0 2px;font-variant-numeric:tabular-nums;
   background:linear-gradient(90deg,#fff,#b9c4ea);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 
+#install.away{opacity:0;transform:translateY(12px);pointer-events:none}
+
+@media(max-width:430px){
+  #hdrInfo{font-size:11.5px}
+  #hdrYr{display:none}
+  #hdrQ{font-size:11.5px;padding:5px 10px}
+  header{padding-inline:12px;gap:8px}
+}
 @media(max-width:400px){
   #hdrInfo{font-size:11px}
-  #hdrQ{font-size:11.5px;padding:5px 10px}
   .qb-text{font-size:16px}
 }
 

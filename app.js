@@ -897,6 +897,13 @@ window.addEventListener('beforeinstallprompt', function (e) {
   e.preventDefault(); deferredPrompt = e; el('install').hidden = false;
 });
 function wireInstall() {
+  var btn = el('install'), foot = document.querySelector('footer');
+  if (foot && 'IntersectionObserver' in window) {
+    // الزر بيلبس على سطر الحقوق في الفوتر، فبيختفي وهو باين
+    new IntersectionObserver(function (rows) {
+      rows.forEach(function (r) { btn.classList.toggle('away', r.isIntersecting); });
+    }, { rootMargin: '0px 0px -8px 0px', threshold: 0.05 }).observe(foot);
+  }
   el('install').addEventListener('click', function () {
     if (!deferredPrompt) { el('install').hidden = true; return; }
     deferredPrompt.prompt();
