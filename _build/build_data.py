@@ -525,6 +525,7 @@ for inst in institutions:
         len(inst.get("ip") or []),
     ])
     ii = len(index_inst) - 1
+    fbase = len(index_fac)  # كلية كل مؤسسة بتتسجل بمكانها العام في جدول الكليات
     for fi, fac in enumerate(inst["fac"]):
         index_fac.append([
             ii, fac["id"], fac["n"], fac["y"] or 0, fac["st"], fac["nv"], fac["nr"],
@@ -533,7 +534,7 @@ for inst in institutions:
         for n in sorted(fac["levels"]):
             for c in fac["levels"][n]["c"]:
                 if c["n"]:
-                    index_course.append([c["n"], ii, fi, n, c["v"], c["c"] or ""])
+                    index_course.append([c["n"], ii, fbase + fi, n, c["v"], c["c"] or ""])
 
     if not has_detail:
         continue

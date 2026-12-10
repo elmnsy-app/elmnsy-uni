@@ -12,7 +12,11 @@ for dirpath, dirnames, filenames in os.walk(ROOT):
         if fn in ("sw.js", "README.md") or fn.endswith((".py", ".md")) or fn.startswith("."):
             continue
         p = os.path.join(dirpath, fn)
-        rel = "./" + os.path.relpath(p, ROOT).replace(os.sep, "/")
+        relpath = os.path.relpath(p, ROOT).replace(os.sep, "/")
+        # بنك الأسئلة بيتحمّل بالطلب: بنخزّن الفهرس بس، وملفات المواد بتتخزن أول ما تفتحها
+        if relpath.startswith("questions/") and relpath != "questions/index.json":
+            continue
+        rel = "./" + relpath
         files.append(rel)
 files.sort()
 
@@ -38,7 +42,11 @@ manifest = {
     "orientation": "portrait",
     "background_color": "#0b1020",
     "theme_color": "#0b1020",
-    "categories": ["education"],
+    "categories": ["education", "books"],
+    "shortcuts": [
+        {"name": "بنك الأسئلة", "short_name": "أسئلة", "url": "./index.html#/q",
+         "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"}]},
+    ],
     "prefer_related_applications": False,
     "icons": [
         {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
@@ -126,6 +134,24 @@ self.addEventListener("fetch", event => {
 
   const rel = relOf(url);
   if (rel === null) return;
+
+  /* بنك الأسئلة: ملف كل مادة بيتحمّل أول ما تفتحها، وبيفضل متخزن بعد كده فيشتغل أوفلاين.
+     مش بيأثر على فحص البصمة بتاع ملفات التطبيق نفسها. */
+  if (rel.indexOf("./questions/") === 0 && rel !== "./questions/index.json") {
+    event.respondWith((async () => {
+      const cache = await caches.open(VERSION);
+      const hit = await cache.match(rel);
+      if (hit) return hit;
+      try {
+        const res = await fetch(req);
+        if (res && res.ok) cache.put(rel, res.clone());
+        return res;
+      } catch (e) {
+        return new Response('{"error":"offline"}', { status: 504, headers: { "content-type": "application/json" } });
+      }
+    })());
+    return;
+  }
 
   if (req.mode === "navigate") {
     event.respondWith((async () => {

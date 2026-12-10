@@ -132,8 +132,8 @@ h3{font-size:16px;margin:16px 0 8px}
 
 .lvl{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:var(--rs);
      background:var(--card2);border:1px solid var(--bd);margin-bottom:8px}
-.lvl .nm{font-weight:700}
-.lvl .cnt{font-size:12px;color:var(--mut)}
+.lvl .nm{font-weight:700;min-width:0}
+.lvl .cnt{font-size:12px;color:var(--mut);white-space:nowrap;flex:0 0 auto}
 
 .crs{display:flex;gap:10px;align-items:flex-start;max-width:100%;overflow-wrap:anywhere;padding:11px 13px;border-radius:13px;margin-bottom:7px;
      background:rgba(255,255,255,.045);border:1px solid var(--bd);border-inline-start:4px solid var(--bd)}
@@ -184,6 +184,71 @@ table.cov{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
 table.cov th,table.cov td{text-align:start;padding:7px 6px;border-bottom:1px solid rgba(255,255,255,.08)}
 table.cov th{color:var(--mut);font-weight:600;font-size:12px}
 table.cov td.n{font-variant-numeric:tabular-nums}
+
+
+/* ---------- بنك الأسئلة ---------- */
+#hdrQ{
+  font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;white-space:nowrap;
+  border:1px solid rgba(124,92,255,.55);background:rgba(124,92,255,.18);color:#e6e9ff;
+}
+#hdrQ:hover{background:rgba(124,92,255,.3)}
+#hdrInfo{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.qb-pill{
+  display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;
+  padding:2px 9px;border-radius:999px;color:#cfe0ff;white-space:nowrap;
+  border:1px solid rgba(47,212,255,.5);background:rgba(47,212,255,.13);
+}
+.qb-pill b{font-weight:800;font-variant-numeric:tabular-nums}
+
+.qb-cta h3{font-size:16px}
+
+.qb-top{padding:14px 16px}
+.qb-bar{height:6px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden}
+.qb-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width .3s ease}
+.qb-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:9px;font-size:12.5px;color:var(--mut)}
+.qb-meta span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.qb-meta span:last-child{font-variant-numeric:tabular-nums;color:#c9d2ff;flex:0 0 auto}
+.qb-ch{margin-top:5px;font-size:11.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.qb-topic{font-size:11.5px;color:var(--mut);margin-bottom:7px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.qb-text{font-size:17px;font-weight:700;line-height:1.85;margin:0 0 14px;overflow-wrap:anywhere}
+.qb-opts{display:grid;gap:8px}
+.qb-opt{
+  display:flex;align-items:flex-start;gap:10px;width:100%;text-align:start;
+  padding:12px 13px;border-radius:14px;font-size:15px;line-height:1.7;color:var(--tx);
+  border:1.5px solid var(--bd);background:rgba(255,255,255,.045);
+  transition:border-color .16s,background .16s;
+}
+.qb-opt .k{
+  flex:0 0 auto;width:26px;height:26px;border-radius:9px;display:grid;place-items:center;
+  font-size:12.5px;font-weight:800;background:rgba(255,255,255,.09);color:#c9d2ff;
+}
+.qb-opt .tx{flex:1;min-width:0;overflow-wrap:anywhere}
+.qb-opt:not([disabled]):hover{border-color:rgba(124,92,255,.6);background:rgba(124,92,255,.12)}
+.qb-opt[disabled]{cursor:default}
+.qb-opt.ok{border-color:rgba(34,197,139,.8);background:rgba(34,197,139,.16)}
+.qb-opt.ok .k{background:rgba(34,197,139,.32);color:#8ef0c6}
+.qb-opt.no{border-color:rgba(255,84,112,.75);background:rgba(255,84,112,.14)}
+.qb-opt.no .k{background:rgba(255,84,112,.3);color:#ffc3ce}
+.qb-opt.dim{opacity:.55}
+.qb-exp{
+  margin-top:13px;padding:12px 13px;border-radius:13px;font-size:13.5px;line-height:1.9;color:#dfe5ff;
+  background:rgba(255,255,255,.05);border:1px solid var(--bd);border-inline-start:4px solid var(--ac2);
+}
+.qb-exp b{color:#fff}
+.qb-nav{display:flex;gap:8px;margin-top:14px}
+.qb-nav .btn{flex:1;justify-content:center}
+.btn[disabled]{opacity:.45;box-shadow:none}
+.qb-note{font-size:11.5px;color:var(--mut);margin-top:12px;line-height:1.8}
+.qb-score{font-size:36px;font-weight:900;text-align:center;margin:8px 0 2px;font-variant-numeric:tabular-nums;
+  background:linear-gradient(90deg,#fff,#b9c4ea);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+@media(max-width:400px){
+  #hdrInfo{font-size:11px}
+  #hdrQ{font-size:11.5px;padding:5px 10px}
+  .qb-text{font-size:16px}
+}
 
 @media(min-width:640px){
   .stats{grid-template-columns:repeat(4,1fr)}

@@ -16,7 +16,22 @@
   "background_color": "#0b1020",
   "theme_color": "#0b1020",
   "categories": [
-    "education"
+    "education",
+    "books"
+  ],
+  "shortcuts": [
+    {
+      "name": "بنك الأسئلة",
+      "short_name": "أسئلة",
+      "url": "./index.html#/q",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ],
   "prefer_related_applications": false,
   "icons": [

@@ -1,0 +1,145 @@
+# -*- coding: utf-8 -*-
+"""يبني بنك الأسئلة: questions/index.json + questions/<subject>.json
+
+المصدر: _build/questions_src/*.json بالسكيما الموحّدة
+  id, subject, chapter, difficulty, question, options[4], answer_index(0-3), explanation, topic_tag
+
+قواعد:
+- مفيش سؤال بيتكتب أو بيتعدّل يدويًا: أي صف مش مستوفي الشروط بيترفض ويتطبع في التقرير.
+- الترتيب: الفصول بترتيب أول ظهور في الملف المصدر، والأسئلة بترتيب المصدر.
+- مفتاح التخزين المختصر لتقليل حجم الملف على نت ضعيف.
+"""
+import os, json, glob, re, datetime, hashlib, unicodedata
+
+ROOT = "/downloads/elmnsy-uni"
+SRC = os.path.join(ROOT, "_build", "questions_src")
+OUT = os.path.join(ROOT, "questions")
+DIFF = {"easy": "e", "medium": "m", "hard": "h"}
+DIFF_AR = {"easy": "سهل", "medium": "متوسط", "hard": "صعب"}
+AR = re.compile(r"[\u0600-\u06FF]")
+
+
+def norm_txt(s):
+    s = unicodedata.normalize("NFKC", str(s or ""))
+    s = re.sub(r"[\u064B-\u0652\u0670\u0640]", "", s)
+    s = re.sub(r"[^\w\u0600-\u06FF ]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+
+def slug(name, used, hint=""):
+    m = re.match(r"([A-Za-z]+)\d*", (hint or "").strip()) or re.match(r"([A-Za-z]+)", name.strip())
+    s = (m.group(1).lower() if m else "")
+    s = s or hashlib.sha1(name.encode("utf-8")).hexdigest()[:6]
+    out, i = s, 2
+    while out in used:
+        out = "%s%d" % (s, i)
+        i += 1
+    used.add(out)
+    return out
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    files = sorted(glob.glob(os.path.join(SRC, "*.json")))
+    if not files:
+        raise SystemExit("مفيش ملفات أسئلة في " + SRC)
+
+    seen_ids, seen_q = set(), set()
+    used_slugs = set()
+    subjects = []
+    report = []
+
+    for path in files:
+        doc = json.load(open(path, encoding="utf-8"))
+        rows = doc if isinstance(doc, list) else (doc.get("questions") or doc.get("items") or [])
+        up = datetime.date.fromtimestamp(os.path.getmtime(path)).isoformat()
+        by_subject = {}
+        dropped = {"schema": 0, "dup_id": 0, "dup_text": 0, "empty": 0}
+
+        for r in rows:
+            subj = str(r.get("subject") or "").strip()
+            ch = str(r.get("chapter") or "").strip()
+            q = str(r.get("question") or "").strip()
+            opts = r.get("options") or []
+            ai = r.get("answer_index")
+            exp = str(r.get("explanation") or "").strip()
+            tag = str(r.get("topic_tag") or "").strip()
+            d = str(r.get("difficulty") or "").strip().lower()
+            qid = str(r.get("id") or "").strip()
+
+            if not (subj and ch and q and exp and qid and isinstance(opts, list) and len(opts) == 4
+                    and all(str(o).strip() for o in opts) and isinstance(ai, int) and 0 <= ai <= 3
+                    and d in DIFF):
+                dropped["schema"] += 1
+                continue
+            if qid in seen_ids:
+                dropped["dup_id"] += 1
+                continue
+            key = norm_txt(subj + "|" + q)
+            if key in seen_q:
+                dropped["dup_text"] += 1
+                continue
+            seen_ids.add(qid)
+            seen_q.add(key)
+
+            by_subject.setdefault(subj, {"rows": [], "up": up, "file": os.path.basename(path)})
+            by_subject[subj]["rows"].append({
+                "id": qid, "ch": ch, "d": DIFF[d],
+                "q": q, "o": [str(o).strip() for o in opts],
+                "a": ai, "e": exp, "t": tag,
+            })
+            if up > by_subject[subj]["up"]:
+                by_subject[subj]["up"] = up
+
+        for subj, box in by_subject.items():
+            rows_s = box["rows"]
+            sid = slug(subj, used_slugs, rows_s[0]["id"])
+            chapters, order = {}, []
+            for r in rows_s:
+                if r["ch"] not in chapters:
+                    chapters[r["ch"]] = []
+                    order.append(r["ch"])
+                chapters[r["ch"]].append({k: r[k] for k in ("id", "d", "q", "o", "a", "e", "t")})
+            arabic = sum(len(AR.findall(r["q"])) for r in rows_s)
+            lang = "ar" if arabic > len(rows_s) * 6 else "en"
+            payload = {
+                "id": sid, "n": subj, "lang": lang, "up": box["up"],
+                "src": box["file"],
+                "ch": [{"n": c, "q": chapters[c]} for c in order],
+            }
+            with open(os.path.join(OUT, sid + ".json"), "w", encoding="utf-8") as fh:
+                json.dump(payload, fh, ensure_ascii=False, separators=(",", ":"))
+
+            counts = {k: 0 for k in ("e", "m", "h")}
+            for r in rows_s:
+                counts[r["d"]] += 1
+            subjects.append({
+                "id": sid, "n": subj, "lang": lang, "up": box["up"],
+                "c": len(rows_s), "chc": len(order),
+                "d": {"easy": counts["e"], "medium": counts["m"], "hard": counts["h"]},
+                "ch": [{"n": c, "c": len(chapters[c])} for c in order],
+            })
+            report.append((sid, subj, len(rows_s), len(order), box["up"], lang, box["file"], dropped))
+
+    subjects.sort(key=lambda s: (-s["c"], s["n"]))
+    index = {
+        "v": 1,
+        "gen": datetime.date.today().isoformat(),
+        "note": "بنك أسئلة تدريبي. الأسئلة والإجابات والشرح من ملفات البيانات المرفقة، مش أسئلة امتحانات رسمية.",
+        "s": subjects,
+    }
+    with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as fh:
+        json.dump(index, fh, ensure_ascii=False, separators=(",", ":"))
+
+    total = sum(s["c"] for s in subjects)
+    print("subjects", len(subjects), "questions", total)
+    for sid, subj, n, nch, up, lang, f, dropped in report:
+        print("  %-10s %-22s %4d q · %2d ch · %s · %s · dropped %s" % (sid, subj, n, nch, up, lang, dropped))
+    for sid in [s["id"] for s in subjects]:
+        p = os.path.join(OUT, sid + ".json")
+        print("  file", sid + ".json", os.path.getsize(p), "bytes")
+    print("index bytes", os.path.getsize(os.path.join(OUT, "index.json")))
+
+
+if __name__ == "__main__":
+    main()
