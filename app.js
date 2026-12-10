@@ -488,7 +488,7 @@ function pageLevel(iid, fid, lvn) {
           (srcs.length ? '<a class="src" href="' + esc(srcs[0][0]) + '" target="_blank" rel="noopener">المصدر ↗</a>' : '') +
           '</div>' +
           (c[6] ? '<div class="note">' + esc(c[6]) + '</div>' : '') +
-          '</div>';
+          '</div></div>';
       });
       html += '</div>';
     });
