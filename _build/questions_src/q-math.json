@@ -23,7 +23,7 @@
   "question": "As x approaches 3, what value does x^2 + 2x - 5 approach?",
   "options": [
    "8",
-   "-2",
+   "0",
    "11",
    "10"
   ],
@@ -934,7 +934,7 @@
   "difficulty": "easy",
   "question": "If f(x) = x^3 + 2x^2 - 3x + 1, what is f'(3)?",
   "options": [
-   "37",
+   "72",
    "36",
    "46",
    "12"
@@ -1158,7 +1158,7 @@
   "difficulty": "medium",
   "question": "If f(x) = (2x + 1)/(x + 2), what is f'(0)?",
   "options": [
-   "-0.75",
+   "0",
    "1.25",
    "2",
    "0.75"
@@ -1177,7 +1177,7 @@
    "0.6875",
    "1.312",
    "4",
-   "-0.6875"
+   "0"
   ],
   "answer_index": 0,
   "explanation": "The rule gives (4(x + 4) - (4x + 5))/(x + 4)^2, which is 11/16 = 0.6875 at x = 0.",
@@ -1193,7 +1193,7 @@
    "162",
    "54",
    "27",
-   "55"
+   "108"
   ],
   "answer_index": 1,
   "explanation": "The chain rule gives 3(2x + 1)^2 times 2; at x = 1 that is 6 times 9 = 54.",
@@ -1225,7 +1225,7 @@
    "16",
    "32",
    "64",
-   "33"
+   "42"
   ],
   "answer_index": 1,
   "explanation": "The derivative is 4(x + 2)^3, which is 4 times 8 = 32 at x = 0.",
@@ -1254,7 +1254,7 @@
   "difficulty": "medium",
   "question": "If f(x) = 3x^3 - 2x^2 + x, what is f''(2)?",
   "options": [
-   "34",
+   "64",
    "18",
    "32",
    "29"
@@ -1350,10 +1350,10 @@
   "difficulty": "medium",
   "question": "If f(x) = (3x - 1)^2(2x + 4), what is f'(0)?",
   "options": [
-   "-24",
+   "-44",
    "-22",
    "4",
-   "22"
+   "-11"
   ],
   "answer_index": 1,
   "explanation": "The derivative is 6(3x - 1)(2x + 4) + 2(3x - 1)^2; at x = 0 that is -24 + 2 = -22.",
@@ -1495,7 +1495,7 @@
   "question": "If f(x) = (x - 1)(x - 2)(x - 3), what is f'(0)?",
   "options": [
    "11",
-   "-6",
+   "0",
    "5",
    "6"
   ],
@@ -1561,7 +1561,7 @@
    "4",
    "2",
    "1",
-   "-2"
+   "0"
   ],
   "answer_index": 1,
   "explanation": "Setting 2x - 4 = 0 gives x = 2.",
@@ -1702,7 +1702,7 @@
   "difficulty": "easy",
   "question": "What is the slope of y = sin(x) at x = 0?",
   "options": [
-   "-1",
+   "2",
    "1",
    "3.14",
    "0"
@@ -1735,7 +1735,7 @@
   "question": "What is the derivative of e^x at x = 0?",
   "options": [
    "0",
-   "-1",
+   "2",
    "2.718",
    "1"
   ],
@@ -1814,7 +1814,7 @@
   "difficulty": "easy",
   "question": "If f(x) = 2sin(x) + 3cos(x), what is f'(0)?",
   "options": [
-   "-3",
+   "0",
    "2",
    "3",
    "5"
@@ -2137,7 +2137,7 @@
    "1",
    "2.718",
    "0",
-   "-1"
+   "2"
   ],
   "answer_index": 0,
   "explanation": "The chain rule gives cos(x) e^(sin x), which is 1 at x = 0.",
@@ -2407,7 +2407,7 @@
   "question": "At what x does f(x) = x^2 - 6x + 5 reach its extreme value?",
   "options": [
    "6",
-   "-3",
+   "0",
    "3",
    "1.5"
   ],
@@ -2422,7 +2422,7 @@
   "difficulty": "easy",
   "question": "What is the x-coordinate of the vertex of y = x^2 - 8x + 12?",
   "options": [
-   "-4",
+   "0",
    "4",
    "8",
    "2"
@@ -2487,7 +2487,7 @@
   "question": "At what x does f(x) = x^3 - 6x^2 + 11x - 6 have its inflection point?",
   "options": [
    "3",
-   "-2",
+   "0",
    "1",
    "2"
   ],
@@ -2505,7 +2505,7 @@
    "5",
    "8",
    "3",
-   "-1"
+   "0"
   ],
   "answer_index": 1,
   "explanation": "The endpoint values are 8 and 3 and the vertex gives -1, so the largest is 8.",
@@ -2598,7 +2598,7 @@
   "difficulty": "easy",
   "question": "What is the x-coordinate of the vertex of y = -x^2 + 4x + 1?",
   "options": [
-   "-2",
+   "0",
    "2",
    "1",
    "4"
@@ -2631,7 +2631,7 @@
   "question": "What is the smallest value of f(x) = x^2 + 1 on [-2, 2]?",
   "options": [
    "5",
-   "-2",
+   "2",
    "1",
    "0"
   ],
@@ -2759,7 +2759,7 @@
   "question": "At what x does f(x) = 2x^3 - 12x^2 + 5x + 1 have its inflection point?",
   "options": [
    "3",
-   "-2",
+   "0",
    "2",
    "1"
   ],
@@ -3062,7 +3062,7 @@
   "difficulty": "medium",
   "question": "What is the largest value of f(x) = x^2 - 4x + 1 on the interval [0, 4]?",
   "options": [
-   "-3",
+   "0",
    "1",
    "2",
    "11"
@@ -3895,8 +3895,8 @@
   "question": "Using the tangent to y = x^2 at x = 5, estimate the value at x = 4.8?",
   "options": [
    "23",
-   "24.6",
-   "24",
+   "46",
+   "11.5",
    "27"
   ],
   "answer_index": 0,
@@ -3991,7 +3991,7 @@
   "question": "A car is 6 km north of a junction moving north at 1 km/h while a truck is 8 km east moving east at 3 km/h. How fast is the gap growing?",
   "options": [
    "4",
-   "-1.8",
+   "0",
    "2.6",
    "3"
   ],
@@ -4310,7 +4310,7 @@
   "difficulty": "medium",
   "question": "If F'(x) = (x + 3)^3 and F(0) = 0, what is F(1)?",
   "options": [
-   "44.75",
+   "87.5",
    "64",
    "43.75",
    "37"
@@ -4857,7 +4857,7 @@
    "31",
    "12",
    "21",
-   "22"
+   "42"
   ],
   "answer_index": 2,
   "explanation": "The antiderivative 2x^2 + x gives 18 + 3 = 21 at x = 3.",
@@ -5048,7 +5048,7 @@
   "options": [
    "12",
    "1",
-   "-1",
+   "0",
    "7"
   ],
   "answer_index": 3,
@@ -5095,8 +5095,8 @@
   "question": "What is the integral of 3x^2 - 2x + 1 from 1 to 3?",
   "options": [
    "20",
-   "22",
-   "21",
+   "40",
+   "10",
    "30"
   ],
   "answer_index": 0,
@@ -5158,8 +5158,8 @@
   "difficulty": "medium",
   "question": "Evaluate the integral of (x + 1)^3 on the interval 0 to 2?",
   "options": [
-   "20.25",
-   "21",
+   "40",
+   "10",
    "26",
    "20"
   ],
@@ -5177,7 +5177,7 @@
    "1.549",
    "0.5493",
    "1.099",
-   "-0.6667"
+   "0"
   ],
   "answer_index": 1,
   "explanation": "The antiderivative is ln(2x + 1)/2, which gives ln(3)/2 = 0.5493.",
@@ -5192,7 +5192,7 @@
   "options": [
    "0.4621",
    "1.386",
-   "-0.75",
+   "0",
    "1.462"
   ],
   "answer_index": 0,
@@ -5254,7 +5254,7 @@
   "difficulty": "medium",
   "question": "What is the area between y = x and y = x^2 on the interval from 0 to 1?",
   "options": [
-   "-0.1667",
+   "0",
    "0.8333",
    "0.3333",
    "0.1667"
@@ -5369,7 +5369,7 @@
    "1.288",
    "0.2877",
    "0.6931",
-   "-0.2877"
+   "0"
   ],
   "answer_index": 1,
   "explanation": "The difference of logarithms gives ln(2) - ln(3) + ln(2) = 0.2877.",
@@ -5385,7 +5385,7 @@
    "0.1823",
    "0.6931",
    "0.4055",
-   "-0.4055"
+   "0"
   ],
   "answer_index": 2,
   "explanation": "The split is 1/(x + 1) minus 1/(x + 3), which gives ln(1.5) = 0.4055.",
@@ -5543,7 +5543,7 @@
   "question": "What is the integral of 1/(4x + 1) from 0 to 1?",
   "options": [
    "0.4024",
-   "-0.8",
+   "0",
    "1.402",
    "1.609"
   ],
@@ -5560,7 +5560,7 @@
   "options": [
    "0.25",
    "0.75",
-   "-0.25",
+   "0",
    "1.25"
   ],
   "answer_index": 0,
@@ -5798,7 +5798,7 @@
   "difficulty": "easy",
   "question": "Evaluate the integral of 4x e^(x^2) on the interval from 0 to 2?",
   "options": [
-   "108.2",
+   "214.4",
    "53.6",
    "218.4",
    "107.2"
@@ -5910,7 +5910,7 @@
   "difficulty": "medium",
   "question": "Evaluate the integral of x ln(x) on the interval 1 to e^2?",
   "options": [
-   "40.95",
+   "82.4",
    "68.5",
    "13.65",
    "41.2"
@@ -6326,10 +6326,10 @@
   "difficulty": "easy",
   "question": "What is the integral of 2x e^(x^2) from 0 to 2?",
   "options": [
-   "55.6",
+   "107.2",
    "53.6",
    "26.8",
-   "54.6"
+   "63.6"
   ],
   "answer_index": 1,
   "explanation": "The value is e^4 - 1 = 54.6 - 1 = 53.6.",
@@ -6423,7 +6423,7 @@
   "question": "As n grows without bound, what value does (8n - 3)/(2n + 7) approach?",
   "options": [
    "0.25",
-   "-0.4286",
+   "0",
    "4",
    "2"
   ],
@@ -6518,9 +6518,9 @@
   "difficulty": "easy",
   "question": "For the arithmetic sequence with first term 5 and common difference 2, what is the tenth term?",
   "options": [
-   "25",
+   "46",
    "23",
-   "21",
+   "11.5",
    "10"
   ],
   "answer_index": 1,
@@ -6680,7 +6680,7 @@
   "options": [
    "24",
    "18",
-   "-8",
+   "0",
    "8"
   ],
   "answer_index": 3,
@@ -6694,7 +6694,7 @@
   "difficulty": "medium",
   "question": "What is the sum of the infinite geometric series with first term 6 and ratio -1/3?",
   "options": [
-   "-4.5",
+   "0",
    "4.5",
    "8",
    "9"
@@ -6825,7 +6825,7 @@
    "1.5",
    "0.5",
    "1",
-   "-0.5"
+   "0"
   ],
   "answer_index": 1,
   "explanation": "The denominator factors as (n + 1)(n + 2), and the telescoping total is 1/2.",
@@ -6839,7 +6839,7 @@
   "question": "The terms 1/(n^2 + 5n + 4) are added over all n from 1 upward. What is the sum?",
   "options": [
    "0.3611",
-   "-0.6389",
+   "0",
    "0.7222",
    "0.25"
   ],
@@ -6966,7 +6966,7 @@
   "difficulty": "hard",
   "question": "What is the coefficient of x^4 in the Maclaurin series of e^(-x^2)?",
   "options": [
-   "-0.5",
+   "0",
    "0.1667",
    "0.5",
    "1"
@@ -7144,7 +7144,7 @@
   "options": [
    "10.67",
    "10",
-   "-6.4",
+   "0",
    "6.4"
   ],
   "answer_index": 3,
@@ -7176,7 +7176,7 @@
   "options": [
    "0.4167",
    "0.3333",
-   "-0.5833",
+   "0",
    "0.8333"
   ],
   "answer_index": 0,
@@ -7303,7 +7303,7 @@
   "question": "If z = x + 3y, what is dz where dx = 1 and dy = 1?",
   "options": [
    "3",
-   "-2",
+   "0",
    "4",
    "9"
   ],
@@ -7367,7 +7367,7 @@
   "question": "If f(x, y) = 3x^2 - 2xy + y^2, what is f_x at (1, 1)?",
   "options": [
    "4",
-   "-5",
+   "0",
    "2",
    "1"
   ],
@@ -7494,7 +7494,7 @@
   "difficulty": "medium",
   "question": "For f(x, y) = x^2 y + 2xy^2, what is the mixed partial f_xy at (1, 1)?",
   "options": [
-   "-2",
+   "0",
    "3",
    "7",
    "6"
@@ -7609,7 +7609,7 @@
    "4",
    "3",
    "6",
-   "-1"
+   "0"
   ],
   "answer_index": 1,
   "explanation": "The tangent plane touches the surface there, so its value is 2 + 1 = 3.",
@@ -7638,7 +7638,7 @@
   "difficulty": "medium",
   "question": "What is the value at (1, 1) of the tangent plane to z = 4x^2 + 2y^2?",
   "options": [
-   "-2",
+   "0",
    "6",
    "7",
    "12"

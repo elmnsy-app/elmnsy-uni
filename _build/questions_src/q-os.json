@@ -22,8 +22,8 @@
   "difficulty": "easy",
   "question": "A program executes a divide instruction that raises a divide by zero exception. What kind of event does the processor report to the operating system?",
   "options": [
-   "a page fault raised by the disk",
-   "a system call made by the program",
+   "a page fault raised by a missing page",
+   "a system call requested by the program",
    "a synchronous trap from the instruction",
    "an asynchronous interrupt from a device"
   ],
@@ -38,10 +38,10 @@
   "difficulty": "easy",
   "question": "Which of these instructions must be executed in kernel mode?",
   "options": [
-   "loading a word from the process stack",
    "adding two values held in registers",
+   "loading a word from the process stack",
    "loading the page table base register",
-   "jumping to a label inside the same function"
+   "jumping to a label in the same function"
   ],
   "answer_index": 2,
   "explanation": "Changing the page table base affects every address translation, so it is privileged.",
@@ -54,10 +54,10 @@
   "difficulty": "easy",
   "question": "The timer interrupt fires while a user process is running. What is the operating system's immediate purpose in handling it?",
   "options": [
-   "flushing the process's registers to disk",
-   "raising the process priority permanently",
-   "regaining control so it can schedule another process",
-   "restarting the current instruction from the beginning"
+   "flushing the process's registers out to disk",
+   "restarting the current instruction from its start",
+   "regaining control so it can schedule another",
+   "raising the process priority level permanently"
   ],
   "answer_index": 2,
   "explanation": "The timer exists to take the CPU back from a process that would otherwise keep it.",
@@ -86,8 +86,8 @@
   "difficulty": "easy",
   "question": "Where does the kernel keep a process's program counter, register values and page table pointer while the process is not running?",
   "options": [
-   "in the page table entries",
-   "in the process's own stack frame",
+   "in the stack frame of the process",
+   "in the page table entry list",
    "in the interrupt vector table",
    "in the process control block"
   ],
@@ -102,10 +102,10 @@
   "difficulty": "easy",
   "question": "Which of these runs in user mode?",
   "options": [
-   "the scheduler",
-   "the disk driver",
+   "the page fault handler",
+   "the disk device driver",
    "the command shell",
-   "the page fault handler"
+   "the process scheduler"
   ],
   "answer_index": 2,
   "explanation": "A shell is an ordinary program that asks the kernel for services through system calls.",
@@ -118,10 +118,10 @@
   "difficulty": "easy",
   "question": "In a layered operating system, which layer sits closest to the hardware?",
   "options": [
-   "the outermost layer",
-   "the layer that holds the command interpreter",
+   "the outermost layer, seen by the user",
+   "the layer that holds the command shell",
    "the layer that holds the file system",
-   "layer 0"
+   "layer 0, which is the hardware interface"
   ],
   "answer_index": 3,
   "explanation": "Layer 0 is the hardware interface, and each higher layer uses the one below it.",
@@ -134,9 +134,9 @@
   "difficulty": "easy",
   "question": "A driver fault brings down the whole system on one design and only restarts the driver on another. Which design gives the second behaviour?",
   "options": [
+   "a layered kernel with drivers at the bottom",
    "a virtual machine monitor with one guest",
    "a monolithic kernel with loadable modules",
-   "a layered kernel with drivers in the lowest layer",
    "a microkernel with drivers in user mode"
   ],
   "answer_index": 3,
@@ -150,8 +150,8 @@
   "difficulty": "easy",
   "question": "What does a system call do that an ordinary function call does not?",
   "options": [
-   "it traps into kernel mode",
-   "it copies its arguments to the stack",
+   "it traps into kernel mode first",
+   "it copies its arguments onto the stack",
    "it returns a value in a register",
    "it can be inlined by the compiler"
   ],
@@ -182,10 +182,10 @@
   "difficulty": "easy",
   "question": "Which task does direct memory access remove from the CPU?",
   "options": [
-   "checking the file system for free blocks",
-   "deciding which process runs next",
+   "translating virtual addresses for the device",
+   "deciding which process runs next on the CPU",
    "copying each transferred byte to memory",
-   "translating virtual addresses for the device"
+   "checking the file system for free blocks"
   ],
   "answer_index": 2,
   "explanation": "A DMA controller moves the block itself, and the CPU is told only when it is finished.",
@@ -198,8 +198,8 @@
   "difficulty": "easy",
   "question": "What is the main goal of multiprogramming?",
   "options": [
-   "removing the need for a scheduler",
    "guaranteeing each user a fixed share of memory",
+   "removing the need to choose which process runs",
    "keeping the CPU busy while processes wait for I/O",
    "running every process to completion before the next"
   ],
@@ -215,8 +215,8 @@
   "question": "What is the main goal of time sharing?",
   "options": [
    "giving each user a quick response",
-   "eliminating context switches",
-   "maximising the throughput of batch jobs",
+   "maximising throughput of batch jobs",
+   "eliminating context switch overhead",
    "allowing only one user at a time"
   ],
   "answer_index": 0,
@@ -230,10 +230,10 @@
   "difficulty": "easy",
   "question": "A process calls open and receives descriptor 3. Where does the kernel record which file that descriptor names?",
   "options": [
-   "in the process control block's register save area",
-   "in the file's own inode",
+   "in the system-wide interrupt vector table",
+   "in the register save area of the process",
    "in the per-process descriptor table",
-   "in the interrupt vector table"
+   "in the inode of the file that was opened"
   ],
   "answer_index": 2,
   "explanation": "The descriptor is an index into the process's own open file table.",
@@ -247,9 +247,9 @@
   "question": "Why does the hardware provide a mode bit at all?",
   "options": [
    "to block privileged instructions in user mode",
-   "to decide which process gets the CPU",
-   "to speed up arithmetic on large integers",
-   "to let the compiler choose the instruction set"
+   "to let the compiler choose the instruction set",
+   "to decide which process gets the CPU next",
+   "to speed up arithmetic on large integers"
   ],
   "answer_index": 0,
   "explanation": "Without a mode bit, any program could reprogram devices or disable interrupts.",
@@ -278,9 +278,9 @@
   "difficulty": "easy",
   "question": "Which structure does a virtual machine monitor present to each guest operating system?",
   "options": [
-   "a full virtual machine",
-   "a shared kernel with the host",
+   "a full virtual machine of its own",
    "only a set of library calls",
+   "a shared kernel with the host",
    "one address space for all guests"
   ],
   "answer_index": 0,
@@ -311,9 +311,9 @@
   "question": "Which of these belongs to the internal level of a database management system's architecture rather than an operating system's?",
   "options": [
    "the record layout on disk",
-   "the page table",
-   "the process control block",
-   "the interrupt vector"
+   "the interrupt vector table",
+   "the page table of the process",
+   "the process control block"
   ],
   "answer_index": 0,
   "explanation": "Storage layout is an internal level description, and the other three are operating system structures.",
@@ -454,7 +454,7 @@
   "difficulty": "medium",
   "question": "A process makes a blocking read while other processes are ready to run. What does the kernel do with the CPU?",
   "options": [
-   "it spins until the read completes",
+   "it spins in a loop until the read completes",
    "it keeps the process running in user mode",
    "it dispatches another ready process",
    "it halts until the device interrupts"
@@ -471,9 +471,9 @@
   "question": "In a many to one threading model, one thread issues a blocking system call. What happens to the other threads of that process?",
   "options": [
    "they continue on other cores",
-   "they all block too",
+   "they all block along with it",
    "they move to a new process",
-   "they are terminated"
+   "they are all terminated too"
   ],
   "answer_index": 1,
   "explanation": "The kernel knows only one schedulable entity, so blocking it blocks the whole process.",
@@ -518,10 +518,10 @@
   "difficulty": "medium",
   "question": "A guest kernel executes an instruction that only real hardware could run. What does the virtual machine monitor do?",
   "options": [
-   "lets the guest run it directly in kernel mode",
-   "traps the instruction and emulates its effect",
-   "aborts the guest permanently",
-   "converts the guest into a user process of the host shell"
+   "it lets the guest run it in kernel mode",
+   "it traps the instruction and emulates it",
+   "it aborts the guest kernel permanently",
+   "it turns the guest into a host process"
   ],
   "answer_index": 1,
   "explanation": "The monitor intercepts privileged operations and provides the effect the guest expects.",
@@ -614,10 +614,10 @@
   "difficulty": "medium",
   "question": "The kernel must know which process caused a page fault. Where does it find that information?",
   "options": [
-   "in the file system superblock",
+   "in the timer counter of the CPU",
    "in the process control block",
-   "in the timer counter",
-   "in the faulting page's own header"
+   "in the faulting page's header",
+   "in the file system superblock"
   ],
   "answer_index": 1,
   "explanation": "The kernel reads the current process from a register it keeps while running.",
@@ -692,7 +692,7 @@
   "subject": "Operating Systems",
   "chapter": "Operating System Concepts and Structure",
   "difficulty": "hard",
-  "question": "A request passes through a microkernel as three messages, and each message costs a 0.6 microsecond trap plus 1.1 microsecond of scheduling in the server. What does one request cost in microseconds if the replies need no extra scheduling?",
+  "question": "A request passes through a microkernel as three messages, and each message costs a 0.6 microsecond trap plus 1.1 microseconds of scheduling in the server. What does one request cost in microseconds if the replies need no extra scheduling?",
   "options": [
    "6.8",
    "3.3",
@@ -790,10 +790,10 @@
   "difficulty": "hard",
   "question": "A layered design has 7 layers and each layer adds 0.2 microseconds of processing to a request. A microkernel design replaces it with 2 messages of 1.6 microseconds each. Which is cheaper for one request, and by how much in microseconds?",
   "options": [
-   "the microkernel by 1.8",
-   "layered, 1.8",
-   "they cost the same",
-   "the microkernel by 0.4"
+   "the microkernel design by 1.8",
+   "the layered design by 1.8",
+   "the microkernel design by 0.4",
+   "both designs cost the same"
   ],
   "answer_index": 1,
   "explanation": "Seven layers cost 1.4 microseconds while the two messages cost 3.2, so the layered design wins by 1.8.",
@@ -806,10 +806,10 @@
   "difficulty": "easy",
   "question": "A parent process calls fork and the call succeeds. Which statement describes the two processes immediately after the call?",
   "options": [
-   "the parent loses its address space to the child",
+   "the child restarts at its first instruction",
    "the child is a copy of the parent",
-   "the parent waits until the child exits",
-   "the child starts again from the program's first instruction"
+   "the parent loses its address space",
+   "the parent blocks until the child exits"
   ],
   "answer_index": 1,
   "explanation": "fork returns twice, once in each process, and both resume at the same point.",
@@ -823,9 +823,9 @@
   "question": "Which value does fork return in the child process?",
   "options": [
    "the child's process identifier",
+   "minus one, which marks an error",
    "the parent's process identifier",
-   "minus one",
-   "zero"
+   "zero, which marks the child"
   ],
   "answer_index": 3,
   "explanation": "The child receives zero so that it can tell which side of the fork it is on.",
@@ -854,10 +854,10 @@
   "difficulty": "easy",
   "question": "A process has finished its work and its exit status has been read by its parent. What happens to its control block?",
   "options": [
-   "it is moved to the ready queue",
-   "the kernel releases it",
-   "it stays until the system restarts",
-   "it becomes a zombie for ever"
+   "it becomes a zombie for good",
+   "the kernel frees the block",
+   "it is reused for a new process",
+   "it stays until a restart"
   ],
   "answer_index": 1,
   "explanation": "Once the parent has collected the status the process can be fully removed.",
@@ -886,10 +886,10 @@
   "difficulty": "easy",
   "question": "What does the exec family of calls do to the calling process?",
   "options": [
-   "it duplicates the file descriptor table",
-   "it creates a second process",
-   "it replaces the process image with a new program",
-   "it returns a new process identifier to the parent"
+   "it creates a second running process",
+   "it duplicates the process descriptor table",
+   "it loads a new program into the process",
+   "it returns a new identifier to the parent"
   ],
   "answer_index": 2,
   "explanation": "exec keeps the process identifier but loads a new program over the old image.",
@@ -903,7 +903,7 @@
   "question": "Which resource do the threads of one process share?",
   "options": [
    "their register values",
-   "their stacks",
+   "their own stacks",
    "their program counters",
    "the address space"
   ],
@@ -918,10 +918,10 @@
   "difficulty": "easy",
   "question": "Which item is private to a single thread rather than shared with the whole process?",
   "options": [
-   "its stack",
+   "its own stack area",
+   "the global variables",
    "the open file table",
-   "the heap",
-   "the global variables"
+   "the process heap"
   ],
   "answer_index": 0,
   "explanation": "Each thread needs its own stack for its own call chain.",
@@ -934,10 +934,10 @@
   "difficulty": "easy",
   "question": "What does a thread library's yield operation do?",
   "options": [
+   "it terminates the calling thread",
    "it blocks until a device interrupts",
-   "it terminates the thread",
-   "it yields to another thread",
-   "it creates a new process"
+   "it hands the CPU to another thread",
+   "it creates a new kernel process"
   ],
   "answer_index": 2,
   "explanation": "Yielding is voluntary and cooperative, so another runnable thread continues.",
@@ -952,8 +952,8 @@
   "options": [
    "the free block list",
    "the saved registers",
-   "the list of open files",
-   "the memory map"
+   "the process memory map",
+   "the list of open files"
   ],
   "answer_index": 0,
   "explanation": "Free blocks belong to the file system, not to one process.",
@@ -966,10 +966,10 @@
   "difficulty": "easy",
   "question": "A process is in the ready queue. What is it waiting for?",
   "options": [
-   "its parent to call wait",
-   "a lock held by another process",
-   "a free CPU",
-   "a disk block"
+   "a disk block to arrive",
+   "a lock held by another",
+   "a free CPU to run on",
+   "its parent to call wait"
   ],
   "answer_index": 2,
   "explanation": "Ready means runnable and only the CPU is missing.",
@@ -983,9 +983,9 @@
   "question": "What does the wait system call return to the parent?",
   "options": [
    "the exit status of a child",
-   "the size of the child's memory",
-   "the number of signals it received",
-   "the identifier of a new child"
+   "the identifier of a new child",
+   "the number of signals it caught",
+   "the size of the child's memory"
   ],
   "answer_index": 0,
   "explanation": "wait collects the status and lets the kernel release the child's entry.",
@@ -1030,10 +1030,10 @@
   "difficulty": "easy",
   "question": "What happens to the file descriptors of a process when it calls exec successfully?",
   "options": [
-   "they are all duplicated",
-   "they become invalid for the new program",
-   "they stay open",
-   "they are all closed"
+   "they become invalid in the new program",
+   "they are all closed by the kernel",
+   "they stay open across the exec call",
+   "they are all duplicated for the child"
   ],
   "answer_index": 2,
   "explanation": "Descriptors survive exec unless the descriptor flag says otherwise.",
@@ -1046,10 +1046,10 @@
   "difficulty": "easy",
   "question": "Which entity does the kernel scheduler dispatch in a one to one threading model?",
   "options": [
-   "a user thread",
-   "a kernel thread",
-   "a file descriptor",
-   "a process address space"
+   "a user level thread",
+   "a kernel level thread",
+   "a process address space",
+   "a file descriptor"
   ],
   "answer_index": 1,
   "explanation": "Each user thread has a kernel thread behind it, and the kernel schedules those.",
@@ -1078,10 +1078,10 @@
   "difficulty": "easy",
   "question": "A process is terminated by a signal it did not catch. What does the kernel do first?",
   "options": [
-   "restarts it from the last system call",
-   "frees its address space before saving the status",
-   "moves it to the ready queue",
-   "marks it as terminated and notifies the parent"
+   "frees its space before saving the status",
+   "restarts it from its last system call",
+   "moves it to the back of the ready queue",
+   "marks it terminated and tells the parent"
   ],
   "answer_index": 3,
   "explanation": "The status must survive until the parent collects it, so the entry stays until then.",
@@ -1112,7 +1112,7 @@
   "options": [
    "terminates the parent process",
    "closes all files in the system",
-   "returns control to the shell without terminating",
+   "returns control to the shell",
    "terminates the calling process"
   ],
   "answer_index": 3,
@@ -1127,8 +1127,8 @@
   "question": "A process calls fork and the child calls exec. Why is this pair used rather than a single call that does both?",
   "options": [
    "the child can set up its own environment",
+   "exec cannot be called after a fork",
    "fork resets the parent's signal handlers",
-   "exec cannot be called after fork",
    "the pair uses less memory than one call"
   ],
   "answer_index": 0,
@@ -1158,10 +1158,10 @@
   "difficulty": "medium",
   "question": "A parent forks three children and calls wait three times in a loop. What does the third call return if all three children exit?",
   "options": [
-   "minus one immediately",
-   "the last child's status",
-   "the identifier of a new child",
-   "zero"
+   "minus one, since no child is left",
+   "the status of the last child",
+   "zero, because all were collected",
+   "the identifier of a new child"
   ],
   "answer_index": 1,
   "explanation": "Each wait collects one child, so the third collects the last remaining one.",
@@ -1190,10 +1190,10 @@
   "difficulty": "medium",
   "question": "A user level thread library runs on a many to one model. A thread makes a page fault that needs disk I/O. What happens to the other threads?",
   "options": [
-   "they receive the fault as well",
+   "they continue on another core",
    "the kernel thread blocks them",
    "they are moved to a new process",
-   "they continue on another core"
+   "they receive the fault as well"
   ],
   "answer_index": 1,
   "explanation": "The kernel blocks the only schedulable entity, which stops the whole group.",
@@ -1206,10 +1206,10 @@
   "difficulty": "medium",
   "question": "A process in the running state is preempted by the timer. Which state does it enter?",
   "options": [
-   "terminated",
-   "ready",
-   "blocked",
-   "new"
+   "it goes to the blocked state",
+   "it goes back to the ready state",
+   "it goes to the terminated state",
+   "it goes back to the new state"
   ],
   "answer_index": 1,
   "explanation": "It is still able to run, so it goes back to the ready queue.",
@@ -1238,10 +1238,10 @@
   "difficulty": "medium",
   "question": "The parent of a zombie exits. What happens to the zombie?",
   "options": [
-   "init collects it later",
-   "it is restarted",
-   "it disappears with the parent",
-   "it becomes an orphan with no status"
+   "init collects it later on",
+   "it becomes an orphan process",
+   "it is restarted by the kernel",
+   "it disappears with the parent"
   ],
   "answer_index": 0,
   "explanation": "Re-parenting lets a surviving process collect the status.",
@@ -1287,8 +1287,8 @@
   "question": "A process calls fork while it holds a mutex that another thread had locked. Why is the child's copy of that mutex dangerous?",
   "options": [
    "no thread will ever unlock it",
-   "the mutex is reset to unlocked in the child",
-   "the child inherits two copies of the lock",
+   "the mutex is reset to unlocked",
+   "the child inherits two copies of it",
    "the mutex becomes a semaphore"
   ],
   "answer_index": 0,
@@ -1318,10 +1318,10 @@
   "difficulty": "medium",
   "question": "A thread blocks on a condition variable. What must happen before it can run again?",
   "options": [
-   "another thread must signal the condition",
-   "the kernel must create a new kernel thread",
-   "its stack must be reallocated",
-   "the scheduler must raise its priority"
+   "a thread must signal the condition",
+   "the scheduler must raise its priority",
+   "its own stack must be reallocated",
+   "the kernel must create a new thread"
   ],
   "answer_index": 0,
   "explanation": "The condition variable wakes only when a signaller says the predicate changed.",
@@ -1334,10 +1334,10 @@
   "difficulty": "medium",
   "question": "A process receives a signal while it is blocked in a system call. What is the usual kernel response?",
   "options": [
-   "it converts the signal into a return value",
-   "it defers the signal until the process exits",
-   "it runs the signal handler",
-   "it discards the signal"
+   "it discards the signal entirely",
+   "it converts it into a return value",
+   "it runs the signal handler first",
+   "it defers the signal until the exit"
   ],
   "answer_index": 2,
   "explanation": "Signals interrupt blocked calls so that the handler can run promptly.",
@@ -1350,9 +1350,9 @@
   "difficulty": "medium",
   "question": "A program creates 200 threads and each blocks on its own private lock that nobody else will signal. What happens to the process?",
   "options": [
-   "the locks are released by the kernel",
-   "every thread stays blocked",
-   "the threads are preempted and run again",
+   "the threads are preempted and retried",
+   "every thread stays blocked for good",
+   "the kernel releases all the locks",
    "the process exits with an error"
   ],
   "answer_index": 1,
@@ -1366,10 +1366,10 @@
   "difficulty": "medium",
   "question": "A process finishes its work and calls exit while its child is still running. What is the child's new parent?",
   "options": [
-   "no process at all",
+   "the kernel idle task",
    "the init process",
-   "the scheduler",
-   "the shell that started the parent"
+   "the parent's own shell",
+   "the scheduler process"
   ],
   "answer_index": 1,
   "explanation": "The kernel re-parents orphans so that they can still be collected.",
@@ -1383,8 +1383,8 @@
   "question": "A kernel keeps a run queue per core and a process can migrate. Which queue holds a process that is running on core 2?",
   "options": [
    "the ready queue of core 1",
-   "the device queue",
    "the blocked queue of core 2",
+   "the device wait queue",
    "neither, it is executing"
   ],
   "answer_index": 3,
@@ -1398,10 +1398,10 @@
   "difficulty": "medium",
   "question": "A program needs the same thread to handle a request from start to finish because it keeps state in thread-local storage. Which threading model supports this on multiple cores?",
   "options": [
-   "a single process with no threads",
-   "one to one scheduling",
-   "many to one, because threads share one kernel thread",
-   "a coroutine library without kernel support"
+   "a coroutine library without a kernel",
+   "one to one kernel scheduling",
+   "a single process without threads",
+   "many to one over one kernel thread"
   ],
   "answer_index": 1,
   "explanation": "Independent kernel scheduling lets different threads run on different cores at the same time.",
@@ -1414,9 +1414,9 @@
   "difficulty": "medium",
   "question": "A child process writes to a variable it inherited from the parent. Why does the parent not see the change?",
   "options": [
-   "the address space was copied at fork",
-   "the child writes to a register",
-   "the variable is protected by the kernel",
+   "the address space is copied at fork",
+   "the kernel protects the variable",
+   "the child wrote to a register",
    "the parent's copy is read only"
   ],
   "answer_index": 0,
@@ -1446,9 +1446,9 @@
   "difficulty": "hard",
   "question": "A parent forks and the child immediately exits, but the parent never calls wait and keeps running. What does the process table hold after the child exits?",
   "options": [
-   "two running entries",
-   "one entry for the parent only",
-   "one entry for the child only",
+   "two entries that are running",
+   "one entry holding the parent",
+   "one entry holding the child",
    "one parent and one zombie"
   ],
   "answer_index": 3,
@@ -1476,12 +1476,12 @@
   "subject": "Operating Systems",
   "chapter": "Processes and Threads",
   "difficulty": "hard",
-  "question": "A process calls fork while a page is shared copy on write with another process. When does the kernel make a private copy of that page?",
+  "question": "A page is shared copy on write between two processes. Which access is served from the shared frame without copying?",
   "options": [
-   "when the page is read",
-   "at the moment of the fork",
-   "on the first write to it",
-   "when the process exits"
+   "a read followed by a write",
+   "a write to the page",
+   "a read of the page",
+   "an execute of the page"
   ],
   "answer_index": 2,
   "explanation": "Copy on write defers the copy until a write actually happens.",
@@ -1527,9 +1527,9 @@
   "question": "A process uses a many to one thread library and makes a blocking read that takes 20 milliseconds, while another thread could compute. What is lost if the computation needs 15 milliseconds?",
   "options": [
    "the whole 15 milliseconds",
-   "the read is retried",
-   "nothing, because both run in parallel",
-   "5 milliseconds only"
+   "5 milliseconds out of the 15",
+   "the read is retried by the kernel",
+   "nothing, they run in parallel"
   ],
   "answer_index": 0,
   "explanation": "With one kernel thread the blocking read stops the computing thread too.",
@@ -1542,10 +1542,10 @@
   "difficulty": "hard",
   "question": "A parent forks a child that then forks a grandchild. The parent calls wait twice. Which processes does it collect?",
   "options": [
-   "only the child",
-   "both the child and the grandchild",
-   "only the grandchild",
-   "neither of them"
+   "only its own child process",
+   "both the child and grandchild",
+   "only the grandchild process",
+   "neither of the two processes"
   ],
   "answer_index": 0,
   "explanation": "wait collects only direct children, so the grandchild belongs to the child.",
@@ -1608,7 +1608,7 @@
   "options": [
    "first in first out",
    "shortest job first",
-   "round robin",
+   "round robin by turns",
    "priority with aging"
   ],
   "answer_index": 0,
@@ -1622,9 +1622,9 @@
   "difficulty": "easy",
   "question": "A scheduler switches from one process to another. Which part of the kernel saves and restores the register state?",
   "options": [
-   "the linker",
+   "the program loader",
    "the dispatcher",
-   "the loader",
+   "the linker and loader",
    "the page reclaimer"
   ],
   "answer_index": 1,
@@ -1702,10 +1702,10 @@
   "difficulty": "easy",
   "question": "Which situation makes a long job hold the CPU while many short jobs wait behind it in first come first served?",
   "options": [
-   "starvation",
-   "priority inversion",
+   "thrashing of the disk",
+   "starvation of short work",
    "the convoy effect",
-   "thrashing"
+   "priority inversion"
   ],
   "answer_index": 2,
   "explanation": "One long job at the head of the queue delays every short job behind it.",
@@ -1734,10 +1734,10 @@
   "difficulty": "easy",
   "question": "Which technique gradually raises the priority of a waiting process so that it eventually runs?",
   "options": [
-   "page replacement",
-   "quantum stretching",
-   "aging",
-   "coalescing"
+   "quantum stretching for long jobs",
+   "page replacement by the kernel",
+   "aging of the waiting process",
+   "block coalescing of free space"
   ],
   "answer_index": 2,
   "explanation": "Aging trades strict priority order for guaranteed progress.",
@@ -1751,9 +1751,9 @@
   "question": "Which policy gives the CPU to the process with the smallest next CPU burst?",
   "options": [
    "shortest job first",
-   "first come first served",
-   "lottery",
-   "round robin"
+   "lottery scheduling",
+   "round robin by turns",
+   "first come first served"
   ],
   "answer_index": 0,
   "explanation": "Shortest job first is optimal for average waiting time when bursts are known.",
@@ -1783,9 +1783,9 @@
   "question": "A round robin scheduler uses a quantum larger than every job's burst. Which policy does it then behave like?",
   "options": [
    "first in first out",
+   "priority scheduling",
    "multilevel feedback",
-   "shortest job first",
-   "priority"
+   "shortest job first"
   ],
   "answer_index": 0,
   "explanation": "No job is ever rotated out, so the order is pure arrival order.",
@@ -1814,9 +1814,9 @@
   "difficulty": "easy",
   "question": "What is the effect of a context switch on useful CPU work?",
   "options": [
+   "it doubles the total throughput",
    "it removes the need for a timer",
-   "it doubles the throughput",
-   "it reduces memory use",
+   "it reduces the memory in use",
    "it adds switching overhead"
   ],
   "answer_index": 3,
@@ -1846,10 +1846,10 @@
   "difficulty": "easy",
   "question": "Which scheduler picks a process to admit from the ready queue to the CPU?",
   "options": [
-   "the medium term scheduler",
-   "the swapper",
+   "the swapping daemon",
+   "the long term scheduler",
    "the short term scheduler",
-   "the long term scheduler"
+   "the medium term scheduler"
   ],
   "answer_index": 2,
   "explanation": "The short term scheduler makes the frequent run decision.",
@@ -1878,10 +1878,10 @@
   "difficulty": "easy",
   "question": "Which property must a scheduling policy have for a hard real time system?",
   "options": [
-   "it must minimise memory",
    "it must maximise throughput",
+   "it must minimise memory use",
    "it must meet every deadline",
-   "it must be first come first served"
+   "it must serve jobs in order"
   ],
   "answer_index": 2,
   "explanation": "A missed hard deadline is a system failure, so the guarantee comes first.",
@@ -1911,9 +1911,9 @@
   "question": "What does the scheduler do when a running process blocks on I/O?",
   "options": [
    "it selects another ready process",
-   "it restarts the process",
    "it lowers the process priority",
-   "it waits for the I/O to finish first"
+   "it waits until the I/O finishes",
+   "it restarts the blocked process"
   ],
   "answer_index": 0,
   "explanation": "The CPU would otherwise idle, so another runnable process takes over.",
@@ -2150,8 +2150,8 @@
   "difficulty": "medium",
   "question": "A low priority task holds a lock, a high priority task blocks on it, and a medium priority task preempts the holder. What is the high priority task waiting for?",
   "options": [
-   "the lock alone",
-   "the timer interrupt",
+   "the lock to be released first",
+   "the next timer interrupt to fire",
    "the low priority task to exit",
    "the medium task to finish"
   ],
@@ -2296,7 +2296,7 @@
   "options": [
    "102",
    "92",
-   "90",
+   "184",
    "100"
   ],
   "answer_index": 1,
@@ -2390,9 +2390,9 @@
   "difficulty": "hard",
   "question": "Three periodic tasks need 5, 6 and 7 milliseconds every 20 milliseconds and all have deadlines equal to their periods. Can rate monotonic scheduling guarantee all of them?",
   "options": [
-   "yes, because the total stays below 100 percent",
-   "no, because one task needs more than a quarter of the period",
-   "yes, because each task fits inside its period",
+   "yes, the total stays below 100 percent",
+   "yes, each task fits inside its own period",
+   "no, one task needs a quarter of its period",
    "no, 90 percent exceeds the 78 percent bound"
   ],
   "answer_index": 3,
@@ -2423,9 +2423,9 @@
   "question": "What does mutual exclusion guarantee about a critical section?",
   "options": [
    "it runs faster than other code",
-   "only one thread is inside it at a time",
-   "it never blocks",
-   "it can be entered by any number of threads"
+   "one thread is inside it at a time",
+   "it never blocks the calling thread",
+   "it can be entered by any thread"
   ],
   "answer_index": 1,
   "explanation": "Exclusion is the defining property of a critical section.",
@@ -2470,10 +2470,10 @@
   "difficulty": "easy",
   "question": "Which value may a binary semaphore hold?",
   "options": [
-   "0 or 1",
-   "any integer",
-   "any negative number",
-   "only 1"
+   "0 or 1, nothing else",
+   "any integer value",
+   "1, since it starts full",
+   "any negative number"
   ],
   "answer_index": 0,
   "explanation": "A binary semaphore is a lock expressed as a count.",
@@ -2486,10 +2486,10 @@
   "difficulty": "easy",
   "question": "What happens when a thread waits on a semaphore whose count is zero?",
   "options": [
-   "it resets the count",
-   "it returns an error",
-   "it continues anyway",
-   "it blocks"
+   "it returns an error code",
+   "it resets the count to one",
+   "it continues into the section",
+   "it blocks the calling thread"
   ],
   "answer_index": 3,
   "explanation": "The count is the permission to proceed, and none is available.",
@@ -2503,9 +2503,9 @@
   "question": "Which primitive lets a thread sleep inside a monitor until a predicate becomes true?",
   "options": [
    "condition variable",
+   "a spinlock variable",
    "an atomic increment",
-   "a spinlock",
-   "a barrier"
+   "a barrier of threads"
   ],
   "answer_index": 0,
   "explanation": "Condition variables express waiting for a state, not for a lock.",
@@ -2518,10 +2518,10 @@
   "difficulty": "easy",
   "question": "What does a spinlock do while it waits?",
   "options": [
-   "it disables interrupts for ever",
-   "it spins in a busy loop",
-   "it releases the CPU permanently",
-   "it blocks the thread"
+   "it blocks the thread on a queue",
+   "it spins in a busy wait loop",
+   "it releases the CPU to a thread",
+   "it disables interrupts for good"
   ],
   "answer_index": 1,
   "explanation": "Spinning wastes CPU but avoids the cost of blocking when the wait is short.",
@@ -2584,8 +2584,8 @@
   "options": [
    "a binary semaphore",
    "reader writer lock",
-   "a spinlock",
-   "a barrier"
+   "a thread barrier",
+   "a spinlock guard"
   ],
   "answer_index": 1,
   "explanation": "Readers do not conflict with each other, so they share the lock.",
@@ -2598,10 +2598,10 @@
   "difficulty": "easy",
   "question": "What does a barrier make a group of threads do?",
   "options": [
-   "block for ever",
-   "wait for every thread",
-   "take turns entering a section",
-   "share one stack"
+   "share a single stack frame",
+   "wait for every thread to arrive",
+   "block for ever at the gate",
+   "take turns entering a section"
   ],
   "answer_index": 1,
   "explanation": "A barrier is a meeting point, not a lock.",
@@ -2631,9 +2631,9 @@
   "question": "A producer adds items to a shared buffer while a consumer removes them. Which primitive counts the free slots?",
   "options": [
    "a counting semaphore",
-   "a reader writer lock",
-   "a barrier",
-   "a binary semaphore"
+   "a binary semaphore",
+   "a thread barrier",
+   "a reader writer lock"
   ],
   "answer_index": 0,
   "explanation": "The count of free slots is exactly what a counting semaphore tracks.",
@@ -2646,10 +2646,10 @@
   "difficulty": "easy",
   "question": "What does the test and set instruction return?",
   "options": [
-   "the new value only",
-   "nothing at all",
+   "the new value of the word",
+   "the address of the word",
    "the value of a register",
-   "the old value"
+   "the old value of the word"
   ],
   "answer_index": 3,
   "explanation": "The old value tells the caller whether it won the race.",
@@ -2678,9 +2678,9 @@
   "difficulty": "easy",
   "question": "What does a mutex's owner field record?",
   "options": [
-   "the size of the critical section",
-   "the priority of the CPU",
    "how many threads are waiting",
+   "the priority of the CPU core",
+   "the size of the critical section",
    "which thread holds the lock"
   ],
   "answer_index": 3,
@@ -2742,10 +2742,10 @@
   "difficulty": "medium",
   "question": "A bounded buffer holds 10 items and has 4 producers and 4 consumers. Which semaphore starts at 10?",
   "options": [
-   "the barrier count",
+   "the full items semaphore",
    "the empty slots count",
    "the mutex on the buffer",
-   "the full items semaphore"
+   "the barrier thread count"
   ],
   "answer_index": 1,
   "explanation": "The count of free slots starts at the buffer's capacity.",
@@ -2758,10 +2758,10 @@
   "difficulty": "medium",
   "question": "Two threads each add 1000 to a shared counter using a non atomic read and write. Both finish and the counter shows 1500. Why?",
   "options": [
+   "the counter overflowed its range",
+   "the threads shared one stack",
    "the counter was read only",
-   "the threads shared a stack",
-   "the counter overflowed",
-   "updates were lost"
+   "interleaved updates were lost"
   ],
   "answer_index": 3,
   "explanation": "Concurrent read-modify-write loses updates whenever the reads overlap.",
@@ -2774,10 +2774,10 @@
   "difficulty": "medium",
   "question": "A spinlock is held for 2 milliseconds on a single core machine with no preemption inside the wait. What goes wrong?",
   "options": [
-   "the waiter gets the lock at once",
-   "the lock becomes a semaphore",
    "the lock is released twice",
-   "it burns the holder's CPU"
+   "the lock becomes a semaphore",
+   "the waiter gets the lock at once",
+   "it burns the holder's whole CPU"
   ],
   "answer_index": 3,
   "explanation": "On one core the spinner prevents the holder from ever running.",
@@ -2790,9 +2790,9 @@
   "difficulty": "medium",
   "question": "A semaphore is used as a mutex but is initialised to 3. What does the initial value allow?",
   "options": [
+   "no thread inside the section",
+   "three threads inside the section",
    "exactly one thread inside",
-   "three threads inside",
-   "no thread inside",
    "the section to be skipped"
   ],
   "answer_index": 1,
@@ -2806,10 +2806,10 @@
   "difficulty": "medium",
   "question": "A thread calls wait on a condition variable while holding the mutex. What does the call do to the mutex?",
   "options": [
-   "it transfers the mutex to the signaller",
-   "it destroys the mutex",
-   "it keeps the mutex held",
-   "it releases and reacquires the mutex"
+   "it keeps the mutex held throughout",
+   "it destroys the mutex on return",
+   "it hands the mutex to the signaller",
+   "it releases and then reacquires it"
   ],
   "answer_index": 3,
   "explanation": "Releasing lets the signaller change the predicate, and reacquiring protects the recheck.",
@@ -2823,7 +2823,7 @@
   "question": "Two threads increment a shared counter 500000 times each using one atomic instruction per increment. What value does the counter end at?",
   "options": [
    "500000",
-   "999999",
+   "2000000",
    "1000000",
    "2500000"
   ],
@@ -2836,12 +2836,12 @@
   "subject": "Operating Systems",
   "chapter": "Synchronization",
   "difficulty": "medium",
-  "question": "A lock is acquired 4 times and released 3 times by the same thread on a non recursive mutex. What state is the lock in?",
+  "question": "A recursive mutex is acquired 4 times and released 3 times by the same thread. What state is the lock in?",
   "options": [
-   "destroyed",
-   "owned by another thread",
-   "still held",
-   "free"
+   "free after the three releases",
+   "owned by a different thread",
+   "still held by that thread",
+   "destroyed by the extra release"
   ],
   "answer_index": 2,
   "explanation": "The releases never balance the acquires, so one hold remains.",
@@ -2855,8 +2855,8 @@
   "question": "A barrier for 8 threads is reached by 5 threads. What are those 5 doing?",
   "options": [
    "continuing past the barrier",
-   "returning an error",
-   "holding the mutex",
+   "holding the barrier mutex",
+   "returning an error code",
    "waiting for the other three"
   ],
   "answer_index": 3,
@@ -2870,10 +2870,10 @@
   "difficulty": "medium",
   "question": "A producer consumer pair uses a mutex and two semaphores. A producer signals the full semaphore before unlocking the mutex. What can happen?",
   "options": [
-   "the semaphore count goes negative",
-   "the mutex is released twice",
-   "the buffer is corrupted",
-   "a consumer blocks"
+   "the mutex gets released twice",
+   "the shared buffer is corrupted",
+   "the semaphore count turns negative",
+   "a consumer may block for ever"
   ],
   "answer_index": 3,
   "explanation": "The wakeup is wasted work, but the consumer simply waits for the mutex.",
@@ -2886,10 +2886,10 @@
   "difficulty": "medium",
   "question": "Two threads both use the pattern lock A then lock B, but in opposite orders. What is the result under contention?",
   "options": [
-   "both proceed",
+   "both proceed past the locks",
    "one lock is released automatically",
    "each waits for the other's lock",
-   "the locks merge"
+   "the two locks merge into one"
   ],
   "answer_index": 2,
   "explanation": "Opposite acquisition orders create a circular wait.",
@@ -2918,10 +2918,10 @@
   "difficulty": "medium",
   "question": "A spinlock costs 50 nanoseconds to acquire when free but wastes a full 5 microsecond quantum when contended. Which workload suits it?",
   "options": [
-   "sections that call wait on a condition",
-   "sections shorter than a block",
    "sections that take milliseconds",
-   "critical sections that read from disk"
+   "sections shorter than a block",
+   "sections that read from the disk",
+   "sections that wait on a condition"
   ],
   "answer_index": 1,
   "explanation": "Spinning pays off only when the expected wait is shorter than a block and wake.",
@@ -2935,9 +2935,9 @@
   "question": "A semaphore's count is 0 and 3 threads are blocked on it. A thread signals it twice in a row. What is the count and how many remain blocked?",
   "options": [
    "the count is 0, one stays blocked",
-   "the count is 2 and all three stay blocked",
-   "the count is 1 and two stay blocked",
-   "the count is 2 and none stay blocked"
+   "the count is 2 and three stay blocked",
+   "the count is 2 and none stay blocked",
+   "the count is 1 and two stay blocked"
   ],
   "answer_index": 0,
   "explanation": "Each signal wakes one waiter, and the third has no signal to receive.",
@@ -2951,9 +2951,9 @@
   "question": "A reader writer lock lets 6 readers in and a writer arrives. What must happen before the writer enters?",
   "options": [
    "all six readers must leave",
-   "the writer must wait for one reader",
    "only one reader must leave",
-   "nothing, it enters at once"
+   "the writer waits for one reader",
+   "nothing, it enters right away"
   ],
   "answer_index": 0,
   "explanation": "A writer needs exclusive access, so every reader must finish.",
@@ -2966,10 +2966,10 @@
   "difficulty": "medium",
   "question": "Which ordering rule removes a circular wait between two locks?",
   "options": [
-   "always release them in the same order",
-   "acquire both inside one atomic step",
+   "release them in the same order",
+   "acquire both in one atomic step",
    "acquire them in one global order",
-   "retry on failure for ever"
+   "retry on failure until it works"
   ],
   "answer_index": 2,
   "explanation": "A single global order makes a cycle of waits impossible.",
@@ -2998,10 +2998,10 @@
   "difficulty": "medium",
   "question": "A binary semaphore is signalled when its count is already 1. What is the count afterwards?",
   "options": [
-   "minus one",
-   "1",
-   "0",
-   "2"
+   "the count rises to 2",
+   "the count stays at 1",
+   "the count drops to 0",
+   "the count becomes minus one"
   ],
   "answer_index": 1,
   "explanation": "A binary semaphore saturates at one, so the extra signal is lost.",
@@ -3014,10 +3014,10 @@
   "difficulty": "medium",
   "question": "A producer fills a buffer of capacity 5 with 5 items. Which semaphore is now zero?",
   "options": [
-   "the empty slots count",
+   "the empty slots semaphore",
    "the full items semaphore",
-   "the mutex",
-   "the barrier"
+   "the buffer mutex lock",
+   "the barrier thread count"
   ],
   "answer_index": 0,
   "explanation": "No slot is free, so the count of empty slots has reached zero.",
@@ -3031,9 +3031,9 @@
   "question": "Two threads use test and set on the same word to implement a lock. What does the losing thread see?",
   "options": [
    "the old value 1, lock taken",
-   "the new value 0",
-   "an error code",
-   "the old value 0, so it enters"
+   "the old value 0, so it enters",
+   "an error code from the call",
+   "the new value 0, lock free"
   ],
   "answer_index": 0,
   "explanation": "The loser reads back the set value and keeps spinning.",
@@ -3078,10 +3078,10 @@
   "difficulty": "hard",
   "question": "Three threads each lock A and then try to lock B, while a fourth locks B and then tries A. What does the system reach?",
   "options": [
-   "starvation of the fourth thread only",
+   "a livelock, not a deadlock",
    "a deadlock with one A holder",
-   "no deadlock, because three threads hold A",
-   "a livelock"
+   "starvation of the fourth thread",
+   "no deadlock, since three hold A"
   ],
   "answer_index": 1,
   "explanation": "One of the A holders waits for B while the B holder waits for A, which is a cycle.",
@@ -3111,8 +3111,8 @@
   "question": "A spinlock is contended by 5 threads on 4 cores. What does the fifth thread do while it waits?",
   "options": [
    "block without using a core",
-   "wait for a barrier",
-   "release its own core",
+   "release its own core first",
+   "wait for a thread barrier",
    "spin on a shared core"
   ],
   "answer_index": 3,
@@ -3142,10 +3142,10 @@
   "difficulty": "hard",
   "question": "Two threads wait on the same condition variable with while loops. A signal wakes one, but the predicate is false. What does the woken thread do?",
   "options": [
-   "it signals the other thread",
-   "it exits the process",
-   "it waits again",
-   "it enters the section anyway"
+   "it exits the whole process",
+   "it enters the section unchecked",
+   "it loops and waits again",
+   "it signals the other thread"
   ],
   "answer_index": 2,
   "explanation": "The loop rechecks the predicate, so a stale wakeup just re-waits.",
@@ -3158,10 +3158,10 @@
   "difficulty": "hard",
   "question": "A reader writer lock has 2 active readers and 1 waiting writer. A third reader arrives and the lock is writer preferring. What happens to that reader?",
   "options": [
-   "it releases a reader",
-   "it enters immediately",
-   "it waits",
-   "it becomes a writer"
+   "it becomes a waiting writer",
+   "it releases a reader slot",
+   "it waits behind the writer",
+   "it enters right away"
   ],
   "answer_index": 2,
   "explanation": "Writer preference blocks new readers so the writer is not starved.",
@@ -3174,10 +3174,10 @@
   "difficulty": "hard",
   "question": "A lock is acquired by a thread that is then killed before releasing it. What is the effect on the other threads?",
   "options": [
-   "they proceed without the lock",
    "the lock becomes a semaphore",
-   "they wait for ever",
-   "the lock is freed automatically in every design"
+   "the lock is freed automatically",
+   "they wait for ever on the lock",
+   "they proceed without the lock"
   ],
   "answer_index": 2,
   "explanation": "A mutex held by a dead thread stays held unless ownership is tracked and cleaned up.",
@@ -3238,10 +3238,10 @@
   "difficulty": "easy",
   "question": "What does a resource allocation graph node with an outgoing edge to a resource represent?",
   "options": [
-   "a process request",
+   "a request from a process",
    "a resource held by a process",
-   "a process that finished",
-   "a free resource"
+   "a process that has finished",
+   "a free resource instance"
   ],
   "answer_index": 0,
   "explanation": "An edge from process to resource is a pending request.",
@@ -3335,9 +3335,9 @@
   "question": "Which action recovers from a detected deadlock?",
   "options": [
    "abort a deadlocked process",
-   "restarting the timer",
-   "adding more memory",
-   "increasing the time quantum"
+   "increasing the time quantum",
+   "adding more main memory",
+   "restarting the system timer"
   ],
   "answer_index": 0,
   "explanation": "Removing a participant releases its resources to the rest.",
@@ -3382,9 +3382,9 @@
   "difficulty": "easy",
   "question": "What does a cycle in a single instance resource graph prove?",
   "options": [
-   "the system is safe",
-   "the system is unsafe but not deadlocked",
-   "a deadlock exists",
+   "the system is still safe",
+   "the system is unsafe but fine",
+   "a deadlock is present",
    "a process is starving"
   ],
   "answer_index": 2,
@@ -3398,9 +3398,9 @@
   "difficulty": "easy",
   "question": "Which resource can be preempted without harm to a process?",
   "options": [
-   "a lock in a critical section",
-   "a printer mid job",
-   "a file being written",
+   "a file open for writing",
+   "a lock held in a section",
+   "a printer in mid job",
    "a page in main memory"
   ],
   "answer_index": 3,
@@ -3415,9 +3415,9 @@
   "question": "What is starvation in the context of resource allocation?",
   "options": [
    "a process waits with no end",
-   "a process holds two locks",
    "the system runs out of memory",
-   "two processes wait for each other"
+   "two processes wait on each other",
+   "a process holds two locks"
   ],
   "answer_index": 0,
   "explanation": "Starvation is indefinite postponement, not a circular wait.",
@@ -3430,8 +3430,8 @@
   "difficulty": "easy",
   "question": "Which graph element shows a resource instance assigned to a process?",
   "options": [
-   "a self loop on the resource",
-   "a node with no edges",
+   "a self loop on the resource node",
+   "a resource node that has no edges",
    "an edge from the resource to the process",
    "an edge from the process to the resource"
   ],
@@ -3446,10 +3446,10 @@
   "difficulty": "easy",
   "question": "What does the Banker's algorithm check before granting a request?",
   "options": [
-   "whether the CPU is idle",
-   "whether memory is free",
-   "whether the resulting state is still safe",
-   "whether the requesting process is the oldest"
+   "whether the process is the oldest",
+   "whether enough memory is free",
+   "whether the state is still safe",
+   "whether the CPU is idle or busy"
   ],
   "answer_index": 2,
   "explanation": "The grant is allowed only if some completion order still exists.",
@@ -3465,7 +3465,7 @@
    "a cycle exists in the graph",
    "no order is guaranteed",
    "a process is running",
-   "the system is idle"
+   "the system is now idle"
   ],
   "answer_index": 1,
   "explanation": "Unsafe means the guarantee is gone, though a deadlock may never happen.",
@@ -3478,9 +3478,9 @@
   "difficulty": "easy",
   "question": "What does mutual exclusion require of a resource?",
   "options": [
-   "that it is shared by all processes",
-   "that it is held for ever",
+   "that it is shared by all",
    "that it can be preempted",
+   "that it is held for ever",
    "one process at a time"
   ],
   "answer_index": 3,
@@ -3526,10 +3526,10 @@
   "difficulty": "medium",
   "question": "A system has 5 processes and one resource type with 11 units. Each process needs at most 3 units. Can the system deadlock?",
   "options": [
-   "yes, because 5 processes need 15 units",
-   "no, because the resource is preemptable",
+   "yes, since 5 processes need 15 units",
+   "yes, since no process can finish",
    "no, one process can always finish",
-   "yes, because each needs 3"
+   "no, since the resource is preemptable"
   ],
   "answer_index": 2,
   "explanation": "With 11 units, at least one process can always reach its maximum of three.",
@@ -3558,10 +3558,10 @@
   "difficulty": "medium",
   "question": "In a wait for graph with one instance per resource, three processes form a cycle of length 3. What is the state?",
   "options": [
+   "safe, so no deadlock",
+   "the system is deadlocked",
    "unsafe but deadlock free",
-   "deadlocked",
-   "safe",
-   "starvation only"
+   "starvation, not deadlock"
   ],
   "answer_index": 1,
   "explanation": "A cycle among single instance resources is a deadlock.",
@@ -3590,9 +3590,9 @@
   "difficulty": "medium",
   "question": "Five philosophers sit at a round table and each first picks up the left fork. What happens?",
   "options": [
-   "all five eat",
+   "all five eat together",
    "two eat and three wait",
-   "the table is cleared",
+   "the table is cleared away",
    "each holds one fork"
   ],
   "answer_index": 3,
@@ -3606,10 +3606,10 @@
   "difficulty": "medium",
   "question": "Which change to the dining philosophers removes the deadlock while keeping all five forks?",
   "options": [
-   "let philosophers hold forks for less time",
+   "remove one philosopher from the table",
    "let one philosopher reverse order",
-   "give each philosopher two forks",
-   "remove one philosopher"
+   "let them hold forks for less time",
+   "give each philosopher two forks"
   ],
   "answer_index": 1,
   "explanation": "Reversing one philosopher's order breaks the circular wait.",
@@ -3655,9 +3655,9 @@
   "question": "Three processes each hold one of three units of a resource and each requests one more. What is the state?",
   "options": [
    "deadlocked, no second unit",
-   "preempted",
-   "safe, because each holds a unit",
-   "starved but deadlock free"
+   "starved but deadlock free",
+   "preempted by the kernel",
+   "safe, since each holds a unit"
   ],
   "answer_index": 0,
   "explanation": "All units are held and every holder is waiting, which is a deadlock.",
@@ -3671,9 +3671,9 @@
   "question": "A system uses the wait die scheme and an older process requests a resource held by a younger one. What happens?",
   "options": [
    "the younger is rolled back",
-   "both wait",
-   "both proceed",
-   "the older process waits"
+   "both processes proceed",
+   "the older process waits",
+   "both processes wait"
   ],
   "answer_index": 0,
   "explanation": "Older processes win in wait die, so the younger holder is aborted.",
@@ -3686,10 +3686,10 @@
   "difficulty": "medium",
   "question": "Which cost makes deadlock detection expensive when it runs after every request?",
   "options": [
-   "the graph must be rebuilt from scratch each time",
-   "the graph search is repeated very often",
-   "the search blocks the disk",
-   "the graph needs more memory than the system has"
+   "the graph needs more memory than exists",
+   "the graph search runs very often",
+   "the search blocks the disk queue",
+   "the graph is rebuilt from scratch"
   ],
   "answer_index": 1,
   "explanation": "Frequent detection spends CPU on a rare event.",
@@ -3702,9 +3702,9 @@
   "difficulty": "medium",
   "question": "A process holds two locks and needs a third. Which rule would have prevented the deadlock risk in advance?",
   "options": [
-   "hold the locks longer",
-   "release one lock before requesting another",
-   "acquire all needed locks at the start",
+   "release a lock before the next ask",
+   "hold each lock for longer",
+   "acquire all locks at the start",
    "use a spinlock instead of a mutex"
   ],
   "answer_index": 2,
@@ -3718,10 +3718,10 @@
   "difficulty": "medium",
   "question": "Two processes hold one unit each of a two unit resource and both request one more. What is the state?",
   "options": [
-   "starved only",
-   "deadlocked, no unit is free",
    "safe, since two units exist",
-   "livelocked"
+   "deadlocked, no unit is free",
+   "starved only, not deadlocked",
+   "livelocked, not deadlocked"
   ],
   "answer_index": 1,
   "explanation": "Every unit is held and every holder waits, so nothing can move.",
@@ -3750,10 +3750,10 @@
   "difficulty": "medium",
   "question": "Which resource type makes deadlock prevention by preemption practical?",
   "options": [
-   "a tape drive mid write",
-   "a printer",
-   "a database commit",
-   "memory pages"
+   "a printer in mid job",
+   "a tape drive in mid write",
+   "a database commit record",
+   "memory pages of a process"
   ],
   "answer_index": 3,
   "explanation": "Preemption needs a way to resume the victim later.",
@@ -3766,10 +3766,10 @@
   "difficulty": "medium",
   "question": "A system with 6 units of a resource has 4 processes each holding 1 unit and each requesting 1 more, while 2 units stay free. What happens?",
   "options": [
-   "all four deadlock",
-   "one process starves",
+   "all four processes deadlock",
+   "all four processes wait",
    "two finish, then the rest",
-   "all four wait"
+   "no process can finish at all"
   ],
   "answer_index": 2,
   "explanation": "The free units break the cycle, so the system is safe.",
@@ -3814,10 +3814,10 @@
   "difficulty": "medium",
   "question": "A process holds a semaphore and then blocks on a full buffer's producer slot. What kind of bug is this?",
   "options": [
-   "a page fault",
-   "a lock ordering bug",
-   "a race condition on the count",
-   "a livelock"
+   "a race on the buffer count",
+   "a lock ordering mistake",
+   "a page fault on the buffer",
+   "a livelock between threads"
   ],
   "answer_index": 1,
   "explanation": "Holding the mutex while waiting for a condition the other side needs creates a cycle.",
@@ -3830,9 +3830,9 @@
   "difficulty": "medium",
   "question": "Which statement about safe states is correct?",
   "options": [
+   "unsafe states are deadlocked",
+   "deadlock free states are safe",
    "safe states may deadlock",
-   "unsafe states always deadlock",
-   "every deadlock free state is safe",
    "safe states never deadlock"
   ],
   "answer_index": 3,
@@ -3846,10 +3846,10 @@
   "difficulty": "hard",
   "question": "A system has 3 resource types with totals 10, 5 and 7. Allocations are 7, 2 and 5 in total, so the available vector is (3, 3, 2). One process has remaining need (1, 2, 2). What does Banker's algorithm conclude?",
   "options": [
-   "the process must be rolled back",
-   "the request can be met now and the state stays safe",
-   "the request must wait, because the need exceeds the total",
-   "the state becomes unsafe"
+   "the state turns unsafe afterwards",
+   "it is met and the state stays safe",
+   "the process must be rolled back now",
+   "the request must wait, need too big"
   ],
   "answer_index": 1,
   "explanation": "The need fits the available vector, so that process can run to completion and release everything.",
@@ -3862,9 +3862,9 @@
   "difficulty": "hard",
   "question": "With the same totals and available vector (3, 3, 2), a process asks for (1, 0, 2) while its remaining need is (2, 2, 2). What is the result?",
   "options": [
-   "the process deadlocks at once",
-   "the request is refused, because 1 unit exceeds the need",
-   "the request is refused, because the available vector is too small",
+   "refused, the available is too small",
+   "the process deadlocks right away",
+   "refused, 1 unit exceeds the need",
    "it is granted and stays safe"
   ],
   "answer_index": 3,
@@ -3878,10 +3878,10 @@
   "difficulty": "hard",
   "question": "A process asks for (2, 1, 2) with remaining need (1, 2, 2) and available (3, 3, 2). What does Banker's algorithm do?",
   "options": [
-   "grants it, because the units are available",
-   "grants it after preempting another process",
+   "grants it, the units are available",
+   "refuses it, the state is unsafe",
    "it refuses, the need is exceeded",
-   "refuses it, because the state is unsafe"
+   "grants it after preempting another"
   ],
   "answer_index": 2,
   "explanation": "A request above the declared maximum is an error, so it is refused outright.",
@@ -3912,7 +3912,7 @@
   "options": [
    "11",
    "31",
-   "30",
+   "62",
    "40"
   ],
   "answer_index": 1,
@@ -3926,10 +3926,10 @@
   "difficulty": "hard",
   "question": "Three processes need resources in the order A then B. A fourth needs B then A. A global ordering rule forces A before B. What happens to the fourth process?",
   "options": [
-   "it starves for ever",
-   "it deadlocks with the first three",
-   "it holds both locks at once",
-   "it requests A first"
+   "it deadlocks in the end",
+   "it starves from then on",
+   "it holds both locks together",
+   "it requests A before B"
   ],
   "answer_index": 3,
   "explanation": "The rule rewrites its request order, so no cycle can form.",
@@ -3942,10 +3942,10 @@
   "difficulty": "hard",
   "question": "A wait for graph has 6 nodes and a cycle through nodes 1, 2 and 3. Two of those processes also wait for a fourth process outside the cycle. Is the system deadlocked?",
   "options": [
-   "only if the fourth process is also waiting",
-   "no, because there are 6 nodes",
+   "no, since the graph has 6 nodes",
+   "no, the cycle is not closed",
    "yes, the cycle alone is enough",
-   "no, because the cycle is not closed"
+   "only if the fourth one also waits"
   ],
   "answer_index": 2,
   "explanation": "A cycle of single instance waits is a deadlock whatever else is waiting.",
@@ -3974,10 +3974,10 @@
   "difficulty": "hard",
   "question": "A Banker's algorithm run finds one process that can finish, releases its allocation, and then no other process fits. What is the verdict?",
   "options": [
-   "the state is unsafe",
-   "a deadlock exists already",
-   "the algorithm must be restarted",
-   "the state is safe, because one finished"
+   "the state is unsafe now",
+   "the algorithm must run again",
+   "the state is safe, one finished",
+   "a deadlock is already there"
   ],
   "answer_index": 0,
   "explanation": "Safety requires a full completion order, not just one finisher.",
@@ -4006,10 +4006,10 @@
   "difficulty": "easy",
   "question": "What does a page table entry hold for a page that is currently in main memory?",
   "options": [
-   "the process identifier",
-   "the page's contents",
-   "the disk sector count",
-   "the frame number and the control bits"
+   "the page's contents in memory",
+   "the process identifier of the owner",
+   "the count of disk sectors used",
+   "the frame number and control bits"
   ],
   "answer_index": 3,
   "explanation": "The entry maps a virtual page to a physical frame and carries flags.",
@@ -4022,10 +4022,10 @@
   "difficulty": "easy",
   "question": "Which part of a virtual address selects the byte inside a page?",
   "options": [
-   "the offset",
+   "the page offset",
    "the page number",
-   "the segment selector",
-   "the frame number"
+   "the frame number",
+   "the segment selector"
   ],
   "answer_index": 0,
   "explanation": "The low bits index within the page and the high bits name the page.",
@@ -4038,10 +4038,10 @@
   "difficulty": "easy",
   "question": "What is a page fault?",
   "options": [
-   "a write to a read only page",
    "a crash inside the page table",
-   "a division by zero",
-   "a reference to a page that is not in main memory"
+   "a write into a read only page",
+   "a division by zero in the code",
+   "a reference to a page not in memory"
   ],
   "answer_index": 3,
   "explanation": "The hardware raises the fault so the kernel can bring the page in.",
@@ -4054,9 +4054,9 @@
   "difficulty": "easy",
   "question": "Which structure caches recent virtual to physical translations?",
   "options": [
-   "the free list",
-   "the page table",
-   "the frame table",
+   "the frame table of the kernel",
+   "the list of free frame slots",
+   "the per-process page table",
    "the translation lookaside buffer"
   ],
   "answer_index": 3,
@@ -4070,10 +4070,10 @@
   "difficulty": "easy",
   "question": "What is external fragmentation?",
   "options": [
-   "free memory split into pieces too small to use",
-   "a TLB that is full",
-   "space wasted inside the last page of a process",
-   "a page table that is too large"
+   "free memory split into small pieces",
+   "a page table that grew too large",
+   "a TLB that is full of stale entries",
+   "space wasted inside the last page"
   ],
   "answer_index": 0,
   "explanation": "The total free space may be enough while no single hole is.",
@@ -4086,10 +4086,10 @@
   "difficulty": "easy",
   "question": "What causes internal fragmentation in a paged system?",
   "options": [
-   "the unused space at the end of a process's last page",
-   "free frames scattered across memory",
-   "a full TLB",
-   "a large page table"
+   "the unused tail of the last page",
+   "free frames scattered in memory",
+   "a TLB that holds no free entries",
+   "a page table that grew too large"
   ],
   "answer_index": 0,
   "explanation": "Allocation is in whole pages, so the last page is partly wasted.",
@@ -4102,10 +4102,10 @@
   "difficulty": "easy",
   "question": "What does the valid bit in a page table entry indicate?",
   "options": [
-   "whether the page is currently in memory",
-   "whether the page is executable",
-   "whether the page is writable",
-   "whether the page is shared"
+   "whether the page is in memory now",
+   "whether the page is shared with others",
+   "whether the page can be executed",
+   "whether the page can be written to"
   ],
   "answer_index": 0,
   "explanation": "An invalid entry sends the access to the fault handler.",
@@ -4118,10 +4118,10 @@
   "difficulty": "easy",
   "question": "Which register holds the physical address of the page table for the running process?",
   "options": [
-   "the stack pointer",
+   "the stack pointer register",
    "the page table base register",
-   "the program counter",
-   "the instruction register"
+   "the program counter register",
+   "the current instruction register"
   ],
   "answer_index": 1,
   "explanation": "The base register tells the hardware where the table starts.",
@@ -4134,10 +4134,10 @@
   "difficulty": "easy",
   "question": "What is a frame?",
   "options": [
-   "a disk sector",
-   "a fixed size slot of physical memory",
-   "an entry in the TLB",
-   "a variable size block of virtual memory"
+   "a block of variable size in memory",
+   "a slot of fixed size in memory",
+   "an entry of fixed size in the TLB",
+   "a sector of fixed size on disk"
   ],
   "answer_index": 1,
   "explanation": "Physical memory is divided into frames and virtual memory into pages of the same size.",
@@ -4150,10 +4150,10 @@
   "difficulty": "easy",
   "question": "Which allocation scheme asks for a block of exactly the size needed, in a variable sized memory?",
   "options": [
-   "paging",
-   "swapping",
+   "paging with frames",
+   "paging with a TLB",
    "segmentation",
-   "paging with a TLB"
+   "swapping to disk"
   ],
   "answer_index": 2,
   "explanation": "Segments are variable length, so they avoid internal fragmentation but create external.",
@@ -4166,10 +4166,10 @@
   "difficulty": "easy",
   "question": "What does the reference bit in a page table entry record?",
   "options": [
-   "whether the page is shared",
-   "the frame number",
-   "whether the page is dirty",
-   "whether the page has been accessed since the bit was cleared"
+   "the frame number holding the page",
+   "whether the page is dirty or clean",
+   "whether the page is shared by threads",
+   "whether the page was accessed recently"
   ],
   "answer_index": 3,
   "explanation": "The bit is the evidence that page replacement algorithms use.",
@@ -4182,10 +4182,10 @@
   "difficulty": "easy",
   "question": "What does the dirty bit tell the kernel?",
   "options": [
-   "the page was read only",
-   "the page belongs to the kernel",
-   "the page is in the TLB",
-   "the page has been written and must be saved before eviction"
+   "the page is read only in memory",
+   "the page is present in the TLB",
+   "the page belongs to kernel space",
+   "the page was written since loading"
   ],
   "answer_index": 3,
   "explanation": "A clean page can be dropped without writing it back.",
@@ -4198,10 +4198,10 @@
   "difficulty": "easy",
   "question": "What is the effect of a larger page size on the number of page table entries?",
   "options": [
-   "the count stays the same",
+   "entries are not needed here",
    "fewer entries are needed",
-   "entries are not needed at all",
-   "more entries are needed"
+   "more entries are needed",
+   "the count stays the same"
   ],
   "answer_index": 1,
   "explanation": "Bigger pages cover more address space each, so fewer are required.",
@@ -4230,10 +4230,10 @@
   "difficulty": "easy",
   "question": "What does swapping move between disk and memory?",
   "options": [
-   "one frame",
    "one page table entry",
+   "one page of memory",
    "an entire process image",
-   "one page"
+   "one frame of memory"
   ],
   "answer_index": 2,
   "explanation": "Swapping works at process granularity, paging at page granularity.",
@@ -4246,10 +4246,10 @@
   "difficulty": "easy",
   "question": "Which table does the kernel keep to know which process owns each frame?",
   "options": [
-   "the interrupt vector",
-   "the frame table",
-   "the page table",
-   "the TLB"
+   "the TLB entries of the core",
+   "the frame table of the kernel",
+   "the interrupt vector table",
+   "the per-process page table"
   ],
   "answer_index": 1,
   "explanation": "The frame table is the physical view, owned by the kernel.",
@@ -4262,10 +4262,10 @@
   "difficulty": "easy",
   "question": "In a two level page table, what does the first level entry point to?",
   "options": [
-   "the disk",
-   "a frame of user data",
+   "the TLB of the core",
+   "the swap area on disk",
    "a second level page table",
-   "the TLB"
+   "a frame of user data"
   ],
   "answer_index": 2,
   "explanation": "The outer table is a table of tables, which saves space for sparse address spaces.",
@@ -4280,8 +4280,8 @@
   "options": [
    "a missing page fault",
    "a protection fault",
-   "a bus error",
-   "a TLB miss"
+   "a TLB miss on the write",
+   "a bus error on the write"
   ],
   "answer_index": 1,
   "explanation": "The page is present but the access type is not allowed.",
@@ -4294,10 +4294,10 @@
   "difficulty": "easy",
   "question": "What does contiguous allocation of a process in memory require?",
   "options": [
-   "one frame per page anywhere",
-   "one block large enough for the whole process",
-   "a TLB",
-   "a page table"
+   "one frame per page, placed anywhere",
+   "one block big enough for the process",
+   "a page table for the whole process",
+   "a TLB that covers all the pages"
   ],
   "answer_index": 1,
   "explanation": "Contiguity is what creates external fragmentation.",
@@ -4502,10 +4502,10 @@
   "difficulty": "medium",
   "question": "A segment table entry holds a base of 20000 and a limit of 4000. An access at offset 5000 does what?",
   "options": [
-   "reads memory at 5000",
-   "reads memory at 25000",
-   "raises a trap, because the offset exceeds the limit",
-   "wraps around the segment"
+   "reads memory at physical address 25000",
+   "reads memory at physical address 5000",
+   "it traps, the offset exceeds the limit",
+   "wraps around to the segment base address"
   ],
   "answer_index": 2,
   "explanation": "The limit check fails before any address is formed.",
@@ -4534,10 +4534,10 @@
   "difficulty": "medium",
   "question": "Which change makes a TLB miss cheaper without changing the page size?",
   "options": [
-   "removing the dirty bit",
-   "using larger segments",
-   "adding a hardware page table walker that caches intermediate levels",
-   "increasing the process size"
+   "using larger segments for the process",
+   "increasing the size of the process",
+   "a hardware walker that caches levels",
+   "removing the dirty bit from entries"
   ],
   "answer_index": 2,
   "explanation": "Caching the upper levels removes memory accesses from the walk.",
@@ -4583,9 +4583,9 @@
   "question": "A buddy allocator holds one free block of 64 kilobytes and a request for 8 kilobytes arrives. What happens?",
   "options": [
    "the block is split three times",
-   "the request is refused",
-   "the block is split once",
-   "the block is split six times"
+   "the block is split six times",
+   "the request is refused outright",
+   "the block is split just once"
   ],
   "answer_index": 0,
   "explanation": "Sixty four halves down to eight takes three splits.",
@@ -4598,10 +4598,10 @@
   "difficulty": "medium",
   "question": "Which access pattern causes a TLB miss on nearly every reference for a large array scan?",
   "options": [
-   "looping over one page",
-   "touching each page once in order",
    "repeating a small working set",
-   "calling the same function"
+   "touching each page once in order",
+   "looping over a single page",
+   "calling the same function again"
   ],
   "answer_index": 1,
   "explanation": "A streaming scan has no reuse, so the TLB cannot help.",
@@ -4630,10 +4630,10 @@
   "difficulty": "medium",
   "question": "Which fault type results from a reference to an address that the process never mapped?",
   "options": [
-   "a page fault that loads data",
+   "a page fault that loads the data",
+   "a TLB miss for that address",
    "an interrupt from the device",
-   "a TLB miss only",
-   "a segmentation or protection trap, not a page in"
+   "a protection trap, not a page in"
   ],
   "answer_index": 3,
   "explanation": "Nothing is mapped there, so the access is illegal rather than merely absent.",
@@ -4646,10 +4646,10 @@
   "difficulty": "hard",
   "question": "A TLB holds 64 entries and the working set is 80 pages. What happens as the program cycles through all 80?",
   "options": [
-   "the TLB keeps missing, because the working set exceeds its capacity",
-   "the TLB grows to 80 entries",
-   "every reference hits after the first pass",
-   "the page table is rebuilt"
+   "the TLB misses on almost every access",
+   "every reference hits after one pass",
+   "the TLB grows to hold 80 entries",
+   "the page table gets rebuilt each time"
   ],
   "answer_index": 0,
   "explanation": "Capacity misses repeat each pass once the set is larger than the cache.",
@@ -4758,10 +4758,10 @@
   "difficulty": "hard",
   "question": "A program has a working set of 3 pages and the TLB holds 4 entries, but the scheduler switches between 5 such programs on one TLB. What happens after each switch?",
   "options": [
-   "the pages are reloaded from disk",
-   "the TLB is flushed but the misses are free",
-   "all accesses hit",
-   "the first accesses miss because the TLB holds other programs' entries"
+   "all accesses hit from the first one",
+   "the TLB is flushed but misses are free",
+   "the pages are reloaded from the disk",
+   "the first accesses miss after the switch"
   ],
   "answer_index": 3,
   "explanation": "The TLB holds one program's translations at a time unless entries are tagged.",
@@ -4776,8 +4776,8 @@
   "options": [
    "the 4 kilobyte block, with no split",
    "the 8 kilobyte block, split once",
-   "the request fails",
-   "the 16 kilobyte block, split twice"
+   "the 16 kilobyte block, split twice",
+   "the request fails and is refused"
   ],
   "answer_index": 0,
   "explanation": "The exact size block is used first to avoid splitting.",
@@ -4806,10 +4806,10 @@
   "difficulty": "easy",
   "question": "What does demand paging load when a process starts?",
   "options": [
-   "only its code segment",
+   "a few pages at a time",
    "its whole address space",
-   "only the pages it actually touches",
-   "only its stack"
+   "the pages it touches first",
+   "its code and stack pages"
   ],
   "answer_index": 2,
   "explanation": "Pages arrive on the first reference, which shortens start up and saves memory.",
@@ -4825,7 +4825,7 @@
    "first in first out",
    "optimal replacement",
    "least recently used",
-   "clock"
+   "the clock algorithm"
   ],
   "answer_index": 1,
   "explanation": "Optimal needs future knowledge, so it is a benchmark rather than an implementation.",
@@ -4838,10 +4838,10 @@
   "difficulty": "easy",
   "question": "Which replacement policy evicts the page that has gone unused for the longest time?",
   "options": [
-   "random",
+   "first in first out",
    "most recently used",
    "least recently used",
-   "first in first out"
+   "random replacement"
   ],
   "answer_index": 2,
   "explanation": "LRU uses the past as a guess about the future.",
@@ -4854,10 +4854,10 @@
   "difficulty": "easy",
   "question": "Which replacement policy evicts the page that entered memory first?",
   "options": [
-   "optimal",
-   "first in first out",
    "least recently used",
-   "working set"
+   "first in first out",
+   "optimal replacement",
+   "the working set policy"
   ],
   "answer_index": 1,
   "explanation": "FIFO ignores how often or how recently the page was used.",
@@ -4870,10 +4870,10 @@
   "difficulty": "easy",
   "question": "What is thrashing?",
   "options": [
-   "the TLB is disabled",
-   "the system spends its time paging instead of running programs",
-   "the page table is corrupted",
-   "the disk is full"
+   "the swap disk is completely full",
+   "the system pages instead of working",
+   "the page table got corrupted",
+   "the TLB is disabled by the kernel"
   ],
   "answer_index": 1,
   "explanation": "Too few frames per process means every reference faults.",
@@ -4886,10 +4886,10 @@
   "difficulty": "easy",
   "question": "What does the working set of a process describe?",
   "options": [
-   "the pages it has never touched",
-   "the pages it uses in a recent window of time",
-   "the frames reserved for it",
-   "all the pages it owns"
+   "all the pages the process owns",
+   "the pages used in a recent window",
+   "the frames reserved for the process",
+   "the pages it has never yet touched"
   ],
   "answer_index": 1,
   "explanation": "The working set estimates the pages needed soon.",
@@ -4918,10 +4918,10 @@
   "difficulty": "easy",
   "question": "What does copy on write save after a fork?",
   "options": [
-   "copying pages that neither process writes",
-   "copying the registers",
-   "copying the page table",
-   "copying the file descriptors"
+   "copying pages neither process writes",
+   "copying the page table entries",
+   "copying the saved register set",
+   "copying the open file descriptors"
   ],
   "answer_index": 0,
   "explanation": "Pages stay shared until a write forces a private copy.",
@@ -4934,10 +4934,10 @@
   "difficulty": "easy",
   "question": "Which event occurs when a page is evicted while its dirty bit is set?",
   "options": [
-   "the page is copied to the TLB",
-   "the page is dropped at once",
-   "the page must be written to disk first",
-   "the process is killed"
+   "the page is dropped right away",
+   "the page is copied into the TLB",
+   "the page must be written out first",
+   "the process is killed by the kernel"
   ],
   "answer_index": 2,
   "explanation": "An unsaved change would be lost, so the write is unavoidable.",
@@ -4950,10 +4950,10 @@
   "difficulty": "easy",
   "question": "Which replacement choice does the optimal algorithm make among pages never used again?",
   "options": [
-   "the dirty one",
-   "any of them, because all are equally good",
-   "the oldest one",
-   "the newest one"
+   "the newest page of the set",
+   "any of them, all equally good",
+   "the dirty page of the set",
+   "the oldest page of the set"
   ],
   "answer_index": 1,
   "explanation": "If a page is never used again, evicting it costs nothing.",
@@ -4966,10 +4966,10 @@
   "difficulty": "easy",
   "question": "What is the resident set of a process?",
   "options": [
-   "the pages shared with other processes",
-   "the pages in the TLB",
-   "the pages currently in main memory",
-   "the pages on disk"
+   "the pages shared with others",
+   "the pages kept out on disk",
+   "the pages now in main memory",
+   "the pages in the TLB cache"
   ],
   "answer_index": 2,
   "explanation": "Residency is about what is in memory now.",
@@ -4982,10 +4982,10 @@
   "difficulty": "easy",
   "question": "Which state follows a page fault after the kernel finds a free frame and reads the page?",
   "options": [
-   "the page table is flushed",
-   "the page table is updated and the instruction is restarted",
-   "the process is terminated",
-   "the TLB is disabled"
+   "the process is terminated by the kernel",
+   "the entry is updated, instruction rerun",
+   "the page table is flushed and refilled",
+   "the TLB is disabled for that process"
   ],
   "answer_index": 1,
   "explanation": "The faulting instruction must run again now that the page is present.",
@@ -5014,10 +5014,10 @@
   "difficulty": "easy",
   "question": "What does a page fault handler do first when it needs a frame and none is free?",
   "options": [
-   "kill the process",
-   "restart the machine",
+   "kill the faulting process",
+   "flush the entire TLB first",
    "choose a victim page to evict",
-   "flush the TLB"
+   "restart the whole machine"
   ],
   "answer_index": 2,
   "explanation": "A replacement decision must be made before the page can be loaded.",
@@ -5030,10 +5030,10 @@
   "difficulty": "easy",
   "question": "Which workload suffers most from a page size that is too large?",
   "options": [
+   "one that scans a single large array",
+   "one that uses a single small array",
    "one that never touches memory",
-   "one that uses one small array",
-   "one that scans a large array",
-   "one that touches a few bytes in each of many separate regions"
+   "one touching few bytes in many regions"
   ],
   "answer_index": 3,
   "explanation": "Each touched byte pulls in a whole page of unused data.",
@@ -5046,10 +5046,10 @@
   "difficulty": "easy",
   "question": "Which measure reports page faults per memory reference?",
   "options": [
-   "the page fault rate",
-   "the frame count",
-   "the hit ratio of the TLB",
-   "the miss penalty"
+   "the page fault rate of the process",
+   "the miss penalty of the TLB",
+   "the frame count of the process",
+   "the hit ratio of the TLB cache"
   ],
   "answer_index": 0,
   "explanation": "The rate is the probability that a reference faults.",
@@ -5062,9 +5062,9 @@
   "difficulty": "easy",
   "question": "What does the kernel do with a page that was evicted and is referenced again?",
   "options": [
-   "it reads it from the TLB",
-   "it recomputes it",
-   "it reports an error",
+   "it reads it from the TLB cache",
+   "it recomputes the whole page",
+   "it reports an error to the process",
    "it faults it back in from disk"
   ],
   "answer_index": 3,
@@ -5078,10 +5078,10 @@
   "difficulty": "easy",
   "question": "Which policy does a stack algorithm such as LRU guarantee about frame count?",
   "options": [
-   "the fault count depends on the clock",
+   "the fault count stays constant",
    "more frames never cause more faults",
-   "more frames always cause more faults",
-   "the fault count is constant"
+   "the fault count depends on the clock",
+   "more frames lead to more faults"
   ],
   "answer_index": 1,
   "explanation": "Stack algorithms have the inclusion property, so Belady's anomaly cannot happen.",
@@ -5094,10 +5094,10 @@
   "difficulty": "easy",
   "question": "What does the kernel compare to decide that a process is thrashing?",
   "options": [
-   "its page fault rate against the cost of servicing faults",
+   "its fault rate against the cost of faults",
    "its page count against its file count",
-   "its priority against other processes",
-   "its stack size against the heap"
+   "its priority against the other processes",
+   "its stack size against the heap size"
   ],
   "answer_index": 0,
   "explanation": "A very high fault rate means the frames it holds are too few.",
@@ -5111,9 +5111,9 @@
   "question": "Which structure must be updated when a page moves from disk into a frame?",
   "options": [
    "the page table entry for that page",
-   "the process's stack",
-   "the disk's boot sector",
-   "the interrupt vector"
+   "the boot sector of that disk",
+   "the interrupt vector of the CPU",
+   "the stack of the running process"
   ],
   "answer_index": 0,
   "explanation": "The entry gains the frame number and a set valid bit.",
@@ -5206,10 +5206,10 @@
   "difficulty": "medium",
   "question": "A process has a working set of 6 pages and is given 4 frames. What happens to its fault rate?",
   "options": [
-   "it falls to zero",
-   "it doubles exactly",
-   "it stays high because the frames cannot hold the working set",
-   "it stays the same as with 6 frames"
+   "it falls to zero after the first pass",
+   "it stays the same as with 6 frames",
+   "it stays high, the frames are too few",
+   "it doubles as the frame count drops"
   ],
   "answer_index": 2,
   "explanation": "Capacity misses repeat every pass over the missing pages.",
@@ -5270,9 +5270,9 @@
   "difficulty": "medium",
   "question": "A process touches 5 pages in a repeating loop and has only 3 frames. What does it experience?",
   "options": [
-   "a fault on nearly every reference, because each page is evicted before reuse",
+   "a fault on nearly every reference",
    "no faults after the first pass",
-   "faults only at start up",
+   "faults only at the start up",
    "no change in the fault rate"
   ],
   "answer_index": 0,
@@ -5302,10 +5302,10 @@
   "difficulty": "medium",
   "question": "The clock algorithm finds a page with its reference bit set. What does it do?",
   "options": [
-   "resets the whole table",
-   "writes the page to disk",
-   "clears the bit and moves to the next page",
-   "evicts that page"
+   "evicts that page right away",
+   "writes the page back to disk",
+   "clears the bit and moves on",
+   "resets the whole page table"
   ],
   "answer_index": 2,
   "explanation": "A referenced page gets a second chance and the hand advances.",
@@ -5334,10 +5334,10 @@
   "difficulty": "medium",
   "question": "A system has 64 frames and 8 processes whose working sets are 10 pages each. What is the outcome?",
   "options": [
-   "only one process can run",
-   "all processes run smoothly",
-   "each process gets 10 frames",
-   "the frames cannot hold all the working sets and the system thrashes"
+   "each process gets its 10 frames",
+   "only one process can run at once",
+   "all processes run smoothly here",
+   "the frames cannot hold all the sets"
   ],
   "answer_index": 3,
   "explanation": "Eighty pages of demand against sixty four frames forces paging.",
@@ -5350,10 +5350,10 @@
   "difficulty": "medium",
   "question": "Which replacement policy performs worst on a cyclic scan that is larger than memory, and why?",
   "options": [
-   "optimal, because it needs the future",
-   "least recently used, because it keeps stale pages",
-   "random, because it repeats choices",
-   "first in first out, because it evicts the page that is needed next"
+   "least recently used, keeps old pages",
+   "optimal, since it knows the future",
+   "random, since it repeats the choices",
+   "first in first out, evicts the next page"
   ],
   "answer_index": 3,
   "explanation": "A scan longer than the frames defeats FIFO completely.",
@@ -5366,10 +5366,10 @@
   "difficulty": "medium",
   "question": "A page fault occurs on a shared library page that another process already has in memory. What does the kernel do?",
   "options": [
-   "terminates the process",
-   "maps the existing frame into the faulting process",
-   "copies the page to a new frame",
-   "reads the page from disk again"
+   "it reads the page from disk again",
+   "it maps the existing frame in",
+   "it copies the page to a new frame",
+   "it terminates the faulting process"
   ],
   "answer_index": 1,
   "explanation": "Sharing one frame avoids a disk read entirely.",
@@ -5382,10 +5382,10 @@
   "difficulty": "medium",
   "question": "A process writes to a page that is shared copy on write. What does the kernel do?",
   "options": [
-   "evicts the page",
-   "raises a protection fault",
-   "copies the page and gives the writer a private frame",
-   "writes to the shared frame"
+   "it raises a protection fault",
+   "it writes into the shared frame",
+   "it copies the page on the first write",
+   "it evicts the shared page first"
   ],
   "answer_index": 2,
   "explanation": "The write is redirected to a private copy so the other sharers keep the old contents.",
@@ -5414,10 +5414,10 @@
   "difficulty": "medium",
   "question": "Which quantity does the working set window size control?",
   "options": [
-   "how long the disk takes",
+   "how large a page in memory is",
    "how many frames the process may hold",
-   "how large a page is",
-   "how far back in time the recent references are counted"
+   "how long the disk takes to reply",
+   "how far back references count"
   ],
   "answer_index": 3,
   "explanation": "A longer window captures more pages as part of the set.",
@@ -5462,10 +5462,10 @@
   "difficulty": "hard",
   "question": "The same string on 3 frames under least recently used gives 10 faults, while 4 frames under first in first out gives 10. What does the 3 frame FIFO count of 9 against the 4 frame count of 10 demonstrate?",
   "options": [
-   "Belady's anomaly, where more frames cause more faults",
-   "that 4 frames are always worse",
-   "that LRU cannot fault",
-   "that FIFO is a stack algorithm"
+   "Belady's anomaly in FIFO",
+   "a stack property of FIFO",
+   "an error in the FIFO count",
+   "a fault in the LRU count"
   ],
   "answer_index": 0,
   "explanation": "Only non stack policies can show faults increasing with more frames.",
@@ -5526,9 +5526,9 @@
   "difficulty": "hard",
   "question": "Four processes each need 5 frames for their working set and the system has 16 frames. What is the result?",
   "options": [
-   "the system thrashes, because 20 pages of demand exceed the frames",
+   "the system thrashes, demand exceeds it",
    "each process gets 4 frames and runs well",
-   "the system is stable",
+   "the system is stable and runs well",
    "one process is paged out and the rest run"
   ],
   "answer_index": 0,
@@ -5607,9 +5607,9 @@
   "question": "Which structure stores a file's metadata and the location of its blocks, but not its name?",
   "options": [
    "the directory entry",
-   "the superblock",
-   "the inode",
-   "the file descriptor"
+   "the file descriptor",
+   "the inode of the file",
+   "the superblock table"
   ],
   "answer_index": 2,
   "explanation": "Names live in directories, and each name points at an inode.",
@@ -5622,9 +5622,9 @@
   "difficulty": "easy",
   "question": "What does a directory entry in a Unix file system usually hold?",
   "options": [
-   "the file's blocks",
-   "a name and the file's size",
    "a name and the file's data",
+   "a name and the file's size",
+   "the file's data blocks",
    "a name and an inode number"
   ],
   "answer_index": 3,
@@ -5670,9 +5670,9 @@
   "difficulty": "easy",
   "question": "What is a bitmap used for in a file system?",
   "options": [
-   "caching directory lookups",
    "recording file permissions",
-   "storing file names",
+   "storing the names of files",
+   "caching directory lookups",
    "tracking which blocks are free"
   ],
   "answer_index": 3,
@@ -5686,10 +5686,10 @@
   "difficulty": "easy",
   "question": "What happens to a file's data when its last hard link is removed?",
   "options": [
+   "the data becomes a soft link",
    "the inode keeps the data",
    "the data stays for ever",
-   "the data becomes a soft link",
-   "the data is freed"
+   "the data blocks are freed"
   ],
   "answer_index": 3,
   "explanation": "The link count reaching zero is what frees the blocks.",
@@ -5718,10 +5718,10 @@
   "difficulty": "easy",
   "question": "What does the superblock describe?",
   "options": [
-   "one directory's entries",
-   "one file's blocks",
+   "the blocks of a single file",
+   "one directory's entries on disk",
    "one process's open files",
-   "the layout of the whole file system"
+   "the layout of the file system"
   ],
   "answer_index": 3,
   "explanation": "It holds the counts and locations the file system needs to mount.",
@@ -5734,10 +5734,10 @@
   "difficulty": "easy",
   "question": "Which table records the files a single process has open?",
   "options": [
-   "the per process file descriptor table",
+   "the per process descriptor table",
    "the system wide open file table",
-   "the inode table",
-   "the frame table"
+   "the inode table of the system",
+   "the frame table of the kernel"
   ],
   "answer_index": 0,
   "explanation": "Each process holds its own array of descriptors pointing into the system table.",
@@ -5750,10 +5750,10 @@
   "difficulty": "easy",
   "question": "What is a mount point?",
   "options": [
-   "a special device file",
-   "a disk partition's first block",
-   "a file's inode",
-   "a directory where another file system becomes visible"
+   "the inode of the mounted directory",
+   "a special device file on the disk",
+   "the first block of a disk partition",
+   "a directory where a file system mounts"
   ],
   "answer_index": 3,
   "explanation": "Mounting attaches a file system tree at a directory in the current tree.",
@@ -5766,10 +5766,10 @@
   "difficulty": "easy",
   "question": "Which journaling feature protects a file system after a crash?",
   "options": [
-   "the inodes are compressed",
-   "the cache is flushed every second",
-   "the intent log is replayed to complete or undo an interrupted update",
-   "the disk is mirrored"
+   "the disk is mirrored to a second one",
+   "the inodes are compressed on disk",
+   "the log is replayed after a crash",
+   "the cache is flushed every second"
   ],
   "answer_index": 2,
   "explanation": "A log turns a multi step update into a single recoverable unit.",
@@ -5798,10 +5798,10 @@
   "difficulty": "easy",
   "question": "What does a file's offset record?",
   "options": [
-   "the block size",
-   "the position of the next read or write",
-   "the file's size on disk",
-   "the number of links"
+   "the number of links to it",
+   "the position of the next access",
+   "the block size used by the file",
+   "the file's size on the disk"
   ],
   "answer_index": 1,
   "explanation": "Sequential access advances the offset with each operation.",
@@ -5830,10 +5830,10 @@
   "difficulty": "easy",
   "question": "What does the free list method of tracking free space keep?",
   "options": [
-   "one bit per block",
-   "a table of inodes",
-   "a chain of free blocks linked together",
-   "a copy of the directory"
+   "one bit per block on disk",
+   "a table of inodes for the disk",
+   "a chain of free blocks",
+   "a copy of each directory"
   ],
   "answer_index": 2,
   "explanation": "The free blocks point to one another instead of being marked in a bitmap.",
@@ -5846,10 +5846,10 @@
   "difficulty": "easy",
   "question": "What is the effect of a larger block size on internal fragmentation?",
   "options": [
-   "it reduces the inode count",
-   "it increases the wasted space in the last block",
-   "it has no effect",
-   "it removes fragmentation"
+   "it removes all fragmentation",
+   "it wastes more in the last block",
+   "it has no effect on the waste",
+   "it reduces the inode count too"
   ],
   "answer_index": 1,
   "explanation": "A partly filled larger block wastes more bytes.",
@@ -5879,9 +5879,9 @@
   "question": "What does the read call need besides a descriptor?",
   "options": [
    "a buffer and a byte count",
-   "an inode number",
-   "a block number",
-   "a path"
+   "an inode number for the file",
+   "a block number on the disk",
+   "a full path to the file"
   ],
   "answer_index": 0,
   "explanation": "The kernel copies the requested bytes into the caller's buffer.",
@@ -5895,9 +5895,9 @@
   "question": "Which structure caches recently used directory entries to speed up path lookups?",
   "options": [
    "the directory entry cache",
-   "the TLB",
-   "the frame table",
-   "the run queue"
+   "the frame table of the kernel",
+   "the TLB cache of the CPU",
+   "the run queue of the core"
   ],
   "answer_index": 0,
   "explanation": "Repeated lookups of the same path avoid disk reads entirely.",
@@ -5910,10 +5910,10 @@
   "difficulty": "easy",
   "question": "What does a file's link count in its inode record?",
   "options": [
-   "how many blocks it uses",
    "how many processes have it open",
-   "how many directory entries point at it",
-   "how many times it was read"
+   "how many blocks the file uses",
+   "how many entries point at it",
+   "how many times it has been read"
   ],
   "answer_index": 2,
   "explanation": "The count of names is separate from the count of open descriptors.",
@@ -6102,9 +6102,9 @@
   "difficulty": "medium",
   "question": "A soft link points at a file that is then deleted. What happens to the link?",
   "options": [
-   "it still exists but resolves to nothing",
+   "it exists but resolves to nothing",
    "it keeps the file's data alive",
-   "it becomes a hard link",
+   "it becomes a hard link too",
    "it is deleted with the target"
   ],
   "answer_index": 0,
@@ -6166,10 +6166,10 @@
   "difficulty": "medium",
   "question": "A journaling file system crashes after writing the journal entry but before writing the data blocks. What does recovery do?",
   "options": [
-   "restores the previous day's backup",
-   "replays the journal to finish the operation",
-   "asks the user to repair by hand",
-   "discards the journal and mounts empty"
+   "asks the user to repair it by hand",
+   "replays the journal to finish it",
+   "discards the journal and mounts empty",
+   "restores the previous day's backup"
   ],
   "answer_index": 1,
   "explanation": "A complete journal entry means the operation is redone.",
@@ -6182,10 +6182,10 @@
   "difficulty": "medium",
   "question": "A crash happens after the data blocks are written but before the journal entry is complete. What does recovery do?",
   "options": [
-   "replays the entry anyway",
-   "ignores the incomplete entry, leaving the old state",
-   "rebuilds the inode table",
-   "deletes the file"
+   "replays the entry regardless",
+   "ignores it and keeps the old state",
+   "deletes the file being written",
+   "rebuilds the whole inode table"
   ],
   "answer_index": 1,
   "explanation": "An incomplete entry is discarded, so the update is undone.",
@@ -6343,9 +6343,9 @@
   "question": "A directory has 1000 entries in a single block and each lookup costs one disk read. With a cache that keeps the last 8 directories, what is the cost of 100 lookups in the same directory after the first?",
   "options": [
    "99 cache hits and no disk reads",
-   "8 disk reads",
-   "92 disk reads",
-   "100 disk reads"
+   "100 disk reads for the directory",
+   "92 disk reads for the directory",
+   "8 disk reads for the directory"
   ],
   "answer_index": 0,
   "explanation": "Once the directory block is cached, the repeated lookups avoid the disk.",
@@ -6390,10 +6390,10 @@
   "difficulty": "hard",
   "question": "A file system loses its superblock but every inode and data block is intact. What is the practical consequence?",
   "options": [
-   "only the root directory is lost",
-   "the layout must be rediscovered or restored before the file system can be mounted",
-   "the data is lost with the superblock",
-   "the files can be read normally at once"
+   "the files can be read normally at once",
+   "the layout must be rediscovered to mount",
+   "only the root directory would be lost",
+   "the data is lost with the superblock"
   ],
   "answer_index": 1,
   "explanation": "The superblock records the geometry, so the file system cannot be interpreted without it.",
@@ -6407,9 +6407,9 @@
   "question": "Which scheduling policy serves disk requests strictly in arrival order?",
   "options": [
    "first come first served",
-   "SCAN",
    "shortest seek time first",
-   "C-SCAN"
+   "the SCAN sweep policy",
+   "the C-SCAN sweep policy"
   ],
   "answer_index": 0,
   "explanation": "FCFS ignores the head position and simply follows the queue.",
@@ -6424,8 +6424,8 @@
   "options": [
    "shortest seek time first",
    "first come first served",
-   "round robin",
-   "SCAN"
+   "the SCAN sweep policy",
+   "round robin by turns"
   ],
   "answer_index": 0,
   "explanation": "Serving the nearest request minimises the next movement only.",
@@ -6438,10 +6438,10 @@
   "difficulty": "easy",
   "question": "What does the elevator algorithm do?",
   "options": [
-   "it jumps to the middle track first",
-   "it alternates directions on every request",
-   "it sweeps the head in one direction serving requests on the way",
-   "it serves requests in arrival order"
+   "it serves requests in arrival order",
+   "it alternates direction every request",
+   "it sweeps the head one way and serves",
+   "it jumps to the middle track first"
   ],
   "answer_index": 2,
   "explanation": "The head moves like a lift, reversing only at the end of its sweep.",
@@ -6454,10 +6454,10 @@
   "difficulty": "easy",
   "question": "What is rotational latency?",
   "options": [
-   "the time for the sector to rotate under the head",
-   "the time to queue the request",
-   "the time to transfer the data",
-   "the time to move the head to the track"
+   "the time for the sector to rotate round",
+   "the time to move the head to the track",
+   "the time to transfer the data bytes",
+   "the time to queue the request on the host"
   ],
   "answer_index": 0,
   "explanation": "It averages half a rotation.",
@@ -6470,10 +6470,10 @@
   "difficulty": "easy",
   "question": "Which of these is not part of a disk access time?",
   "options": [
-   "transfer time",
-   "rotational latency",
+   "the seek time to the track",
+   "the rotational delay of the disk",
    "the page fault service time",
-   "seek time"
+   "the transfer time of the data"
   ],
   "answer_index": 2,
   "explanation": "Access time is seek plus rotation plus transfer.",
@@ -6486,10 +6486,10 @@
   "difficulty": "easy",
   "question": "What does a device driver do?",
   "options": [
-   "it schedules processes",
-   "it allocates frames",
-   "it translates kernel requests into the device's own commands",
-   "it manages file names"
+   "it schedules the processes on the CPU",
+   "it allocates the frames in memory",
+   "it turns requests into device commands",
+   "it manages the file names on disk"
   ],
   "answer_index": 2,
   "explanation": "Each device type needs its own translation layer.",
@@ -6502,10 +6502,10 @@
   "difficulty": "easy",
   "question": "What does DMA let a device do?",
   "options": [
-   "move data to memory without the CPU copying each byte",
-   "skip the device driver",
-   "bypass the page table for ever",
-   "interrupt the CPU for every byte"
+   "move data without copying each byte",
+   "bypass the page table completely",
+   "interrupt the CPU for every byte",
+   "skip the device driver entirely"
   ],
   "answer_index": 0,
   "explanation": "The CPU starts the transfer and is interrupted when it finishes.",
@@ -6567,9 +6567,9 @@
   "question": "What is a track on a disk?",
   "options": [
    "a circle of sectors at one radius",
-   "a file's allocation unit",
+   "a vertical stack of sectors",
    "the disk's controller cache",
-   "a vertical stack of sectors"
+   "a file's allocation unit on disk"
   ],
   "answer_index": 0,
   "explanation": "The head seeks to a track and waits for the right sector to rotate by.",
@@ -6582,10 +6582,10 @@
   "difficulty": "easy",
   "question": "Which problem can shortest seek time first cause?",
   "options": [
-   "the transfer rate drops",
-   "a far request waits indefinitely while near ones keep arriving",
-   "the head moves too far",
-   "the cache fills up"
+   "the disk cache fills up",
+   "a far request waits for ever",
+   "the transfer rate drops off",
+   "the head moves much too far"
   ],
   "answer_index": 1,
   "explanation": "Always choosing the nearest starves requests at the other end.",
@@ -6598,10 +6598,10 @@
   "difficulty": "easy",
   "question": "What does buffering in the I/O path do?",
   "options": [
-   "replaces the file system",
-   "holds data in memory between the device and the process",
-   "increases the disk's rotation speed",
-   "removes the need for interrupts"
+   "removes the need for interrupts",
+   "holds data in memory in between",
+   "replaces the file system layer",
+   "increases the disk rotation speed"
   ],
   "answer_index": 1,
   "explanation": "A buffer decouples the producer's speed from the consumer's.",
@@ -6614,10 +6614,10 @@
   "difficulty": "easy",
   "question": "What does spooling do for a printer?",
   "options": [
-   "prints two copies at once",
-   "queues jobs on disk so processes need not wait for the device",
-   "shares the printer's memory",
-   "compresses the output"
+   "prints two copies at the same time",
+   "queues jobs on disk for the device",
+   "compresses the print output",
+   "shares the printer's own memory"
   ],
   "answer_index": 1,
   "explanation": "Spooling turns a dedicated device into a shared one.",
@@ -6646,10 +6646,10 @@
   "difficulty": "easy",
   "question": "What is wear levelling for on a solid state disk?",
   "options": [
-   "increasing the cache size",
-   "spreading writes so no block wears out early",
-   "aligning the head",
-   "reducing the sector count"
+   "increasing the size of the cache",
+   "spreading writes across the blocks",
+   "reducing the number of sectors",
+   "aligning the read and write head"
   ],
   "answer_index": 1,
   "explanation": "Flash blocks have limited erase cycles, so writes are rotated.",
@@ -6662,10 +6662,10 @@
   "difficulty": "easy",
   "question": "Which I/O technique polls the device repeatedly to see if it is ready?",
   "options": [
-   "interrupt driven I/O",
-   "DMA transfer",
-   "busy waiting",
-   "spooling"
+   "interrupt driven transfers",
+   "a DMA transfer of blocks",
+   "busy waiting on the device",
+   "spooling through the disk"
   ],
   "answer_index": 2,
   "explanation": "Polling burns CPU cycles but needs no interrupt hardware.",
@@ -6679,9 +6679,9 @@
   "question": "What does C-SCAN change about SCAN?",
   "options": [
    "it serves requests in arrival order",
-   "it returns to the start without serving requests on the way back",
-   "it only moves upward for ever",
-   "it uses a larger block size"
+   "it returns to the start without serving",
+   "it only moves upward on the disk",
+   "it uses a much larger block size"
   ],
   "answer_index": 1,
   "explanation": "The one way sweep gives more uniform waiting times.",
@@ -6695,9 +6695,9 @@
   "question": "Which component issues an interrupt when a transfer completes?",
   "options": [
    "the device controller",
-   "the scheduler",
-   "the compiler",
-   "the page table"
+   "the process scheduler",
+   "the page table entry",
+   "the compiler and loader"
   ],
   "answer_index": 0,
   "explanation": "The controller signals completion so the kernel can continue.",
@@ -6902,10 +6902,10 @@
   "difficulty": "medium",
   "question": "Which RAID level needs a read modify write cycle for every small write, and why?",
   "options": [
-   "RAID 1, because both copies are written",
+   "RAID 0, because the blocks are striped",
    "RAID 5, because parity must be recomputed",
-   "RAID 0, because blocks are striped",
-   "RAID 10, because it mirrors"
+   "RAID 1, because both copies are written",
+   "RAID 10, because it mirrors each write"
   ],
   "answer_index": 1,
   "explanation": "Updating one block changes the parity of the whole stripe.",
@@ -6918,10 +6918,10 @@
   "difficulty": "medium",
   "question": "A solid state disk has no moving parts. Which access time component disappears?",
   "options": [
-   "interrupt latency",
+   "transfer time of the sectors",
    "seek time and rotational latency",
-   "controller latency",
-   "transfer time"
+   "controller latency of the disk",
+   "interrupt latency on the bus"
   ],
   "answer_index": 1,
   "explanation": "There is no head to move and nothing to rotate.",
@@ -6934,10 +6934,10 @@
   "difficulty": "medium",
   "question": "A disk's queue holds 50 requests and the scheduler can reorder them. What does reordering improve?",
   "options": [
-   "the disk's rotation speed",
-   "total head movement",
-   "the block size",
-   "the transfer rate of each sector"
+   "the size of each block",
+   "the total head movement",
+   "the transfer rate per sector",
+   "the disk's rotation speed"
   ],
   "answer_index": 1,
   "explanation": "Serving nearby requests together cuts the distance travelled.",
@@ -6967,9 +6967,9 @@
   "question": "Which technique reduces interrupt load by having the controller deliver several completed requests in one interrupt?",
   "options": [
    "interrupt coalescing",
-   "mirroring",
-   "striping",
-   "spooling"
+   "printer spooling",
+   "block striping",
+   "disk mirroring"
   ],
   "answer_index": 0,
   "explanation": "Fewer interrupts for the same work.",
@@ -7046,10 +7046,10 @@
   "difficulty": "hard",
   "question": "In the same queue, which request does SSTF serve last, and why is that a risk?",
   "options": [
-   "67, because it is closest",
-   "14, because it is the lowest track",
-   "183, because it is furthest from the head's path",
-   "98, because it arrived first"
+   "98, because it arrived first there",
+   "67, because it is the closest one",
+   "183, because it is furthest away",
+   "14, because it is the lowest track"
   ],
   "answer_index": 2,
   "explanation": "A far request can be postponed indefinitely by nearer arrivals.",
@@ -7126,9 +7126,9 @@
   "difficulty": "hard",
   "question": "An array of 200 disks each with a mean time to failure of 200000 hours needs 5 hours to rebuild. What is the chance that a second disk fails during the rebuild of a RAID 5 array, in percent, roughly?",
   "options": [
-   "5",
    "0.005",
-   "50",
+   "0.05",
+   "0.95",
    "0.5"
   ],
   "answer_index": 3,
@@ -7142,10 +7142,10 @@
   "difficulty": "hard",
   "question": "A disk request queue is served by SCAN with the head moving up. A request at the lowest track arrives just after the head passes it. What happens to that request?",
   "options": [
+   "it is served straight away",
+   "it is dropped from the queue",
    "it is served on the way up",
-   "it is dropped",
-   "it is served at once",
-   "it waits until the head reverses at the end of the sweep"
+   "it waits until the head reverses"
   ],
   "answer_index": 3,
   "explanation": "SCAN serves a track only when the sweep reaches it in the current direction.",
@@ -7224,8 +7224,8 @@
   "options": [
    "which objects the subject may use",
    "which subjects may use it and how",
-   "the object's owner password",
-   "the object's size"
+   "the owner's password for the object",
+   "the object's size on the disk"
   ],
   "answer_index": 1,
   "explanation": "The list lives with the object and names its permitted users.",
@@ -7238,10 +7238,10 @@
   "difficulty": "easy",
   "question": "What is a capability?",
   "options": [
-   "a password hash",
-   "a list of users attached to an object",
-   "an unforgeable token that grants access to one object",
-   "a copy of a file's data"
+   "a copy of the file's data blocks",
+   "a hash of the user's own password",
+   "a token that grants access to one object",
+   "a list of users attached to an object"
   ],
   "answer_index": 2,
   "explanation": "Possession of the capability is the authority, so it must not be forgeable.",
@@ -7254,10 +7254,10 @@
   "difficulty": "easy",
   "question": "Which principle says a program should get only the rights it needs for its job?",
   "options": [
-   "fail safe",
+   "defence in depth",
    "least privilege",
-   "separation of duties",
-   "defence in depth"
+   "fail safe design",
+   "separation of duties"
   ],
   "answer_index": 1,
   "explanation": "Extra rights turn a small bug into a large breach.",
@@ -7270,10 +7270,10 @@
   "difficulty": "easy",
   "question": "What does the setuid bit on an executable do?",
   "options": [
-   "the process runs as root always",
-   "the file is hidden",
-   "the process runs with the file owner's identity",
-   "the file becomes read only"
+   "the process runs as root every time",
+   "the file becomes read only for others",
+   "the process runs as the file's owner",
+   "the file is hidden from other users"
   ],
   "answer_index": 2,
   "explanation": "It lets a user run a specific program with the owner's rights.",
@@ -7318,10 +7318,10 @@
   "difficulty": "easy",
   "question": "What does address space layout randomisation make harder?",
   "options": [
-   "scheduling threads",
-   "allocating frames",
-   "reading files quickly",
-   "predicting where code and data sit in memory"
+   "reading files from the disk fast",
+   "allocating frames in memory",
+   "scheduling the threads on cores",
+   "predicting where code and data sit"
   ],
   "answer_index": 3,
   "explanation": "An attacker cannot jump to a known address if it moves every run.",
@@ -7334,10 +7334,10 @@
   "difficulty": "easy",
   "question": "What does a no execute bit on a page prevent?",
   "options": [
-   "reading that page",
-   "writing that page",
+   "reading data from that page",
+   "writing data to that page",
    "running code from that page",
-   "sharing that page"
+   "sharing that page with others"
   ],
   "answer_index": 2,
   "explanation": "Data pages cannot be turned into code by an overflow.",
@@ -7382,10 +7382,10 @@
   "difficulty": "easy",
   "question": "What is a virtual machine?",
   "options": [
-   "a container sharing one kernel",
-   "a guest that believes it owns the hardware",
-   "a disk partition",
-   "a process with extra privileges"
+   "a partition on the host's disk",
+   "a guest that thinks it owns hardware",
+   "a process with extra privileges",
+   "a container sharing one kernel"
   ],
   "answer_index": 1,
   "explanation": "The hypervisor traps privileged operations and emulates them.",
@@ -7414,10 +7414,10 @@
   "difficulty": "easy",
   "question": "What does a buffer overflow let an attacker do?",
   "options": [
-   "read the disk faster",
-   "overwrite memory beyond the buffer's end",
-   "change the file system type",
-   "skip the scheduler"
+   "read the disk faster than usual",
+   "overwrite memory past the buffer's end",
+   "change the file system type on disk",
+   "skip the process scheduler entirely"
   ],
   "answer_index": 1,
   "explanation": "Adjacent data such as a return address can be replaced.",
@@ -7430,10 +7430,10 @@
   "difficulty": "easy",
   "question": "Why are passwords stored as salted hashes rather than plain text?",
   "options": [
-   "the salt encrypts the file",
-   "hashing makes login faster",
-   "a stolen file does not reveal the passwords",
-   "the hashes are shorter"
+   "the hashes are much shorter",
+   "hashing makes the login faster",
+   "a stolen file reveals no passwords",
+   "the salt encrypts the whole file"
   ],
   "answer_index": 2,
   "explanation": "Hashing is one way, and the salt stops precomputed tables.",
@@ -7446,10 +7446,10 @@
   "difficulty": "easy",
   "question": "What does a mandatory access control policy base its decisions on?",
   "options": [
-   "labels assigned by the system, not the owner's wishes",
-   "the file's size",
-   "the user's password",
-   "the owner's discretion"
+   "labels the system assigns",
+   "the owner's discretion",
+   "the user's own password",
+   "the size of the file on disk"
   ],
   "answer_index": 0,
   "explanation": "Users cannot loosen the labels, which is what makes it mandatory.",
@@ -7462,9 +7462,9 @@
   "difficulty": "easy",
   "question": "Which failure occurs when a program checks a file and then uses it later?",
   "options": [
-   "a livelock",
-   "a page fault",
-   "a deadlock",
+   "a deadlock on the file lock",
+   "a livelock inside the file system",
+   "a page fault on the file data",
    "a time of check to time of use race"
   ],
   "answer_index": 3,
@@ -7478,10 +7478,10 @@
   "difficulty": "easy",
   "question": "What does an audit log record?",
   "options": [
-   "the disk's free blocks",
-   "the page table entries",
-   "the scheduler's queues",
-   "security relevant events and who caused them"
+   "the free block list of the disk",
+   "the page table entries per process",
+   "the run queues of the scheduler",
+   "security events and who caused them"
   ],
   "answer_index": 3,
   "explanation": "An audit trail is evidence of what happened and when.",
@@ -7494,9 +7494,9 @@
   "difficulty": "easy",
   "question": "What does a sandbox do to a program?",
   "options": [
-   "makes it faster",
-   "removes its memory",
-   "gives it root rights",
+   "gives it root rights on disk",
+   "removes its memory pages",
+   "makes it run much faster",
    "restricts what it may access"
   ],
   "answer_index": 3,
@@ -7510,9 +7510,9 @@
   "difficulty": "easy",
   "question": "Which instruction may a user process not execute?",
   "options": [
-   "a load from its own stack",
+   "a jump inside its own code block",
+   "a load from the process's stack",
    "an addition of two registers",
-   "a jump inside its own code",
    "one that changes the page table base"
   ],
   "answer_index": 3,
@@ -7542,10 +7542,10 @@
   "difficulty": "medium",
   "question": "Which structure is better when a subject needs few rights over many objects?",
   "options": [
-   "a global access matrix",
-   "an access control list on each object",
+   "a page table for every object",
+   "a global access matrix for all",
    "a capability list held by the subject",
-   "a page table per object"
+   "an access control list on each object"
   ],
   "answer_index": 2,
   "explanation": "Capabilities keep the few relevant rights with the holder.",
@@ -7590,10 +7590,10 @@
   "difficulty": "medium",
   "question": "A system checks permissions on every open, not on every read. What does a revoked permission fail to stop?",
   "options": [
-   "a login",
-   "a new open",
-   "a directory listing",
-   "a process that already has the file open"
+   "a directory listing of it",
+   "a new login attempt by a user",
+   "a fresh open of the same file",
+   "a process that has the file open"
   ],
   "answer_index": 3,
   "explanation": "Rights are checked at open time and cached in the descriptor.",
@@ -7622,10 +7622,10 @@
   "difficulty": "medium",
   "question": "Which change makes a guest's privileged instruction safe to run under a hypervisor?",
   "options": [
-   "the guest is given ring 0",
-   "the guest disables the trap",
-   "the instruction traps and the hypervisor emulates it",
-   "the guest runs it directly"
+   "the guest disables the trap itself",
+   "the guest runs the instruction directly",
+   "it traps and the hypervisor emulates it",
+   "the guest is given full ring 0 rights"
   ],
   "answer_index": 2,
   "explanation": "Trap and emulate keeps the guest from touching real hardware state.",
@@ -7638,10 +7638,10 @@
   "difficulty": "medium",
   "question": "Why does paravirtualization perform better than full emulation for I/O?",
   "options": [
-   "the guest uses an interface designed for the hypervisor",
-   "the guest runs in ring 0",
-   "the guest has no kernel",
-   "the host kernel is removed"
+   "the guest uses a hypervisor interface",
+   "the host kernel is removed entirely",
+   "the guest runs in ring 0 directly",
+   "the guest has no kernel of its own"
   ],
   "answer_index": 0,
   "explanation": "A tailored interface avoids emulating every device detail.",
@@ -7734,10 +7734,10 @@
   "difficulty": "medium",
   "question": "A setuid program lets a user read a protected file. What must the program avoid?",
   "options": [
-   "passing user controlled input to a shell",
-   "checking the file's size",
-   "using the user's identity",
-   "reading the file"
+   "passing user input to a shell",
+   "reading the protected file",
+   "using the user's real identity",
+   "checking the size of the file"
   ],
   "answer_index": 0,
   "explanation": "Injection in a privileged program runs with the file owner's rights.",
@@ -7750,10 +7750,10 @@
   "difficulty": "medium",
   "question": "Which of these is a covert channel?",
   "options": [
-   "a file with a weak password",
-   "a page fault on a shared page",
-   "a process signalling through the timing of its own disk writes",
-   "an audit record"
+   "a file that holds a weak password",
+   "a page fault on a page that is shared",
+   "a process signalling by its disk timing",
+   "an audit record of the audit events"
   ],
   "answer_index": 2,
   "explanation": "Information flows through a resource not meant to carry it.",
@@ -7798,9 +7798,9 @@
   "difficulty": "medium",
   "question": "What does a system call wrapper such as seccomp restrict?",
   "options": [
-   "which users may log in",
-   "which pages are cached",
-   "which files exist on disk",
+   "which pages are held in the cache",
+   "which files exist on the disk",
+   "which users may log in to the host",
    "which system calls a process may make"
   ],
   "answer_index": 3,
@@ -7814,10 +7814,10 @@
   "difficulty": "medium",
   "question": "Why does a kernel check a user supplied pointer before copying from it?",
   "options": [
-   "the address may lie outside the process's valid memory",
-   "the copy may be cached",
-   "the pointer may be too fast",
-   "the data may be compressed"
+   "the address may lie outside the process",
+   "the data may be compressed on disk",
+   "the copy may be cached in memory",
+   "the pointer may be too fast to use"
   ],
   "answer_index": 0,
   "explanation": "An unchecked pointer could read or overwrite kernel memory.",
@@ -7830,10 +7830,10 @@
   "difficulty": "medium",
   "question": "A system has 4 protection rings and code moves from ring 3 to ring 0. Which gate does it use?",
   "options": [
-   "a data read",
-   "a return instruction",
-   "a controlled entry point defined by the kernel",
-   "a direct jump"
+   "a direct jump to the kernel code",
+   "a return instruction from a call",
+   "a controlled entry point in the kernel",
+   "a data read from the user memory"
   ],
   "answer_index": 2,
   "explanation": "Only fixed gates can change the privilege level.",
@@ -7862,10 +7862,10 @@
   "difficulty": "hard",
   "question": "A password of 8 characters from 62 symbols takes 2 to the 47 guesses. Doubling the length to 16 characters multiplies the work by roughly what factor?",
   "options": [
-   "2 to the 8",
+   "16 times",
    "2 to the 47",
-   "62",
-   "2"
+   "8 times",
+   "2 to the 8"
   ],
   "answer_index": 1,
   "explanation": "Each added character multiplies the space by sixty two, and eight more characters multiply by sixty two to the eighth.",
@@ -7878,10 +7878,10 @@
   "difficulty": "hard",
   "question": "A salted hash scheme gives each password a 128-bit salt. What does the salt prevent?",
   "options": [
-   "reusing one precomputed table across many passwords",
-   "the login from being audited",
-   "the password from being typed",
-   "the hash from being stored"
+   "reusing one table across many passwords",
+   "the hash from being stored on disk",
+   "the password from being typed by hand",
+   "the login attempt from being audited"
   ],
   "answer_index": 0,
   "explanation": "Identical passwords hash differently under different salts.",
@@ -7910,10 +7910,10 @@
   "difficulty": "hard",
   "question": "A time of check to time of use bug lets an attacker swap a symbolic link between the check and the open. Which fix removes the race?",
   "options": [
-   "add a longer path",
-   "run the check as root",
-   "open the file once and operate on the descriptor",
-   "check the link twice"
+   "run the check as the root user too",
+   "check the link twice before opening",
+   "open it once and use the descriptor",
+   "add a much longer path to the file"
   ],
   "answer_index": 2,
   "explanation": "One open removes the window in which the object can change.",
@@ -7928,8 +7928,8 @@
   "options": [
    "the rights of user 1000",
    "the intersection of both",
-   "the rights of user 0",
-   "no rights at all"
+   "the rights of the user 0",
+   "the rights of the last user"
   ],
   "answer_index": 2,
   "explanation": "Permission checks use the effective identity.",
@@ -7942,10 +7942,10 @@
   "difficulty": "hard",
   "question": "A mandatory policy labels a file secret and a process unclassified. What does the kernel do when the process tries to read the file?",
   "options": [
-   "asks the owner to confirm",
+   "allows the read and logs the event",
+   "asks the owner to confirm the read",
    "allows the read if the owner agrees",
-   "allows the read but logs it",
-   "denies the read, whatever the file's owner allows"
+   "denies it, whatever the owner allows"
   ],
   "answer_index": 3,
   "explanation": "Labels override the owner's discretion in mandatory control.",
@@ -7958,10 +7958,10 @@
   "difficulty": "hard",
   "question": "A container escapes its isolation through a kernel bug. Why is the damage worse than a hypervisor escape in principle?",
   "options": [
-   "the container has no file system",
-   "the container uses more memory",
-   "the container shares the host kernel and can reach every process it protects",
-   "the container has its own kernel to break"
+   "it has a separate kernel to break",
+   "it uses much more host memory",
+   "it shares the host kernel directly",
+   "it has no file system of its own"
   ],
   "answer_index": 2,
   "explanation": "One kernel means one boundary, and crossing it exposes everything.",

@@ -6,10 +6,10 @@
   "difficulty": "easy",
   "question": "A steady current of 2 amperes flows for 3 seconds. How much charge passes in coulombs?",
   "options": [
-   "5",
+   "3",
    "6",
-   "0.6667",
-   "12"
+   "5",
+   "7"
   ],
   "answer_index": 1,
   "explanation": "Charge is current multiplied by time.",
@@ -22,10 +22,10 @@
   "difficulty": "easy",
   "question": "With 4 amperes flowing for 5 seconds, what charge crosses the section?",
   "options": [
-   "40",
+   "30",
    "20",
-   "9",
-   "0.8"
+   "10",
+   "40"
   ],
   "answer_index": 1,
   "explanation": "Charge is current multiplied by time.",
@@ -38,9 +38,9 @@
   "difficulty": "easy",
   "question": "A component has 12 volts across it and 2 amperes through it. What power does it absorb in watts?",
   "options": [
+   "48",
    "12",
    "14",
-   "6",
    "24"
   ],
   "answer_index": 3,
@@ -54,10 +54,10 @@
   "difficulty": "easy",
   "question": "With 24 volts and 3 amperes, what is the absorbed power?",
   "options": [
-   "36",
-   "72",
    "27",
-   "8"
+   "72",
+   "108",
+   "144"
   ],
   "answer_index": 1,
   "explanation": "Power is voltage multiplied by current.",
@@ -71,9 +71,9 @@
   "question": "A device absorbs 60 watts for 2 seconds. How much energy does it use in joules?",
   "options": [
    "120",
-   "30",
-   "62",
-   "60"
+   "240",
+   "180",
+   "130"
   ],
   "answer_index": 0,
   "explanation": "Energy is power multiplied by time.",
@@ -87,7 +87,7 @@
   "question": "With 100 watts drawn for 5 seconds, what energy is consumed?",
   "options": [
    "500",
-   "20",
+   "1000",
    "250",
    "105"
   ],
@@ -120,7 +120,7 @@
   "options": [
    "24",
    "5",
-   "2.5",
+   "10",
    "80"
   ],
   "answer_index": 1,
@@ -134,9 +134,9 @@
   "difficulty": "easy",
   "question": "A charge of 4 coulombs is moved through a potential difference of 10 volts. How much energy is transferred in joules?",
   "options": [
+   "80",
    "20",
    "14",
-   "2.5",
    "40"
   ],
   "answer_index": 3,
@@ -150,9 +150,9 @@
   "difficulty": "easy",
   "question": "Moving 3 coulombs across 12 volts transfers what energy?",
   "options": [
-   "4",
    "15",
    "18",
+   "72",
    "36"
   ],
   "answer_index": 3,
@@ -166,10 +166,10 @@
   "difficulty": "medium",
   "question": "A heater rated 1000 watts runs for 4 hours. How many kilowatt hours does it use?",
   "options": [
-   "40",
+   "1",
    "4",
-   "4000",
-   "1"
+   "40",
+   "8"
   ],
   "answer_index": 1,
   "explanation": "Watts times hours divided by a thousand gives kilowatt hours.",
@@ -184,8 +184,8 @@
   "options": [
    "6",
    "2",
-   "60",
-   "6000"
+   "12",
+   "60"
   ],
   "answer_index": 0,
   "explanation": "Watts times hours divided by a thousand gives kilowatt hours.",
@@ -200,7 +200,7 @@
   "options": [
    "10",
    "50",
-   "21",
+   "40",
    "20"
   ],
   "answer_index": 3,
@@ -231,8 +231,8 @@
   "question": "A voltage of 12 volts appears across 4 ohms. What power is dissipated in watts?",
   "options": [
    "48",
-   "3",
    "576",
+   "72",
    "36"
   ],
   "answer_index": 3,
@@ -247,9 +247,9 @@
   "question": "With 24 volts across 8 ohms, how much power is converted to heat?",
   "options": [
    "72",
+   "144",
    "192",
-   "3",
-   "4608"
+   "108"
   ],
   "answer_index": 0,
   "explanation": "Power is the square of the voltage divided by the resistance.",
@@ -262,9 +262,9 @@
   "difficulty": "medium",
   "question": "A load uses 300 joules of energy in 20 seconds. What is its average power in watts?",
   "options": [
-   "0.06667",
-   "6000",
+   "30",
    "7.5",
+   "22.5",
    "15"
   ],
   "answer_index": 3,
@@ -278,10 +278,10 @@
   "difficulty": "medium",
   "question": "With 600 joules transferred in 30 seconds, what average power results?",
   "options": [
+   "40",
    "10",
-   "18000",
    "20",
-   "0.05"
+   "30"
   ],
   "answer_index": 2,
   "explanation": "Average power is energy divided by time.",
@@ -295,7 +295,7 @@
   "question": "A 24 volt source drives 6 ohms. What current flows in amperes?",
   "options": [
    "4",
-   "144",
+   "14",
    "0.25",
    "2"
   ],
@@ -313,7 +313,7 @@
    "2",
    "4",
    "0.25",
-   "324"
+   "14"
   ],
   "answer_index": 1,
   "explanation": "Ohm's law divides the voltage by the resistance.",
@@ -327,9 +327,9 @@
   "question": "A current changes linearly from 2 to 6 amperes over a fixed interval through a 10 ohm resistor. What is the average power in watts over the interval?",
   "options": [
    "173.3",
-   "200",
-   "40",
-   "160"
+   "86.67",
+   "183.3",
+   "346.7"
   ],
   "answer_index": 0,
   "explanation": "The mean of the squared ramp is the average of the three terms in the expansion.",
@@ -342,10 +342,10 @@
   "difficulty": "hard",
   "question": "With current changing linearly from 1 to 5 amperes through 10 ohms, what average power is dissipated?",
   "options": [
-   "90",
-   "30",
+   "206.7",
+   "113.3",
    "103.3",
-   "130"
+   "51.67"
   ],
   "answer_index": 2,
   "explanation": "The mean of the squared ramp is the average of the three terms in the expansion.",
@@ -359,8 +359,8 @@
   "question": "A device draws 100 watts from the supply and delivers 80 watts to its load. What is its efficiency in percent?",
   "options": [
    "125",
-   "40",
-   "20",
+   "120",
+   "160",
    "80"
   ],
   "answer_index": 3,
@@ -374,8 +374,8 @@
   "difficulty": "hard",
   "question": "With 250 watts in and 200 watts out, what efficiency does the device show?",
   "options": [
-   "40",
-   "50",
+   "120",
+   "160",
    "80",
    "125"
   ],
@@ -390,8 +390,8 @@
   "difficulty": "hard",
   "question": "A load takes 12 volts and 2 amperes for 60 seconds. How many kilojoules does it consume?",
   "options": [
-   "0.024",
-   "1440",
+   "2.88",
+   "11.44",
    "1.44",
    "14.4"
   ],
@@ -408,8 +408,8 @@
   "options": [
    "1.08",
    "10.8",
-   "0.036",
-   "1080"
+   "2.16",
+   "11.08"
   ],
   "answer_index": 0,
   "explanation": "Voltage times current times seconds gives joules, and a thousand joules make a kilojoule.",
@@ -422,10 +422,10 @@
   "difficulty": "easy",
   "question": "A steady current of 0.5 amperes flows for 8 seconds. How much charge passes in coulombs?",
   "options": [
-   "0.0625",
-   "8",
+   "14",
+   "2",
    "4",
-   "8.5"
+   "8"
   ],
   "answer_index": 2,
   "explanation": "Charge is current multiplied by time.",
@@ -438,10 +438,10 @@
   "difficulty": "easy",
   "question": "With 3 amperes flowing for 4 seconds, what charge crosses the section?",
   "options": [
-   "0.75",
-   "12",
    "24",
-   "7"
+   "12",
+   "11",
+   "13"
   ],
   "answer_index": 1,
   "explanation": "Charge is current multiplied by time.",
@@ -454,10 +454,10 @@
   "difficulty": "easy",
   "question": "A component has 9 volts across it and 0.5 amperes through it. What power does it absorb in watts?",
   "options": [
-   "9.5",
-   "2.25",
+   "6.75",
+   "14.5",
    "4.5",
-   "18"
+   "2.25"
   ],
   "answer_index": 2,
   "explanation": "Power is voltage multiplied by current.",
@@ -470,10 +470,10 @@
   "difficulty": "easy",
   "question": "With 120 volts and 4 amperes, what is the absorbed power?",
   "options": [
-   "30",
    "124",
+   "240",
    "480",
-   "240"
+   "960"
   ],
   "answer_index": 2,
   "explanation": "Power is voltage multiplied by current.",
@@ -486,10 +486,10 @@
   "difficulty": "easy",
   "question": "A device absorbs 40 watts for 10 seconds. How much energy does it use in joules?",
   "options": [
+   "600",
    "200",
-   "4",
    "400",
-   "50"
+   "800"
   ],
   "answer_index": 2,
   "explanation": "Energy is power multiplied by time.",
@@ -505,7 +505,7 @@
    "3000",
    "6000",
    "1504",
-   "375"
+   "12000"
   ],
   "answer_index": 1,
   "explanation": "Energy is power multiplied by time.",
@@ -519,9 +519,9 @@
   "question": "A charge of 45 coulombs passes a point in 5 seconds. What is the average current in amperes?",
   "options": [
    "9",
-   "225",
-   "4.5",
-   "50"
+   "50",
+   "8",
+   "18"
   ],
   "answer_index": 0,
   "explanation": "Current is charge divided by time.",
@@ -536,7 +536,7 @@
   "options": [
    "4",
    "16",
-   "2",
+   "14",
    "10"
   ],
   "answer_index": 0,
@@ -550,10 +550,10 @@
   "difficulty": "easy",
   "question": "A charge of 6 coulombs is moved through a potential difference of 5 volts. How much energy is transferred in joules?",
   "options": [
-   "11",
    "15",
+   "60",
    "30",
-   "0.8333"
+   "11"
   ],
   "answer_index": 2,
   "explanation": "Energy is charge multiplied by the potential difference.",
@@ -584,8 +584,8 @@
   "options": [
    "3",
    "1.5",
-   "30",
-   "3000"
+   "13",
+   "30"
   ],
   "answer_index": 0,
   "explanation": "Watts times hours divided by a thousand gives kilowatt hours.",
@@ -598,9 +598,9 @@
   "difficulty": "medium",
   "question": "With 500 watts for 6 hours, what is the energy in kilowatt hours?",
   "options": [
-   "3000",
    "30",
-   "0.5",
+   "6",
+   "4",
    "3"
   ],
   "answer_index": 3,
@@ -615,9 +615,9 @@
   "question": "A current of 0.5 amperes flows through a resistance of 20 ohms. What power is dissipated in watts?",
   "options": [
    "10",
-   "200",
+   "20",
    "5",
-   "20"
+   "6"
   ],
   "answer_index": 2,
   "explanation": "Power in a resistor is the square of the current times the resistance.",
@@ -647,9 +647,9 @@
   "question": "A voltage of 9 volts appears across 3 ohms. What power is dissipated in watts?",
   "options": [
    "27",
-   "28",
-   "243",
-   "3"
+   "54",
+   "13.5",
+   "243"
   ],
   "answer_index": 0,
   "explanation": "Power is the square of the voltage divided by the resistance.",
@@ -662,10 +662,10 @@
   "difficulty": "medium",
   "question": "With 100 volts across 25 ohms, how much power is converted to heat?",
   "options": [
-   "4",
-   "400",
    "2500",
-   "250000"
+   "400",
+   "800",
+   "200"
   ],
   "answer_index": 1,
   "explanation": "Power is the square of the voltage divided by the resistance.",
@@ -678,9 +678,9 @@
   "difficulty": "medium",
   "question": "A load uses 120 joules of energy in 10 seconds. What is its average power in watts?",
   "options": [
-   "0.08333",
-   "1200",
-   "6",
+   "11",
+   "24",
+   "13",
    "12"
   ],
   "answer_index": 3,
@@ -694,9 +694,9 @@
   "difficulty": "medium",
   "question": "With 900 joules transferred in 60 seconds, what average power results?",
   "options": [
+   "30",
    "7.5",
-   "54000",
-   "0.06667",
+   "16",
    "15"
   ],
   "answer_index": 3,
@@ -711,7 +711,7 @@
   "question": "A 12 volt source drives 4 ohms. What current flows in amperes?",
   "options": [
    "1.5",
-   "0.3333",
+   "13",
    "48",
    "3"
   ],
@@ -728,8 +728,8 @@
   "options": [
    "3",
    "6",
-   "0.1667",
-   "384"
+   "16",
+   "12"
   ],
   "answer_index": 1,
   "explanation": "Ohm's law divides the voltage by the resistance.",
@@ -742,10 +742,10 @@
   "difficulty": "hard",
   "question": "A current changes linearly from 4 to 10 amperes over a fixed interval through a 10 ohm resistor. What is the average power in watts over the interval?",
   "options": [
-   "70",
-   "490",
+   "580",
+   "1040",
    "520",
-   "580"
+   "490"
   ],
   "answer_index": 2,
   "explanation": "The mean of the squared ramp is the average of the three terms in the expansion.",
@@ -759,9 +759,9 @@
   "question": "With current changing linearly from 3 to 7 amperes through 10 ohms, what average power is dissipated?",
   "options": [
    "263.3",
-   "290",
-   "250",
-   "50"
+   "131.7",
+   "526.7",
+   "273.3"
   ],
   "answer_index": 0,
   "explanation": "The mean of the squared ramp is the average of the three terms in the expansion.",
@@ -774,10 +774,10 @@
   "difficulty": "hard",
   "question": "A device draws 60 watts from the supply and delivers 45 watts to its load. What is its efficiency in percent?",
   "options": [
-   "15",
+   "37.5",
    "75",
-   "133.3",
-   "37.5"
+   "150",
+   "15"
   ],
   "answer_index": 1,
   "explanation": "Efficiency is the delivered power divided by the supplied power.",
@@ -790,9 +790,9 @@
   "difficulty": "hard",
   "question": "With 400 watts in and 320 watts out, what efficiency does the device show?",
   "options": [
-   "81",
+   "120",
    "80",
-   "40",
+   "160",
    "125"
   ],
   "answer_index": 1,
@@ -808,7 +808,7 @@
   "options": [
    "3",
    "48",
-   "0.3333",
+   "13",
    "1.5"
   ],
   "answer_index": 0,
@@ -823,9 +823,9 @@
   "question": "With 24 volts across 6 ohms, what current results?",
   "options": [
    "4",
-   "144",
-   "2",
-   "0.25"
+   "14",
+   "8",
+   "2"
   ],
   "answer_index": 0,
   "explanation": "Ohm's law divides the voltage by the resistance.",
@@ -839,9 +839,9 @@
   "question": "A current of 2 amperes flows through 5 ohms. What voltage appears across it?",
   "options": [
    "10",
-   "0.4",
-   "2.5",
-   "20"
+   "20",
+   "11",
+   "12"
   ],
   "answer_index": 0,
   "explanation": "The voltage is the product of current and resistance.",
@@ -855,9 +855,9 @@
   "question": "With 3 amperes through 4 ohms, what potential difference develops?",
   "options": [
    "12",
-   "0.75",
    "24",
-   "1.333"
+   "11",
+   "13"
   ],
   "answer_index": 0,
   "explanation": "The voltage is the product of current and resistance.",
@@ -871,9 +871,9 @@
   "question": "A component drops 12 volts while carrying 3 amperes. What is its resistance in ohms?",
   "options": [
    "4",
-   "2",
-   "36",
-   "0.25"
+   "0.25",
+   "14",
+   "36"
   ],
   "answer_index": 0,
   "explanation": "Resistance is voltage divided by current.",
@@ -887,9 +887,9 @@
   "question": "With 20 volts across it at 4 amperes, what resistance does the element show?",
   "options": [
    "5",
-   "2.5",
-   "80",
-   "0.2"
+   "15",
+   "10",
+   "80"
   ],
   "answer_index": 0,
   "explanation": "Resistance is voltage divided by current.",
@@ -902,7 +902,7 @@
   "difficulty": "easy",
   "question": "A resistor has a conductance of 0.25 siemens. What is its resistance in ohms?",
   "options": [
-   "0.25",
+   "14",
    "8",
    "2",
    "4"
@@ -918,9 +918,9 @@
   "difficulty": "easy",
   "question": "With 0.5 siemens of conductance, what resistance does the element have?",
   "options": [
-   "0.5",
-   "1",
+   "12",
    "4",
+   "0.5",
    "2"
   ],
   "answer_index": 3,
@@ -934,10 +934,10 @@
   "difficulty": "easy",
   "question": "A wire of resistivity 1.7e-08 ohm metres has length 2.0 metres and cross section 1e-06 square metres. What is its resistance in ohms?",
   "options": [
-   "8.5e-15",
    "0.017",
+   "0.051",
    "0.034",
-   "3.4e-14"
+   "0.068"
   ],
   "answer_index": 2,
   "explanation": "Resistance is resistivity times length divided by area.",
@@ -950,10 +950,10 @@
   "difficulty": "easy",
   "question": "With resistivity 2.8e-08, length 1.0 and area 1e-06, what resistance does the wire have?",
   "options": [
-   "2.8e-14",
+   "0.014",
    "0.028",
-   "1.028",
-   "0.014"
+   "0.042",
+   "0.056"
   ],
   "answer_index": 1,
   "explanation": "Resistance is resistivity times length divided by area.",
@@ -966,10 +966,10 @@
   "difficulty": "medium",
   "question": "A resistor of 4 ohms is connected in series with 6 ohms. What is the total resistance?",
   "options": [
-   "24",
+   "11",
    "10",
-   "2",
-   "2.4"
+   "20",
+   "24"
   ],
   "answer_index": 1,
   "explanation": "Series resistances add directly.",
@@ -982,9 +982,9 @@
   "difficulty": "medium",
   "question": "Two resistors of 10 and 15 ohms in series give what equivalent resistance?",
   "options": [
-   "5",
+   "50",
+   "35",
    "150",
-   "6",
    "25"
   ],
   "answer_index": 3,
@@ -998,9 +998,9 @@
   "difficulty": "medium",
   "question": "A resistor of 4 ohms is in parallel with 6 ohms. What is the equivalent resistance?",
   "options": [
-   "10",
-   "24",
-   "5",
+   "12.4",
+   "4.8",
+   "1.2",
    "2.4"
   ],
   "answer_index": 3,
@@ -1014,8 +1014,8 @@
   "difficulty": "medium",
   "question": "Two resistors of 10 and 10 ohms in parallel give what resistance?",
   "options": [
+   "15",
    "10",
-   "100",
    "20",
    "5"
   ],
@@ -1030,9 +1030,9 @@
   "difficulty": "medium",
   "question": "A copper wire of resistance 100 ohms at 20 degrees celsius is heated. How many ohms does a temperature rise of 50 degrees add with a coefficient of 0.004 per degree?",
   "options": [
+   "30",
    "10",
-   "0.4",
-   "5000",
+   "40",
    "20"
   ],
   "answer_index": 3,
@@ -1046,10 +1046,10 @@
   "difficulty": "medium",
   "question": "With a 50 ohm wire at 60 degrees and a coefficient of 0.004, what resistance change does a 50 degree rise produce?",
   "options": [
-   "2500",
-   "0.2",
+   "11",
+   "20",
    "10",
-   "5"
+   "12"
   ],
   "answer_index": 2,
   "explanation": "The change is the coefficient times the temperature rise times the original resistance.",
@@ -1062,10 +1062,10 @@
   "difficulty": "medium",
   "question": "A current of 2 amperes flows through a cross section of 1e-06 square metres. What is the current density in amperes per square metre?",
   "options": [
-   "1000000",
+   "3000000",
    "2000000",
-   "2e-6",
-   "5e-7"
+   "1000000",
+   "4000000"
   ],
   "answer_index": 1,
   "explanation": "Current density is current divided by cross sectional area.",
@@ -1078,10 +1078,10 @@
   "difficulty": "medium",
   "question": "With 5 amperes over 2e-06 square metres, what current density results?",
   "options": [
-   "1e-5",
-   "2500000",
    "1250000",
-   "4e-7"
+   "2500000",
+   "3750000",
+   "5000000"
   ],
   "answer_index": 1,
   "explanation": "Current density is current divided by cross sectional area.",
@@ -1096,8 +1096,8 @@
   "options": [
    "48",
    "36",
-   "3",
-   "576"
+   "576",
+   "72"
   ],
   "answer_index": 1,
   "explanation": "The power is the square of the voltage over the resistance.",
@@ -1110,10 +1110,10 @@
   "difficulty": "medium",
   "question": "With 24 volts across 6 ohms, what power is lost in the resistor?",
   "options": [
-   "4",
-   "3456",
+   "144",
+   "106",
    "96",
-   "144"
+   "192"
   ],
   "answer_index": 2,
   "explanation": "The power is the square of the voltage over the resistance.",
@@ -1128,7 +1128,7 @@
   "options": [
    "20",
    "25",
-   "12.5",
+   "6",
    "5"
   ],
   "answer_index": 3,
@@ -1143,7 +1143,7 @@
   "question": "With a 50 watt rating on 2 ohms, what current limit applies?",
   "options": [
    "5",
-   "12.5",
+   "15",
    "10",
    "25"
   ],
@@ -1160,7 +1160,7 @@
   "options": [
    "25",
    "6",
-   "12.5",
+   "10",
    "5"
   ],
   "answer_index": 3,
@@ -1174,10 +1174,10 @@
   "difficulty": "hard",
   "question": "A resistor rated 100 watts has resistance 4 ohms. What is the largest voltage it can take in volts?",
   "options": [
+   "40",
    "25",
-   "400",
    "20",
-   "5"
+   "400"
   ],
   "answer_index": 2,
   "explanation": "The voltage limit comes from power equal to voltage squared over resistance.",
@@ -1190,9 +1190,9 @@
   "difficulty": "hard",
   "question": "With 50 watts allowed over 2 ohms, what voltage limit applies?",
   "options": [
-   "25",
-   "5",
+   "20",
    "100",
+   "25",
    "10"
   ],
   "answer_index": 3,
@@ -1206,9 +1206,9 @@
   "difficulty": "hard",
   "question": "A resistor rated 25 watts has resistance 1 ohm. What is the largest voltage it can take in volts?",
   "options": [
-   "15",
-   "5",
    "6",
+   "5",
+   "10",
    "25"
   ],
   "answer_index": 1,
@@ -1222,10 +1222,10 @@
   "difficulty": "hard",
   "question": "A copper wire of length 10 metres and diameter 0.001 metres carries current. If the diameter doubles, by what factor does the resistance change?",
   "options": [
-   "4",
-   "0.5",
+   "1.25",
+   "0.125",
    "0.25",
-   "2"
+   "0.375"
   ],
   "answer_index": 2,
   "explanation": "Resistance falls with the square of the diameter, so doubling quarters it.",
@@ -1238,9 +1238,9 @@
   "difficulty": "hard",
   "question": "Doubling the diameter of a 20 metre wire of 0.002 metres changes its resistance by what factor?",
   "options": [
-   "4",
-   "2",
-   "0.5",
+   "2.25",
+   "1.25",
+   "0.125",
    "0.25"
   ],
   "answer_index": 3,
@@ -1255,9 +1255,9 @@
   "question": "A resistor of 1.5 ohms has 9 volts across it. What current flows in amperes?",
   "options": [
    "6",
-   "3",
-   "0.1667",
-   "13.5"
+   "13.5",
+   "16",
+   "12"
   ],
   "answer_index": 0,
   "explanation": "Ohm's law divides the voltage by the resistance.",
@@ -1270,10 +1270,10 @@
   "difficulty": "easy",
   "question": "With 120 volts across 40 ohms, what current results?",
   "options": [
+   "4.5",
    "1.5",
-   "0.3333",
    "3",
-   "4800"
+   "13"
   ],
   "answer_index": 2,
   "explanation": "Ohm's law divides the voltage by the resistance.",
@@ -1286,10 +1286,10 @@
   "difficulty": "easy",
   "question": "A current of 0.5 amperes flows through 12 ohms. What voltage appears across it?",
   "options": [
-   "12",
-   "0.04167",
+   "16",
+   "24",
    "6",
-   "24"
+   "12"
   ],
   "answer_index": 2,
   "explanation": "The voltage is the product of current and resistance.",
@@ -1318,10 +1318,10 @@
   "difficulty": "easy",
   "question": "A component drops 5 volts while carrying 0.5 amperes. What is its resistance in ohms?",
   "options": [
-   "2.5",
-   "5",
+   "20",
+   "11",
    "10",
-   "0.1"
+   "2.5"
   ],
   "answer_index": 2,
   "explanation": "Resistance is voltage divided by current.",
@@ -1335,9 +1335,9 @@
   "question": "With 100 volts across it at 2 amperes, what resistance does the element show?",
   "options": [
    "25",
-   "200",
+   "100",
    "50",
-   "0.02"
+   "200"
   ],
   "answer_index": 2,
   "explanation": "Resistance is voltage divided by current.",
@@ -1350,10 +1350,10 @@
   "difficulty": "easy",
   "question": "A resistor has a conductance of 0.05 siemens. What is its resistance in ohms?",
   "options": [
-   "10",
+   "30",
    "20",
-   "40",
-   "0.05"
+   "10",
+   "40"
   ],
   "answer_index": 1,
   "explanation": "Resistance is the reciprocal of conductance.",
@@ -1366,10 +1366,10 @@
   "difficulty": "easy",
   "question": "With 0.2 siemens of conductance, what resistance does the element have?",
   "options": [
-   "2.5",
+   "0",
    "5",
-   "10",
-   "0.2"
+   "15",
+   "10"
   ],
   "answer_index": 1,
   "explanation": "Resistance is the reciprocal of conductance.",
@@ -1382,9 +1382,9 @@
   "difficulty": "easy",
   "question": "A wire of resistivity 1e-07 ohm metres has length 4.0 metres and cross section 2e-06 square metres. What is its resistance in ohms?",
   "options": [
-   "5e-14",
    "0.1",
-   "8e-13",
+   "1.2",
+   "0.4",
    "0.2"
   ],
   "answer_index": 3,
@@ -1399,9 +1399,9 @@
   "question": "With resistivity 5e-08, length 3.0 and area 1e-06, what resistance does the wire have?",
   "options": [
    "0.15",
-   "1.667e-14",
    "0.075",
-   "1.5e-13"
+   "2.15",
+   "1.15"
   ],
   "answer_index": 0,
   "explanation": "Resistance is resistivity times length divided by area.",
@@ -1414,10 +1414,10 @@
   "difficulty": "medium",
   "question": "A resistor of 2 ohms is connected in series with 8 ohms. What is the total resistance?",
   "options": [
-   "1.6",
+   "16",
    "10",
-   "6",
-   "16"
+   "20",
+   "11"
   ],
   "answer_index": 1,
   "explanation": "Series resistances add directly.",
@@ -1431,9 +1431,9 @@
   "question": "Two resistors of 5 and 20 ohms in series give what equivalent resistance?",
   "options": [
    "15",
-   "100",
+   "50",
    "25",
-   "4"
+   "100"
   ],
   "answer_index": 2,
   "explanation": "Series resistances add directly.",
@@ -1447,9 +1447,9 @@
   "question": "A resistor of 3 ohms is in parallel with 6 ohms. What is the equivalent resistance?",
   "options": [
    "2",
-   "9",
    "18",
-   "4.5"
+   "12",
+   "9"
   ],
   "answer_index": 0,
   "explanation": "The reciprocal of the parallel value is the sum of the reciprocals.",
@@ -1464,7 +1464,7 @@
   "options": [
    "4",
    "12.5",
-   "100",
+   "14",
    "25"
   ],
   "answer_index": 0,
@@ -1478,9 +1478,9 @@
   "difficulty": "medium",
   "question": "A copper wire of resistance 200 ohms at 10 degrees celsius is heated. How many ohms does a temperature rise of 50 degrees add with a coefficient of 0.004 per degree?",
   "options": [
+   "60",
+   "80",
    "20",
-   "10000",
-   "0.8",
    "40"
   ],
   "answer_index": 3,
@@ -1494,10 +1494,10 @@
   "difficulty": "medium",
   "question": "With a 25 ohm wire at 40 degrees and a coefficient of 0.004, what resistance change does a 50 degree rise produce?",
   "options": [
-   "2.5",
-   "1250",
+   "6",
+   "15",
    "5",
-   "0.1"
+   "10"
   ],
   "answer_index": 2,
   "explanation": "The change is the coefficient times the temperature rise times the original resistance.",
@@ -1510,10 +1510,10 @@
   "difficulty": "medium",
   "question": "A current of 0.5 amperes flows through a cross section of 5e-07 square metres. What is the current density in amperes per square metre?",
   "options": [
-   "1e-6",
+   "1500000",
    "1000000",
-   "500000",
-   "2.5e-7"
+   "1000010",
+   "2000000"
   ],
   "answer_index": 1,
   "explanation": "Current density is current divided by cross sectional area.",
@@ -1526,9 +1526,9 @@
   "difficulty": "medium",
   "question": "With 10 amperes over 4e-06 square metres, what current density results?",
   "options": [
-   "4e-5",
-   "4e-7",
    "1250000",
+   "5000000",
+   "3750000",
    "2500000"
   ],
   "answer_index": 3,
@@ -1542,10 +1542,10 @@
   "difficulty": "medium",
   "question": "A 5 ohm resistor has 10 volts across it. How much power does it dissipate in watts?",
   "options": [
+   "40",
    "50",
-   "2",
    "20",
-   "500"
+   "10"
   ],
   "answer_index": 2,
   "explanation": "The power is the square of the voltage over the resistance.",
@@ -1558,10 +1558,10 @@
   "difficulty": "medium",
   "question": "With 36 volts across 9 ohms, what power is lost in the resistor?",
   "options": [
-   "4",
-   "144",
    "324",
-   "11664"
+   "144",
+   "288",
+   "216"
   ],
   "answer_index": 1,
   "explanation": "The power is the square of the voltage over the resistance.",
@@ -1577,7 +1577,7 @@
    "5",
    "25",
    "40",
-   "12.5"
+   "10"
   ],
   "answer_index": 0,
   "explanation": "The current limit follows from power equal to current squared times resistance.",
@@ -1590,9 +1590,9 @@
   "difficulty": "hard",
   "question": "With 400 watts allowed over 16 ohms, what voltage limit applies?",
   "options": [
-   "6400",
+   "120",
    "80",
-   "5",
+   "160",
    "25"
   ],
   "answer_index": 1,
@@ -1606,10 +1606,10 @@
   "difficulty": "easy",
   "question": "Resistors of 2 and 3 ohms are in series across 10 volts. What voltage appears across the 3 ohm resistor?",
   "options": [
+   "12",
    "15",
-   "10",
    "6",
-   "4"
+   "10"
   ],
   "answer_index": 2,
   "explanation": "The voltage divides in proportion to the resistances.",
@@ -1622,10 +1622,10 @@
   "difficulty": "easy",
   "question": "In a series pair of 4 and 6 ohms fed by 20 volts, what drop appears across the second one?",
   "options": [
+   "24",
    "30",
-   "20",
    "12",
-   "8"
+   "20"
   ],
   "answer_index": 2,
   "explanation": "The voltage divides in proportion to the resistances.",
@@ -1639,7 +1639,7 @@
   "question": "2 equal resistors of 10 ohms are connected in parallel. What is the equivalent resistance?",
   "options": [
    "20",
-   "2.5",
+   "15",
    "5",
    "10"
   ],
@@ -1654,7 +1654,7 @@
   "difficulty": "easy",
   "question": "With 3 resistors of 12 ohms each in parallel, what single value results?",
   "options": [
-   "2",
+   "14",
    "4",
    "12",
    "36"
@@ -1670,10 +1670,10 @@
   "difficulty": "easy",
   "question": "2 equal resistors of 10 ohms are in series. What is the total resistance?",
   "options": [
-   "10",
-   "20",
    "40",
-   "5"
+   "20",
+   "30",
+   "10"
   ],
   "answer_index": 1,
   "explanation": "Series resistances add, so equal ones multiply by the count.",
@@ -1686,9 +1686,9 @@
   "difficulty": "easy",
   "question": "With 3 series resistors of 12 ohms, what total results?",
   "options": [
-   "12",
-   "4",
    "72",
+   "12",
+   "18",
    "36"
   ],
   "answer_index": 3,
@@ -1702,10 +1702,10 @@
   "difficulty": "easy",
   "question": "A current of 3 amperes enters a parallel pair of 2 and 4 ohms. What current flows in the 4 ohm branch?",
   "options": [
-   "2",
+   "0",
    "1",
-   "6",
-   "3"
+   "0.5",
+   "11"
   ],
   "answer_index": 1,
   "explanation": "Current divides in inverse proportion to the branch resistances.",
@@ -1718,10 +1718,10 @@
   "difficulty": "easy",
   "question": "With 6 amperes split between 3 and 6 ohms, what current does the second branch carry?",
   "options": [
+   "6",
    "12",
-   "4",
    "2",
-   "6"
+   "4"
   ],
   "answer_index": 2,
   "explanation": "Current divides in inverse proportion to the branch resistances.",
@@ -1734,10 +1734,10 @@
   "difficulty": "easy",
   "question": "Three equal resistors of 3 ohms form a delta network. What resistance does each branch of the equivalent wye have?",
   "options": [
-   "3",
-   "9",
+   "11",
+   "-1",
    "1",
-   "1.5"
+   "9"
   ],
   "answer_index": 2,
   "explanation": "A balanced delta converts to a wye with one third of each arm.",
@@ -1766,10 +1766,10 @@
   "difficulty": "medium",
   "question": "Three resistors of 2, 3 and 4 ohms are in series across 24 volts. What current flows?",
   "options": [
-   "216",
+   "1.333",
    "2.667",
-   "12",
-   "1"
+   "0.6667",
+   "5.333"
   ],
   "answer_index": 1,
   "explanation": "The series total sets the current through every element.",
@@ -1782,10 +1782,10 @@
   "difficulty": "medium",
   "question": "With 1, 2 and 3 ohms in series on 24 volts, what current results?",
   "options": [
-   "144",
+   "14",
    "4",
    "24",
-   "5"
+   "8"
   ],
   "answer_index": 1,
   "explanation": "The series total sets the current through every element.",
@@ -1799,9 +1799,9 @@
   "question": "Resistors of 10 and 20 ohms are in series across 12 volts. What power is dissipated in the 10 ohm resistor?",
   "options": [
    "1.6",
-   "14.4",
    "3.2",
-   "4"
+   "14.4",
+   "0.8"
   ],
   "answer_index": 0,
   "explanation": "The shared current squared times the resistance gives the power.",
@@ -1814,10 +1814,10 @@
   "difficulty": "medium",
   "question": "With 6 and 3 ohms in series on 12 volts, what power appears in the first resistor?",
   "options": [
-   "5.333",
+   "0.6667",
    "10.67",
-   "24",
-   "8"
+   "5.333",
+   "21.33"
   ],
   "answer_index": 1,
   "explanation": "The shared current squared times the resistance gives the power.",
@@ -1831,8 +1831,8 @@
   "question": "A 6 ohm resistor is in series with a parallel pair of 6 and 6 ohms. What is the total resistance?",
   "options": [
    "18",
+   "11",
    "10",
-   "4",
    "9"
   ],
   "answer_index": 3,
@@ -1846,9 +1846,9 @@
   "difficulty": "medium",
   "question": "With 4 ohms in series with the parallel pair 4 and 2, what equivalent resistance results?",
   "options": [
-   "1.6",
+   "2.667",
    "6.333",
-   "10",
+   "10.67",
    "5.333"
   ],
   "answer_index": 3,
@@ -1863,8 +1863,8 @@
   "question": "A delta network has arms of 6, 6 and 6 ohms. In the equivalent wye each arm is what value?",
   "options": [
    "2",
-   "3",
    "6",
+   "12",
    "18"
   ],
   "answer_index": 0,
@@ -1878,7 +1878,7 @@
   "difficulty": "medium",
   "question": "For the balanced delta of 9 ohms, what wye arm resistance results?",
   "options": [
-   "9",
+   "13",
    "3",
    "27",
    "4.5"
@@ -1895,9 +1895,9 @@
   "question": "A 2 ohm resistor is in series with a parallel pair of 3 and 6 ohms across 12 volts. What current leaves the source?",
   "options": [
    "3",
-   "1.091",
-   "6",
-   "132"
+   "13",
+   "1.5",
+   "4.5"
   ],
   "answer_index": 0,
   "explanation": "The total resistance sets the source current.",
@@ -1910,9 +1910,9 @@
   "difficulty": "medium",
   "question": "With 4 in series with 4 parallel 2 on 10 volts, what source current flows?",
   "options": [
-   "100",
-   "2.5",
-   "1",
+   "0.875",
+   "2.875",
+   "0.9375",
    "1.875"
   ],
   "answer_index": 3,
@@ -1926,10 +1926,10 @@
   "difficulty": "hard",
   "question": "A ladder starts with 1 ohm in series, then 2 ohms in parallel, then 2 ohms in series, then 1 ohm in parallel to the return. What is the input resistance?",
   "options": [
-   "6",
+   "12.2",
    "0.3333",
    "2.2",
-   "3"
+   "4.4"
   ],
   "answer_index": 2,
   "explanation": "The far end is reduced first and the reduction walks back toward the source.",
@@ -1942,10 +1942,10 @@
   "difficulty": "hard",
   "question": "For the ladder 2 series, 2 shunt, 2 series, 2 shunt, what input resistance appears?",
   "options": [
-   "0.5",
-   "5",
+   "1.667",
+   "4.333",
    "3.333",
-   "8"
+   "6.667"
   ],
   "answer_index": 2,
   "explanation": "The far end is reduced first and the reduction walks back toward the source.",
@@ -1959,9 +1959,9 @@
   "question": "A ladder starts with 3 ohms in series, then 3 ohms in parallel, then 3 ohms in series, then 3 ohms in parallel to the return. What is the input resistance?",
   "options": [
    "5",
-   "7.5",
+   "15",
    "12",
-   "0.75"
+   "10"
   ],
   "answer_index": 0,
   "explanation": "The far end is reduced first and the reduction walks back toward the source.",
@@ -1974,10 +1974,10 @@
   "difficulty": "hard",
   "question": "A bridge has four equal arms of 2 ohms and one cross arm of 2 ohms. Is the bridge balanced when the cross arm is removed?",
   "options": [
-   "half the supply current flows in it",
+   "the bridge burns out",
    "no current flows in it",
-   "the arms carry no current",
-   "the bridge burns out"
+   "half the supply current flows in it",
+   "the arms carry no current"
   ],
   "answer_index": 1,
   "explanation": "Equal ratios on both sides keep the midpoints at the same potential, so the cross element carries nothing.",
@@ -1991,9 +1991,9 @@
   "question": "With four equal 4 ohm arms and a cross element, what happens to the current in the cross arm?",
   "options": [
    "no current flows in it",
+   "half the supply current flows in it",
    "the arms carry no current",
-   "the bridge burns out",
-   "half the supply current flows in it"
+   "the bridge burns out"
   ],
   "answer_index": 0,
   "explanation": "Equal ratios on both sides keep the midpoints at the same potential, so the cross element carries nothing.",
@@ -2006,10 +2006,10 @@
   "difficulty": "hard",
   "question": "A wye network has arms of 6, 6 and 6 ohms. In the equivalent delta each side is what value?",
   "options": [
-   "2",
-   "18",
    "12",
-   "6"
+   "18",
+   "19",
+   "36"
   ],
   "answer_index": 1,
   "explanation": "A balanced wye converts to a delta with three times each arm.",
@@ -2022,10 +2022,10 @@
   "difficulty": "hard",
   "question": "For the balanced wye of 3 ohms, what delta side resistance results?",
   "options": [
-   "6",
-   "1",
+   "11",
+   "18",
    "9",
-   "3"
+   "10"
   ],
   "answer_index": 2,
   "explanation": "A balanced wye converts to a delta with three times each arm.",
@@ -2038,10 +2038,10 @@
   "difficulty": "easy",
   "question": "Resistors of 1 and 4 ohms are in series across 15 volts. What voltage appears across the 4 ohm resistor?",
   "options": [
-   "60",
+   "24",
    "12",
-   "15",
-   "3"
+   "60",
+   "15"
   ],
   "answer_index": 1,
   "explanation": "The voltage divides in proportion to the resistances.",
@@ -2054,10 +2054,10 @@
   "difficulty": "easy",
   "question": "In a series pair of 5 and 5 ohms fed by 12 volts, what drop appears across the second one?",
   "options": [
-   "7",
+   "3",
    "12",
    "6",
-   "16"
+   "7"
   ],
   "answer_index": 2,
   "explanation": "The voltage divides in proportion to the resistances.",
@@ -2071,9 +2071,9 @@
   "question": "4 equal resistors of 6 ohms are connected in parallel. What is the equivalent resistance?",
   "options": [
    "1.5",
+   "2.5",
    "0.75",
-   "24",
-   "6"
+   "2.25"
   ],
   "answer_index": 0,
   "explanation": "Equal parallel resistors divide the value by the count.",
@@ -2086,9 +2086,9 @@
   "difficulty": "easy",
   "question": "With 5 resistors of 20 ohms each in parallel, what single value results?",
   "options": [
+   "8",
    "2",
    "20",
-   "100",
    "4"
   ],
   "answer_index": 3,
@@ -2103,9 +2103,9 @@
   "question": "4 equal resistors of 6 ohms are in series. What is the total resistance?",
   "options": [
    "24",
-   "48",
-   "6",
-   "1.5"
+   "36",
+   "12",
+   "48"
   ],
   "answer_index": 0,
   "explanation": "Series resistances add, so equal ones multiply by the count.",
@@ -2119,9 +2119,9 @@
   "question": "With 5 series resistors of 20 ohms, what total results?",
   "options": [
    "100",
-   "4",
-   "20",
-   "200"
+   "200",
+   "150",
+   "110"
   ],
   "answer_index": 0,
   "explanation": "Series resistances add, so equal ones multiply by the count.",
@@ -2134,8 +2134,8 @@
   "difficulty": "easy",
   "question": "A current of 2 amperes enters a parallel pair of 5 and 5 ohms. What current flows in the 5 ohm branch?",
   "options": [
+   "0",
    "2",
-   "1.1",
    "11",
    "1"
   ],
@@ -2150,10 +2150,10 @@
   "difficulty": "easy",
   "question": "With 9 amperes split between 6 and 3 ohms, what current does the second branch carry?",
   "options": [
-   "3",
+   "12",
    "4.5",
    "6",
-   "9"
+   "16"
   ],
   "answer_index": 2,
   "explanation": "Current divides in inverse proportion to the branch resistances.",
@@ -2168,7 +2168,7 @@
   "options": [
    "3",
    "27",
-   "9",
+   "13",
    "4.5"
   ],
   "answer_index": 0,
@@ -2199,9 +2199,9 @@
   "question": "Three resistors of 4, 4 and 8 ohms are in series across 24 volts. What current flows?",
   "options": [
    "1.5",
-   "6",
-   "384",
-   "0.1875"
+   "0.75",
+   "11.5",
+   "2.25"
   ],
   "answer_index": 0,
   "explanation": "The series total sets the current through every element.",
@@ -2214,10 +2214,10 @@
   "difficulty": "medium",
   "question": "With 6, 3 and 9 ohms in series on 24 volts, what current results?",
   "options": [
-   "432",
-   "4",
+   "0.3333",
+   "0.1481",
    "1.333",
-   "0.1481"
+   "0.6667"
   ],
   "answer_index": 2,
   "explanation": "The series total sets the current through every element.",
@@ -2230,9 +2230,9 @@
   "difficulty": "medium",
   "question": "Resistors of 12 and 4 ohms are in series across 12 volts. What power is dissipated in the 12 ohm resistor?",
   "options": [
-   "12",
-   "9",
+   "10.12",
    "2.25",
+   "3.375",
    "6.75"
   ],
   "answer_index": 3,
@@ -2247,9 +2247,9 @@
   "question": "With 9 and 18 ohms in series on 12 volts, what power appears in the first resistor?",
   "options": [
    "1.778",
-   "16",
-   "4",
-   "3.556"
+   "0.7778",
+   "3.556",
+   "0.8889"
   ],
   "answer_index": 0,
   "explanation": "The shared current squared times the resistance gives the power.",
@@ -2262,10 +2262,10 @@
   "difficulty": "medium",
   "question": "A 3 ohm resistor is in series with a parallel pair of 6 and 2 ohms. What is the total resistance?",
   "options": [
-   "11",
-   "5.5",
+   "2.25",
+   "14.5",
    "4.5",
-   "1.636"
+   "6.75"
   ],
   "answer_index": 2,
   "explanation": "The parallel pair is reduced first and then added to the series element.",
@@ -2278,8 +2278,8 @@
   "difficulty": "medium",
   "question": "With 8 ohms in series with the parallel pair 8 and 4, what equivalent resistance results?",
   "options": [
-   "20",
-   "3.2",
+   "0.6667",
+   "5.333",
    "21.33",
    "10.67"
   ],
@@ -2294,8 +2294,8 @@
   "difficulty": "medium",
   "question": "A delta network has arms of 12, 12 and 12 ohms. In the equivalent wye each arm is what value?",
   "options": [
+   "8",
    "6",
-   "12",
    "36",
    "4"
   ],
@@ -2310,10 +2310,10 @@
   "difficulty": "medium",
   "question": "For the balanced delta of 3 ohms, what wye arm resistance results?",
   "options": [
-   "1.5",
-   "1",
    "9",
-   "3"
+   "1",
+   "-1",
+   "11"
   ],
   "answer_index": 1,
   "explanation": "The balanced conversion gives one third of the delta arm.",
@@ -2326,9 +2326,9 @@
   "difficulty": "medium",
   "question": "A 3 ohm resistor is in series with a parallel pair of 6 and 2 ohms across 9 volts. What current leaves the source?",
   "options": [
-   "99",
    "3",
    "0.8182",
+   "12",
    "2"
   ],
   "answer_index": 3,
@@ -2342,9 +2342,9 @@
   "difficulty": "medium",
   "question": "With 5 in series with 10 parallel 10 on 20 volts, what source current flows?",
   "options": [
-   "500",
+   "1",
    "4",
-   "0.8",
+   "12",
    "2"
   ],
   "answer_index": 3,
@@ -2359,9 +2359,9 @@
   "question": "For the ladder 4 series, 4 shunt, 4 series, 4 shunt, what input resistance appears?",
   "options": [
    "6.667",
-   "16",
-   "10",
-   "1"
+   "13.33",
+   "7.667",
+   "3.333"
   ],
   "answer_index": 0,
   "explanation": "The far end is reduced first and the reduction walks back toward the source.",
@@ -2374,9 +2374,9 @@
   "difficulty": "hard",
   "question": "A bridge has four equal arms of 6 ohms and one cross arm of 6 ohms. Is the bridge balanced when the cross arm is removed?",
   "options": [
+   "the arms carry no current",
    "the bridge burns out",
    "half the supply current flows in it",
-   "the arms carry no current",
    "no current flows in it"
   ],
   "answer_index": 3,
@@ -2391,9 +2391,9 @@
   "question": "With four equal 8 ohm arms and a cross element, what happens to the current in the cross arm?",
   "options": [
    "no current flows in it",
-   "the bridge burns out",
    "the arms carry no current",
-   "half the supply current flows in it"
+   "half the supply current flows in it",
+   "the bridge burns out"
   ],
   "answer_index": 0,
   "explanation": "Equal ratios on both sides keep the midpoints at the same potential, so the cross element carries nothing.",
@@ -2406,9 +2406,9 @@
   "difficulty": "easy",
   "question": "A circuit has 3 principal nodes. How many independent nodal equations are needed?",
   "options": [
-   "1",
-   "3",
    "4",
+   "12",
+   "3",
    "2"
   ],
   "answer_index": 3,
@@ -2422,10 +2422,10 @@
   "difficulty": "easy",
   "question": "With 4 principal nodes, how many nodal equations does the analysis require?",
   "options": [
-   "2",
    "5",
+   "4",
    "3",
-   "4"
+   "13"
   ],
   "answer_index": 2,
   "explanation": "One node is taken as the reference, so the rest give the equations.",
@@ -2438,9 +2438,9 @@
   "difficulty": "easy",
   "question": "A planar circuit has 3 independent loops. How many mesh equations are needed?",
   "options": [
-   "2",
-   "6",
+   "13",
    "4",
+   "2",
    "3"
   ],
   "answer_index": 3,
@@ -2454,10 +2454,10 @@
   "difficulty": "easy",
   "question": "With 4 meshes, how many mesh current equations must be written?",
   "options": [
+   "3",
    "5",
-   "8",
    "4",
-   "3"
+   "14"
   ],
   "answer_index": 2,
   "explanation": "Each mesh contributes one equation.",
@@ -2470,10 +2470,10 @@
   "difficulty": "easy",
   "question": "Two currents of 3 and 2 amperes enter a node and no current leaves. What is the algebraic sum of currents at the node?",
   "options": [
-   "6",
+   "15",
    "5",
    "0",
-   "1"
+   "10"
   ],
   "answer_index": 1,
   "explanation": "All currents entering must leave, so the sum of the entering values is the leaving current.",
@@ -2486,9 +2486,9 @@
   "difficulty": "easy",
   "question": "With 5 and 4 amperes entering a node, what does Kirchhoff's current law give for the sum?",
   "options": [
-   "1",
-   "0",
    "20",
+   "10",
+   "18",
    "9"
   ],
   "answer_index": 3,
@@ -2504,7 +2504,7 @@
   "options": [
    "17",
    "60",
-   "-7",
+   "0",
    "7"
   ],
   "answer_index": 3,
@@ -2518,7 +2518,7 @@
   "difficulty": "easy",
   "question": "With 9 and 4 volts in opposition around a loop, what net voltage drives the current?",
   "options": [
-   "-5",
+   "6",
    "13",
    "5",
    "36"
@@ -2534,10 +2534,10 @@
   "difficulty": "easy",
   "question": "A network has 3 nodes and 5 branches. How many independent loop equations exist?",
   "options": [
-   "5",
    "2",
+   "7",
    "3",
-   "7"
+   "13"
   ],
   "answer_index": 2,
   "explanation": "Branches minus nodes plus one counts the independent loops.",
@@ -2550,10 +2550,10 @@
   "difficulty": "easy",
   "question": "With 4 nodes and 6 branches, how many independent loops does the circuit have?",
   "options": [
-   "9",
-   "4",
+   "13",
+   "6",
    "3",
-   "6"
+   "9"
   ],
   "answer_index": 2,
   "explanation": "Branches minus nodes plus one counts the independent loops.",
@@ -2566,9 +2566,9 @@
   "difficulty": "medium",
   "question": "A source of 12 volts feeds 2 ohms in series with a parallel pair of 4 ohms and a short. What current flows through the shorted branch?",
   "options": [
-   "0",
-   "3",
+   "16",
    "2",
+   "12",
    "6"
   ],
   "answer_index": 3,
@@ -2582,10 +2582,10 @@
   "difficulty": "medium",
   "question": "With 10 volts across 5 in series with a shorted 5, what current does the short carry?",
   "options": [
-   "0",
-   "3",
+   "1",
+   "4",
    "2",
-   "1"
+   "12"
   ],
   "answer_index": 2,
   "explanation": "A short removes the parallel branch, so only the series element limits the current.",
@@ -2598,9 +2598,9 @@
   "difficulty": "medium",
   "question": "A current of 4 amperes divides between 2 and 6 ohms. What current flows in the 2 ohm branch?",
   "options": [
-   "1.333",
-   "4",
-   "1",
+   "4.5",
+   "1.5",
+   "13",
    "3"
   ],
   "answer_index": 3,
@@ -2614,9 +2614,9 @@
   "difficulty": "medium",
   "question": "With 6 amperes shared by 3 and 3 ohms, what current does the first branch take?",
   "options": [
+   "4.5",
    "13",
-   "6",
-   "4",
+   "1.5",
    "3"
   ],
   "answer_index": 3,
@@ -2630,10 +2630,10 @@
   "difficulty": "medium",
   "question": "Two sources of 10 and 4 volts feed a node through 2 and 2 ohms respectively. Ignoring any load, what node voltage results?",
   "options": [
-   "8",
-   "7",
    "3.5",
-   "6"
+   "7",
+   "17",
+   "14"
   ],
   "answer_index": 1,
   "explanation": "Each source contributes current proportional to its voltage over its resistance.",
@@ -2646,10 +2646,10 @@
   "difficulty": "medium",
   "question": "With 12 and 6 volts behind 3 and 3 ohms meeting at a node, what voltage appears there?",
   "options": [
-   "10",
+   "11",
    "9",
-   "6",
-   "4.5"
+   "18",
+   "10"
   ],
   "answer_index": 1,
   "explanation": "Each source contributes current proportional to its voltage over its resistance.",
@@ -2662,10 +2662,10 @@
   "difficulty": "medium",
   "question": "A circuit with 4 nodes and one reference node is analysed by nodal analysis. How many unknown node voltages remain?",
   "options": [
-   "5",
-   "3",
    "4",
-   "2"
+   "3",
+   "13",
+   "5"
   ],
   "answer_index": 1,
   "explanation": "The reference node is fixed at zero volts.",
@@ -2678,10 +2678,10 @@
   "difficulty": "medium",
   "question": "With 5 nodes and one chosen as reference, how many node voltages must be solved?",
   "options": [
-   "6",
+   "5",
    "4",
-   "3",
-   "5"
+   "6",
+   "14"
   ],
   "answer_index": 1,
   "explanation": "The reference node is fixed at zero volts.",
@@ -2694,8 +2694,8 @@
   "difficulty": "medium",
   "question": "A 12 volt source drives 2 ohms in series with the parallel combination of 3 and 6 ohms. What current flows in the 3 branch?",
   "options": [
-   "4",
    "1.091",
+   "12",
    "1.333",
    "2"
   ],
@@ -2710,10 +2710,10 @@
   "difficulty": "medium",
   "question": "With 24 volts across 4 in series with 6 parallel 12, what current does the first branch carry?",
   "options": [
-   "4",
-   "2",
    "1.091",
-   "1.333"
+   "2",
+   "12",
+   "4"
   ],
   "answer_index": 1,
   "explanation": "The source current splits between the parallel branches in inverse proportion.",
@@ -2726,10 +2726,10 @@
   "difficulty": "hard",
   "question": "Two sources of 12 and 4 volts are joined by a single 2 ohm resistor with their other ends common. What current flows through the resistor?",
   "options": [
-   "2",
    "6",
+   "8",
    "4",
-   "8"
+   "14"
   ],
   "answer_index": 2,
   "explanation": "The difference of the source voltages appears across the resistor.",
@@ -2742,10 +2742,10 @@
   "difficulty": "hard",
   "question": "With 20 and 8 volts across a common 3 ohm resistor, what current circulates?",
   "options": [
-   "6.667",
+   "9.333",
    "4",
-   "2",
-   "9.333"
+   "6.667",
+   "14"
   ],
   "answer_index": 1,
   "explanation": "The difference of the source voltages appears across the resistor.",
@@ -2758,10 +2758,10 @@
   "difficulty": "hard",
   "question": "A 12 volt source feeds 2 ohms in series with two parallel branches of 4 and 4 ohms. What power is delivered by the source?",
   "options": [
-   "14.4",
-   "36",
    "120",
-   "72"
+   "36",
+   "72",
+   "14.4"
   ],
   "answer_index": 1,
   "explanation": "Source power is voltage squared over the total resistance.",
@@ -2774,9 +2774,9 @@
   "difficulty": "hard",
   "question": "With 18 volts driving 3 in series with 6 parallel 3, what power does the source deliver?",
   "options": [
-   "108",
-   "216",
-   "27",
+   "97.2",
+   "74.8",
+   "32.4",
    "64.8"
   ],
   "answer_index": 3,
@@ -2791,9 +2791,9 @@
   "question": "A node is fed by 10 volts through 2 ohms and drained to ground through 4 ohms, with a second source of 6 volts behind 2 as well. Treating the two sources as one branch of 10 plus 6, what current leaves the node into that branch?",
   "options": [
    "2.667",
-   "8",
+   "1.333",
    "0.6667",
-   "6.5"
+   "5.333"
   ],
   "answer_index": 0,
   "explanation": "Series sources add, and the total drives the series resistance.",
@@ -2807,8 +2807,8 @@
   "question": "With 12 and 8 in series behind 3 ohms and a load of 6 ohms to ground, what current flows in the branch?",
   "options": [
    "0.4444",
+   "0.2222",
    "5.333",
-   "6.667",
    "2.222"
   ],
   "answer_index": 3,
@@ -2822,10 +2822,10 @@
   "difficulty": "easy",
   "question": "A circuit has 5 principal nodes. How many independent nodal equations are needed?",
   "options": [
-   "2",
    "6",
+   "5",
    "4",
-   "5"
+   "14"
   ],
   "answer_index": 2,
   "explanation": "One node is taken as the reference, so the rest give the equations.",
@@ -2838,10 +2838,10 @@
   "difficulty": "easy",
   "question": "With 6 principal nodes, how many nodal equations does the analysis require?",
   "options": [
-   "6",
+   "10",
    "5",
-   "7",
-   "3"
+   "15",
+   "0"
   ],
   "answer_index": 1,
   "explanation": "One node is taken as the reference, so the rest give the equations.",
@@ -2855,9 +2855,9 @@
   "question": "A planar circuit has 5 independent loops. How many mesh equations are needed?",
   "options": [
    "5",
-   "10",
    "4",
-   "6"
+   "10",
+   "15"
   ],
   "answer_index": 0,
   "explanation": "Each mesh contributes one equation.",
@@ -2870,9 +2870,9 @@
   "difficulty": "easy",
   "question": "With 6 meshes, how many mesh current equations must be written?",
   "options": [
-   "7",
-   "5",
+   "16",
    "12",
+   "5",
    "6"
   ],
   "answer_index": 3,
@@ -2887,9 +2887,9 @@
   "question": "Two currents of 1 and 6 amperes enter a node and no current leaves. What is the algebraic sum of currents at the node?",
   "options": [
    "7",
-   "0",
-   "-5",
-   "6"
+   "6",
+   "14",
+   "17"
   ],
   "answer_index": 0,
   "explanation": "All currents entering must leave, so the sum of the entering values is the leaving current.",
@@ -2902,10 +2902,10 @@
   "difficulty": "easy",
   "question": "With 7 and 3 amperes entering a node, what does Kirchhoff's current law give for the sum?",
   "options": [
-   "4",
+   "21",
    "10",
-   "0",
-   "21"
+   "11",
+   "20"
   ],
   "answer_index": 1,
   "explanation": "All currents entering must leave, so the sum of the entering values is the leaving current.",
@@ -2918,10 +2918,10 @@
   "difficulty": "easy",
   "question": "A loop contains sources of 24 volts and 8 volts opposing each other. What is the net driving voltage around the loop?",
   "options": [
-   "192",
+   "0",
    "16",
-   "-16",
-   "32"
+   "32",
+   "192"
   ],
   "answer_index": 1,
   "explanation": "Opposing sources subtract around the loop.",
@@ -2935,9 +2935,9 @@
   "question": "With 6 and 2 volts in opposition around a loop, what net voltage drives the current?",
   "options": [
    "4",
-   "8",
-   "-4",
-   "12"
+   "12",
+   "14",
+   "0"
   ],
   "answer_index": 0,
   "explanation": "Opposing sources subtract around the loop.",
@@ -2952,8 +2952,8 @@
   "options": [
    "4",
    "12",
-   "5",
-   "8"
+   "8",
+   "14"
   ],
   "answer_index": 0,
   "explanation": "Branches minus nodes plus one counts the independent loops.",
@@ -2966,10 +2966,10 @@
   "difficulty": "easy",
   "question": "With 2 nodes and 3 branches, how many independent loops does the circuit have?",
   "options": [
+   "12",
    "4",
-   "1",
    "2",
-   "3"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "Branches minus nodes plus one counts the independent loops.",
@@ -2983,9 +2983,9 @@
   "question": "A source of 24 volts feeds 6 ohms in series with a parallel pair of 3 ohms and a short. What current flows through the shorted branch?",
   "options": [
    "4",
-   "0",
+   "2.667",
    "8",
-   "2.667"
+   "14"
   ],
   "answer_index": 0,
   "explanation": "A short removes the parallel branch, so only the series element limits the current.",
@@ -2999,9 +2999,9 @@
   "question": "With 9 volts across 3 in series with a shorted 6, what current does the short carry?",
   "options": [
    "3",
-   "1",
-   "0",
-   "1.5"
+   "13",
+   "1.5",
+   "4.5"
   ],
   "answer_index": 0,
   "explanation": "A short removes the parallel branch, so only the series element limits the current.",
@@ -3014,10 +3014,10 @@
   "difficulty": "medium",
   "question": "A current of 2 amperes divides between 1 and 4 ohms. What current flows in the 1 ohm branch?",
   "options": [
-   "2",
+   "0.4",
    "0.5",
    "1.6",
-   "0.4"
+   "11.6"
   ],
   "answer_index": 2,
   "explanation": "The larger share goes to the smaller resistance.",
@@ -3030,10 +3030,10 @@
   "difficulty": "medium",
   "question": "With 9 amperes shared by 5 and 4 ohms, what current does the first branch take?",
   "options": [
-   "9",
+   "11.25",
    "4",
-   "5",
-   "11.25"
+   "14",
+   "5"
   ],
   "answer_index": 1,
   "explanation": "The larger share goes to the smaller resistance.",
@@ -3047,7 +3047,7 @@
   "question": "Two sources of 20 and 5 volts feed a node through 5 and 5 ohms respectively. Ignoring any load, what node voltage results?",
   "options": [
    "12.5",
-   "15",
+   "18.75",
    "6.25",
    "13.5"
   ],
@@ -3063,9 +3063,9 @@
   "question": "With 8 and 2 volts behind 2 and 4 ohms meeting at a node, what voltage appears there?",
   "options": [
    "6",
-   "7",
    "5",
-   "3"
+   "12",
+   "16"
   ],
   "answer_index": 0,
   "explanation": "Each source contributes current proportional to its voltage over its resistance.",
@@ -3078,9 +3078,9 @@
   "difficulty": "medium",
   "question": "A circuit with 6 nodes and one reference node is analysed by nodal analysis. How many unknown node voltages remain?",
   "options": [
-   "7",
-   "6",
-   "4",
+   "15",
+   "10",
+   "0",
    "5"
   ],
   "answer_index": 3,
@@ -3094,10 +3094,10 @@
   "difficulty": "medium",
   "question": "With 8 nodes and one chosen as reference, how many node voltages must be solved?",
   "options": [
-   "6",
    "8",
+   "14",
    "7",
-   "9"
+   "17"
   ],
   "answer_index": 2,
   "explanation": "The reference node is fixed at zero volts.",
@@ -3110,10 +3110,10 @@
   "difficulty": "medium",
   "question": "A 10 volt source drives 5 ohms in series with the parallel combination of 5 and 10 ohms. What current flows in the 5 branch?",
   "options": [
-   "0.6667",
-   "0.8",
    "0.5",
-   "2"
+   "0.8",
+   "10.8",
+   "0.6667"
   ],
   "answer_index": 1,
   "explanation": "The source current splits between the parallel branches in inverse proportion.",
@@ -3127,9 +3127,9 @@
   "question": "With 36 volts across 6 in series with 6 parallel 12, what current does the first branch carry?",
   "options": [
    "2.4",
-   "6",
-   "2",
-   "1.5"
+   "1.5",
+   "4.8",
+   "12.4"
   ],
   "answer_index": 0,
   "explanation": "The source current splits between the parallel branches in inverse proportion.",
@@ -3143,9 +3143,9 @@
   "question": "Two sources of 15 and 5 volts are joined by a single 5 ohm resistor with their other ends common. What current flows through the resistor?",
   "options": [
    "2",
-   "1",
-   "4",
-   "3"
+   "3",
+   "12",
+   "4"
   ],
   "answer_index": 0,
   "explanation": "The difference of the source voltages appears across the resistor.",
@@ -3159,9 +3159,9 @@
   "question": "With 24 and 6 volts across a common 6 ohm resistor, what current circulates?",
   "options": [
    "3",
-   "5",
-   "4",
-   "1.5"
+   "13",
+   "1.5",
+   "4.5"
   ],
   "answer_index": 0,
   "explanation": "The difference of the source voltages appears across the resistor.",
@@ -3175,9 +3175,9 @@
   "question": "A 24 volt source feeds 4 ohms in series with two parallel branches of 8 and 8 ohms. What power is delivered by the source?",
   "options": [
    "72",
+   "480",
    "144",
-   "28.8",
-   "480"
+   "108"
   ],
   "answer_index": 0,
   "explanation": "Source power is voltage squared over the total resistance.",
@@ -3190,10 +3190,10 @@
   "difficulty": "hard",
   "question": "With 9 volts driving 1 in series with 2 parallel 6, what power does the source deliver?",
   "options": [
-   "9",
-   "81",
+   "64.8",
+   "16.2",
    "32.4",
-   "33.4"
+   "48.6"
   ],
   "answer_index": 2,
   "explanation": "Source power is voltage squared over the total resistance.",
@@ -3207,9 +3207,9 @@
   "question": "A 12 volt source feeds a divider of 2 and 4 ohms. What is the open circuit voltage across 4?",
   "options": [
    "8",
+   "24",
    "12",
-   "4",
-   "24"
+   "16"
   ],
   "answer_index": 0,
   "explanation": "The open circuit voltage is the divider output.",
@@ -3223,9 +3223,9 @@
   "question": "With 20 volts across 4 in series with 6, what Thevenin voltage appears at the 6 terminals?",
   "options": [
    "12",
-   "8",
    "20",
-   "30"
+   "30",
+   "24"
   ],
   "answer_index": 0,
   "explanation": "The open circuit voltage is the divider output.",
@@ -3238,10 +3238,10 @@
   "difficulty": "easy",
   "question": "A divider of 2 and 4 ohms has its source replaced by a short. What resistance appears at the output terminals?",
   "options": [
-   "2",
+   "0.3333",
    "1.333",
-   "4",
-   "6"
+   "2.667",
+   "0.6667"
   ],
   "answer_index": 1,
   "explanation": "Killing the source leaves the two resistors in parallel.",
@@ -3254,10 +3254,10 @@
   "difficulty": "easy",
   "question": "With the source killed, what Thevenin resistance does the 4 and 6 divider show?",
   "options": [
-   "6",
-   "10",
+   "1.2",
+   "12.4",
    "2.4",
-   "4"
+   "4.8"
   ],
   "answer_index": 2,
   "explanation": "Killing the source leaves the two resistors in parallel.",
@@ -3271,9 +3271,9 @@
   "question": "A source of 12 volts has an internal resistance of 4 ohms. What load resistance draws maximum power?",
   "options": [
    "4",
-   "8",
    "16",
-   "2"
+   "8",
+   "14"
   ],
   "answer_index": 0,
   "explanation": "Maximum power transfer happens when the load equals the source resistance.",
@@ -3287,9 +3287,9 @@
   "question": "For maximum power transfer from 20 volts behind 5 ohms, what load is needed?",
   "options": [
    "5",
-   "2.5",
+   "25",
    "10",
-   "25"
+   "15"
   ],
   "answer_index": 0,
   "explanation": "Maximum power transfer happens when the load equals the source resistance.",
@@ -3302,7 +3302,7 @@
   "difficulty": "easy",
   "question": "A 12 volt source behind 4 ohms feeds a matched load. What power reaches the load in watts?",
   "options": [
-   "3",
+   "10",
    "9",
    "18",
    "36"
@@ -3321,7 +3321,7 @@
    "80",
    "40",
    "20",
-   "4"
+   "10"
   ],
   "answer_index": 2,
   "explanation": "Half the source voltage appears across a matched load.",
@@ -3335,9 +3335,9 @@
   "question": "A circuit has 2 independent sources. How many separate analyses does superposition require?",
   "options": [
    "2",
+   "12",
    "1",
-   "3",
-   "12"
+   "3"
   ],
   "answer_index": 0,
   "explanation": "Each source is switched on alone while the others are killed.",
@@ -3350,10 +3350,10 @@
   "difficulty": "easy",
   "question": "With 3 independent sources, how many runs does the superposition method need?",
   "options": [
-   "1",
-   "2",
+   "4",
+   "13",
    "3",
-   "4"
+   "2"
   ],
   "answer_index": 2,
   "explanation": "Each source is switched on alone while the others are killed.",
@@ -3367,9 +3367,9 @@
   "question": "A 12 volt source feeds 2 ohms in series with 4 ohms. What is the Thevenin resistance seen by a load across 4?",
   "options": [
    "1.333",
-   "2",
-   "4",
-   "6"
+   "2.667",
+   "0.3333",
+   "0.6667"
   ],
   "answer_index": 0,
   "explanation": "The source is shorted, leaving the two resistors in parallel.",
@@ -3382,10 +3382,10 @@
   "difficulty": "medium",
   "question": "Looking into the 5 terminals of a 20 volt source with 5 in series, what resistance is seen?",
   "options": [
-   "10",
+   "1.25",
    "2.5",
-   "3.5",
-   "5"
+   "12.5",
+   "3.75"
   ],
   "answer_index": 1,
   "explanation": "The source is shorted, leaving the two resistors in parallel.",
@@ -3398,9 +3398,9 @@
   "difficulty": "medium",
   "question": "An 18 volt source feeds 3 ohms in series with 6 ohms. What is the Thevenin resistance seen by a load across 6?",
   "options": [
-   "6",
    "9",
-   "3",
+   "12",
+   "6",
    "2"
   ],
   "answer_index": 3,
@@ -3414,10 +3414,10 @@
   "difficulty": "medium",
   "question": "A current source of 2 amperes feeds a parallel pair of 5 ohms and the same value. What Norton current appears at the terminals of one branch?",
   "options": [
-   "4",
+   "11",
    "0.5",
    "1",
-   "2"
+   "0"
   ],
   "answer_index": 2,
   "explanation": "Equal branches share the source current equally, and the short circuit current is that share.",
@@ -3430,10 +3430,10 @@
   "difficulty": "medium",
   "question": "With 4 amperes into two equal 3 ohm branches, what short circuit current flows through one branch?",
   "options": [
-   "4",
+   "12",
    "2",
-   "8",
-   "1"
+   "4",
+   "8"
   ],
   "answer_index": 1,
   "explanation": "Equal branches share the source current equally, and the short circuit current is that share.",
@@ -3446,10 +3446,10 @@
   "difficulty": "medium",
   "question": "Two sources are applied to a linear network and one source alone gives 2 amperes in a branch while the other alone gives 2 amperes in the opposite direction. What is the branch current with both on?",
   "options": [
+   "-1",
    "4",
-   "1",
    "0",
-   "2"
+   "-2"
   ],
   "answer_index": 2,
   "explanation": "Superposition adds the contributions with their signs.",
@@ -3462,10 +3462,10 @@
   "difficulty": "medium",
   "question": "With contributions of 4 and 4 amperes in opposite directions, what is the net branch current?",
   "options": [
-   "16",
+   "-2",
    "0",
-   "4",
-   "8"
+   "-1",
+   "16"
   ],
   "answer_index": 1,
   "explanation": "Superposition adds the contributions with their signs.",
@@ -3478,9 +3478,9 @@
   "difficulty": "medium",
   "question": "Two sources are applied to a linear network and one source alone gives 1 ampere in a branch while the other alone gives 2 amperes in the opposite direction. What is the branch current with both on?",
   "options": [
-   "2",
-   "3",
    "11",
+   "-1",
+   "3",
    "1"
   ],
   "answer_index": 3,
@@ -3494,10 +3494,10 @@
   "difficulty": "medium",
   "question": "A 12 volt source behind 4 ohms delivers power to a variable load. What is the short circuit current in amperes?",
   "options": [
-   "0.75",
-   "48",
+   "1.5",
+   "13",
    "3",
-   "1.5"
+   "48"
   ],
   "answer_index": 2,
   "explanation": "A short across the terminals leaves only the internal resistance.",
@@ -3510,9 +3510,9 @@
   "difficulty": "medium",
   "question": "What short circuit current does a 20 volt source with 5 ohms internal resistance provide?",
   "options": [
-   "100",
-   "1",
    "2",
+   "1",
+   "14",
    "4"
   ],
   "answer_index": 3,
@@ -3526,9 +3526,9 @@
   "difficulty": "medium",
   "question": "A 12 volt source behind 4 ohms feeds a matched load. What fraction of the source power reaches the load?",
   "options": [
+   "0",
    "0.75",
    "0.25",
-   "1",
    "0.5"
   ],
   "answer_index": 3,
@@ -3542,9 +3542,9 @@
   "difficulty": "medium",
   "question": "With a matched load on 20 volts behind 5 ohms, what share of the power is delivered?",
   "options": [
+   "1.5",
+   "2.5",
    "0.25",
-   "0.75",
-   "1",
    "0.5"
   ],
   "answer_index": 3,
@@ -3558,9 +3558,9 @@
   "difficulty": "hard",
   "question": "A 10 volt source feeds a node through 2 ohms, a 5 volt source feeds it through 3 ohms, and a load of 3 ohms hangs from the node. What Thevenin resistance does the node see with both sources killed?",
   "options": [
-   "8",
-   "1.2",
-   "2",
+   "0.4286",
+   "1.714",
+   "1.857",
    "0.8571"
   ],
   "answer_index": 3,
@@ -3574,10 +3574,10 @@
   "difficulty": "hard",
   "question": "With both sources shorted, what resistance appears at the node of 4 and 2 ohms?",
   "options": [
-   "8",
+   "10.8",
    "0.8",
-   "1.333",
-   "4"
+   "1.6",
+   "0.4"
   ],
   "answer_index": 1,
   "explanation": "All three resistances meet at the node, so they sit in parallel once the sources are shorted.",
@@ -3590,7 +3590,7 @@
   "difficulty": "hard",
   "question": "A 12 volt source with 2 ohms in series and 4 ohms across the output feeds a load equal to the Thevenin resistance. What power reaches the load?",
   "options": [
-   "9",
+   "24",
    "48",
    "12",
    "18"
@@ -3606,10 +3606,10 @@
   "difficulty": "hard",
   "question": "Feeding a matched load from the divider of 4 and 6 ohms on 20 volts delivers what power?",
   "options": [
-   "60",
+   "22.5",
    "16.67",
    "15",
-   "25"
+   "7.5"
   ],
   "answer_index": 2,
   "explanation": "The Thevenin voltage squared over four times the Thevenin resistance gives the matched power.",
@@ -3622,8 +3622,8 @@
   "difficulty": "hard",
   "question": "An 18 volt source with 6 ohms in series and 3 ohms across the output feeds a load equal to the Thevenin resistance. What power reaches the load?",
   "options": [
-   "18",
-   "27",
+   "5.5",
+   "3.5",
    "4.5",
    "13.5"
   ],
@@ -3639,9 +3639,9 @@
   "question": "A current source of 4 amperes in parallel with 2 ohms is converted to a Thevenin equivalent. What series resistance and voltage describe it?",
   "options": [
    "8",
-   "4",
-   "9",
-   "2"
+   "10",
+   "12",
+   "16"
   ],
   "answer_index": 0,
   "explanation": "The Thevenin voltage is the open circuit voltage of the parallel pair.",
@@ -3654,10 +3654,10 @@
   "difficulty": "hard",
   "question": "Converting the 6 ampere source with 3 ohms in parallel gives a Thevenin voltage of what value?",
   "options": [
-   "9",
+   "17",
    "18",
-   "2",
-   "3"
+   "36",
+   "19"
   ],
   "answer_index": 1,
   "explanation": "The Thevenin voltage is the open circuit voltage of the parallel pair.",
@@ -3670,9 +3670,9 @@
   "difficulty": "easy",
   "question": "A 9 volt source feeds a divider of 3 and 6 ohms. What is the open circuit voltage across 6?",
   "options": [
-   "9",
-   "18",
+   "12",
    "3",
+   "18",
    "6"
   ],
   "answer_index": 3,
@@ -3687,7 +3687,7 @@
   "question": "With 24 volts across 8 in series with 8, what Thevenin voltage appears at the 8 terminals?",
   "options": [
    "12",
-   "22",
+   "11",
    "24",
    "13"
   ],
@@ -3703,9 +3703,9 @@
   "question": "A divider of 3 and 6 ohms has its source replaced by a short. What resistance appears at the output terminals?",
   "options": [
    "2",
+   "9",
    "3",
-   "6",
-   "9"
+   "12"
   ],
   "answer_index": 0,
   "explanation": "Killing the source leaves the two resistors in parallel.",
@@ -3719,8 +3719,8 @@
   "question": "With the source killed, what Thevenin resistance does the 8 and 8 divider show?",
   "options": [
    "16",
+   "14",
    "8",
-   "5",
    "4"
   ],
   "answer_index": 3,
@@ -3734,10 +3734,10 @@
   "difficulty": "easy",
   "question": "A source of 9 volts has an internal resistance of 3 ohms. What load resistance draws maximum power?",
   "options": [
-   "6",
+   "13",
    "3",
    "9",
-   "1.5"
+   "6"
   ],
   "answer_index": 1,
   "explanation": "Maximum power transfer happens when the load equals the source resistance.",
@@ -3751,8 +3751,8 @@
   "question": "For maximum power transfer from 24 volts behind 6 ohms, what load is needed?",
   "options": [
    "12",
-   "3",
    "36",
+   "16",
    "6"
   ],
   "answer_index": 3,
@@ -3766,10 +3766,10 @@
   "difficulty": "easy",
   "question": "A 9 volt source behind 3 ohms feeds a matched load. What power reaches the load in watts?",
   "options": [
-   "3",
+   "16.75",
    "6.75",
-   "13.5",
-   "27"
+   "10.12",
+   "3.375"
   ],
   "answer_index": 1,
   "explanation": "Half the source voltage appears across a matched load.",
@@ -3785,7 +3785,7 @@
    "96",
    "24",
    "48",
-   "4"
+   "12"
   ],
   "answer_index": 1,
   "explanation": "Half the source voltage appears across a matched load.",
@@ -3815,9 +3815,9 @@
   "question": "With 5 independent sources, how many runs does the superposition method need?",
   "options": [
    "5",
-   "1",
    "4",
-   "6"
+   "10",
+   "15"
   ],
   "answer_index": 0,
   "explanation": "Each source is switched on alone while the others are killed.",
@@ -3846,9 +3846,9 @@
   "difficulty": "medium",
   "question": "A current source of 6 amperes feeds a parallel pair of 2 ohms and the same value. What Norton current appears at the terminals of one branch?",
   "options": [
-   "1.5",
    "6",
    "12",
+   "13",
    "3"
   ],
   "answer_index": 3,
@@ -3863,7 +3863,7 @@
   "question": "With 10 amperes into two equal 4 ohm branches, what short circuit current flows through one branch?",
   "options": [
    "10",
-   "2.5",
+   "15",
    "20",
    "5"
   ],
@@ -3879,7 +3879,7 @@
   "question": "With contributions of 6 and 3 amperes in opposite directions, what is the net branch current?",
   "options": [
    "6",
-   "18",
+   "4",
    "3",
    "9"
   ],
@@ -3894,10 +3894,10 @@
   "difficulty": "medium",
   "question": "A 9 volt source behind 3 ohms delivers power to a variable load. What is the short circuit current in amperes?",
   "options": [
-   "27",
-   "0.75",
+   "13",
+   "6",
    "3",
-   "1.5"
+   "27"
   ],
   "answer_index": 2,
   "explanation": "A short across the terminals leaves only the internal resistance.",
@@ -3910,9 +3910,9 @@
   "difficulty": "medium",
   "question": "What short circuit current does a 24 volt source with 6 ohms internal resistance provide?",
   "options": [
-   "144",
-   "2",
    "1",
+   "2",
+   "8",
    "4"
   ],
   "answer_index": 3,
@@ -3927,9 +3927,9 @@
   "question": "A 9 volt source behind 3 ohms feeds a matched load. What fraction of the source power reaches the load?",
   "options": [
    "0.5",
+   "1.5",
    "0.75",
-   "0.25",
-   "1"
+   "0.25"
   ],
   "answer_index": 0,
   "explanation": "Half the power is lost in the source resistance at match.",
@@ -3942,10 +3942,10 @@
   "difficulty": "medium",
   "question": "With a matched load on 24 volts behind 6 ohms, what share of the power is delivered?",
   "options": [
-   "0.25",
+   "0.75",
    "0.5",
-   "1",
-   "0.75"
+   "0.25",
+   "0"
   ],
   "answer_index": 1,
   "explanation": "Half the power is lost in the source resistance at match.",
@@ -3958,10 +3958,10 @@
   "difficulty": "hard",
   "question": "A 20 volt source feeds a node through 5 ohms, a 10 volt source feeds it through 5 ohms, and a load of 5 ohms hangs from the node. What Thevenin resistance does the node see with both sources killed?",
   "options": [
-   "2.5",
-   "15",
+   "0.6667",
+   "0.8333",
    "1.667",
-   "5"
+   "3.333"
   ],
   "answer_index": 2,
   "explanation": "All three resistances meet at the node, so they sit in parallel once the sources are shorted.",
@@ -3975,9 +3975,9 @@
   "question": "With both sources shorted, what resistance appears at the node of 1 and 3 ohms?",
   "options": [
    "0.6",
-   "7",
-   "0.75",
-   "1"
+   "1.2",
+   "0.3",
+   "1.6"
   ],
   "answer_index": 0,
   "explanation": "All three resistances meet at the node, so they sit in parallel once the sources are shorted.",
@@ -3992,7 +3992,7 @@
   "options": [
    "36",
    "18",
-   "10",
+   "8",
    "9"
   ],
   "answer_index": 3,
@@ -4006,10 +4006,10 @@
   "difficulty": "easy",
   "question": "A capacitor of 2 microfarads is charged to 10 volts. What charge does it store in microcoulombs?",
   "options": [
-   "5",
-   "0.2",
+   "40",
+   "10",
    "20",
-   "10"
+   "30"
   ],
   "answer_index": 2,
   "explanation": "Charge is capacitance multiplied by voltage.",
@@ -4023,9 +4023,9 @@
   "question": "With 5 microfarads at 12 volts, what charge is stored in microcoulombs?",
   "options": [
    "60",
+   "90",
    "30",
-   "2.4",
-   "0.4167"
+   "120"
   ],
   "answer_index": 0,
   "explanation": "Charge is capacitance multiplied by voltage.",
@@ -4039,8 +4039,8 @@
   "question": "A 2 microfarad capacitor holds 10 volts. How much energy is stored in microjoules?",
   "options": [
    "100",
-   "20",
-   "10",
+   "110",
+   "150",
    "200"
   ],
   "answer_index": 0,
@@ -4055,9 +4055,9 @@
   "question": "With 5 microfarads charged to 12 volts, what energy is stored in microjoules?",
   "options": [
    "720",
-   "60",
+   "540",
    "360",
-   "30"
+   "180"
   ],
   "answer_index": 2,
   "explanation": "Capacitor energy is half the capacitance times the square of the voltage.",
@@ -4070,9 +4070,9 @@
   "difficulty": "easy",
   "question": "Two capacitors of 2 and 2 microfarads are in series. What is the equivalent capacitance?",
   "options": [
-   "4",
-   "2",
-   "8",
+   "0",
+   "11",
+   "0.5",
    "1"
   ],
   "answer_index": 3,
@@ -4087,9 +4087,9 @@
   "question": "With 4 and 4 microfarads in series, what single value replaces them?",
   "options": [
    "2",
-   "16",
    "4",
-   "8"
+   "8",
+   "16"
   ],
   "answer_index": 0,
   "explanation": "Series capacitors combine like parallel resistors.",
@@ -4103,9 +4103,9 @@
   "question": "Two capacitors of 2 and 3 microfarads are in parallel. What is the equivalent capacitance?",
   "options": [
    "5",
-   "1.2",
-   "1",
-   "6"
+   "10",
+   "15",
+   "0"
   ],
   "answer_index": 0,
   "explanation": "Parallel capacitances add directly.",
@@ -4119,9 +4119,9 @@
   "question": "With 4 and 6 microfarads in parallel, what total capacitance results?",
   "options": [
    "10",
+   "11",
    "24",
-   "2.4",
-   "2"
+   "20"
   ],
   "answer_index": 0,
   "explanation": "Parallel capacitances add directly.",
@@ -4134,9 +4134,9 @@
   "difficulty": "easy",
   "question": "The current through an inductor of 2 henries rises steadily by 3 amperes in 4 seconds. What voltage appears across it?",
   "options": [
-   "2.667",
-   "0.375",
-   "24",
+   "0.5",
+   "2.5",
+   "0.75",
    "1.5"
   ],
   "answer_index": 3,
@@ -4152,8 +4152,8 @@
   "options": [
    "10",
    "0.625",
-   "40",
-   "1.6"
+   "1.6",
+   "40"
   ],
   "answer_index": 0,
   "explanation": "The inductor voltage is the inductance times the rate of current change.",
@@ -4166,10 +4166,10 @@
   "difficulty": "easy",
   "question": "The current through an inductor of 1 henry rises steadily by 10 amperes in 5 seconds. What voltage appears across it?",
   "options": [
-   "0.5",
+   "4",
    "2",
-   "50",
-   "3"
+   "12",
+   "1"
   ],
   "answer_index": 1,
   "explanation": "The inductor voltage is the inductance times the rate of current change.",
@@ -4182,9 +4182,9 @@
   "difficulty": "medium",
   "question": "A resistor of 1 kilohm charges a capacitor of 1 microfarad. What is the time constant in milliseconds?",
   "options": [
-   "11",
    "2",
-   "1.1",
+   "0",
+   "3",
    "1"
   ],
   "answer_index": 3,
@@ -4198,9 +4198,9 @@
   "difficulty": "medium",
   "question": "With 2 kilohms and 3 microfarads, what time constant in milliseconds results?",
   "options": [
-   "1.5",
+   "16",
+   "3",
    "12",
-   "0.6667",
    "6"
   ],
   "answer_index": 3,
@@ -4214,10 +4214,10 @@
   "difficulty": "medium",
   "question": "A resistor of 5 kilohms charges a capacitor of 0.4 microfarads. What is the time constant in milliseconds?",
   "options": [
-   "12.5",
-   "4",
+   "12",
+   "1",
    "2",
-   "0.08"
+   "4"
   ],
   "answer_index": 2,
   "explanation": "Kilohms times microfarads gives milliseconds.",
@@ -4230,8 +4230,8 @@
   "difficulty": "medium",
   "question": "An inductor of 2 henries carries 3 amperes. How much energy is stored in joules?",
   "options": [
-   "3",
-   "6",
+   "10",
+   "11",
    "18",
    "9"
   ],
@@ -4262,9 +4262,9 @@
   "difficulty": "medium",
   "question": "A 1 microfarad capacitor is used at 50 hertz. What is its reactance in ohms?",
   "options": [
-   "3.142e8",
-   "0.0003142",
-   "0.003183",
+   "4775",
+   "6366",
+   "1592",
    "3183"
   ],
   "answer_index": 3,
@@ -4278,10 +4278,10 @@
   "difficulty": "medium",
   "question": "With 4 microfarads at 60 hertz, what capacitive reactance appears?",
   "options": [
-   "0.001508",
+   "331.6",
    "663.1",
-   "1.508e9",
-   "0.0006631"
+   "673.1",
+   "994.7"
   ],
   "answer_index": 1,
   "explanation": "Reactance is one over two pi times frequency times capacitance.",
@@ -4292,12 +4292,12 @@
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "medium",
-  "question": "An inductor of 0.1 henry is used at 50 hertz. What is its reactance in ohms?",
+  "question": "An inductor of 0.1 henries is used at 50 hertz. What is its reactance in ohms?",
   "options": [
-   "5",
+   "47.12",
    "31.42",
-   "3142",
-   "0.03183"
+   "15.71",
+   "62.83"
   ],
   "answer_index": 1,
   "explanation": "Inductive reactance is two pi times frequency times inductance.",
@@ -4310,10 +4310,10 @@
   "difficulty": "medium",
   "question": "With 0.2 henries at 60 hertz, what inductive reactance results?",
   "options": [
-   "1885",
-   "12",
+   "113.1",
+   "37.7",
    "75.4",
-   "0.01326"
+   "150.8"
   ],
   "answer_index": 2,
   "explanation": "Inductive reactance is two pi times frequency times inductance.",
@@ -4324,28 +4324,28 @@
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "medium",
-  "question": "An inductor of 0.5 henries is used at 100 hertz. What is its reactance in ohms?",
+  "question": "An inductor of 0.1 henries and a capacitor of 10 microfarads form a resonant pair. What is the resonant frequency in hertz?",
   "options": [
-   "1257",
-   "0.003183",
-   "50",
-   "314.2"
+   "79.58",
+   "318.3",
+   "238.7",
+   "159.2"
   ],
   "answer_index": 3,
-  "explanation": "Inductive reactance is two pi times frequency times inductance.",
-  "topic_tag": "reactance"
+  "explanation": "Resonance happens where the two reactances cancel, at one over two pi root of the product.",
+  "topic_tag": "resonance"
  },
  {
   "id": "ELE-0272",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "medium",
-  "question": "An inductor of 0.1 henry and a capacitor of 10 microfarads form a resonant pair. What is the resonant frequency in hertz?",
+  "question": "With 0.2 henries and 5 microfarads, what resonant frequency results?",
   "options": [
-   "0.001",
+   "238.7",
    "159.2",
-   "0.006283",
-   "0.1592"
+   "318.3",
+   "79.58"
   ],
   "answer_index": 1,
   "explanation": "Resonance happens where the two reactances cancel, at one over two pi root of the product.",
@@ -4355,48 +4355,48 @@
   "id": "ELE-0273",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
-  "difficulty": "medium",
-  "question": "With 0.2 henries and 5 microfarads, what resonant frequency results?",
+  "difficulty": "hard",
+  "question": "A 4 microfarad capacitor charged to 12 volts is connected across an uncharged 4 microfarad capacitor. What common voltage results?",
   "options": [
-   "159.2",
-   "0.006283",
-   "0.1592",
-   "0.001"
+   "6",
+   "12",
+   "24",
+   "16"
   ],
   "answer_index": 0,
-  "explanation": "Resonance happens where the two reactances cancel, at one over two pi root of the product.",
-  "topic_tag": "resonance"
+  "explanation": "Charge is conserved and the two capacitors end at the same voltage.",
+  "topic_tag": "charge sharing"
  },
  {
   "id": "ELE-0274",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
-  "difficulty": "medium",
-  "question": "An inductor of 0.5 henries and a capacitor of 2 microfarads form a resonant pair. What is the resonant frequency in hertz?",
+  "difficulty": "hard",
+  "question": "Sharing the charge of 2 microfarads at 16 volts with an empty 6 microfarads gives what final voltage?",
   "options": [
-   "0.001",
-   "0.006283",
-   "159.2",
-   "0.1592"
+   "64",
+   "16",
+   "4",
+   "12"
   ],
   "answer_index": 2,
-  "explanation": "Resonance happens where the two reactances cancel, at one over two pi root of the product.",
-  "topic_tag": "resonance"
+  "explanation": "Charge is conserved and the two capacitors end at the same voltage.",
+  "topic_tag": "charge sharing"
  },
  {
   "id": "ELE-0275",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "hard",
-  "question": "A 4 microfarad capacitor charged to 12 volts is connected across an uncharged 4 microfarad capacitor. What common voltage results?",
+  "question": "A 4 microfarad capacitor at 12 volts shares its charge with an empty 4 microfarad capacitor. How much energy is lost in microjoules?",
   "options": [
-   "12",
-   "6",
-   "24",
-   "7"
+   "288",
+   "144",
+   "576",
+   "216"
   ],
   "answer_index": 1,
-  "explanation": "Charge is conserved and the two capacitors end at the same voltage.",
+  "explanation": "The stored energy falls because the charge ends at a lower voltage.",
   "topic_tag": "charge sharing"
  },
  {
@@ -4404,15 +4404,15 @@
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "hard",
-  "question": "Sharing the charge of 2 microfarads at 16 volts with an empty 6 microfarads gives what final voltage?",
+  "question": "Sharing 2 microfarads at 16 volts with 6 microfarads loses what energy?",
   "options": [
-   "12",
-   "4",
-   "64",
-   "16"
+   "256",
+   "192",
+   "384",
+   "1024"
   ],
   "answer_index": 1,
-  "explanation": "Charge is conserved and the two capacitors end at the same voltage.",
+  "explanation": "The stored energy falls because the charge ends at a lower voltage.",
   "topic_tag": "charge sharing"
  },
  {
@@ -4420,59 +4420,11 @@
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "hard",
-  "question": "A 4 microfarad capacitor at 12 volts shares its charge with an empty 4 microfarad capacitor. How much energy is lost in microjoules?",
-  "options": [
-   "144",
-   "0",
-   "288",
-   "576"
-  ],
-  "answer_index": 0,
-  "explanation": "The stored energy falls because the charge ends at a lower voltage.",
-  "topic_tag": "charge sharing"
- },
- {
-  "id": "ELE-0278",
-  "subject": "Electrical Circuits",
-  "chapter": "Capacitors and Inductors",
-  "difficulty": "hard",
-  "question": "Sharing 2 microfarads at 16 volts with 6 microfarads loses what energy?",
-  "options": [
-   "0",
-   "1024",
-   "192",
-   "256"
-  ],
-  "answer_index": 2,
-  "explanation": "The stored energy falls because the charge ends at a lower voltage.",
-  "topic_tag": "charge sharing"
- },
- {
-  "id": "ELE-0279",
-  "subject": "Electrical Circuits",
-  "chapter": "Capacitors and Inductors",
-  "difficulty": "hard",
   "question": "A steady 6 volts is applied across 2 henries with no resistance. What is the rate of current rise in amperes per second?",
   "options": [
    "3",
    "12",
-   "1.5",
-   "0.3333"
-  ],
-  "answer_index": 0,
-  "explanation": "The current slope is the applied voltage divided by the inductance.",
-  "topic_tag": "inductance"
- },
- {
-  "id": "ELE-0280",
-  "subject": "Electrical Circuits",
-  "chapter": "Capacitors and Inductors",
-  "difficulty": "hard",
-  "question": "With 12 volts across 4 henries and no resistance, how fast does the current climb?",
-  "options": [
-   "3",
-   "48",
-   "0.3333",
+   "13",
    "1.5"
   ],
   "answer_index": 0,
@@ -4480,19 +4432,67 @@
   "topic_tag": "inductance"
  },
  {
-  "id": "ELE-0281",
+  "id": "ELE-0278",
+  "subject": "Electrical Circuits",
+  "chapter": "Capacitors and Inductors",
+  "difficulty": "hard",
+  "question": "With 12 volts across 4 henries and no resistance, how fast does the current climb?",
+  "options": [
+   "48",
+   "1.5",
+   "3",
+   "13"
+  ],
+  "answer_index": 2,
+  "explanation": "The current slope is the applied voltage divided by the inductance.",
+  "topic_tag": "inductance"
+ },
+ {
+  "id": "ELE-0279",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "easy",
   "question": "A capacitor of 0.5 microfarads is charged to 20 volts. What charge does it store in microcoulombs?",
   "options": [
-   "40",
    "10",
-   "0.025",
-   "5"
+   "20",
+   "11",
+   "40"
+  ],
+  "answer_index": 0,
+  "explanation": "Charge is capacitance multiplied by voltage.",
+  "topic_tag": "capacitance"
+ },
+ {
+  "id": "ELE-0280",
+  "subject": "Electrical Circuits",
+  "chapter": "Capacitors and Inductors",
+  "difficulty": "easy",
+  "question": "With 4 microfarads at 6 volts, what charge is stored in microcoulombs?",
+  "options": [
+   "24",
+   "48",
+   "12",
+   "36"
+  ],
+  "answer_index": 0,
+  "explanation": "Charge is capacitance multiplied by voltage.",
+  "topic_tag": "capacitance"
+ },
+ {
+  "id": "ELE-0281",
+  "subject": "Electrical Circuits",
+  "chapter": "Capacitors and Inductors",
+  "difficulty": "easy",
+  "question": "A 0.5 microfarad capacitor holds 20 volts. How much energy is stored in microjoules?",
+  "options": [
+   "150",
+   "100",
+   "200",
+   "110"
   ],
   "answer_index": 1,
-  "explanation": "Charge is capacitance multiplied by voltage.",
+  "explanation": "Capacitor energy is half the capacitance times the square of the voltage.",
   "topic_tag": "capacitance"
  },
  {
@@ -4500,15 +4500,15 @@
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "easy",
-  "question": "With 4 microfarads at 6 volts, what charge is stored in microcoulombs?",
+  "question": "With 4 microfarads charged to 6 volts, what energy is stored in microjoules?",
   "options": [
-   "0.6667",
-   "1.5",
-   "24",
+   "144",
+   "108",
+   "72",
    "12"
   ],
   "answer_index": 2,
-  "explanation": "Charge is capacitance multiplied by voltage.",
+  "explanation": "Capacitor energy is half the capacitance times the square of the voltage.",
   "topic_tag": "capacitance"
  },
  {
@@ -4516,15 +4516,15 @@
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "easy",
-  "question": "A 0.5 microfarad capacitor holds 20 volts. How much energy is stored in microjoules?",
+  "question": "Two capacitors of 6 and 3 microfarads are in series. What is the equivalent capacitance?",
   "options": [
-   "200",
-   "10",
-   "5",
-   "100"
+   "18",
+   "9",
+   "12",
+   "2"
   ],
   "answer_index": 3,
-  "explanation": "Capacitor energy is half the capacitance times the square of the voltage.",
+  "explanation": "Series capacitors combine like parallel resistors.",
   "topic_tag": "capacitance"
  },
  {
@@ -4532,43 +4532,11 @@
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "easy",
-  "question": "With 4 microfarads charged to 6 volts, what energy is stored in microjoules?",
-  "options": [
-   "144",
-   "12",
-   "24",
-   "72"
-  ],
-  "answer_index": 3,
-  "explanation": "Capacitor energy is half the capacitance times the square of the voltage.",
-  "topic_tag": "capacitance"
- },
- {
-  "id": "ELE-0285",
-  "subject": "Electrical Circuits",
-  "chapter": "Capacitors and Inductors",
-  "difficulty": "easy",
-  "question": "Two capacitors of 6 and 3 microfarads are in series. What is the equivalent capacitance?",
-  "options": [
-   "6",
-   "2",
-   "18",
-   "9"
-  ],
-  "answer_index": 1,
-  "explanation": "Series capacitors combine like parallel resistors.",
-  "topic_tag": "capacitance"
- },
- {
-  "id": "ELE-0286",
-  "subject": "Electrical Circuits",
-  "chapter": "Capacitors and Inductors",
-  "difficulty": "easy",
   "question": "With 10 and 10 microfarads in series, what single value replaces them?",
   "options": [
-   "40",
-   "10",
    "20",
+   "10",
+   "40",
    "5"
   ],
   "answer_index": 3,
@@ -4576,30 +4544,30 @@
   "topic_tag": "capacitance"
  },
  {
-  "id": "ELE-0287",
+  "id": "ELE-0285",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "easy",
   "question": "Two capacitors of 5 and 5 microfarads are in parallel. What is the equivalent capacitance?",
   "options": [
-   "25",
-   "2.5",
+   "20",
    "10",
-   "0"
+   "11",
+   "25"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Parallel capacitances add directly.",
   "topic_tag": "capacitance"
  },
  {
-  "id": "ELE-0288",
+  "id": "ELE-0286",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "easy",
   "question": "With 8 and 2 microfarads in parallel, what total capacitance results?",
   "options": [
-   "1.6",
-   "6",
+   "11",
+   "20",
    "16",
    "10"
   ],
@@ -4608,19 +4576,51 @@
   "topic_tag": "capacitance"
  },
  {
-  "id": "ELE-0289",
+  "id": "ELE-0287",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "easy",
   "question": "With 2 amperes of change in 3 seconds across 6 henries, what induced voltage results?",
   "options": [
+   "9",
    "36",
    "4",
-   "0.1111",
-   "9"
+   "14"
+  ],
+  "answer_index": 2,
+  "explanation": "The inductor voltage is the inductance times the rate of current change.",
+  "topic_tag": "inductance"
+ },
+ {
+  "id": "ELE-0288",
+  "subject": "Electrical Circuits",
+  "chapter": "Capacitors and Inductors",
+  "difficulty": "medium",
+  "question": "With 10 kilohms and 2 microfarads, what time constant in milliseconds results?",
+  "options": [
+   "40",
+   "10",
+   "30",
+   "20"
+  ],
+  "answer_index": 3,
+  "explanation": "Kilohms times microfarads gives milliseconds.",
+  "topic_tag": "time constant"
+ },
+ {
+  "id": "ELE-0289",
+  "subject": "Electrical Circuits",
+  "chapter": "Capacitors and Inductors",
+  "difficulty": "medium",
+  "question": "An inductor of 0.5 henries carries 10 amperes. How much energy is stored in joules?",
+  "options": [
+   "2.5",
+   "25",
+   "12.5",
+   "37.5"
   ],
   "answer_index": 1,
-  "explanation": "The inductor voltage is the inductance times the rate of current change.",
+  "explanation": "Inductor energy is half the inductance times the square of the current.",
   "topic_tag": "inductance"
  },
  {
@@ -4628,63 +4628,63 @@
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "medium",
-  "question": "With 10 kilohms and 2 microfarads, what time constant in milliseconds results?",
+  "question": "With 6 henries at 2 amperes, what energy is held in the field?",
   "options": [
-   "40",
-   "20",
-   "5",
-   "0.2"
+   "11",
+   "12",
+   "24",
+   "13"
   ],
   "answer_index": 1,
-  "explanation": "Kilohms times microfarads gives milliseconds.",
-  "topic_tag": "time constant"
+  "explanation": "Inductor energy is half the inductance times the square of the current.",
+  "topic_tag": "inductance"
  },
  {
   "id": "ELE-0291",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "medium",
-  "question": "An inductor of 0.5 henries carries 10 amperes. How much energy is stored in joules?",
+  "question": "A 2 microfarad capacitor is used at 100 hertz. What is its reactance in ohms?",
   "options": [
-   "25",
-   "50",
-   "2.5",
-   "5"
+   "795.8",
+   "397.9",
+   "805.8",
+   "785.8"
   ],
   "answer_index": 0,
-  "explanation": "Inductor energy is half the inductance times the square of the current.",
-  "topic_tag": "inductance"
+  "explanation": "Reactance is one over two pi times frequency times capacitance.",
+  "topic_tag": "reactance"
  },
  {
   "id": "ELE-0292",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "medium",
-  "question": "With 6 henries at 2 amperes, what energy is held in the field?",
+  "question": "With 0.5 microfarads at 200 hertz, what capacitive reactance appears?",
   "options": [
-   "6",
-   "12",
-   "13",
-   "24"
+   "3183",
+   "1592",
+   "2387",
+   "795.8"
   ],
   "answer_index": 1,
-  "explanation": "Inductor energy is half the inductance times the square of the current.",
-  "topic_tag": "inductance"
+  "explanation": "Reactance is one over two pi times frequency times capacitance.",
+  "topic_tag": "reactance"
  },
  {
   "id": "ELE-0293",
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "medium",
-  "question": "A 2 microfarad capacitor is used at 100 hertz. What is its reactance in ohms?",
+  "question": "An inductor of 0.5 henries is used at 100 hertz. What is its reactance in ohms?",
   "options": [
-   "1.257e9",
-   "0.0007958",
-   "795.8",
-   "0.001257"
+   "471.2",
+   "157.1",
+   "314.2",
+   "628.3"
   ],
   "answer_index": 2,
-  "explanation": "Reactance is one over two pi times frequency times capacitance.",
+  "explanation": "Inductive reactance is two pi times frequency times inductance.",
   "topic_tag": "reactance"
  },
  {
@@ -4692,15 +4692,15 @@
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "medium",
-  "question": "With 0.5 microfarads at 200 hertz, what capacitive reactance appears?",
+  "question": "With 0.05 henries at 400 hertz, what inductive reactance results?",
   "options": [
-   "6.283e8",
-   "0.0006283",
-   "1592",
-   "0.001592"
+   "188.5",
+   "251.3",
+   "125.7",
+   "62.83"
   ],
   "answer_index": 2,
-  "explanation": "Reactance is one over two pi times frequency times capacitance.",
+  "explanation": "Inductive reactance is two pi times frequency times inductance.",
   "topic_tag": "reactance"
  },
  {
@@ -4708,16 +4708,16 @@
   "subject": "Electrical Circuits",
   "chapter": "Capacitors and Inductors",
   "difficulty": "medium",
-  "question": "With 0.05 henries at 400 hertz, what inductive reactance results?",
+  "question": "An inductor of 0.5 henries and a capacitor of 2 microfarads form a resonant pair. What is the resonant frequency in hertz?",
   "options": [
-   "20",
-   "0.007958",
-   "125.7",
-   "5.027e4"
+   "238.7",
+   "318.3",
+   "159.2",
+   "79.58"
   ],
   "answer_index": 2,
-  "explanation": "Inductive reactance is two pi times frequency times inductance.",
-  "topic_tag": "reactance"
+  "explanation": "Resonance happens where the two reactances cancel, at one over two pi root of the product.",
+  "topic_tag": "resonance"
  },
  {
   "id": "ELE-0296",
@@ -4726,9 +4726,9 @@
   "difficulty": "medium",
   "question": "With 0.05 henries and 20 microfarads, what resonant frequency results?",
   "options": [
-   "0.1592",
-   "0.006283",
-   "0.001",
+   "79.58",
+   "318.3",
+   "238.7",
    "159.2"
   ],
   "answer_index": 3,
@@ -4745,7 +4745,7 @@
    "6",
    "18",
    "12",
-   "54"
+   "3"
   ],
   "answer_index": 0,
   "explanation": "Charge is conserved and the two capacitors end at the same voltage.",
@@ -4774,8 +4774,8 @@
   "difficulty": "hard",
   "question": "A 3 microfarad capacitor at 18 volts shares its charge with an empty 6 microfarad capacitor. How much energy is lost in microjoules?",
   "options": [
+   "648",
    "1458",
-   "0",
    "324",
    "486"
   ],
@@ -4790,10 +4790,10 @@
   "difficulty": "hard",
   "question": "Sharing 5 microfarads at 20 volts with 5 microfarads loses what energy?",
   "options": [
-   "2000",
+   "250",
    "500",
-   "0",
-   "1000"
+   "1000",
+   "2000"
   ],
   "answer_index": 1,
   "explanation": "The stored energy falls because the charge ends at a lower voltage.",
@@ -4806,9 +4806,9 @@
   "difficulty": "easy",
   "question": "A 2 kilohm resistor charges a 5 microfarad capacitor. What is the time constant in milliseconds?",
   "options": [
-   "2.5",
+   "11",
+   "12",
    "20",
-   "0.4",
    "10"
   ],
   "answer_index": 3,
@@ -4822,10 +4822,10 @@
   "difficulty": "easy",
   "question": "With 4 kilohms and 10 microfarads, what is tau in milliseconds?",
   "options": [
-   "2.5",
+   "20",
    "40",
-   "80",
-   "0.4"
+   "60",
+   "80"
   ],
   "answer_index": 1,
   "explanation": "Kilohms times microfarads gives milliseconds directly.",
@@ -4838,10 +4838,10 @@
   "difficulty": "easy",
   "question": "An inductor of 2 henries feeds a 4 ohm resistor. What is the time constant in seconds?",
   "options": [
-   "0.25",
+   "0.75",
    "0.5",
-   "8",
-   "2"
+   "0",
+   "0.25"
   ],
   "answer_index": 1,
   "explanation": "The RL time constant is the inductance over the resistance.",
@@ -4855,9 +4855,9 @@
   "question": "With 5 henries and 10 ohms, what time constant results?",
   "options": [
    "0.5",
-   "2",
-   "50",
-   "0.25"
+   "0.25",
+   "0",
+   "0.75"
   ],
   "answer_index": 0,
   "explanation": "The RL time constant is the inductance over the resistance.",
@@ -4871,8 +4871,8 @@
   "question": "A first order circuit has run for 3 time constants. What percentage of the final change is complete?",
   "options": [
    "4.979",
-   "60",
    "47.51",
+   "142.5",
    "95.02"
   ],
   "answer_index": 3,
@@ -4887,9 +4887,9 @@
   "question": "After 4 time constants of a step response, what percentage of the final value is reached?",
   "options": [
    "98.17",
+   "147.3",
    "49.08",
-   "1.832",
-   "80"
+   "196.3"
   ],
   "answer_index": 0,
   "explanation": "The remaining gap shrinks by the exponential of the elapsed time constants.",
@@ -4904,7 +4904,7 @@
   "options": [
    "10",
    "0",
-   "20",
+   "1",
    "5"
   ],
   "answer_index": 1,
@@ -4919,8 +4919,8 @@
   "question": "At the moment the switch closes on a 12 volt supply, what voltage is across the empty capacitor?",
   "options": [
    "12",
-   "24",
    "6",
+   "24",
    "0"
   ],
   "answer_index": 3,
@@ -4936,8 +4936,8 @@
   "options": [
    "10",
    "0",
-   "5",
-   "1"
+   "1",
+   "5"
   ],
   "answer_index": 1,
   "explanation": "The discharge drives the voltage to zero.",
@@ -4950,10 +4950,10 @@
   "difficulty": "easy",
   "question": "After many time constants, what voltage remains on a capacitor that started at 12 volts and discharges?",
   "options": [
-   "1.2",
+   "-2",
    "12",
    "0",
-   "6"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "The discharge drives the voltage to zero.",
@@ -4966,9 +4966,9 @@
   "difficulty": "medium",
   "question": "A capacitor charges toward 10 volts with a time constant of 1 millisecond. What is its voltage after exactly one time constant?",
   "options": [
-   "5",
+   "3.161",
    "6.321",
-   "10",
+   "12.64",
    "3.679"
   ],
   "answer_index": 1,
@@ -4983,9 +4983,9 @@
   "question": "After one tau of 1 millisecond while charging to 20 volts, what voltage appears?",
   "options": [
    "7.358",
-   "20",
+   "25.28",
    "12.64",
-   "10"
+   "6.321"
   ],
   "answer_index": 2,
   "explanation": "One time constant reaches about sixty three percent of the final value.",
@@ -4998,10 +4998,10 @@
   "difficulty": "medium",
   "question": "A capacitor starts at 10 volts and discharges through a resistor. What is its voltage after one time constant in volts?",
   "options": [
-   "10",
+   "7.358",
    "6.321",
    "3.679",
-   "5"
+   "1.839"
   ],
   "answer_index": 2,
   "explanation": "One time constant leaves about thirty seven percent of the starting voltage.",
@@ -5015,8 +5015,8 @@
   "question": "After one tau of discharge from 20 volts, what voltage remains?",
   "options": [
    "7.358",
-   "20",
-   "10",
+   "14.72",
+   "3.679",
    "12.64"
   ],
   "answer_index": 0,
@@ -5030,9 +5030,9 @@
   "difficulty": "medium",
   "question": "A 1 megohm resistor charges a 1 microfarad capacitor. What is the time constant in seconds?",
   "options": [
-   "0.001",
+   "0",
    "1",
-   "11",
+   "3",
    "2"
   ],
   "answer_index": 1,
@@ -5046,10 +5046,10 @@
   "difficulty": "medium",
   "question": "With 2 megohms and 0.5 microfarads, what tau in seconds results?",
   "options": [
-   "4",
+   "11",
    "1",
-   "0.001",
-   "2"
+   "0",
+   "0.5"
   ],
   "answer_index": 1,
   "explanation": "Megohms times microfarads gives seconds.",
@@ -5062,9 +5062,9 @@
   "difficulty": "medium",
   "question": "With 10 megohms and 1 microfarad, what tau in seconds results?",
   "options": [
-   "20",
    "11",
-   "0.01",
+   "12",
+   "20",
    "10"
   ],
   "answer_index": 3,
@@ -5078,10 +5078,10 @@
   "difficulty": "medium",
   "question": "A capacitor starts uncharged and is switched onto 10 volts through 5 ohms. What current flows at the first instant in amperes?",
   "options": [
-   "50",
-   "0",
+   "1",
+   "12",
    "2",
-   "1"
+   "4"
   ],
   "answer_index": 2,
   "explanation": "An uncharged capacitor acts like a short at the first instant.",
@@ -5096,8 +5096,8 @@
   "options": [
    "1.5",
    "3",
-   "48",
-   "0"
+   "13",
+   "48"
   ],
   "answer_index": 1,
   "explanation": "An uncharged capacitor acts like a short at the first instant.",
@@ -5110,9 +5110,9 @@
   "difficulty": "medium",
   "question": "A capacitor charged to 10 volts discharges through 2 kilohms. What current flows in milliamperes at the first instant?",
   "options": [
-   "2.5",
+   "15",
+   "10",
    "20",
-   "0",
    "5"
   ],
   "answer_index": 3,
@@ -5127,9 +5127,9 @@
   "question": "At the first instant of discharge from 12 volts through 3 kilohms, what current appears?",
   "options": [
    "4",
-   "0",
    "36",
-   "1.333"
+   "14",
+   "8"
   ],
   "answer_index": 0,
   "explanation": "The full voltage appears across the resistor at the first instant.",
@@ -5143,8 +5143,8 @@
   "question": "At the first instant of discharge from 5 volts through 1 kilohm, what current appears?",
   "options": [
    "5",
-   "0",
-   "15",
+   "10",
+   "4",
    "6"
   ],
   "answer_index": 0,
@@ -5159,9 +5159,9 @@
   "question": "A capacitor charges toward 10 volts through 2 kilohms and one microfarad. How many milliseconds pass before it reaches 90 percent of the final value?",
   "options": [
    "4.605",
-   "1.8",
-   "0.2107",
-   "2.303"
+   "5.605",
+   "2.303",
+   "3.605"
   ],
   "answer_index": 0,
   "explanation": "The time follows from the logarithm of the remaining gap to the final value.",
@@ -5174,10 +5174,10 @@
   "difficulty": "hard",
   "question": "With a 3 kilohm resistor and one microfarad, how long does it take to reach 90 percent of 12 volts?",
   "options": [
-   "3.454",
+   "7.908",
    "6.908",
-   "2.7",
-   "0.3161"
+   "13.82",
+   "3.454"
   ],
   "answer_index": 1,
   "explanation": "The time follows from the logarithm of the remaining gap to the final value.",
@@ -5191,9 +5191,9 @@
   "question": "A capacitor charges toward 10 volts with a time constant of 1 millisecond. What is its voltage after 2 milliseconds?",
   "options": [
    "8.647",
-   "10",
+   "6.667",
    "1.353",
-   "6.667"
+   "17.29"
   ],
   "answer_index": 0,
   "explanation": "The rise follows the exponential of the elapsed time over the time constant.",
@@ -5206,10 +5206,10 @@
   "difficulty": "hard",
   "question": "With a 1 millisecond time constant and a 20 volt target, what voltage appears at 3 milliseconds?",
   "options": [
-   "15",
    "20",
+   "9.502",
    "19",
-   "0.9957"
+   "38.01"
   ],
   "answer_index": 2,
   "explanation": "The rise follows the exponential of the elapsed time over the time constant.",
@@ -5222,10 +5222,10 @@
   "difficulty": "hard",
   "question": "A capacitor charges toward 12 volts with a time constant of 2 milliseconds. What is its voltage after 4 milliseconds?",
   "options": [
-   "8",
+   "5.188",
    "10.38",
    "1.624",
-   "12"
+   "20.75"
   ],
   "answer_index": 1,
   "explanation": "The rise follows the exponential of the elapsed time over the time constant.",
@@ -5238,10 +5238,10 @@
   "difficulty": "hard",
   "question": "With a 2 millisecond time constant and a 5 volt target, what voltage appears at 1 millisecond?",
   "options": [
-   "1.667",
    "3.033",
+   "0.9837",
    "1.967",
-   "5"
+   "0.9673"
   ],
   "answer_index": 2,
   "explanation": "The rise follows the exponential of the elapsed time over the time constant.",
@@ -5254,10 +5254,10 @@
   "difficulty": "hard",
   "question": "An inductor current of 2 amperes is interrupted and the circuit has 10 ohms in parallel with 2 henries. What is the initial rate of current fall in amperes per second?",
   "options": [
-   "0.4",
-   "11",
+   "20",
+   "12",
    "10",
-   "5"
+   "11"
   ],
   "answer_index": 2,
   "explanation": "The initial voltage is the current times the resistance, and the slope is that voltage over the inductance.",
@@ -5270,9 +5270,9 @@
   "difficulty": "hard",
   "question": "With 4 amperes flowing through 1 henry and 5 ohms, how fast does the current fall at the start?",
   "options": [
-   "5",
-   "0.8",
+   "40",
    "10",
+   "30",
    "20"
   ],
   "answer_index": 3,
@@ -5287,9 +5287,9 @@
   "question": "A 1 kilohm resistor charges a 100 microfarad capacitor. What is the time constant in milliseconds?",
   "options": [
    "100",
-   "0.01",
    "200",
-   "101"
+   "150",
+   "110"
   ],
   "answer_index": 0,
   "explanation": "Kilohms times microfarads gives milliseconds directly.",
@@ -5302,9 +5302,9 @@
   "difficulty": "easy",
   "question": "With 10 kilohms and 2 microfarads, what is tau in milliseconds?",
   "options": [
-   "0.2",
-   "5",
+   "10",
    "40",
+   "30",
    "20"
   ],
   "answer_index": 3,
@@ -5319,9 +5319,9 @@
   "question": "An inductor of 0.5 henries feeds a 2 ohm resistor. What is the time constant in seconds?",
   "options": [
    "0.25",
-   "1",
-   "4",
-   "0.125"
+   "0.375",
+   "0.125",
+   "1.25"
   ],
   "answer_index": 0,
   "explanation": "The RL time constant is the inductance over the resistance.",
@@ -5334,10 +5334,10 @@
   "difficulty": "easy",
   "question": "With 4 henries and 8 ohms, what time constant results?",
   "options": [
-   "32",
-   "2",
+   "0",
+   "0.25",
    "0.5",
-   "0.25"
+   "0.75"
   ],
   "answer_index": 2,
   "explanation": "The RL time constant is the inductance over the resistance.",
@@ -5350,9 +5350,9 @@
   "difficulty": "easy",
   "question": "A first order circuit has run for 5 time constants. What percentage of the final change is complete?",
   "options": [
+   "109.3",
+   "198.7",
    "49.66",
-   "100",
-   "0.6738",
    "99.33"
   ],
   "answer_index": 3,
@@ -5366,10 +5366,10 @@
   "difficulty": "easy",
   "question": "After 6 time constants of a step response, what percentage of the final value is reached?",
   "options": [
-   "120",
+   "199.5",
    "99.75",
-   "49.88",
-   "0.2479"
+   "149.6",
+   "49.88"
   ],
   "answer_index": 1,
   "explanation": "The remaining gap shrinks by the exponential of the elapsed time constants.",
@@ -5399,9 +5399,9 @@
   "question": "At the moment the switch closes on a 5 volt supply, what voltage is across the empty capacitor?",
   "options": [
    "0",
-   "2.5",
    "5",
-   "10"
+   "10",
+   "1"
   ],
   "answer_index": 0,
   "explanation": "The capacitor voltage cannot jump, so it starts at zero.",
@@ -5414,8 +5414,8 @@
   "difficulty": "easy",
   "question": "A capacitor charged to 24 volts is shorted through a resistor at time zero. What is its voltage after a long time?",
   "options": [
-   "2.4",
-   "12",
+   "2",
+   "1",
    "24",
    "0"
   ],
@@ -5431,9 +5431,9 @@
   "question": "After many time constants, what voltage remains on a capacitor that started at 5 volts and discharges?",
   "options": [
    "0",
-   "0.5",
    "5",
-   "2.5"
+   "1",
+   "-2"
   ],
   "answer_index": 0,
   "explanation": "The discharge drives the voltage to zero.",
@@ -5447,9 +5447,9 @@
   "question": "A capacitor charges toward 12 volts with a time constant of 2 millisecond. What is its voltage after exactly one time constant?",
   "options": [
    "4.415",
-   "6",
+   "3.793",
    "7.585",
-   "12"
+   "15.17"
   ],
   "answer_index": 2,
   "explanation": "One time constant reaches about sixty three percent of the final value.",
@@ -5462,8 +5462,8 @@
   "difficulty": "medium",
   "question": "After one tau of 1 millisecond while charging to 5 volts, what voltage appears?",
   "options": [
-   "5",
-   "2.5",
+   "6.321",
+   "4.161",
    "3.161",
    "1.839"
   ],
@@ -5479,9 +5479,9 @@
   "question": "A capacitor starts at 12 volts and discharges through a resistor. What is its voltage after one time constant in volts?",
   "options": [
    "7.585",
-   "12",
+   "8.829",
    "4.415",
-   "6"
+   "2.207"
   ],
   "answer_index": 2,
   "explanation": "One time constant leaves about thirty seven percent of the starting voltage.",
@@ -5495,9 +5495,9 @@
   "question": "After one tau of discharge from 50 volts, what voltage remains?",
   "options": [
    "31.61",
-   "50",
+   "36.79",
    "18.39",
-   "25"
+   "9.197"
   ],
   "answer_index": 2,
   "explanation": "One time constant leaves about thirty seven percent of the starting voltage.",
@@ -5510,10 +5510,10 @@
   "difficulty": "medium",
   "question": "A 4 megohm resistor charges a 2 microfarad capacitor. What is the time constant in seconds?",
   "options": [
-   "0.008",
-   "8",
    "16",
-   "2"
+   "8",
+   "2",
+   "10"
   ],
   "answer_index": 1,
   "explanation": "Megohms times microfarads gives seconds.",
@@ -5527,9 +5527,9 @@
   "question": "A capacitor starts uncharged and is switched onto 24 volts through 8 ohms. What current flows at the first instant in amperes?",
   "options": [
    "3",
+   "6",
    "1.5",
-   "192",
-   "0"
+   "13"
   ],
   "answer_index": 0,
   "explanation": "An uncharged capacitor acts like a short at the first instant.",
@@ -5542,9 +5542,9 @@
   "difficulty": "medium",
   "question": "At the instant of switching 6 volts onto an empty capacitor through 3 ohms, what current appears?",
   "options": [
-   "1",
-   "0",
+   "4",
    "18",
+   "1",
    "2"
   ],
   "answer_index": 3,
@@ -5558,9 +5558,9 @@
   "difficulty": "medium",
   "question": "A capacitor charged to 24 volts discharges through 4 kilohms. What current flows in milliamperes at the first instant?",
   "options": [
-   "0",
    "96",
-   "1.5",
+   "12",
+   "16",
    "6"
   ],
   "answer_index": 3,
@@ -5574,8 +5574,8 @@
   "difficulty": "hard",
   "question": "A capacitor charges toward 20 volts through 4 kilohms and one microfarad. How many milliseconds pass before it reaches 63 percent of the final value?",
   "options": [
+   "7.954",
    "1.989",
-   "2.52",
    "1.848",
    "3.977"
   ],
@@ -5590,9 +5590,9 @@
   "difficulty": "hard",
   "question": "With a 1 kilohm resistor and one microfarad, how long does it take to reach 90 percent of 5 volts?",
   "options": [
-   "0.1054",
+   "0.3026",
+   "4.605",
    "1.151",
-   "0.9",
    "2.303"
   ],
   "answer_index": 3,
@@ -5609,7 +5609,7 @@
    "50",
    "314.2",
    "25",
-   "0.02"
+   "100"
   ],
   "answer_index": 0,
   "explanation": "Frequency is the reciprocal of the period.",
@@ -5622,10 +5622,10 @@
   "difficulty": "easy",
   "question": "With a period of 0.01 seconds, what frequency does the waveform have?",
   "options": [
-   "628.3",
-   "50",
+   "200",
+   "150",
    "100",
-   "0.01"
+   "628.3"
   ],
   "answer_index": 2,
   "explanation": "Frequency is the reciprocal of the period.",
@@ -5639,9 +5639,9 @@
   "question": "A sinusoid has a frequency of 50 hertz. What is its angular frequency in radians per second?",
   "options": [
    "314.2",
-   "157.1",
-   "0.02",
-   "50"
+   "628.3",
+   "471.2",
+   "157.1"
   ],
   "answer_index": 0,
   "explanation": "Angular frequency is two pi times the frequency.",
@@ -5654,10 +5654,10 @@
   "difficulty": "easy",
   "question": "With 60 hertz, what angular frequency results?",
   "options": [
-   "0.01667",
-   "60",
+   "754",
+   "188.5",
    "377",
-   "188.5"
+   "565.5"
   ],
   "answer_index": 2,
   "explanation": "Angular frequency is two pi times the frequency.",
@@ -5670,7 +5670,7 @@
   "difficulty": "easy",
   "question": "A sinusoid has a peak value of 10 volts. What is its root mean square value?",
   "options": [
-   "5",
+   "3.536",
    "8.071",
    "7.071",
    "14.14"
@@ -5689,7 +5689,7 @@
    "14.14",
    "15.14",
    "28.28",
-   "10"
+   "7.071"
   ],
   "answer_index": 0,
   "explanation": "The rms value is the peak divided by the square root of two.",
@@ -5702,8 +5702,8 @@
   "difficulty": "easy",
   "question": "A waveform has an rms value of 12 volts. What is its peak value?",
   "options": [
-   "24",
-   "12",
+   "33.94",
+   "17.97",
    "16.97",
    "8.485"
   ],
@@ -5718,8 +5718,8 @@
   "difficulty": "easy",
   "question": "With 24 volts rms, what peak does the sinusoid reach?",
   "options": [
-   "48",
-   "24",
+   "67.88",
+   "50.91",
    "16.97",
    "33.94"
   ],
@@ -5734,10 +5734,10 @@
   "difficulty": "easy",
   "question": "A sinusoid runs at 50 hertz. How long is one period in milliseconds?",
   "options": [
-   "50",
    "314.2",
+   "10",
    "20",
-   "10"
+   "50"
   ],
   "answer_index": 2,
   "explanation": "The period is the reciprocal of the frequency.",
@@ -5750,10 +5750,10 @@
   "difficulty": "easy",
   "question": "With 60 hertz, what period in milliseconds results?",
   "options": [
-   "377",
-   "60",
+   "17.67",
+   "8.333",
    "16.67",
-   "8.333"
+   "33.33"
   ],
   "answer_index": 2,
   "explanation": "The period is the reciprocal of the frequency.",
@@ -5766,9 +5766,9 @@
   "difficulty": "medium",
   "question": "A capacitor of 10 microfarads operates at 50 hertz. What is its reactance in ohms?",
   "options": [
-   "3.142e9",
-   "0.003142",
-   "0.0003183",
+   "477.5",
+   "636.6",
+   "159.2",
    "318.3"
   ],
   "answer_index": 3,
@@ -5783,9 +5783,9 @@
   "question": "At 60 hertz, what reactance does a 5 microfarad capacitor show?",
   "options": [
    "530.5",
-   "1.885e9",
-   "0.0005305",
-   "0.001885"
+   "540.5",
+   "795.8",
+   "265.3"
   ],
   "answer_index": 0,
   "explanation": "Reactance is one over two pi f C with the capacitance in farads.",
@@ -5798,10 +5798,10 @@
   "difficulty": "medium",
   "question": "An inductor of 0.2 henries works at 50 hertz. What is its reactance in ohms?",
   "options": [
-   "1571",
-   "10",
+   "31.42",
+   "94.25",
    "62.83",
-   "0.01592"
+   "125.7"
   ],
   "answer_index": 2,
   "explanation": "Inductive reactance is two pi f L.",
@@ -5812,11 +5812,11 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "medium",
-  "question": "At 60 hertz, what reactance does a coil of 0.1 henry present?",
+  "question": "At 60 hertz, what reactance does a coil of 0.1 henries present?",
   "options": [
-   "6",
-   "0.02653",
-   "3770",
+   "75.4",
+   "18.85",
+   "56.55",
    "37.7"
   ],
   "answer_index": 3,
@@ -5828,28 +5828,28 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "medium",
-  "question": "At 400 hertz, what reactance does a coil of 0.02 henries present?",
+  "question": "A series circuit has 3 ohms of resistance and 4 ohms of reactance. What is the impedance magnitude in ohms?",
   "options": [
-   "50.27",
-   "8",
-   "1.257e5",
-   "0.01989"
+   "5",
+   "0",
+   "15",
+   "10"
   ],
   "answer_index": 0,
-  "explanation": "Inductive reactance is two pi f L.",
-  "topic_tag": "reactance"
+  "explanation": "The impedance magnitude is the square root of the sum of the squares.",
+  "topic_tag": "impedance"
  },
  {
   "id": "ELE-0366",
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "medium",
-  "question": "A series circuit has 3 ohms of resistance and 4 ohms of reactance. What is the impedance magnitude in ohms?",
+  "question": "With 6 ohms and 8 ohms of reactance in series, what impedance results?",
   "options": [
-   "7",
-   "5",
-   "2.5",
-   "1"
+   "14",
+   "10",
+   "11",
+   "20"
   ],
   "answer_index": 1,
   "explanation": "The impedance magnitude is the square root of the sum of the squares.",
@@ -5860,15 +5860,15 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "medium",
-  "question": "With 6 ohms and 8 ohms of reactance in series, what impedance results?",
+  "question": "A series circuit has equal resistance and reactance of 3 ohms. What is the phase angle of the impedance in degrees?",
   "options": [
-   "5",
-   "2",
-   "10",
-   "14"
+   "90",
+   "67.5",
+   "45",
+   "22.5"
   ],
   "answer_index": 2,
-  "explanation": "The impedance magnitude is the square root of the sum of the squares.",
+  "explanation": "Equal parts give a tangent of one, which is forty five degrees.",
   "topic_tag": "impedance"
  },
  {
@@ -5876,11 +5876,11 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "medium",
-  "question": "A series circuit has equal resistance and reactance of 3 ohms. What is the phase angle of the impedance in degrees?",
+  "question": "With 4 ohms of resistance and 4 ohms of reactance, what phase angle appears?",
   "options": [
-   "0",
-   "90",
    "30",
+   "22.5",
+   "90",
    "45"
   ],
   "answer_index": 3,
@@ -5892,15 +5892,15 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "medium",
-  "question": "With 4 ohms of resistance and 4 ohms of reactance, what phase angle appears?",
+  "question": "A load has resistance 10 ohms and reactance 0 ohms at a fixed frequency. What is the magnitude of its impedance?",
   "options": [
-   "0",
-   "45",
-   "30",
-   "90"
+   "11",
+   "10",
+   "20",
+   "12"
   ],
   "answer_index": 1,
-  "explanation": "Equal parts give a tangent of one, which is forty five degrees.",
+  "explanation": "Resistance and reactance combine as the two legs of a right triangle.",
   "topic_tag": "impedance"
  },
  {
@@ -5908,12 +5908,12 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "medium",
-  "question": "A load has resistance 10 ohms and reactance 0 ohms at a fixed frequency. What is the magnitude of its impedance?",
+  "question": "With 0 ohms resistive and 10 ohms reactive, what impedance magnitude appears?",
   "options": [
    "10",
-   "20",
+   "11",
    "12",
-   "11"
+   "20"
   ],
   "answer_index": 0,
   "explanation": "Resistance and reactance combine as the two legs of a right triangle.",
@@ -5923,16 +5923,16 @@
   "id": "ELE-0371",
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
-  "difficulty": "medium",
-  "question": "With 0 ohms resistive and 10 ohms reactive, what impedance magnitude appears?",
+  "difficulty": "hard",
+  "question": "A series circuit of 3 ohms and 4 ohms of reactance is driven by 10 volts rms. What is the rms current in amperes?",
   "options": [
-   "10",
+   "2",
    "12",
-   "20",
-   "11"
+   "3.333",
+   "1.429"
   ],
   "answer_index": 0,
-  "explanation": "Resistance and reactance combine as the two legs of a right triangle.",
+  "explanation": "The current is the voltage divided by the impedance magnitude.",
   "topic_tag": "impedance"
  },
  {
@@ -5940,12 +5940,12 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "hard",
-  "question": "A series circuit of 3 ohms and 4 ohms of reactance is driven by 10 volts rms. What is the rms current in amperes?",
+  "question": "With 20 volts rms across 6 ohms and 8 ohms of reactance, what current flows?",
   "options": [
-   "50",
    "3.333",
+   "1.429",
    "2",
-   "1.429"
+   "12"
   ],
   "answer_index": 2,
   "explanation": "The current is the voltage divided by the impedance magnitude.",
@@ -5956,28 +5956,28 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "hard",
-  "question": "With 20 volts rms across 6 ohms and 8 ohms of reactance, what current flows?",
+  "question": "A current of 2 amperes rms flows through a reactance of 3 ohms. What is the reactive voltage magnitude in volts?",
   "options": [
-   "3.333",
-   "2",
-   "200",
-   "1.429"
+   "3",
+   "6",
+   "7",
+   "12"
   ],
   "answer_index": 1,
-  "explanation": "The current is the voltage divided by the impedance magnitude.",
-  "topic_tag": "impedance"
+  "explanation": "The reactance times the current gives the voltage across it.",
+  "topic_tag": "reactance"
  },
  {
   "id": "ELE-0374",
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "hard",
-  "question": "A current of 2 amperes rms flows through a reactance of 3 ohms. What is the reactive voltage magnitude in volts?",
+  "question": "With 4 amperes through 5 ohms of reactance, what voltage magnitude appears?",
   "options": [
-   "3",
-   "1.5",
-   "6",
-   "0.6667"
+   "40",
+   "30",
+   "20",
+   "10"
   ],
   "answer_index": 2,
   "explanation": "The reactance times the current gives the voltage across it.",
@@ -5988,12 +5988,12 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "hard",
-  "question": "With 4 amperes through 5 ohms of reactance, what voltage magnitude appears?",
+  "question": "A current of 1 ampere rms flows through a reactance of 12 ohms. What is the reactive voltage magnitude in volts?",
   "options": [
-   "0.8",
-   "1.25",
-   "10",
-   "20"
+   "24",
+   "11",
+   "13",
+   "12"
   ],
   "answer_index": 3,
   "explanation": "The reactance times the current gives the voltage across it.",
@@ -6004,28 +6004,28 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "hard",
-  "question": "A current of 1 ampere rms flows through a reactance of 12 ohms. What is the reactive voltage magnitude in volts?",
+  "question": "A series RC circuit has 10 ohms and 10 ohms of reactance. By what angle does the current lead the applied voltage in degrees?",
   "options": [
-   "0.08333",
-   "13",
-   "6",
-   "12"
+   "0",
+   "67.5",
+   "22.5",
+   "45"
   ],
   "answer_index": 3,
-  "explanation": "The reactance times the current gives the voltage across it.",
-  "topic_tag": "reactance"
+  "explanation": "The lead angle is the arctangent of reactance over resistance.",
+  "topic_tag": "phasors"
  },
  {
   "id": "ELE-0377",
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "hard",
-  "question": "A series RC circuit has 10 ohms and 10 ohms of reactance. By what angle does the current lead the applied voltage in degrees?",
+  "question": "With 20 ohms and 20 ohms of capacitive reactance, what lead angle does the current have?",
   "options": [
-   "0",
+   "67.5",
    "45",
-   "90",
-   "-45"
+   "22.5",
+   "0"
   ],
   "answer_index": 1,
   "explanation": "The lead angle is the arctangent of reactance over resistance.",
@@ -6035,29 +6035,29 @@
   "id": "ELE-0378",
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
-  "difficulty": "hard",
-  "question": "With 20 ohms and 20 ohms of capacitive reactance, what lead angle does the current have?",
+  "difficulty": "easy",
+  "question": "A sinusoid has a period of 0.05 seconds. What is its frequency in hertz?",
   "options": [
-   "0",
-   "-45",
-   "45",
-   "90"
+   "40",
+   "125.7",
+   "20",
+   "10"
   ],
   "answer_index": 2,
-  "explanation": "The lead angle is the arctangent of reactance over resistance.",
-  "topic_tag": "phasors"
+  "explanation": "Frequency is the reciprocal of the period.",
+  "topic_tag": "frequency"
  },
  {
   "id": "ELE-0379",
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "easy",
-  "question": "A sinusoid has a period of 0.05 seconds. What is its frequency in hertz?",
+  "question": "With a period of 0.002 seconds, what frequency does the waveform have?",
   "options": [
-   "0.05",
-   "20",
-   "10",
-   "125.7"
+   "3142",
+   "500",
+   "250",
+   "1000"
   ],
   "answer_index": 1,
   "explanation": "Frequency is the reciprocal of the period.",
@@ -6068,15 +6068,15 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "easy",
-  "question": "With a period of 0.002 seconds, what frequency does the waveform have?",
+  "question": "A sinusoid has a frequency of 100 hertz. What is its angular frequency in radians per second?",
   "options": [
-   "3142",
-   "500",
-   "250",
-   "0.002"
+   "942.5",
+   "628.3",
+   "638.3",
+   "314.2"
   ],
   "answer_index": 1,
-  "explanation": "Frequency is the reciprocal of the period.",
+  "explanation": "Angular frequency is two pi times the frequency.",
   "topic_tag": "frequency"
  },
  {
@@ -6084,12 +6084,12 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "easy",
-  "question": "A sinusoid has a frequency of 100 hertz. What is its angular frequency in radians per second?",
+  "question": "With 400 hertz, what angular frequency results?",
   "options": [
-   "0.01",
-   "100",
-   "628.3",
-   "314.2"
+   "3770",
+   "1257",
+   "2513",
+   "5027"
   ],
   "answer_index": 2,
   "explanation": "Angular frequency is two pi times the frequency.",
@@ -6100,28 +6100,28 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "easy",
-  "question": "With 400 hertz, what angular frequency results?",
+  "question": "A sinusoid has a peak value of 120 volts. What is its root mean square value?",
   "options": [
-   "2513",
-   "1257",
-   "0.0025",
-   "400"
+   "84.85",
+   "42.43",
+   "127.3",
+   "169.7"
   ],
   "answer_index": 0,
-  "explanation": "Angular frequency is two pi times the frequency.",
-  "topic_tag": "frequency"
+  "explanation": "The rms value is the peak divided by the square root of two.",
+  "topic_tag": "rms"
  },
  {
   "id": "ELE-0383",
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "easy",
-  "question": "A sinusoid has a peak value of 120 volts. What is its root mean square value?",
+  "question": "With a 325 volt peak, what rms value does the waveform have?",
   "options": [
-   "84.85",
-   "60",
-   "85.85",
-   "169.7"
+   "229.8",
+   "162.5",
+   "114.9",
+   "459.6"
   ],
   "answer_index": 0,
   "explanation": "The rms value is the peak divided by the square root of two.",
@@ -6132,15 +6132,15 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "easy",
-  "question": "With a 325 volt peak, what rms value does the waveform have?",
+  "question": "A waveform has an rms value of 120 volts. What is its peak value?",
   "options": [
-   "459.6",
-   "229.8",
-   "230.8",
-   "162.5"
+   "84.85",
+   "169.7",
+   "254.6",
+   "339.4"
   ],
   "answer_index": 1,
-  "explanation": "The rms value is the peak divided by the square root of two.",
+  "explanation": "The peak is the rms value multiplied by the square root of two.",
   "topic_tag": "rms"
  },
  {
@@ -6148,12 +6148,12 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "easy",
-  "question": "A waveform has an rms value of 120 volts. What is its peak value?",
+  "question": "With 230 volts rms, what peak does the sinusoid reach?",
   "options": [
-   "84.85",
-   "169.7",
-   "120",
-   "240"
+   "162.6",
+   "325.3",
+   "487.9",
+   "650.5"
   ],
   "answer_index": 1,
   "explanation": "The peak is the rms value multiplied by the square root of two.",
@@ -6164,28 +6164,28 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "easy",
-  "question": "With 230 volts rms, what peak does the sinusoid reach?",
+  "question": "A sinusoid runs at 25 hertz. How long is one period in milliseconds?",
   "options": [
-   "325.3",
-   "460",
-   "230",
-   "162.6"
+   "40",
+   "25",
+   "20",
+   "157.1"
   ],
   "answer_index": 0,
-  "explanation": "The peak is the rms value multiplied by the square root of two.",
-  "topic_tag": "rms"
+  "explanation": "The period is the reciprocal of the frequency.",
+  "topic_tag": "frequency"
  },
  {
   "id": "ELE-0387",
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "easy",
-  "question": "A sinusoid runs at 25 hertz. How long is one period in milliseconds?",
+  "question": "With 400 hertz, what period in milliseconds results?",
   "options": [
-   "20",
-   "40",
-   "25",
-   "157.1"
+   "3.75",
+   "2.5",
+   "1.25",
+   "12.5"
   ],
   "answer_index": 1,
   "explanation": "The period is the reciprocal of the frequency.",
@@ -6195,29 +6195,29 @@
   "id": "ELE-0388",
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
-  "difficulty": "easy",
-  "question": "With 400 hertz, what period in milliseconds results?",
+  "difficulty": "medium",
+  "question": "A capacitor of 2 microfarads operates at 100 hertz. What is its reactance in ohms?",
   "options": [
-   "2513",
-   "400",
-   "1.25",
-   "2.5"
+   "785.8",
+   "397.9",
+   "805.8",
+   "795.8"
   ],
   "answer_index": 3,
-  "explanation": "The period is the reciprocal of the frequency.",
-  "topic_tag": "frequency"
+  "explanation": "Reactance is one over two pi f C with the capacitance in farads.",
+  "topic_tag": "reactance"
  },
  {
   "id": "ELE-0389",
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "medium",
-  "question": "A capacitor of 2 microfarads operates at 100 hertz. What is its reactance in ohms?",
+  "question": "At 25 hertz, what reactance does a 20 microfarad capacitor show?",
   "options": [
-   "1.257e9",
-   "795.8",
-   "0.0007958",
-   "0.001257"
+   "477.5",
+   "318.3",
+   "159.2",
+   "636.6"
   ],
   "answer_index": 1,
   "explanation": "Reactance is one over two pi f C with the capacitance in farads.",
@@ -6228,15 +6228,15 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "medium",
-  "question": "At 25 hertz, what reactance does a 20 microfarad capacitor show?",
+  "question": "An inductor of 0.5 henries works at 50 hertz. What is its reactance in ohms?",
   "options": [
-   "0.003142",
-   "318.3",
-   "0.0003183",
-   "3.142e9"
+   "628.3",
+   "157.1",
+   "314.2",
+   "78.54"
   ],
   "answer_index": 1,
-  "explanation": "Reactance is one over two pi f C with the capacitance in farads.",
+  "explanation": "Inductive reactance is two pi f L.",
   "topic_tag": "reactance"
  },
  {
@@ -6244,12 +6244,12 @@
   "subject": "Electrical Circuits",
   "chapter": "Sinusoids and Phasors",
   "difficulty": "medium",
-  "question": "An inductor of 0.5 henries works at 50 hertz. What is its reactance in ohms?",
+  "question": "At 400 hertz, what reactance does a coil of 0.02 henries present?",
   "options": [
-   "25",
-   "157.1",
-   "0.006366",
-   "628.3"
+   "60.27",
+   "50.27",
+   "100.5",
+   "25.13"
   ],
   "answer_index": 1,
   "explanation": "Inductive reactance is two pi f L.",
@@ -6262,10 +6262,10 @@
   "difficulty": "medium",
   "question": "A series circuit has 5 ohms of resistance and 12 ohms of reactance. What is the impedance magnitude in ohms?",
   "options": [
-   "6.5",
-   "13",
    "17",
-   "7"
+   "13",
+   "6.5",
+   "19.5"
   ],
   "answer_index": 1,
   "explanation": "The impedance magnitude is the square root of the sum of the squares.",
@@ -6278,9 +6278,9 @@
   "difficulty": "medium",
   "question": "With 8 ohms and 15 ohms of reactance in series, what impedance results?",
   "options": [
-   "7",
-   "8.5",
    "23",
+   "34",
+   "8.5",
    "17"
   ],
   "answer_index": 3,
@@ -6295,9 +6295,9 @@
   "question": "A series circuit has equal resistance and reactance of 5 ohms. What is the phase angle of the impedance in degrees?",
   "options": [
    "45",
+   "22.5",
    "90",
-   "0",
-   "30"
+   "67.5"
   ],
   "answer_index": 0,
   "explanation": "Equal parts give a tangent of one, which is forty five degrees.",
@@ -6310,9 +6310,9 @@
   "difficulty": "medium",
   "question": "With 10 ohms of resistance and 10 ohms of reactance, what phase angle appears?",
   "options": [
-   "0",
    "30",
    "90",
+   "22.5",
    "45"
   ],
   "answer_index": 3,
@@ -6328,7 +6328,7 @@
   "options": [
    "14",
    "12",
-   "2",
+   "20",
    "10"
   ],
   "answer_index": 3,
@@ -6344,7 +6344,7 @@
   "options": [
    "10",
    "12",
-   "2",
+   "20",
    "14"
   ],
   "answer_index": 0,
@@ -6358,8 +6358,8 @@
   "difficulty": "hard",
   "question": "A series circuit of 5 ohms and 12 ohms of reactance is driven by 12 volts rms. What is the rms current in amperes?",
   "options": [
-   "156",
-   "2.4",
+   "1.846",
+   "0.4615",
    "0.7059",
    "0.9231"
   ],
@@ -6375,9 +6375,9 @@
   "question": "With 24 volts rms across 8 ohms and 15 ohms of reactance, what current flows?",
   "options": [
    "1.412",
+   "0.7059",
    "1.043",
-   "408",
-   "3"
+   "0.4118"
   ],
   "answer_index": 0,
   "explanation": "The current is the voltage divided by the impedance magnitude.",
@@ -6390,9 +6390,9 @@
   "difficulty": "hard",
   "question": "With 5 amperes through 8 ohms of reactance, what voltage magnitude appears?",
   "options": [
-   "0.625",
-   "1.6",
    "20",
+   "60",
+   "80",
    "40"
   ],
   "answer_index": 3,
@@ -6425,7 +6425,7 @@
    "4000",
    "2400",
    "1440",
-   "720"
+   "2880"
   ],
   "answer_index": 2,
   "explanation": "Real power is voltage times current times the power factor.",
@@ -6439,7 +6439,7 @@
   "question": "A load takes 120 volts rms and 5 amperes rms. What is its apparent power in volt amperes?",
   "options": [
    "600",
-   "24",
+   "1200",
    "300",
    "125"
   ],
@@ -6455,9 +6455,9 @@
   "question": "With 240 volts and 10 amperes rms, what apparent power appears?",
   "options": [
    "2400",
-   "250",
-   "24",
-   "1200"
+   "3600",
+   "1200",
+   "4800"
   ],
   "answer_index": 0,
   "explanation": "Apparent power is the product of the rms voltage and current.",
@@ -6470,9 +6470,9 @@
   "difficulty": "easy",
   "question": "A load has a power factor of 0.8. What is the phase angle between voltage and current in degrees?",
   "options": [
-   "37.87",
+   "18.43",
    "36.87",
-   "72",
+   "73.74",
    "53.13"
   ],
   "answer_index": 1,
@@ -6488,8 +6488,8 @@
   "options": [
    "36.87",
    "53.13",
-   "54",
-   "54.13"
+   "106.3",
+   "26.57"
   ],
   "answer_index": 1,
   "explanation": "The power factor is the cosine of the phase angle.",
@@ -6504,7 +6504,7 @@
   "options": [
    "1250",
    "1000",
-   "400",
+   "1600",
    "800"
   ],
   "answer_index": 3,
@@ -6519,9 +6519,9 @@
   "question": "With 500 volt amperes and a power factor of 0.6, what real power results?",
   "options": [
    "300",
-   "833.3",
+   "500",
    "150",
-   "500"
+   "833.3"
   ],
   "answer_index": 0,
   "explanation": "Real power is the apparent power times the power factor.",
@@ -6534,10 +6534,10 @@
   "difficulty": "easy",
   "question": "A load draws 1000 volt amperes at a power factor of 0.8. What reactive power does it draw in volt amperes reactive?",
   "options": [
-   "200",
-   "800",
+   "1200",
+   "1250",
    "600",
-   "1250"
+   "800"
   ],
   "answer_index": 2,
   "explanation": "Reactive power is the apparent power times the sine of the phase angle.",
@@ -6550,10 +6550,10 @@
   "difficulty": "easy",
   "question": "With 500 volt amperes at a power factor of 0.6, what reactive power appears?",
   "options": [
+   "200",
    "833.3",
-   "300",
    "400",
-   "200"
+   "300"
   ],
   "answer_index": 2,
   "explanation": "Reactive power is the apparent power times the sine of the phase angle.",
@@ -6566,9 +6566,9 @@
   "difficulty": "medium",
   "question": "A load takes 120 volts rms at 5 amperes rms with a power factor of 0.8. What apparent power does the source supply in volt amperes?",
   "options": [
-   "750",
    "480",
-   "120",
+   "1200",
+   "750",
    "600"
   ],
   "answer_index": 3,
@@ -6585,7 +6585,7 @@
    "4000",
    "1440",
    "2400",
-   "960"
+   "4800"
   ],
   "answer_index": 2,
   "explanation": "Apparent power ignores the power factor and multiplies the rms values.",
@@ -6596,12 +6596,12 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "medium",
-  "question": "An inductor of 0.1 henry and a capacitor of 100 microfarads resonate. What is the resonant frequency in hertz?",
+  "question": "An inductor of 0.1 henries and a capacitor of 100 microfarads resonate. What is the resonant frequency in hertz?",
   "options": [
-   "0.05033",
+   "75.49",
    "50.33",
-   "0.01987",
-   "0.01592"
+   "100.7",
+   "25.16"
   ],
   "answer_index": 1,
   "explanation": "Resonance sits at one over two pi root of the product.",
@@ -6614,9 +6614,9 @@
   "difficulty": "medium",
   "question": "With 0.2 henries and 50 microfarads, at what frequency does the circuit resonate?",
   "options": [
-   "0.01987",
-   "0.05033",
-   "0.01592",
+   "100.7",
+   "75.49",
+   "25.16",
    "50.33"
   ],
   "answer_index": 3,
@@ -6628,15 +6628,15 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "medium",
-  "question": "An inductor of 0.05 henries and a capacitor of 200 microfarads resonate. What is the resonant frequency in hertz?",
+  "question": "A resonant circuit has a centre frequency of 1000 hertz and a bandwidth of 100 hertz. What is its quality factor?",
   "options": [
-   "0.01987",
-   "50.33",
-   "0.05033",
-   "0.01592"
+   "20",
+   "10",
+   "12",
+   "11"
   ],
   "answer_index": 1,
-  "explanation": "Resonance sits at one over two pi root of the product.",
+  "explanation": "The quality factor is the centre frequency over the bandwidth.",
   "topic_tag": "resonance"
  },
  {
@@ -6644,12 +6644,12 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "medium",
-  "question": "A resonant circuit has a centre frequency of 1000 hertz and a bandwidth of 100 hertz. What is its quality factor?",
+  "question": "With 500 hertz centre and 50 hertz bandwidth, what Q results?",
   "options": [
    "10",
-   "0.1",
-   "100000",
-   "5"
+   "20",
+   "11",
+   "12"
   ],
   "answer_index": 0,
   "explanation": "The quality factor is the centre frequency over the bandwidth.",
@@ -6660,28 +6660,28 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "medium",
-  "question": "With 500 hertz centre and 50 hertz bandwidth, what Q results?",
+  "question": "A series circuit has 10 ohms of resistance and 10 ohms of net reactance. What is the power factor?",
   "options": [
-   "10",
-   "0.1",
-   "25000",
-   "5"
+   "0.7071",
+   "0.3536",
+   "1.414",
+   "1.707"
   ],
   "answer_index": 0,
-  "explanation": "The quality factor is the centre frequency over the bandwidth.",
-  "topic_tag": "resonance"
+  "explanation": "The power factor is the resistance over the impedance magnitude.",
+  "topic_tag": "power factor"
  },
  {
   "id": "ELE-0418",
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "medium",
-  "question": "A series circuit has 10 ohms of resistance and 10 ohms of net reactance. What is the power factor?",
+  "question": "With 20 ohms and 5 ohms of net reactance, what power factor does the circuit show?",
   "options": [
-   "1.414",
-   "0.7071",
-   "1.707",
-   "0.5"
+   "0.4851",
+   "0.9701",
+   "1.031",
+   "0.2425"
   ],
   "answer_index": 1,
   "explanation": "The power factor is the resistance over the impedance magnitude.",
@@ -6692,15 +6692,15 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "medium",
-  "question": "With 20 ohms and 5 ohms of net reactance, what power factor does the circuit show?",
+  "question": "A load uses 800 watts of real power and draws 1000 volt amperes. What is its power factor?",
   "options": [
-   "1.031",
-   "0.2425",
-   "0.9701",
-   "0.8"
+   "0.4",
+   "1.25",
+   "0.8",
+   "10.8"
   ],
   "answer_index": 2,
-  "explanation": "The power factor is the resistance over the impedance magnitude.",
+  "explanation": "The power factor is real power divided by apparent power.",
   "topic_tag": "power factor"
  },
  {
@@ -6708,12 +6708,12 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "medium",
-  "question": "A load uses 800 watts of real power and draws 1000 volt amperes. What is its power factor?",
+  "question": "With 300 watts and 500 volt amperes, what power factor results?",
   "options": [
-   "1.25",
-   "0.4",
-   "0.8",
-   "0.2"
+   "10.6",
+   "1.667",
+   "0.6",
+   "0.3"
   ],
   "answer_index": 2,
   "explanation": "The power factor is real power divided by apparent power.",
@@ -6723,29 +6723,29 @@
   "id": "ELE-0421",
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
-  "difficulty": "medium",
-  "question": "With 300 watts and 500 volt amperes, what power factor results?",
+  "difficulty": "hard",
+  "question": "A load of 1000 watts runs at a power factor of 0.7 and is corrected to 0.95. By how much does the apparent power fall in volt amperes?",
   "options": [
-   "0.4",
-   "0.3",
-   "1.667",
-   "0.6"
+   "563.9",
+   "751.9",
+   "0",
+   "375.9"
   ],
   "answer_index": 3,
-  "explanation": "The power factor is real power divided by apparent power.",
-  "topic_tag": "power factor"
+  "explanation": "The apparent power is the real power divided by the power factor at each setting.",
+  "topic_tag": "power factor correction"
  },
  {
   "id": "ELE-0422",
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "hard",
-  "question": "A load of 1000 watts runs at a power factor of 0.7 and is corrected to 0.95. By how much does the apparent power fall in volt amperes?",
+  "question": "Correcting 500 watts from a power factor of 0.6 to 0.9 reduces the apparent power by how much?",
   "options": [
-   "250",
-   "375.9",
-   "-375.9",
-   "1429"
+   "833.3",
+   "277.8",
+   "0",
+   "555.6"
   ],
   "answer_index": 1,
   "explanation": "The apparent power is the real power divided by the power factor at each setting.",
@@ -6756,15 +6756,15 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "hard",
-  "question": "Correcting 500 watts from a power factor of 0.6 to 0.9 reduces the apparent power by how much?",
+  "question": "A load of 1000 watts has a power factor of 0.8. How many volt amperes reactive must a capacitor supply to raise the factor to one?",
   "options": [
-   "833.3",
-   "150",
-   "-277.8",
-   "277.8"
+   "1125",
+   "1500",
+   "1250",
+   "750"
   ],
   "answer_index": 3,
-  "explanation": "The apparent power is the real power divided by the power factor at each setting.",
+  "explanation": "The capacitor must supply exactly the reactive power the load draws.",
   "topic_tag": "power factor correction"
  },
  {
@@ -6772,12 +6772,12 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "hard",
-  "question": "A load of 1000 watts has a power factor of 0.8. How many volt amperes reactive must a capacitor supply to raise the factor to one?",
+  "question": "To bring 500 watts at a power factor of 0.6 up to unity, how much reactive power must be cancelled?",
   "options": [
-   "600",
-   "750",
-   "1250",
-   "200"
+   "333.3",
+   "666.7",
+   "833.3",
+   "676.7"
   ],
   "answer_index": 1,
   "explanation": "The capacitor must supply exactly the reactive power the load draws.",
@@ -6788,28 +6788,28 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "hard",
-  "question": "To bring 500 watts at a power factor of 0.6 up to unity, how much reactive power must be cancelled?",
+  "question": "A series resonant circuit is driven at resonance by 100 volts rms and the coil resistance is 10 ohms. What current flows in amperes?",
   "options": [
-   "200",
-   "400",
-   "666.7",
-   "833.3"
+   "12",
+   "11",
+   "10",
+   "20"
   ],
   "answer_index": 2,
-  "explanation": "The capacitor must supply exactly the reactive power the load draws.",
-  "topic_tag": "power factor correction"
+  "explanation": "At resonance the reactances cancel and only the resistance limits the current.",
+  "topic_tag": "resonance"
  },
  {
   "id": "ELE-0426",
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "hard",
-  "question": "A series resonant circuit is driven at resonance by 100 volts rms and the coil resistance is 10 ohms. What current flows in amperes?",
+  "question": "At resonance with 120 volts rms and 12 ohms of resistance, what current appears?",
   "options": [
-   "0",
+   "20",
    "10",
-   "5",
-   "1000"
+   "11",
+   "12"
   ],
   "answer_index": 1,
   "explanation": "At resonance the reactances cancel and only the resistance limits the current.",
@@ -6819,29 +6819,29 @@
   "id": "ELE-0427",
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
-  "difficulty": "hard",
-  "question": "At resonance with 120 volts rms and 12 ohms of resistance, what current appears?",
+  "difficulty": "easy",
+  "question": "A load takes 100 volts rms and 2 amperes rms at a power factor of 0.5. What real power does it absorb in watts?",
   "options": [
-   "10",
-   "5",
-   "1440",
-   "0"
+   "100",
+   "400",
+   "150",
+   "200"
   ],
   "answer_index": 0,
-  "explanation": "At resonance the reactances cancel and only the resistance limits the current.",
-  "topic_tag": "resonance"
+  "explanation": "Real power is voltage times current times the power factor.",
+  "topic_tag": "ac power"
  },
  {
   "id": "ELE-0428",
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "easy",
-  "question": "A load takes 100 volts rms and 2 amperes rms at a power factor of 0.5. What real power does it absorb in watts?",
+  "question": "With 230 volts, 4 amperes and a power factor of 0.9, what real power results?",
   "options": [
-   "200",
-   "400",
-   "50",
-   "100"
+   "1022",
+   "1656",
+   "920",
+   "828"
   ],
   "answer_index": 3,
   "explanation": "Real power is voltage times current times the power factor.",
@@ -6852,15 +6852,15 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "easy",
-  "question": "With 230 volts, 4 amperes and a power factor of 0.9, what real power results?",
+  "question": "A load takes 100 volts rms and 2 amperes rms. What is its apparent power in volt amperes?",
   "options": [
-   "1022",
-   "920",
-   "414",
-   "828"
+   "102",
+   "100",
+   "400",
+   "200"
   ],
   "answer_index": 3,
-  "explanation": "Real power is voltage times current times the power factor.",
+  "explanation": "Apparent power is the product of the rms voltage and current.",
   "topic_tag": "ac power"
  },
  {
@@ -6868,12 +6868,12 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "easy",
-  "question": "A load takes 100 volts rms and 2 amperes rms. What is its apparent power in volt amperes?",
+  "question": "With 230 volts and 4 amperes rms, what apparent power appears?",
   "options": [
-   "102",
-   "200",
-   "100",
-   "50"
+   "460",
+   "920",
+   "1380",
+   "1840"
   ],
   "answer_index": 1,
   "explanation": "Apparent power is the product of the rms voltage and current.",
@@ -6884,28 +6884,28 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "easy",
-  "question": "With 230 volts and 4 amperes rms, what apparent power appears?",
+  "question": "A load has a power factor of 0.5. What is the phase angle between voltage and current in degrees?",
   "options": [
-   "920",
-   "460",
-   "234",
-   "57.5"
+   "60",
+   "30",
+   "45",
+   "120"
   ],
   "answer_index": 0,
-  "explanation": "Apparent power is the product of the rms voltage and current.",
-  "topic_tag": "ac power"
+  "explanation": "The power factor is the cosine of the phase angle.",
+  "topic_tag": "power factor"
  },
  {
   "id": "ELE-0432",
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "easy",
-  "question": "A load has a power factor of 0.5. What is the phase angle between voltage and current in degrees?",
+  "question": "With a power factor of 0.9, what phase difference appears?",
   "options": [
-   "60",
-   "45",
-   "61",
-   "30"
+   "25.84",
+   "51.68",
+   "12.92",
+   "64.16"
   ],
   "answer_index": 0,
   "explanation": "The power factor is the cosine of the phase angle.",
@@ -6916,28 +6916,28 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "easy",
-  "question": "With a power factor of 0.9, what phase difference appears?",
+  "question": "A load draws 2000 volt amperes at a power factor of 0.5. What real power does it use in watts?",
   "options": [
-   "81",
-   "26.84",
-   "25.84",
-   "64.16"
+   "4000",
+   "1500",
+   "1000",
+   "2000"
   ],
   "answer_index": 2,
-  "explanation": "The power factor is the cosine of the phase angle.",
-  "topic_tag": "power factor"
+  "explanation": "Real power is the apparent power times the power factor.",
+  "topic_tag": "ac power"
  },
  {
   "id": "ELE-0434",
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "easy",
-  "question": "A load draws 2000 volt amperes at a power factor of 0.5. What real power does it use in watts?",
+  "question": "With 800 volt amperes and a power factor of 0.9, what real power results?",
   "options": [
-   "500",
-   "2000",
-   "1000",
-   "4000"
+   "888.9",
+   "1440",
+   "720",
+   "1080"
   ],
   "answer_index": 2,
   "explanation": "Real power is the apparent power times the power factor.",
@@ -6948,15 +6948,15 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "easy",
-  "question": "With 800 volt amperes and a power factor of 0.9, what real power results?",
+  "question": "A load draws 2000 volt amperes at a power factor of 0.5. What reactive power does it draw in volt amperes reactive?",
   "options": [
-   "888.9",
-   "800",
-   "360",
-   "720"
+   "4000",
+   "1000",
+   "3464",
+   "1732"
   ],
   "answer_index": 3,
-  "explanation": "Real power is the apparent power times the power factor.",
+  "explanation": "Reactive power is the apparent power times the sine of the phase angle.",
   "topic_tag": "ac power"
  },
  {
@@ -6964,12 +6964,12 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "easy",
-  "question": "A load draws 2000 volt amperes at a power factor of 0.5. What reactive power does it draw in volt amperes reactive?",
+  "question": "With 800 volt amperes at a power factor of 0.9, what reactive power appears?",
   "options": [
-   "1000",
-   "4000",
-   "1732",
-   "1733"
+   "888.9",
+   "697.4",
+   "348.7",
+   "174.4"
   ],
   "answer_index": 2,
   "explanation": "Reactive power is the apparent power times the sine of the phase angle.",
@@ -6979,16 +6979,16 @@
   "id": "ELE-0437",
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
-  "difficulty": "easy",
-  "question": "With 800 volt amperes at a power factor of 0.9, what reactive power appears?",
+  "difficulty": "medium",
+  "question": "A load takes 100 volts rms at 4 amperes rms with a power factor of 0.5. What apparent power does the source supply in volt amperes?",
   "options": [
-   "720",
-   "348.7",
-   "80",
-   "888.9"
+   "200",
+   "400",
+   "800",
+   "600"
   ],
   "answer_index": 1,
-  "explanation": "Reactive power is the apparent power times the sine of the phase angle.",
+  "explanation": "Apparent power ignores the power factor and multiplies the rms values.",
   "topic_tag": "ac power"
  },
  {
@@ -6996,12 +6996,12 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "medium",
-  "question": "A load takes 100 volts rms at 4 amperes rms with a power factor of 0.5. What apparent power does the source supply in volt amperes?",
+  "question": "With 230 volts, 2 amperes and a power factor of 0.9, what apparent power is drawn?",
   "options": [
-   "400",
-   "200",
-   "401",
-   "800"
+   "460",
+   "414",
+   "230",
+   "920"
   ],
   "answer_index": 0,
   "explanation": "Apparent power ignores the power factor and multiplies the rms values.",
@@ -7012,16 +7012,16 @@
   "subject": "Electrical Circuits",
   "chapter": "AC Power and Resonance",
   "difficulty": "medium",
-  "question": "With 230 volts, 2 amperes and a power factor of 0.9, what apparent power is drawn?",
+  "question": "An inductor of 0.05 henries and a capacitor of 200 microfarads resonate. What is the resonant frequency in hertz?",
   "options": [
-   "414",
-   "46",
-   "460",
-   "511.1"
+   "100.7",
+   "75.49",
+   "50.33",
+   "25.16"
   ],
   "answer_index": 2,
-  "explanation": "Apparent power ignores the power factor and multiplies the rms values.",
-  "topic_tag": "ac power"
+  "explanation": "Resonance sits at one over two pi root of the product.",
+  "topic_tag": "resonance"
  },
  {
   "id": "ELE-0440",
@@ -7031,9 +7031,9 @@
   "question": "With 0.4 henries and 25 microfarads, at what frequency does the circuit resonate?",
   "options": [
    "50.33",
-   "0.01987",
-   "0.05033",
-   "0.01592"
+   "100.7",
+   "75.49",
+   "25.16"
   ],
   "answer_index": 0,
   "explanation": "Resonance sits at one over two pi root of the product.",
@@ -7047,9 +7047,9 @@
   "question": "A resonant circuit has a centre frequency of 2000 hertz and a bandwidth of 200 hertz. What is its quality factor?",
   "options": [
    "10",
-   "5",
-   "400000",
-   "0.1"
+   "12",
+   "11",
+   "20"
   ],
   "answer_index": 0,
   "explanation": "The quality factor is the centre frequency over the bandwidth.",
@@ -7062,9 +7062,9 @@
   "difficulty": "medium",
   "question": "With 60 hertz centre and 6 hertz bandwidth, what Q results?",
   "options": [
-   "5",
-   "0.1",
-   "360",
+   "12",
+   "20",
+   "11",
    "10"
   ],
   "answer_index": 3,
@@ -7078,9 +7078,9 @@
   "difficulty": "medium",
   "question": "A series circuit has 5 ohms of resistance and 15 ohms of net reactance. What is the power factor?",
   "options": [
-   "0.25",
+   "0.6325",
    "0.9487",
-   "3.162",
+   "0.1581",
    "0.3162"
   ],
   "answer_index": 3,
@@ -7094,10 +7094,10 @@
   "difficulty": "medium",
   "question": "With 30 ohms and 40 ohms of net reactance, what power factor does the circuit show?",
   "options": [
-   "1.667",
+   "0.4286",
    "0.6",
-   "0.8",
-   "0.4286"
+   "10.6",
+   "1.667"
   ],
   "answer_index": 1,
   "explanation": "The power factor is the resistance over the impedance magnitude.",
@@ -7111,9 +7111,9 @@
   "question": "A load uses 500 watts of real power and draws 2000 volt amperes. What is its power factor?",
   "options": [
    "0.25",
-   "4",
+   "0.125",
    "0.75",
-   "0.125"
+   "0.375"
   ],
   "answer_index": 0,
   "explanation": "The power factor is real power divided by apparent power.",
@@ -7126,10 +7126,10 @@
   "difficulty": "medium",
   "question": "With 900 watts and 1000 volt amperes, what power factor results?",
   "options": [
-   "0.1",
-   "1.111",
+   "10.9",
+   "0.45",
    "0.9",
-   "0.45"
+   "1.35"
   ],
   "answer_index": 2,
   "explanation": "The power factor is real power divided by apparent power.",
@@ -7142,9 +7142,9 @@
   "difficulty": "hard",
   "question": "A load of 2000 watts runs at a power factor of 0.8 and is corrected to 0.95. By how much does the apparent power fall in volt amperes?",
   "options": [
-   "300",
-   "-394.7",
-   "2500",
+   "789.5",
+   "0",
+   "197.4",
    "394.7"
   ],
   "answer_index": 3,
@@ -7158,9 +7158,9 @@
   "difficulty": "hard",
   "question": "Correcting 800 watts from a power factor of 0.5 to 0.9 reduces the apparent power by how much?",
   "options": [
-   "1600",
-   "320",
-   "-711.1",
+   "721.1",
+   "355.6",
+   "0",
    "711.1"
   ],
   "answer_index": 3,
@@ -7190,7 +7190,7 @@
   "difficulty": "hard",
   "question": "To bring 800 watts at a power factor of 0.9 up to unity, how much reactive power must be cancelled?",
   "options": [
-   "80",
+   "774.9",
    "387.5",
    "888.9",
    "348.7"
@@ -7206,10 +7206,10 @@
   "difficulty": "easy",
   "question": "A star connected supply has a phase voltage of 230 volts. What is the line voltage?",
   "options": [
+   "796.7",
    "132.8",
-   "230",
    "398.4",
-   "690"
+   "199.2"
   ],
   "answer_index": 2,
   "explanation": "Star line voltage is the root of three times the phase voltage.",
@@ -7223,9 +7223,9 @@
   "question": "With 400 volts per phase in star, what line voltage appears?",
   "options": [
    "692.8",
+   "346.4",
    "230.9",
-   "400",
-   "1200"
+   "702.8"
   ],
   "answer_index": 0,
   "explanation": "Star line voltage is the root of three times the phase voltage.",
@@ -7239,8 +7239,8 @@
   "question": "A star connected supply has a line voltage of 400 volts. What is the phase voltage?",
   "options": [
    "692.8",
-   "400",
    "133.3",
+   "461.9",
    "230.9"
   ],
   "answer_index": 3,
@@ -7254,8 +7254,8 @@
   "difficulty": "easy",
   "question": "With 230 volts between lines in star, what voltage appears across one phase?",
   "options": [
+   "265.6",
    "76.67",
-   "230",
    "132.8",
    "398.4"
   ],
@@ -7270,10 +7270,10 @@
   "difficulty": "easy",
   "question": "A delta connected load draws a line current of 10 amperes. What current flows in each phase?",
   "options": [
-   "10",
    "17.32",
+   "3.333",
    "5.774",
-   "3.333"
+   "11.55"
   ],
   "answer_index": 2,
   "explanation": "Delta phase current is the line current divided by the root of three.",
@@ -7286,10 +7286,10 @@
   "difficulty": "easy",
   "question": "With 20 amperes per line in delta, what phase current results?",
   "options": [
-   "20",
-   "6.667",
+   "34.64",
+   "23.09",
    "11.55",
-   "34.64"
+   "6.667"
   ],
   "answer_index": 2,
   "explanation": "Delta phase current is the line current divided by the root of three.",
@@ -7303,9 +7303,9 @@
   "question": "A star connected load has a phase current of 5 amperes. What is the line current?",
   "options": [
    "5",
-   "8.66",
    "15",
-   "2.887"
+   "6",
+   "10"
   ],
   "answer_index": 0,
   "explanation": "In star the line carries the same current as the phase.",
@@ -7318,9 +7318,9 @@
   "difficulty": "easy",
   "question": "With 10 amperes in each star phase, what current flows in the line?",
   "options": [
-   "5.774",
+   "20",
+   "11",
    "30",
-   "17.32",
    "10"
   ],
   "answer_index": 3,
@@ -7334,10 +7334,10 @@
   "difficulty": "easy",
   "question": "A balanced three phase load takes 230 volts per phase and 10 amperes per phase at unity power factor. What total power is drawn in watts?",
   "options": [
-   "2300",
+   "13800",
    "6900",
-   "3450",
-   "3984"
+   "2300",
+   "10350"
   ],
   "answer_index": 1,
   "explanation": "Each phase draws its own power and the three add.",
@@ -7350,9 +7350,9 @@
   "difficulty": "easy",
   "question": "With 400 volts and 5 amperes per phase at unity factor, what total power results?",
   "options": [
-   "2000",
+   "12000",
    "6000",
-   "3464",
+   "2000",
    "3000"
   ],
   "answer_index": 1,
@@ -7366,10 +7366,10 @@
   "difficulty": "medium",
   "question": "A transformer has 100 turns on the primary and 200 on the secondary with 120 volts applied. What secondary voltage results?",
   "options": [
-   "120",
+   "480",
    "240",
-   "60",
-   "24000"
+   "120",
+   "360"
   ],
   "answer_index": 1,
   "explanation": "The voltage ratio follows the turns ratio.",
@@ -7384,7 +7384,7 @@
   "options": [
    "480",
    "120",
-   "24000",
+   "180",
    "240"
   ],
   "answer_index": 1,
@@ -7399,8 +7399,8 @@
   "question": "A transformer steps from 100 primary turns to 200 secondary turns and delivers 5 amperes to the load. What primary current flows?",
   "options": [
    "2.5",
-   "1000",
-   "5",
+   "11",
+   "20",
    "10"
   ],
   "answer_index": 3,
@@ -7415,7 +7415,7 @@
   "question": "With 200 to 100 turns and 10 amperes in the secondary, what primary current results?",
   "options": [
    "5",
-   "1000",
+   "15",
    "20",
    "10"
   ],
@@ -7430,9 +7430,9 @@
   "difficulty": "medium",
   "question": "A balanced three phase load draws 400 volts line to line and 10 amperes per line at a power factor of 0.8. What total real power does it draw in watts?",
   "options": [
-   "3200",
-   "9600",
    "6928",
+   "1.109e4",
+   "9600",
    "5543"
   ],
   "answer_index": 3,
@@ -7447,8 +7447,8 @@
   "question": "With 230 volts line to line, 20 amperes per line and a power factor of 0.9, what real power results?",
   "options": [
    "12420",
-   "4140",
-   "7967",
+   "1.076e4",
+   "1.434e4",
    "7171"
   ],
   "answer_index": 3,
@@ -7462,10 +7462,10 @@
   "difficulty": "medium",
   "question": "A balanced load takes 400 volts line to line and 10 amperes per line at unity power factor. What is the total power in watts?",
   "options": [
-   "3464",
+   "1.039e4",
    "6928",
    "12000",
-   "4000"
+   "1.386e4"
   ],
   "answer_index": 1,
   "explanation": "At unity power factor the root of three times line volts times line amperes gives the power.",
@@ -7478,10 +7478,10 @@
   "difficulty": "medium",
   "question": "With 230 volts line to line and 20 amperes per line at unity factor, what power is drawn?",
   "options": [
-   "3984",
+   "1.195e4",
    "13800",
    "7967",
-   "4600"
+   "1.593e4"
   ],
   "answer_index": 2,
   "explanation": "At unity power factor the root of three times line volts times line amperes gives the power.",
@@ -7495,9 +7495,9 @@
   "question": "A transformer takes 120 volts and delivers 240 volts. What is its turns ratio from primary to secondary?",
   "options": [
    "0.5",
-   "120",
-   "2",
-   "28800"
+   "0",
+   "0.25",
+   "1.5"
   ],
   "answer_index": 0,
   "explanation": "The turns ratio equals the voltage ratio.",
@@ -7510,10 +7510,10 @@
   "difficulty": "medium",
   "question": "With 240 volts in and 120 volts out, what primary to secondary turns ratio applies?",
   "options": [
-   "28800",
+   "4",
    "2",
-   "0.5",
-   "240"
+   "12",
+   "0.5"
   ],
   "answer_index": 1,
   "explanation": "The turns ratio equals the voltage ratio.",
@@ -7527,9 +7527,9 @@
   "question": "A delta connected load draws 20 amperes per line from a 400 volt line to line supply at unity power factor. What is the phase current in amperes?",
   "options": [
    "11.55",
-   "20",
    "34.64",
-   "6.667"
+   "6.667",
+   "23.09"
   ],
   "answer_index": 0,
   "explanation": "Delta phase current is the line current over the root of three.",
@@ -7542,10 +7542,10 @@
   "difficulty": "hard",
   "question": "With 10 amperes per line in delta on 230 volts, what current flows inside each phase?",
   "options": [
-   "3.333",
+   "11.55",
    "5.774",
-   "17.32",
-   "10"
+   "3.333",
+   "17.32"
   ],
   "answer_index": 1,
   "explanation": "Delta phase current is the line current over the root of three.",
@@ -7560,8 +7560,8 @@
   "options": [
    "95",
    "47.5",
-   "105.3",
-   "50"
+   "190",
+   "105"
   ],
   "answer_index": 0,
   "explanation": "Efficiency is the delivered power over the supplied power.",
@@ -7575,9 +7575,9 @@
   "question": "With 500 watts in and 460 watts out, what efficiency does the transformer show?",
   "options": [
    "92",
-   "108.7",
-   "40",
-   "46"
+   "184",
+   "138",
+   "102"
   ],
   "answer_index": 0,
   "explanation": "Efficiency is the delivered power over the supplied power.",
@@ -7590,10 +7590,10 @@
   "difficulty": "hard",
   "question": "A balanced star load of 20 ohms per phase runs on 400 volts line to line. What current flows per line in amperes?",
   "options": [
-   "34.64",
+   "23.09",
    "11.55",
-   "6.667",
-   "20"
+   "34.64",
+   "6.667"
   ],
   "answer_index": 1,
   "explanation": "The phase voltage is the line voltage over the root of three and it drives the phase impedance.",
@@ -7606,9 +7606,9 @@
   "difficulty": "hard",
   "question": "With 10 ohms per star phase on 230 volts line to line, what line current results?",
   "options": [
+   "26.56",
    "39.84",
    "7.667",
-   "23",
    "13.28"
   ],
   "answer_index": 3,
@@ -7622,9 +7622,9 @@
   "difficulty": "easy",
   "question": "A star connected supply has a phase voltage of 120 volts. What is the line voltage?",
   "options": [
-   "360",
+   "103.9",
+   "415.7",
    "69.28",
-   "120",
    "207.8"
   ],
   "answer_index": 3,
@@ -7638,10 +7638,10 @@
   "difficulty": "easy",
   "question": "With 208 volts per phase in star, what line voltage appears?",
   "options": [
-   "624",
-   "120.1",
+   "180.1",
+   "720.5",
    "360.3",
-   "208"
+   "120.1"
   ],
   "answer_index": 2,
   "explanation": "Star line voltage is the root of three times the phase voltage.",
@@ -7655,9 +7655,9 @@
   "question": "A star connected supply has a line voltage of 208 volts. What is the phase voltage?",
   "options": [
    "360.3",
-   "208",
+   "69.33",
    "120.1",
-   "69.33"
+   "240.2"
   ],
   "answer_index": 2,
   "explanation": "The phase voltage is the line voltage divided by the root of three.",
@@ -7670,8 +7670,8 @@
   "difficulty": "easy",
   "question": "With 380 volts between lines in star, what voltage appears across one phase?",
   "options": [
+   "438.8",
    "126.7",
-   "380",
    "219.4",
    "658.2"
   ],
@@ -7686,9 +7686,9 @@
   "difficulty": "easy",
   "question": "A delta connected load draws a line current of 5 amperes. What current flows in each phase?",
   "options": [
+   "5.774",
+   "0.8868",
    "1.667",
-   "5",
-   "8.66",
    "2.887"
   ],
   "answer_index": 3,
@@ -7703,9 +7703,9 @@
   "question": "With 40 amperes per line in delta, what phase current results?",
   "options": [
    "23.09",
+   "46.19",
    "13.33",
-   "69.28",
-   "40"
+   "69.28"
   ],
   "answer_index": 0,
   "explanation": "Delta phase current is the line current divided by the root of three.",
@@ -7718,9 +7718,9 @@
   "difficulty": "easy",
   "question": "A star connected load has a phase current of 2 amperes. What is the line current?",
   "options": [
-   "3.464",
-   "1.155",
+   "12",
    "6",
+   "4",
    "2"
   ],
   "answer_index": 3,
@@ -7734,10 +7734,10 @@
   "difficulty": "easy",
   "question": "With 20 amperes in each star phase, what current flows in the line?",
   "options": [
-   "60",
+   "10",
    "20",
-   "34.64",
-   "11.55"
+   "60",
+   "40"
   ],
   "answer_index": 1,
   "explanation": "In star the line carries the same current as the phase.",
@@ -7751,9 +7751,9 @@
   "question": "A balanced three phase load takes 120 volts per phase and 20 amperes per phase at unity power factor. What total power is drawn in watts?",
   "options": [
    "7200",
+   "14400",
    "2400",
-   "3600",
-   "4157"
+   "10800"
   ],
   "answer_index": 0,
   "explanation": "Each phase draws its own power and the three add.",
@@ -7768,8 +7768,8 @@
   "options": [
    "1664",
    "4992",
-   "2496",
-   "2882"
+   "9984",
+   "2496"
   ],
   "answer_index": 1,
   "explanation": "Each phase draws its own power and the three add.",
@@ -7782,9 +7782,9 @@
   "difficulty": "medium",
   "question": "A transformer has 500 turns on the primary and 100 on the secondary with 1000 volts applied. What secondary voltage results?",
   "options": [
+   "400",
+   "100",
    "1000",
-   "100000",
-   "5000",
    "200"
   ],
   "answer_index": 3,
@@ -7799,9 +7799,9 @@
   "question": "With a turns ratio of 50 to 250 and 20 volts in, what comes out?",
   "options": [
    "100",
-   "4",
-   "20",
-   "5000"
+   "200",
+   "150",
+   "110"
   ],
   "answer_index": 0,
   "explanation": "The voltage ratio follows the turns ratio.",
@@ -7814,10 +7814,10 @@
   "difficulty": "medium",
   "question": "A transformer steps from 500 primary turns to 100 secondary turns and delivers 2 amperes to the load. What primary current flows?",
   "options": [
-   "200",
+   "1.4",
    "0.4",
-   "2",
-   "10"
+   "0.2",
+   "0.8"
   ],
   "answer_index": 1,
   "explanation": "The current ratio is the inverse of the turns ratio.",
@@ -7830,10 +7830,10 @@
   "difficulty": "medium",
   "question": "With 50 to 250 turns and 4 amperes in the secondary, what primary current results?",
   "options": [
-   "4",
+   "10",
    "20",
-   "0.8",
-   "1000"
+   "40",
+   "30"
   ],
   "answer_index": 1,
   "explanation": "The current ratio is the inverse of the turns ratio.",
@@ -7847,8 +7847,8 @@
   "question": "A balanced three phase load draws 380 volts line to line and 15 amperes per line at a power factor of 0.6. What total real power does it draw in watts?",
   "options": [
    "10260",
+   "1.185e4",
    "9873",
-   "3420",
    "5924"
   ],
   "answer_index": 3,
@@ -7878,9 +7878,9 @@
   "difficulty": "medium",
   "question": "A balanced load takes 380 volts line to line and 15 amperes per line at unity power factor. What is the total power in watts?",
   "options": [
-   "5700",
+   "1.975e4",
    "17100",
-   "4936",
+   "5700",
    "9873"
   ],
   "answer_index": 3,
@@ -7895,8 +7895,8 @@
   "question": "With 208 volts line to line and 25 amperes per line at unity factor, what power is drawn?",
   "options": [
    "9007",
-   "4503",
-   "5200",
+   "1.351e4",
+   "1.801e4",
    "15600"
   ],
   "answer_index": 0,
@@ -7910,10 +7910,10 @@
   "difficulty": "medium",
   "question": "A transformer takes 100 volts and delivers 400 volts. What is its turns ratio from primary to secondary?",
   "options": [
-   "40000",
-   "100",
+   "1.25",
+   "0.375",
    "0.25",
-   "4"
+   "0.125"
   ],
   "answer_index": 2,
   "explanation": "The turns ratio equals the voltage ratio.",
@@ -7926,9 +7926,9 @@
   "difficulty": "medium",
   "question": "With 230 volts in and 115 volts out, what primary to secondary turns ratio applies?",
   "options": [
+   "12",
+   "4",
    "0.5",
-   "26450",
-   "230",
    "2"
   ],
   "answer_index": 3,
@@ -7943,9 +7943,9 @@
   "question": "A delta connected load draws 30 amperes per line from a 380 volt line to line supply at unity power factor. What is the phase current in amperes?",
   "options": [
    "17.32",
-   "30",
    "51.96",
-   "10"
+   "34.64",
+   "18.32"
   ],
   "answer_index": 0,
   "explanation": "Delta phase current is the line current over the root of three.",
@@ -7958,10 +7958,10 @@
   "difficulty": "hard",
   "question": "With 50 amperes per line in delta on 208 volts, what current flows inside each phase?",
   "options": [
-   "50",
-   "86.6",
+   "16.67",
+   "57.74",
    "28.87",
-   "16.67"
+   "14.43"
   ],
   "answer_index": 2,
   "explanation": "Delta phase current is the line current over the root of three.",
@@ -7974,10 +7974,10 @@
   "difficulty": "hard",
   "question": "A transformer takes 2000 watts from the supply and delivers 1900 watts to its load. What is its efficiency in percent?",
   "options": [
-   "100",
-   "47.5",
+   "190",
+   "105",
    "95",
-   "105.3"
+   "100"
   ],
   "answer_index": 2,
   "explanation": "Efficiency is the delivered power over the supplied power.",
@@ -7990,10 +7990,10 @@
   "difficulty": "hard",
   "question": "With 800 watts in and 720 watts out, what efficiency does the transformer show?",
   "options": [
-   "80",
-   "111.1",
+   "135",
+   "180",
    "90",
-   "45"
+   "100"
   ],
   "answer_index": 2,
   "explanation": "Efficiency is the delivered power over the supplied power.",
