@@ -494,6 +494,42 @@ for inst in institutions:
 
     inst["fac"].sort(key=lambda f: norm(f["n"]))
 
+# ---------------------------------------------------------------- المحافظات وفهرس المؤسسات
+# ملف فهرس المؤسسات بيضيف المحافظة لكل مؤسسة، وأي كلية مذكورة فيه ومش عندنا بترفع بالاسم بس.
+GOV_FILES = sorted(glob.glob(os.path.join(BASE, "ELMNSY_index_institutions*.json")))
+gov_map = {}
+added_fac = 0
+for gf in GOV_FILES:
+    gdoc = json.load(open(gf, encoding="utf-8"))
+    for r in gdoc.get("institutions") or []:
+        key = norm(r.get("institution") or "")
+        if not key:
+            continue
+        if r.get("governorate"):
+            gov_map[key] = r["governorate"]
+        inst = inst_by_norm.get(key)
+        if inst is None:
+            continue
+        for fn in r.get("faculties") or []:
+            name = fn if isinstance(fn, str) else (fn.get("name") or "")
+            if not name:
+                continue
+            if any(norm(f["n"]) == norm(name) for f in inst["fac"]):
+                continue
+            rec = new_fac({"name": name, "source_ids": []})
+            if r.get("source_url"):
+                rec["src"] = [src_idx(r["source_url"], "قائمة كليات المؤسسة", "")]
+            rec["from_index"] = True
+            inst["fac"].append(rec)
+            added_fac += 1
+        inst["fac"].sort(key=lambda f: norm(f["n"]))
+
+for inst in institutions:
+    inst["gov"] = gov_map.get(norm(inst["n"]), "")
+
+print("governorates:", sum(1 for i in institutions if i.get("gov")), "of", len(institutions),
+      "· faculties added from index:", added_fac)
+
 # ---------------------------------------------------------------- الفهرس
 index_inst = []
 index_fac = []
@@ -523,6 +559,7 @@ for inst in institutions:
         inst["id"], inst["n"], inst["t"], inst["w"],
         "|".join(inst["al"]), len(inst["fac"]), nver, nref, 1 if has_detail else 0, lst,
         len(inst.get("ip") or []),
+        inst.get("gov") or "",
     ])
     ii = len(index_inst) - 1
     fbase = len(index_fac)  # كلية كل مؤسسة بتتسجل بمكانها العام في جدول الكليات

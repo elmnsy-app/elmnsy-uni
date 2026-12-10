@@ -258,6 +258,27 @@ table.cov td.n{font-variant-numeric:tabular-nums}
   .qb-text{font-size:16px}
 }
 
+
+#aq{
+  width:100%;padding:15px 16px;font:inherit;font-size:16px;color:var(--tx);
+  background:rgba(255,255,255,.08);border:1.5px solid var(--bd);border-radius:16px;outline:none;
+  transition:border-color .2s,background .2s;
+}
+#aq::placeholder{color:#7b87b3}
+#aq:focus{border-color:var(--ac);background:rgba(124,92,255,.12);box-shadow:0 0 0 4px rgba(124,92,255,.14)}
+#aq::-webkit-search-cancel-button{display:none}
+
+/* ---------- فهرس كل المؤسسات ---------- */
+.filterrow{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.filterrow select{
+  flex:1;min-width:0;max-width:100%;padding:10px 12px;border-radius:12px;font:inherit;font-size:13.5px;
+  color:var(--tx);background:rgba(255,255,255,.07);border:1px solid var(--bd);outline:none;
+}
+.filterrow select:focus{border-color:var(--ac)}
+.filterrow #acount{color:var(--mut);white-space:nowrap}
+.row .bd{flex:0 0 auto}
+#allBtn{width:100%;justify-content:center}
+
 @media(min-width:640px){
   .stats{grid-template-columns:repeat(4,1fr)}
   h1{font-size:29px}

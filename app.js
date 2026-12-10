@@ -180,18 +180,19 @@ function facStatus(f) {
   if (f[4] === 1) return '<span class="bd ok">' + f[5] + ' مادة مؤكدة</span>';
   if (f[4] === 2) return '<span class="bd ref">مرجعي بس</span>';
   if (f[4] === 4 || f[4] === 3) return '<span class="bd none">البرامج معروفة</span>';
-  return '<span class="bd none">لسه بنجمع</span>';
+  return '<span class="bd none">المواد قيد الإضافة</span>';
 }
 
 function rowInstitution(r) {
   var n = r[6] + r[7];
   var badge = r[6] ? '<span class="bd ok">' + r[6] + ' مؤكد</span>'
-    : (r[7] ? '<span class="bd ref">مرجعي بس</span>' : '<span class="bd none">لسه بنجمع</span>');
-  var detail = r[5] ? (r[5] + ' كلية') : (r[10] ? (r[10] + ' برنامج') : 'مفيش كليات متحققة');
+    : (r[7] ? '<span class="bd ref">مرجعي بس</span>'
+      : (r[5] ? '<span class="bd none">المواد قيد الإضافة</span>' : '<span class="bd none">الكليات قيد الإضافة</span>'));
+  var detail = r[5] ? (r[5] + ' كلية') : (r[10] ? (r[10] + ' برنامج') : '');
   return '<a class="row" href="#/u/' + r[0] + '">' + icon('inst') +
     '<span class="main"><span class="t">' + esc(r[1]) + '</span><span class="s">' + esc(typeLabel(r[2])) +
-    ' · ' + detail + ' · ' + (n ? (r[6] + ' مؤكد / ' + r[7] + ' مرجعي') : 'مفيش مواد متحققة بعد') +
-    '</span></span><span class="go">›</span></a>';
+    ' · ' + esc(instGov(r)) + (detail ? ' · ' + detail : '') + ' · ' + (n ? (r[6] + ' مؤكد / ' + r[7] + ' مرجعي') : 'المواد قيد الإضافة') +
+    '</span></span>' + badge + '<span class="go">›</span></a>';
 }
 
 function rowFaculty(it) {
@@ -268,16 +269,19 @@ function renderBrowse() {
 function renderStats() {
   var st = S.idx.stats;
   var total = S.idx.i.length, facs = S.idx.f.length;
+  var qn = S.qbi ? qbTotal() : 0;
   el('stats').innerHTML = '<div class="card"><h3 style="margin-top:0">اللي عندنا دلوقتي</h3>' +
     '<div class="stats">' +
     '<div class="stat"><b>' + total + '</b><span>مؤسسة</span></div>' +
     '<div class="stat"><b>' + facs + '</b><span>كلية ومجال</span></div>' +
-    '<div class="stat"><b>' + (st.verified + st.reference) + '</b><span>صف مقرر</span></div>' +
-    '<div class="stat"><b>' + st.verified + '</b><span>مؤكد 2026/2027</span></div>' +
+    '<div class="stat"><b>' + (st.verified + st.reference) + '</b><span>مادة (صف مقرر)</span></div>' +
+    '<div class="stat"><b>' + (qn || '—') + '</b><span>سؤال في بنك الأسئلة</span></div>' +
     '</div>' +
-    '<p class="hint">دفعة أولى: الأسماء من أدلة رسمية، والمواد بس من جداول أو لوائح منشورة. ' +
-    'أي كلية مش عليها مواد معناها إننا لسه بنجمعها، مش إنها من غير مواد.</p>' +
-    '<p style="margin:12px 0 0"><a class="btn ghost small" href="#/about">عن البيانات والمصادر</a></p></div>';
+    '<p class="hint">الأسماء من أدلة رسمية، والمواد بس من جداول أو لوائح منشورة. ' +
+    'أي كلية مش عليها مواد معناها إنها قيد الإضافة، مش إنها من غير مواد. عدد المواد = صفوف المقررات عبر الكليات والفرق.</p>' +
+    '<p style="margin:12px 0 0;display:flex;gap:8px;flex-wrap:wrap">' +
+    '<a class="btn ghost small" href="#/all">كل الجامعات والمعاهد (' + total + ')</a>' +
+    '<a class="btn ghost small" href="#/about">عن البيانات والمصادر</a></p></div>';
 }
 
 /* ---------------------------------------------------------------- صفحة مؤسسة */
@@ -306,7 +310,7 @@ function pageInstitution(iid) {
   var srcs = (r[9] || []).map(function (k) { return S.idx.src[k]; });
   var head = '<div class="crumb"><a href="#/">الرئيسية</a> <span>›</span> <span>' + esc(r[1]) + '</span></div>' +
     '<div class="card"><div class="page-h"><div><h1>' + esc(r[1]) + '</h1>' +
-    '<div class="meta-line"><span class="bd type">' + esc(typeLabel(r[2])) + '</span> ' +
+    '<div class="meta-line"><span class="bd type">' + esc(typeLabel(r[2])) + '</span> · ' + esc(instGov(r)) + ' · ' +
     (r[3] ? '<a href="' + esc(r[3]) + '" target="_blank" rel="noopener" class="tiny">الموقع الرسمي ↗</a>' : '') +
     '</div></div></div>';
 
@@ -334,7 +338,7 @@ function pageInstitution(iid) {
       });
       return;
     }
-    head += '<div class="emptybox" style="margin-top:14px"><b>' + (isInst ? 'لسه بنجمع بيانات المعهد ده' : 'لسه بنجمع كليات الجامعة دي') + '</b>' +
+    head += '<div class="emptybox" style="margin-top:14px"><b>' + (isInst ? 'البرامج قيد الإضافة' : 'الكليات قيد الإضافة') + '</b>' +
       '<p>المؤسسة مسجّلة في الدليل الرسمي، لكن ' + (isInst ? 'برامجها' : 'قائمة كلياتها وبرامجها') + ' لسه متحققتش في النسخة دي.</p>' +
       '<p class="tiny">لو عندك الدليل الرسمي، ابعتلنا لينكه ونضيفه.</p></div>' +
       '<p style="margin:12px 0 0">' + srcs.map(function (s) { return '<a class="btn ghost small" href="' + esc(s[0]) + '" target="_blank" rel="noopener">' + esc(s[1] || 'المصدر') + ' ↗</a> '; }).join('') + '</p>';
@@ -357,7 +361,7 @@ function pageInstitution(iid) {
     }).join('') + '</div>';
   }
   if (empty.length) {
-    html += '<div class="card"><h2>كليات لسه بنجمع موادها</h2>' + empty.map(function (f) {
+    html += '<div class="card"><h2>كليات موادها قيد الإضافة</h2>' + empty.map(function (f) {
       return '<a class="fac-item empty" href="#/u/' + r[0] + '/f/' + f[1] + '"><span class="grow"><span class="nm">' + esc(f[2]) + '</span>' +
         '<span class="sub2">' + (f[3] ? 'مدة الدراسة: ' + f[3] + ' سنة' : 'الأسماء متحققة من الدليل') + '</span></span>' +
         '<span class="go">›</span></a>';
@@ -402,7 +406,7 @@ function facultyBody(doc, fac, iid) {
   var srcs = (fac.src || []).map(function (k) { return doc.src[k]; }).filter(Boolean);
 
   if (!hasRows) {
-    html += '<div class="emptybox"><b>لسه بنجمع مواد الكلية دي</b>' +
+    html += '<div class="emptybox"><b>المواد قيد الإضافة</b>' +
       '<p>عندنا اسم الكلية من الدليل الرسمي' + (fac.p && fac.p.length ? '، وعندنا أسماء البرامج/الشعب بس من غير أسماء مواد' : '، لكن مفيش جدول أو لائحة منشورة اتوثقت للسنة دي') + '.</p>' +
       (fac.gap ? '<p class="tiny">' + esc(fac.gap) + '</p>' : '') + '</div>';
   }
@@ -774,6 +778,145 @@ function renderQBankCTA() {
     '<p style="margin:12px 0 0"><a class="btn small" href="#/q">افتح بنك الأسئلة</a></p></div>';
 }
 
+/* ---------------------------------------------------------------- فهرس كل المؤسسات
+   صفحة واحدة لكل مؤسسات مصر: بحث + فلترة بالنوع + فلترة بالمحافظة.
+   المحافظة جاية من ملف فهرس المؤسسات؛ اللي مش معروف بيتكتب «غير محددة» مش بيتخترع. */
+var GOV_NONE = 'غير محددة';
+
+function instGov(r) { return r[11] || GOV_NONE; }
+function allState() { if (!S.all) S.all = { q: '', type: '', gov: '', more: 24 }; return S.all; }
+
+function govList() {
+  var seen = {}, out = [];
+  S.idx.i.forEach(function (r) {
+    var g = instGov(r);
+    if (!seen[g]) { seen[g] = 1; out.push(g); }
+  });
+  out.sort(function (a, b) {
+    if (a === GOV_NONE) return 1;
+    if (b === GOV_NONE) return -1;
+    return a.localeCompare(b, 'ar');
+  });
+  return out;
+}
+
+function matchAll(r, qt) {
+  if (!qt.length) return true;
+  var hay = norm(r[1] + ' ' + (r[4] || '').replace(/\|/g, ' '));
+  for (var i = 0; i < qt.length; i++) {
+    if (hay.indexOf(stripAl(qt[i])) < 0) return false;
+  }
+  return true;
+}
+
+function allRows() {
+  var st = allState(), qt = toks(st.q);
+  var rows = S.idx.i.filter(function (r) {
+    if (st.type && r[2] !== st.type) return false;
+    if (st.gov && instGov(r) !== st.gov) return false;
+    return matchAll(r, qt);
+  });
+  rows.sort(function (a, b) {
+    var da = (a[6] + a[7]) ? 1 : 0, db = (b[6] + b[7]) ? 1 : 0;
+    if (da !== db) return db - da;
+    if (db) return (b[6] + b[7]) - (a[6] + a[7]);
+    return a[1].localeCompare(b[1], 'ar');
+  });
+  return rows;
+}
+
+function renderAllChips() {
+  var st = allState();
+  var types = [];
+  S.idx.i.forEach(function (r) { if (types.indexOf(r[2]) < 0) types.push(r[2]); });
+  types.sort(function (a, b) {
+    var ia = TYPE_ORDER.indexOf(a), ib = TYPE_ORDER.indexOf(b);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+  });
+  var html = '<button class="chip achip" data-type="" aria-pressed="' + (st.type === '' ? 'true' : 'false') + '">الكل</button>';
+  types.forEach(function (t) {
+    html += '<button class="chip achip" data-type="' + esc(t) + '" aria-pressed="' + (st.type === t ? 'true' : 'false') + '">' + esc(typeLabel(t)) + '</button>';
+  });
+  el('achips').innerHTML = html;
+}
+
+function renderGovSelect() {
+  var st = allState(), box = el('agov');
+  if (!box) return;
+  var html = '<option value="">كل المحافظات</option>';
+  govList().forEach(function (g) {
+    html += '<option value="' + esc(g) + '"' + (st.gov === g ? ' selected' : '') + '>' + esc(g) + '</option>';
+  });
+  box.innerHTML = html;
+  box.value = st.gov;
+}
+
+function renderAllList() {
+  var st = allState(), box = el('alist');
+  if (!box) return;
+  var rows = allRows();
+  var show = rows.slice(0, st.more);
+  var cnt = el('acount');
+  if (cnt) cnt.textContent = rows.length + ' مؤسسة';
+  var html = '';
+  if (!rows.length) {
+    html = '<div class="card"><div class="emptybox"><b>مفيش مؤسسة بالفلتر ده</b>' +
+      '<p>جرّب اسم أقصر، أو شيّل فلتر النوع أو المحافظة.</p></div></div>';
+  } else {
+    html = '<div class="grp"><div class="grp-h"><b>المؤسسات</b><span class="n">' + rows.length + '</span></div>' +
+      show.map(rowInstitution).join('') + '</div>';
+    if (rows.length > show.length) {
+      html += '<div style="text-align:center;margin:10px 0 18px"><button class="btn ghost" id="amore">عرض الباقي (' + (rows.length - show.length) + ')</button></div>';
+    }
+  }
+  box.innerHTML = html;
+}
+
+function pageAll() {
+  var st = allState();
+  showPage('<div class="crumb"><a href="#/">الرئيسية</a> <span>›</span> <span>كل الجامعات والمعاهد</span></div>' +
+    '<div class="card"><h1 style="text-align:start;font-size:22px">كل الجامعات والمعاهد</h1>' +
+    '<div class="meta-line">' + S.idx.i.length + ' مؤسسة · ' + S.idx.f.length + ' كلية ومجال · ' +
+    S.idx.stats.institutions_with_data + ' مؤسسة عندها مواد</div>' +
+    '<div class="searchbox" style="margin-top:12px">' +
+    '<input id="aq" type="search" inputmode="search" autocomplete="off" spellcheck="false" placeholder="ابحث باسم الجامعة أو المعهد…" aria-label="ابحث في كل المؤسسات" value="' + esc(st.q) + '">' +
+    '</div>' +
+    '<div id="achips" class="chips" role="group" aria-label="تصفية حسب النوع"></div>' +
+    '<div class="filterrow"><select id="agov" aria-label="تصفية حسب المحافظة"></select><span id="acount" class="tiny"></span></div>' +
+    '</div><div id="alist"></div>');
+  renderAllChips();
+  renderGovSelect();
+  renderAllList();
+}
+
+function wireAll() {
+  var box = el('s-page');
+  var timer = null;
+  box.addEventListener('input', function (e) {
+    if (e.target.id !== 'aq') return;
+    var st = allState();
+    st.q = e.target.value; st.more = 24;
+    clearTimeout(timer);
+    timer = setTimeout(renderAllList, 90);
+  });
+  box.addEventListener('change', function (e) {
+    if (e.target.id !== 'agov') return;
+    allState().gov = e.target.value; allState().more = 24;
+    renderAllList();
+  });
+  box.addEventListener('click', function (e) {
+    var c = e.target.closest ? e.target.closest('.achip') : null;
+    if (c) {
+      allState().type = c.getAttribute('data-type') || '';
+      allState().more = 24;
+      renderAllChips();
+      renderAllList();
+      return;
+    }
+    if (e.target.id === 'amore') { allState().more += 48; renderAllList(); }
+  });
+}
+
 /* ---------------------------------------------------------------- عن البيانات */
 function pageAbout() {
   var st = S.idx.stats;
@@ -835,6 +978,7 @@ function route() {
     return;
   }
   if (parts[0] === 'about') { pageAbout(); return; }
+  if (parts[0] === 'all') { pageAll(); return; }
   if (parts[0] === 'q') {
     if (!parts[1]) { pageQBank(); return; }
     if (parts[2] != null) { pageQPractice(parts[1], parts[2]); return; }
@@ -887,6 +1031,7 @@ function wire() {
     if (!location.hash || location.hash === '#/') { window.scrollTo(0, 0); }
   });
   wireQBank();
+  wireAll();
   window.addEventListener('online', function () { toast('رجع النت.'); });
   window.addEventListener('offline', function () { toast('مفيش نت — التطبيق شغال من الملفات المتخزنة.'); });
 }
@@ -934,7 +1079,7 @@ function boot() {
     renderStats();
     renderResults();
     route();
-    loadQBIndex().then(renderQBankCTA);
+    loadQBIndex().then(function () { renderQBankCTA(); renderStats(); });
   }).catch(function () {
     el('results').innerHTML = '<div class="card"><div class="emptybox"><b>تعذّر تحميل البيانات</b>' +
       '<p>افتح الصفحة من لينك الموقع، أو جرّب تحديث الصفحة بعد ما تتأكد إن النت شغال.</p></div></div>';
