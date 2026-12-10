@@ -141,6 +141,54 @@ def main():
     if not files:
         raise SystemExit("مفيش ملفات أسئلة في " + SRC)
 
+    # ===== بوابات الجودة: الشكل + رتبة المفتاح =====
+    # البوابات بتمنع ملفات الدفعة بس (shape_scope.json)؛ الباقي بيتطبع تحذير ويتصلح على دفعات.
+    import qc_shape, qc_rank
+    scope_path = os.path.join(SRC, "..", "shape_scope.json")
+    scope = None
+    if os.path.exists(scope_path):
+        scope = set(json.load(open(scope_path, encoding="utf-8")).get("gate") or [])
+    by_subject_rows = {}
+    shape_bad, shape_hold = [], []
+    for path in files:
+        base = os.path.basename(path)
+        gated = (scope is None) or (base in scope)
+        doc = json.load(open(path, encoding="utf-8"))
+        rows = doc if isinstance(doc, list) else (doc.get("questions") or doc.get("items") or [])
+        w, bad = qc_shape.check_rows(rows)
+        (shape_bad if gated else shape_hold).extend([(base,) + x for x in bad])
+        for r in rows:
+            by_subject_rows.setdefault(str(r.get("subject") or "").strip(), []).append(r)
+
+    rank_bad, rank_hold = [], []
+    for subj, rows in sorted(by_subject_rows.items()):
+        st = qc_rank.rank_stats(rows)
+        rej, w = qc_rank.verdict(st)
+        if not rej:
+            continue
+        files_of = sorted({os.path.basename(p) for p in files
+                           if any(str(r.get("subject") or "").strip() == subj
+                                  for r in (lambda d: d if isinstance(d, list) else (d.get("questions") or d.get("items") or []))(json.load(open(p, encoding="utf-8"))))})
+        gated = (scope is None) or bool(set(files_of) & scope)
+        rec = (subj, st["n"], st["shares"][4] * 100, ", ".join(files_of))
+        (rank_bad if gated else rank_hold).append(rec)
+
+    if shape_bad:
+        by = {}
+        for f, i, k, o in shape_bad:
+            by[f] = by.get(f, 0) + 1
+        raise SystemExit("⛔ البناء موقوف — المفتاح لوحده في شكله (%d سؤال): %s"
+                         % (len(shape_bad), " · ".join("%s=%d" % kv for kv in sorted(by.items()))))
+    if rank_bad:
+        raise SystemExit("⛔ البناء موقوف — رتبة المفتاح (المفتاح أكبر رقم في أقل من 15%%): "
+                         + " · ".join("%s %.1f%% (%s)" % (x[0], x[2], x[3]) for x in rank_bad))
+    if shape_hold:
+        print("⚠️ شكل — ملفات برّه الدفعة (مش بتمنع البناء): %d سؤال في %d ملف"
+              % (len(shape_hold), len({x[0] for x in shape_hold})))
+    if rank_hold:
+        print("⚠️ رتبة — مواد برّه الدفعة (مش بتمنع البناء): "
+              + " · ".join("%s %.1f%%" % (x[0], x[2]) for x in rank_hold))
+
     seen_ids, seen_q = set(), set()
     used_slugs = set()
     subjects = []

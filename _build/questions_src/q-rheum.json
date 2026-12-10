@@ -39,7 +39,7 @@
   "question": "A woman in her thirties has painless mouth ulcers, a rash over both cheeks that spares the nasolabial folds, and painful wrists. Antinuclear antibody is positive and complement is low. What is the most likely diagnosis?",
   "options": [
    "Juvenile dermatomyositis",
-   "Erosive rheumatoid arthritis",
+   "Erosive rheumatoid joints",
    "Limited systemic sclerosis",
    "Systemic lupus erythematosus"
   ],
@@ -166,7 +166,7 @@
   "difficulty": "hard",
   "question": "Why does inherited deficiency of an early complement component predispose to lupus?",
   "options": [
-   "Loss of regulatory function",
+   "Loss of regulatory control",
    "Excess antibody formation",
    "Impaired clearance of cells",
    "Failure of thymic deletion"
@@ -484,7 +484,7 @@
   "subject": "Rheumatology",
   "chapter": "Principles of Autoimmunity",
   "difficulty": "easy",
-  "question": "A woman with a rash and arthritis has a positive antinuclear antibody. Antibodies against Sm antigen are most specific for which disease?",
+  "question": "A woman with a rash and arthritis has a positive antinuclear antibody. Which antibody result would most strongly support lupus rather than another connective tissue disease?",
   "options": [
    "Anti-Ro antibody",
    "Anti-Jo-1 antibody",
@@ -566,7 +566,7 @@
   "difficulty": "easy",
   "question": "Which site is an example of immune privilege?",
   "options": [
-   "Cellular zone of the marrow",
+   "Cellular zone of marrow",
    "Anterior chamber of the eye",
    "Cortex of a lymph node",
    "Red pulp of the spleen"
@@ -584,7 +584,7 @@
   "options": [
    "Persisting self antigen load",
    "Thymic deletion of T cells",
-   "Excess complement production",
+   "Excess complement made",
    "Arrested antibody switching"
   ],
   "answer_index": 0,
@@ -615,7 +615,7 @@
   "question": "A woman asks why her autoimmune disease is commoner in women than in men. Why are autoimmune diseases more common in women?",
   "options": [
    "Greater exposure to infection",
-   "Higher B cell numbers at all ages",
+   "Higher B cell numbers at each age",
    "Hormonal and X-linked effects",
    "Smaller thymus in adult women"
   ],
@@ -631,7 +631,7 @@
   "question": "A man taking hydralazine develops joint pain and a positive antinuclear antibody. Which autoimmune syndrome is associated with this drug?",
   "options": [
    "Antiphospholipid lupus",
-   "Drug-induced lupus",
+   "Drug-induced lupus picture",
    "Idiopathic lupus flare",
    "Serum sickness reaction"
   ],
@@ -646,7 +646,7 @@
   "difficulty": "medium",
   "question": "A low C4 level with a normal C3 in a person with joint pain suggests which process?",
   "options": [
-   "Congenital deficiency of all",
+   "Congenital deficiency of the protein",
    "Alternative pathway activation",
    "Classical pathway activation",
    "Bacterial complement consumption"
@@ -775,7 +775,7 @@
   "question": "Which pattern of antinuclear antibody staining suggests antibodies to double-stranded DNA?",
   "options": [
    "Speckled pattern",
-   "Centromeric pattern",
+   "Centromere pattern",
    "Nucleolar pattern",
    "Homogeneous pattern"
   ],
@@ -792,7 +792,7 @@
   "options": [
    "Anti-Scl-70 antibody",
    "Anti-dsDNA antibody",
-   "Anti-centromere test",
+   "Anti-centromere antibody",
    "Anti-histone antibody"
   ],
   "answer_index": 2,
@@ -841,7 +841,7 @@
    "Pannus growing over cartilage",
    "New bone at the joint edge",
    "Infection of the joint fluid",
-   "Crystals within the cartilage"
+   "Crystals in the cartilage"
   ],
   "answer_index": 0,
   "explanation": "Pannus, the thickened inflammatory tissue, spreads across the cartilage and erodes bone at its edges.",
@@ -1014,7 +1014,7 @@
   "difficulty": "easy",
   "question": "Which drug is usually the first disease-modifying treatment for rheumatoid arthritis?",
   "options": [
-   "Hydroxychloroquine alone",
+   "Hydroxychloroquine",
    "Allopurinol treatment",
    "Colchicine treatment",
    "Methotrexate treatment"
@@ -1110,10 +1110,10 @@
   "difficulty": "medium",
   "question": "A person with rheumatoid arthritis has a swollen calf and a positive squeeze test. What is the likely cause?",
   "options": [
-   "Deep vein thrombosis of the calf",
-   "Compartment syndrome of leg",
-   "Ruptured or extended Baker cyst",
-   "Cellulitis of the lower calf"
+   "Deep vein thrombosis",
+   "Calf muscle haematoma",
+   "Ruptured Baker cyst",
+   "Cellulitis of the calf"
   ],
   "answer_index": 2,
   "explanation": "Fluid from the knee can track into a popliteal cyst and dissect down the calf, mimicking a clot.",
@@ -1158,7 +1158,7 @@
   "difficulty": "easy",
   "question": "A person is referred with arthritis of several joints. Which pattern of joint involvement fits rheumatoid arthritis?",
   "options": [
-   "Only the big toe joint involved",
+   "The big toe joint involved",
    "Asymmetrical large limb joints",
    "Symmetrical small hand joints",
    "Symmetrical distal finger joints"
@@ -1207,7 +1207,7 @@
   "question": "Smoking increases the risk and severity of rheumatoid arthritis through which mechanism?",
   "options": [
    "It drives protein citrullination",
-   "It infects the synovium directly",
+   "It infects synovium directly",
    "It reduces antibody production",
    "It increases urate production"
   ],
@@ -1351,7 +1351,7 @@
   "question": "A person with rheumatoid arthritis on treatment feels well with no swollen joints. What does remission mean in this disease?",
   "options": [
    "Normal hand radiograph findings",
-   "No pain at any time of day",
+   "No pain during the whole day",
    "A negative rheumatoid factor",
    "Absence of active inflammation"
   ],
@@ -1368,7 +1368,7 @@
   "options": [
    "Erosions form early and persist",
    "Late treatment adds more toxicity",
-   "Drugs work only in early disease",
+   "Drugs work in early disease",
    "Early disease is easier to diagnose"
   ],
   "answer_index": 0,
@@ -1432,7 +1432,7 @@
   "options": [
    "Live vaccines are avoided",
    "Killed vaccines are withheld",
-   "All vaccines are postponed",
+   "The vaccines are postponed",
    "Vaccines are given in a flare"
   ],
   "answer_index": 0,
@@ -1462,7 +1462,7 @@
   "difficulty": "medium",
   "question": "Which exercise advice suits a person with controlled rheumatoid arthritis?",
   "options": [
-   "Only passive stretching by others",
+   "Passive stretching by others",
    "Exercise limited to warm water",
    "Regular movement and strength work",
    "Complete rest of the affected joints"
@@ -1481,7 +1481,7 @@
    "Cortical erosion without synovitis",
    "Joint effusion without thickening",
    "Thickened synovium with flow",
-   "Increased fat pad thickness only"
+   "Increased fat pad thickness"
   ],
   "answer_index": 2,
   "explanation": "Synovial thickening with Doppler signal shows active inflammation before structural change appears.",
@@ -1526,13 +1526,13 @@
   "difficulty": "medium",
   "question": "Which surgical procedure is considered for a destroyed metacarpophalangeal joint with fixed deformity?",
   "options": [
-   "Open synovectomy of the joint",
+   "Open synovectomy of joint",
    "Repeated steroid injection",
    "Tendon transfer procedure",
-   "Joint replacement or fusion"
+   "Arthrodesis of the joint"
   ],
   "answer_index": 3,
-  "explanation": "When the joint surface is destroyed, replacement or fusion restores alignment and function.",
+  "explanation": "When the joint surface is destroyed, arthrodesis restores alignment and relieves pain.",
   "topic_tag": "management"
  },
  {
@@ -1540,7 +1540,7 @@
   "subject": "Rheumatology",
   "chapter": "Rheumatoid Arthritis",
   "difficulty": "easy",
-  "question": "Which blood test is typically normal in early rheumatoid arthritis?",
+  "question": "Which test is typically normal in early rheumatoid arthritis?",
   "options": [
    "Plain hand radiograph",
    "Blood sedimentation rate",
@@ -1593,7 +1593,7 @@
    "New osteophytes on radiograph",
    "Morning stiffness returning",
    "Crepitus in the affected joints",
-   "Fixed deformity without any pain"
+   "Fixed deformity with no pain"
   ],
   "answer_index": 1,
   "explanation": "Inflammatory features that rise and fall indicate activity, while fixed deformity and osteophytes indicate established damage.",
@@ -1640,7 +1640,7 @@
   "options": [
    "Relieved by lying still for hours",
    "Better with movement, worse at rest",
-   "Worse with movement, better at rest",
+   "Worse on movement, better at rest",
    "Worse towards the end of the day"
   ],
   "answer_index": 1,
@@ -1752,7 +1752,7 @@
   "options": [
    "Disc calcification at many levels",
    "Patchy sclerosis of vertebral corners",
-   "Squaring of all vertebral bodies",
+   "Squaring of the vertebral bodies",
    "Continuous bridging bone along spine"
   ],
   "answer_index": 3,
@@ -1943,7 +1943,7 @@
   "question": "Which exercise approach is central in ankylosing spondylitis?",
   "options": [
    "Passive stretching by a therapist",
-   "Only swimming twice weekly",
+   "Swimming twice weekly in a pool",
    "Daily extension and posture work",
    "Bed rest until pain settles"
   ],
@@ -2025,7 +2025,7 @@
    "Late adolescence to early adulthood",
    "After the age of fifty years old",
    "Late adulthood after sixty years",
-   "Childhood before the age of puberty"
+   "Childhood before puberty starts"
   ],
   "answer_index": 0,
   "explanation": "Onset is typically in late adolescence or early adulthood, which is why young adults with back pain are assessed for it.",
@@ -2102,7 +2102,7 @@
   "difficulty": "easy",
   "question": "Which feature of psoriatic arthritis distinguishes it from rheumatoid arthritis on examination?",
   "options": [
-   "Wrist joint involvement only",
+   "Wrist joint involvement mainly",
    "Proximal interphalangeal disease",
    "Metacarpophalangeal involvement",
    "Distal interphalangeal disease"
@@ -2136,7 +2136,7 @@
   "options": [
    "Allopurinol treatment",
    "Methotrexate treatment",
-   "Colchicine for the flare",
+   "Colchicine for a flare",
    "Sulfasalazine for joints"
   ],
   "answer_index": 3,
@@ -2150,10 +2150,10 @@
   "difficulty": "easy",
   "question": "Which daily habit helps preserve spinal movement in ankylosing spondylitis?",
   "options": [
-   "Swimming only in warm water pools",
+   "Swimming in warm water pools",
    "Extension exercises and posture",
    "Bed rest with a firm mattress",
-   "Swimming only in warm water"
+   "Swimming in warm water daily"
   ],
   "answer_index": 1,
   "explanation": "Extension work and posture awareness limit the flexion deformity that fusion produces.",
@@ -2281,7 +2281,7 @@
    "Rest pain easing with activity",
    "Pain relieved by rest and shoes",
    "Pain that is worse in the evening",
-   "Pain only after long walking"
+   "Pain that starts after long walking"
   ],
   "answer_index": 0,
   "explanation": "Inflammatory enthesitis is prominent at rest and on waking, unlike mechanical heel pain that builds with load.",
@@ -2294,13 +2294,13 @@
   "difficulty": "medium",
   "question": "Which drug class is used for psoriatic arthritis when methotrexate is insufficient?",
   "options": [
-   "Older disease-modifying drugs",
-   "Interleukin-17 or TNF blockers",
-   "Colchicine treatment for flares",
-   "Oral corticosteroids alone"
+   "Older disease-modifying drug",
+   "Interleukin-17 blockers",
+   "Colchicine for acute flares",
+   "Oral steroids for a flare"
   ],
   "answer_index": 1,
-  "explanation": "Targeted biologics against interleukin-17 or tumour necrosis factor control both skin and joint disease.",
+  "explanation": "Interleukin-17 blockade controls both skin and joint disease when methotrexate is insufficient.",
   "topic_tag": "treatment"
  },
  {
@@ -2344,7 +2344,7 @@
   "options": [
    "Steroid treatment thins the bone",
    "Disease activity raises bone density",
-   "Exercise prevents all bone loss",
+   "Exercise prevents the bone loss",
    "The fused spine loses bone mass"
   ],
   "answer_index": 3,
@@ -2376,7 +2376,7 @@
   "options": [
    "Discs lose their elasticity",
    "Bones become soft with disease",
-   "Muscles cannot absorb the force",
+   "Muscles fail to absorb the force",
    "Force goes to a single level"
   ],
   "answer_index": 3,
@@ -2519,8 +2519,8 @@
   "question": "What is the aim of long-term urate-lowering treatment in gout?",
   "options": [
    "Below the level at diagnosis",
-   "Low enough to stop all pain",
-   "Inside the normal reference range",
+   "Low enough to stop the pain",
+   "Inside the normal test range",
    "Dissolving the deposits over time"
   ],
   "answer_index": 3,
@@ -2548,15 +2548,15 @@
   "subject": "Rheumatology",
   "chapter": "Crystal Arthropathies",
   "difficulty": "medium",
-  "question": "A man with gout and normal kidney function still has a high urate level. Which drug raises urate excretion?",
+  "question": "A person with gout and a history of uric acid stones needs urate-lowering treatment. Which drug group should be avoided?",
   "options": [
-   "Allopurinol",
-   "Colchicine",
-   "Probenecid",
-   "Febuxostat"
+   "Xanthine oxidase blocker",
+   "Interleukin-1 blocker",
+   "Uricosuric drug group",
+   "Loop diuretic tablet"
   ],
   "answer_index": 2,
-  "explanation": "Probenecid blocks reabsorption of urate in the tubule so more is excreted.",
+  "explanation": "Uricosuric drugs raise the amount of urate in the urine and can precipitate stones, so they are avoided in stone formers.",
   "topic_tag": "treatment"
  },
  {
@@ -2572,7 +2572,7 @@
    "Febuxostat"
   ],
   "answer_index": 0,
-  "explanation": "Colchicine reduces the inflammatory response to crystals and works best when started early in the attack.",
+  "explanation": "Probenecid blocks tubular reabsorption of urate so more is excreted, while allopurinol and febuxostat reduce production instead.",
   "topic_tag": "treatment"
  },
  {
@@ -2630,7 +2630,7 @@
   "difficulty": "medium",
   "question": "Which condition causes secondary gout through rapid cell breakdown?",
   "options": [
-   "Obesity with insulin resistance",
+   "Obesity with insulin lack",
    "Long-standing kidney disease",
    "Tumour lysis after chemotherapy",
    "Dehydration in hot weather"
@@ -2647,7 +2647,7 @@
   "question": "What does a tophus contain?",
   "options": [
    "Deposits of urate crystals",
-   "Fibrous scar tissue only",
+   "A mass of fibrous scar tissue",
    "Deposits of calcium salts",
    "A collection of infected fluid"
   ],
@@ -2710,13 +2710,13 @@
   "difficulty": "easy",
   "question": "A man of fifty has an exquisitely tender, red, swollen joint that he cannot bear to touch. Which site is most typical of gout?",
   "options": [
-   "Peaks within twenty-four hours",
-   "Pain that is worst in the morning",
-   "Pain builds slowly over two weeks",
-   "Pain relieved by weight bearing"
+   "First metatarsophalangeal joint",
+   "Knee joint of the same leg",
+   "The distal finger joints of hand",
+   "Shoulder on the same side"
   ],
   "answer_index": 0,
-  "explanation": "The knee is the most common site, and the presentation can mimic an acute gout attack.",
+  "explanation": "The first metatarsophalangeal joint is the classic site of an acute attack, and the resulting pain is called podagra.",
   "topic_tag": "pattern"
  },
  {
@@ -2726,7 +2726,7 @@
   "difficulty": "medium",
   "question": "Why is a normal urate level during an acute attack not reassuring?",
   "options": [
-   "Urate falls only with treatment",
+   "Urate falls with treatment",
    "Urate rises in the attack",
    "Urate falls in the attack",
    "Urate is unaffected by attacks"
@@ -2742,7 +2742,7 @@
   "difficulty": "medium",
   "question": "Which kidney problem is caused by urate crystals?",
   "options": [
-   "Struvite calculi",
+   "Struvite stones",
    "Cystine calculi",
    "Apatite calculi",
    "Uric acid stones"
@@ -2809,7 +2809,7 @@
    "A snowstorm appearance",
    "A double contour sign",
    "A hypoechoic effusion",
-   "Thickened synovium only"
+   "Thickened synovium"
   ],
   "answer_index": 1,
   "explanation": "Urate crystals coat the cartilage surface and produce the double contour appearance.",
@@ -2921,7 +2921,7 @@
    "Until the pain settles",
    "For one year exactly",
    "For several months",
-   "For two weeks only"
+   "For about two weeks"
   ],
   "answer_index": 2,
   "explanation": "Attacks are most likely while deposits dissolve, so cover continues for months after the target is reached.",
@@ -2968,7 +2968,7 @@
   "options": [
    "Measure the fluid glucose",
    "Send the fluid for cytology",
-   "Freeze the sample straight away",
+   "Freeze the sample promptly",
    "Crystal examination and culture"
   ],
   "answer_index": 3,
@@ -2985,7 +2985,7 @@
    "Gout with joint infection",
    "A false-positive Gram stain",
    "Septic arthritis of the joint",
-   "Gout alone with contamination"
+   "Gout with contamination"
   ],
   "answer_index": 0,
   "explanation": "Crystals and organisms can coexist, and both need treatment.",
@@ -3014,10 +3014,10 @@
   "difficulty": "medium",
   "question": "A person with a kidney transplant develops gout. Which issue complicates urate-lowering treatment?",
   "options": [
-   "Colchicine is the only safe choice",
-   "Urate-lowering drugs are contraindicated",
+   "Colchicine is the safe drug choice",
+   "Urate-lowering drugs are unsafe",
    "Poor kidney function limits the options",
-   "Attacks cannot be treated at all"
+   "Attacks are very hard to treat"
   ],
   "answer_index": 2,
   "explanation": "Impaired kidney function and immunosuppressive interactions make dosing and drug choice difficult.",
@@ -3030,10 +3030,10 @@
   "difficulty": "medium",
   "question": "Which statement describes the relationship between the urate level and the risk of an attack?",
   "options": [
-   "Attacks occur only above a fixed level",
+   "Attacks occur above a fixed level",
    "Higher levels raise risk, attacks vary",
-   "Attacks happen only below the target",
-   "The level never predicts attacks"
+   "Attacks happen below the target",
+   "The level rarely predicts attacks"
   ],
   "answer_index": 1,
   "explanation": "Risk rises with the level, but attacks can occur at any value, including during an attack when the level falls.",
@@ -3239,8 +3239,8 @@
   "question": "A woman of thirty has joint pain, hair loss, mouth ulcers and protein in the urine. Which diagnosis fits best?",
   "options": [
    "Systemic lupus erythematosus",
-   "Dermatomyositis disease",
-   "Rheumatoid arthritis disease",
+   "Dermatomyositis picture",
+   "Rheumatoid arthritis form",
    "Primary Sjogren syndrome"
   ],
   "answer_index": 0,
@@ -3352,7 +3352,7 @@
   "options": [
    "Anti-Scl-70 antibody",
    "Anti-RNA polymerase III",
-   "Anti-U1RNP antibody test",
+   "Anti-U1RNP antibody",
    "Anti-centromere antibody"
   ],
   "answer_index": 3,
@@ -3366,10 +3366,10 @@
   "difficulty": "medium",
   "question": "A person with systemic sclerosis has difficulty swallowing solids. What is the cause?",
   "options": [
-   "Acid reflux alone in the gut",
+   "Acid reflux in the gut",
    "Reduced saliva production",
    "Fibrosis and muscle weakness",
-   "A stricture from acid damage"
+   "Stricture from acid damage"
   ],
   "answer_index": 2,
   "explanation": "The lower oesophagus becomes fibrotic and hypomotile, which is why reflux and dysphagia are common.",
@@ -3448,7 +3448,7 @@
   "options": [
    "Systemic lupus disease",
    "Rheumatoid arthritis disease",
-   "Sjogren syndrome disease",
+   "Sjogren syndrome disorder",
    "Sarcoidosis of the glands"
   ],
   "answer_index": 2,
@@ -3510,7 +3510,7 @@
   "difficulty": "medium",
   "question": "A person has a violet rash around the eyes with swelling, and scaly red patches over the knuckles. Which diagnosis fits?",
   "options": [
-   "Dermatomyositis disease",
+   "Dermatomyositis picture",
    "Inclusion body myositis",
    "Systemic lupus disease",
    "Polymyositis disease"
@@ -3591,7 +3591,7 @@
   "question": "Why is hydroxychloroquine continued through pregnancy in lupus?",
   "options": [
    "It cures the disease completely",
-   "It prevents all kidney damage",
+   "It prevents the kidney damage",
    "It reduces flares and is safe",
    "It replaces steroid treatment"
   ],
@@ -3702,10 +3702,10 @@
   "difficulty": "easy",
   "question": "Which treatment is used in pregnancy for antiphospholipid syndrome with previous loss?",
   "options": [
-   "A heparin derivative alone",
+   "A heparin derivative drug",
    "Warfarin through the pregnancy",
    "Aspirin with a heparin drug",
-   "Aspirin alone in low dose"
+   "Aspirin in a low dose daily"
   ],
   "answer_index": 2,
   "explanation": "Aspirin with heparin reduces pregnancy loss, while warfarin is avoided because it crosses the placenta.",
@@ -3718,8 +3718,8 @@
   "difficulty": "medium",
   "question": "A person with systemic sclerosis has heartburn and regurgitation. Which mechanism explains it?",
   "options": [
-   "Delayed stomach emptying only",
-   "Excess acid production alone",
+   "Delayed stomach emptying",
+   "Excess acid production overall",
    "Weak sphincter, poor clearance",
    "Infection with a gut bacterium"
   ],
@@ -3752,7 +3752,7 @@
   "options": [
    "Inclusion body myositis",
    "Polymyositis disease",
-   "Dermatomyositis disease",
+   "Dermatomyositis picture",
    "Statin-related myopathy"
   ],
   "answer_index": 0,
@@ -3766,8 +3766,8 @@
   "difficulty": "medium",
   "question": "How is a statin-related muscle problem separated from inflammatory myopathy?",
   "options": [
-   "Muscle biopsy shows inflammation",
-   "Antibodies are always present",
+   "Muscle biopsy inflammation",
+   "Antibodies are often present",
    "The enzyme level stays raised",
    "Weakness resolves after stopping"
   ],
@@ -3784,8 +3784,8 @@
   "options": [
    "Steroids with a second agent",
    "Physiotherapy without drugs",
-   "An anti-inflammatory drug alone",
-   "Steroids alone at a high dose"
+   "An anti-inflammatory drug",
+   "Steroids at a high dose"
   ],
   "answer_index": 0,
   "explanation": "Immunosuppression controls the inflammation, and a steroid-sparing agent is added for maintenance.",
@@ -3844,11 +3844,11 @@
   "subject": "Rheumatology",
   "chapter": "Connective Tissue Diseases",
   "difficulty": "easy",
-  "question": "Which infection risk rises with immunosuppressive treatment of lupus?",
+  "question": "Why does immunosuppressive treatment of lupus raise the risk of infection?",
   "options": [
    "Reduced acid in the stomach",
    "Loss of antibody production",
-   "Poor wound healing in the skin",
+   "Poor wound healing of skin",
    "Impaired cell-mediated defence"
   ],
   "answer_index": 3,
@@ -3863,7 +3863,7 @@
   "question": "A person taking minocycline develops joint pain and a positive antinuclear antibody that resolves after the drug is stopped. What is the diagnosis?",
   "options": [
    "Serum sickness reaction",
-   "Drug-induced lupus disease",
+   "Drug-induced lupus picture",
    "A viral arthritis illness",
    "Systemic lupus erythematosus"
   ],
@@ -3929,7 +3929,7 @@
    "Restrictive pattern with low transfer",
    "Rising residual volume on testing",
    "Normal volumes with low transfer",
-   "Obstructive pattern with low transfer"
+   "Obstructive pattern low transfer"
   ],
   "answer_index": 0,
   "explanation": "Interstitial disease restricts expansion and reduces gas transfer before the radiograph changes.",
@@ -3977,7 +3977,7 @@
    "It can occur without disease",
    "It needs immediate treatment",
    "It predicts kidney disease later",
-   "It always means active lupus"
+   "It often means active lupus"
   ],
   "answer_index": 0,
   "explanation": "The antibody can be present in healthy people, but it carries the risk of congenital heart block in pregnancy.",
@@ -4038,7 +4038,7 @@
   "difficulty": "medium",
   "question": "A woman of seventy has a new headache, a tender scalp artery and sudden loss of vision in one eye. What is the immediate step?",
   "options": [
-   "Wait for the biopsy result",
+   "Wait for biopsy result",
    "Urgent carotid ultrasound",
    "High-dose steroids at once",
    "Aspirin at a high dose"
@@ -4087,8 +4087,8 @@
   "question": "How does polymyalgia rheumatica usually respond to treatment?",
   "options": [
    "Slow response over many months",
-   "Response only to methotrexate",
-   "No response to steroid at all",
+   "Response to methotrexate",
+   "No response to steroid given",
    "Rapid response to low steroid"
   ],
   "answer_index": 3,
@@ -4183,7 +4183,7 @@
   "question": "A person with asthma has a rising eosinophil count, tingling in the feet and a purpuric rash. Which vasculitis fits?",
   "options": [
    "IgA vasculitis of the skin",
-   "Granulomatosis polyangiitis",
+   "Granulomatosis vasculitis",
    "Eosinophilic granulomatosis",
    "Microscopic polyangiitis"
   ],
@@ -4199,7 +4199,7 @@
   "question": "Which vasculitis typically affects children after an upper respiratory infection with a purpuric rash on the legs?",
   "options": [
    "Polyarteritis nodosa disease",
-   "Takayasu arteritis disease",
+   "Takayasu arteritis picture",
    "Kawasaki disease of childhood",
    "IgA vasculitis of the skin"
   ],
@@ -4247,9 +4247,9 @@
   "question": "Which treatment is used to induce remission in severe antineutrophil cytoplasmic antibody associated vasculitis?",
   "options": [
    "Colchicine with aspirin drug",
-   "Hydroxychloroquine on its own",
+   "Hydroxychloroquine by itself",
    "Cyclophosphamide and steroids",
-   "A low dose of steroid alone"
+   "A low dose of steroid drug"
   ],
   "answer_index": 2,
   "explanation": "Severe disease needs potent immunosuppression to control inflammation and preserve kidney and lung function.",
@@ -4281,7 +4281,7 @@
    "Kawasaki disease of childhood",
    "Giant cell arteritis disease",
    "Polyarteritis nodosa disease",
-   "Takayasu arteritis disease"
+   "Takayasu arteritis picture"
   ],
   "answer_index": 3,
   "explanation": "Takayasu arteritis narrows the aorta and its branches, so pulses are reduced and blood pressure differs between arms.",
@@ -4294,9 +4294,9 @@
   "difficulty": "medium",
   "question": "What is the first-line treatment for Takayasu arteritis with active inflammation?",
   "options": [
-   "Steroids alone at low dose",
+   "Steroids at a low dose",
    "Steroids with a second drug",
-   "An anti-inflammatory drug only",
+   "An anti-inflammatory drug",
    "Antibiotics for the artery"
   ],
   "answer_index": 1,
@@ -4328,7 +4328,7 @@
   "options": [
    "Nitrites with leucocytes",
    "Glucose with ketone bodies",
-   "Alkaline urine with crystals",
+   "Alkaline urine and crystals",
    "Blood and protein with casts"
   ],
   "answer_index": 3,
@@ -4360,8 +4360,8 @@
   "options": [
    "Kawasaki disease in children",
    "IgA vasculitis of childhood",
-   "Takayasu arteritis disease",
-   "Polyarteritis nodosa disease"
+   "Takayasu arteritis picture",
+   "Polyarteritis nodosa form"
   ],
   "answer_index": 0,
   "explanation": "Kawasaki disease can produce coronary aneurysms, so the heart is imaged during the illness and afterwards.",
@@ -4488,7 +4488,7 @@
   "options": [
    "Magnetic resonance imaging",
    "Positron emission tomography",
-   "Computed tomography alone",
+   "Computed tomography scanning",
    "Doppler ultrasound of the aorta"
   ],
   "answer_index": 1,
@@ -4598,10 +4598,10 @@
   "difficulty": "medium",
   "question": "A person on treatment for vasculitis develops fever and a rising marker. Why is infection considered before a relapse?",
   "options": [
-   "Relapse never causes any fever",
+   "Relapse rarely causes a fever",
    "They look alike in practice",
-   "Infection raises the marker only",
-   "Steroids prevent all infection"
+   "Infection raises the marker",
+   "Steroids prevent the infection"
   ],
   "answer_index": 1,
   "explanation": "The two are hard to separate, so infection is sought before treatment is escalated.",
@@ -4616,7 +4616,7 @@
   "options": [
    "Lesions that blanch on pressure",
    "Lesions are flat, platelets low",
-   "Lesions appear only on the legs",
+   "Lesions appear on the legs",
    "Raised lesions, normal count"
   ],
   "answer_index": 3,
@@ -4680,7 +4680,7 @@
   "options": [
    "The diagnosis must be withdrawn",
    "The biopsy result must be wrong",
-   "A second test always turns positive",
+   "A second test often turns positive",
    "Biopsy and pattern still diagnose"
   ],
   "answer_index": 3,
@@ -4696,7 +4696,7 @@
   "options": [
    "The inner ear can be destroyed",
    "The infection spreads to the brain",
-   "Steroids work only in the first week",
+   "Steroids work in the first week",
    "Hearing aids are less effective"
   ],
   "answer_index": 0,
@@ -4758,7 +4758,7 @@
   "difficulty": "hard",
   "question": "Why does aortitis need long-term imaging follow-up after treatment?",
   "options": [
-   "Inflammation always recurs",
+   "Inflammation often recurs",
    "The wall may dilate later",
    "Scar tissue needs measuring",
    "The drugs damage the aorta"
@@ -4953,7 +4953,7 @@
    "Calcaneal stress fracture",
    "Tarsal tunnel compression",
    "Achilles tendon disease",
-   "Plantar fasciitis disease"
+   "Plantar fasciitis disorder"
   ],
   "answer_index": 3,
   "explanation": "Pain at the fascial insertion that is worst on the first steps is typical of plantar fasciitis.",
@@ -5015,7 +5015,7 @@
   "question": "A young athlete has pain and swelling just below the knee at the tibial tuberosity. What is the diagnosis?",
   "options": [
    "Pes anserine bursitis",
-   "A tibial stress fracture",
+   "Tibial stress fracture",
    "Osgood-Schlatter disease",
    "Patellar tendinopathy"
   ],
@@ -5076,7 +5076,7 @@
   "subject": "Rheumatology",
   "chapter": "Osteoarthritis and Regional Pain",
   "difficulty": "easy",
-  "question": "Which joint is affected by osteoarthritis of the hip causing pain in the groin?",
+  "question": "Which joint is affected by osteoarthritis that causes pain in the groin and restricts internal rotation?",
   "options": [
    "The lumbar spine joints",
    "The hip joint itself",
@@ -5128,7 +5128,7 @@
   "options": [
    "Worn surfaces and tissue removed",
    "Nerves to the joint are divided",
-   "The joint is fused and cannot move",
+   "The joint is fused and does not move",
    "New cartilage grows in the joint"
   ],
   "answer_index": 0,
@@ -5142,13 +5142,13 @@
   "difficulty": "hard",
   "question": "A person with knee osteoarthritis has sudden locking and giving way. Which structure should be assessed?",
   "options": [
-   "Patellar maltracking problem",
-   "Cartilage softening in the knee",
-   "A meniscal tear or loose body",
-   "A ligament sprain of the knee"
+   "Patellar maltracking",
+   "Cartilage softening",
+   "A torn medial meniscus",
+   "Ligament sprain of knee"
   ],
   "answer_index": 2,
-  "explanation": "Locking suggests a mechanical block such as a torn meniscus or loose fragment.",
+  "explanation": "Locking suggests a mechanical block such as a torn meniscus caught in the joint line.",
   "topic_tag": "complication"
  },
  {
@@ -5225,7 +5225,7 @@
    "A stick in the opposite hand",
    "A stick used in the same hand",
    "Crutches used for two weeks",
-   "A frame used only at night"
+   "A frame worn during night"
   ],
   "answer_index": 0,
   "explanation": "Using the stick on the unaffected side reduces the force through the painful hip.",
@@ -5320,7 +5320,7 @@
   "options": [
    "Acetabulum of the hip",
    "Femoral head of the hip",
-   "Femoral neck of the hip",
+   "Femoral neck in the hip",
    "Greater trochanter"
   ],
   "answer_index": 1,
@@ -5350,7 +5350,7 @@
   "difficulty": "easy",
   "question": "Which drug class is used for chronic musculoskeletal pain through its effect on descending pain control?",
   "options": [
-   "Anti-inflammatory drug treatments",
+   "Anti-inflammatory treatments",
    "Muscle relaxant drug treatment",
    "Serotonin and noradrenaline drugs",
    "Strong opioid painkiller drugs"
@@ -5367,7 +5367,7 @@
   "question": "Which investigation is unnecessary in a typical presentation of knee osteoarthritis?",
   "options": [
    "A standing radiograph",
-   "Blood inflammatory markers",
+   "Blood inflammatory tests",
    "Urine dipstick testing",
    "Magnetic resonance imaging"
   ],
@@ -5382,8 +5382,8 @@
   "difficulty": "medium",
   "question": "Why is arthroscopy not recommended for degenerative knee pain alone?",
   "options": [
-   "It always worsens the pain",
-   "It removes too much cartilage",
+   "It often worsens the pain",
+   "It removes too much tissue",
    "It is too costly to perform",
    "No lasting benefit, some risk"
   ],
@@ -5462,8 +5462,8 @@
   "difficulty": "medium",
   "question": "Why is a radiograph often normal in early osteoarthritis despite pain?",
   "options": [
-   "Pain comes before any change",
-   "X-rays cannot show cartilage",
+   "Pain comes before a change",
+   "X-rays fail to show cartilage",
    "The joint space widens first",
    "Cartilage loss must be large"
   ],
@@ -5481,7 +5481,7 @@
    "Complete rest for six weeks",
    "Graded activity, built slowly",
    "High-intensity training at once",
-   "Only passive stretching daily"
+   "Passive stretching daily"
   ],
   "answer_index": 1,
   "explanation": "Graded progression avoids flare while rebuilding tolerance and function.",
@@ -5494,7 +5494,7 @@
   "difficulty": "medium",
   "question": "Why does poor sleep worsen chronic musculoskeletal pain?",
   "options": [
-   "Sleep loss increases fatigue only",
+   "Sleep loss increases fatigue",
    "Sleep loss raises blood pressure",
    "Sleep loss lowers thresholds",
    "Sleep loss reduces muscle mass"
@@ -5559,7 +5559,7 @@
   "question": "Why does viscosupplementation give only short-lived benefit in knee osteoarthritis?",
   "options": [
    "It causes cartilage to grow back",
-   "It only works in young people",
+   "It works in younger people",
    "It is cleared, no restoration",
    "It is too thick for the joint"
   ],
@@ -5576,7 +5576,7 @@
   "options": [
    "Fluid and thickened synovium",
    "Ligament integrity measured",
-   "Cartilage thickness measured",
+   "Cartilage thickness seen",
    "Bone density and bone cysts"
   ],
   "answer_index": 0,
@@ -5655,7 +5655,7 @@
   "question": "An older woman has a wrist fracture after a fall from standing height. Which diagnosis should be assessed?",
   "options": [
    "A metastatic deposit",
-   "Osteoporosis of bone",
+   "Osteoporosis disorder",
    "Osteomalacia of bone",
    "Osteoarthritis disease"
   ],
@@ -5672,7 +5672,7 @@
   "options": [
    "Quantitative ultrasound of bone",
    "Plain radiograph of the spine",
-   "Computed tomography of the spine",
+   "Computed tomography of spine",
    "Dual energy X-ray absorptiometry"
   ],
   "answer_index": 3,
@@ -5720,7 +5720,7 @@
   "options": [
    "Slow bone loss over years",
    "Rapid bone loss, fractures",
-   "Loss of drug effect only",
+   "Loss of the drug effect",
    "Kidney damage from the drug"
   ],
   "answer_index": 1,
@@ -5783,7 +5783,7 @@
   "question": "A man of sixty has bowing of the tibia, bone pain and deafness, with a raised alkaline phosphatase. What is the diagnosis?",
   "options": [
    "Hyperparathyroidism",
-   "Osteoporosis of bone",
+   "Osteoporosis disorder",
    "Paget bone disease",
    "Osteomalacia of bone"
   ],
@@ -5879,7 +5879,7 @@
   "question": "Which type of exercise helps preserve bone density?",
   "options": [
    "Complete bed rest at home",
-   "Swimming and cycling only",
+   "Swimming and cycling",
    "Weight-bearing exercise",
    "Stretching every morning"
   ],
@@ -5894,9 +5894,9 @@
   "difficulty": "medium",
   "question": "Why are falls assessed separately from bone density in an older person?",
   "options": [
-   "Density alone predicts all fractures",
-   "Density matters only after a fall",
-   "Falls only matter in care homes",
+   "Density predicts the fractures",
+   "Density matters after a fall",
+   "Falls matter in care home patients",
    "Both bone strength and falls matter"
   ],
   "answer_index": 3,
@@ -5926,10 +5926,10 @@
   "difficulty": "hard",
   "question": "Why does a vertebral fracture in osteoporosis often go unnoticed?",
   "options": [
-   "Density falls only in the hip",
+   "Density falls in the hip",
    "Gradual, blamed on strain",
    "The bone heals within a week",
-   "There is no pain at any time"
+   "There is no pain at one time"
   ],
   "answer_index": 1,
   "explanation": "Slow collapse produces pain that is easily dismissed, and height loss may be the only clue.",
@@ -5942,13 +5942,13 @@
   "difficulty": "hard",
   "question": "Which feature of a fragility fracture site suggests the need for bone assessment regardless of density?",
   "options": [
-   "Hip or spine after a fall",
+   "A hip fracture after a fall",
    "Rib after heavy lifting",
-   "Ankle after a sports injury",
+   "Ankle after a sport injury",
    "Wrist after a major fall"
   ],
   "answer_index": 0,
-  "explanation": "These are classic fragility sites, and a fracture there warrants treatment even when density is borderline.",
+  "explanation": "A hip fracture after a low energy fall is a classic fragility fracture and needs assessment even when density is borderline.",
   "topic_tag": "management"
  },
  {
@@ -6023,7 +6023,7 @@
   "question": "Which inherited disorder causes fragile bones from abnormal collagen?",
   "options": [
    "Osteogenesis imperfecta",
-   "Marfan syndrome disease",
+   "Marfan syndrome form",
    "Osteopetrosis of bone",
    "Achondroplasia of bone"
   ],
@@ -6039,7 +6039,7 @@
   "question": "Which drug used for osteoporosis can cause osteonecrosis of the jaw?",
   "options": [
    "A vitamin D analogue",
-   "A hormone replacement",
+   "Hormone replacement",
    "Potent bisphosphonate",
    "A calcium supplement"
   ],
@@ -6103,7 +6103,7 @@
   "question": "Which drug class used for epilepsy increases bone loss?",
   "options": [
    "Beta blocker drug treatment",
-   "Sodium valproate drug treatment",
+   "Sodium valproate treatment",
    "Enzyme-inducing anticonvulsants",
    "Proton pump drug treatment"
   ],
@@ -6168,7 +6168,7 @@
   "options": [
    "Falls prevention with protectors",
    "Calcium supplement treatment",
-   "Bed rest for a few weeks at home",
+   "Bed rest for several weeks",
    "A walking frame around home"
   ],
   "answer_index": 0,
@@ -6198,7 +6198,7 @@
   "difficulty": "medium",
   "question": "A person with coeliac disease has bone pain and a low phosphate. What explains the bone problem?",
   "options": [
-   "Raised parathyroid hormone only",
+   "Raised parathyroid hormone",
    "Bone marrow infiltration",
    "Reduced vitamin D absorption",
    "Loss of protein in the stools"
@@ -6217,7 +6217,7 @@
    "Bone treatment and falls care",
    "Wound care and physiotherapy",
    "Repeat bone density measurement",
-   "Social care placement only"
+   "Social care placement after"
   ],
   "answer_index": 0,
   "explanation": "The fracture marks high risk, so bone protection and falls assessment start during the admission.",
@@ -6230,8 +6230,8 @@
   "difficulty": "medium",
   "question": "A person on long-term glucocorticoids has a normal bone density. Why is bone treatment still considered?",
   "options": [
-   "Density always falls before that",
-   "Fractures occur only below a level",
+   "Density often falls before that",
+   "Fractures occur below a level",
    "Steroids improve bone quality",
    "Fractures occur at higher density"
   ],
@@ -6246,8 +6246,8 @@
   "difficulty": "medium",
   "question": "Which is the correct order when treating severe osteoporosis with an anabolic agent?",
   "options": [
-   "Antiresorptive first, anabolic after",
-   "Anabolic treatment alone for years",
+   "Antiresorptive first then anabolic",
+   "Anabolic treatment for years",
    "Anabolic first, antiresorptive after",
    "Two antiresorptive drugs together"
   ],
@@ -6279,7 +6279,7 @@
   "question": "What is the purpose of vertebral augmentation in a painful osteoporotic compression fracture?",
   "options": [
    "Restores the lost bone height",
-   "Prevents any further fractures",
+   "Prevents further fractures",
    "Stabilises the body, less pain",
    "Corrects the spinal deformity"
   ],
@@ -6295,8 +6295,8 @@
   "question": "A man with a low testosterone level has low bone density. What is the mechanism?",
   "options": [
    "More formation, less resorption",
-   "Only resorption is affected",
-   "Only formation is affected",
+   "Resorption is the affected part",
+   "Formation is the affected part",
    "Less formation, more resorption"
   ],
   "answer_index": 3,
@@ -6326,10 +6326,10 @@
   "difficulty": "hard",
   "question": "Why is bone density repeated only after an interval rather than yearly?",
   "options": [
-   "Bone density never changes",
+   "Bone density rarely changes",
    "Change is slow, error is larger",
    "Machines are rarely available",
-   "Density falls only with treatment"
+   "Density falls with treatment"
   ],
   "answer_index": 1,
   "explanation": "Measuring too often produces noise rather than information, so intervals follow the expected rate of change.",
@@ -6361,7 +6361,7 @@
    "It means density has been measured",
    "Low strength and altered loading",
    "It shows the person is very old",
-   "It reflects a single fall only"
+   "It reflects just a single fall"
   ],
   "answer_index": 1,
   "explanation": "A previous fracture is one of the strongest predictors of the next, which is why treatment follows promptly.",
@@ -6471,7 +6471,7 @@
   "question": "Which fluid finding suggests septic arthritis?",
   "options": [
    "Clear and viscous fluid",
-   "Blood-stained joint fluid",
+   "Bloody joint fluid seen",
    "High count with organisms",
    "Low count with crystals"
   ],
@@ -6564,7 +6564,7 @@
   "subject": "Rheumatology",
   "chapter": "Investigations in Rheumatology",
   "difficulty": "easy",
-  "question": "Which test assesses salivary flow in suspected Sjogren syndrome?",
+  "question": "Which test supports the diagnosis of Sjogren syndrome when dryness is present?",
   "options": [
    "Schirmer test of tears",
    "Rose bengal staining",
@@ -6583,7 +6583,7 @@
   "question": "Which urine test detects glomerular bleeding in vasculitis?",
   "options": [
    "Urine culture for bacteria",
-   "Dipstick for blood only",
+   "Dipstick testing for blood",
    "Microscopy for red cells",
    "Measurement of urine protein"
   ],
@@ -6617,7 +6617,7 @@
    "It measures inflammation directly",
    "It falls when protein rises",
    "It depends on cells and proteins",
-   "It is raised only in infection"
+   "It is raised in infection states"
   ],
   "answer_index": 2,
   "explanation": "Because the test depends on cell and protein behaviour, non-inflammatory states alter the result.",
@@ -6633,7 +6633,7 @@
    "Hepatitis B virus serology",
    "Interferon gamma release test",
    "Human immunodeficiency test",
-   "Chest radiograph of the chest"
+   "Chest radiograph of lungs"
   ],
   "answer_index": 1,
   "explanation": "Latent infection is treated before immunosuppression begins.",
@@ -6662,8 +6662,8 @@
   "difficulty": "medium",
   "question": "Which antibody test supports a diagnosis of antiphospholipid syndrome?",
   "options": [
-   "Anti-dsDNA antibody alone",
-   "Antinuclear antibody alone",
+   "Anti-dsDNA antibody test",
+   "Antinuclear antibody test",
    "Anticardiolipin with clotting",
    "Complement levels on their own"
   ],
@@ -6679,7 +6679,7 @@
   "question": "Why is a joint aspirate sent for culture even when crystals are seen?",
   "options": [
    "Infection can coexist",
-   "Culture always takes a week",
+   "Culture often takes a week",
    "Steroids affect the culture",
    "Crystals can hide bacteria"
   ],
@@ -6760,8 +6760,8 @@
   "options": [
    "Estimated filtration rate",
    "Blood urea measurement",
-   "Serum creatinine value alone",
-   "Urine protein measurement"
+   "Serum creatinine value",
+   "Urine protein measure"
   ],
   "answer_index": 0,
   "explanation": "Estimated filtration guides dose adjustment for drugs cleared by the kidney.",
@@ -6775,8 +6775,8 @@
   "question": "What does a positive anti-histone antibody with a negative anti-dsDNA suggest?",
   "options": [
    "Antiphospholipid syndrome",
-   "Sjogren syndrome condition",
-   "Drug-induced lupus disease",
+   "Sjogren syndrome picture",
+   "Drug-induced lupus picture",
    "Idiopathic systemic lupus"
   ],
   "answer_index": 2,
@@ -6791,7 +6791,7 @@
   "question": "Why can a high antinuclear antibody titre be misleading in a person with a low probability of disease?",
   "options": [
    "The titre is measured wrongly",
-   "The test is always inaccurate",
+   "The test is often inaccurate",
    "Predictive value falls when rare",
    "Lupus is more common than thought"
   ],
@@ -6870,7 +6870,7 @@
   "difficulty": "easy",
   "question": "What does a low C3 with a low C4 indicate?",
   "options": [
-   "Alternative pathway activity",
+   "Alternative pathway action",
    "Deficiency of complement",
    "Classical pathway activation",
    "Normal complement activity"
@@ -6966,7 +6966,7 @@
   "difficulty": "easy",
   "question": "Which biopsy site is used for suspected small vessel vasculitis of the skin?",
   "options": [
-   "An old pigmented lesion",
+   "Old pigmented lesion",
    "A healed biopsy site",
    "A fresh purpuric lesion",
    "Normal skin beside it"
@@ -6999,8 +6999,8 @@
   "question": "A person with rheumatoid arthritis has a positive antinuclear antibody. Why is this not diagnostic of lupus?",
   "options": [
    "It occurs in many conditions",
-   "It is not sensitive enough at all",
-   "The titre is always quite low",
+   "It is not sensitive enough",
+   "The titre is often low",
    "It occurs in healthy people"
   ],
   "answer_index": 0,
@@ -7017,7 +7017,7 @@
    "Crystals inside the joint",
    "Persistent immune stimulus",
    "A genetic predisposition",
-   "Direct bacterial infection"
+   "Direct bacterial trigger"
   ],
   "answer_index": 1,
   "explanation": "Chronic stimulation leads to production of antibodies against the constant region of other antibodies.",
@@ -7030,7 +7030,7 @@
   "difficulty": "medium",
   "question": "Which test is most useful for assessing disease activity in lupus kidney involvement?",
   "options": [
-   "Serum creatinine value alone",
+   "Serum creatinine value test",
    "Antinuclear antibody blood titre",
    "Anti-dsDNA antibody titre",
    "Urine protein with complement"
@@ -7047,7 +7047,7 @@
   "question": "What does a Z-score on bone density reporting compare?",
   "options": [
    "Others of the same age and sex",
-   "Young healthy adults of any age",
+   "Young healthy adults of same age",
    "The person's own past density",
    "A reference population of children"
   ],
@@ -7128,8 +7128,8 @@
   "options": [
    "Kidney flares raise it little",
    "The person is not having a flare",
-   "Lupus never raises the marker",
-   "The test is always unreliable"
+   "Lupus rarely raises the marker",
+   "The test is often unreliable"
   ],
   "answer_index": 0,
   "explanation": "C-reactive protein does not track every manifestation, so activity is judged from several measures.",
@@ -7142,10 +7142,10 @@
   "difficulty": "hard",
   "question": "Why is a kidney biopsy preferred to blood tests for classifying lupus nephritis?",
   "options": [
-   "A biopsy is always the safer test",
+   "A biopsy is often the safer test",
    "Blood tests are too expensive",
    "The tissue pattern predicts",
-   "Blood tests cannot be repeated"
+   "Blood tests fail to be repeated"
   ],
   "answer_index": 2,
   "explanation": "Histology separates patterns that need very different treatment, which serology cannot do.",
@@ -7160,7 +7160,7 @@
   "options": [
    "Cortical erosion with cysts",
    "Joint effusion without oedema",
-   "Bone marrow oedema only",
+   "Bone marrow oedema pattern",
    "Oedema with enhancement"
   ],
   "answer_index": 3,
@@ -7204,15 +7204,15 @@
   "subject": "Rheumatology",
   "chapter": "Management Principles in Rheumatology",
   "difficulty": "easy",
-  "question": "Which drug is the anchor disease-modifying treatment in rheumatoid arthritis?",
+  "question": "Which disease-modifying drug used in rheumatoid arthritis is also an antimalarial used in mild lupus?",
   "options": [
-   "Methotrexate treatment",
-   "Sulfasalazine treatment",
    "Hydroxychloroquine",
-   "Leflunomide treatment"
+   "Methotrexate treatment",
+   "Leflunomide treatment",
+   "Sulfasalazine treatment"
   ],
   "answer_index": 0,
-  "explanation": "Methotrexate is effective, familiar and cheap, so most treatment plans start with it.",
+  "explanation": "Hydroxychloroquine is an antimalarial that is used as a disease-modifying drug in mild lupus and in rheumatoid arthritis.",
   "topic_tag": "dmard"
  },
  {
@@ -7350,7 +7350,7 @@
   "difficulty": "easy",
   "question": "Why is smoking cessation part of rheumatology care?",
   "options": [
-   "It only affects the lungs",
+   "It affects the lungs badly",
    "It worsens disease activity",
    "It reduces the drug absorption",
    "It causes joint infection"
@@ -7384,8 +7384,8 @@
   "options": [
    "Adjust to low disease activity",
    "Review the person once a year",
-   "Treat only when symptoms appear",
-   "Use the highest tolerated dose"
+   "Treat when symptoms appear",
+   "Use the highest safe dose"
   ],
   "answer_index": 0,
   "explanation": "A defined target makes review explicit and prompts change when it is not met.",
@@ -7414,8 +7414,8 @@
   "difficulty": "medium",
   "question": "Why is hydroxychloroquine often preferred in pregnancy and mild lupus?",
   "options": [
-   "It needs no monitoring at all",
-   "It prevents all kidney damage",
+   "It needs no regular monitoring",
+   "It prevents the kidney damage",
    "It controls disease safely",
    "It works faster than steroids"
   ],
@@ -7462,7 +7462,7 @@
   "difficulty": "medium",
   "question": "Why is contraception discussed with a person of childbearing age starting methotrexate?",
   "options": [
-   "It causes miscarriage only",
+   "It causes miscarriage risk",
    "It reduces fertility for life",
    "It is safe in early pregnancy",
    "It is teratogenic and unsafe"
@@ -7479,7 +7479,7 @@
   "question": "Which strategy applies when a biologic loses effect over time?",
   "options": [
    "Review causes, then switch",
-   "Stop all treatment for a year",
+   "Stop the treatment for a year",
    "Increase the dose indefinitely",
    "Add another biologic at once"
   ],
@@ -7494,7 +7494,7 @@
   "difficulty": "medium",
   "question": "Why is a biosimilar acceptable in place of the original biologic?",
   "options": [
-   "A drug only for mild disease",
+   "A drug for mild disease",
    "Similar structure and effect",
    "A drug with a new target",
    "A cheaper but weaker drug"
@@ -7526,7 +7526,7 @@
   "difficulty": "medium",
   "question": "Which factor most often limits adherence to long-term rheumatological treatment?",
   "options": [
-   "Difficult blood monitoring",
+   "Difficult drug monitoring",
    "The high cost of the drug",
    "Concern about side effects",
    "Long clinic waiting times"
@@ -7543,7 +7543,7 @@
   "question": "Why is exercise encouraged even in active inflammatory disease?",
   "options": [
    "Exercise cures inflammation",
-   "Exercise only helps the mind",
+   "Exercise helps the mind",
    "Exercise reduces drug needs",
    "Movement prevents stiffness"
   ],
@@ -7575,7 +7575,7 @@
   "question": "Why is a treat-to-target approach more effective than treating only on symptoms?",
   "options": [
    "Inflammation can persist silently",
-   "Symptoms always reflect the activity",
+   "Symptoms often reflect the activity",
    "Drugs work better when early",
    "Treatment is cheaper this way"
   ],
@@ -7609,7 +7609,7 @@
    "A beta blocker drug",
    "Proton pump inhibitor",
    "A calcium supplement",
-   "An antihistamine drug"
+   "Antihistamine drug"
   ],
   "answer_index": 1,
   "explanation": "Acid suppression reduces the risk of ulceration and bleeding from anti-inflammatory drugs.",
@@ -7702,7 +7702,7 @@
   "difficulty": "easy",
   "question": "Which check is needed before starting denosumab?",
   "options": [
-   "Kidney ultrasound",
+   "Renal ultrasound",
    "Chest radiograph",
    "Dental assessment",
    "Eye examination"
@@ -7718,7 +7718,7 @@
   "difficulty": "easy",
   "question": "A person with a history of bone metastases has severe osteoporosis. Which treatment is avoided?",
   "options": [
-   "Teriparatide drug",
+   "Teriparatide injection",
    "Zoledronic therapy",
    "Alendronate therapy",
    "Denosumab therapy"
@@ -7734,10 +7734,10 @@
   "difficulty": "easy",
   "question": "Which measure is part of bone protection for a person starting long-term glucocorticoids?",
   "options": [
-   "Vitamin D alone each winter",
+   "Vitamin D each winter",
    "Density check with calcium",
    "A radiograph of the spine",
-   "Calcium alone without testing"
+   "Calcium without testing"
   ],
   "answer_index": 1,
   "explanation": "Steroid-induced bone loss is anticipated, so density is measured and bone treatment considered.",
@@ -7783,7 +7783,7 @@
   "question": "A person with kidney impairment is prescribed methotrexate. What adjustment is required?",
   "options": [
    "Switch to a higher dose weekly",
-   "Dose reduced or drug avoided",
+   "Dose reduced with monitoring",
    "Dose unchanged, add folic acid",
    "Dose doubled with monitoring"
   ],
@@ -7816,7 +7816,7 @@
   "options": [
    "Review the drug and the risk",
    "Double the dose and review",
-   "Stop all treatment for a year",
+   "Stop the treatment for a year",
    "Continue and add aspirin"
   ],
   "answer_index": 0,
@@ -7865,7 +7865,7 @@
    "Hydroxychloroquine on its own",
    "An anti-inflammatory drug on its own",
    "Steroids with a cytotoxic drug",
-   "Steroids alone at a high dose"
+   "Steroids at a high dose level"
   ],
   "answer_index": 2,
   "explanation": "Potent induction is needed to preserve kidney function, followed by less toxic maintenance.",
@@ -7879,7 +7879,7 @@
   "question": "Why is cyclophosphamide used with caution in a young person planning a family?",
   "options": [
    "It improves fertility later",
-   "It always causes infertility",
+   "It often causes infertility",
    "It can reduce fertility",
    "It is safe for fertility"
   ],
@@ -7895,8 +7895,8 @@
   "question": "Which principle guides treatment of lupus during pregnancy?",
   "options": [
    "Continue safe drugs and monitor",
-   "Use only paracetamol for pain",
-   "Stop all the drugs at once",
+   "Use paracetamol for the pain",
+   "Stop the drugs at one time",
    "Start high-dose steroid treatment"
   ],
   "answer_index": 0,
@@ -7913,7 +7913,7 @@
    "Milk changes drug absorption",
    "Some drugs enter the milk",
    "Drugs do not reach the milk",
-   "All drugs are safe in milk"
+   "The drugs are safe in milk"
   ],
   "answer_index": 1,
   "explanation": "Transfer into milk varies by drug, so the choice is matched to feeding.",
@@ -7928,7 +7928,7 @@
   "options": [
    "Pressure has little effect",
    "The drugs raise the pressure",
-   "Pressure affects only the heart",
+   "Pressure affects the heart",
    "Pressure drives kidney damage"
   ],
   "answer_index": 3,
@@ -7945,7 +7945,7 @@
    "Avoid non-selective drugs",
    "Use the highest dose possible",
    "Use them freely with a PPI",
-   "Use them only at bedtime"
+   "Use them at bedtime daily"
   ],
   "answer_index": 0,
   "explanation": "Previous ulceration raises bleeding risk, so other analgesic options are preferred.",
@@ -7958,10 +7958,10 @@
   "difficulty": "hard",
   "question": "Why does fatigue in inflammatory disease need its own assessment?",
   "options": [
-   "It always means active disease",
+   "It often means active disease",
    "Several causes act together",
-   "It is only from inflammation",
-   "It is only from poor sleep"
+   "It is from the inflammation",
+   "It is from the poor sleep"
   ],
   "answer_index": 1,
   "explanation": "Fatigue is multifactorial, so it is assessed rather than attributed automatically to the disease.",
@@ -7992,7 +7992,7 @@
   "options": [
    "It replaces a clinic letter",
    "It records the drug dose given",
-   "It lists drug allergies only",
+   "It lists the drug allergies",
    "Illness may need more steroid"
   ],
   "answer_index": 3,

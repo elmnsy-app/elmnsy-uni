@@ -38,7 +38,7 @@
   "difficulty": "easy",
   "question": "What is a zoonosis?",
   "options": [
-   "Infection from people to animals",
+   "Spread from people to animals",
    "Infection from animals to people",
    "Infection spread by insects",
    "Infection from water to people"
@@ -89,7 +89,7 @@
    "It removes the breeding sites",
    "It blocks the mosquito bites",
    "It reduces the human contact",
-   "It kills the adult mosquitoes"
+   "It kills adult mosquitoes"
   ],
   "answer_index": 0,
   "explanation": "Many vectors breed in containers of standing water, so removing them interrupts the life cycle.",
@@ -102,7 +102,7 @@
   "difficulty": "easy",
   "question": "What is herd immunity?",
   "options": [
-   "Direct protection of the vaccinated",
+   "Direct protection of vaccinees",
    "Lifelong immunity in each person",
    "Indirect protection of unvaccinated",
    "Complete removal of the organism"
@@ -120,8 +120,8 @@
   "options": [
    "Must be confirmed by a laboratory",
    "Must be reported to the authorities",
-   "Must be treated in hospital only",
-   "Must be isolated for a fixed period"
+   "Must be treated in hospital ward",
+   "Must be isolated for a fixed time"
   ],
   "answer_index": 1,
   "explanation": "Reporting allows surveillance and response, which is why the list is defined by law.",
@@ -198,10 +198,10 @@
   "difficulty": "easy",
   "question": "What is mass drug administration?",
   "options": [
-   "Treatment offered to a whole population",
-   "Treatment given only to confirmed cases",
+   "Treatment offered to all residents",
+   "Treatment given to confirmed cases",
    "Vaccination of every child each year",
-   "Screening of all adults each year"
+   "Screening of adults each year"
   ],
   "answer_index": 0,
   "explanation": "Treating the community reduces the reservoir of infection even in people who are not tested.",
@@ -230,7 +230,7 @@
   "difficulty": "easy",
   "question": "Which factor most strongly determines whether a tropical infection spreads in a community?",
   "options": [
-   "Climate and temperature alone",
+   "Climate and temperature range",
    "Water supply and sanitation",
    "Vaccine coverage in the area",
    "Number of doctors per capita"
@@ -279,7 +279,7 @@
   "question": "What does the One Health approach link?",
   "options": [
    "Human, animal and environment",
-   "Water and sanitation services",
+   "Water and sanitation supply",
    "Human health and hospitals",
    "Animal health and farming"
   ],
@@ -329,7 +329,7 @@
    "A side effect of the vaccine",
    "Social rejection delaying care",
    "A legal duty to report cases",
-   "A laboratory error in the test"
+   "A laboratory error in testing"
   ],
   "answer_index": 1,
   "explanation": "Fear of rejection makes people present late, which increases transmission and severity.",
@@ -360,7 +360,7 @@
   "options": [
    "Transmission continues unreached",
    "The treatment is not effective",
-   "The organism changes its antigen",
+   "The organism changes antigen",
    "The vaccine has failed widely"
   ],
   "answer_index": 0,
@@ -409,7 +409,7 @@
    "No sustained local transmission",
    "No deaths from the disease",
    "No cases anywhere in the world",
-   "No vector remaining in the area"
+   "No vector remaining nearby"
   ],
   "answer_index": 0,
   "explanation": "Elimination is local interruption of transmission, while eradication means global disappearance.",
@@ -420,12 +420,12 @@
   "subject": "Tropical Medicine",
   "chapter": "Principles of Tropical Medicine",
   "difficulty": "easy",
-  "question": "Which disease has been eradicated worldwide?",
+  "question": "Which infection no longer occurs anywhere in the world?",
   "options": [
-   "Malaria has been eradicated",
-   "Smallpox has been eradicated",
-   "Tuberculosis has been eradicated",
-   "Poliomyelitis has been eradicated"
+   "Malaria, still widespread",
+   "Smallpox, global campaign",
+   "Tuberculosis, still common",
+   "Polio, still circulating"
   ],
   "answer_index": 1,
   "explanation": "Smallpox was declared eradicated after a global campaign of vaccination and surveillance.",
@@ -470,7 +470,7 @@
   "difficulty": "easy",
   "question": "What is chemoprophylaxis?",
   "options": [
-   "Vaccines given before travel",
+   "Vaccine given before travel",
    "Drugs given after symptoms",
    "Drugs taken before infection",
    "Insecticide applied to skin"
@@ -551,8 +551,8 @@
   "question": "What is a pandemic?",
   "options": [
    "Epidemic across continents",
-   "A disease present all year",
-   "A disease of animals only",
+   "A disease present year round",
+   "A disease carried by animals",
    "An epidemic in one district"
   ],
   "answer_index": 0,
@@ -584,7 +584,7 @@
   "options": [
    "They improve the soil fertility",
    "They keep infective material away",
-   "They reduce the mosquito breeding",
+   "They reduce mosquito breeding",
    "They provide water for washing"
   ],
   "answer_index": 1,
@@ -601,7 +601,7 @@
    "Isolation of the affected cases",
    "Antibiotics for every case",
    "Safe water and rehydration",
-   "Vaccination of all the children"
+   "Vaccination of the children"
   ],
   "answer_index": 2,
   "explanation": "Water, sanitation and rehydration address both transmission and the main cause of death.",
@@ -660,12 +660,12 @@
   "subject": "Tropical Medicine",
   "chapter": "Principles of Tropical Medicine",
   "difficulty": "medium",
-  "question": "A person with HIV has repeated febrile illnesses. Why is this expected in a tropical setting?",
+  "question": "A person with advanced HIV has repeated febrile illnesses. Why do infections recur and run a severe course?",
   "options": [
-   "Malaria is more virulent",
-   "Virulence is not known",
-   "Both are equally virulent",
-   "Malaria is less virulent"
+   "Cell immunity is largely lost",
+   "Fever response is exaggerated",
+   "The spleen becomes overactive",
+   "Antibody levels stay normal"
   ],
   "answer_index": 0,
   "explanation": "Loss of cell-mediated immunity permits reactivation and more severe endemic infection.",
@@ -742,7 +742,7 @@
   "difficulty": "hard",
   "question": "Why can urbanisation change which tropical diseases occur?",
   "options": [
-   "Cities have better sanitation",
+   "Cities have better drains",
    "Water storage is not needed",
    "Dense housing favours vectors",
    "Cities have fewer mosquitoes"
@@ -887,7 +887,7 @@
   "question": "A febrile traveller has a positive rapid test. Which test confirms malaria and shows the species and parasite count?",
   "options": [
    "Serology for antibodies",
-   "A rapid antigen test only",
+   "A rapid antigen test",
    "Blood culture in a bottle",
    "Thick and thin films"
   ],
@@ -921,7 +921,7 @@
    "A raised platelet count",
    "Acidosis with hypoglycaemia",
    "A normal chest radiograph",
-   "Mildly raised transaminases"
+   "Slightly raised enzymes"
   ],
   "answer_index": 1,
   "explanation": "Acidosis and hypoglycaemia are markers of severe disease.",
@@ -950,7 +950,7 @@
   "difficulty": "medium",
   "question": "A soldier treated for vivax malaria needs relapse prevention. Which drug is added to treat the dormant liver forms?",
   "options": [
-   "Quinine by slow infusion",
+   "Quinine slow infusion",
    "Doxycycline for a week",
    "Primaquine for the liver",
    "Artemether by injection"
@@ -967,9 +967,9 @@
   "question": "A child with severe malaria cannot take tablets. Which route is used first?",
   "options": [
    "Oral combination treatment",
-   "Rectal paracetamol only",
+   "Rectal paracetamol dose",
    "Parenteral artesunate",
-   "Oral rehydration alone"
+   "Oral rehydration fluid"
   ],
   "answer_index": 2,
   "explanation": "Severe malaria needs parenteral artesunate without delay.",
@@ -1046,8 +1046,8 @@
   "difficulty": "medium",
   "question": "Which feature distinguishes malaria from dengue in a returning traveller?",
   "options": [
-   "Enlarged spleen, parasitaemia",
-   "A falling platelet count only",
+   "Spleen plus parasitaemia",
+   "A falling platelet count",
    "Retro-orbital pain on gaze",
    "A positive tourniquet sign"
   ],
@@ -1064,7 +1064,7 @@
   "options": [
    "The parasite crosses the placenta rarely",
    "Treatment can wait until delivery",
-   "Only the mother is ever affected",
+   "The mother is affected, not the fetus",
    "Anaemia and fetal loss are likely"
   ],
   "answer_index": 3,
@@ -1079,7 +1079,7 @@
   "question": "A child with sickle cell trait has fewer malaria attacks. Why does sickle cell trait protect against falciparum malaria?",
   "options": [
    "The spleen is larger in these people",
-   "The parasite cannot enter the cell",
+   "The parasite fails to enter cell",
    "Parasitised cells are removed",
    "Antibodies appear before the bite"
   ],
@@ -1111,7 +1111,7 @@
   "question": "A person treated for falciparum malaria has fever again three weeks later. Which explanation is most likely?",
   "options": [
    "A new infection from a mosquito",
-   "A drug allergy with fever only",
+   "A drug allergy with fever",
    "Recrudescence of parasites",
    "Relapse from dormant liver forms"
   ],
@@ -1143,8 +1143,8 @@
   "question": "A family asks when children should sleep under nets. What is the main feeding time of the malaria mosquito?",
   "options": [
    "Between dusk and dawn",
-   "Only in the dry season",
-   "Only during the rains",
+   "In the dry season months",
+   "During the rainy season",
    "In the middle of the day"
   ],
   "answer_index": 0,
@@ -1193,7 +1193,7 @@
    "Presumptive treatment of fever",
    "Mass drug administration",
    "Seasonal chemoprophylaxis",
-   "Intermittent preventive care"
+   "Intermittent preventive drug"
   ],
   "answer_index": 3,
   "explanation": "Intermittent preventive treatment protects pregnant women.",
@@ -1252,7 +1252,7 @@
   "subject": "Tropical Medicine",
   "chapter": "Malaria",
   "difficulty": "medium",
-  "question": "A film from a returned traveller shows band forms. Which malaria species shows band form parasites and a forty eight hour cycle?",
+  "question": "A film from a returned traveller shows band forms. Which malaria species shows band forms and a seventy two hour cycle?",
   "options": [
    "Plasmodium vivax form",
    "Plasmodium malariae",
@@ -1304,7 +1304,7 @@
   "options": [
    "A drug reaction to artesunate",
    "Failure of the bone marrow",
-   "Return of the fever by relapse",
+   "Return of fever by relapse",
    "Delayed clearance of red cells"
   ],
   "answer_index": 3,
@@ -1383,7 +1383,7 @@
   "question": "Which finding on a blood film indicates a high parasite load?",
   "options": [
    "Many rings in each field",
-   "Gametocytes only seen",
+   "Gametocytes are seen",
    "A single ring in one field",
    "Platelets inside the film"
   ],
@@ -1495,7 +1495,7 @@
   "question": "Which feature on a blood film suggests a high risk of transmission in the community?",
   "options": [
    "A low white cell count",
-   "Many rings in each field",
+   "Many rings per field",
    "Many gametocytes present",
    "A high platelet count"
   ],
@@ -1526,7 +1526,7 @@
   "difficulty": "hard",
   "question": "An adult in an endemic area now has mild attacks. Why does repeated malaria in childhood lead to fewer severe attacks later?",
   "options": [
-   "The spleen removes all parasites",
+   "The spleen removes parasites",
    "The mosquito stops biting adults",
    "The parasite becomes harmless",
    "Acquired immunity develops"
@@ -1558,10 +1558,10 @@
   "difficulty": "hard",
   "question": "A patient with malaria has a rising creatinine and dark urine. Which mechanism explains the kidney injury?",
   "options": [
-   "Renal cell carcinoma",
-   "Renal artery stenosis",
+   "Acute glomerular disease",
    "Renal vein thrombosis",
-   "Renal pelvic stone"
+   "Acute tubular necrosis",
+   "Renal papillary necrosis"
   ],
   "answer_index": 2,
   "explanation": "Haemoglobinuria and hypovolaemia injure the tubules.",
@@ -1574,9 +1574,9 @@
   "difficulty": "hard",
   "question": "A hospital must choose parenteral treatment for a drowsy patient with malaria. Why is quinine less preferred than artesunate for severe malaria?",
   "options": [
-   "It cannot be given by infusion",
+   "It is unsafe by slow infusion",
    "It fails against vivax malaria",
-   "It causes resistance more often",
+   "It causes resistance often",
    "Slower clearance, hypoglycaemia"
   ],
   "answer_index": 3,
@@ -1592,8 +1592,8 @@
   "options": [
    "Destruction, poor marrow",
    "Iron is lost in the sweat",
-   "The spleen stores all the iron",
-   "Iron is not absorbed at all"
+   "The spleen stores the iron",
+   "Iron is poorly absorbed"
   ],
   "answer_index": 0,
   "explanation": "Continuing haemolysis and marrow suppression blunt the response.",
@@ -1673,7 +1673,7 @@
    "Bacterial superinfection",
    "Plasma leakage starts",
    "Bone marrow failure",
-   "Severe dehydration only"
+   "Severe fluid depletion"
   ],
   "answer_index": 1,
   "explanation": "Rising haematocrit with thrombocytopenia marks leakage.",
@@ -1719,7 +1719,7 @@
   "question": "A dengue patient has cold skin and a narrow pulse. Which fluid strategy is used in dengue with shock?",
   "options": [
    "Large colloid infusion at once",
-   "Oral fluids only for a day",
+   "Oral fluids for a full day",
    "Diuretics with restriction",
    "Cautious crystalloid boluses"
   ],
@@ -1734,7 +1734,7 @@
   "difficulty": "medium",
   "question": "Which virus causes yellow fever and is spread by mosquitoes?",
   "options": [
-   "A bunyavirus",
+   "Bunyavirus",
    "A flavivirus",
    "A togavirus",
    "A filovirus"
@@ -1798,10 +1798,10 @@
   "difficulty": "hard",
   "question": "An outbreak spreads among carers handling body fluids. Which viral haemorrhagic fever is spread by person to person contact with body fluids?",
   "options": [
-   "Dengue fever virus",
-   "Ebola virus spread",
-   "Zika virus disease",
-   "Yellow fever virus"
+   "Dengue fever infection",
+   "Ebola virus infection",
+   "Zika virus infection",
+   "Yellow fever infection"
   ],
   "answer_index": 1,
   "explanation": "Ebola spreads through direct contact with body fluids.",
@@ -1814,7 +1814,7 @@
   "difficulty": "hard",
   "question": "Which control measure interrupts dengue transmission most effectively?",
   "options": [
-   "Treating all febrile cases",
+   "Treating febrile cases early",
    "Vaccinating every adult",
    "Spraying indoors nightly",
    "Removing water containers"
@@ -1849,7 +1849,7 @@
    "Blanching rash on skin",
    "Vesicles on the trunk",
    "Purpura on both legs",
-   "Scaly ring on the face"
+   "Scaly ring on face"
   ],
   "answer_index": 0,
   "explanation": "Dengue gives a blanching maculopapular rash.",
@@ -1863,9 +1863,9 @@
   "question": "A city plans Aedes control around biting times. Which mosquito biting habit favours dengue transmission in cities?",
   "options": [
    "Biting after midnight",
-   "Biting only in forest",
+   "Biting in forest areas",
    "Biting in daylight",
-   "Biting only in rains"
+   "Biting during the rains"
   ],
   "answer_index": 2,
   "explanation": "Aedes bites by day, so night nets protect less.",
@@ -1897,7 +1897,7 @@
    "Live attenuated vaccine",
    "Toxoid based vaccine",
    "Killed virus vaccine",
-   "Subunit protein vaccine"
+   "Subunit vaccine form"
   ],
   "answer_index": 0,
   "explanation": "A live attenuated vaccine gives long protection.",
@@ -1992,7 +1992,7 @@
   "options": [
    "Daytime repellent use",
    "Boiling drinking water",
-   "Avoiding all fresh food",
+   "Avoiding fresh salad food",
    "Night nets over beds"
   ],
   "answer_index": 0,
@@ -2036,12 +2036,12 @@
   "subject": "Tropical Medicine",
   "chapter": "Arboviral and Viral Haemorrhagic Fevers",
   "difficulty": "hard",
-  "question": "Why is a dengue vaccine used only in some populations?",
+  "question": "Why does dengue vaccine safety depend on the person?",
   "options": [
-   "Vaccine stops working",
-   "Antibody enhancement",
-   "Virus becomes larger",
-   "Liver loses function"
+   "Protection fades in a year",
+   "Prior infection decides safety",
+   "The virus becomes larger",
+   "The liver loses function"
   ],
   "answer_index": 1,
   "explanation": "Safety and benefit depend on previous dengue exposure.",
@@ -2052,12 +2052,12 @@
   "subject": "Tropical Medicine",
   "chapter": "Arboviral and Viral Haemorrhagic Fevers",
   "difficulty": "hard",
-  "question": "Which clinical clue points to hantavirus rather than dengue?",
+  "question": "A farmer has fever and breathlessness after cleaning a barn. Which exposure points to hantavirus?",
   "options": [
-   "High urine with thirst",
-   "Slow breathing, drowsy",
-   "Warm skin and wide pulse",
-   "Narrow pulse, cool skin"
+   "Tick bite in the forest",
+   "Contaminated drinking water",
+   "Mosquito bites at night",
+   "Rodent excreta in a barn"
   ],
   "answer_index": 3,
   "explanation": "Hantavirus follows contact with rodent excreta.",
@@ -2151,7 +2151,7 @@
   "question": "A dengue patient has a low platelet count without bleeding. Why is a platelet transfusion rarely given in dengue?",
   "options": [
    "It causes the shock phase",
-   "Platelets are destroyed fast",
+   "Platelets are destroyed",
    "It blocks the antibody",
    "Platelets recover without it"
   ],
@@ -2185,7 +2185,7 @@
    "Covering the water jars",
    "Spraying indoors nightly",
    "Using nets over beds",
-   "Treating all the patients"
+   "Treating the sick patients"
   ],
   "answer_index": 0,
   "explanation": "Aedes breeds in domestic containers, so cover them.",
@@ -2264,7 +2264,7 @@
   "options": [
    "The sample was too dilute",
    "Platelets block the assay",
-   "The virus has changed type",
+   "The virus changed type",
    "Antigen is cleared by then"
   ],
   "answer_index": 3,
@@ -2313,7 +2313,7 @@
    "A family history",
    "A low body weight",
    "A previous infection",
-   "A recent vaccination"
+   "Recent vaccination"
   ],
   "answer_index": 2,
   "explanation": "Secondary infection raises the risk of severe dengue.",
@@ -2375,7 +2375,7 @@
   "question": "A dengue patient has bleeding with a rising haematocrit. Which finding suggests dengue haemorrhagic fever rather than simple dengue?",
   "options": [
    "Rising haematocrit with bleeds",
-   "Falling haematocrit, no bleeds",
+   "Falling haematocrit count",
    "High platelets with a rash",
    "Low urea with normal albumin"
   ],
@@ -2409,7 +2409,7 @@
    "Klebsiella bacterium",
    "Streptococcus bacterium",
    "Mycobacterium leprae",
-   "Tuberculosis bacillus"
+   "Mycobacterium tuberculosis"
   ],
   "answer_index": 3,
   "explanation": "Tuberculosis is caused by Mycobacterium tuberculosis.",
@@ -2422,7 +2422,7 @@
   "difficulty": "easy",
   "question": "How is pulmonary tuberculosis spread?",
   "options": [
-   "Mosquito bites at night",
+   "Mosquito bites at dusk",
    "Airborne droplet nuclei",
    "Contaminated water",
    "Direct skin contact"
@@ -2472,7 +2472,7 @@
   "options": [
    "Few bacilli in the sputum",
    "The sputum test is unhelpful",
-   "The radiograph is always wrong",
+   "The radiograph is often normal",
    "The HIV test must be wrong"
   ],
   "answer_index": 0,
@@ -2504,8 +2504,8 @@
   "options": [
    "Twelve months of two drugs",
    "Intensive then continuation",
-   "Three months of two drugs only",
-   "Six months of a single drug"
+   "Three months of two drugs",
+   "Six months of one drug"
   ],
   "answer_index": 1,
   "explanation": "Standard treatment is a two month intensive and four month continuation phase.",
@@ -2520,7 +2520,7 @@
   "options": [
    "Prevents resistance, errors",
    "It shortens the treatment course",
-   "It avoids all side effects",
+   "It avoids most side effects",
    "It removes the need for review"
   ],
   "answer_index": 0,
@@ -2534,7 +2534,7 @@
   "difficulty": "medium",
   "question": "A patient on tuberculosis treatment becomes jaundiced and vomits. Which side effect requires urgent review during tuberculosis treatment?",
   "options": [
-   "Itching in the evening",
+   "Itching in evening",
    "Mild orange urine",
    "Jaundice with vomiting",
    "Poor appetite briefly"
@@ -2548,12 +2548,12 @@
   "subject": "Tropical Medicine",
   "chapter": "Tuberculosis in the Tropics",
   "difficulty": "medium",
-  "question": "A contact has a positive immune test and no symptoms. Which finding marks latent tuberculosis infection?",
+  "question": "A contact has a positive immune test and no symptoms. Which state does this indicate?",
   "options": [
-   "Night sweats, weight loss",
-   "Positive smear with fever",
+   "Night sweats, wasting",
+   "Positive sputum smear",
    "Cavitating lung lesion",
-   "Positive immune test"
+   "Latent tuberculosis"
   ],
   "answer_index": 3,
   "explanation": "Latent infection shows immune sensitisation without disease.",
@@ -2567,7 +2567,7 @@
   "question": "Who should receive preventive treatment for latent tuberculosis?",
   "options": [
    "Every child under five years",
-   "All adults in the district",
+   "Adults in the whole district",
    "Anyone with a cough for a week",
    "Household contacts of a case"
   ],
@@ -2598,10 +2598,10 @@
   "difficulty": "medium",
   "question": "A patient with tuberculosis has widespread small shadows on the chest film. Which tuberculosis form occurs when bacilli spread through the blood?",
   "options": [
-   "Latent infection only",
+   "A latent infection",
    "Pulmonary tuberculosis",
    "Miliary tuberculosis",
-   "Pleural effusion alone"
+   "Pleural effusion type"
   ],
   "answer_index": 2,
   "explanation": "Haematogenous spread gives miliary tuberculosis.",
@@ -2761,7 +2761,7 @@
    "To relieve the cough",
    "To obtain a good sample",
    "To measure the volume",
-   "To sterilise the airway"
+   "To sterilise airway"
   ],
   "answer_index": 1,
   "explanation": "Induced sputum gives an adequate specimen.",
@@ -2808,7 +2808,7 @@
   "options": [
    "Stool sample",
    "Urine sample",
-   "Saliva sample",
+   "Saliva swab",
    "Sputum sample"
   ],
   "answer_index": 3,
@@ -2838,10 +2838,10 @@
   "difficulty": "easy",
   "question": "Which food advice applies during tuberculosis treatment?",
   "options": [
-   "A sore throat only",
-   "Sneezing in mornings",
-   "Cough over two weeks",
-   "Blocked nose for days"
+   "No green vegetables given",
+   "Liquid diet for months",
+   "Balanced diet with protein",
+   "A diet free of added fats"
   ],
   "answer_index": 2,
   "explanation": "Good nutrition with protein supports recovery.",
@@ -2854,10 +2854,10 @@
   "difficulty": "medium",
   "question": "A child has a positive contact history and a normal radiograph. What is offered?",
   "options": [
-   "Only liquids for months",
-   "No green vegetables",
-   "A diet without fats",
-   "Balanced diet, protein"
+   "Yearly chest films in follow up",
+   "No action is needed at first",
+   "Immediate surgery on child",
+   "Preventive drug treatment"
   ],
   "answer_index": 3,
   "explanation": "Child contacts receive preventive treatment.",
@@ -2886,10 +2886,10 @@
   "difficulty": "medium",
   "question": "Which tuberculosis form causes a cold abscess in the neck?",
   "options": [
-   "Immediate surgery",
-   "No action at all",
-   "Preventive drugs",
-   "Only yearly films"
+   "Miliary tuberculosis in lung",
+   "Tuberculous pleural effusion",
+   "Tuberculous lymphadenitis",
+   "Pulmonary tuberculosis"
   ],
   "answer_index": 2,
   "explanation": "Cervical lymph node disease may liquefy into a cold abscess.",
@@ -2950,10 +2950,10 @@
   "difficulty": "medium",
   "question": "Why is a cohort approach used in tuberculosis programmes?",
   "options": [
-   "It speeds clearance",
-   "It damages the kidney",
-   "It raises drug levels",
-   "It blocks stomach acid"
+   "It tracks success and failure",
+   "It blocks the stomach acid",
+   "It raises the drug levels",
+   "It speeds up the drug clearance"
   ],
   "answer_index": 0,
   "explanation": "Cohort analysis measures treatment success and failure.",
@@ -2966,10 +2966,10 @@
   "difficulty": "medium",
   "question": "Which factor raises the risk of tuberculosis reactivation?",
   "options": [
-   "Tuberculin skin test",
-   "Sputum culture test",
-   "A chest radiograph",
-   "Liver enzyme levels"
+   "A strongly positive skin test",
+   "A routine chest radiograph",
+   "Liver enzyme blood levels",
+   "Suppressed cell immunity"
   ],
   "answer_index": 3,
   "explanation": "Immunosuppression allows latent infection to reactivate.",
@@ -3015,7 +3015,7 @@
   "question": "A patient improves on treatment then develops a new fever and enlarging nodes. Which process fits?",
   "options": [
    "Poor drug absorption",
-   "A new infection always",
+   "New infection occurs",
    "A paradoxical reaction",
    "Drug failure at once"
   ],
@@ -3081,7 +3081,7 @@
    "Isoniazid tablets",
    "Pyridoxine tablets",
    "An injectable agent",
-   "Rifampicin capsules"
+   "Rifampicin capsule"
   ],
   "answer_index": 2,
   "explanation": "Injectable agents can cause kidney toxicity.",
@@ -3236,12 +3236,12 @@
   "subject": "Tropical Medicine",
   "chapter": "Helminth Infections",
   "difficulty": "easy",
-  "question": "A schoolboy in an endemic area passes blood in his urine. Which finding suggests bladder schistosomiasis?",
+  "question": "A schoolboy in an endemic area passes blood in his urine. Which complication of schistosomiasis is this?",
   "options": [
-   "Pus in the sputum",
-   "Protein in the stool",
-   "Blood in the urine",
-   "Sugar in the urine"
+   "Pus in the sputum sample",
+   "Protein in the stool sample",
+   "Bladder schistosomiasis",
+   "Sugar in the urine test"
   ],
   "answer_index": 2,
   "explanation": "Terminal haematuria is typical of bladder infection.",
@@ -3270,8 +3270,8 @@
   "difficulty": "medium",
   "question": "A child has itchy feet after walking in wet ground, then cough and wheeze. What is the cause?",
   "options": [
-   "Toxin release only",
-   "Gut invasion only",
+   "Toxin release phase",
+   "Gut invasion phase",
    "Blood vessel block",
    "Larval migration"
   ],
@@ -3417,7 +3417,7 @@
    "Sanitation and hygiene",
    "Wearing face masks",
    "Mosquito nets at night",
-   "Boiling all the water"
+   "Boiling drinking water"
   ],
   "answer_index": 0,
   "explanation": "Latrines and hand hygiene interrupt transmission.",
@@ -3545,7 +3545,7 @@
    "Ascaris worm",
    "Trichuris worm",
    "Enterobius worm",
-   "Taenia tapeworm"
+   "Taenia species"
   ],
   "answer_index": 2,
   "explanation": "Enterobius lays eggs near the anus at night.",
@@ -3735,9 +3735,9 @@
   "question": "Why does lymphoedema in filariasis need skin care?",
   "options": [
    "Skin infection risk",
-   "Pain control only",
+   "Pain control need",
    "Muscle wasting risk",
-   "Swelling control only"
+   "Swelling control need"
   ],
   "answer_index": 0,
   "explanation": "Skin care prevents entry of bacteria and cellulitis.",
@@ -3863,7 +3863,7 @@
   "question": "Which finding in a liver fluke area suggests cholangiocarcinoma?",
   "options": [
    "Weight loss, jaundice",
-   "Bloody diarrhoea alone",
+   "Bloody diarrhoea pattern",
    "Fever with a skin rash",
    "Painless haematuria"
   ],
@@ -3896,7 +3896,7 @@
   "options": [
    "Direct spleen infection",
    "Larval gut translocation",
-   "Drug induced marrow loss",
+   "Drug induced aplasia",
    "Renal abscess rupture"
   ],
   "answer_index": 1,
@@ -3958,10 +3958,10 @@
   "difficulty": "medium",
   "question": "Which advice prevents reinfection with Ascaris after treatment?",
   "options": [
-   "Boil all the milk",
+   "Boil the family milk",
    "Wash hands, food",
    "Sleep under nets",
-   "Wear face masks"
+   "Wear a face mask"
   ],
   "answer_index": 1,
   "explanation": "Hand and food hygiene prevent faecal oral spread.",
@@ -3990,9 +3990,9 @@
   "difficulty": "hard",
   "question": "Which feature separates filarial lymphoedema from podoconiosis?",
   "options": [
-   "Barefoot exposure only",
+   "Barefoot exposure history",
    "Filarial antigen positive",
-   "Symmetrical swelling only",
+   "Symmetrical swelling pattern",
    "Family history positive"
   ],
   "answer_index": 1,
@@ -4007,7 +4007,7 @@
   "question": "A boy from the Mediterranean has fever, a big spleen and pancytopenia. Which parasite causes visceral leishmaniasis?",
   "options": [
    "Plasmodium vivax",
-   "Trypanosoma brucei",
+   "Trypanosoma spp",
    "Leishmania species",
    "Entamoeba coli"
   ],
@@ -4025,7 +4025,7 @@
    "The mosquito bite",
    "The tsetse fly bite",
    "The reduviid bug",
-   "The sandfly bite"
+   "The sandfly species"
   ],
   "answer_index": 3,
   "explanation": "Sandflies transmit Leishmania parasites.",
@@ -4121,7 +4121,7 @@
    "Chloroquine tablets",
    "Praziquantel tablets",
    "Nitazoxanide tablets",
-   "Metronidazole agent"
+   "Metronidazole tablets"
   ],
   "answer_index": 3,
   "explanation": "Metronidazole or tinidazole treat giardiasis.",
@@ -4152,7 +4152,7 @@
   "options": [
    "Cysts with four nuclei",
    "Rings inside red cells",
-   "Amastigotes inside",
+   "Amastigotes in macrophages",
    "Eggs in the aspirate"
   ],
   "answer_index": 2,
@@ -4183,7 +4183,7 @@
   "question": "Which feature marks the second stage of sleeping sickness?",
   "options": [
    "A dry cough at night",
-   "A swollen spleen only",
+   "A swollen tender spleen",
    "Drowsiness, seizures",
    "A painless skin ulcer"
   ],
@@ -4199,7 +4199,7 @@
   "question": "A patient from rural South America has a swelling around the eye. Which bug transmits Chagas disease?",
   "options": [
    "The tsetse fly bite",
-   "The sandfly bite",
+   "The sandfly species",
    "The blackfly bite",
    "The reduviid bug"
   ],
@@ -4246,9 +4246,9 @@
   "difficulty": "hard",
   "question": "Which finding in a liver aspirate suggests amoebic abscess?",
   "options": [
-   "Clear straw fluid only",
-   "Bile stained fluid only",
-   "Pus with Gram positive cocci",
+   "Clear straw coloured fluid",
+   "Bile stained aspirate fluid",
+   "Pus with positive cocci",
    "Anchovy paste aspirate"
   ],
   "answer_index": 3,
@@ -4329,7 +4329,7 @@
    "Posterior flagellum",
    "Lateral basal body",
    "Ventral sucking disc",
-   "Anterior polar rings"
+   "Anterior polar ring"
   ],
   "answer_index": 2,
   "explanation": "Giardia uses its ventral sucking disc to cling to the enterocyte surface.",
@@ -4392,7 +4392,7 @@
   "options": [
    "Gametocyte stage of life",
    "Precyst with one nucleus",
-   "Invasive trophozoite forms",
+   "Invasive trophozoites",
    "Mature quadrinucleate cyst"
   ],
   "answer_index": 3,
@@ -4455,7 +4455,7 @@
   "question": "Which clinical form of leishmaniasis leaves a depressed scar?",
   "options": [
    "Diffuse cutaneous form",
-   "Oriental sore lesion",
+   "Oriental sore of skin",
    "Kala-azar with fever",
    "Espundia of the nose"
   ],
@@ -4471,7 +4471,7 @@
   "question": "Which species causes mucocutaneous leishmaniasis?",
   "options": [
    "Leishmania braziliensis",
-   "Leishmania donovani spp",
+   "Leishmania donovani",
    "Leishmania tropica spp",
    "Leishmania major spp"
   ],
@@ -4534,10 +4534,10 @@
   "difficulty": "easy",
   "question": "Which drug is used for the meningo-encephalitic stage of East African sleeping sickness?",
   "options": [
-   "Suramin sodium",
-   "Pentamidine salt",
-   "Melarsoprol drug",
-   "Nifurtimox tablet"
+   "Suramin sodium given",
+   "Pentamidine isethionate",
+   "Melarsoprol infusion",
+   "Nifurtimox tablet form"
   ],
   "answer_index": 2,
   "explanation": "Melarsoprol crosses the blood-brain barrier and is used in late-stage disease.",
@@ -4646,10 +4646,10 @@
   "difficulty": "hard",
   "question": "Which finding on head imaging suggests congenital toxoplasmosis?",
   "options": [
-   "Diffuse intracranial calcification",
-   "Cerebellar tonsillar herniation sign",
-   "Occipital horn dilatation only",
-   "Frontal cortical atrophy only"
+   "Diffuse brain calcification",
+   "Cerebellar tonsillar herniation",
+   "Occipital horn dilatation on scan",
+   "Frontal cortical atrophy on scan"
   ],
   "answer_index": 0,
   "explanation": "Scattered intracranial calcifications with hydrocephalus are typical of congenital infection.",
@@ -4694,7 +4694,7 @@
   "difficulty": "medium",
   "question": "A patient has chronic diarrhoea with large oocysts measuring 20-30 microns that need acid-fast stain. Which organism?",
   "options": [
-   "Sarcocystis hominis spp",
+   "Sarcocystis hominis",
    "Isospora belli species",
    "Cyclospora cayetanensis",
    "Cryptosporidium parvum"
@@ -4745,7 +4745,7 @@
    "Plasmodium ovale relapse",
    "Plasmodium vivax relapse",
    "Babesia microti infection",
-   "Plasmodium falciparum spp"
+   "Plasmodium falciparum"
   ],
   "answer_index": 2,
   "explanation": "Babesia shows ring forms and maltese crosses but no pigment or travel history.",
@@ -4838,7 +4838,7 @@
   "difficulty": "easy",
   "question": "Which fluid is the mainstay of cholera treatment?",
   "options": [
-   "Saline with potassium",
+   "Saline and potassium",
    "Intravenous Hartmann",
    "Oral rehydration salt",
    "Plain glucose water"
@@ -4935,7 +4935,7 @@
   "question": "Which drug is used for typhoid fever when quinolone resistance is present?",
   "options": [
    "Amoxicillin capsule",
-   "Ciprofloxacin tablets",
+   "Ciprofloxacin tablet",
    "Cotrimoxazole tablet",
    "Ceftriaxone injection"
   ],
@@ -4982,7 +4982,7 @@
   "difficulty": "medium",
   "question": "Which feature explains the low infectious dose of Shigella?",
   "options": [
-   "Heat resistance",
+   "Heat tolerance",
    "Salt tolerance",
    "Acid resistance",
    "Bile tolerance"
@@ -5000,7 +5000,7 @@
   "options": [
    "Cholera toxin type",
    "Shiga-like toxin II",
-   "Shiga toxin type",
+   "Shiga toxin protein",
    "Heat labile toxin"
   ],
   "answer_index": 2,
@@ -5110,7 +5110,7 @@
   "difficulty": "medium",
   "question": "Which test confirms acute hepatitis A infection?",
   "options": [
-   "IgG anti-HAV antibody",
+   "IgG anti-HAV test",
    "IgM anti-HAV antibody",
    "Anti-HCV antibody",
    "HBsAg in the serum"
@@ -5140,15 +5140,15 @@
   "subject": "Tropical Medicine",
   "chapter": "Enteric and Waterborne Infections",
   "difficulty": "medium",
-  "question": "Which vaccine is given by mouth to prevent poliomyelitis?",
+  "question": "Which polio vaccine contains live attenuated virus?",
   "options": [
+   "Salk killed vaccine",
    "Injected polio vaccine",
-   "Sabin polio vaccine",
-   "Oral polio vaccine",
-   "Salk polio vaccine"
+   "Sabin oral vaccine",
+   "Subunit polio vaccine"
   ],
   "answer_index": 2,
-  "explanation": "Live attenuated oral vaccine blocks intestinal transmission of poliovirus.",
+  "explanation": "The Sabin vaccine is live attenuated and is given by mouth, while the Salk vaccine is killed and injected.",
   "topic_tag": "Polio vaccine"
  },
  {
@@ -5161,7 +5161,7 @@
    "Typhoid oral vaccine",
    "Rotavirus oral vaccine",
    "Cholera oral vaccine",
-   "Polio vaccine by mouth"
+   "Polio vaccine oral"
   ],
   "answer_index": 1,
   "explanation": "Rotavirus vaccines are given orally in the first months of life.",
@@ -5257,7 +5257,7 @@
    "Antimotility agents",
    "Zinc supplementation",
    "Adsorbent charcoal",
-   "Antibiotic routinely"
+   "Antibiotic routine"
   ],
   "answer_index": 1,
   "explanation": "Zinc shortens diarrhoea and reduces recurrence in children.",
@@ -5303,7 +5303,7 @@
   "question": "Which drug is used for severe shigellosis in adults?",
   "options": [
    "Ciprofloxacin tablet",
-   "Metronidazole tablet",
+   "Metronidazole oral",
    "Praziquantel tablet",
    "Albendazole tablet"
   ],
@@ -5320,7 +5320,7 @@
   "options": [
    "Vaccination of the village",
    "Safe water and sanitation",
-   "Isolation of all contacts",
+   "Isolation of the contacts",
    "Mass antibiotic treatment"
   ],
   "answer_index": 1,
@@ -5368,7 +5368,7 @@
   "options": [
    "Two doses months apart",
    "Three doses in one month",
-   "Single dose at birth only",
+   "Single dose at birth",
    "Annual booster every year"
   ],
   "answer_index": 0,
@@ -5401,7 +5401,7 @@
    "Reassure and discharge",
    "Notify for surveillance",
    "Give antibiotics now",
-   "Start antiviral therapy"
+   "Start antiviral drug"
   ],
   "answer_index": 1,
   "explanation": "Poliovirus isolation in flaccid paralysis must be reported for surveillance.",
@@ -5446,7 +5446,7 @@
   "difficulty": "easy",
   "question": "Which measure prevents cholera in households during an outbreak?",
   "options": [
-   "Vaccinating all adults",
+   "Vaccinating the adults",
    "Chlorination of water",
    "Boiling milk supplies",
    "Filtering through cloth"
@@ -5513,7 +5513,7 @@
    "Infants under one year",
    "School age children",
    "Elderly over sixty",
-   "Adolescents and adults"
+   "Adolescent and adult"
   ],
   "answer_index": 0,
   "explanation": "Severe dehydration from rotavirus peaks between six and twenty-four months.",
@@ -5561,7 +5561,7 @@
    "Splenic rupture",
    "Hepatic abscess",
    "Ileal perforation",
-   "Toxic myocarditis"
+   "Toxic carditis"
   ],
   "answer_index": 2,
   "explanation": "Perforation of a necrotic Peyer patch causes peritonitis and rigidity.",
@@ -5622,8 +5622,8 @@
   "difficulty": "easy",
   "question": "Which animal is the main source of Brucella melitensis?",
   "options": [
-   "Dogs and cats only",
-   "Pigs and wild boars",
+   "Dogs and pet cats",
+   "Pigs and boars",
    "Goats and sheep",
    "Cattle and buffalo"
   ],
@@ -5719,7 +5719,7 @@
   "question": "Which complication is the commonest cause of death in brucellosis?",
   "options": [
    "Infective endocarditis",
-   "Granulomatous orchitis",
+   "Chronic orchitis disease",
    "Vertebral spondylitis",
    "Purulent meningitis"
   ],
@@ -5785,7 +5785,7 @@
    "Q fever pneumonia",
    "Pneumonic plague",
    "Inhalational anthrax",
-   "Tularaemic pneumonia"
+   "Tularaemic lungs"
   ],
   "answer_index": 2,
   "explanation": "Inhalational anthrax causes haemorrhagic mediastinitis with very high mortality.",
@@ -5832,7 +5832,7 @@
   "options": [
    "Suture the wound tight",
    "Antibiotic prophylaxis",
-   "Tetanus toxoid only",
+   "Tetanus toxoid dose",
    "Rabies vaccine course"
   ],
   "answer_index": 3,
@@ -5863,7 +5863,7 @@
   "question": "Which organism causes leptospirosis?",
   "options": [
    "Leptospira interrogans",
-   "Treponema pallidum spp",
+   "Treponema pallidum",
    "Rickettsia typhi spp",
    "Borrelia recurrentis"
   ],
@@ -5927,7 +5927,7 @@
   "question": "Which occupational group is most at risk of Q fever?",
   "options": [
    "Abattoir workers",
-   "Office employees",
+   "Office workers",
    "School teachers",
    "Hospital nurses"
   ],
@@ -5959,8 +5959,8 @@
   "question": "Which disease is caused by Francisella tularensis?",
   "options": [
    "Plague infection",
-   "Brucella infection",
-   "Tularaemia disease",
+   "Brucella illness",
+   "Tularaemia infection",
    "Anthrax infection"
   ],
   "answer_index": 2,
@@ -5974,7 +5974,7 @@
   "difficulty": "easy",
   "question": "Which animals are linked to tularaemia?",
   "options": [
-   "Dogs and cats only",
+   "Dogs and pet cats",
    "Cattle and sheep",
    "Camels and horses",
    "Rats and hares"
@@ -6006,7 +6006,7 @@
   "difficulty": "easy",
   "question": "Which wound care step matters most after a dog bite?",
   "options": [
-   "Application of iodine only",
+   "Application of iodine",
    "Thorough soap washing",
    "Immediate tight suturing",
    "Covering with a dry gauze"
@@ -6118,7 +6118,7 @@
   "difficulty": "easy",
   "question": "Which virus causes encephalitis outbreaks in pig farmers?",
   "options": [
-   "Nipah virus disease",
+   "Nipah virus infection",
    "Rabies virus disease",
    "West Nile virus disease",
    "Rift Valley disease"
@@ -6246,7 +6246,7 @@
   "difficulty": "easy",
   "question": "Which drug is used for acute Q fever?",
   "options": [
-   "Doxycycline therapy",
+   "Doxycycline antibiotic",
    "Cotrimoxazole therapy",
    "Penicillin therapy",
    "Metronidazole therapy"
@@ -6278,10 +6278,10 @@
   "difficulty": "easy",
   "question": "Which severe form of leptospirosis has jaundice and renal failure?",
   "options": [
-   "Leptospirosis",
-   "Dengue fever",
    "Malaria attack",
-   "Typhoid fever"
+   "Typhoid fever",
+   "Dengue fever",
+   "Weil disease"
   ],
   "answer_index": 3,
   "explanation": "Weil disease combines jaundice, renal failure and haemorrhage.",
@@ -6327,7 +6327,7 @@
   "question": "Which measure protects people handling animal hides?",
   "options": [
    "Insect repellents",
-   "Hand washing alone",
+   "Hand washing at work",
    "Gloves and gowns",
    "Routine antibiotics"
   ],
@@ -6360,7 +6360,7 @@
   "options": [
    "Vaccination of herds",
    "Insect control measures",
-   "Slaughter of all males",
+   "Slaughter of male herds",
    "Antibiotics in feed"
   ],
   "answer_index": 0,
@@ -6486,7 +6486,7 @@
   "difficulty": "medium",
   "question": "Which test measures the bacterial load in leprosy?",
   "options": [
-   "Serum antibody titre",
+   "Serum antibody test",
    "Slit skin smear test",
    "Lepromin skin test",
    "Skin biopsy culture"
@@ -6644,12 +6644,12 @@
   "subject": "Tropical Medicine",
   "chapter": "Neglected Tropical Diseases",
   "difficulty": "medium",
-  "question": "Which letter of the SAFE strategy stands for surgery?",
+  "question": "In the SAFE strategy for trachoma, which component addresses trichiasis?",
   "options": [
-   "S in the SAFE strategy",
-   "E in the SAFE strategy",
-   "A in the SAFE strategy",
-   "F in the SAFE strategy"
+   "Surgery for trichiasis",
+   "Environmental water supply",
+   "Antibiotic mass treatment",
+   "Facial cleanliness promotion"
   ],
   "answer_index": 0,
   "explanation": "Surgery corrects trichiasis before the lashes scar the cornea.",
@@ -6744,7 +6744,7 @@
   "options": [
    "Benzathine penicillin",
    "Doxycycline capsules",
-   "Ceftriaxone injection",
+   "Ceftriaxone course",
    "Azithromycin tablets"
   ],
   "answer_index": 0,
@@ -6806,10 +6806,10 @@
   "difficulty": "easy",
   "question": "Which feature is typical of lepromatous leprosy?",
   "options": [
-   "Monthly steroid injections",
-   "Self care of the hands",
-   "Avoiding all farm work",
-   "Bed rest for six months"
+   "A few dry scaly patches",
+   "Diffuse face infiltration",
+   "One enlarged nerve trunk",
+   "A single anaesthetic patch"
   ],
   "answer_index": 1,
   "explanation": "Diffuse dermal infiltration thickens the face into leonine features.",
@@ -6822,10 +6822,10 @@
   "difficulty": "easy",
   "question": "Which self care step prevents deformity in leprosy?",
   "options": [
-   "Leonine facies type",
-   "Solitary patch type",
-   "Tuberculoid lesion type",
-   "Single nerve palsy form"
+   "Daily soaking and oiling",
+   "Monthly steroid injections",
+   "Bed rest for six months",
+   "Avoiding heavy farm work"
   ],
   "answer_index": 0,
   "explanation": "Daily inspection, soaking and oiling prevent ulcers and contractures.",
@@ -6950,7 +6950,7 @@
   "difficulty": "easy",
   "question": "Which trachoma grade is treated with azithromycin?",
   "options": [
-   "Lid scarring of the eye",
+   "Lid scarring of eye",
    "Trichiasis of the lid",
    "Corneal opacity grade",
    "Follicular inflammation"
@@ -7094,7 +7094,7 @@
   "difficulty": "medium",
   "question": "Which antivenom is used for a neurotoxic snake bite?",
   "options": [
-   "Monovalent antivenom",
+   "Monovalent serum",
    "Polyvalent antivenom",
    "Tetanus antivenom",
    "Scorpion antivenom"
@@ -7113,7 +7113,7 @@
    "Sea snake species",
    "Viper snake species",
    "Colubrid species",
-   "Elapid snake types"
+   "Elapid snake species"
   ],
   "answer_index": 3,
   "explanation": "Elapid venom blocks the neuromuscular junction and paralyses muscles.",
@@ -7303,7 +7303,7 @@
   "question": "Which side effect limits mefloquine use?",
   "options": [
    "Tendon rupture risk",
-   "Photosensitive skin rash",
+   "Photosensitive rash",
    "Renal stone formation",
    "Neuropsychiatric effects"
   ],
@@ -7321,7 +7321,7 @@
    "Take with iron tablets",
    "Double the daily dose",
    "Use sun protection",
-   "Avoid all dairy food"
+   "Avoid dairy food intake"
   ],
   "answer_index": 2,
   "explanation": "Doxycycline causes photosensitivity, so sun protection matters.",
@@ -7353,7 +7353,7 @@
    "Dexamethasone tablets",
    "Salbutamol tablets",
    "Ondansetron tablets",
-   "Ibuprofen tablet form"
+   "Ibuprofen tablets"
   ],
   "answer_index": 0,
   "explanation": "Dexamethasone reduces cerebral oedema while descent is organised.",
@@ -7384,7 +7384,7 @@
   "options": [
    "Bed rest for a day",
    "Immediate descent",
-   "Extra oxygen only",
+   "Extra oxygen supply",
    "Drinking more water"
   ],
   "answer_index": 1,
@@ -7414,7 +7414,7 @@
   "difficulty": "medium",
   "question": "Which vaccine is recommended for travel to the meningitis belt?",
   "options": [
-   "Typhoid polysaccharides",
+   "Typhoid polysaccharide",
    "Pneumococcal conjugate",
    "Haemophilus influenzae",
    "Meningococcal conjugate"
@@ -7449,7 +7449,7 @@
    "Avoid wading in fresh water",
    "Sleep under a treated bed net",
    "Wear shoes on the beach",
-   "Boil all drinking water"
+   "Boil the drinking water"
   ],
   "answer_index": 0,
   "explanation": "Cercariae penetrate skin in fresh water, so contact must be avoided.",
@@ -7543,7 +7543,7 @@
   "question": "How soon after return can falciparum malaria present?",
   "options": [
    "After two full years",
-   "Only within a week",
+   "Not before six weeks",
    "Within three months",
    "After one full year"
   ],
@@ -7591,7 +7591,7 @@
   "question": "Which advice reduces the risk of venous thrombosis on a long flight?",
   "options": [
    "Take aspirin before flight",
-   "Wear tight stockings only",
+   "Wear tight compression stockings",
    "Sleep through the whole flight",
    "Move legs and drink water"
   ],
@@ -7608,8 +7608,8 @@
   "options": [
    "Single rabies dose at airport",
    "Rabies pre-exposure course",
-   "Rabies immunoglobulin only",
-   "Tetanus vaccine alone course"
+   "Rabies immunoglobulin dose",
+   "Tetanus vaccine by itself"
   ],
   "answer_index": 1,
   "explanation": "Three pre-exposure doses simplify management after a later bite.",
@@ -7622,13 +7622,13 @@
   "difficulty": "easy",
   "question": "Which animal bite abroad needs rabies assessment?",
   "options": [
-   "Only dog bites",
-   "Any mammal bite",
-   "Only monkey bites",
-   "Only bat bites"
+   "Bird and reptile bites",
+   "Any bite from a mammal",
+   "Fish spine injuries",
+   "Insect bites and stings"
   ],
   "answer_index": 1,
-  "explanation": "All mammal bites carry rabies risk and need assessment.",
+  "explanation": "Rabies is carried by mammals, so any mammal bite needs assessment.",
   "topic_tag": "Rabies exposure"
  },
  {
@@ -7641,7 +7641,7 @@
    "Wait for fever to appear",
    "Suture the wound at once",
    "Wash wound and seek care",
-   "Apply antibiotic ointment only"
+   "Apply antibiotic ointment"
   ],
   "answer_index": 2,
   "explanation": "Wound washing and prompt post-exposure prophylaxis are urgent.",
@@ -7656,7 +7656,7 @@
   "options": [
    "Antibiotic injections",
    "Surgical suture kit",
-   "Intravenous fluid bags",
+   "Intravenous fluids",
    "Oral rehydration salts"
   ],
   "answer_index": 3,
@@ -7671,9 +7671,9 @@
   "question": "Which self treatment is advised for moderate travellers' diarrhoea?",
   "options": [
    "Azithromycin single course",
-   "Loperamide alone only",
-   "Bismuth subsalicylate only",
-   "No treatment given at all"
+   "Loperamide at a high dose",
+   "Bismuth subsalicylate tablets",
+   "No treatment is advised"
   ],
   "answer_index": 0,
   "explanation": "A short azithromycin course is used with rehydration for moderate illness.",
@@ -7704,7 +7704,7 @@
   "options": [
    "Yellow fever vaccine",
    "Hepatitis A vaccine",
-   "Meningococcal vaccine",
+   "Meningococcal jab",
    "Japanese encephalitis"
   ],
   "answer_index": 3,
@@ -7767,7 +7767,7 @@
   "question": "Which regimen prevents relapse of vivax malaria after travel?",
   "options": [
    "Doxycycline for a month",
-   "Chloroquine weekly only",
+   "Chloroquine weekly dose",
    "Primaquine radical cure",
    "Artemether single dose"
   ],
@@ -7785,7 +7785,7 @@
    "Ten year protection",
    "Life long protection",
    "Two year protection",
-   "Five year protection"
+   "Five years of cover"
   ],
   "answer_index": 1,
   "explanation": "A single dose now gives life long protection for most travellers.",
@@ -7800,7 +7800,7 @@
   "options": [
    "Pregnant woman at risk",
    "Healthy adult at risk",
-   "Adult with mild asthma",
+   "Adult with asthma",
    "Child aged ten years"
   ],
   "answer_index": 0,
@@ -7831,9 +7831,9 @@
   "question": "How long should a diver wait before flying after repetitive dives?",
   "options": [
    "Twenty four hours",
-   "Twelve hours only",
-   "Two hours only",
-   "Six hours only"
+   "About twelve hours",
+   "About two hours",
+   "About six hours"
   ],
   "answer_index": 0,
   "explanation": "Guidance advises about twenty four hours after repetitive dives.",
@@ -7846,10 +7846,10 @@
   "difficulty": "medium",
   "question": "Which measure reduces jet lag after eastward travel?",
   "options": [
-   "Staying indoors all day",
+   "Staying indoors by day",
    "Sleeping through the day",
    "Morning light exposure",
-   "Avoiding all daylight"
+   "Avoiding bright daylight"
   ],
   "answer_index": 2,
   "explanation": "Morning light advances the body clock after eastward flights.",
@@ -7895,9 +7895,9 @@
   "question": "Which precaution prevents dengue during a daytime stay?",
   "options": [
    "Daytime repellent use",
-   "Boiling all drinking water",
-   "Wearing face masks always",
-   "Night time bed nets only"
+   "Boiling the drinking water",
+   "Wearing face masks outdoors",
+   "Night time bed nets use"
   ],
   "answer_index": 0,
   "explanation": "Aedes mosquitoes bite by day, so daytime protection is needed.",
@@ -7911,8 +7911,8 @@
   "question": "Which advice applies to a traveller with a splenectomy going abroad?",
   "options": [
    "Avoid insect repellents",
-   "Skip malaria prophylaxis",
-   "Avoid all vaccinations",
+   "Avoid malaria drugs",
+   "Avoid live vaccinations",
    "Carry pneumococcal cover"
   ],
   "answer_index": 3,
@@ -7974,8 +7974,8 @@
   "difficulty": "hard",
   "question": "Which advice about tap water ice applies in a cholera outbreak area?",
   "options": [
-   "Ice removes all salts",
-   "Ice is always safe",
+   "Ice removes the salts",
+   "Ice is usually safe",
    "Ice kills bacteria",
    "Avoid ice in drinks"
   ],
