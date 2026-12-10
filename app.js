@@ -1,0 +1,656 @@
+/* ELMNSY — مناهج الجامعات المصرية
+   تطبيق ساكن: بحث عربي مرن + مسار جامعة ← كلية ← فرقة ← مواد.
+   كل الصفوف المعروضة من ملفات البيانات، ومفيش أي مادة مكتوبة يدويًا.
+   © 2026 ELMNSY */
+'use strict';
+
+var S = { idx: null, det: new Map(), q: '', type: '', items: null, more: 12 };
+
+var TYPE_ORDER = ['حكومية', 'خاصة', 'أهلية', 'تكنولوجية حكومية', 'الأزهر', 'جامعة ذات طبيعة خاصة', 'فرع جامعة أجنبية', 'معهد عالٍ / بكالوريوس مثبت', 'معهد عالٍ / مرشح للتحقق'];
+var TYPE_SHORT = {
+  'حكومية': 'حكومية', 'خاصة': 'خاصة', 'أهلية': 'أهلية', 'تكنولوجية حكومية': 'تكنولوجية',
+  'الأزهر': 'الأزهر', 'جامعة ذات طبيعة خاصة': 'طبيعة خاصة', 'فرع جامعة أجنبية': 'فرع أجنبي',
+  'معهد عالٍ / بكالوريوس مثبت': 'معاهد', 'معهد عالٍ / مرشح للتحقق': 'معاهد'
+};
+var AR_ORD = { 1: 'الأولى', 2: 'الثانية', 3: 'الثالثة', 4: 'الرابعة', 5: 'الخامسة', 6: 'السادسة', 7: 'السابعة' };
+
+/* ---------------------------------------------------------------- أدوات */
+var ICONS = {
+  inst: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9.5 21v-6h5v6"/></svg>',
+  fac: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M4 9l8-4 8 4"/><path d="M6.5 21V10"/><path d="M10.2 21V10"/><path d="M13.8 21V10"/><path d="M17.5 21V10"/></svg>',
+  crs: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg>'
+};
+function icon(kind) { return '<span class="ic">' + (ICONS[kind] || '') + '</span>'; }
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+var AR_MAP = { 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ى': 'ي', 'ة': 'ه', 'ؤ': 'و', 'ئ': 'ي', 'ک': 'ك', 'گ': 'ك' };
+function norm(s) {
+  if (!s) return '';
+  s = String(s).replace(/[\u064B-\u0652\u0670\u0640]/g, '');
+  var out = '';
+  for (var i = 0; i < s.length; i++) { var ch = s[i]; out += (AR_MAP[ch] || ch); }
+  return out.toLowerCase().replace(/[^\w\u0600-\u06FF ]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function toks(s) { var n = norm(s).split(' '); return n.filter(function (t) { return t; }); }
+function lev(a, b) {
+  if (a === b) return 0;
+  var la = a.length, lb = b.length;
+  if (!la) return lb; if (!lb) return la;
+  var prev = [], cur = [], i, j;
+  for (j = 0; j <= lb; j++) prev[j] = j;
+  for (i = 1; i <= la; i++) {
+    cur = [i];
+    for (j = 1; j <= lb; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = cur;
+  }
+  return prev[lb];
+}
+function levelLabel(n, pref) {
+  if (n === 0) return pref === 'المستوى' ? 'المستوى الصفري' : 'الفرقة الإعدادية';
+  return (pref === 'المستوى' ? 'المستوى ' : 'الفرقة ') + (AR_ORD[n] || n);
+}
+function semName(s) { return s === 1 ? 'الفصل الأول' : s === 2 ? 'الفصل الثاني' : 'الفصل غير محدد في المصدر'; }
+function typeLabel(t) { return TYPE_SHORT[t] || t; }
+function el(id) { return document.getElementById(id); }
+function toast(msg) {
+  var t = el('toast'); if (!t) return;
+  t.textContent = msg; t.classList.add('on');
+  clearTimeout(toast._h); toast._h = setTimeout(function () { t.classList.remove('on'); }, 2600);
+}
+
+/* ---------------------------------------------------------------- تحميل البيانات */
+function loadIndex() {
+  return fetch('data/index.min.json', { cache: 'default' })
+    .then(function (r) { if (!r.ok) throw new Error('index ' + r.status); return r.json(); })
+    .then(function (j) { S.idx = j; buildItems(); return j; });
+}
+function loadDetail(iid) {
+  if (S.det.has(iid)) return Promise.resolve(S.det.get(iid));
+  return fetch('data/u/' + iid + '.json')
+    .then(function (r) { if (!r.ok) throw new Error('detail ' + r.status); return r.json(); })
+    .then(function (j) { S.det.set(iid, j); return j; })
+    .catch(function (e) {
+      if (navigator.onLine === false) { toast('الملف ده مش متخزن على الجهاز. وصّل النت مرة وافتحه.'); return null; }
+      toast('تعذّر تحميل بيانات المؤسسة.'); return null;
+    });
+}
+
+/* ---------------------------------------------------------------- فهرس البحث */
+function buildItems() {
+  var items = [];
+  var I = S.idx.i, F = S.idx.f, C = S.idx.c;
+  I.forEach(function (r, i) {
+    var tn = toks(r[1] + ' ' + (r[4] || '').replace(/\|/g, ' '));
+    items.push({ k: 0, i: i, name: r[1], extra: typeLabel(r[2]), hay: norm(r[1] + ' ' + (r[4] || '').replace(/\|/g, ' ')), t: tn, nn: tn.map(stripAl).join(' '), n: r[6] + r[7] });
+  });
+  F.forEach(function (r, j) {
+    var tnf = toks(r[2] + ' ' + I[r[0]][1]);
+    items.push({ k: 1, i: r[0], fi: j, name: r[2], extra: I[r[0]][1], hay: norm(r[2] + ' ' + I[r[0]][1]), t: tnf, nn: toks(r[2]).map(stripAl).join(' '), n: r[5] + r[6], st: r[4] });
+  });
+  C.forEach(function (r) {
+    items.push({ k: 2, i: r[1], fi: r[2], lvl: r[3], name: r[0], code: r[5], v: r[4], hay: norm(r[0] + ' ' + (r[5] || '')), t: toks(r[0] + ' ' + (r[5] || '')), n: r[4] });
+  });
+  S.items = items;
+}
+
+function stripAl(t) { return (t.length >= 4 && t.indexOf('ال') === 0) ? t.slice(2) : t; }
+
+function scoreItem(it, qn, qt) {
+  if (!it.hay) return 0;
+  if (it.hay === qn) return 1000;
+  var exact = 0, prefix = 0, fuzzy = 0;
+  for (var i = 0; i < qt.length; i++) {
+    var qs = stripAl(qt[i]);
+    var found = 0;
+    for (var j = 0; j < it.t.length; j++) {
+      var ts = stripAl(it.t[j]);
+      if (ts === qs) { found = 3; break; }
+      if (ts.indexOf(qs) === 0 && found < 2) found = 2;
+      else if (found < 1 && qs[0] === ts[0]) {
+        var lim = qs.length <= 4 ? 1 : 2;
+        if (lev(qs, ts) <= lim) found = 1;
+      }
+    }
+    if (!found) return 0;
+    if (found === 3) exact++; else if (found === 2) prefix++; else fuzzy++;
+  }
+  var sc = exact === qt.length ? 900 : (prefix ? 700 : 450);
+  // اسم الكلية/الجامعة نفسه = الاستعلام → أولوية
+  var qsAll = qt.map(stripAl).join(' ');
+  if (it.k === 1 && it.nn === 'كليه ' + qsAll) sc += 40;
+  if (it.k === 0 && (it.nn === 'جامعه ' + qsAll || it.nn === 'معهد ' + qsAll)) sc += 40;
+  return sc;
+}
+
+function search(qraw) {
+  var qn = norm(qraw);
+  var out = { inst: [], fac: [], crs: [] };
+  if (!qn) return out;
+  var qt = qn.split(' ').filter(function (t) { return t; });
+  var scored = [];
+  for (var i = 0; i < S.items.length; i++) {
+    var it = S.items[i];
+    if (S.type && it.k !== 2) {
+      var inst = S.idx.i[it.i];
+      if (inst[2] !== S.type) continue;
+    }
+    var sc = scoreItem(it, qn, qt);
+    if (sc > 0) scored.push([sc, it]);
+  }
+  scored.sort(function (a, b) {
+    if (b[0] !== a[0]) return b[0] - a[0];
+    if (a[1].k !== b[1].k) return a[1].k - b[1].k;
+    if ((b[1].n || 0) !== (a[1].n || 0)) return (b[1].n || 0) - (a[1].n || 0);
+    if (a[1].t.length !== b[1].t.length) return a[1].t.length - b[1].t.length;
+    return a[1].name.length - b[1].name.length;
+  });
+  scored.forEach(function (p) {
+    var it = p[1];
+    if (it.k === 0 && out.inst.length < 8) out.inst.push(it);
+    else if (it.k === 1 && out.fac.length < 14) out.fac.push(it);
+    else if (it.k === 2 && out.crs.length < 14) out.crs.push(it);
+  });
+  return out;
+}
+
+/* ---------------------------------------------------------------- عرض: الرئيسية */
+function renderChips() {
+  if (!S.idx) return;
+  var types = [];
+  S.idx.i.forEach(function (r) { if (types.indexOf(r[2]) < 0) types.push(r[2]); });
+  types.sort(function (a, b) {
+    var ia = TYPE_ORDER.indexOf(a), ib = TYPE_ORDER.indexOf(b);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+  });
+  var html = '<button class="chip" data-type="" aria-pressed="' + (S.type === '' ? 'true' : 'false') + '">الكل</button>';
+  types.forEach(function (t) {
+    html += '<button class="chip" data-type="' + esc(t) + '" aria-pressed="' + (S.type === t ? 'true' : 'false') + '">' + esc(typeLabel(t)) + '</button>';
+  });
+  el('chips').innerHTML = html;
+}
+
+function facStatus(f) {
+  if (f[4] === 1) return '<span class="bd ok">' + f[5] + ' مادة مؤكدة</span>';
+  if (f[4] === 2) return '<span class="bd ref">مرجعي بس</span>';
+  if (f[4] === 4 || f[4] === 3) return '<span class="bd none">البرامج معروفة</span>';
+  return '<span class="bd none">لسه بنجمع</span>';
+}
+
+function rowInstitution(r) {
+  var n = r[6] + r[7];
+  var badge = r[6] ? '<span class="bd ok">' + r[6] + ' مؤكد</span>'
+    : (r[7] ? '<span class="bd ref">مرجعي بس</span>' : '<span class="bd none">لسه بنجمع</span>');
+  var detail = r[5] ? (r[5] + ' كلية') : (r[10] ? (r[10] + ' برنامج') : 'مفيش كليات متحققة');
+  return '<a class="row" href="#/u/' + r[0] + '">' + icon('inst') +
+    '<span class="main"><span class="t">' + esc(r[1]) + '</span><span class="s">' + esc(typeLabel(r[2])) +
+    ' · ' + detail + ' · ' + (n ? (r[6] + ' مؤكد / ' + r[7] + ' مرجعي') : 'مفيش مواد متحققة بعد') +
+    '</span></span><span class="go">›</span></a>';
+}
+
+function rowFaculty(it) {
+  var I = S.idx.i[it.i];
+  var f = S.idx.f[it.fi];
+  return '<a class="row" href="#/u/' + I[0] + '/f/' + f[1] + '">' + icon('fac') +
+    '<span class="main"><span class="t">' + esc(it.name) + '</span><span class="s">' + esc(I[1]) + ' · ' +
+    (f[5] + f[6] ? (f[5] + ' مؤكد / ' + f[6] + ' مرجعي') : 'لسه بنجمع المواد') +
+    '</span></span>' + facStatus(f) + '</a>';
+}
+
+function rowCourse(it) {
+  var I = S.idx.i[it.i];
+  var f = S.idx.f[it.fi];
+  var b = it.v ? '<span class="bd ok">مؤكد 2026/2027</span>' : '<span class="bd ref">مرجعي</span>';
+  return '<a class="row" href="#/u/' + I[0] + '/f/' + f[1] + '/l/' + it.lvl + '">' + icon('crs') +
+    '<span class="main"><span class="t">' + esc(it.name) + (it.code ? ' <span class="code">' + esc(it.code) + '</span>' : '') +
+    '</span><span class="s">' + esc(I[1]) + ' · ' + esc(f[2]) + ' · ' + esc(levelLabel(it.lvl, 'الفرقة')) +
+    '</span></span>' + b + '</a>';
+}
+
+function renderResults() {
+  var box = el('results');
+  if (!S.q.trim()) { box.innerHTML = ''; renderBrowse(); return; }
+  var res = search(S.q);
+  var total = res.inst.length + res.fac.length + res.crs.length;
+  if (!total) {
+    box.innerHTML = '<div class="card"><div class="emptybox"><b>مفيش نتائج لـ «' + esc(S.q) + '»</b>' +
+      '<p>جرّب اسم الجامعة أو الكلية لوحده، أو اكتب جزء من الاسم.</p>' +
+      '<p class="tiny">مثال: «هندسة»، «طب أسنان»، «تجارة المنصورة».</p></div></div>';
+    el('browse').innerHTML = '';
+    return;
+  }
+  var html = '';
+  if (res.inst.length) {
+    html += '<div class="grp"><div class="grp-h"><b>جامعات ومؤسسات</b><span class="n">' + res.inst.length + '</span></div>' +
+      res.inst.map(function (it) { return rowInstitution(S.idx.i[it.i]); }).join('') + '</div>';
+  }
+  if (res.fac.length) {
+    html += '<div class="grp"><div class="grp-h"><b>كليات</b><span class="n">' + res.fac.length + '</span></div>' +
+      res.fac.map(rowFaculty).join('') + '</div>';
+  }
+  if (res.crs.length) {
+    html += '<div class="grp"><div class="grp-h"><b>مواد</b><span class="n">' + res.crs.length + '</span></div>' +
+      res.crs.map(rowCourse).join('') + '</div>';
+  }
+  box.innerHTML = html;
+  el('browse').innerHTML = '';
+}
+
+function renderBrowse() {
+  var box = el('browse');
+  var withData = [], rest = [];
+  S.idx.i.forEach(function (r) {
+    if (S.type && r[2] !== S.type) return;
+    (r[8] ? withData : rest).push(r);
+  });
+  withData.sort(function (a, b) { return (b[6] - a[6]) || (b[7] - a[7]); });
+  rest.sort(function (a, b) { return a[1].localeCompare(b[1], 'ar'); });
+  var html = '';
+  if (withData.length) {
+    html += '<div class="grp"><div class="grp-h"><b>مؤسسات عندنا موادها</b><span class="n">' + withData.length + '</span></div>' +
+      withData.map(rowInstitution).join('') + '</div>';
+  }
+  var show = rest.slice(0, S.more);
+  html += '<div class="grp"><div class="grp-h"><b>كل المؤسسات</b><span class="n">' + rest.length + '</span></div>' +
+    (show.length ? show.map(rowInstitution).join('') : '<p class="hint">اضغط «عرض الكل» تشوف القائمة كاملة.</p>') + '</div>';
+  if (rest.length > show.length) {
+    html += '<div style="text-align:center;margin:10px 0 18px"><button class="btn ghost" id="more">عرض الكل (' + rest.length + ')</button></div>';
+  }
+  box.innerHTML = html;
+}
+
+function renderStats() {
+  var st = S.idx.stats;
+  var total = S.idx.i.length, facs = S.idx.f.length;
+  el('stats').innerHTML = '<div class="card"><h3 style="margin-top:0">اللي عندنا دلوقتي</h3>' +
+    '<div class="stats">' +
+    '<div class="stat"><b>' + total + '</b><span>مؤسسة</span></div>' +
+    '<div class="stat"><b>' + facs + '</b><span>كلية ومجال</span></div>' +
+    '<div class="stat"><b>' + (st.verified + st.reference) + '</b><span>صف مقرر</span></div>' +
+    '<div class="stat"><b>' + st.verified + '</b><span>مؤكد 2026/2027</span></div>' +
+    '</div>' +
+    '<p class="hint">دفعة أولى: الأسماء من أدلة رسمية، والمواد بس من جداول أو لوائح منشورة. ' +
+    'أي كلية مش عليها مواد معناها إننا لسه بنجمعها، مش إنها من غير مواد.</p>' +
+    '<p style="margin:12px 0 0"><a class="btn ghost small" href="#/about">عن البيانات والمصادر</a></p></div>';
+}
+
+/* ---------------------------------------------------------------- صفحة مؤسسة */
+var AR_MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+function arDate(iso) {
+  var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ''));
+  if (!m) return iso || '';
+  return Number(m[3]) + ' ' + AR_MONTHS[Number(m[2]) - 1] + ' ' + m[1];
+}
+function hostOf(u) {
+  try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; }
+}
+function srcLabel(s) {
+  var h = hostOf(s[0] || '');
+  var kind = s[1] || 'مصدر';
+  return h ? (h + ' · ' + kind) : kind;
+}
+function srcLink(s) {
+  if (!s || !s[0]) return '';
+  return '<a class="src" href="' + esc(s[0]) + '" target="_blank" rel="noopener">المصدر ↗</a>';
+}
+
+function pageInstitution(iid) {
+  var r = S.idx.i.filter(function (x) { return x[0] === iid; })[0];
+  if (!r) return pageMissing();
+  var srcs = (r[9] || []).map(function (k) { return S.idx.src[k]; });
+  var head = '<div class="crumb"><a href="#/">الرئيسية</a> <span>›</span> <span>' + esc(r[1]) + '</span></div>' +
+    '<div class="card"><div class="page-h"><div><h1>' + esc(r[1]) + '</h1>' +
+    '<div class="meta-line"><span class="bd type">' + esc(typeLabel(r[2])) + '</span> ' +
+    (r[3] ? '<a href="' + esc(r[3]) + '" target="_blank" rel="noopener" class="tiny">الموقع الرسمي ↗</a>' : '') +
+    '</div></div></div>';
+
+  if (!r[5]) {
+    var isInst = r[2].indexOf('معهد') === 0;
+    if (r[10]) {
+      var shell = head + '<div class="meta-line" style="margin-top:12px">' + r[10] + ' برنامج · أسماء المواد لسه متحققتش</div></div>' +
+        '<div class="card"><h2>البرامج</h2><div id="instBody"><p class="hint">بنحمّل البرامج…</p></div></div>';
+      showPage(shell);
+      loadDetail(iid).then(function (doc) {
+        var body = el('instBody');
+        if (!body) return;
+        if (!doc) { body.innerHTML = '<p class="hint">تعذّر تحميل البيانات.</p>'; return; }
+        var html = '';
+        (doc.ip || []).forEach(function (p) {
+          var srcl = (p.src || []).map(function (k) { return doc.src[k]; }).filter(Boolean);
+          html += '<div class="fac-item empty"><span class="grow"><span class="nm">' + esc(p.n) + '</span>' +
+            '<span class="sub2">' + esc(p.d || 'برنامج') + (p.y ? ' · الدراسة ' + p.y + ' سنوات' : '') +
+            ' · أسماء المواد لسه</span></span>' +
+            (srcl.length ? '<a class="src" href="' + esc(srcl[0][0]) + '" target="_blank" rel="noopener">المصدر ↗</a>' : '') +
+            '</div>';
+        });
+        html += '<p class="hint">البرنامج والمدة من دليل التنسيق الرسمي، لكن أسماء المقررات محتاجة جدول أو لائحة من المعهد.</p>';
+        body.innerHTML = html;
+      });
+      return;
+    }
+    head += '<div class="emptybox" style="margin-top:14px"><b>' + (isInst ? 'لسه بنجمع بيانات المعهد ده' : 'لسه بنجمع كليات الجامعة دي') + '</b>' +
+      '<p>المؤسسة مسجّلة في الدليل الرسمي، لكن ' + (isInst ? 'برامجها' : 'قائمة كلياتها وبرامجها') + ' لسه متحققتش في النسخة دي.</p>' +
+      '<p class="tiny">لو عندك الدليل الرسمي، ابعتلنا لينكه ونضيفه.</p></div>' +
+      '<p style="margin:12px 0 0">' + srcs.map(function (s) { return '<a class="btn ghost small" href="' + esc(s[0]) + '" target="_blank" rel="noopener">' + esc(s[1] || 'المصدر') + ' ↗</a> '; }).join('') + '</p>';
+    showPage(head + '</div>');
+    return;
+  }
+
+  var facs = S.idx.f.filter(function (f) { return f[0] === S.idx.i.indexOf(r); });
+  var withData = facs.filter(function (f) { return f[4] === 1 || f[4] === 2; });
+  var empty = facs.filter(function (f) { return f[4] !== 1 && f[4] !== 2; });
+
+  head += '<div class="meta-line" style="margin-top:12px">' + facs.length + ' كلية · ' +
+    (r[6] + r[7] ? (r[6] + ' مادة مؤكدة و' + r[7] + ' مرجعية') : 'مفيش مواد متحققة بعد') + '</div></div>';
+
+  var html = head;
+  if (withData.length) {
+    html += '<div class="card"><h2>كليات عندنا موادها</h2>' + withData.map(function (f) {
+      return '<a class="fac-item" href="#/u/' + r[0] + '/f/' + f[1] + '"><span class="grow"><span class="nm">' + esc(f[2]) + '</span>' +
+        '<span class="sub2">' + (f[5] + f[6]) + ' صف مقرر · ' + f[8] + ' فرقة</span></span>' + facStatus(f) + '</a>';
+    }).join('') + '</div>';
+  }
+  if (empty.length) {
+    html += '<div class="card"><h2>كليات لسه بنجمع موادها</h2>' + empty.map(function (f) {
+      return '<a class="fac-item empty" href="#/u/' + r[0] + '/f/' + f[1] + '"><span class="grow"><span class="nm">' + esc(f[2]) + '</span>' +
+        '<span class="sub2">' + (f[3] ? 'مدة الدراسة: ' + f[3] + ' سنة' : 'الأسماء متحققة من الدليل') + '</span></span>' +
+        '<span class="go">›</span></a>';
+    }).join('') + '</div>';
+  }
+  if (srcs.length) {
+    html += '<div class="card"><h3 style="margin-top:0">مصادر الكليات</h3><p class="hint" style="margin:0">' +
+      srcs.map(function (s) { return '<a href="' + esc(s[0]) + '" target="_blank" rel="noopener">' + esc(srcLabel(s)) + ' ↗</a>'; }).join('<br>') +
+      '</p></div>';
+  }
+  showPage(html);
+}
+
+/* ---------------------------------------------------------------- صفحة كلية */
+function pageFaculty(iid, fid) {
+  var r = S.idx.i.filter(function (x) { return x[0] === iid; })[0];
+  if (!r) return pageMissing();
+  var fr = S.idx.f.filter(function (x) { return x[0] === S.idx.i.indexOf(r) && x[1] === fid; })[0];
+  if (!fr) return pageMissing();
+
+  var shell = '<div class="crumb"><a href="#/">الرئيسية</a> <span>›</span> <a href="#/u/' + r[0] + '">' + esc(r[1]) +
+    '</a> <span>›</span> <span>' + esc(fr[2]) + '</span></div>' +
+    '<div class="card"><h1 style="text-align:start">' + esc(fr[2]) + '</h1>' +
+    '<div class="meta-line">' + esc(r[1]) + (fr[3] ? ' · الدراسة ' + fr[3] + ' سنوات' : '') + '</div>' +
+    '<div id="facBody" style="margin-top:14px"><p class="hint">بنحمّل بيانات الكلية…</p></div></div>';
+  showPage(shell);
+
+  loadDetail(iid).then(function (doc) {
+    var body = el('facBody');
+    if (!body) return;
+    if (!doc) { body.innerHTML = '<p class="hint">تعذّر تحميل البيانات. جرّب تاني.</p>'; return; }
+    var fac = (doc.f || []).filter(function (f) { return f.id === fid; })[0];
+    if (!fac) { body.innerHTML = '<p class="hint">الكلية دي مش في ملف البيانات.</p>'; return; }
+    body.innerHTML = facultyBody(doc, fac, iid);
+  });
+}
+
+function facultyBody(doc, fac, iid) {
+  var html = '';
+  var levels = fac.l || [];
+  var hasRows = levels.some(function (l) { return l.c && l.c.length; });
+  var srcs = (fac.src || []).map(function (k) { return doc.src[k]; }).filter(Boolean);
+
+  if (!hasRows) {
+    html += '<div class="emptybox"><b>لسه بنجمع مواد الكلية دي</b>' +
+      '<p>عندنا اسم الكلية من الدليل الرسمي' + (fac.p && fac.p.length ? '، وعندنا أسماء البرامج/الشعب بس من غير أسماء مواد' : '، لكن مفيش جدول أو لائحة منشورة اتوثقت للسنة دي') + '.</p>' +
+      (fac.gap ? '<p class="tiny">' + esc(fac.gap) + '</p>' : '') + '</div>';
+  }
+
+  if (fac.p && fac.p.length) {
+    html += '<h3>البرامج والشعب</h3><div class="chips" style="flex-wrap:wrap;overflow:visible;padding-top:0">' +
+      fac.p.map(function (p) {
+        var b = p.v ? '<span class="bd ok">2026/2027</span>' : '<span class="bd ref">مرجعي</span>';
+        return '<span class="chip" style="white-space:normal;text-align:start;max-width:100%">' + esc(p.n) + ' ' + b + '</span>';
+      }).join('') + '</div>';
+    var scopes = fac.p.filter(function (p) { return p.sc; });
+    if (scopes.length) {
+      html += '<div class="legend" style="margin-top:10px">' + scopes.map(function (p) {
+        return '<div><span class="bd type">نطاق</span><span><b style="color:var(--tx)">' + esc(p.n) + '</b>: ' + esc(p.sc) + '</span></div>';
+      }).join('') + '</div>';
+    }
+  }
+
+  if (hasRows) {
+    html += '<h3>الفرق</h3>';
+    levels.forEach(function (l) {
+      var ver = l.c.filter(function (c) { return c[3]; }).length;
+      var ref = l.c.length - ver;
+      html += '<a class="lvl" href="#/u/' + iid + '/f/' + fac.id + '/l/' + l.n + '"><span class="nm">' + esc(l.lb) + '</span>' +
+        '<span class="cnt">' + l.c.length + ' مادة' + (ver ? ' · ' + ver + ' مؤكد' : '') + (ref ? ' · ' + ref + ' مرجعي' : '') + ' ›</span></a>';
+    });
+    html += '<div class="legend" style="margin-top:14px">' +
+      '<div><span class="bd ok">مؤكد 2026/2027</span><span>الصف من جدول أو لائحة للعام الدراسي الحالي.</span></div>' +
+      '<div><span class="bd ref">مرجعي</span><span>الصف من لائحة أقدم أو غير مؤرخة. بنعرضه للمساعدة بس مش بنأكده للسنة دي، ولينك المصدر جنبه.</span></div>' +
+      '</div>';
+  }
+
+  if (srcs.length) {
+    html += '<h3>المصادر</h3><p class="hint" style="margin:0">' + srcs.map(function (s) {
+      return '<a href="' + esc(s[0]) + '" target="_blank" rel="noopener">' + esc(srcLabel(s)) + (s[2] ? ' · ' + esc(s[2]) : '') + ' ↗</a>';
+    }).join('<br>') + '</p>';
+  }
+  return html;
+}
+
+/* ---------------------------------------------------------------- صفحة فرقة */
+function pageLevel(iid, fid, lvn) {
+  var r = S.idx.i.filter(function (x) { return x[0] === iid; })[0];
+  if (!r) return pageMissing();
+  var fr = S.idx.f.filter(function (x) { return x[0] === S.idx.i.indexOf(r) && x[1] === fid; })[0];
+  if (!fr) return pageMissing();
+  showPage('<div class="crumb"><a href="#/">الرئيسية</a> <span>›</span> <a href="#/u/' + r[0] + '">' + esc(r[1]) +
+    '</a> <span>›</span> <a href="#/u/' + r[0] + '/f/' + fr[1] + '">' + esc(fr[2]) + '</a> <span>›</span> <span>الفرقة</span></div>' +
+    '<div class="card"><p class="hint">بنحمّل المواد…</p></div>');
+
+  loadDetail(iid).then(function (doc) {
+    if (!doc) return;
+    var fac = (doc.f || []).filter(function (f) { return f.id === fid; })[0];
+    if (!fac) return pageMissing();
+    var lv = (fac.l || []).filter(function (l) { return String(l.n) === String(lvn); })[0];
+    if (!lv) return pageMissing();
+
+    var pref = lv.lb.indexOf('المستوى') === 0 ? 'المستوى' : 'الفرقة';
+    var groups = { 1: [], 2: [], 0: [] };
+    lv.c.forEach(function (c) { (groups[c[2]] || groups[0]).push(c); });
+    var ver = lv.c.filter(function (c) { return c[3]; }).length;
+    var ref = lv.c.length - ver;
+
+    var html = '<div class="crumb"><a href="#/">الرئيسية</a> <span>›</span> <a href="#/u/' + r[0] + '">' + esc(r[1]) +
+      '</a> <span>›</span> <a href="#/u/' + r[0] + '/f/' + fac.id + '">' + esc(fac.n) + '</a> <span>›</span> <span>' + esc(lv.lb) + '</span></div>' +
+      '<div class="card"><h1 style="text-align:start;font-size:21px">' + esc(lv.lb) + ' — ' + esc(fac.n) + '</h1>' +
+      '<div class="meta-line">' + esc(r[1]) + ' · ' + lv.c.length + ' مادة' +
+      (ver ? ' · <span class="bd ok">' + ver + ' مؤكد</span>' : '') +
+      (ref ? ' · <span class="bd ref">' + ref + ' مرجعي</span>' : '') + '</div></div>';
+
+    [1, 2, 0].forEach(function (s) {
+      var list = groups[s];
+      if (!list || !list.length) return;
+      html += '<div class="card"><h2>' + semName(s) + '</h2>';
+      list.forEach(function (c) {
+        var srcs = (c[4] || []).map(function (k) { return doc.src[k]; }).filter(Boolean);
+        var prog = fac.p && fac.p[c[5]] ? fac.p[c[5]].n : '';
+        html += '<div class="crs v' + (c[3] ? '1' : '0') + '"><div class="body">' +
+          '<span class="nm">' + esc(c[0]) + '</span>' +
+          '<div class="line2">' +
+          (c[1] ? '<span class="code">' + esc(c[1]) + '</span>' : '') +
+          '<span class="bd ' + (c[3] ? 'ok">مؤكد 2026/2027' : 'ref">مرجعي — مش مؤكد للسنة دي') + '</span>' +
+          (prog ? '<span>' + esc(prog) + '</span>' : '') +
+          (srcs.length ? '<a class="src" href="' + esc(srcs[0][0]) + '" target="_blank" rel="noopener">المصدر ↗</a>' : '') +
+          '</div>' +
+          (c[6] ? '<div class="note">' + esc(c[6]) + '</div>' : '') +
+          '</div>';
+      });
+      html += '</div>';
+    });
+
+    html += '<div class="card"><h3 style="margin-top:0">قبل ما تعتمد على القائمة</h3>' +
+      '<div class="legend">' +
+      '<div><span class="bd ok">مؤكد</span><span>صف من جدول أو لائحة مطبوعة للعام 2026/2027.</span></div>' +
+      '<div><span class="bd ref">مرجعي</span><span>صف من لائحة أقدم أو غير مؤرخة. ممكن يكون اتغيّر، فاسأل شؤون الطلاب قبل ما تعتمد عليه.</span></div>' +
+      '</div>' +
+      '<p class="hint">الجدول الدراسي يثبت إن المادة بتتدرس في فصل معين، ومش بيثبت مفرداتها. القايمة دي مش بديل عن اللائحة الرسمية.</p></div>';
+    showPage(html);
+  });
+}
+
+/* ---------------------------------------------------------------- عن البيانات */
+function pageAbout() {
+  var st = S.idx.stats;
+  var rows = S.idx.i.filter(function (r) { return r[8]; })
+    .sort(function (a, b) { return (b[6] + b[7]) - (a[6] + a[7]); });
+  var html = '<div class="crumb"><a href="#/">الرئيسية</a> <span>›</span> <span>عن البيانات</span></div>' +
+    '<div class="card"><h1 style="text-align:start;font-size:22px">عن البيانات</h1>' +
+    '<p class="sub" style="text-align:start">آخر مراجعة: ' + esc(arDate(S.idx.gen)) + ' · العام الدراسي ' + esc(S.idx.yr) + '</p>' +
+    '<div class="stats">' +
+    '<div class="stat"><b>' + S.idx.i.length + '</b><span>مؤسسة مسجّلة</span></div>' +
+    '<div class="stat"><b>' + S.idx.f.length + '</b><span>كلية ومجال</span></div>' +
+    '<div class="stat"><b>' + st.verified + '</b><span>صف مؤكد 2026/2027</span></div>' +
+    '<div class="stat"><b>' + st.reference + '</b><span>صف مرجعي</span></div>' +
+    '</div>' +
+    '<p class="hint">' + esc(S.idx.rel || '') + '</p>' +
+    '<h3>إيه اللي بنعرضه وإيه اللي لأ</h3>' +
+    '<div class="legend">' +
+    '<div><span class="bd ok">مؤكد</span><span>صف مقرر ظهر في جدول أو لائحة للعام 2026/2027، ومربوط بمصدره.</span></div>' +
+    '<div><span class="bd ref">مرجعي</span><span>صف من لائحة أقدم أو غير مؤرخة. بنعرضه بعلامة واضحة ولينك المصدر، ومش بنقدّمه كأنه مؤكد.</span></div>' +
+    '<div><span class="bd none">لسه بنجمع</span><span>مفيش دليل متحقق. ده مش معناه إن الكلية من غير مواد.</span></div>' +
+    '</div>' +
+    '<h3>قواعد ثابتة</h3>' +
+    '<p class="hint" style="margin:0">مفيش مادة أو كلية مكتوبة بالتخمين: كل صف جاي من مصدر منشور ومذكور معاه. ' +
+    'الجداول الدراسية بتثبت وجود المادة في فصل، مش مفرداتها. مفيش دمج بين مقررات بنفس الاسم في برامج أو لوائح مختلفة. ' +
+    'صفوف كلية الحقوق جامعة القاهرة موقوفة لحد ما يتحقق القسم لكل صورة.</p>' +
+    '<h3>المؤسسات اللي عندها صفوف مقرر</h3>' +
+    '<table class="cov"><thead><tr><th>المؤسسة</th><th>كليات</th><th>مؤكد</th><th>مرجعي</th></tr></thead><tbody>' +
+    rows.map(function (r) {
+      return '<tr><td><a href="#/u/' + r[0] + '">' + esc(r[1]) + '</a></td><td class="n">' + r[5] + '</td><td class="n">' + r[6] + '</td><td class="n">' + r[7] + '</td></tr>';
+    }).join('') + '</tbody></table>' +
+    '<p class="hint">الباقي: أسماء المؤسسات والكليات متحققة من أدلة المجلس الأعلى للجامعات وبوابة التنسيق، والمواد لسه بتتجمع.</p>' +
+    '<p style="margin-top:14px"><a class="btn ghost small" href="#/">رجوع للبحث</a></p></div>';
+  showPage(html);
+}
+
+function pageMissing() {
+  showPage('<div class="card"><div class="emptybox"><b>الصفحة دي مش موجودة</b><p>يمكن اللينك قديم أو المؤسسة مش في الفهرس.</p>' +
+    '<p style="margin-top:12px"><a class="btn small" href="#/">ابدأ من البحث</a></p></div></div>');
+  return '';
+}
+
+function showPage(html) {
+  el('s-home').classList.remove('on');
+  el('s-page').classList.add('on');
+  el('s-page').innerHTML = html;
+  window.scrollTo(0, 0);
+}
+
+/* ---------------------------------------------------------------- المسار */
+function route() {
+  var h = location.hash.replace(/^#\/?/, '');
+  var parts = h.split('/').filter(function (p) { return p; });
+  if (!parts.length) {
+    el('s-page').classList.remove('on');
+    el('s-home').classList.add('on');
+    return;
+  }
+  if (parts[0] === 'about') { pageAbout(); return; }
+  if (parts[0] === 's') {
+    var q = decodeURIComponent(parts.slice(1).join('/'));
+    S.q = q;
+    el('s-page').classList.remove('on');
+    el('s-home').classList.add('on');
+    var box = el('q');
+    if (box && box.value !== q) { box.value = q; el('qclear').hidden = !q; }
+    renderResults();
+    return;
+  }
+  if (parts[0] === 'u' && parts[1]) {
+    if (parts[2] === 'f' && parts[3] && parts[4] === 'l' && parts[5] != null) pageLevel(parts[1], parts[3], parts[5]);
+    else if (parts[2] === 'f' && parts[3]) pageFaculty(parts[1], parts[3]);
+    else pageInstitution(parts[1]);
+    return;
+  }
+  pageMissing();
+}
+
+/* ---------------------------------------------------------------- أحداث */
+function wire() {
+  var q = el('q'), timer = null;
+  q.addEventListener('input', function () {
+    S.q = q.value;
+    el('qclear').hidden = !q.value;
+    clearTimeout(timer);
+    timer = setTimeout(renderResults, 90);
+  });
+  el('qclear').addEventListener('click', function () {
+    q.value = ''; S.q = ''; el('qclear').hidden = true; q.focus(); renderResults();
+  });
+  el('chips').addEventListener('click', function (e) {
+    var b = e.target.closest('.chip');
+    if (!b) return;
+    S.type = b.getAttribute('data-type') || '';
+    S.more = 0;
+    renderChips();
+    renderResults();
+  });
+  el('browse').addEventListener('click', function (e) {
+    if (e.target && e.target.id === 'more') { S.more = 9999; renderBrowse(); }
+  });
+  window.addEventListener('hashchange', function () {
+    route();
+    if (!location.hash || location.hash === '#/') { window.scrollTo(0, 0); }
+  });
+  window.addEventListener('online', function () { toast('رجع النت.'); });
+  window.addEventListener('offline', function () { toast('مفيش نت — التطبيق شغال من الملفات المتخزنة.'); });
+}
+
+/* ---------------------------------------------------------------- تثبيت + أوفلاين */
+var deferredPrompt = null;
+window.addEventListener('beforeinstallprompt', function (e) {
+  e.preventDefault(); deferredPrompt = e; el('install').hidden = false;
+});
+function wireInstall() {
+  el('install').addEventListener('click', function () {
+    if (!deferredPrompt) { el('install').hidden = true; return; }
+    deferredPrompt.prompt();
+    deferredPrompt.userChoice.then(function () { deferredPrompt = null; el('install').hidden = true; });
+  });
+}
+function registerSW() {
+  if (!('serviceWorker' in navigator)) return;
+  navigator.serviceWorker.register('sw.js').then(function (reg) {
+    reg.addEventListener('updatefound', function () {
+      var w = reg.installing;
+      if (!w) return;
+      w.addEventListener('statechange', function () {
+        if (w.state === 'installed' && navigator.serviceWorker.controller) toast('فيه نسخة جديدة. اقفل وافتح التطبيق.');
+      });
+    });
+  }).catch(function () { /* التطبيق بيفضل شغال من غير أوفلاين */ });
+}
+
+/* ---------------------------------------------------------------- بدء */
+function boot() {
+  wire();
+  wireInstall();
+  registerSW();
+  loadIndex().then(function () {
+    renderChips();
+    renderStats();
+    renderResults();
+    route();
+  }).catch(function () {
+    el('results').innerHTML = '<div class="card"><div class="emptybox"><b>تعذّر تحميل البيانات</b>' +
+      '<p>افتح الصفحة من لينك الموقع، أو جرّب تحديث الصفحة بعد ما تتأكد إن النت شغال.</p></div></div>';
+  });
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+else boot();
