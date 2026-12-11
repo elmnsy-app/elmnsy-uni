@@ -217,7 +217,7 @@
    "It stops the bacterial growth",
    "It provides energy and protein",
    "It replaces water and salts",
-   "It reduces the bowel movements"
+   "It reduces bowel movement"
   ],
   "answer_index": 2,
   "explanation": "Glucose-coupled sodium absorption continues during diarrhoea, so a balanced solution can be taken by mouth.",
@@ -230,7 +230,7 @@
   "difficulty": "easy",
   "question": "Which factor most strongly determines whether a tropical infection spreads in a community?",
   "options": [
-   "Climate and temperature range",
+   "Climate and temperature",
    "Water supply and sanitation",
    "Vaccine coverage in the area",
    "Number of doctors per capita"
@@ -488,8 +488,8 @@
   "options": [
    "Keeping vaccines in range",
    "Keeping vaccines frozen solid",
-   "Delivering vaccines quickly",
-   "Storing vaccines in sunlight"
+   "Vaccine delivery speed",
+   "Storing vaccines in sun"
   ],
   "answer_index": 0,
   "explanation": "Loss of potency in heat or freezing is invisible, so the chain is monitored.",
@@ -502,8 +502,8 @@
   "difficulty": "easy",
   "question": "Which laboratory method identifies parasites directly in a blood sample?",
   "options": [
-   "Culture on a special medium",
-   "Antibody detection in serum",
+   "Culture on a medium",
+   "Antibody test in serum",
    "Antigen testing on a strip",
    "Stained film microscopy"
   ],
@@ -536,7 +536,7 @@
   "options": [
    "It replaces drugs in the village",
    "Behaviour decides exposure",
-   "It removes the vectors locally",
+   "It removes local vectors",
    "It improves the diagnosis rate"
   ],
   "answer_index": 1,
@@ -551,9 +551,9 @@
   "question": "What is a pandemic?",
   "options": [
    "Epidemic across continents",
-   "A disease present year round",
+   "A disease all year round",
    "A disease carried by animals",
-   "An epidemic in one district"
+   "Epidemic in one district"
   ],
   "answer_index": 0,
   "explanation": "Widespread transmission across regions defines a pandemic.",
@@ -632,7 +632,7 @@
   "options": [
    "How many vectors live nearby",
    "How long the vector survives",
-   "How often the vector bites",
+   "How often vectors bite",
    "How well vectors transmit"
   ],
   "answer_index": 3,
@@ -647,9 +647,9 @@
   "question": "Why is microscopy still used where rapid tests exist?",
   "options": [
    "It needs no trained staff",
-   "It detects the antibodies",
+   "It detects antibodies",
    "It shows stage and count",
-   "It is faster than the tests"
+   "It is faster than tests"
   ],
   "answer_index": 2,
   "explanation": "Seeing and counting the organism guides treatment and monitors response.",
@@ -728,7 +728,7 @@
   "options": [
    "The people do not seek care",
    "The vaccine is not effective",
-   "The drug does not work well",
+   "The drug does not work",
    "The vector still transmits"
   ],
   "answer_index": 3,
@@ -761,7 +761,7 @@
    "People travel while well",
    "The vaccine is not required",
    "The test is not available",
-   "The disease is not severe"
+   "The disease is mild"
   ],
   "answer_index": 0,
   "explanation": "Symptoms appear after the journey, so cases surface in the destination health system.",
