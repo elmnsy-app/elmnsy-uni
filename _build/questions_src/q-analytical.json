@@ -7,9 +7,9 @@
   "question": "Accuracy describes how close a result is to the:",
   "options": [
    "the range of the set",
-   "the mean of the replicates",
+   "the median of the set",
    "the true value",
-   "the median of the set"
+   "the mean of the replicates"
   ],
   "answer_index": 2,
   "explanation": "Accuracy is closeness to the accepted value.",
@@ -24,8 +24,8 @@
   "options": [
    "each other",
    "the certified value",
-   "the true value",
-   "the reagent blank"
+   "the reagent blank",
+   "the true value"
   ],
   "answer_index": 0,
   "explanation": "Precision is agreement between repeats.",
@@ -38,10 +38,10 @@
   "difficulty": "easy",
   "question": "A determinate error is:",
   "options": [
-   "accidental",
-   "systematic",
    "random",
-   "indeterminate"
+   "systematic",
+   "indeterminate",
+   "accidental"
   ],
   "answer_index": 1,
   "explanation": "It has an assignable cause and one direction.",
@@ -54,9 +54,9 @@
   "difficulty": "easy",
   "question": "An indeterminate error arises from:",
   "options": [
-   "a balance that reads high",
-   "a mis-set instrument zero",
    "a wrongly prepared standard",
+   "a mis-set instrument zero",
+   "a balance that reads high",
    "unpredictable variations"
   ],
   "answer_index": 3,
@@ -71,9 +71,9 @@
   "question": "A systematic error is detected by:",
   "options": [
    "shaking the flask harder",
-   "taking a larger sample",
+   "repeating the run many times",
    "a certified reference",
-   "repeating the run many times"
+   "taking a larger sample"
   ],
   "answer_index": 2,
   "explanation": "A reference material shows the bias against a known value.",
@@ -86,8 +86,8 @@
   "difficulty": "easy",
   "question": "Qualitative analysis establishes the:",
   "options": [
-   "amount of the substance",
    "crystal habit of the solid",
+   "amount of the substance",
    "reaction rate of the sample",
    "identity of the substance"
   ],
@@ -150,9 +150,9 @@
   "difficulty": "easy",
   "question": "Molality is expressed as moles of solute per:",
   "options": [
+   "gram of solvent",
    "litre of solution",
    "mole of solute",
-   "gram of solvent",
    "kg of solvent"
   ],
   "answer_index": 3,
@@ -182,10 +182,10 @@
   "difficulty": "easy",
   "question": "The mean of a set of results is the:",
   "options": [
-   "most frequent value",
+   "difference between the extremes",
    "arithmetic average",
    "middle value in order",
-   "difference between the extremes"
+   "most frequent value"
   ],
   "answer_index": 1,
   "explanation": "The mean is the sum divided by the number.",
@@ -216,8 +216,8 @@
   "options": [
    "size of the weighed sample",
    "spread of results about the mean",
-   "slope of the calibration line",
-   "closeness of the mean to the truth"
+   "closeness of the mean to the truth",
+   "slope of the calibration line"
   ],
   "answer_index": 1,
   "explanation": "It is a measure of scatter.",
@@ -231,8 +231,8 @@
   "question": "Which glassware delivers one fixed volume?",
   "options": [
    "a measuring cylinder",
-   "a beaker",
    "a conical flask",
+   "a beaker",
    "a volumetric flask"
   ],
   "answer_index": 3,
@@ -246,10 +246,10 @@
   "difficulty": "easy",
   "question": "A standard solution is one of:",
   "options": [
+   "saturated concentration",
    "maximum solubility",
-   "unknown strength",
    "known concentration",
-   "saturated concentration"
+   "unknown strength"
   ],
   "answer_index": 2,
   "explanation": "Its strength must be known to a stated accuracy.",
@@ -263,8 +263,8 @@
   "question": "Significant figures express the:",
   "options": [
    "speed of the method",
-   "volume of the flask",
    "size of the sample",
+   "volume of the flask",
    "the certainty"
   ],
   "answer_index": 3,
@@ -279,8 +279,8 @@
   "question": "A blank correction removes the signal coming from:",
   "options": [
    "the reagents and the matrix",
-   "The detector noise",
    "the analyte itself",
+   "The detector noise",
    "the impurity in the standard"
   ],
   "answer_index": 0,
@@ -294,8 +294,8 @@
   "difficulty": "easy",
   "question": "A calibration curve relates instrument signal to:",
   "options": [
-   "sample weight",
    "run time",
+   "sample weight",
    "Cell path length",
    "analyte concentration"
   ],
@@ -326,10 +326,10 @@
   "difficulty": "medium",
   "question": "Why is a reagent blank run with every batch?",
   "options": [
-   "it checks the balance calibration",
+   "it warms the lamp before use",
    "it corrects reagent impurities",
-   "it sets the wavelength to zero",
-   "it warms the lamp before use"
+   "it checks the balance calibration",
+   "it sets the wavelength to zero"
   ],
   "answer_index": 1,
   "explanation": "Reagent impurities contribute signal that must be subtracted.",
@@ -343,8 +343,8 @@
   "question": "Why does a systematic error stay hidden in replicate runs?",
   "options": [
    "each replicate shifts alike",
-   "The mean is biased upward",
    "replicates are too few to average",
+   "The mean is biased upward",
    "random errors cancel it out"
   ],
   "answer_index": 0,
@@ -390,9 +390,9 @@
   "difficulty": "medium",
   "question": "Why is a certified reference material analysed with the samples?",
   "options": [
-   "it replaces the blank",
-   "it exposes method bias",
    "it calibrates the balance",
+   "it exposes method bias",
+   "it replaces the blank",
    "it speeds the digestion"
   ],
   "answer_index": 1,
@@ -438,9 +438,9 @@
   "difficulty": "medium",
   "question": "Why must a sample be representative?",
   "options": [
-   "it must be finely divided",
-   "it must be dry before weighing",
    "it must be free of the matrix",
+   "it must be dry before weighing",
+   "it must be finely divided",
    "the portion mirrors the bulk"
   ],
   "answer_index": 3,
@@ -470,10 +470,10 @@
   "difficulty": "medium",
   "question": "Why is the limit of detection reported?",
   "options": [
-   "it states the slope of the curve",
    "it states the precision at mid-range",
+   "it states the highest level before saturation",
    "it states the lowest measurable level",
-   "it states the highest level before saturation"
+   "it states the slope of the curve"
   ],
   "answer_index": 2,
   "explanation": "It tells the smallest amount distinguishable from blank.",
@@ -504,8 +504,8 @@
   "options": [
    "the calculation would take longer",
    "the instrument sets the certainty",
-   "the result would look untidy",
-   "the balance would drift"
+   "the balance would drift",
+   "the result would look untidy"
   ],
   "answer_index": 1,
   "explanation": "No result can be more certain than the measurement.",
@@ -550,10 +550,10 @@
   "difficulty": "medium",
   "question": "Why does a sample blank differ from a reagent blank?",
   "options": [
-   "it is measured at a second wavelength",
-   "it contains the sample matrix",
    "it uses a larger volume",
-   "it is run without reagent"
+   "it contains the sample matrix",
+   "it is run without reagent",
+   "it is measured at a second wavelength"
   ],
   "answer_index": 1,
   "explanation": "The matrix itself may add signal or suppress it.",
@@ -567,8 +567,8 @@
   "question": "Why is precision necessary but not sufficient for accuracy?",
   "options": [
    "precision removes bias by definition",
-   "Accuracy is about replicates",
    "A precise method is accurate",
+   "Accuracy is about replicates",
    "scatter hides a small bias"
   ],
   "answer_index": 3,
@@ -582,10 +582,10 @@
   "difficulty": "medium",
   "question": "Why is a pipette checked by delivering water and weighing it?",
   "options": [
+   "it proves the tip is clean",
    "it gives the temperature of the room",
-   "it shows the glass is unbreakable",
    "mass and density give the volume",
-   "it proves the tip is clean"
+   "it shows the glass is unbreakable"
   ],
   "answer_index": 2,
   "explanation": "Water of known density converts mass to volume.",
@@ -598,10 +598,10 @@
   "difficulty": "medium",
   "question": "Why is the sample weighed to four figures in an assay?",
   "options": [
-   "the balance needs a heavy load",
    "the assay time falls",
+   "the sample must be dry",
    "the mass enters the result",
-   "the sample must be dry"
+   "the balance needs a heavy load"
   ],
   "answer_index": 2,
   "explanation": "The weighed mass divides into the final result.",
@@ -615,9 +615,9 @@
   "question": "Why is a duplicate analysis run?",
   "options": [
    "it shortens the run",
-   "it doubles the sensitivity",
+   "it removes the blank",
    "it gives repeatability",
-   "it removes the blank"
+   "it doubles the sensitivity"
   ],
   "answer_index": 2,
   "explanation": "Two runs on one sample show the method's scatter.",
@@ -630,9 +630,9 @@
   "difficulty": "medium",
   "question": "Why is the intercept of a calibration checked?",
   "options": [
-   "it shows the random error",
    "it sets the detection limit",
    "it gives the sensitivity of the method",
+   "it shows the random error",
    "it shows a constant bias"
   ],
   "answer_index": 3,
@@ -646,10 +646,10 @@
   "difficulty": "hard",
   "question": "A balance reads 2 mg high every time. The error is:",
   "options": [
-   "indeterminate",
+   "random",
    "proportional to the load",
    "systematic",
-   "random"
+   "indeterminate"
   ],
   "answer_index": 2,
   "explanation": "A constant offset is a determinate error.",
@@ -664,8 +664,8 @@
   "options": [
    "a faulty primary standard",
    "poor precision with good accuracy",
-   "a systematic bias in the blank",
-   "poor accuracy with good precision"
+   "poor accuracy with good precision",
+   "a systematic bias in the blank"
   ],
   "answer_index": 1,
   "explanation": "The centre is right, the scatter is wide.",
@@ -678,9 +678,9 @@
   "difficulty": "hard",
   "question": "A calibration line does not pass through zero. This indicates:",
   "options": [
-   "a loss of sensitivity at high levels",
-   "a random error in the standards",
    "a sampling error in the bulk",
+   "a random error in the standards",
+   "a loss of sensitivity at high levels",
    "a constant bias in the measurement"
   ],
   "answer_index": 3,
@@ -695,8 +695,8 @@
   "question": "Adding replicates improves:",
   "options": [
    "the random error of the mean",
-   "the systematic error of the method",
    "The limit of detection",
+   "the systematic error of the method",
    "the sensitivity of the calibration"
   ],
   "answer_index": 0,
@@ -712,8 +712,8 @@
   "options": [
    "1.0% high",
    "1.0% low",
-   "10% low",
-   "0.1% low"
+   "0.1% low",
+   "10% low"
   ],
   "answer_index": 1,
   "explanation": "0.10 mL in 10.00 mL is one percent, and it is short.",
@@ -727,9 +727,9 @@
   "question": "Two methods differ only in the blank they use. Which calibration feature changes?",
   "options": [
    "the intercept",
-   "the slope",
    "the range of the standards",
-   "the correlation coefficient"
+   "the correlation coefficient",
+   "the slope"
   ],
   "answer_index": 0,
   "explanation": "A different blank shifts the line up or down.",
@@ -742,10 +742,10 @@
   "difficulty": "hard",
   "question": "A mass is reported as 0.1000 g. The number of significant figures is:",
   "options": [
-   "five",
+   "three",
    "four",
-   "two",
-   "three"
+   "five",
+   "two"
   ],
   "answer_index": 1,
   "explanation": "The trailing zeros after the point are significant.",
@@ -774,8 +774,8 @@
   "difficulty": "hard",
   "question": "A method responds to the analyte and also to one excipient. The method lacks:",
   "options": [
-   "sensitivity",
    "linearity",
+   "sensitivity",
    "precision",
    "selectivity"
   ],
@@ -822,9 +822,9 @@
   "difficulty": "easy",
   "question": "According to Bronsted and Lowry, an acid is a substance that:",
   "options": [
-   "accepts an electron pair",
-   "donates an electron pair",
    "accepts a proton",
+   "donates an electron pair",
+   "accepts an electron pair",
    "donates a proton"
   ],
   "answer_index": 3,
@@ -854,9 +854,9 @@
   "difficulty": "easy",
   "question": "A conjugate acid-base pair differs by:",
   "options": [
+   "one hydroxyl group",
    "one electron",
    "one neutron",
-   "one hydroxyl group",
    "one proton"
   ],
   "answer_index": 3,
@@ -870,10 +870,10 @@
   "difficulty": "easy",
   "question": "The ionisation product of water at 25 C equals:",
   "options": [
+   "1.0 x 10-10",
    "1.0 x 10-7",
-   "1.0 x 10-1",
    "1.0 x 10-14",
-   "1.0 x 10-10"
+   "1.0 x 10-1"
   ],
   "answer_index": 2,
   "explanation": "Kw is 1.0 x 10-14 at 25 C.",
@@ -886,9 +886,9 @@
   "difficulty": "easy",
   "question": "A neutral solution at 25 C has a pH of:",
   "options": [
-   "1.0",
    "14.0",
    "0.0",
+   "1.0",
    "7.0"
   ],
   "answer_index": 3,
@@ -902,10 +902,10 @@
   "difficulty": "easy",
   "question": "A solution of pH 3 is:",
   "options": [
-   "amphiprotic",
    "alkaline",
+   "neutral",
    "acidic",
-   "neutral"
+   "amphiprotic"
   ],
   "answer_index": 2,
   "explanation": "A pH below 7 at 25 C is acidic.",
@@ -919,8 +919,8 @@
   "question": "A strong acid in water is:",
   "options": [
    "Partly ionised",
-   "a weak electrolyte",
    "present un-ionised",
+   "a weak electrolyte",
    "completely ionised"
   ],
   "answer_index": 3,
@@ -935,9 +935,9 @@
   "question": "A weak acid is one that:",
   "options": [
    "ionises only partly",
-   "does not dissolve in water",
    "has no conjugate base",
-   "ionises to a large extent"
+   "ionises to a large extent",
+   "does not dissolve in water"
   ],
   "answer_index": 0,
   "explanation": "Weak acids ionise to a small extent.",
@@ -951,9 +951,9 @@
   "question": "Ka expresses the:",
   "options": [
    "strength of an acid",
-   "strength of a base",
    "speed of a reaction",
-   "solubility of a salt"
+   "solubility of a salt",
+   "strength of a base"
   ],
   "answer_index": 0,
   "explanation": "Ka is the acid ionisation constant.",
@@ -966,9 +966,9 @@
   "difficulty": "easy",
   "question": "A large Ka means the acid is:",
   "options": [
-   "insoluble",
-   "amphiprotic",
    "weak",
+   "amphiprotic",
+   "insoluble",
    "strong"
   ],
   "answer_index": 3,
@@ -982,8 +982,8 @@
   "difficulty": "easy",
   "question": "pKa is related to Ka as:",
   "options": [
-   "the reciprocal of Ka",
    "the square root of Ka",
+   "the reciprocal of Ka",
    "minus log of Ka",
    "the logarithm of Ka"
   ],
@@ -999,8 +999,8 @@
   "question": "A buffer resists change in:",
   "options": [
    "pH",
-   "volume",
    "viscosity",
+   "volume",
    "temperature"
   ],
   "answer_index": 0,
@@ -1014,10 +1014,10 @@
   "difficulty": "easy",
   "question": "An acidic buffer is made from:",
   "options": [
-   "two strong acids",
+   "a weak base and its salt",
    "a weak acid and its salt",
    "a strong acid and its salt",
-   "a weak base and its salt"
+   "two strong acids"
   ],
   "answer_index": 1,
   "explanation": "A weak acid with its conjugate base buffers below 7.",
@@ -1031,8 +1031,8 @@
   "question": "A basic buffer is made from:",
   "options": [
    "a weak acid and its salt",
-   "two strong bases",
    "a strong base and its salt",
+   "two strong bases",
    "a weak base and its salt"
   ],
   "answer_index": 3,
@@ -1046,8 +1046,8 @@
   "difficulty": "easy",
   "question": "The Henderson-Hasselbalch equation gives the:",
   "options": [
-   "Ka of a weak acid",
    "solubility of a salt",
+   "Ka of a weak acid",
    "pH of a buffer",
    "rate of neutralisation"
   ],
@@ -1063,9 +1063,9 @@
   "question": "Buffer capacity is the:",
   "options": [
    "moles of acid a buffer can absorb",
-   "speed at which pH falls",
    "number of moles of buffer present",
-   "volume of the buffer solution"
+   "volume of the buffer solution",
+   "speed at which pH falls"
   ],
   "answer_index": 0,
   "explanation": "Capacity is the amount of acid or base it can take.",
@@ -1078,8 +1078,8 @@
   "difficulty": "easy",
   "question": "When a buffer is diluted moderately, its pH:",
   "options": [
-   "rises sharply",
    "falls sharply",
+   "rises sharply",
    "doubles",
    "unchanged"
   ],
@@ -1094,10 +1094,10 @@
   "difficulty": "easy",
   "question": "A salt of a weak acid and a strong base gives a solution that is:",
   "options": [
+   "amphiprotic",
    "acidic",
-   "neutral",
    "alkaline",
-   "amphiprotic"
+   "neutral"
   ],
   "answer_index": 2,
   "explanation": "The anion hydrolyses and leaves hydroxyl ions.",
@@ -1110,10 +1110,10 @@
   "difficulty": "easy",
   "question": "An amphiprotic substance can:",
   "options": [
-   "neither donate nor accept",
+   "Donate a proton",
    "donate or accept a proton",
    "Accept a proton",
-   "Donate a proton"
+   "neither donate nor accept"
   ],
   "answer_index": 1,
   "explanation": "It can act as an acid or as a base.",
@@ -1128,8 +1128,8 @@
   "options": [
    "it is partly ionised",
    "it has a much larger Ka",
-   "it dissociates fully",
-   "it has no conjugate base"
+   "it has no conjugate base",
+   "it dissociates fully"
   ],
   "answer_index": 0,
   "explanation": "Fewer protons are released at the same molarity.",
@@ -1143,9 +1143,9 @@
   "question": "Why does adding its sodium salt to a weak acid change the pH only slightly?",
   "options": [
    "the common ion shifts the equilibrium",
-   "the salt raises the Ka of the acid",
+   "The salt neutralises the acid",
    "the salt removes water from the solution",
-   "The salt neutralises the acid"
+   "the salt raises the Ka of the acid"
   ],
   "answer_index": 0,
   "explanation": "The shared anion suppresses further ionisation.",
@@ -1158,8 +1158,8 @@
   "difficulty": "medium",
   "question": "Why is a buffer most effective near the pKa of its acid?",
   "options": [
-   "the salt is insoluble there",
    "the acid is fully ionised there",
+   "the salt is insoluble there",
    "the water is neutral there",
    "both partners are comparable"
   ],
@@ -1174,10 +1174,10 @@
   "difficulty": "medium",
   "question": "Why does a buffer lose capacity when the pH moves far from the pKa?",
   "options": [
+   "the salt precipitates out",
    "the Ka changes with pH",
-   "the water ionises less",
    "one partner is used up",
-   "the salt precipitates out"
+   "the water ionises less"
   ],
   "answer_index": 2,
   "explanation": "One partner is nearly exhausted, so little can be absorbed.",
@@ -1206,10 +1206,10 @@
   "difficulty": "medium",
   "question": "Why does the common ion effect lower the ionisation of a weak acid?",
   "options": [
-   "the acid becomes stronger",
+   "water ionises more",
    "the equilibrium shifts back",
-   "the Ka rises with the added ion",
-   "water ionises more"
+   "the acid becomes stronger",
+   "the Ka rises with the added ion"
   ],
   "answer_index": 1,
   "explanation": "The added ion drives the equilibrium to the left.",
@@ -1222,10 +1222,10 @@
   "difficulty": "medium",
   "question": "Why is the pH of a salt of a weak acid and strong base above 7?",
   "options": [
-   "the salt is a strong electrolyte",
+   "the cation hydrolyses and gives a proton",
    "the anion hydrolyses and takes a proton",
-   "the salt removes hydroxide ions",
-   "the cation hydrolyses and gives a proton"
+   "the salt is a strong electrolyte",
+   "the salt removes hydroxide ions"
   ],
   "answer_index": 1,
   "explanation": "The anion takes protons from water and leaves hydroxyl ions.",
@@ -1238,9 +1238,9 @@
   "difficulty": "medium",
   "question": "Why is the pH of ammonium chloride solution below 7?",
   "options": [
-   "the chloride hydrolyses and releases a proton",
-   "the cation hydrolyses and gives a proton",
    "the salt absorbs hydroxide ions",
+   "the cation hydrolyses and gives a proton",
+   "the chloride hydrolyses and releases a proton",
    "the salt is insoluble in water"
   ],
   "answer_index": 1,
@@ -1256,7 +1256,7 @@
   "options": [
    "the acid is fully ionised",
    "the salt is insoluble",
-   "all protons are released at once",
+   "protons are released at once",
    "each proton has its own Ka"
   ],
   "answer_index": 3,
@@ -1271,9 +1271,9 @@
   "question": "Why does the pH of pure water fall when it is heated?",
   "options": [
    "Kw rises with heat",
-   "the hydroxyl ion is destroyed",
    "the density of water falls",
-   "water ionises less on heating"
+   "water ionises less on heating",
+   "the hydroxyl ion is destroyed"
   ],
   "answer_index": 0,
   "explanation": "More ionisation gives a higher hydrogen ion activity.",
@@ -1286,10 +1286,10 @@
   "difficulty": "medium",
   "question": "Why is activity used instead of concentration in accurate pH work?",
   "options": [
-   "activity fixes the temperature",
    "activity makes the electrode faster",
+   "activity removes the need for calibration",
    "ions interact with each other",
-   "activity removes the need for calibration"
+   "activity fixes the temperature"
   ],
   "answer_index": 2,
   "explanation": "Ion interaction makes the effective concentration lower.",
@@ -1319,8 +1319,8 @@
   "question": "Why is a buffer included in a reaction that produces acid?",
   "options": [
    "it removes the acid as a salt",
-   "it absorbs the water formed",
    "it raises the temperature of the mix",
+   "it absorbs the water formed",
    "it keeps the pH from falling"
   ],
   "answer_index": 3,
@@ -1334,10 +1334,10 @@
   "difficulty": "medium",
   "question": "Why does the pH of a buffer change only slightly on adding a little strong acid?",
   "options": [
-   "the acid is neutralised by water",
+   "the buffer becomes more concentrated",
    "the salt takes up the protons",
-   "the buffer Ka falls sharply",
-   "the buffer becomes more concentrated"
+   "the acid is neutralised by water",
+   "the buffer Ka falls sharply"
   ],
   "answer_index": 1,
   "explanation": "The conjugate base converts the strong acid to weak acid.",
@@ -1366,10 +1366,10 @@
   "difficulty": "medium",
   "question": "Why does adding the salt of a weak base lower the pH of the base solution?",
   "options": [
-   "the salt raises the temperature",
    "the salt removes water",
+   "the salt neutralises the base",
    "the added cation shifts it",
-   "the salt neutralises the base"
+   "the salt raises the temperature"
   ],
   "answer_index": 2,
   "explanation": "The common cation suppresses ionisation of the base.",
@@ -1414,9 +1414,9 @@
   "difficulty": "medium",
   "question": "Why is the pH of a sodium bicarbonate solution above 7?",
   "options": [
-   "the sodium ion hydrolyses to give protons",
-   "the bicarbonate ion hydrolyses",
    "bicarbonate is a strong acid",
+   "the bicarbonate ion hydrolyses",
+   "the sodium ion hydrolyses to give protons",
    "the salt is insoluble in water"
   ],
   "answer_index": 1,
@@ -1430,10 +1430,10 @@
   "difficulty": "medium",
   "question": "Why is a buffer's pH almost unchanged by moderate dilution?",
   "options": [
-   "the water becomes part of the buffer",
+   "the Ka changes with volume",
    "the ionic strength rises sharply",
    "the partner ratio is unchanged",
-   "the Ka changes with volume"
+   "the water becomes part of the buffer"
   ],
   "answer_index": 2,
   "explanation": "Dilution lowers both partners by the same factor.",
@@ -1447,9 +1447,9 @@
   "question": "A buffer is made from a weak acid of pKa 4.76 and its salt in equal amounts. Its pH is:",
   "options": [
    "4.76",
-   "2.38",
    "7.00",
-   "9.24"
+   "9.24",
+   "2.38"
   ],
   "answer_index": 0,
   "explanation": "Equal partners put the pH at the pKa.",
@@ -1462,10 +1462,10 @@
   "difficulty": "hard",
   "question": "A 0.1 M solution of acetic acid (Ka 1.8 x 10-5) has a pH of about:",
   "options": [
-   "7.0",
    "4.7",
+   "1.0",
    "2.9",
-   "1.0"
+   "7.0"
   ],
   "answer_index": 2,
   "explanation": "Root of Ka times C gives about 1.3 x 10-3 M protons.",
@@ -1510,10 +1510,10 @@
   "difficulty": "hard",
   "question": "Which mixture gives the greatest buffer capacity at pH 7?",
   "options": [
-   "A strong acid",
-   "phosphate buffer at pH 7",
    "pure water",
-   "an acetate buffer at pH 5"
+   "phosphate buffer at pH 7",
+   "an acetate buffer at pH 5",
+   "A strong acid"
   ],
   "answer_index": 1,
   "explanation": "Capacity is greatest at the pKa of the chosen system.",
@@ -1527,8 +1527,8 @@
   "question": "Adding a little strong acid to an acetate buffer converts part of the:",
   "options": [
    "acetic acid into acetate ion",
-   "water into hydroxyl ion",
    "sodium ion into sodium metal",
+   "water into hydroxyl ion",
    "acetate ion into acetic acid"
   ],
   "answer_index": 3,
@@ -1543,9 +1543,9 @@
   "question": "A weak acid has Ka of 1 x 10-5. Its pKa is:",
   "options": [
    "-5",
-   "10",
+   "1",
    "5",
-   "1"
+   "10"
   ],
   "answer_index": 2,
   "explanation": "pKa is the negative logarithm of the acid ionisation constant Ka.",
@@ -1558,9 +1558,9 @@
   "difficulty": "hard",
   "question": "Ammonia has Kb of 1.8 x 10-5. The pH of 0.1 M ammonia is about:",
   "options": [
-   "2.87",
-   "11.1",
    "9.00",
+   "11.1",
+   "2.87",
    "7.00"
   ],
   "answer_index": 1,
@@ -1574,10 +1574,10 @@
   "difficulty": "hard",
   "question": "A salt of a weak acid and a weak base gives a solution whose pH depends on:",
   "options": [
-   "The concentration of the salt",
+   "The temperature",
    "the relative Ka and Kb",
-   "the volume of water used",
-   "The temperature"
+   "The concentration of the salt",
+   "the volume of water used"
   ],
   "answer_index": 1,
   "explanation": "The two hydrolysis constants compete.",
@@ -1590,9 +1590,9 @@
   "difficulty": "hard",
   "question": "The pH of a 0.01 M solution of a strong acid is:",
   "options": [
-   "1.0",
-   "2.0",
    "12.0",
+   "2.0",
+   "1.0",
    "7.0"
   ],
   "answer_index": 1,
@@ -1606,10 +1606,10 @@
   "difficulty": "easy",
   "question": "A titration is used to find the:",
   "options": [
-   "density of a solid",
+   "melting point of a solid",
    "unknown concentration",
-   "crystal habit of a salt",
-   "melting point of a solid"
+   "density of a solid",
+   "crystal habit of a salt"
   ],
   "answer_index": 1,
   "explanation": "Titration measures the amount of analyte present.",
@@ -1623,8 +1623,8 @@
   "question": "The point at which the indicator changes is called the:",
   "options": [
    "blank point",
-   "neutral point",
    "equivalence point",
+   "neutral point",
    "end point"
   ],
   "answer_index": 3,
@@ -1638,9 +1638,9 @@
   "difficulty": "easy",
   "question": "At the equivalence point the acid and base have reacted:",
   "options": [
-   "in any proportion",
-   "in exact amounts",
    "in part",
+   "in exact amounts",
+   "in any proportion",
    "with the indicator"
   ],
   "answer_index": 1,
@@ -1654,9 +1654,9 @@
   "difficulty": "easy",
   "question": "In a titration the titrant is the solution of:",
   "options": [
-   "wash water",
    "unknown concentration",
    "an indicator",
+   "wash water",
    "known concentration"
   ],
   "answer_index": 3,
@@ -1670,10 +1670,10 @@
   "difficulty": "easy",
   "question": "A suitable primary standard for acid-base work is:",
   "options": [
+   "sodium hydroxide pellets",
    "concentrated sulphuric acid, fuming",
-   "sodium chloride",
    "potassium hydrogen phthalate",
-   "sodium hydroxide pellets"
+   "sodium chloride"
   ],
   "answer_index": 2,
   "explanation": "It is pure, stable and weighable.",
@@ -1686,8 +1686,8 @@
   "difficulty": "easy",
   "question": "Which indicator suits a strong acid with a strong base?",
   "options": [
-   "potassium chromate",
    "starch",
+   "potassium chromate",
    "phenolphthalein",
    "ferric ammonium sulphate"
   ],
@@ -1718,10 +1718,10 @@
   "difficulty": "easy",
   "question": "Methyl orange is the usual indicator for:",
   "options": [
+   "a salt with water",
    "two weak electrolytes",
-   "a weak acid with a strong base",
    "a strong acid with a weak base",
-   "a salt with water"
+   "a weak acid with a strong base"
   ],
   "answer_index": 2,
   "explanation": "Its range lies in the acid region.",
@@ -1734,10 +1734,10 @@
   "difficulty": "easy",
   "question": "In a titration the burette holds the:",
   "options": [
-   "buffer",
    "indicator",
+   "analyte",
    "titrant",
-   "analyte"
+   "buffer"
   ],
   "answer_index": 2,
   "explanation": "The titrant is delivered from the burette.",
@@ -1752,8 +1752,8 @@
   "options": [
    "drying agent",
    "measured analyte",
-   "titrant reserve",
-   "reference standard"
+   "reference standard",
+   "titrant reserve"
   ],
   "answer_index": 1,
   "explanation": "The analyte is measured into the flask.",
@@ -1767,9 +1767,9 @@
   "question": "The titre is the:",
   "options": [
    "volume of titrant used",
+   "number of replicates run",
    "strength of the indicator",
-   "mass of analyte weighed",
-   "number of replicates run"
+   "mass of analyte weighed"
   ],
   "answer_index": 0,
   "explanation": "The titre is the delivered volume at the end point.",
@@ -1783,9 +1783,9 @@
   "question": "An acid-base titration depends on a reaction of:",
   "options": [
    "neutralisation",
-   "Complex formation",
    "precipitation",
-   "an oxidation"
+   "an oxidation",
+   "Complex formation"
   ],
   "answer_index": 0,
   "explanation": "Acid and base combine to salt and water.",
@@ -1798,9 +1798,9 @@
   "difficulty": "easy",
   "question": "A back titration is used when the:",
   "options": [
-   "titrant is expensive",
-   "indicator is unavailable",
    "analyte is a gas",
+   "indicator is unavailable",
+   "titrant is expensive",
    "the reaction is slow"
   ],
   "answer_index": 3,
@@ -1814,9 +1814,9 @@
   "difficulty": "easy",
   "question": "In a blank titration the:",
   "options": [
-   "indicator is doubled",
-   "analyte is left out",
    "titrant is left out",
+   "analyte is left out",
+   "indicator is doubled",
    "flask is not rinsed"
   ],
   "answer_index": 1,
@@ -1831,8 +1831,8 @@
   "question": "A primary standard is chosen with a high molar mass so that:",
   "options": [
    "it changes sharply",
-   "it has a high vapour pressure",
    "it dissolves slowly",
+   "it has a high vapour pressure",
    "weighing error is small"
   ],
   "answer_index": 3,
@@ -1846,10 +1846,10 @@
   "difficulty": "easy",
   "question": "The indicator for a weak acid with a strong base should change at:",
   "options": [
-   "pH below 4",
+   "pH 1 to 2",
    "pH above 7",
    "pH near 7",
-   "pH 1 to 2"
+   "pH below 4"
   ],
   "answer_index": 1,
   "explanation": "The equivalence pH lies in the alkaline region.",
@@ -1862,10 +1862,10 @@
   "difficulty": "easy",
   "question": "The indicator for a strong acid with a weak base changes at:",
   "options": [
-   "pH above 9",
+   "pH 12 to 14",
    "pH below 7",
-   "pH near 7",
-   "pH 12 to 14"
+   "pH above 9",
+   "pH near 7"
   ],
   "answer_index": 1,
   "explanation": "The equivalence pH lies in the acid region.",
@@ -1894,9 +1894,9 @@
   "difficulty": "easy",
   "question": "The steep part of a titration curve shows the:",
   "options": [
-   "start of the titration",
-   "buffer region",
    "indicator blank",
+   "buffer region",
+   "start of the titration",
    "a pH jump"
   ],
   "answer_index": 3,
@@ -1910,10 +1910,10 @@
   "difficulty": "easy",
   "question": "A titration of a weak acid with a weak base gives:",
   "options": [
-   "an end point at pH 1",
+   "the sharpest end point",
    "an end point at pH 7",
    "no sharp end point",
-   "the sharpest end point"
+   "an end point at pH 1"
   ],
   "answer_index": 2,
   "explanation": "The pH jump is too small to detect well.",
@@ -1926,8 +1926,8 @@
   "difficulty": "medium",
   "question": "Why is sodium hydroxide not used as a primary standard?",
   "options": [
-   "it has too high a molar mass",
    "it reacts too slowly with acids",
+   "it has too high a molar mass",
    "it absorbs carbon dioxide",
    "it is insoluble in water"
   ],
@@ -1942,10 +1942,10 @@
   "difficulty": "medium",
   "question": "Why is potassium hydrogen phthalate a good primary standard?",
   "options": [
-   "it is a volatile liquid",
    "It dissolves in alcohol",
+   "it is a strong acid",
    "it is pure and stable",
-   "it is a strong acid"
+   "it is a volatile liquid"
   ],
   "answer_index": 2,
   "explanation": "Purity, stability and a high molar mass suit it.",
@@ -1959,9 +1959,9 @@
   "question": "Why is the indicator chosen to change near the equivalence pH?",
   "options": [
    "the end point must match equivalence",
+   "the indicator sets the volume added",
    "the indicator must be a strong acid",
-   "the indicator must be soluble in acid",
-   "the indicator sets the volume added"
+   "the indicator must be soluble in acid"
   ],
   "answer_index": 0,
   "explanation": "A mismatched range gives a false end point.",
@@ -1976,8 +1976,8 @@
   "options": [
    "acid and salt are both present",
    "the base is fully ionised",
-   "the indicator buffers the solution",
-   "the water buffers the solution"
+   "the water buffers the solution",
+   "the indicator buffers the solution"
   ],
   "answer_index": 0,
   "explanation": "The partly neutralised acid forms a buffer.",
@@ -1991,7 +1991,7 @@
   "question": "Why is the end point of a strong acid with a strong base near pH 7?",
   "options": [
    "the salt is a strong electrolyte",
-   "water is neutral at every point",
+   "water is neutral when the salt hydrolyses",
    "the indicator sets the pH",
    "the salt does not hydrolyse"
   ],
@@ -2007,9 +2007,9 @@
   "question": "Why is carbon dioxide kept out of a sodium hydroxide titrant?",
   "options": [
    "it destroys the indicator",
-   "the pH would rise above 14",
+   "it precipitates the analyte",
    "carbonate forms",
-   "it precipitates the analyte"
+   "the pH would rise above 14"
   ],
   "answer_index": 2,
   "explanation": "Absorbed carbon dioxide converts hydroxide to carbonate.",
@@ -2023,9 +2023,9 @@
   "question": "Why is a back titration used for a volatile analyte?",
   "options": [
    "the analyte would be lost",
-   "The indicator does not be seen",
+   "the reaction is too fast",
    "the titrant is too strong",
-   "the reaction is too fast"
+   "The indicator does not be seen"
   ],
   "answer_index": 0,
   "explanation": "Excess reagent is added before the analyte escapes.",
@@ -2040,8 +2040,8 @@
   "options": [
    "the glass would crack",
    "water would dilute the titrant",
-   "the titrant would absorb light",
-   "the tap would jam"
+   "the tap would jam",
+   "the titrant would absorb light"
   ],
   "answer_index": 1,
   "explanation": "Rinsing water would change the delivered strength.",
@@ -2054,9 +2054,9 @@
   "difficulty": "medium",
   "question": "Why does the end point differ slightly from the equivalence point?",
   "options": [
+   "the flask is not clean",
    "the analyte is impure",
    "the titrant is not standardised",
-   "the flask is not clean",
    "the indicator has a range"
   ],
   "answer_index": 3,
@@ -2071,9 +2071,9 @@
   "question": "Why is a titration curve useful when choosing an indicator?",
   "options": [
    "it shows the pH jump at equivalence",
-   "it gives the temperature of the run",
    "it gives the reaction rate",
-   "it shows the mass of analyte"
+   "it shows the mass of analyte",
+   "it gives the temperature of the run"
   ],
   "answer_index": 0,
   "explanation": "The jump shows which ranges can detect the end.",
@@ -2086,10 +2086,10 @@
   "difficulty": "medium",
   "question": "Why is a very weak acid hard to titrate in water?",
   "options": [
-   "the acid does not dissolve",
+   "the indicator is destroyed",
    "the pH jump is small",
    "the base is too dilute",
-   "the indicator is destroyed"
+   "the acid does not dissolve"
   ],
   "answer_index": 1,
   "explanation": "A small jump makes the end point ill defined.",
@@ -2103,9 +2103,9 @@
   "question": "Why is a magnetic stirrer used during a titration?",
   "options": [
    "it keeps the mixture uniform",
-   "it absorbs carbon dioxide",
    "it shifts the indicator range",
-   "it heats the solution"
+   "it heats the solution",
+   "it absorbs carbon dioxide"
   ],
   "answer_index": 0,
   "explanation": "Mixing avoids local excess of titrant.",
@@ -2118,10 +2118,10 @@
   "difficulty": "medium",
   "question": "Why is the flask swirled after each addition?",
   "options": [
-   "the indicator dissolves faster",
-   "local excess is avoided",
    "the reaction is slowed down",
-   "the flask is cooled"
+   "local excess is avoided",
+   "the flask is cooled",
+   "the indicator dissolves faster"
   ],
   "answer_index": 1,
   "explanation": "Swirling brings the reactants together evenly.",
@@ -2135,8 +2135,8 @@
   "question": "Why is a microburette used with a dilute titrant?",
   "options": [
    "the titrant is viscous",
-   "the analyte is a solid",
    "the indicator fades quickly",
+   "the analyte is a solid",
    "small increments are needed"
   ],
   "answer_index": 3,
@@ -2150,10 +2150,10 @@
   "difficulty": "medium",
   "question": "Why is the equivalence pH of a carbonate titration above 7?",
   "options": [
-   "the salt formed is insoluble",
+   "carbonate is a strong acid",
    "carbonate hydrolyses",
-   "the sodium ion hydrolyses",
-   "carbonate is a strong acid"
+   "the salt formed is insoluble",
+   "the sodium ion hydrolyses"
   ],
   "answer_index": 1,
   "explanation": "The anion left behind takes protons from water.",
@@ -2167,9 +2167,9 @@
   "question": "Why is a titration best done at a fixed temperature?",
   "options": [
    "indicator ranges shift",
-   "the titrant evaporates",
+   "the glassware expands too much",
    "the analyte crystallises",
-   "the glassware expands too much"
+   "the titrant evaporates"
   ],
   "answer_index": 0,
   "explanation": "Both the equilibrium and the indicator depend on heat.",
@@ -2182,9 +2182,9 @@
   "difficulty": "medium",
   "question": "Why does one drop of excess titrant change the pH sharply?",
   "options": [
-   "the reaction is still incomplete",
-   "the buffer is exhausted",
    "the indicator needs the drop",
+   "the buffer is exhausted",
+   "the reaction is still incomplete",
    "the blank corrects the drop"
   ],
   "answer_index": 1,
@@ -2198,10 +2198,10 @@
   "difficulty": "medium",
   "question": "Why is a solid analyte weighed by difference?",
   "options": [
-   "it is faster than weighing",
+   "it avoids running a blank",
    "no whole-mass transfer",
-   "it needs no balance",
-   "it avoids running a blank"
+   "it is faster than weighing",
+   "it needs no balance"
   ],
   "answer_index": 1,
   "explanation": "The mass used is the loss from the weighing vessel.",
@@ -2214,10 +2214,10 @@
   "difficulty": "medium",
   "question": "Why is a titrant standardised again after standing?",
   "options": [
-   "the flask absorbs water",
+   "the burette changes volume",
    "its strength drifts",
    "the indicator ages in the flask",
-   "the burette changes volume"
+   "the flask absorbs water"
   ],
   "answer_index": 1,
   "explanation": "Carbon dioxide and evaporation alter the strength.",
@@ -2230,9 +2230,9 @@
   "difficulty": "medium",
   "question": "Why is a strong acid with a weak base titrated to an end point below pH 7?",
   "options": [
-   "the base is too weak to react",
-   "the acid is too dilute to see",
    "the salt hydrolyses as a base",
+   "the acid is too dilute to see",
+   "the base is too weak to react",
    "the salt acts as an acid"
   ],
   "answer_index": 3,
@@ -2248,8 +2248,8 @@
   "options": [
    "7.0",
    "1.0",
-   "4.0",
-   "9.0"
+   "9.0",
+   "4.0"
   ],
   "answer_index": 0,
   "explanation": "Neither ion hydrolyses, so the pH is neutral.",
@@ -2262,10 +2262,10 @@
   "difficulty": "hard",
   "question": "25.0 mL of 0.1 M acetic acid (pKa 4.76) is half neutralised with sodium hydroxide. The pH is about:",
   "options": [
-   "2.87",
    "8.87",
+   "7.00",
    "4.76",
-   "7.00"
+   "2.87"
   ],
   "answer_index": 2,
   "explanation": "At half neutralisation pH equals pKa.",
@@ -2311,9 +2311,9 @@
   "question": "In a back titration 0.05 mol of acid is added and 0.02 mol is left at the end. The analyte consumed:",
   "options": [
    "0.03 mol",
+   "0.07 mol",
    "0.02 mol",
-   "0.05 mol",
-   "0.07 mol"
+   "0.05 mol"
   ],
   "answer_index": 0,
   "explanation": "The difference between added and left over is consumed.",
@@ -2327,9 +2327,9 @@
   "question": "Phenolphthalein (range 8.3 to 10.0) fails for a strong acid with a weak base because the equivalence pH is about:",
   "options": [
    "5",
-   "7",
    "12",
-   "9"
+   "9",
+   "7"
   ],
   "answer_index": 0,
   "explanation": "The end point lies well below the indicator range.",
@@ -2358,9 +2358,9 @@
   "difficulty": "hard",
   "question": "The end point of a titration is reached when:",
   "options": [
-   "the titrant volume equals the analyte volume",
    "the pH reaches 7",
    "the solution becomes clear",
+   "the titrant volume equals the analyte volume",
    "the indicator changes over its range"
   ],
   "answer_index": 3,
@@ -2374,9 +2374,9 @@
   "difficulty": "hard",
   "question": "10.0 mL of 0.1 M sodium hydroxide is added to 25.0 mL of 0.1 M hydrochloric acid. The mixture is:",
   "options": [
-   "neutral in reaction",
-   "basic with excess base",
    "buffered by the salt",
+   "basic with excess base",
+   "neutral in reaction",
    "acidic with acid left"
   ],
   "answer_index": 3,
@@ -2390,9 +2390,9 @@
   "difficulty": "hard",
   "question": "A titrant of 0.05 M is used in place of 0.1 M for the same analyte. The titre volume will be:",
   "options": [
-   "half as large",
-   "four times as large",
    "unchanged",
+   "four times as large",
+   "half as large",
    "twice as large"
   ],
   "answer_index": 3,
@@ -2406,10 +2406,10 @@
   "difficulty": "easy",
   "question": "A redox titration depends on the:",
   "options": [
+   "precipitation of a salt",
    "formation of a complex",
-   "transfer of protons",
    "transfer of electrons",
-   "precipitation of a salt"
+   "transfer of protons"
   ],
   "answer_index": 2,
   "explanation": "One species is oxidised while another is reduced.",
@@ -2438,10 +2438,10 @@
   "difficulty": "easy",
   "question": "A reducing agent is a species that:",
   "options": [
-   "donates hydroxyl ions",
+   "gains electrons",
    "accepts protons",
    "loses electrons",
-   "gains electrons"
+   "donates hydroxyl ions"
   ],
   "answer_index": 2,
   "explanation": "Loss of electrons is oxidation of the reductant.",
@@ -2456,8 +2456,8 @@
   "options": [
    "an oxidant",
    "a buffer",
-   "a reducing agent",
-   "a metal indicator"
+   "a metal indicator",
+   "a reducing agent"
   ],
   "answer_index": 0,
   "explanation": "Permanganate takes up electrons and is reduced.",
@@ -2470,10 +2470,10 @@
   "difficulty": "easy",
   "question": "In acid solution permanganate is reduced to:",
   "options": [
-   "manganese metal",
    "manganese(III) hydroxide",
+   "manganese(IV) oxide",
    "manganese(II)",
-   "manganese(IV) oxide"
+   "manganese metal"
   ],
   "answer_index": 2,
   "explanation": "Five electrons are taken up in strong acid.",
@@ -2486,10 +2486,10 @@
   "difficulty": "easy",
   "question": "The indicator in a permanganate titration is:",
   "options": [
-   "phenolphthalein",
-   "permanganate",
    "starch",
-   "methyl orange"
+   "permanganate",
+   "methyl orange",
+   "phenolphthalein"
   ],
   "answer_index": 1,
   "explanation": "The first permanent excess marks the end point.",
@@ -2503,8 +2503,8 @@
   "question": "Potassium dichromate titrations use the indicator:",
   "options": [
    "diphenylamine sulphonate",
-   "starch",
    "eriochrome black T, a metal indicator",
+   "starch",
    "phenolphthalein"
   ],
   "answer_index": 0,
@@ -2520,8 +2520,8 @@
   "options": [
    "methyl orange",
    "starch",
-   "eriochrome black T",
-   "phenolphthalein"
+   "phenolphthalein",
+   "eriochrome black T"
   ],
   "answer_index": 1,
   "explanation": "Starch with iodine gives a sharp end point.",
@@ -2534,10 +2534,10 @@
   "difficulty": "easy",
   "question": "Sodium thiosulphate is used to titrate:",
   "options": [
-   "calcium",
+   "iron(III)",
    "iodine",
-   "chloride",
-   "iron(III)"
+   "calcium",
+   "chloride"
   ],
   "answer_index": 1,
   "explanation": "Thiosulphate reduces iodine to iodide.",
@@ -2550,10 +2550,10 @@
   "difficulty": "easy",
   "question": "In a complexometric titration the titrant forms:",
   "options": [
-   "a gas",
+   "a precipitate",
    "a complex",
-   "a buffer",
-   "a precipitate"
+   "a gas",
+   "a buffer"
   ],
   "answer_index": 1,
   "explanation": "The metal ion is bound by the ligand.",
@@ -2566,9 +2566,9 @@
   "difficulty": "easy",
   "question": "EDTA is used as a:",
   "options": [
-   "reducing agent",
-   "chelating agent",
    "oxidising agent",
+   "chelating agent",
+   "reducing agent",
    "precipitating agent"
   ],
   "answer_index": 1,
@@ -2582,8 +2582,8 @@
   "difficulty": "easy",
   "question": "EDTA titrations are carried out at:",
   "options": [
-   "pH 1",
    "pH 14",
+   "pH 1",
    "a controlled pH",
    "zero ionic strength"
   ],
@@ -2599,9 +2599,9 @@
   "question": "Eriochrome black T is the indicator for the titration of:",
   "options": [
    "magnesium and calcium",
-   "iron(II)",
    "sulphate in a mixed solvent",
-   "chloride"
+   "chloride",
+   "iron(II)"
   ],
   "answer_index": 0,
   "explanation": "It is a metal ion indicator for those ions.",
@@ -2614,10 +2614,10 @@
   "difficulty": "easy",
   "question": "A masking agent in complexometry:",
   "options": [
-   "hides the end point",
+   "destroys the indicator",
    "removes the buffer",
    "hides an interferent",
-   "destroys the indicator"
+   "hides the end point"
   ],
   "answer_index": 2,
   "explanation": "It binds the interferent so EDTA cannot.",
@@ -2630,10 +2630,10 @@
   "difficulty": "easy",
   "question": "A precipitation titration forms:",
   "options": [
-   "a gas",
+   "a soluble complex",
    "a weak acid",
    "an insoluble salt",
-   "a soluble complex"
+   "a gas"
   ],
   "answer_index": 2,
   "explanation": "The product leaves solution as a solid.",
@@ -2646,9 +2646,9 @@
   "difficulty": "easy",
   "question": "Mohr's method uses:",
   "options": [
-   "EDTA with a buffer",
-   "silver nitrate with chromate",
    "iodine with starch",
+   "silver nitrate with chromate",
+   "EDTA with a buffer",
    "silver nitrate with ferric indicator"
   ],
   "answer_index": 1,
@@ -2662,9 +2662,9 @@
   "difficulty": "easy",
   "question": "Volhard's method uses:",
   "options": [
-   "EDTA with murexide",
-   "iodine with starch",
    "silver nitrate with chromate indicator",
+   "iodine with starch",
+   "EDTA with murexide",
    "thiocyanate with ferric indicator"
   ],
   "answer_index": 3,
@@ -2680,8 +2680,8 @@
   "options": [
    "an adsorption dye",
    "a redox indicator",
-   "a metal indicator",
-   "a pH indicator"
+   "a pH indicator",
+   "a metal indicator"
   ],
   "answer_index": 0,
   "explanation": "The indicator is adsorbed on the precipitate surface.",
@@ -2694,9 +2694,9 @@
   "difficulty": "easy",
   "question": "The equivalent weight in a redox reaction depends on the:",
   "options": [
-   "volume of titrant used",
-   "electrons transferred",
    "indicator chosen",
+   "electrons transferred",
+   "volume of titrant used",
    "Molar mass"
   ],
   "answer_index": 1,
@@ -2710,9 +2710,9 @@
   "difficulty": "easy",
   "question": "A back titration in complexometry is used when the:",
   "options": [
+   "PH does not be set",
    "metal is volatile",
    "indicator is unavailable",
-   "PH does not be set",
    "the metal reacts slowly"
   ],
   "answer_index": 3,
@@ -2726,10 +2726,10 @@
   "difficulty": "medium",
   "question": "Why is sulphuric acid used instead of hydrochloric acid in a permanganate titration?",
   "options": [
-   "hydrochloric acid destroys the indicator",
+   "sulphuric acid is stronger",
    "chloride would be oxidised",
    "sulphuric acid buffers the mixture",
-   "sulphuric acid is stronger"
+   "hydrochloric acid destroys the indicator"
   ],
   "answer_index": 1,
   "explanation": "Chloride is oxidised by permanganate and wastes titrant.",
@@ -2743,9 +2743,9 @@
   "question": "Why is a permanganate titration run in acid?",
   "options": [
    "manganese(II) is formed quickly",
-   "the analyte precipitates in base",
+   "permanganate is insoluble in base",
    "the indicator needs acid",
-   "permanganate is insoluble in base"
+   "the analyte precipitates in base"
   ],
   "answer_index": 0,
   "explanation": "The five electron reduction needs acid.",
@@ -2758,9 +2758,9 @@
   "difficulty": "medium",
   "question": "Why is a permanganate solution standardised before use?",
   "options": [
-   "the indicator fades",
-   "it decomposes on standing",
    "the end point is invisible",
+   "it decomposes on standing",
+   "the indicator fades",
    "it is a weak oxidant"
   ],
   "answer_index": 1,
@@ -2774,10 +2774,10 @@
   "difficulty": "medium",
   "question": "Why is starch added only near the end of an iodometric titration?",
   "options": [
-   "it masks the iodine",
    "it slows the reaction down",
+   "it buffers the mixture",
    "it would break down",
-   "it buffers the mixture"
+   "it masks the iodine"
   ],
   "answer_index": 2,
   "explanation": "High iodine levels break down the starch complex.",
@@ -2790,9 +2790,9 @@
   "difficulty": "medium",
   "question": "Why is an iodometric titration kept out of strong light?",
   "options": [
+   "light precipitates the iodine",
    "light changes the pH",
    "light destroys the starch",
-   "light precipitates the iodine",
    "air oxidises the iodide"
   ],
   "answer_index": 3,
@@ -2806,9 +2806,9 @@
   "difficulty": "medium",
   "question": "Why is an EDTA titration buffered?",
   "options": [
+   "EDTA is insoluble without buffer",
    "the metal precipitates without it",
    "the indicator needs ionic strength",
-   "EDTA is insoluble without buffer",
    "the complex constant depends on pH"
   ],
   "answer_index": 3,
@@ -2823,8 +2823,8 @@
   "question": "Why is a masking agent added in a complexometric titration?",
   "options": [
    "it binds an interfering ion",
-   "it sharpens the indicator",
    "it removes the buffer",
+   "it sharpens the indicator",
    "it binds the analyte itself"
   ],
   "answer_index": 0,
@@ -2886,9 +2886,9 @@
   "difficulty": "medium",
   "question": "Why is the Volhard titration done in acid?",
   "options": [
-   "silver thiocyanate dissolves in acid",
-   "thiocyanate decomposes in base",
    "chloride is volatile in base",
+   "thiocyanate decomposes in base",
+   "silver thiocyanate dissolves in acid",
    "the ferric indicator needs acid"
   ],
   "answer_index": 3,
@@ -2903,8 +2903,8 @@
   "question": "Why is nitrobenzene added in some Volhard titrations?",
   "options": [
    "it buffers the acid",
-   "it dissolves the silver",
    "it sharpens the indicator",
+   "it dissolves the silver",
    "it coats the precipitate"
   ],
   "answer_index": 3,
@@ -2918,10 +2918,10 @@
   "difficulty": "medium",
   "question": "Why is an adsorption indicator useful in Fajans' method?",
   "options": [
-   "it precipitates the titrant",
    "it forms a soluble complex",
+   "it is a redox couple",
    "it is adsorbed at the end",
-   "it is a redox couple"
+   "it precipitates the titrant"
   ],
   "answer_index": 2,
   "explanation": "Adsorption on the surface changes the indicator.",
@@ -2934,10 +2934,10 @@
   "difficulty": "medium",
   "question": "Why must a redox indicator change within the potential jump?",
   "options": [
-   "otherwise the buffer fails",
+   "otherwise the analyte is not oxidised",
    "otherwise the end point is late",
-   "otherwise the titrant is too strong",
-   "otherwise the analyte is not oxidised"
+   "otherwise the buffer fails",
+   "otherwise the titrant is too strong"
   ],
   "answer_index": 1,
   "explanation": "A mismatched potential gives a poor end point.",
@@ -2950,8 +2950,8 @@
   "difficulty": "medium",
   "question": "Why is the iodine-thiosulphate reaction kept free of strong acid?",
   "options": [
-   "starch fails in acid",
    "the reaction is too fast in acid",
+   "starch fails in acid",
    "thiosulphate decomposes in acid",
    "iodine is insoluble in acid"
   ],
@@ -2967,8 +2967,8 @@
   "question": "Why is ceric sulphate sometimes preferred to permanganate?",
   "options": [
    "It works in base",
-   "it is a weaker oxidant",
    "it needs no indicator",
+   "it is a weaker oxidant",
    "it keeps its strength"
   ],
   "answer_index": 3,
@@ -2982,10 +2982,10 @@
   "difficulty": "medium",
   "question": "Why is a sample de-aerated before some redox titrations?",
   "options": [
-   "oxygen precipitates the titrant",
+   "oxygen buffers the solution",
    "oxygen can oxidise the analyte",
-   "oxygen changes the indicator",
-   "oxygen buffers the solution"
+   "oxygen precipitates the titrant",
+   "oxygen changes the indicator"
   ],
   "answer_index": 1,
   "explanation": "Dissolved oxygen competes for the reducing analyte.",
@@ -2998,9 +2998,9 @@
   "difficulty": "medium",
   "question": "Why is a back titration used when a metal reacts slowly with EDTA?",
   "options": [
-   "EDTA is volatile",
-   "the indicator is unstable",
    "the buffer fails",
+   "the indicator is unstable",
+   "EDTA is volatile",
    "the reaction can finish"
   ],
   "answer_index": 3,
@@ -3015,9 +3015,9 @@
   "question": "Why is a strong acid unsuitable for the EDTA titration of calcium?",
   "options": [
    "calcium is oxidised there",
-   "the indicator is destroyed",
+   "EDTA precipitates in acid",
    "the complex is not formed",
-   "EDTA precipitates in acid"
+   "the indicator is destroyed"
   ],
   "answer_index": 2,
   "explanation": "Acid protonates EDTA and weakens the complex.",
@@ -3031,8 +3031,8 @@
   "question": "Why can a precipitation titration be followed by conductance?",
   "options": [
    "ions leave the solution",
-   "the precipitate conducts current",
    "the titrant is a gas",
+   "the precipitate conducts current",
    "the indicator is absent"
   ],
   "answer_index": 0,
@@ -3062,9 +3062,9 @@
   "difficulty": "hard",
   "question": "In an iodometric assay, one mole of thiosulphate is equivalent to:",
   "options": [
-   "4 mol of iodine",
-   "1 mol of iodine",
    "2 mol of iodine",
+   "1 mol of iodine",
+   "4 mol of iodine",
    "0.5 mol iodine"
   ],
   "answer_index": 3,
@@ -3094,9 +3094,9 @@
   "difficulty": "hard",
   "question": "15.0 mL of 0.01 M EDTA is needed for 25.0 mL of calcium chloride. The calcium strength is:",
   "options": [
-   "0.010 M",
    "0.025 M",
    "0.015 M",
+   "0.010 M",
    "0.006 M"
   ],
   "answer_index": 3,
@@ -3110,10 +3110,10 @@
   "difficulty": "hard",
   "question": "In the Mohr method the end point appears when:",
   "options": [
-   "the pH reaches 7",
+   "silver nitrate is exhausted",
    "silver chromate forms",
-   "all chromate has reacted",
-   "silver nitrate is exhausted"
+   "the pH reaches 7",
+   "the chromate has reacted"
   ],
   "answer_index": 1,
   "explanation": "Chromate only precipitates once chloride is used up.",
@@ -3128,8 +3128,8 @@
   "options": [
    "potential crosses it",
    "pH reaches 7",
-   "precipitate settles",
-   "titrant is exhausted"
+   "titrant is exhausted",
+   "precipitate settles"
   ],
   "answer_index": 0,
   "explanation": "It responds to the solution potential.",
@@ -3142,8 +3142,8 @@
   "difficulty": "hard",
   "question": "The conditional formation constant of a metal-EDTA complex falls when:",
   "options": [
-   "the pH is raised",
    "the ionic strength falls",
+   "the pH is raised",
    "the temperature falls",
    "the pH is lowered"
   ],
@@ -3159,8 +3159,8 @@
   "question": "In a Volhard back titration 0.05 mol of silver nitrate is added and 0.02 mol of thiocyanate is needed. The chloride present is:",
   "options": [
    "0.03 mol",
-   "0.07 mol",
    "0.02 mol",
+   "0.07 mol",
    "0.05 mol"
   ],
   "answer_index": 0,
@@ -3175,9 +3175,9 @@
   "question": "A permanganate end point fades after it appears. The likely cause is:",
   "options": [
    "chloride is present",
+   "too little acid added",
    "the titrant is too strong",
-   "a wrong indicator used",
-   "too little acid added"
+   "a wrong indicator used"
   ],
   "answer_index": 0,
   "explanation": "A slow side reaction re-oxidises and consumes the excess.",
@@ -3191,9 +3191,9 @@
   "question": "Two metals form EDTA complexes of similar stability. They are separated by:",
   "options": [
    "masking one of them",
-   "using a redox indicator",
    "boiling the solution",
-   "titrating with no buffer"
+   "titrating with no buffer",
+   "using a redox indicator"
   ],
   "answer_index": 0,
   "explanation": "Selectivity comes from pH control or a masking agent.",
@@ -3206,8 +3206,8 @@
   "difficulty": "easy",
   "question": "Gravimetric analysis measures the analyte by its:",
   "options": [
-   "absorbance",
    "volume",
+   "absorbance",
    "mass",
    "potential"
   ],
@@ -3222,10 +3222,10 @@
   "difficulty": "easy",
   "question": "A precipitate used in gravimetry must be:",
   "options": [
-   "hygroscopic",
+   "volatile",
    "barely soluble",
-   "highly soluble",
-   "volatile"
+   "hygroscopic",
+   "highly soluble"
   ],
   "answer_index": 1,
   "explanation": "Loss in solution would lower the result.",
@@ -3270,10 +3270,10 @@
   "difficulty": "easy",
   "question": "The precipitate is dried or ignited to:",
   "options": [
+   "a fixed volume",
    "a set pressure",
-   "a known pH",
    "constant mass",
-   "a fixed volume"
+   "a known pH"
   ],
   "answer_index": 2,
   "explanation": "Repeated weighing must agree before the mass is used.",
@@ -3286,10 +3286,10 @@
   "difficulty": "easy",
   "question": "Digestion of a precipitate means:",
   "options": [
-   "washing it with water",
+   "drying it in an oven",
    "standing in its liquor",
-   "igniting it at high heat",
-   "drying it in an oven"
+   "washing it with water",
+   "igniting it at high heat"
   ],
   "answer_index": 1,
   "explanation": "The precipitate is left warm in its own solution.",
@@ -3303,8 +3303,8 @@
   "question": "Washing the precipitate removes:",
   "options": [
    "the weighed form",
-   "the filter",
    "the analyte",
+   "the filter",
    "adsorbed ions"
   ],
   "answer_index": 3,
@@ -3350,9 +3350,9 @@
   "difficulty": "easy",
   "question": "Postprecipitation is the:",
   "options": [
-   "drying out of the solid",
-   "an impurity precipitates later",
    "redissolving of the main solid",
+   "an impurity precipitates later",
+   "drying out of the solid",
    "blocking of the filter"
   ],
   "answer_index": 1,
@@ -3366,10 +3366,10 @@
   "difficulty": "easy",
   "question": "Occlusion means an impurity is:",
   "options": [
+   "in the filtrate",
    "in the wash water",
-   "On the surface",
    "inside the crystal",
-   "in the filtrate"
+   "On the surface"
   ],
   "answer_index": 2,
   "explanation": "Foreign ions are held inside the growing crystal.",
@@ -3383,9 +3383,9 @@
   "question": "A crystalline precipitate is preferred because it:",
   "options": [
    "filters easily",
-   "is more soluble",
    "needs no drying",
-   "forms very fast"
+   "forms very fast",
+   "is more soluble"
   ],
   "answer_index": 0,
   "explanation": "Coarse crystals hold less impurity and filter well.",
@@ -3398,8 +3398,8 @@
   "difficulty": "easy",
   "question": "Precipitation from dilute solution gives:",
   "options": [
-   "smaller crystals",
    "a colloidal sol",
+   "smaller crystals",
    "no precipitate",
    "larger crystals"
   ],
@@ -3414,8 +3414,8 @@
   "difficulty": "easy",
   "question": "Adding the precipitant slowly gives:",
   "options": [
-   "a finer precipitate",
    "more coprecipitation",
+   "a finer precipitate",
    "larger crystals",
    "less precipitate"
   ],
@@ -3431,8 +3431,8 @@
   "question": "The mother liquor is the:",
   "options": [
    "the spent liquid",
-   "wash water used",
    "titrant added",
+   "wash water used",
    "indicator solution"
   ],
   "answer_index": 0,
@@ -3448,8 +3448,8 @@
   "options": [
    "a stable form",
    "the original analyte",
-   "a soluble salt",
-   "a colloid"
+   "a colloid",
+   "a soluble salt"
   ],
   "answer_index": 0,
   "explanation": "Heat gives a compound of known composition.",
@@ -3478,10 +3478,10 @@
   "difficulty": "easy",
   "question": "An analytical balance used in gravimetry reads to:",
   "options": [
-   "1 g",
+   "10.0 mg",
    "0.1 mg",
    "0.1 g",
-   "10.0 mg"
+   "1 g"
   ],
   "answer_index": 1,
   "explanation": "The fourth decimal place is in milligrams.",
@@ -3494,8 +3494,8 @@
   "difficulty": "easy",
   "question": "Constant weight means successive weighings differ by:",
   "options": [
-   "zero in theory",
    "more than one gram",
+   "zero in theory",
    "a set tolerance",
    "Any amount"
   ],
@@ -3510,9 +3510,9 @@
   "difficulty": "easy",
   "question": "Gravimetry suits:",
   "options": [
-   "volatile liquids",
    "gases",
-   "every organic drug",
+   "organic drugs",
+   "volatile liquids",
    "solids only"
   ],
   "answer_index": 3,
@@ -3526,8 +3526,8 @@
   "difficulty": "medium",
   "question": "Why must the precipitate be sparingly soluble?",
   "options": [
-   "it would not dry",
    "it would attack the crucible",
+   "it would not dry",
    "it would block the filter",
    "washing would lose analyte"
   ],
@@ -3543,9 +3543,9 @@
   "question": "Why is the precipitate digested in the mother liquor?",
   "options": [
    "small crystals dissolve, large grow",
+   "impurities are oxidised",
    "the solution is cooled down",
-   "The precipitate dissolves",
-   "impurities are oxidised"
+   "The precipitate dissolves"
   ],
   "answer_index": 0,
   "explanation": "Ostwald ripening improves the crystal size.",
@@ -3574,10 +3574,10 @@
   "difficulty": "medium",
   "question": "Why is the wash liquid tested?",
   "options": [
+   "to weigh the washings",
    "to check the pH of the filtrate",
-   "to measure the volume used",
    "to show the impurity has gone",
-   "to weigh the washings"
+   "to measure the volume used"
   ],
   "answer_index": 2,
   "explanation": "A test on the last washings shows when to stop.",
@@ -3590,10 +3590,10 @@
   "difficulty": "medium",
   "question": "Why is coprecipitation a problem?",
   "options": [
-   "the filter blocks",
-   "the impurity adds mass",
    "the drying is slow",
-   "the precipitate is too fine"
+   "the impurity adds mass",
+   "the precipitate is too fine",
+   "the filter blocks"
   ],
   "answer_index": 1,
   "explanation": "Extra mass is weighed as if it were analyte.",
@@ -3622,10 +3622,10 @@
   "difficulty": "medium",
   "question": "Why is the precipitant added slowly with stirring?",
   "options": [
+   "the reaction is slowed down",
    "the precipitate stays colloidal",
-   "the stirring cools the mixture",
    "supersaturation stays low",
-   "the reaction is slowed down"
+   "the stirring cools the mixture"
   ],
   "answer_index": 2,
   "explanation": "Even addition keeps the crystal growth orderly.",
@@ -3639,9 +3639,9 @@
   "question": "Why is the precipitate ignited?",
   "options": [
    "to reach a known weighing form",
+   "To burn off the filter paper",
    "to sterilise the crucible",
-   "to increase its mass",
-   "To burn off the filter paper"
+   "to increase its mass"
   ],
   "answer_index": 0,
   "explanation": "Heat gives a compound of fixed composition.",
@@ -3671,9 +3671,9 @@
   "question": "Why is the crucible cooled in a desiccator before weighing?",
   "options": [
    "it takes up moisture",
-   "it would lose its mass",
    "it would crack in air",
-   "it would gain static charge"
+   "it would gain static charge",
+   "it would lose its mass"
   ],
   "answer_index": 0,
   "explanation": "Hot porous solids absorb water from the air.",
@@ -3686,10 +3686,10 @@
   "difficulty": "medium",
   "question": "Why is the same balance used for the empty and the full crucible?",
   "options": [
-   "the crucible fits better",
-   "the balance bias cancels",
    "the weights match",
-   "the balance is faster"
+   "the balance bias cancels",
+   "the balance is faster",
+   "the crucible fits better"
   ],
   "answer_index": 1,
   "explanation": "A constant offset cancels in the difference.",
@@ -3704,8 +3704,8 @@
   "options": [
    "the precipitate would dissolve",
    "the form could decompose",
-   "the crucible would melt",
-   "the filter would burn"
+   "the filter would burn",
+   "the crucible would melt"
   ],
   "answer_index": 1,
   "explanation": "An unstable form would give a wrong mass.",
@@ -3719,9 +3719,9 @@
   "question": "Why is the volume of wash liquid kept small?",
   "options": [
    "dissolution loss stays low",
+   "the drying would take longer",
    "the precipitate would peptise",
-   "the filter would block",
-   "the drying would take longer"
+   "the filter would block"
   ],
   "answer_index": 0,
   "explanation": "Every millilitre of wash dissolves a little solid.",
@@ -3734,10 +3734,10 @@
   "difficulty": "medium",
   "question": "Why must the precipitate be transferred quantitatively?",
   "options": [
-   "the wash volume would rise",
+   "the crucible would not fit",
    "leftover solid lowers it",
-   "the filter would tear",
-   "the crucible would not fit"
+   "the wash volume would rise",
+   "the filter would tear"
   ],
   "answer_index": 1,
   "explanation": "Residue in the beaker is lost analyte.",
@@ -3768,8 +3768,8 @@
   "options": [
    "smaller error",
    "it is less soluble",
-   "it dries quicker",
-   "it filters faster"
+   "it filters faster",
+   "it dries quicker"
   ],
   "answer_index": 0,
   "explanation": "A larger mass makes the relative error smaller.",
@@ -3782,9 +3782,9 @@
   "difficulty": "medium",
   "question": "Why does an amorphous precipitate carry more impurity?",
   "options": [
-   "it is coarser",
-   "it dries slowly",
    "it dissolves easily",
+   "it dries slowly",
+   "it is coarser",
    "large surface area"
   ],
   "answer_index": 3,
@@ -3814,10 +3814,10 @@
   "difficulty": "medium",
   "question": "Why is the precipitate allowed to settle before filtration?",
   "options": [
-   "the balance would drift",
-   "the liquid can be decanted",
    "the filter would block",
-   "the precipitate would dissolve"
+   "the liquid can be decanted",
+   "the precipitate would dissolve",
+   "the balance would drift"
   ],
   "answer_index": 1,
   "explanation": "Decanting first keeps the filter clear.",
@@ -3831,9 +3831,9 @@
   "question": "Why is filter paper ashed separately in some methods?",
   "options": [
    "the paper must not count",
-   "the paper is wet",
+   "the paper adds weight",
    "the paper is weighed first",
-   "the paper adds weight"
+   "the paper is wet"
   ],
   "answer_index": 0,
   "explanation": "Ashing leaves only the weighing form.",
@@ -3847,9 +3847,9 @@
   "question": "A 0.5000 g sample gives 0.2500 g of a form that is 50% analyte. The analyte content is:",
   "options": [
    "25%",
+   "12.5%",
    "75%",
-   "50%",
-   "12.5%"
+   "50%"
   ],
   "answer_index": 0,
   "explanation": "0.125 g of analyte in 0.5 g of sample is 25%.",
@@ -3878,9 +3878,9 @@
   "difficulty": "hard",
   "question": "The gravimetric factor is the ratio of:",
   "options": [
-   "weighing form mass to sample mass",
    "sample mass to analyte mass",
    "wash volume to filtrate volume",
+   "weighing form mass to sample mass",
    "analyte to weighing form mass"
   ],
   "answer_index": 3,
@@ -3894,10 +3894,10 @@
   "difficulty": "hard",
   "question": "A result is high and the precipitate was not washed free of salt. The error is:",
   "options": [
-   "negative from lost precipitate",
+   "zero because salt is volatile",
    "random with no direction",
    "positive from carried salt",
-   "zero because salt is volatile"
+   "negative from lost precipitate"
   ],
   "answer_index": 2,
   "explanation": "Weighed salt adds mass that is not analyte.",
@@ -3911,8 +3911,8 @@
   "question": "A precipitate passes through the filter. The result will be:",
   "options": [
    "doubled",
-   "high",
    "unchanged",
+   "high",
    "low"
   ],
   "answer_index": 3,
@@ -3926,10 +3926,10 @@
   "difficulty": "hard",
   "question": "Igniting the precipitate far above the stated heat gives:",
   "options": [
-   "a larger crystal size",
    "a purer product",
+   "a faster result",
    "a decomposed form",
-   "a faster result"
+   "a larger crystal size"
   ],
   "answer_index": 2,
   "explanation": "The compound changes to an unknown composition.",
@@ -3958,8 +3958,8 @@
   "difficulty": "hard",
   "question": "0.3000 g of silver chloride (M 143.3) is obtained. The moles of chloride are about:",
   "options": [
-   "0.0042",
    "0.0010",
+   "0.0042",
    "0.0100",
    "0.0021"
   ],
@@ -3975,9 +3975,9 @@
   "question": "The precipitate is colloidal and passes the filter. The remedy is:",
   "options": [
    "digest with salt",
+   "ignite it at once",
    "wash with more water",
-   "filter faster",
-   "ignite it at once"
+   "filter faster"
   ],
   "answer_index": 0,
   "explanation": "An electrolyte coagulates the colloid.",
@@ -3990,10 +3990,10 @@
   "difficulty": "hard",
   "question": "Two gravimetric results differ by 0.5%. The likely cause is:",
   "options": [
-   "the filter type",
+   "the wash volume",
    "the balance bias",
    "uneven drying",
-   "the wash volume"
+   "the filter type"
   ],
   "answer_index": 2,
   "explanation": "Unequal drying gives unequal masses.",
@@ -4006,10 +4006,10 @@
   "difficulty": "easy",
   "question": "A non-aqueous titration is carried out in:",
   "options": [
-   "an aqueous phase",
    "a buffer solution",
+   "water",
    "organic solvent",
-   "water"
+   "an aqueous phase"
   ],
   "answer_index": 2,
   "explanation": "The medium is an organic solvent.",
@@ -4023,9 +4023,9 @@
   "question": "A weak acid in non-aqueous work is titrated with:",
   "options": [
    "sodium methoxide",
-   "sodium hydroxide",
    "EDTA",
-   "silver nitrate"
+   "silver nitrate",
+   "sodium hydroxide"
   ],
   "answer_index": 0,
   "explanation": "Methoxide is the strong base used there.",
@@ -4054,9 +4054,9 @@
   "difficulty": "easy",
   "question": "Perchloric acid for non-aqueous titration is dissolved in:",
   "options": [
-   "water",
-   "chloroform, dry",
    "ethanol",
+   "chloroform, dry",
+   "water",
    "glacial acetic"
   ],
   "answer_index": 3,
@@ -4072,8 +4072,8 @@
   "options": [
    "potassium chloride",
    "benzoic acid",
-   "oxalic acid",
-   "sodium carbonate"
+   "sodium carbonate",
+   "oxalic acid"
   ],
   "answer_index": 1,
   "explanation": "Benzoic acid is a suitable weak acid standard.",
@@ -4086,9 +4086,9 @@
   "difficulty": "easy",
   "question": "Perchloric acid titrant is standardised against:",
   "options": [
-   "EDTA",
-   "potassium hydrogen phthalate",
    "sodium chloride, dried at 110 C",
+   "potassium hydrogen phthalate",
+   "EDTA",
    "iodine"
   ],
   "answer_index": 1,
@@ -4103,8 +4103,8 @@
   "question": "Crystal violet is the indicator for:",
   "options": [
    "a base titrated with acid",
-   "an acid titrated with methoxide",
    "chloride with silver",
+   "an acid titrated with methoxide",
    "calcium with EDTA"
   ],
   "answer_index": 0,
@@ -4118,9 +4118,9 @@
   "difficulty": "easy",
   "question": "Thymol blue in non-aqueous work indicates:",
   "options": [
-   "the end of an iodine titration",
-   "the titration of a weak acid",
    "the end of a complexometric titration",
+   "the titration of a weak acid",
+   "the end of an iodine titration",
    "the titration of a weak base"
   ],
   "answer_index": 1,
@@ -4134,8 +4134,8 @@
   "difficulty": "easy",
   "question": "A non-aqueous solvent is chosen for a drug that is:",
   "options": [
-   "hygroscopic",
    "volatile",
+   "hygroscopic",
    "insoluble in acid",
    "water insoluble"
   ],
@@ -4150,10 +4150,10 @@
   "difficulty": "easy",
   "question": "Glacial acetic acid behaves as:",
   "options": [
-   "an inert solvent",
    "an amphiprotic solvent",
+   "a protophilic solvent",
    "a protogenic solvent",
-   "a protophilic solvent"
+   "an inert solvent"
   ],
   "answer_index": 2,
   "explanation": "It donates protons and strengthens weak bases.",
@@ -4166,9 +4166,9 @@
   "difficulty": "easy",
   "question": "Acetic anhydride in the solvent removes:",
   "options": [
-   "acid",
-   "water",
    "base",
+   "water",
+   "acid",
    "carbon dioxide"
   ],
   "answer_index": 1,
@@ -4183,9 +4183,9 @@
   "question": "A protophilic solvent:",
   "options": [
    "is inert",
-   "is strongly acidic",
+   "donates protons",
    "accepts protons",
-   "donates protons"
+   "is strongly acidic"
   ],
   "answer_index": 2,
   "explanation": "It takes protons and strengthens weak acids.",
@@ -4215,8 +4215,8 @@
   "question": "Masking in complexometry hides:",
   "options": [
    "interferent",
-   "the analyte",
    "the buffer",
+   "the analyte",
    "the indicator"
   ],
   "answer_index": 0,
@@ -4230,9 +4230,9 @@
   "difficulty": "easy",
   "question": "Cyanide is used to mask:",
   "options": [
+   "magnesium",
    "sodium",
    "calcium in water",
-   "magnesium",
    "copper and zinc"
   ],
   "answer_index": 3,
@@ -4247,8 +4247,8 @@
   "question": "Triethanolamine masks:",
   "options": [
    "calcium",
-   "chloride",
    "sodium in the buffer",
+   "chloride",
    "iron and aluminium"
   ],
   "answer_index": 3,
@@ -4264,8 +4264,8 @@
   "options": [
    "selective",
    "faster",
-   "More precise",
-   "sharper"
+   "sharper",
+   "More precise"
   ],
   "answer_index": 0,
   "explanation": "It removes interference from other ions.",
@@ -4278,10 +4278,10 @@
   "difficulty": "easy",
   "question": "Demasking of a masked ion means that it is:",
   "options": [
-   "removes the buffer",
    "precipitates the analyte",
+   "destroys the indicator",
    "restores the masked ion",
-   "destroys the indicator"
+   "removes the buffer"
   ],
   "answer_index": 2,
   "explanation": "The ion is released so it can be titrated.",
@@ -4294,9 +4294,9 @@
   "difficulty": "easy",
   "question": "A non-aqueous titration avoids:",
   "options": [
+   "weighing the sample",
    "the need for a solvent",
    "the need for an indicator",
-   "weighing the sample",
    "hydrolysis of a drug"
   ],
   "answer_index": 3,
@@ -4311,9 +4311,9 @@
   "question": "The glass electrode in non-aqueous media:",
   "options": [
    "needs careful calibration",
-   "Works as in water",
    "measures pH directly",
-   "Does not be used"
+   "Does not be used",
+   "Works as in water"
   ],
   "answer_index": 0,
   "explanation": "The response differs from water and must be checked.",
@@ -4327,8 +4327,8 @@
   "question": "Why is a non-aqueous solvent used for a very weak base?",
   "options": [
    "the base is volatile",
-   "water destroys the indicator",
    "the base is insoluble in acid",
+   "water destroys the indicator",
    "water weakens the base"
   ],
   "answer_index": 3,
@@ -4344,8 +4344,8 @@
   "options": [
    "it buffers the mixture",
    "it donates protons to the base",
-   "it dilutes the base",
-   "it accepts protons from the base"
+   "it accepts protons from the base",
+   "it dilutes the base"
   ],
   "answer_index": 1,
   "explanation": "The base is converted to its conjugate acid.",
@@ -4358,10 +4358,10 @@
   "difficulty": "medium",
   "question": "Why is acetic anhydride added to the solvent?",
   "options": [
-   "it cools the mixture",
+   "it sharpens the indicator",
    "it takes up water",
    "it removes the acid",
-   "it sharpens the indicator"
+   "it cools the mixture"
   ],
   "answer_index": 1,
   "explanation": "Moisture would flatten the end point.",
@@ -4374,9 +4374,9 @@
   "difficulty": "medium",
   "question": "Why is the titration kept away from moisture?",
   "options": [
-   "it precipitates the titrant",
-   "water weakens the end point",
    "it destroys the electrode",
+   "water weakens the end point",
+   "it precipitates the titrant",
    "it changes the density"
   ],
   "answer_index": 1,
@@ -4406,9 +4406,9 @@
   "difficulty": "medium",
   "question": "Why is potassium hydrogen phthalate used as the standard?",
   "options": [
-   "it is a redox reagent",
-   "it is a strong acid",
    "it dissolves in water",
+   "it is a strong acid",
+   "it is a redox reagent",
    "a stable weak base"
   ],
   "answer_index": 3,
@@ -4454,10 +4454,10 @@
   "difficulty": "medium",
   "question": "Why must the solvent be anhydrous?",
   "options": [
+   "the drug precipitates",
    "the indicator fades",
-   "the electrode cracks",
    "water takes titrant",
-   "the drug precipitates"
+   "the electrode cracks"
   ],
   "answer_index": 2,
   "explanation": "Water reacts with perchloric acid.",
@@ -4470,10 +4470,10 @@
   "difficulty": "medium",
   "question": "Why is a weak acid titrated in a protophilic solvent?",
   "options": [
-   "it buffers the acid",
+   "it dilutes the acid",
    "it donates protons",
    "it accepts protons",
-   "it dilutes the acid"
+   "it buffers the acid"
   ],
   "answer_index": 2,
   "explanation": "The solvent takes the proton and the acid gives it up.",
@@ -4487,9 +4487,9 @@
   "question": "Why is a masking agent used instead of a separation?",
   "options": [
    "it speeds the titration",
-   "it is more precise",
+   "it removes the buffer",
    "it skips the separation",
-   "it removes the buffer"
+   "it is more precise"
   ],
   "answer_index": 2,
   "explanation": "The interferent is held in solution, not removed.",
@@ -4504,8 +4504,8 @@
   "options": [
    "otherwise the indicator fails",
    "otherwise the ion is freed",
-   "otherwise the pH changes",
-   "otherwise the titrant evaporates"
+   "otherwise the titrant evaporates",
+   "otherwise the pH changes"
   ],
   "answer_index": 1,
   "explanation": "A weaker mask would let EDTA take the ion.",
@@ -4518,8 +4518,8 @@
   "difficulty": "medium",
   "question": "Why is cyanide used to mask copper?",
   "options": [
-   "it precipitates copper",
    "it buffers the copper",
+   "it precipitates copper",
    "it oxidises copper",
    "it binds copper"
   ],
@@ -4550,8 +4550,8 @@
   "difficulty": "medium",
   "question": "Why is formaldehyde used with ammonium salts?",
   "options": [
-   "it masks the ammonium",
    "it buffers the solution",
+   "it masks the ammonium",
    "it frees a proton",
    "it precipitates the acid"
   ],
@@ -4567,9 +4567,9 @@
   "question": "Why does a non-aqueous titration need a closed vessel?",
   "options": [
    "the solvent is volatile",
-   "the electrode dries out",
+   "light degrades the drug",
    "the titrant is expensive",
-   "light degrades the drug"
+   "the electrode dries out"
   ],
   "answer_index": 0,
   "explanation": "Loss of solvent changes the volume and the titre.",
@@ -4582,9 +4582,9 @@
   "difficulty": "medium",
   "question": "Why is the electrode conditioned in the same solvent?",
   "options": [
-   "the indicator would fade",
    "the glass would crack",
    "the titrant would decompose",
+   "the indicator would fade",
    "the junction stays stable"
   ],
   "answer_index": 3,
@@ -4599,8 +4599,8 @@
   "question": "Why is the drug weighed accurately in non-aqueous work?",
   "options": [
    "small samples are used",
-   "the balance drifts",
    "the solvent evaporates",
+   "the balance drifts",
    "the indicator is weak"
   ],
   "answer_index": 0,
@@ -4614,10 +4614,10 @@
   "difficulty": "medium",
   "question": "Why is a mixed solvent sometimes needed?",
   "options": [
-   "the indicator needs it",
+   "the electrode needs it",
    "solubility differs",
    "the pH must be fixed",
-   "the electrode needs it"
+   "the indicator needs it"
   ],
   "answer_index": 1,
   "explanation": "One solvent may not dissolve both.",
@@ -4646,10 +4646,10 @@
   "difficulty": "hard",
   "question": "In non-aqueous titration of a weak base with perchloric acid, one mole of acid reacts with:",
   "options": [
-   "0.5 mol of the base",
+   "2 mol of the base",
    "4 mol of the base",
    "1 mol of the base",
-   "2 mol of the base"
+   "0.5 mol of the base"
   ],
   "answer_index": 2,
   "explanation": "One proton is transferred per base molecule.",
@@ -4663,8 +4663,8 @@
   "question": "0.1000 g of a base (M 200) needs 5.00 mL of 0.1 M perchloric acid. The purity is about:",
   "options": [
    "50%",
-   "25%",
    "200%",
+   "25%",
    "100%"
   ],
   "answer_index": 3,
@@ -4678,9 +4678,9 @@
   "difficulty": "hard",
   "question": "The end point in a non-aqueous titration is followed with a:",
   "options": [
-   "platinum pair",
-   "glass and calomel",
    "Silver electrode",
+   "glass and calomel",
+   "platinum pair",
    "Conductometer"
   ],
   "answer_index": 1,
@@ -4695,9 +4695,9 @@
   "question": "Water in the acetic acid solvent gives:",
   "options": [
    "a rounded end point",
-   "a sharper end point",
+   "a lower titre",
    "A higher titre",
-   "a lower titre"
+   "a sharper end point"
   ],
   "answer_index": 0,
   "explanation": "The break becomes gradual and hard to place.",
@@ -4712,8 +4712,8 @@
   "options": [
    "held by a complexant",
    "oxidised at the anode",
-   "precipitated as a salt",
-   "removed by filtration"
+   "removed by filtration",
+   "precipitated as a salt"
   ],
   "answer_index": 0,
   "explanation": "It stays in solution but out of the reaction.",
@@ -4727,9 +4727,9 @@
   "question": "Calcium is titrated with EDTA in the presence of magnesium by:",
   "options": [
    "titrating without buffer",
-   "adding a redox indicator",
+   "masking calcium",
    "masking magnesium",
-   "masking calcium"
+   "adding a redox indicator"
   ],
   "answer_index": 2,
   "explanation": "Magnesium is held or precipitated first.",
@@ -4742,9 +4742,9 @@
   "difficulty": "hard",
   "question": "Masking fails when:",
   "options": [
-   "the pH is too high",
-   "the indicator is fresh",
    "the titrant is standardised",
+   "the indicator is fresh",
+   "the pH is too high",
    "the mask is less stable"
   ],
   "answer_index": 3,
@@ -4759,9 +4759,9 @@
   "question": "Cyanide masking is carried out in:",
   "options": [
    "alkaline solution",
-   "Neutral water",
+   "strongly acid solution",
    "a non-aqueous solvent",
-   "strongly acid solution"
+   "Neutral water"
   ],
   "answer_index": 0,
   "explanation": "Acid would release hydrogen cyanide.",
@@ -4776,8 +4776,8 @@
   "options": [
    "accepts protons weakly",
    "is strongly acidic",
-   "donates protons freely",
-   "is water"
+   "is water",
+   "donates protons freely"
   ],
   "answer_index": 0,
   "explanation": "A protophilic solvent enhances the acid.",
@@ -4806,9 +4806,9 @@
   "difficulty": "easy",
   "question": "Potentiometry measures the:",
   "options": [
-   "gas volume",
-   "electrode potential",
    "current in the cell",
+   "electrode potential",
+   "gas volume",
    "mass deposited"
   ],
   "answer_index": 1,
@@ -4839,9 +4839,9 @@
   "question": "A reference electrode must have:",
   "options": [
    "a constant potential",
-   "a changing potential",
+   "a high resistance",
    "a small area",
-   "a high resistance"
+   "a changing potential"
   ],
   "answer_index": 0,
   "explanation": "A fixed reference makes the difference meaningful.",
@@ -4856,8 +4856,8 @@
   "options": [
    "silver and silver chloride",
    "mercury and calomel",
-   "zinc sulphate",
-   "copper sulphate"
+   "copper sulphate",
+   "zinc sulphate"
   ],
   "answer_index": 1,
   "explanation": "Mercury in contact with calomel is the couple.",
@@ -4888,8 +4888,8 @@
   "options": [
    "filters the solution",
    "joins the two cells",
-   "heats the cell",
-   "measures the current"
+   "measures the current",
+   "heats the cell"
   ],
   "answer_index": 1,
   "explanation": "It connects the solutions without mixing them.",
@@ -4903,9 +4903,9 @@
   "question": "A pH meter is calibrated with:",
   "options": [
    "buffer solutions",
-   "Standard acid",
    "pure water",
-   "salt solution"
+   "salt solution",
+   "Standard acid"
   ],
   "answer_index": 0,
   "explanation": "Two buffers fix slope and offset.",
@@ -4918,10 +4918,10 @@
   "difficulty": "easy",
   "question": "Conductometry measures the:",
   "options": [
-   "gas volume",
+   "mass deposited",
    "conductance",
-   "electrode potential",
-   "mass deposited"
+   "gas volume",
+   "electrode potential"
   ],
   "answer_index": 1,
   "explanation": "It follows how well the solution carries current.",
@@ -4934,9 +4934,9 @@
   "difficulty": "easy",
   "question": "The conductance of a solution rises with:",
   "options": [
-   "pressure",
-   "light intensity",
    "viscosity",
+   "light intensity",
+   "pressure",
    "ion content"
   ],
   "answer_index": 3,
@@ -4966,9 +4966,9 @@
   "difficulty": "easy",
   "question": "Coulometry uses:",
   "options": [
-   "Beer's law",
-   "Stokes' law",
    "Raoult's law",
+   "Stokes' law",
+   "Beer's law",
    "Faraday law"
   ],
   "answer_index": 3,
@@ -4982,10 +4982,10 @@
   "difficulty": "easy",
   "question": "Polarography uses:",
   "options": [
-   "a platinum wire",
    "a silver electrode",
+   "a glass electrode",
    "dropping mercury",
-   "a glass electrode"
+   "a platinum wire"
   ],
   "answer_index": 2,
   "explanation": "A fresh mercury drop is the working surface.",
@@ -4998,9 +4998,9 @@
   "difficulty": "easy",
   "question": "The limiting current in polarography is set by:",
   "options": [
+   "The electrode area",
    "the pH value",
    "The temperature",
-   "The electrode area",
    "analyte diffusion"
   ],
   "answer_index": 3,
@@ -5014,8 +5014,8 @@
   "difficulty": "easy",
   "question": "Amperometry follows the:",
   "options": [
-   "potential at zero current",
    "cell conductance",
+   "potential at zero current",
    "cell current",
    "mass of deposit"
   ],
@@ -5031,9 +5031,9 @@
   "question": "A conductometric end point is found from the:",
   "options": [
    "lowest point of the curve",
-   "highest point of the curve",
+   "midpoint of the curve",
    "intersection of two lines",
-   "midpoint of the curve"
+   "highest point of the curve"
   ],
   "answer_index": 2,
   "explanation": "Two straight parts meet at the end point.",
@@ -5046,8 +5046,8 @@
   "difficulty": "easy",
   "question": "A potentiometric end point is the:",
   "options": [
-   "end of the run",
    "first drop of titrant",
+   "end of the run",
    "the potential jump",
    "middle of the titration"
   ],
@@ -5079,9 +5079,9 @@
   "question": "The Nernst equation gives the:",
   "options": [
    "conductance",
-   "diffusion rate",
+   "current density",
    "cell potential",
-   "current density"
+   "diffusion rate"
   ],
   "answer_index": 2,
   "explanation": "It relates potential to activity.",
@@ -5094,9 +5094,9 @@
   "difficulty": "easy",
   "question": "The standard hydrogen electrode has a potential of:",
   "options": [
-   "0.24 volt",
    "minus one volt",
    "one volt",
+   "0.24 volt",
    "zero"
   ],
   "answer_index": 3,
@@ -5110,10 +5110,10 @@
   "difficulty": "easy",
   "question": "An ion selective electrode responds to:",
   "options": [
-   "all ions equally",
+   "electrons",
    "protons",
    "one ion species",
-   "electrons"
+   "ions equally"
   ],
   "answer_index": 2,
   "explanation": "Its membrane is selective for one ion.",
@@ -5126,8 +5126,8 @@
   "difficulty": "medium",
   "question": "Why must the reference electrode potential stay constant?",
   "options": [
-   "the current must flow",
    "the salt bridge dries",
+   "the current must flow",
    "the solution must be stirred",
    "the reading is a difference"
   ],
@@ -5142,9 +5142,9 @@
   "difficulty": "medium",
   "question": "Why is a salt bridge needed?",
   "options": [
-   "It carries the current",
-   "it buffers the solution",
    "it heats the cell",
+   "it buffers the solution",
+   "It carries the current",
    "it joins without mixing"
   ],
   "answer_index": 3,
@@ -5174,10 +5174,10 @@
   "difficulty": "medium",
   "question": "Why is a pH electrode calibrated with two buffers?",
   "options": [
-   "the second cleans it",
-   "it has a slope and an offset",
    "one buffer is unstable",
-   "the second sets the temperature"
+   "it has a slope and an offset",
+   "the second sets the temperature",
+   "the second cleans it"
   ],
   "answer_index": 1,
   "explanation": "Two points fix both terms of the response.",
@@ -5190,8 +5190,8 @@
   "difficulty": "medium",
   "question": "Why does the glass electrode have a high resistance?",
   "options": [
-   "the salt bridge is long",
    "the electrode is small",
+   "the salt bridge is long",
    "the thin glass resists",
    "the solution is dilute"
   ],
@@ -5206,10 +5206,10 @@
   "difficulty": "medium",
   "question": "Why is potentiometric titration used for a coloured solution?",
   "options": [
-   "the dye fades with time",
+   "the pH must stay fixed",
    "the titration is faster",
    "dyes cannot be seen",
-   "the pH must stay fixed"
+   "the dye fades with time"
   ],
   "answer_index": 2,
   "explanation": "No indicator is needed at all.",
@@ -5222,10 +5222,10 @@
   "difficulty": "medium",
   "question": "Why does conductometric titration suit a dilute solution?",
   "options": [
-   "the potential is large",
+   "the indicator works there",
    "small changes show",
    "the electrode is small",
-   "the indicator works there"
+   "the potential is large"
   ],
   "answer_index": 1,
   "explanation": "Conductance still responds at low levels.",
@@ -5238,8 +5238,8 @@
   "difficulty": "medium",
   "question": "Why does conductance fall before the end point when acid is titrated with base?",
   "options": [
-   "the temperature falls",
    "the electrode polarises",
+   "the temperature falls",
    "the volume rises",
    "protons are used up"
   ],
@@ -5254,10 +5254,10 @@
   "difficulty": "medium",
   "question": "Why is alternating current used in conductometry?",
   "options": [
-   "the cell is smaller",
    "the current is safer",
+   "the solution is heated",
    "polarisation is low",
-   "the solution is heated"
+   "the cell is smaller"
   ],
   "answer_index": 2,
   "explanation": "Reversing current stops products building up.",
@@ -5287,9 +5287,9 @@
   "question": "Why is coulometry an absolute method?",
   "options": [
    "no standard is needed",
-   "the current is small",
+   "the electrode is inert",
    "the cell is closed",
-   "the electrode is inert"
+   "the current is small"
   ],
   "answer_index": 0,
   "explanation": "The charge alone gives the amount.",
@@ -5303,8 +5303,8 @@
   "question": "Why must current efficiency be 100% in coulometry?",
   "options": [
    "side reactions add charge",
-   "the solution would heat",
    "the cell would polarise",
+   "the solution would heat",
    "the electrode would dissolve"
   ],
   "answer_index": 0,
@@ -5319,9 +5319,9 @@
   "question": "Why is a supporting electrolyte added in polarography?",
   "options": [
    "it stops migration",
-   "it buffers the analyte",
    "it sharpens the wave",
-   "it cleans the electrode"
+   "it cleans the electrode",
+   "it buffers the analyte"
   ],
   "answer_index": 0,
   "explanation": "Migration is suppressed so diffusion controls.",
@@ -5350,9 +5350,9 @@
   "difficulty": "medium",
   "question": "Why is the dropping mercury electrode useful?",
   "options": [
+   "it needs no reference",
    "it is easily polarised",
    "It works in acid",
-   "it needs no reference",
    "each drop is fresh"
   ],
   "answer_index": 3,
@@ -5366,8 +5366,8 @@
   "difficulty": "medium",
   "question": "Why is the half wave potential useful?",
   "options": [
-   "it gives the temperature",
    "it gives the cell constant",
+   "it gives the temperature",
    "it identifies the analyte",
    "it gives the concentration"
   ],
@@ -5383,8 +5383,8 @@
   "question": "Why does a pH reading depend on temperature?",
   "options": [
    "the slope changes",
-   "the buffer evaporates",
    "the glass softens",
+   "the buffer evaporates",
    "the salt bridge dries"
   ],
   "answer_index": 0,
@@ -5398,10 +5398,10 @@
   "difficulty": "medium",
   "question": "Why is a combined electrode convenient?",
   "options": [
-   "it needs no calibration",
+   "it measures conductance",
    "both electrodes in one body",
    "it works without a junction",
-   "it measures conductance"
+   "it needs no calibration"
   ],
   "answer_index": 1,
   "explanation": "One body holds both half cells.",
@@ -5415,9 +5415,9 @@
   "question": "Why is the solution stirred in voltammetry?",
   "options": [
    "mass transport is faster",
+   "the pH is fixed",
    "the cell is cooled",
-   "the electrode is cleaned",
-   "the pH is fixed"
+   "the electrode is cleaned"
   ],
   "answer_index": 0,
   "explanation": "Stirring brings fresh analyte to the surface.",
@@ -5430,8 +5430,8 @@
   "difficulty": "medium",
   "question": "Why is a titration curve differentiated near the end point?",
   "options": [
-   "the electrode is faster",
    "the potential is larger",
+   "the electrode is faster",
    "the volume is smaller",
    "a sharper end point"
   ],
@@ -5478,10 +5478,10 @@
   "difficulty": "hard",
   "question": "A titration runs 200 s at 0.100 A. The charge passed is:",
   "options": [
-   "0.2 C",
-   "20 C",
    "2 C",
-   "2000 C"
+   "20 C",
+   "2000 C",
+   "0.2 C"
   ],
   "answer_index": 1,
   "explanation": "Charge is current times time.",
@@ -5495,9 +5495,9 @@
   "question": "A pH meter is recalibrated with buffers because the glass electrode:",
   "options": [
    "drifts with use",
+   "measures current",
    "absorbs light",
-   "needs a salt bridge",
-   "measures current"
+   "needs a salt bridge"
   ],
   "answer_index": 0,
   "explanation": "The asymmetric potential drifts, so buffers reset it.",
@@ -5526,9 +5526,9 @@
   "difficulty": "hard",
   "question": "A conductometric titration of a weak acid with a strong base shows:",
   "options": [
-   "a jump at the start",
    "no clear change",
    "a fall after the end point",
+   "a jump at the start",
    "a rise after the end point"
   ],
   "answer_index": 3,
@@ -5543,9 +5543,9 @@
   "question": "The junction potential comes from:",
   "options": [
    "different ion mobilities",
+   "a temperature gradient",
    "the electrode resistance",
-   "the applied current",
-   "a temperature gradient"
+   "the applied current"
   ],
   "answer_index": 0,
   "explanation": "Ions cross the boundary at different speeds.",
@@ -5574,10 +5574,10 @@
   "difficulty": "hard",
   "question": "A pH reading drifts because of:",
   "options": [
-   "a warm solution",
+   "a clean electrode",
    "a dry junction",
    "too much buffer",
-   "a clean electrode"
+   "a warm solution"
   ],
   "answer_index": 1,
   "explanation": "A blocked junction gives an unstable potential.",
@@ -5591,9 +5591,9 @@
   "question": "In the titration of chloride with silver nitrate the end point shows:",
   "options": [
    "a sharp jump",
-   "a small steady rise",
+   "a fall to zero",
    "no clear change",
-   "a fall to zero"
+   "a small steady rise"
   ],
   "answer_index": 0,
   "explanation": "Silver ion activity jumps sharply at equivalence.",
@@ -5606,8 +5606,8 @@
   "difficulty": "easy",
   "question": "Spectrophotometry measures the:",
   "options": [
-   "mass of a solid",
    "conductance",
+   "mass of a solid",
    "potential",
    "light absorbed"
   ],
@@ -5622,10 +5622,10 @@
   "difficulty": "easy",
   "question": "Absorbance is related to concentration by:",
   "options": [
-   "Stokes' law",
+   "the Nernst equation",
    "Beer's law",
    "Faraday's law",
-   "the Nernst equation"
+   "Stokes' law"
   ],
   "answer_index": 1,
   "explanation": "Absorbance rises with concentration and path.",
@@ -5638,8 +5638,8 @@
   "difficulty": "easy",
   "question": "The wavelength of maximum absorption is called:",
   "options": [
-   "the isosbestic point",
    "the baseline",
+   "the isosbestic point",
    "the cut off",
    "the lambda max"
   ],
@@ -5656,8 +5656,8 @@
   "options": [
    "zero absorbance",
    "the slit width",
-   "the wavelength",
-   "the path length"
+   "the path length",
+   "the wavelength"
   ],
   "answer_index": 0,
   "explanation": "It cancels the solvent and cell contribution.",
@@ -5671,8 +5671,8 @@
   "question": "A cell for UV work is made of:",
   "options": [
    "quartz",
-   "ordinary glass",
    "plastic",
+   "ordinary glass",
    "sodium chloride"
   ],
   "answer_index": 0,
@@ -5702,10 +5702,10 @@
   "difficulty": "easy",
   "question": "Cells for infrared work are made of:",
   "options": [
-   "glass",
-   "sodium chloride",
    "a plastic cuvette",
-   "quartz"
+   "sodium chloride",
+   "quartz",
+   "glass"
   ],
   "answer_index": 1,
   "explanation": "Salt windows transmit infrared radiation.",
@@ -5718,8 +5718,8 @@
   "difficulty": "easy",
   "question": "The absorbance of a solution is defined as the:",
   "options": [
-   "independent of path",
    "equal to transmittance",
+   "independent of path",
    "log I0 over I",
    "measured in volts"
   ],
@@ -5750,10 +5750,10 @@
   "difficulty": "easy",
   "question": "The path length of a standard cell is:",
   "options": [
+   "0.1 mm",
    "5 cm",
-   "10 cm",
    "1 cm",
-   "0.1 mm"
+   "10 cm"
   ],
   "answer_index": 2,
   "explanation": "A one centimetre cell is the usual standard.",
@@ -5766,9 +5766,9 @@
   "difficulty": "easy",
   "question": "UV and visible absorption comes from:",
   "options": [
-   "Ionisation",
    "molecular rotation",
    "nuclear spin",
+   "Ionisation",
    "electronic shifts"
   ],
   "answer_index": 3,
@@ -5799,9 +5799,9 @@
   "question": "A chromophore is:",
   "options": [
    "an absorber",
-   "a cell material",
+   "a solvent",
    "a detector",
-   "a solvent"
+   "a cell material"
   ],
   "answer_index": 0,
   "explanation": "It carries the electronic transition.",
@@ -5814,10 +5814,10 @@
   "difficulty": "easy",
   "question": "An auxochrome is a group that:",
   "options": [
-   "removes absorption",
+   "acts as a solvent",
    "acts as a filter",
    "shifts the band",
-   "acts as a solvent"
+   "removes absorption"
   ],
   "answer_index": 2,
   "explanation": "It alters the absorption of the chromophore.",
@@ -5831,9 +5831,9 @@
   "question": "A bathochromic shift is a move to:",
   "options": [
    "longer wavelength",
-   "shorter wavelength",
+   "zero absorbance",
    "no clear change",
-   "zero absorbance"
+   "shorter wavelength"
   ],
   "answer_index": 0,
   "explanation": "The band moves to the red end.",
@@ -5846,8 +5846,8 @@
   "difficulty": "easy",
   "question": "A hypsochromic shift is a move to:",
   "options": [
-   "longer wavelength",
    "higher absorbance",
+   "longer wavelength",
    "shorter wavelength",
    "a lower slit width"
   ],
@@ -5879,9 +5879,9 @@
   "question": "The detector in a UV spectrophotometer is usually:",
   "options": [
    "a phototube",
+   "a mercury lamp",
    "a prism",
-   "a thermocouple",
-   "a mercury lamp"
+   "a thermocouple"
   ],
   "answer_index": 0,
   "explanation": "It converts light into a current.",
@@ -5894,10 +5894,10 @@
   "difficulty": "easy",
   "question": "The visible source in a spectrophotometer is:",
   "options": [
-   "a Nernst glower",
+   "a deuterium lamp",
    "a tungsten lamp",
    "a hollow cathode",
-   "a deuterium lamp"
+   "a Nernst glower"
   ],
   "answer_index": 1,
   "explanation": "Tungsten covers the visible range.",
@@ -5910,10 +5910,10 @@
   "difficulty": "easy",
   "question": "The UV source in a spectrophotometer is:",
   "options": [
-   "a hollow cathode",
+   "a Nernst glower",
    "a tungsten lamp",
    "a deuterium lamp",
-   "a Nernst glower"
+   "a hollow cathode"
   ],
   "answer_index": 2,
   "explanation": "Deuterium gives continuous UV output.",
@@ -5926,9 +5926,9 @@
   "difficulty": "medium",
   "question": "Why is a blank measured first?",
   "options": [
-   "it fixes the slit",
-   "it sets the zero",
    "it cleans the cell",
+   "it sets the zero",
+   "it fixes the slit",
    "it warms the lamp"
   ],
   "answer_index": 1,
@@ -5943,9 +5943,9 @@
   "question": "Why are quartz cells used in the UV?",
   "options": [
    "glass cuts off UV",
-   "quartz is stronger",
    "glass is opaque",
-   "quartz resists scratching"
+   "quartz resists scratching",
+   "quartz is stronger"
   ],
   "answer_index": 0,
   "explanation": "Glass would absorb the measuring beam.",
@@ -5958,9 +5958,9 @@
   "difficulty": "medium",
   "question": "Why must a cell be free of fingerprints?",
   "options": [
-   "they scratch the glass",
-   "they warm the solution",
    "they change the pH",
+   "they warm the solution",
+   "they scratch the glass",
    "they scatter light"
   ],
   "answer_index": 3,
@@ -5974,10 +5974,10 @@
   "difficulty": "medium",
   "question": "Why is the wavelength of maximum absorption used?",
   "options": [
-   "the lamp is brightest there",
-   "sensitivity is highest",
    "the slit is widest there",
-   "the cell is clearest there"
+   "sensitivity is highest",
+   "the cell is clearest there",
+   "the lamp is brightest there"
   ],
   "answer_index": 1,
   "explanation": "The largest change per unit concentration is there.",
@@ -6006,9 +6006,9 @@
   "difficulty": "medium",
   "question": "Why is a calibration curve needed?",
   "options": [
-   "the lamp ages",
    "the slit drifts",
    "the cell varies",
+   "the lamp ages",
    "verify the law"
   ],
   "answer_index": 3,
@@ -6023,8 +6023,8 @@
   "question": "Why does a wide slit lower resolution?",
   "options": [
    "the cell heats",
-   "the detector saturates",
    "the lamp dims",
+   "the detector saturates",
    "a wide band passes"
   ],
   "answer_index": 3,
@@ -6039,9 +6039,9 @@
   "question": "Why is the isosbestic point useful?",
   "options": [
    "both forms absorb alike",
+   "it sets the blank",
    "it shows the path length",
-   "it gives the lambda max",
-   "it sets the blank"
+   "it gives the lambda max"
   ],
   "answer_index": 0,
   "explanation": "Two species absorb equally at that wavelength.",
@@ -6054,10 +6054,10 @@
   "difficulty": "medium",
   "question": "Why is IR used to identify a drug?",
   "options": [
-   "it measures the pH",
    "it gives the concentration",
+   "it gives the molar mass",
    "its fingerprint is unique",
-   "it gives the molar mass"
+   "it measures the pH"
   ],
   "answer_index": 2,
   "explanation": "The fingerprint region is characteristic.",
@@ -6070,9 +6070,9 @@
   "difficulty": "medium",
   "question": "Why are IR windows made of sodium chloride?",
   "options": [
-   "it is very strong",
-   "it passes IR",
    "it is insoluble",
+   "it passes IR",
+   "it is very strong",
    "it is not hygroscopic"
   ],
   "answer_index": 1,
@@ -6087,9 +6087,9 @@
   "question": "Why must water be kept out of IR cells?",
   "options": [
    "it ruins the salt",
+   "it is acidic",
    "it scatters light",
-   "it is volatile",
-   "it is acidic"
+   "it is volatile"
   ],
   "answer_index": 0,
   "explanation": "Water attacks salt windows and swamps the spectrum.",
@@ -6102,10 +6102,10 @@
   "difficulty": "medium",
   "question": "Why is a mull used for a solid in IR?",
   "options": [
-   "it dilutes the solid",
+   "it dissolves the solid",
    "it dries the solid",
    "it disperses the solid",
-   "it dissolves the solid"
+   "it dilutes the solid"
   ],
   "answer_index": 2,
   "explanation": "A paste gives a usable thin film.",
@@ -6120,8 +6120,8 @@
   "options": [
    "it cancels the drift",
    "it cools the lamp",
-   "it doubles the light",
-   "it sets the slit"
+   "it sets the slit",
+   "it doubles the light"
   ],
   "answer_index": 0,
   "explanation": "Both beams see the same lamp and solvent.",
@@ -6135,8 +6135,8 @@
   "question": "Why does stray light cause a negative deviation?",
   "options": [
    "the wavelength shifts",
-   "the cell heats",
    "absorbance is overestimated",
+   "the cell heats",
    "absorbance reads low"
   ],
   "answer_index": 3,
@@ -6151,8 +6151,8 @@
   "question": "Why is absorbance kept below about one?",
   "options": [
    "the lamp is dimmer",
-   "the detector saturates",
    "the cell is shorter",
+   "the detector saturates",
    "the error is smallest"
   ],
   "answer_index": 3,
@@ -6166,10 +6166,10 @@
   "difficulty": "medium",
   "question": "Why is a derivative spectrum used?",
   "options": [
-   "the lamp brightens",
-   "shifts stand out",
    "the absorbance rises",
-   "the cell shortens"
+   "shifts stand out",
+   "the cell shortens",
+   "the lamp brightens"
   ],
   "answer_index": 1,
   "explanation": "Slopes separate overlapping bands.",
@@ -6182,9 +6182,9 @@
   "difficulty": "medium",
   "question": "Why must the solvent be transparent at the chosen wavelength?",
   "options": [
-   "it would change the pH",
-   "it would scatter light",
    "it would dissolve the cell",
+   "it would scatter light",
+   "it would change the pH",
    "it adds absorbance"
   ],
   "answer_index": 3,
@@ -6200,8 +6200,8 @@
   "options": [
    "it gives the concentration",
    "it is unique",
-   "it is easy to read",
-   "it needs no reference"
+   "it needs no reference",
+   "it is easy to read"
   ],
   "answer_index": 1,
   "explanation": "The pattern identifies the substance.",
@@ -6215,9 +6215,9 @@
   "question": "Why is potassium bromide used for IR discs?",
   "options": [
    "it passes IR",
-   "it is a solvent",
+   "it dissolves the sample",
    "it is a detector",
-   "it dissolves the sample"
+   "it is a solvent"
   ],
   "answer_index": 0,
   "explanation": "Pressed KBr gives a clear IR window.",
@@ -6231,8 +6231,8 @@
   "question": "Why is absorbance additive in a mixture?",
   "options": [
    "each absorbs alone",
-   "the cell adds signal",
    "they react together",
+   "the cell adds signal",
    "the solvent absorbs"
   ],
   "answer_index": 0,
@@ -6246,10 +6246,10 @@
   "difficulty": "hard",
   "question": "A compound of molar absorptivity 1000 in a 1 cm cell gives an absorbance of 0.5. Its concentration is:",
   "options": [
-   "5 M",
+   "0.005 mol per litre",
    "0.0005 mol/L",
-   "0.5 M",
-   "0.005 mol per litre"
+   "5 M",
+   "0.5 M"
   ],
   "answer_index": 1,
   "explanation": "Concentration is absorbance over absorptivity times path.",
@@ -6262,9 +6262,9 @@
   "difficulty": "hard",
   "question": "An absorbance of 1.0 corresponds to a transmittance of:",
   "options": [
-   "1%",
-   "10%",
    "90%",
+   "10%",
+   "1%",
    "50%"
   ],
   "answer_index": 1,
@@ -6279,8 +6279,8 @@
   "question": "An absorbance of 2.0 corresponds to a transmittance of:",
   "options": [
    "1%",
-   "10%",
    "20%",
+   "10%",
    "0.1%"
   ],
   "answer_index": 0,
@@ -6294,8 +6294,8 @@
   "difficulty": "hard",
   "question": "If the concentration is doubled at the same path, the absorbance:",
   "options": [
-   "falls to zero",
    "halves",
+   "falls to zero",
    "doubles",
    "stays the same"
   ],
@@ -6310,10 +6310,10 @@
   "difficulty": "hard",
   "question": "A band at 10 micrometres has a wavenumber of:",
   "options": [
-   "10000 per cm",
+   "10 per cm",
    "1000 per cm",
    "100 per cm",
-   "10 per cm"
+   "10000 per cm"
   ],
   "answer_index": 1,
   "explanation": "Wavenumber is the reciprocal of the wavelength in cm.",
@@ -6328,8 +6328,8 @@
   "options": [
    "3300 per cm",
    "1700 per cm",
-   "1000 per cm",
-   "500 per cm"
+   "500 per cm",
+   "1000 per cm"
   ],
   "answer_index": 1,
   "explanation": "The carbonyl band sits near 1700 per cm.",
@@ -6342,10 +6342,10 @@
   "difficulty": "hard",
   "question": "The O-H stretch of an alcohol appears near:",
   "options": [
-   "1700 per cm",
+   "900 per cm",
    "3300 per cm",
    "2100 per cm",
-   "900 per cm"
+   "1700 per cm"
   ],
   "answer_index": 1,
   "explanation": "Hydroxyl absorbs high, around 3300 per cm.",
@@ -6358,9 +6358,9 @@
   "difficulty": "hard",
   "question": "A sample reads 0.200 absorbance and its concentration is halved. The new absorbance is:",
   "options": [
-   "0.200",
    "0.050",
    "0.400",
+   "0.200",
    "0.100"
   ],
   "answer_index": 3,
@@ -6391,8 +6391,8 @@
   "question": "A UV band shifts to longer wavelength on adding alkali. The group is:",
   "options": [
    "a phenol",
-   "an alkane",
    "an ether",
+   "an alkane",
    "a ketone"
   ],
   "answer_index": 0,
@@ -6406,10 +6406,10 @@
   "difficulty": "easy",
   "question": "Chromatography separates substances by:",
   "options": [
-   "Molecular weight",
+   "charge differences",
    "Boiling point",
    "two-phase partition",
-   "charge differences"
+   "Molecular weight"
   ],
   "answer_index": 2,
   "explanation": "Each solute divides between the two phases.",
@@ -6438,9 +6438,9 @@
   "difficulty": "easy",
   "question": "The mobile phase in TLC is:",
   "options": [
-   "the plate coating",
-   "the solvent",
    "the sample spot",
+   "the solvent",
+   "the plate coating",
    "the detector"
   ],
   "answer_index": 1,
@@ -6455,8 +6455,8 @@
   "question": "The Rf value is:",
   "options": [
    "solute distance over solvent distance",
-   "plate length over width",
    "peak area over height",
+   "plate length over width",
    "solvent distance over solute distance"
   ],
   "answer_index": 0,
@@ -6470,10 +6470,10 @@
   "difficulty": "easy",
   "question": "A high Rf means the solute:",
   "options": [
+   "stays at the origin",
    "does not dissolve",
-   "is not detected",
    "it moves fastest",
-   "stays at the origin"
+   "is not detected"
   ],
   "answer_index": 2,
   "explanation": "A large Rf means little retention on the layer.",
@@ -6486,9 +6486,9 @@
   "difficulty": "easy",
   "question": "In column chromatography the mobile phase:",
   "options": [
-   "is the detector",
    "is the sample",
    "fills the column bed",
+   "is the detector",
    "moves down the bed"
   ],
   "answer_index": 3,
@@ -6502,8 +6502,8 @@
   "difficulty": "easy",
   "question": "An HPLC system requires:",
   "options": [
-   "a gas cylinder",
    "a paper sheet",
+   "a gas cylinder",
    "a pump",
    "gravity flow"
   ],
@@ -6518,10 +6518,10 @@
   "difficulty": "easy",
   "question": "The usual detector in HPLC is:",
   "options": [
-   "a pH meter",
+   "a thermal block",
    "a UV detector",
-   "a flame",
-   "a thermal block"
+   "a pH meter",
+   "a flame"
   ],
   "answer_index": 1,
   "explanation": "Absorbance in the flow cell is commonest.",
@@ -6534,10 +6534,10 @@
   "difficulty": "easy",
   "question": "A sample for gas chromatography must be:",
   "options": [
-   "ionic",
+   "polymeric",
    "volatile",
-   "insoluble",
-   "polymeric"
+   "ionic",
+   "insoluble"
   ],
   "answer_index": 1,
   "explanation": "Only vapour can be carried by the gas.",
@@ -6550,9 +6550,9 @@
   "difficulty": "easy",
   "question": "The carrier gas in GC is:",
   "options": [
-   "the detector gas",
    "the sample",
    "the stationary phase",
+   "the detector gas",
    "the mobile phase"
   ],
   "answer_index": 3,
@@ -6566,10 +6566,10 @@
   "difficulty": "easy",
   "question": "The stationary phase in GC is:",
   "options": [
-   "a paper sheet",
    "a gel in water",
+   "a liquid in a tube",
    "a supported liquid",
-   "a liquid in a tube"
+   "a paper sheet"
   ],
   "answer_index": 2,
   "explanation": "A thin liquid film holds the analytes.",
@@ -6598,8 +6598,8 @@
   "difficulty": "easy",
   "question": "Resolution in chromatography is the:",
   "options": [
-   "area of a peak",
    "width of a peak",
+   "area of a peak",
    "height of a peak",
    "peak separation"
   ],
@@ -6614,9 +6614,9 @@
   "difficulty": "easy",
   "question": "The plate number measures:",
   "options": [
+   "detector sensitivity",
    "sample size",
    "flow rate",
-   "detector sensitivity",
    "column efficiency"
   ],
   "answer_index": 3,
@@ -6630,10 +6630,10 @@
   "difficulty": "easy",
   "question": "A tailing peak suggests:",
   "options": [
+   "a fast flow",
    "a small sample",
-   "a clean column",
    "active sites",
-   "a fast flow"
+   "a clean column"
   ],
   "answer_index": 2,
   "explanation": "Some sites hold the solute too long.",
@@ -6647,8 +6647,8 @@
   "question": "Normal phase HPLC uses:",
   "options": [
    "water",
-   "a gas",
    "a non-polar stationary phase",
+   "a gas",
    "a polar stationary phase"
   ],
   "answer_index": 3,
@@ -6662,10 +6662,10 @@
   "difficulty": "easy",
   "question": "Reverse phase HPLC uses:",
   "options": [
-   "an ion exchange resin",
-   "a non-polar packing",
    "a polar stationary phase",
-   "a gas"
+   "a non-polar packing",
+   "a gas",
+   "an ion exchange resin"
   ],
   "answer_index": 1,
   "explanation": "A non-polar packing with a polar solvent.",
@@ -6678,10 +6678,10 @@
   "difficulty": "easy",
   "question": "An internal standard is used to:",
   "options": [
-   "raise the pressure",
    "separate the peaks",
+   "clean the column",
    "correct injection",
-   "clean the column"
+   "raise the pressure"
   ],
   "answer_index": 2,
   "explanation": "It is added to every sample and standard.",
@@ -6712,8 +6712,8 @@
   "options": [
    "charge",
    "molecule size",
-   "polarity",
-   "boiling point"
+   "boiling point",
+   "polarity"
   ],
   "answer_index": 1,
   "explanation": "Large molecules cannot enter the pores.",
@@ -6726,10 +6726,10 @@
   "difficulty": "medium",
   "question": "Why is the stationary phase finely divided?",
   "options": [
-   "it settles faster",
+   "it absorbs light",
    "it packs tighter",
    "fast transfer",
-   "it absorbs light"
+   "it settles faster"
   ],
   "answer_index": 2,
   "explanation": "A large area gives fast, sharp transfer.",
@@ -6743,9 +6743,9 @@
   "question": "Why must a TLC spot be small?",
   "options": [
    "a big spot blurs it",
+   "it hides the solvent",
    "it overloads the plate",
-   "it runs off the edge",
-   "it hides the solvent"
+   "it runs off the edge"
   ],
   "answer_index": 0,
   "explanation": "A wide starting spot gives a wide final spot.",
@@ -6775,9 +6775,9 @@
   "question": "Why is the solvent front marked at once?",
   "options": [
    "it dries off",
-   "it moves the spot",
    "it stains the plate",
-   "it changes the Rf"
+   "it changes the Rf",
+   "it moves the spot"
   ],
   "answer_index": 0,
   "explanation": "The front fades as the solvent dries.",
@@ -6790,10 +6790,10 @@
   "difficulty": "medium",
   "question": "Why is a locating agent used in TLC?",
   "options": [
+   "the sample is ionic",
    "the solvent is volatile",
-   "the plate is dirty",
    "spots may not absorb UV",
-   "the sample is ionic"
+   "the plate is dirty"
   ],
   "answer_index": 2,
   "explanation": "Colourless spots must be made visible.",
@@ -6806,10 +6806,10 @@
   "difficulty": "medium",
   "question": "Why is the flow rate controlled in HPLC?",
   "options": [
-   "the sample dissolves",
+   "the column cools",
    "steady retention",
-   "the detector needs it",
-   "the column cools"
+   "the sample dissolves",
+   "the detector needs it"
   ],
   "answer_index": 1,
   "explanation": "A steady flow gives steady retention times.",
@@ -6823,9 +6823,9 @@
   "question": "Why is column temperature controlled in GC?",
   "options": [
    "the gas expands",
-   "the sample melts",
+   "the detector needs it",
    "retention shifts",
-   "the detector needs it"
+   "the sample melts"
   ],
   "answer_index": 2,
   "explanation": "Partition changes with temperature.",
@@ -6838,9 +6838,9 @@
   "difficulty": "medium",
   "question": "Why is a guard column fitted?",
   "options": [
-   "it raises the pressure",
-   "it guards the column",
    "it sharpens the peaks",
+   "it guards the column",
+   "it raises the pressure",
    "it cleans the solvent"
   ],
   "answer_index": 1,
@@ -6854,9 +6854,9 @@
   "difficulty": "medium",
   "question": "Why is the sample filtered before injection?",
   "options": [
-   "the detector saturates",
-   "particles block the bed",
    "the sample is too dilute",
+   "particles block the bed",
+   "the detector saturates",
    "the solvent evaporates"
   ],
   "answer_index": 1,
@@ -6886,10 +6886,10 @@
   "difficulty": "medium",
   "question": "Why does a smaller particle size improve efficiency?",
   "options": [
-   "the pressure falls",
+   "the solvent is saved",
    "the peaks widen",
    "transfer is faster",
-   "the solvent is saved"
+   "the pressure falls"
   ],
   "answer_index": 2,
   "explanation": "Shorter diffusion paths give sharper peaks.",
@@ -6902,9 +6902,9 @@
   "difficulty": "medium",
   "question": "Why does a longer column improve resolution?",
   "options": [
+   "the pressure falls",
    "the detector is closer",
    "the sample is smaller",
-   "the pressure falls",
    "more plates are gained"
   ],
   "answer_index": 3,
@@ -6918,9 +6918,9 @@
   "difficulty": "medium",
   "question": "Why is peak area used rather than height?",
   "options": [
-   "area needs no calibration",
-   "height is more sensitive",
    "height is easier to read",
+   "height is more sensitive",
+   "area needs no calibration",
    "broadening changes height"
   ],
   "answer_index": 3,
@@ -6934,10 +6934,10 @@
   "difficulty": "medium",
   "question": "Why is an internal standard better than an external one?",
   "options": [
-   "it sharpens the peaks",
+   "it needs no detector",
    "it cancels injection",
    "it corrects the blank",
-   "it needs no detector"
+   "it sharpens the peaks"
   ],
   "answer_index": 1,
   "explanation": "Both analyte and standard see the same injection.",
@@ -6951,8 +6951,8 @@
   "question": "Why is split injection used in GC?",
   "options": [
    "the column is long",
-   "the gas is expensive",
    "the detector is slow",
+   "the gas is expensive",
    "column overload"
   ],
   "answer_index": 3,
@@ -6966,10 +6966,10 @@
   "difficulty": "medium",
   "question": "Why is a flame ionisation detector common in GC?",
   "options": [
+   "it needs no gas",
    "it tolerates water",
-   "it works in water",
    "it sees organics",
-   "it needs no gas"
+   "it works in water"
   ],
   "answer_index": 2,
   "explanation": "Most drug molecules burn to give ions.",
@@ -6982,10 +6982,10 @@
   "difficulty": "medium",
   "question": "Why does a broad peak suggest poor packing?",
   "options": [
-   "the sample is small",
+   "the flow is fast",
    "transfer is slow",
    "the detector is slow",
-   "the flow is fast"
+   "the sample is small"
   ],
   "answer_index": 1,
   "explanation": "Slow transfer between phases widens the band.",
@@ -7000,8 +7000,8 @@
   "options": [
    "solvent strength rises",
    "the flow stops",
-   "the sample is filtered",
-   "the column cools"
+   "the column cools",
+   "the sample is filtered"
   ],
   "answer_index": 0,
   "explanation": "A stronger solvent later in the run elutes the rest.",
@@ -7030,9 +7030,9 @@
   "difficulty": "medium",
   "question": "Why is a small injection volume used?",
   "options": [
-   "the run takes longer",
-   "the peaks stay sharp",
    "the column is short",
+   "the peaks stay sharp",
+   "the run takes longer",
    "the pump is weak"
   ],
   "answer_index": 1,
@@ -7047,9 +7047,9 @@
   "question": "A spot moves 3 cm while the solvent moves 12 cm. The Rf is:",
   "options": [
    "0.25",
-   "4.0",
    "0.75",
-   "0.50"
+   "0.50",
+   "4.0"
   ],
   "answer_index": 0,
   "explanation": "Three over twelve is one quarter.",
@@ -7063,8 +7063,8 @@
   "question": "A compound has a retention time of 5 min and the void time is 1 min. The adjusted retention is:",
   "options": [
    "4 min",
-   "1 min",
    "5 min",
+   "1 min",
    "6 min"
   ],
   "answer_index": 0,
@@ -7079,8 +7079,8 @@
   "question": "A resolution of 1.5 means the peaks are:",
   "options": [
    "merged together",
-   "overlapping badly",
    "identical in size",
+   "overlapping badly",
    "fully separated"
   ],
   "answer_index": 3,
@@ -7095,9 +7095,9 @@
   "question": "When a peak broadens, the plate number:",
   "options": [
    "falls",
+   "stays the same",
    "rises",
-   "doubles",
-   "stays the same"
+   "doubles"
   ],
   "answer_index": 0,
   "explanation": "Plates are inversely related to peak width.",
@@ -7112,8 +7112,8 @@
   "options": [
    "not resolved",
    "is overloaded",
-   "has resolved them",
-   "is too long"
+   "is too long",
+   "has resolved them"
   ],
   "answer_index": 0,
   "explanation": "The spots overlap almost completely.",
@@ -7127,8 +7127,8 @@
   "question": "In reverse phase HPLC a more polar compound elutes:",
   "options": [
    "earlier",
-   "very late",
    "With the void volume",
+   "very late",
    "later"
   ],
   "answer_index": 0,
@@ -7144,8 +7144,8 @@
   "options": [
    "shortens retention",
    "ruins the column",
-   "stops the flow",
-   "lengthens retention"
+   "lengthens retention",
+   "stops the flow"
   ],
   "answer_index": 0,
   "explanation": "Higher heat gives faster partitioning into the gas.",
@@ -7158,9 +7158,9 @@
   "difficulty": "hard",
   "question": "A tailing peak on a good column suggests:",
   "options": [
-   "a fast flow",
-   "active sites",
    "a clean system",
+   "active sites",
+   "a fast flow",
    "a small sample"
   ],
   "answer_index": 1,
@@ -7175,9 +7175,9 @@
   "question": "The capacity factor is the ratio of:",
   "options": [
    "adjusted to void time",
-   "flow to pressure",
    "column length to width",
-   "peak height to area"
+   "peak height to area",
+   "flow to pressure"
   ],
   "answer_index": 0,
   "explanation": "It compares retained time with the void time.",
@@ -7191,8 +7191,8 @@
   "question": "The HPLC pump pressure rises sharply. The likely cause is:",
   "options": [
    "a blocked frit",
-   "a large sample",
    "a cold solvent",
+   "a large sample",
    "a fast flow rate"
   ],
   "answer_index": 0,
@@ -7206,10 +7206,10 @@
   "difficulty": "easy",
   "question": "Quality control in an analytical laboratory means:",
   "options": [
-   "buying the reagents",
    "hiring and training the staff",
+   "planning the sales work",
    "checking against limits",
-   "planning the sales work"
+   "buying the reagents"
   ],
   "answer_index": 2,
   "explanation": "Quality control compares each result with a set limit.",
@@ -7222,9 +7222,9 @@
   "difficulty": "easy",
   "question": "The accuracy of an analytical method is its:",
   "options": [
+   "range of the calibration",
    "spread of repeated results",
    "speed of the whole run",
-   "range of the calibration",
    "nearness to the truth"
   ],
   "answer_index": 3,
@@ -7238,10 +7238,10 @@
   "difficulty": "easy",
   "question": "The precision of a method describes the:",
   "options": [
-   "slope of the curve",
-   "agreement among repeats",
    "closeness to the true value",
-   "limit of detection"
+   "agreement among repeats",
+   "limit of detection",
+   "slope of the curve"
   ],
   "answer_index": 1,
   "explanation": "Precision is the agreement between replicate results.",
@@ -7254,10 +7254,10 @@
   "difficulty": "easy",
   "question": "A method that repeats the same wrong value every time is:",
   "options": [
-   "neither accurate nor precise",
    "random in its error",
+   "accurate and precise",
    "precise but biased",
-   "accurate and precise"
+   "neither accurate nor precise"
   ],
   "answer_index": 2,
   "explanation": "Repeats agree, so it is precise, but the value is off.",
@@ -7271,9 +7271,9 @@
   "question": "The specificity of a method is its ability to:",
   "options": [
    "measure the analyte alone",
-   "detect very tiny amounts",
-   "measure every component present",
-   "work on any instrument"
+   "work on any instrument",
+   "measure the components present",
+   "detect very tiny amounts"
   ],
   "answer_index": 0,
   "explanation": "A specific method responds to the analyte and nothing else.",
@@ -7286,9 +7286,9 @@
   "difficulty": "easy",
   "question": "The linearity of a method refers to its:",
   "options": [
-   "purity of the solvent",
-   "a straight plot",
    "speed of the run",
+   "a straight plot",
+   "purity of the solvent",
    "number of analysts used"
   ],
   "answer_index": 1,
@@ -7304,8 +7304,8 @@
   "options": [
    "column temperature window",
    "the usable span",
-   "highest peak height seen",
-   "number of replicates run"
+   "number of replicates run",
+   "highest peak height seen"
   ],
   "answer_index": 1,
   "explanation": "The range spans the concentrations the method handles.",
@@ -7318,10 +7318,10 @@
   "difficulty": "easy",
   "question": "The detection limit of a method is the:",
   "options": [
-   "lowest amount measured reliably",
+   "average of the blank runs",
    "highest amount tolerated",
    "lowest amount that is detected",
-   "average of the blank runs"
+   "lowest amount measured reliably"
   ],
   "answer_index": 2,
   "explanation": "Detection limit is the smallest amount giving a signal.",
@@ -7334,8 +7334,8 @@
   "difficulty": "easy",
   "question": "The quantitation limit of a method is the:",
   "options": [
-   "highest amount tolerated",
    "average of the blank runs",
+   "highest amount tolerated",
    "Lowest amount detected",
    "lowest amount measured well"
   ],
@@ -7366,10 +7366,10 @@
   "difficulty": "easy",
   "question": "Ruggedness of a method is tested by changing the:",
   "options": [
-   "analyte being measured",
+   "size of the sample",
    "detector wavelength used",
    "analyst and the day",
-   "size of the sample"
+   "analyte being measured"
   ],
   "answer_index": 2,
   "explanation": "Ruggedness looks at analyst, day and laboratory.",
@@ -7400,8 +7400,8 @@
   "options": [
    "check the analyst's skill",
    "correct for background",
-   "raise the signal height",
-   "measure the column length"
+   "measure the column length",
+   "raise the signal height"
   ],
   "answer_index": 1,
   "explanation": "The blank shows the background signal to subtract.",
@@ -7430,8 +7430,8 @@
   "difficulty": "easy",
   "question": "A point outside the action limit on a control chart means the:",
   "options": [
-   "chart is now void",
    "run is acceptable",
+   "chart is now void",
    "run rejected",
    "mean has not moved"
   ],
@@ -7446,10 +7446,10 @@
   "difficulty": "easy",
   "question": "In quality control the mean is found by:",
   "options": [
-   "counting the repeats",
+   "taking the middle value",
    "sum over the count",
    "ranking the values",
-   "taking the middle value"
+   "counting the repeats"
   ],
   "answer_index": 1,
   "explanation": "The mean is the sum divided by the count.",
@@ -7495,9 +7495,9 @@
   "question": "The relative standard deviation is the:",
   "options": [
    "SD as a percent of the mean",
-   "slope of the calibration",
    "mean divided by the median",
-   "spread divided by the sample size"
+   "spread divided by the sample size",
+   "slope of the calibration"
   ],
   "answer_index": 0,
   "explanation": "It expresses the spread as a percentage of the mean.",
@@ -7510,10 +7510,10 @@
   "difficulty": "easy",
   "question": "The degrees of freedom for n replicates about a mean are:",
   "options": [
-   "twice the number n",
    "n plus one",
+   "the square root of n",
    "n minus one",
-   "the square root of n"
+   "twice the number n"
   ],
   "answer_index": 2,
   "explanation": "One degree is lost for each mean calculated.",
@@ -7543,8 +7543,8 @@
   "question": "A recovery study mainly assesses the:",
   "options": [
    "linearity",
-   "detection limit",
    "precision",
+   "detection limit",
    "accuracy"
   ],
   "answer_index": 3,
@@ -7559,9 +7559,9 @@
   "question": "Repeatability means the same analyst working on the:",
   "options": [
    "same day in one run",
-   "different instruments",
    "different laboratories",
-   "different days"
+   "different days",
+   "different instruments"
   ],
   "answer_index": 0,
   "explanation": "Repeatability is a short interval with one analyst.",
@@ -7574,10 +7574,10 @@
   "difficulty": "medium",
   "question": "Intermediate precision covers changes in:",
   "options": [
-   "the same sample vial",
    "one single run",
+   "two separate laboratories",
    "days and analysts",
-   "two separate laboratories"
+   "the same sample vial"
   ],
   "answer_index": 2,
   "explanation": "It covers variation within one laboratory over time.",
@@ -7590,9 +7590,9 @@
   "difficulty": "medium",
   "question": "Reproducibility of a method is tested:",
   "options": [
-   "within one run",
-   "on one column",
    "by one analyst",
+   "on one column",
+   "within one run",
    "between labs"
   ],
   "answer_index": 3,
@@ -7608,7 +7608,7 @@
   "options": [
    "For new columns",
    "before each run",
-   "once every year",
+   "once in a validation cycle",
    "after full validation"
   ],
   "answer_index": 1,
@@ -7623,9 +7623,9 @@
   "question": "System suitability testing includes the:",
   "options": [
    "peak resolution",
-   "stability of the drug",
+   "fill weight of the unit",
    "hardness of the tablet",
-   "fill weight of the unit"
+   "stability of the drug"
   ],
   "answer_index": 0,
   "explanation": "Resolution, tailing and repeatability are typical checks.",
@@ -7640,8 +7640,8 @@
   "options": [
    "mean values",
    "medians",
-   "variances",
-   "correlation coefficients"
+   "correlation coefficients",
+   "variances"
   ],
   "answer_index": 0,
   "explanation": "The t-test judges a difference between two means.",
@@ -7686,8 +7686,8 @@
   "difficulty": "medium",
   "question": "A significant F value in the F-test means the:",
   "options": [
-   "means are equal",
    "slope is zero",
+   "means are equal",
    "data are normal",
    "spread differs"
   ],
@@ -7702,10 +7702,10 @@
   "difficulty": "medium",
   "question": "In a regression line the slope shows the:",
   "options": [
+   "value of the blank",
    "random error of the run",
-   "number of points plotted",
    "response per unit",
-   "value of the blank"
+   "number of points plotted"
   ],
   "answer_index": 2,
   "explanation": "The slope is the change in response per unit change.",
@@ -7718,10 +7718,10 @@
   "difficulty": "medium",
   "question": "A correlation coefficient near one means the plot is:",
   "options": [
-   "clearly curved",
+   "not usable",
    "nearly straight",
-   "scattered widely",
-   "not usable"
+   "clearly curved",
+   "scattered widely"
   ],
   "answer_index": 1,
   "explanation": "Values near one mean a close straight-line fit.",
@@ -7735,9 +7735,9 @@
   "question": "The y-intercept of a calibration line shows the:",
   "options": [
    "blank response",
-   "precision of the run",
    "slope of the line",
-   "sample size"
+   "sample size",
+   "precision of the run"
   ],
   "answer_index": 0,
   "explanation": "The intercept is the response at zero concentration.",
@@ -7751,8 +7751,8 @@
   "question": "The number of significant figures should reflect the:",
   "options": [
    "size of the sample",
-   "number of analysts",
    "time of the run",
+   "number of analysts",
    "data precision"
   ],
   "answer_index": 3,
@@ -7767,8 +7767,8 @@
   "question": "An out-of-specification result must be:",
   "options": [
    "investigated at once",
-   "reported as it stands",
    "deleted from the file",
+   "reported as it stands",
    "averaged with a repeat"
   ],
   "answer_index": 0,
@@ -7783,9 +7783,9 @@
   "question": "Forced degradation studies show that a method is:",
   "options": [
    "stability shown",
-   "easy to write",
+   "fast to run",
    "robust to light",
-   "fast to run"
+   "easy to write"
   ],
   "answer_index": 0,
   "explanation": "The method must separate the drug from its degradants.",
@@ -7799,9 +7799,9 @@
   "question": "A certified reference material provides:",
   "options": [
    "traceability",
+   "a faster run",
    "a smaller sample",
-   "a cleaner blank",
-   "a faster run"
+   "a cleaner blank"
   ],
   "answer_index": 0,
   "explanation": "Certified material ties results to a stated value.",
@@ -7814,9 +7814,9 @@
   "difficulty": "medium",
   "question": "A reagent blank corrects for:",
   "options": [
+   "the analyst's skill",
    "the column length",
    "the sample weight",
-   "the analyst's skill",
    "solvent impurities"
   ],
   "answer_index": 3,
@@ -7846,10 +7846,10 @@
   "difficulty": "hard",
   "question": "An assay method gives a different result when the mobile phase pH is nudged. The method lacks:",
   "options": [
+   "linearity",
    "specificity",
-   "range",
    "robustness",
-   "linearity"
+   "range"
   ],
   "answer_index": 2,
   "explanation": "Robustness is the resistance to small deliberate changes.",
@@ -7863,9 +7863,9 @@
   "question": "Two analysts get means that differ while their variances agree. The proper test is the:",
   "options": [
    "control chart",
-   "F-test",
+   "Q-test",
    "t-test",
-   "Q-test"
+   "F-test"
   ],
   "answer_index": 2,
   "explanation": "Comparing means calls for the t-test.",
@@ -7878,9 +7878,9 @@
   "difficulty": "hard",
   "question": "A calibration line has a large positive intercept. The likely cause is:",
   "options": [
-   "too few points",
    "a fast flow rate",
    "a short column",
+   "too few points",
    "a dirty blank"
   ],
   "answer_index": 3,
@@ -7894,10 +7894,10 @@
   "difficulty": "hard",
   "question": "Precision is checked at the quantitation limit because the:",
   "options": [
-   "blank is absent there",
+   "slope is steepest there",
    "signal is weak there",
    "range is widest there",
-   "slope is steepest there"
+   "blank is absent there"
   ],
   "answer_index": 1,
   "explanation": "A weak signal makes low-level results scatter more.",
@@ -7926,10 +7926,10 @@
   "difficulty": "hard",
   "question": "In a paired t-test the degrees of freedom are the:",
   "options": [
-   "pairs plus one",
+   "pairs squared",
    "twice the pairs",
    "pairs minus one",
-   "pairs squared"
+   "pairs plus one"
   ],
   "answer_index": 2,
   "explanation": "Each pair gives one difference, and one degree is lost.",
@@ -7959,8 +7959,8 @@
   "question": "A method validated only for a limit test needs:",
   "options": [
    "specificity and LOD",
-   "linearity and range",
    "accuracy and range",
+   "linearity and range",
    "Robustness"
   ],
   "answer_index": 0,
@@ -7974,10 +7974,10 @@
   "difficulty": "hard",
   "question": "Reported results should be rounded:",
   "options": [
-   "at every step",
-   "at the end only",
    "before averaging",
-   "to whole numbers"
+   "at the end only",
+   "to whole numbers",
+   "at the intermediate steps"
   ],
   "answer_index": 1,
   "explanation": "Rounding at the end avoids carrying an error forward.",
@@ -7991,8 +7991,8 @@
   "question": "Two methods agree in mean but differ in scatter. The proper test is the:",
   "options": [
    "t-test",
-   "Q-test",
    "recovery study",
+   "Q-test",
    "F-test"
   ],
   "answer_index": 3,

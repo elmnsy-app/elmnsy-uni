@@ -6,10 +6,10 @@
   "difficulty": "easy",
   "question": "Preformulation is the study of:",
   "options": [
+   "the packaging material that is chosen",
    "the patient's response to the dose",
-   "the finished tablet as it is sold",
    "the drug substance on its own",
-   "the packaging material that is chosen"
+   "the finished tablet as it is sold"
   ],
   "answer_index": 2,
   "explanation": "Preformulation characterises the drug before excipients are chosen.",
@@ -70,10 +70,10 @@
   "difficulty": "easy",
   "question": "A hydrate of a drug contains:",
   "options": [
-   "water held in the tablet pores",
    "water taken up by the packaging",
+   "water added as a granulating fluid",
    "water built into the crystal lattice",
-   "water added as a granulating fluid"
+   "water held in the tablet pores"
   ],
   "answer_index": 2,
   "explanation": "Water of crystallisation sits in the lattice.",
@@ -214,10 +214,10 @@
   "difficulty": "easy",
   "question": "Which technique measures particle size?",
   "options": [
-   "Karl Fischer titration of water",
+   "X-ray powder diffraction of the lattice",
    "laser diffraction of the powder",
-   "differential scanning calorimetry",
-   "X-ray powder diffraction of the lattice"
+   "Karl Fischer titration of water",
+   "differential scanning calorimetry"
   ],
   "answer_index": 1,
   "explanation": "Laser diffraction sizes particles from scattered light.",
@@ -262,9 +262,9 @@
   "difficulty": "easy",
   "question": "Which technique screens drug-excipient compatibility?",
   "options": [
-   "a friability test on the tablets",
    "a sieve analysis of the blend",
    "an angle of repose measurement",
+   "a friability test on the tablets",
    "DSC on the physical mixture"
   ],
   "answer_index": 3,
@@ -294,9 +294,9 @@
   "difficulty": "easy",
   "question": "Which of these is a crystal habit?",
   "options": [
-   "a hydrate of the drug substance",
    "a polymorph of the drug form",
    "a solvate of the drug substance",
+   "a hydrate of the drug substance",
    "a long needle shaped crystal habit"
   ],
   "answer_index": 3,
@@ -343,9 +343,9 @@
   "question": "Why is the amorphous form avoided in a stable tablet?",
   "options": [
    "it may convert on storage",
+   "it may flow too freely in the press",
    "it may dissolve far too fast",
-   "it may compress into too hard a core",
-   "it may flow too freely in the press"
+   "it may compress into too hard a core"
   ],
   "answer_index": 0,
   "explanation": "The metastable form can crystallise with time.",
@@ -374,10 +374,10 @@
   "difficulty": "medium",
   "question": "Why is a drug's log P useful in tablet design?",
   "options": [
-   "it predicts the hardness of the tablet",
    "it predicts the crystal habit",
+   "it predicts the batch yield",
    "it predicts membrane passage",
-   "it predicts the batch yield"
+   "it predicts the hardness of the tablet"
   ],
   "answer_index": 2,
   "explanation": "log P shows how readily the drug crosses lipid barriers.",
@@ -407,9 +407,9 @@
   "question": "Why is a glidant added to a cohesive powder?",
   "options": [
    "to lower the particle friction",
-   "to speed up disintegration",
    "to raise the weight of the dose",
-   "to bind particles in granules"
+   "to bind particles in granules",
+   "to speed up disintegration"
   ],
   "answer_index": 0,
   "explanation": "A glidant coats particles and reduces friction between them.",
@@ -423,9 +423,9 @@
   "question": "Why is bulk density measured before capsule filling?",
   "options": [
    "it predicts the fill weight",
-   "it predicts dissolution time",
    "it predicts the batch assay",
-   "it predicts the drug release rate"
+   "it predicts the drug release rate",
+   "it predicts dissolution time"
   ],
   "answer_index": 0,
   "explanation": "Volume per unit mass sets how much powder fits the shell.",
@@ -438,9 +438,9 @@
   "difficulty": "medium",
   "question": "Why is a drug's pKa compared with gut pH?",
   "options": [
-   "it sets the size of the dose",
    "it sets the powder flow rate",
    "it sets the crystal habit",
+   "it sets the size of the dose",
    "it sets the ionised fraction"
   ],
   "answer_index": 3,
@@ -502,10 +502,10 @@
   "difficulty": "medium",
   "question": "Why is flow judged from the angle of repose?",
   "options": [
-   "it shows the crystal water",
-   "it shows inter-particle friction",
    "it shows the particle density",
-   "it shows the crystal size"
+   "it shows inter-particle friction",
+   "it shows the crystal size",
+   "it shows the crystal water"
   ],
   "answer_index": 1,
   "explanation": "Friction between particles sets the slope of the heap.",
@@ -534,10 +534,10 @@
   "difficulty": "medium",
   "question": "Why is solubility measured at several pH values?",
   "options": [
-   "the powder flow rate varies",
+   "the particle size varies",
    "the ionised fraction varies",
-   "the crystal habit varies",
-   "the particle size varies"
+   "the powder flow rate varies",
+   "the crystal habit varies"
   ],
   "answer_index": 1,
   "explanation": "Ionisation, and so solubility, changes with pH.",
@@ -662,10 +662,10 @@
   "difficulty": "hard",
   "question": "A tablet of an amorphous drug loses dissolution on storage because the drug:",
   "options": [
-   "oxidises in the presence of air",
-   "crystallises in the tablet",
    "sublimes from the surface",
-   "hydrolyses in residual water"
+   "crystallises in the tablet",
+   "hydrolyses in residual water",
+   "oxidises in the presence of air"
   ],
   "answer_index": 1,
   "explanation": "Conversion to the crystal lowers the energy and the rate.",
@@ -678,9 +678,9 @@
   "difficulty": "hard",
   "question": "A powder with a high Carr's index is:",
   "options": [
+   "freely flowing in the hopper",
    "thermally stable on heating",
    "highly soluble in water",
-   "freely flowing in the hopper",
    "poorly flowing in the hopper"
   ],
   "answer_index": 3,
@@ -727,9 +727,9 @@
   "question": "Which pair of properties best predicts a drug's absorption?",
   "options": [
    "solubility and permeability",
+   "particle size and shape",
    "hardness and friability",
-   "density and flow of the powder",
-   "particle size and shape"
+   "density and flow of the powder"
   ],
   "answer_index": 0,
   "explanation": "The biopharmaceutical class uses these two properties.",
@@ -791,9 +791,9 @@
   "question": "The dose is only a few micrograms. Preformulation must consider:",
   "options": [
    "content uniformity of the blend",
+   "the bulk density of the blend",
    "the flow of the granule",
-   "the hardness of the tablet core",
-   "the bulk density of the blend"
+   "the hardness of the tablet core"
   ],
   "answer_index": 0,
   "explanation": "A very small dose is hard to mix evenly through the powder.",
@@ -806,9 +806,9 @@
   "difficulty": "easy",
   "question": "Which tablet is dissolved in water before it is taken?",
   "options": [
-   "an enteric coated tablet",
    "a sublingual tablet",
    "a chewable tablet",
+   "an enteric coated tablet",
    "an effervescent tablet"
   ],
   "answer_index": 3,
@@ -870,10 +870,10 @@
   "difficulty": "easy",
   "question": "Which excipient glues powder particles together?",
   "options": [
+   "a disintegrant",
    "a lubricant",
-   "a glidant",
    "a binder",
-   "a disintegrant"
+   "a glidant"
   ],
   "answer_index": 2,
   "explanation": "A binder holds particles in the granule and the tablet.",
@@ -902,10 +902,10 @@
   "difficulty": "easy",
   "question": "Which excipient reduces friction at the die wall?",
   "options": [
-   "a binder",
    "a diluent",
+   "a disintegrant",
    "a lubricant",
-   "a disintegrant"
+   "a binder"
   ],
   "answer_index": 2,
   "explanation": "Lubricants lower friction between tablet and die.",
@@ -918,9 +918,9 @@
   "difficulty": "easy",
   "question": "Which excipient improves the flow of a blend?",
   "options": [
-   "a sweetener",
    "a disintegrant",
    "a binder",
+   "a sweetener",
    "a glidant"
   ],
   "answer_index": 3,
@@ -951,9 +951,9 @@
   "question": "Wet granulation uses:",
   "options": [
    "a granulating liquid",
+   "a direct compression blend",
    "a dry slugging step",
-   "a roller compaction step",
-   "a direct compression blend"
+   "a roller compaction step"
   ],
   "answer_index": 0,
   "explanation": "A liquid binder solution wets and agglomerates the powder.",
@@ -1030,9 +1030,9 @@
   "difficulty": "easy",
   "question": "The upper punch of a tablet press:",
   "options": [
-   "pushes the tablet out",
    "closes the die from below",
    "feeds the die with powder",
+   "pushes the tablet out",
    "enters the die from above"
   ],
   "answer_index": 3,
@@ -1046,10 +1046,10 @@
   "difficulty": "easy",
   "question": "The die of a tablet press:",
   "options": [
-   "sets the hopper level",
    "sets the compression force",
+   "sets the turret speed",
    "sets the tablet diameter",
-   "sets the turret speed"
+   "sets the hopper level"
   ],
   "answer_index": 2,
   "explanation": "The bore of the die fixes the tablet width.",
@@ -1174,10 +1174,10 @@
   "difficulty": "medium",
   "question": "Why is precompression used on a rotary press?",
   "options": [
-   "to raise the weight of the tablet",
    "to warm the punch faces",
+   "to lower the dose in the die",
    "to remove air from the powder bed",
-   "to lower the dose in the die"
+   "to raise the weight of the tablet"
   ],
   "answer_index": 2,
   "explanation": "A light first squeeze lets trapped air escape.",
@@ -1190,10 +1190,10 @@
   "difficulty": "medium",
   "question": "Why does entrapped air cause capping?",
   "options": [
+   "it dries the granule too far",
    "it reacts with the drug",
-   "it melts the binder in the core",
    "it expands on decompression",
-   "it dries the granule too far"
+   "it melts the binder in the core"
   ],
   "answer_index": 2,
   "explanation": "Air released suddenly splits the tablet.",
@@ -1206,10 +1206,10 @@
   "difficulty": "medium",
   "question": "Why must granules be dried before compression?",
   "options": [
-   "dry granules gain static charge",
+   "dry granules lose the binding they had",
    "wet granules stick and flow badly",
-   "wet granules lose their dose",
-   "dry granules lose the binding they had"
+   "dry granules gain static charge",
+   "wet granules lose their dose"
   ],
   "answer_index": 1,
   "explanation": "Damp granules bridge in the hopper and stick to punches.",
@@ -1238,10 +1238,10 @@
   "difficulty": "medium",
   "question": "Why is tablet weight checked at intervals?",
   "options": [
-   "the turret speed changes itself",
-   "the die fill varies during a run",
    "the punch shape wears out",
-   "the hopper is emptying very slowly"
+   "the die fill varies during a run",
+   "the hopper is emptying very slowly",
+   "the turret speed changes itself"
   ],
   "answer_index": 1,
   "explanation": "Weight variation shows the fill is drifting.",
@@ -1271,9 +1271,9 @@
   "question": "Why does picking happen on a punch face?",
   "options": [
    "a sticky granule clings to the punch",
+   "the die is much too wide for the punch",
    "the force is far too low",
-   "the granule is far too dry",
-   "the die is much too wide for the punch"
+   "the granule is far too dry"
   ],
   "answer_index": 0,
   "explanation": "Wet or sticky material is lifted from the surface.",
@@ -1303,9 +1303,9 @@
   "question": "Why is a superdisintegrant effective at a low level?",
   "options": [
    "it swells strongly at low dose",
-   "it is a weak tablet binder",
    "it is a mild powder glidant",
-   "it is a fine lubricant for the die wall"
+   "it is a fine lubricant for the die wall",
+   "it is a weak tablet binder"
   ],
   "answer_index": 0,
   "explanation": "A small amount swells enough to split the tablet.",
@@ -1350,10 +1350,10 @@
   "difficulty": "medium",
   "question": "Why is a high shear granulator chosen?",
   "options": [
-   "it coats the granules evenly",
+   "it compacts the powder dry",
    "it gives dense uniform granules",
-   "it dries the wet mass in place quickly",
-   "it compacts the powder dry"
+   "it coats the granules evenly",
+   "it dries the wet mass in place quickly"
   ],
   "answer_index": 1,
   "explanation": "A chopper and impeller make granules fast and evenly.",
@@ -1399,9 +1399,9 @@
   "question": "Why is dissolution tested as well as disintegration?",
   "options": [
    "breaking up does not mean release",
-   "dissolution is a much faster test",
    "dissolution needs no apparatus",
-   "disintegration needs no water"
+   "disintegration needs no water",
+   "dissolution is a much faster test"
   ],
   "answer_index": 0,
   "explanation": "A tablet can break up yet release the drug slowly.",
@@ -1479,9 +1479,9 @@
   "question": "Tablet weight drifts downward during a run. The likely cause is:",
   "options": [
    "the hopper is running low on powder",
-   "the compression force has risen",
    "the die has worn wider",
-   "the granule size has grown during the run"
+   "the granule size has grown during the run",
+   "the compression force has risen"
   ],
   "answer_index": 0,
   "explanation": "A short powder supply gives a shallower die fill.",
@@ -1495,9 +1495,9 @@
   "question": "A tablet is hard but dissolves very slowly. The likely cause is:",
   "options": [
    "over-lubrication of the blend",
+   "a very fine granule size in the blend",
    "a low compression force",
-   "too much disintegrant",
-   "a very fine granule size in the blend"
+   "too much disintegrant"
   ],
   "answer_index": 0,
   "explanation": "Excess lubricant makes the granule water repellent.",
@@ -1510,10 +1510,10 @@
   "difficulty": "hard",
   "question": "Lamination appears as:",
   "options": [
-   "a mottled top surface",
+   "a chipped edge along the tablet rim",
    "horizontal layers splitting off",
-   "a sticky punch face",
-   "a chipped edge along the tablet rim"
+   "a mottled top surface",
+   "a sticky punch face"
   ],
   "answer_index": 1,
   "explanation": "Air trapped in layers splits the tablet horizontally.",
@@ -1526,9 +1526,9 @@
   "difficulty": "hard",
   "question": "Which step most affects content uniformity of a low dose drug?",
   "options": [
+   "the punch shape chosen",
    "the compression force that was used",
    "the turret speed set",
-   "the punch shape chosen",
    "the blending time and order"
   ],
   "answer_index": 3,
@@ -1558,10 +1558,10 @@
   "difficulty": "hard",
   "question": "An effervescent tablet is made in a dry room because:",
   "options": [
-   "the citrate loses its solubility",
+   "the tablet softens and crumbles",
    "the citrate loses its solubility in water",
-   "the tablet melts at room heat",
-   "the tablet softens and crumbles"
+   "the citrate loses its solubility",
+   "the tablet melts at room heat"
   ],
   "answer_index": 1,
   "explanation": "Moisture starts the effervescent reaction early.",
@@ -1654,9 +1654,9 @@
   "difficulty": "easy",
   "question": "Which polymer is used for film coating?",
   "options": [
-   "magnesium stearate as a lubricant",
    "colloidal silicon dioxide",
    "sodium starch glycolate",
+   "magnesium stearate as a lubricant",
    "hydroxypropyl methylcellulose"
   ],
   "answer_index": 3,
@@ -1686,10 +1686,10 @@
   "difficulty": "easy",
   "question": "A pigment in a coating provides:",
   "options": [
+   "release of the drug",
    "flexibility of the film",
-   "adhesion to the core",
    "colour and opacity",
-   "release of the drug"
+   "adhesion to the core"
   ],
   "answer_index": 2,
   "explanation": "Pigments colour the film and hide the core.",
@@ -1734,10 +1734,10 @@
   "difficulty": "easy",
   "question": "Wurster coating is a:",
   "options": [
-   "compression coating process",
    "dry granulation process",
+   "pan coating process",
    "fluid bed coating process",
-   "pan coating process"
+   "compression coating process"
   ],
   "answer_index": 2,
   "explanation": "Tablets are sprayed while suspended in an air stream.",
@@ -1767,9 +1767,9 @@
   "question": "Disintegration is tested in:",
   "options": [
    "an aqueous medium at body heat",
-   "a stream of dry warm air over them",
    "a vacuum desiccator",
-   "an organic solvent bath"
+   "an organic solvent bath",
+   "a stream of dry warm air over them"
   ],
   "answer_index": 0,
   "explanation": "Tablets must break up in liquid at body temperature.",
@@ -1830,9 +1830,9 @@
   "difficulty": "easy",
   "question": "Content uniformity checks the:",
   "options": [
+   "hardness of the core",
    "thickness of the tablet",
    "the weight of the film",
-   "hardness of the core",
    "drug in each unit"
   ],
   "answer_index": 3,
@@ -1910,10 +1910,10 @@
   "difficulty": "easy",
   "question": "Twinning in a coating pan means:",
   "options": [
-   "two coats on one tablet",
    "two logos on one tablet",
+   "two layers on one tablet",
    "two tablets stuck together",
-   "two layers on one tablet"
+   "two coats on one tablet"
   ],
   "answer_index": 2,
   "explanation": "Wet tablets touch and dry as a pair.",
@@ -1942,10 +1942,10 @@
   "difficulty": "medium",
   "question": "Why is the coating sprayed in many short cycles?",
   "options": [
+   "the core would dry too fast",
    "the spray would clog less",
-   "the core would swell up",
    "a wet film would run",
-   "the core would dry too fast"
+   "the core would swell up"
   ],
   "answer_index": 2,
   "explanation": "Thin wet layers dry before the next pass.",
@@ -1975,9 +1975,9 @@
   "question": "Why does a very hot inlet air cause blistering?",
   "options": [
    "the film dries far too fast",
-   "the film dries far too slowly",
    "the spray rate falls away",
-   "the pan speed drops off"
+   "the pan speed drops off",
+   "the film dries far too slowly"
   ],
   "answer_index": 0,
   "explanation": "The surface skins over while solvent boils below it.",
@@ -2006,10 +2006,10 @@
   "difficulty": "medium",
   "question": "Why is an enteric coat used?",
   "options": [
-   "the drug is far too potent",
    "the drug is far too fine",
+   "the drug is unstable in alkali",
    "the drug irritates the stomach",
-   "the drug is unstable in alkali"
+   "the drug is far too potent"
   ],
   "answer_index": 2,
   "explanation": "The coat keeps the dose away from gastric mucosa.",
@@ -2038,10 +2038,10 @@
   "difficulty": "medium",
   "question": "Why is a dissolution profile compared with the plain core?",
   "options": [
-   "the coat may change the weight",
-   "the coat may slow release",
    "the coat may change the assay",
-   "the coat may change the logo"
+   "the coat may slow release",
+   "the coat may change the logo",
+   "the coat may change the weight"
   ],
   "answer_index": 1,
   "explanation": "The film can act as a barrier to the medium.",
@@ -2054,9 +2054,9 @@
   "difficulty": "medium",
   "question": "Why is a bridged logo rejected?",
   "options": [
+   "the tablet is far too heavy",
    "the tablet is far too friable to pack",
    "the tablet is far too hard",
-   "the tablet is far too heavy",
    "the tablet is hard to identify"
   ],
   "answer_index": 3,
@@ -2071,9 +2071,9 @@
   "question": "Why is the pan speed adjusted during coating?",
   "options": [
    "tablets must turn over evenly",
-   "the air must leave the pan",
    "the spray gun must stay cool and clear",
-   "the tablets must stay still"
+   "the tablets must stay still",
+   "the air must leave the pan"
   ],
   "answer_index": 0,
   "explanation": "A rolling bed exposes every face to the spray.",
@@ -2134,9 +2134,9 @@
   "difficulty": "medium",
   "question": "Why does colour vary across a coated batch?",
   "options": [
+   "the pan was far too fast",
    "the tablets were too thick",
    "the core was far too hard and dense",
-   "the pan was far too fast",
    "the coating solution was uneven"
   ],
   "answer_index": 3,
@@ -2167,9 +2167,9 @@
   "question": "Why is an enteric coat tested in acid then buffer?",
   "options": [
    "it must resist then dissolve",
-   "it must soften then harden",
    "it must stick then fall",
-   "it must swell then shrink again"
+   "it must swell then shrink again",
+   "it must soften then harden"
   ],
   "answer_index": 0,
   "explanation": "The test mimics stomach then intestine.",
@@ -2182,10 +2182,10 @@
   "difficulty": "medium",
   "question": "Why does spray gun distance matter?",
   "options": [
-   "it sets the pan speed used",
+   "it sets the spray pattern on the bed",
    "it sets the wetting of the bed",
-   "it sets the pan load",
-   "it sets the spray pattern on the bed"
+   "it sets the pan speed used",
+   "it sets the pan load"
   ],
   "answer_index": 1,
   "explanation": "A wrong distance gives a wet or a dry spray.",
@@ -2198,10 +2198,10 @@
   "difficulty": "medium",
   "question": "Why is the coating solution filtered before use?",
   "options": [
-   "the polymer must be cold",
+   "the solvent must be dry",
    "grit blocks the spray nozzle",
-   "the polymer must be fully dissolved",
-   "the solvent must be dry"
+   "the polymer must be cold",
+   "the polymer must be fully dissolved"
   ],
   "answer_index": 1,
   "explanation": "Undissolved particles clog the spray tip.",
@@ -2247,9 +2247,9 @@
   "question": "A film coat peels off in flakes. The likely cause is:",
   "options": [
    "poor adhesion to the core",
+   "a very thin coating film on the core",
    "a low pan speed",
-   "a high spray rate",
-   "a very thin coating film on the core"
+   "a high spray rate"
   ],
   "answer_index": 0,
   "explanation": "A film that does not wet the core lifts away.",
@@ -2279,9 +2279,9 @@
   "question": "An enteric tablet dissolves early in the stomach because:",
   "options": [
    "the coat is far too thin",
-   "the coat is far too thick",
    "the logo is fully bridged",
-   "the core is far too hard"
+   "the core is far too hard",
+   "the coat is far too thick"
   ],
   "answer_index": 0,
   "explanation": "A thin film cannot hold back gastric acid.",
@@ -2294,10 +2294,10 @@
   "difficulty": "hard",
   "question": "A coated tablet shows a dark ring at the edge. The cause is:",
   "options": [
-   "the core is far too soft",
    "the spray is far too wide",
+   "the pigment is far too fine to cover",
    "the film is thin at the edge",
-   "the pigment is far too fine to cover"
+   "the core is far too soft"
   ],
   "answer_index": 2,
   "explanation": "The crown edge is not covered to full thickness.",
@@ -2327,9 +2327,9 @@
   "question": "A batch of coated tablets fails content uniformity. The likely cause is:",
   "options": [
    "the cores varied in drug content",
-   "the coat was uneven in weight",
    "the pan speed was too high",
-   "the spray rate was too low"
+   "the spray rate was too low",
+   "the coat was uneven in weight"
   ],
   "answer_index": 0,
   "explanation": "Coating cannot correct uneven cores.",
@@ -2390,9 +2390,9 @@
   "difficulty": "hard",
   "question": "Which test best shows a film is evenly applied?",
   "options": [
-   "the angle of repose",
    "the crushing strength",
    "the weight of the batch",
+   "the angle of repose",
    "appearance under a lens"
   ],
   "answer_index": 3,
@@ -2423,9 +2423,9 @@
   "question": "A soft gelatin capsule contains:",
   "options": [
    "a liquid or paste fill",
+   "a dry powder plug of the drug",
    "a coated pellet",
-   "a compressed granule",
-   "a dry powder plug of the drug"
+   "a compressed granule"
   ],
   "answer_index": 0,
   "explanation": "Soft shells hold liquids, pastes and suspensions.",
@@ -2486,10 +2486,10 @@
   "difficulty": "easy",
   "question": "A dosator machine fills capsules by:",
   "options": [
-   "coating the shell inside",
-   "forming a powder plug",
    "pressing a tablet core",
-   "spraying a wet mass"
+   "forming a powder plug",
+   "spraying a wet mass",
+   "coating the shell inside"
   ],
   "answer_index": 1,
   "explanation": "The dosator tube picks up powder and tamps a plug.",
@@ -2503,9 +2503,9 @@
   "question": "Which powder property decides capsule fill weight?",
   "options": [
    "the bulk density",
+   "the granule hardness",
    "the angle of repose",
-   "the particle shape",
-   "the granule hardness"
+   "the particle shape"
   ],
   "answer_index": 0,
   "explanation": "A fixed volume holds a mass set by bulk density.",
@@ -2534,10 +2534,10 @@
   "difficulty": "easy",
   "question": "A cachet as a powder form is:",
   "options": [
-   "a hard gelatin shell of two halves",
-   "a wafer enclosing powder",
    "a compressed tablet",
-   "a soft gelatin shell"
+   "a wafer enclosing powder",
+   "a soft gelatin shell",
+   "a hard gelatin shell of two halves"
   ],
   "answer_index": 1,
   "explanation": "The powder is sealed inside a rice paper wafer.",
@@ -2662,9 +2662,9 @@
   "difficulty": "easy",
   "question": "Which defect is checked on filled capsules?",
   "options": [
-   "logo bridging on the cap",
    "coat gloss",
    "core hardness",
+   "logo bridging on the cap",
    "weight variation"
   ],
   "answer_index": 3,
@@ -2743,9 +2743,9 @@
   "question": "Why is a lubricant added to a capsule blend?",
   "options": [
    "to ease release from the dosator",
-   "to raise the fill weight",
    "to bind the powder plug together",
-   "to speed up dissolution"
+   "to speed up dissolution",
+   "to raise the fill weight"
   ],
   "answer_index": 0,
   "explanation": "Friction in the dosator tube is reduced.",
@@ -2854,10 +2854,10 @@
   "difficulty": "medium",
   "question": "Why is a filled capsule polished?",
   "options": [
-   "the shell must be sealed",
-   "powder on it looks untidy",
    "the shell must be sterile",
-   "the shell must be hardened"
+   "powder on it looks untidy",
+   "the shell must be hardened",
+   "the shell must be sealed"
   ],
   "answer_index": 1,
   "explanation": "Clean shells are needed for a presentable product.",
@@ -2886,9 +2886,9 @@
   "difficulty": "medium",
   "question": "Why is a powder blend checked for content uniformity?",
   "options": [
+   "the powder may be far too fine",
    "the powder may be far too coarse to mix",
    "the powder may be far too dry",
-   "the powder may be far too fine",
    "the drug may not be evenly spread"
   ],
   "answer_index": 3,
@@ -2934,10 +2934,10 @@
   "difficulty": "medium",
   "question": "Why is the powder bed kept level in hand filling?",
   "options": [
-   "the plate must stay clean and level",
+   "the punch must stay cool",
    "the fill depth must be even",
-   "the powder must stay dry",
-   "the punch must stay cool"
+   "the plate must stay clean and level",
+   "the powder must stay dry"
   ],
   "answer_index": 1,
   "explanation": "An uneven bed gives uneven plug volumes.",
@@ -3110,10 +3110,10 @@
   "difficulty": "hard",
   "question": "A powder cakes in the hopper. The likely cause is:",
   "options": [
-   "a coarse sieve",
-   "absorbed moisture",
    "a glidant level too low",
-   "a fine sieve used"
+   "absorbed moisture",
+   "a fine sieve used",
+   "a coarse sieve"
   ],
   "answer_index": 1,
   "explanation": "Water at contact points bonds the particles.",
@@ -3142,9 +3142,9 @@
   "difficulty": "hard",
   "question": "A eutectic forms between two powder components. Which change helps?",
   "options": [
+   "raise the storage heat",
    "add more moisture",
    "sieve the blend finer",
-   "raise the storage heat",
    "add an inert diluent"
   ],
   "answer_index": 3,
@@ -3238,10 +3238,10 @@
   "difficulty": "easy",
   "question": "An emulsion contains:",
   "options": [
-   "a solid dispersed in a liquid",
-   "two immiscible liquids",
    "a gas in a liquid",
-   "a solid in a solid"
+   "two immiscible liquids",
+   "a solid in a solid",
+   "a solid dispersed in a liquid"
   ],
   "answer_index": 1,
   "explanation": "One liquid is dispersed as droplets in another.",
@@ -3366,10 +3366,10 @@
   "difficulty": "easy",
   "question": "A deflocculated suspension:",
   "options": [
+   "forms a clear gel",
    "settles as loose fluffy flocs",
-   "stays in true solution",
    "settles slowly and cakes",
-   "forms a clear gel"
+   "stays in true solution"
   ],
   "answer_index": 2,
   "explanation": "Separate particles pack down into a hard cake.",
@@ -3383,9 +3383,9 @@
   "question": "Which is a suspending agent?",
   "options": [
    "xanthan gum",
-   "titanium dioxide",
    "sodium chloride",
-   "purified talc"
+   "purified talc",
+   "titanium dioxide"
   ],
   "answer_index": 0,
   "explanation": "A gum raises viscosity and slows settling.",
@@ -3462,10 +3462,10 @@
   "difficulty": "easy",
   "question": "A liniment is applied:",
   "options": [
-   "into the rectum",
    "into the ear canal",
+   "to the surface of the eyeball",
    "to the skin with rubbing",
-   "to the surface of the eyeball"
+   "into the rectum"
   ],
   "answer_index": 2,
   "explanation": "Liniments are rubbed into the skin.",
@@ -3558,9 +3558,9 @@
   "difficulty": "medium",
   "question": "Why is a co-solvent added to a solution?",
   "options": [
-   "the drug is far too fine",
    "the drug is far too bitter to take",
    "the drug is far too potent",
+   "the drug is far too fine",
    "the drug is poorly water soluble"
   ],
   "answer_index": 3,
@@ -3590,10 +3590,10 @@
   "difficulty": "medium",
   "question": "Why is an antioxidant used?",
   "options": [
-   "the drug may evaporate",
-   "the drug may oxidise",
    "the drug may crystallise",
-   "the drug may settle out"
+   "the drug may oxidise",
+   "the drug may settle out",
+   "the drug may evaporate"
   ],
   "answer_index": 1,
   "explanation": "It is oxidised in place of the drug.",
@@ -3719,9 +3719,9 @@
   "question": "Why is glycerol added to a liquid?",
   "options": [
    "it sweetens and thickens",
+   "it chelates metal ions",
    "it preserves by its acidity",
-   "it buffers the pH value",
-   "it chelates metal ions"
+   "it buffers the pH value"
   ],
   "answer_index": 0,
   "explanation": "Glycerol adds body and a sweet taste.",
@@ -3814,10 +3814,10 @@
   "difficulty": "medium",
   "question": "Why is a volatile drug put in a tight container?",
   "options": [
-   "it would settle out",
+   "it would hydrolyse",
    "it would evaporate",
-   "it would crystallise",
-   "it would hydrolyse"
+   "it would settle out",
+   "it would crystallise"
   ],
   "answer_index": 1,
   "explanation": "A tight closure keeps the vapour in.",
@@ -3847,9 +3847,9 @@
   "question": "A suspension forms a hard cake. The likely cause is:",
   "options": [
    "deflocculated particles",
-   "too much suspending agent",
    "a flocculated system",
-   "a very coarse particle size"
+   "a very coarse particle size",
+   "too much suspending agent"
   ],
   "answer_index": 0,
   "explanation": "Separate particles settle into a dense sediment.",
@@ -3862,10 +3862,10 @@
   "difficulty": "hard",
   "question": "An emulsion separates into two layers. The likely cause is:",
   "options": [
-   "an excess of emulsifier",
-   "an insufficient emulsifier",
    "a very low drug dose given",
-   "a very high sugar level"
+   "an insufficient emulsifier",
+   "a very high sugar level",
+   "an excess of emulsifier"
   ],
   "answer_index": 1,
   "explanation": "Too little film allows droplets to merge.",
@@ -3894,10 +3894,10 @@
   "difficulty": "hard",
   "question": "A syrup grows mould. The likely cause is:",
   "options": [
-   "an amber bottle was used",
    "a tight closure was used",
+   "a high sugar concentration",
    "a low sugar concentration",
-   "a high sugar concentration"
+   "an amber bottle was used"
   ],
   "answer_index": 2,
   "explanation": "Dilute syrup leaves water free for mould.",
@@ -3910,9 +3910,9 @@
   "difficulty": "hard",
   "question": "An emulsion mixes with water and stays mixed. This shows it is:",
   "options": [
+   "water in oil",
    "a simple solution",
    "a coarse suspension",
-   "water in oil",
    "oil in water"
   ],
   "answer_index": 3,
@@ -3975,9 +3975,9 @@
   "question": "Which measure best protects an oxidation-prone liquid?",
   "options": [
    "nitrogen in the headspace",
+   "a bright clear glass bottle",
    "a wide mouth glass jar",
-   "a hot filling step",
-   "a bright clear glass bottle"
+   "a hot filling step"
   ],
   "answer_index": 0,
   "explanation": "An inert gas keeps oxygen away from the drug.",
@@ -4006,10 +4006,10 @@
   "difficulty": "easy",
   "question": "A petrolatum ointment base is:",
   "options": [
+   "water soluble",
    "a gel base",
-   "an emulsion base",
    "oleaginous",
-   "water soluble"
+   "an emulsion base"
   ],
   "answer_index": 2,
   "explanation": "Petrolatum is a greasy hydrocarbon base.",
@@ -4023,9 +4023,9 @@
   "question": "Which base is water removable?",
   "options": [
    "an emulsion base",
-   "a hydrocarbon base",
    "a silicone base",
-   "an oleaginous base"
+   "an oleaginous base",
+   "a hydrocarbon base"
   ],
   "answer_index": 0,
   "explanation": "An emulsion base is washed off with water.",
@@ -4086,10 +4086,10 @@
   "difficulty": "easy",
   "question": "A w/o cream feels:",
   "options": [
-   "cool and very light",
+   "clear and non-greasy",
    "greasy on the skin",
-   "dry and powdery",
-   "clear and non-greasy"
+   "cool and very light",
+   "dry and powdery"
   ],
   "answer_index": 1,
   "explanation": "The oily outer phase leaves a greasy film.",
@@ -4103,9 +4103,9 @@
   "question": "Which base suits a weeping skin?",
   "options": [
    "a water-soluble base",
+   "a hydrocarbon base",
    "a silicone grease base",
-   "an oleaginous base",
-   "a hydrocarbon base"
+   "an oleaginous base"
   ],
   "answer_index": 0,
   "explanation": "A greasy base would trap the exudate.",
@@ -4134,9 +4134,9 @@
   "difficulty": "easy",
   "question": "Carbomer forms a gel when it is:",
   "options": [
+   "heated with oil",
    "mixed with wax",
    "dissolved in alcohol",
-   "heated with oil",
    "neutralised in water"
   ],
   "answer_index": 3,
@@ -4150,10 +4150,10 @@
   "difficulty": "easy",
   "question": "A paste contains a high level of:",
   "options": [
+   "emulsifying wax in the base",
    "volatile oils",
-   "dissolved gases",
    "finely divided solids",
-   "emulsifying wax in the base"
+   "dissolved gases"
   ],
   "answer_index": 2,
   "explanation": "A large powder load makes the paste stiff.",
@@ -4166,10 +4166,10 @@
   "difficulty": "easy",
   "question": "Levigation of a powder for an ointment uses:",
   "options": [
-   "a hot water bath for melting",
-   "a little base or liquid",
    "a press and a die",
-   "a sieve and a brush"
+   "a little base or liquid",
+   "a sieve and a brush",
+   "a hot water bath for melting"
   ],
   "answer_index": 1,
   "explanation": "The powder is wetted and rubbed smooth.",
@@ -4230,9 +4230,9 @@
   "difficulty": "easy",
   "question": "Which test measures ointment spreadability?",
   "options": [
+   "a friability drum",
    "a dissolution paddle",
    "a disintegration basket",
-   "a friability drum",
    "a parallel plate test"
   ],
   "answer_index": 3,
@@ -4294,9 +4294,9 @@
   "difficulty": "easy",
   "question": "Which base is anhydrous?",
   "options": [
-   "a carbomer gel",
    "a macrogol base",
    "an o/w cream",
+   "a carbomer gel",
    "a macrogol base in water"
   ],
   "answer_index": 3,
@@ -4326,9 +4326,9 @@
   "difficulty": "medium",
   "question": "Why is an antioxidant added to an oily base?",
   "options": [
-   "the base may dry out",
    "the base may melt",
    "the base may crack",
+   "the base may dry out",
    "the base may oxidise"
   ],
   "answer_index": 3,
@@ -4438,10 +4438,10 @@
   "difficulty": "medium",
   "question": "Why is an emulsion base chosen?",
   "options": [
-   "It is anhydrous",
+   "It needs no preservative",
    "it spreads and is elegant",
-   "It is sterile",
-   "It needs no preservative"
+   "It is anhydrous",
+   "It is sterile"
   ],
   "answer_index": 1,
   "explanation": "Emulsion bases rub in without greasiness.",
@@ -4518,9 +4518,9 @@
   "difficulty": "medium",
   "question": "Why must an eye ointment be sterile?",
   "options": [
-   "the base melts very easily",
    "the base turns rancid",
    "the tube is opaque",
+   "the base melts very easily",
    "the eye resists poorly"
   ],
   "answer_index": 3,
@@ -4599,9 +4599,9 @@
   "question": "Why does an o/w cream feel light?",
   "options": [
    "the water evaporates",
-   "the powder absorbs",
    "the oil absorbs fast",
-   "the gel dries stiff"
+   "the gel dries stiff",
+   "the powder absorbs"
   ],
   "answer_index": 0,
   "explanation": "Evaporating water cools the skin.",
@@ -4614,10 +4614,10 @@
   "difficulty": "medium",
   "question": "Why is the drug micronised for a topical paste?",
   "options": [
-   "a longer shelf life",
+   "a stiffer paste is formed",
    "a smooth feel is needed",
-   "a faster absorption through skin",
-   "a stiffer paste is formed"
+   "a longer shelf life",
+   "a faster absorption through skin"
   ],
   "answer_index": 1,
   "explanation": "Coarse particles feel gritty on the skin.",
@@ -4695,9 +4695,9 @@
   "question": "Which base would you choose for an exuding wound?",
   "options": [
    "a water-soluble base",
+   "a hydrocarbon base",
    "a silicone grease base",
-   "an oleaginous base",
-   "a hydrocarbon base"
+   "an oleaginous base"
   ],
   "answer_index": 0,
   "explanation": "Water soluble bases let the exudate escape.",
@@ -4711,9 +4711,9 @@
   "question": "A drug is poorly released from petrolatum. The likely reason is:",
   "options": [
    "the drug stays in the base",
-   "the base is far too fresh to use",
    "the drug is too fine",
-   "the base is too soft"
+   "the base is too soft",
+   "the base is far too fresh to use"
   ],
   "answer_index": 0,
   "explanation": "A high oil solubility keeps the drug in the base.",
@@ -4854,10 +4854,10 @@
   "difficulty": "easy",
   "question": "An intramuscular injection is given into:",
   "options": [
-   "a vein",
+   "the spinal canal",
    "muscle tissue",
-   "the skin surface",
-   "the spinal canal"
+   "a vein",
+   "the skin surface"
   ],
   "answer_index": 1,
   "explanation": "The needle enters the muscle body.",
@@ -5078,10 +5078,10 @@
   "difficulty": "easy",
   "question": "Dry heat sterilisation suits:",
   "options": [
+   "aqueous solutions",
    "plastic tubing",
-   "rubber closures for vials",
    "glass and metal items",
-   "aqueous solutions"
+   "rubber closures for vials"
   ],
   "answer_index": 2,
   "explanation": "Dry heat is used for glassware and powders.",
@@ -5126,9 +5126,9 @@
   "difficulty": "medium",
   "question": "Why must a parenteral be pyrogen free?",
   "options": [
+   "the drug precipitates out",
    "the glass cracks on heating",
    "the solution turns cloudy",
-   "the drug precipitates out",
    "fever follows injection"
   ],
   "answer_index": 3,
@@ -5174,10 +5174,10 @@
   "difficulty": "medium",
   "question": "Why is an antioxidant used in an injection?",
   "options": [
-   "the drug may settle out",
+   "the rubber may swell up",
    "the drug may oxidise",
-   "the glass may leach out",
-   "the rubber may swell up"
+   "the drug may settle out",
+   "the glass may leach out"
   ],
   "answer_index": 1,
   "explanation": "Oxidation is slowed by a reducing agent.",
@@ -5206,10 +5206,10 @@
   "difficulty": "medium",
   "question": "Why is nitrogen bubbled through an injection?",
   "options": [
-   "it adds pressure",
    "it cools the solution",
+   "it sterilises the liquid",
    "it displaces oxygen",
-   "it sterilises the liquid"
+   "it adds pressure"
   ],
   "answer_index": 2,
   "explanation": "Oxygen is removed before the ampoule is sealed.",
@@ -5254,10 +5254,10 @@
   "difficulty": "medium",
   "question": "Why is a suspension for injection shaken?",
   "options": [
-   "the vehicle must be sterile",
    "the pH must be checked",
+   "the drug must dissolve fully",
    "the dose must be uniform",
-   "the drug must dissolve fully"
+   "the vehicle must be sterile"
   ],
   "answer_index": 2,
   "explanation": "Settled particles must be redispersed.",
@@ -5287,9 +5287,9 @@
   "question": "Why is the rubber closure washed before use?",
   "options": [
    "particles must be removed",
+   "the closure must be lubricated",
    "the rubber must be softened",
-   "the cap must be loosened",
-   "the closure must be lubricated"
+   "the cap must be loosened"
   ],
   "answer_index": 0,
   "explanation": "Shed particles and dust are rinsed off.",
@@ -5303,9 +5303,9 @@
   "question": "Why must an ophthalmic ointment be sterile?",
   "options": [
    "the eye resists poorly",
+   "the base turns rancid in time",
    "the base melts easily",
-   "the tube is opaque",
-   "the base turns rancid in time"
+   "the tube is opaque"
   ],
   "answer_index": 0,
   "explanation": "Infection in the eye is dangerous.",
@@ -5366,10 +5366,10 @@
   "difficulty": "medium",
   "question": "Why is an intravenous injection checked for clarity?",
   "options": [
-   "cloudiness means it is dilute",
    "cloudiness means it is cold",
+   "cloudiness means it is warm",
    "particles would block vessels",
-   "cloudiness means it is warm"
+   "cloudiness means it is dilute"
   ],
   "answer_index": 2,
   "explanation": "Particulate matter can embolise small vessels.",
@@ -5447,9 +5447,9 @@
   "question": "An injection shows particles on standing. The likely cause is:",
   "options": [
    "an incompatibility with the glass",
-   "a very low drug dose in the vial",
    "a very tight closure",
-   "an excess of buffer in the vehicle"
+   "an excess of buffer in the vehicle",
+   "a very low drug dose in the vial"
   ],
   "answer_index": 0,
   "explanation": "Alkali from the glass can precipitate the drug.",
@@ -5463,9 +5463,9 @@
   "question": "A patient develops fever after an injection. The likely cause is:",
   "options": [
    "pyrogens in the product",
+   "a very small dose given",
    "a dark ampoule used",
-   "a cold solution given",
-   "a very small dose given"
+   "a cold solution given"
   ],
   "answer_index": 0,
   "explanation": "Pyrogens raise body temperature.",
@@ -5510,9 +5510,9 @@
   "difficulty": "hard",
   "question": "Which change would protect a light sensitive injection?",
   "options": [
+   "a paper wrapper",
    "a clear glass vial for it",
    "a wide neck bottle",
-   "a paper wrapper",
    "an amber glass ampoule"
   ],
   "answer_index": 3,
@@ -5543,9 +5543,9 @@
   "question": "Which test proves a filter has not passed microbes?",
   "options": [
    "a bubble point test",
-   "a sieve analysis",
    "a disintegration test",
-   "a friability test"
+   "a friability test",
+   "a sieve analysis"
   ],
   "answer_index": 0,
   "explanation": "The bubble point shows the pores are intact.",
@@ -5574,10 +5574,10 @@
   "difficulty": "hard",
   "question": "An ampoule must be opened carefully because:",
   "options": [
-   "the rubber may crumble away",
+   "the solution may splash out",
    "glass splinters may enter",
-   "the liquid may evaporate",
-   "the solution may splash out"
+   "the rubber may crumble away",
+   "the liquid may evaporate"
   ],
   "answer_index": 1,
   "explanation": "Broken glass can enter the solution.",
@@ -5606,9 +5606,9 @@
   "difficulty": "easy",
   "question": "A sustained release product:",
   "options": [
-   "Releases drug in the mouth",
-   "releases all the drug at once",
    "releases no drug in the gut",
+   "Releases drug in the mouth",
+   "releases the drug at once",
    "releases the drug over time"
   ],
   "answer_index": 3,
@@ -5640,7 +5640,7 @@
   "options": [
    "proportional to concentration",
    "falling steadily with time",
-   "doubling with every hour",
+   "doubling hour by hour",
    "independent of concentration"
   ],
   "answer_index": 3,
@@ -5686,10 +5686,10 @@
   "difficulty": "easy",
   "question": "A reservoir system has:",
   "options": [
+   "drug bound to a resin",
    "drug dissolved in a polymer matrix",
-   "drug dissolved in a matrix",
    "a drug core inside a membrane",
-   "drug bound to a resin"
+   "drug dissolved in a matrix"
   ],
   "answer_index": 2,
   "explanation": "A rate controlling membrane surrounds the core.",
@@ -5702,10 +5702,10 @@
   "difficulty": "easy",
   "question": "A loading dose in a sustained release product is given to:",
   "options": [
-   "extend the release time",
-   "reach the level quickly",
    "delay the absorption",
-   "protect the polymer"
+   "reach the level quickly",
+   "protect the polymer",
+   "extend the release time"
   ],
   "answer_index": 1,
   "explanation": "It fills the body before slow release takes over.",
@@ -5718,10 +5718,10 @@
   "difficulty": "easy",
   "question": "Dose dumping is:",
   "options": [
+   "a slow and steady release",
    "a loss of the dose in the pack",
-   "a delayed start of release",
    "a sudden full release",
-   "a slow and steady release"
+   "a delayed start of release"
   ],
   "answer_index": 2,
   "explanation": "The whole dose comes out at once.",
@@ -5734,9 +5734,9 @@
   "difficulty": "easy",
   "question": "A transdermal patch delivers drug through:",
   "options": [
+   "the eye surface",
    "the gut wall",
    "the lung surface",
-   "the eye surface",
    "intact skin"
   ],
   "answer_index": 3,
@@ -5766,9 +5766,9 @@
   "difficulty": "easy",
   "question": "Which material forms an insoluble matrix?",
   "options": [
+   "xanthan gum",
    "sodium alginate",
    "hydroxypropyl methylcellulose",
-   "xanthan gum",
    "ethyl cellulose"
   ],
   "answer_index": 3,
@@ -5782,10 +5782,10 @@
   "difficulty": "easy",
   "question": "How does a wax matrix tablet give up its drug?",
   "options": [
+   "osmotic pressure",
    "ion exchange",
-   "rupture of the membrane",
    "erosion and diffusion",
-   "osmotic pressure"
+   "rupture of the membrane"
   ],
   "answer_index": 2,
   "explanation": "The wax slowly erodes and drug diffuses out.",
@@ -5799,9 +5799,9 @@
   "question": "The burst effect is:",
   "options": [
    "a fast initial release",
+   "a slow final release",
    "a pH dependent release",
-   "a dose dependent release",
-   "a slow final release"
+   "a dose dependent release"
   ],
   "answer_index": 0,
   "explanation": "Surface drug dissolves before the barrier forms.",
@@ -5846,10 +5846,10 @@
   "difficulty": "easy",
   "question": "An implant is designed to:",
   "options": [
+   "Release no drug",
    "release drug in the mouth",
-   "release drug in minutes",
    "release drug for months",
-   "Release no drug"
+   "release drug in minutes"
   ],
   "answer_index": 2,
   "explanation": "Implants give very long term release.",
@@ -5894,10 +5894,10 @@
   "difficulty": "easy",
   "question": "Gastroretentive systems stay in the:",
   "options": [
-   "the colon of the gut",
-   "stomach",
    "mouth",
-   "rectum"
+   "stomach",
+   "rectum",
+   "the colon of the gut"
   ],
   "answer_index": 1,
   "explanation": "They float or swell to stay in the stomach.",
@@ -5943,9 +5943,9 @@
   "question": "Why is a drug with a very long half life a poor candidate?",
   "options": [
    "it already acts for long",
-   "it is far too bitter",
    "it is far too potent to use",
-   "it is far too soluble"
+   "it is far too soluble",
+   "it is far too bitter"
   ],
   "answer_index": 0,
   "explanation": "Slow release adds little to an already long action.",
@@ -5958,9 +5958,9 @@
   "difficulty": "medium",
   "question": "Why does a hydrophilic matrix slow release?",
   "options": [
+   "the shell ruptures",
    "the drug crystallises",
    "a wax layer forms",
-   "the shell ruptures",
    "a gel layer forms"
   ],
   "answer_index": 3,
@@ -5974,10 +5974,10 @@
   "difficulty": "medium",
   "question": "Why is a loading dose included?",
   "options": [
-   "the polymer is protected",
+   "the level falls quickly",
    "the level rises quickly",
-   "the dose is split in two",
-   "the level falls quickly"
+   "the polymer is protected",
+   "the dose is split in two"
   ],
   "answer_index": 1,
   "explanation": "A quick start avoids a long lag.",
@@ -6006,9 +6006,9 @@
   "difficulty": "medium",
   "question": "Why is dose dumping dangerous?",
   "options": [
+   "the tablet dissolves slowly",
    "the polymer swells up",
    "the drug is simply wasted",
-   "the tablet dissolves slowly",
    "a toxic level is reached"
   ],
   "answer_index": 3,
@@ -6039,9 +6039,9 @@
   "question": "Why is the release rate tested in vitro?",
   "options": [
    "it predicts the in vivo rate",
+   "it measures the tablet hardness",
    "it measures the assay",
-   "it measures the friability",
-   "it measures the tablet hardness"
+   "it measures the friability"
   ],
   "answer_index": 0,
   "explanation": "A dissolution profile stands for the release.",
@@ -6168,7 +6168,7 @@
   "options": [
    "splitting changes the coating",
    "splitting destroys the release design",
-   "splitting ruins the release",
+   "splitting makes it harder to swallow",
    "splitting changes the dose given"
   ],
   "answer_index": 1,
@@ -6279,9 +6279,9 @@
   "question": "A patch is removed and the level falls slowly because:",
   "options": [
    "it leaves in the urine",
+   "drug stays in the gut",
    "drug binds the patch",
-   "drug binds in the skin",
-   "drug stays in the gut"
+   "drug binds in the skin"
   ],
   "answer_index": 0,
   "explanation": "Skin acts as a depot after removal.",
@@ -6342,10 +6342,10 @@
   "difficulty": "hard",
   "question": "A wax matrix releases faster when it is warm because:",
   "options": [
-   "the polymer gels",
-   "the wax softens",
    "the resin exchanges",
-   "the drug dissolves"
+   "the wax softens",
+   "the drug dissolves",
+   "the polymer gels"
   ],
   "answer_index": 1,
   "explanation": "Heat softens the wax and opens the matrix.",
@@ -6358,9 +6358,9 @@
   "difficulty": "hard",
   "question": "Why does a large tablet suit a matrix system?",
   "options": [
+   "the dose is very small",
    "the drug is soluble",
    "the surface area is large",
-   "the dose is very small",
    "the surface area is small"
   ],
   "answer_index": 3,
@@ -6391,9 +6391,9 @@
   "question": "Which pair of properties suits a transdermal drug?",
   "options": [
    "low dose and lipid soluble",
+   "high dose and water soluble",
    "high dose and lipid soluble",
-   "low dose and protein bound",
-   "high dose and water soluble"
+   "low dose and protein bound"
   ],
   "answer_index": 0,
   "explanation": "Skin allows only a small, fat soluble dose through.",
@@ -6423,9 +6423,9 @@
   "question": "Rheology is the study of:",
   "options": [
    "flow and deformation",
-   "particle size and shape",
    "density and specific gravity",
-   "weight and volume"
+   "weight and volume",
+   "particle size and shape"
   ],
   "answer_index": 0,
   "explanation": "It describes how materials flow under stress.",
@@ -6486,9 +6486,9 @@
   "difficulty": "easy",
   "question": "A plastic fluid under stress needs:",
   "options": [
-   "a long time to set",
    "a high temperature",
    "No stress to flow",
+   "a long time to set",
    "a yield stress to flow"
   ],
   "answer_index": 3,
@@ -6662,10 +6662,10 @@
   "difficulty": "easy",
   "question": "Which excipient is a flavour?",
   "options": [
-   "stearic acid in the base",
+   "stearic acid",
    "peppermint oil",
-   "lactose",
-   "stearic acid"
+   "stearic acid in the base",
+   "lactose"
   ],
   "answer_index": 1,
   "explanation": "It gives a pleasant taste to the product.",
@@ -6726,10 +6726,10 @@
   "difficulty": "medium",
   "question": "Why does a pseudoplastic gel spread easily?",
   "options": [
-   "time lowers viscosity",
    "shear raises viscosity",
+   "heat lowers viscosity",
    "shear lowers viscosity",
-   "heat lowers viscosity"
+   "time lowers viscosity"
   ],
   "answer_index": 2,
   "explanation": "Rubbing breaks the structure and it flows.",
@@ -6790,10 +6790,10 @@
   "difficulty": "medium",
   "question": "Why is a diluent chosen for its flow?",
   "options": [
+   "the blend must dissolve",
    "the blend must be dry",
-   "the blend must be sterile",
    "the blend must flow well",
-   "the blend must dissolve"
+   "the blend must be sterile"
   ],
   "answer_index": 2,
   "explanation": "A free flowing diluent gives an even die fill.",
@@ -6870,10 +6870,10 @@
   "difficulty": "medium",
   "question": "Why is a wetting agent used in a suspension?",
   "options": [
-   "it raises the viscosity a lot",
+   "it raises the viscosity",
    "it lowers the contact angle",
-   "it raises the sweetness",
-   "it raises the viscosity"
+   "it raises the viscosity a lot",
+   "it raises the sweetness"
   ],
   "answer_index": 1,
   "explanation": "Water spreads over the powder once wetted.",
@@ -6886,10 +6886,10 @@
   "difficulty": "medium",
   "question": "Why is a superdisintegrant effective at low levels?",
   "options": [
+   "it dissolves slowly",
    "it binds strongly",
-   "it wets the powder",
    "it swells strongly",
-   "it dissolves slowly"
+   "it wets the powder"
   ],
   "answer_index": 2,
   "explanation": "A little swells a great deal and splits the tablet.",
@@ -6934,10 +6934,10 @@
   "difficulty": "medium",
   "question": "Why is a plasticiser added to a polymer film?",
   "options": [
-   "it raises the viscosity",
-   "it lowers the glass point",
    "it raises the glass point",
-   "it raises the melting point"
+   "it lowers the glass point",
+   "it raises the melting point",
+   "it raises the viscosity"
   ],
   "answer_index": 1,
   "explanation": "A lower glass point leaves the film flexible.",
@@ -6982,10 +6982,10 @@
   "difficulty": "medium",
   "question": "Why is a lubricant's level critical?",
   "options": [
-   "it is volatile",
+   "it is hygroscopic",
    "it is hydrophobic",
-   "it is abrasive",
-   "it is hygroscopic"
+   "it is volatile",
+   "it is abrasive"
   ],
   "answer_index": 1,
   "explanation": "Too much repels water and slows the tablet.",
@@ -7014,9 +7014,9 @@
   "difficulty": "medium",
   "question": "Why is a preservative tested against the whole formula?",
   "options": [
+   "excipients may hydrolyse it",
    "excipients may buffer it",
    "excipients may dilute it",
-   "excipients may hydrolyse it",
    "excipients may bind it"
   ],
   "answer_index": 3,
@@ -7111,9 +7111,9 @@
   "question": "A tablet disintegrates too slowly. The likely cause is:",
   "options": [
    "too much binder",
+   "too much disintegrant",
    "too little lubricant",
-   "too much diluent",
-   "too much disintegrant"
+   "too much diluent"
   ],
   "answer_index": 0,
   "explanation": "Excess binder holds the tablet together.",
@@ -7158,10 +7158,10 @@
   "difficulty": "hard",
   "question": "A polymer film is too brittle. Add:",
   "options": [
-   "a glidant for flow",
-   "a plasticiser",
    "a diluent for bulk",
-   "a disintegrant"
+   "a plasticiser",
+   "a disintegrant",
+   "a glidant for flow"
   ],
   "answer_index": 1,
   "explanation": "A plasticiser lets the chains slide.",
@@ -7254,10 +7254,10 @@
   "difficulty": "easy",
   "question": "A desiccant in a pack is there to:",
   "options": [
-   "keep the tablets from moving",
    "absorb the drug vapour",
+   "protect from light",
    "take up moisture",
-   "protect from light"
+   "keep the tablets from moving"
   ],
   "answer_index": 2,
   "explanation": "Silica gel keeps the headspace dry.",
@@ -7286,10 +7286,10 @@
   "difficulty": "easy",
   "question": "A tamper evident closure shows:",
   "options": [
-   "the batch code",
-   "whether the pack was opened",
    "the sterility of the contents",
-   "the expiry date of the batch"
+   "whether the pack was opened",
+   "the expiry date of the batch",
+   "the batch code"
   ],
   "answer_index": 1,
   "explanation": "A broken seal warns of interference.",
@@ -7334,9 +7334,9 @@
   "difficulty": "easy",
   "question": "Shelf life is the period during which the product:",
   "options": [
-   "may be kept in the fridge",
    "keeps its appearance unchanged",
    "may be sold without a check",
+   "may be kept in the fridge",
    "stays within its specification"
   ],
   "answer_index": 3,
@@ -7350,9 +7350,9 @@
   "difficulty": "easy",
   "question": "Quality control is the work of:",
   "options": [
-   "selling the product",
    "buying the raw materials",
    "writing the annual report",
+   "selling the product",
    "testing the product"
   ],
   "answer_index": 3,
@@ -7414,9 +7414,9 @@
   "difficulty": "easy",
   "question": "An in process control is a check made:",
   "options": [
-   "By the supplier",
    "At the warehouse",
    "After release",
+   "By the supplier",
    "during manufacture"
   ],
   "answer_index": 3,
@@ -7639,9 +7639,9 @@
   "question": "Why are degradation products measured?",
   "options": [
    "they must stay within limits",
+   "they must be added to the formula",
    "they must be reported to the buyer",
-   "they must be removed by filtration",
-   "they must be added to the formula"
+   "they must be removed by filtration"
   ],
   "answer_index": 0,
   "explanation": "Impurities are limited for safety.",
@@ -7671,9 +7671,9 @@
   "question": "Why is a batch record reviewed before release?",
   "options": [
    "the steps were all done",
+   "the delivery must be booked",
    "the machine must be cleaned",
-   "the shift must be closed",
-   "the delivery must be booked"
+   "the shift must be closed"
   ],
   "answer_index": 0,
   "explanation": "Release depends on a complete, correct record.",
@@ -7702,10 +7702,10 @@
   "difficulty": "medium",
   "question": "Why is an in process check made during compression?",
   "options": [
-   "the blend is weighed then",
    "the granule is dried then",
+   "the punch size is chosen then",
    "weight drift is caught early",
-   "the punch size is chosen then"
+   "the blend is weighed then"
   ],
   "answer_index": 2,
   "explanation": "Early detection saves the whole batch.",
@@ -7767,9 +7767,9 @@
   "question": "Why is the light transmission of a container measured?",
   "options": [
    "it shows the light getting in",
+   "it shows how thick the wall is",
    "it shows how heavy the glass is",
-   "it shows how strong the glass is",
-   "it shows how thick the wall is"
+   "it shows how strong the glass is"
   ],
   "answer_index": 0,
   "explanation": "A light sensitive drug needs a low figure.",
@@ -7846,10 +7846,10 @@
   "difficulty": "hard",
   "question": "A batch fails assay at the end of its shelf life. The likely cause is:",
   "options": [
-   "a pallet stacked too high",
    "a low compression force",
+   "a wrong punch size at compression",
    "a degradation pathway",
-   "a wrong punch size at compression"
+   "a pallet stacked too high"
   ],
   "answer_index": 2,
   "explanation": "Chemical breakdown over time lowers potency.",
@@ -7894,10 +7894,10 @@
   "difficulty": "hard",
   "question": "A batch record is incomplete at release. The correct action is:",
   "options": [
-   "release it after packing",
-   "hold it for review",
    "release it with a note",
-   "release it to the buyer"
+   "hold it for review",
+   "release it to the buyer",
+   "release it after packing"
   ],
   "answer_index": 1,
   "explanation": "Release needs a complete record.",
@@ -7926,10 +7926,10 @@
   "difficulty": "hard",
   "question": "Which change would most improve the stability of an oxidation prone tablet?",
   "options": [
-   "a lighter tablet",
    "a smoother surface",
+   "a larger tablet size",
    "a better barrier",
-   "a larger tablet size"
+   "a lighter tablet"
   ],
   "answer_index": 2,
   "explanation": "A better barrier keeps oxygen away.",

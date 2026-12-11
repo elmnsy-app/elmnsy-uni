@@ -6,10 +6,10 @@
   "difficulty": "easy",
   "question": "Organic chemistry studies the compounds of:",
   "options": [
+   "boron and silicon",
    "metals of group two",
-   "all metals",
    "carbon",
-   "boron and silicon"
+   "the metals"
   ],
   "answer_index": 2,
   "explanation": "Carbon chains and rings define organic chemistry.",
@@ -23,8 +23,8 @@
   "question": "In most organic compounds a carbon atom forms:",
   "options": [
    "four bonds",
-   "three bonds",
    "two bonds",
+   "three bonds",
    "six bonds"
   ],
   "answer_index": 0,
@@ -40,8 +40,8 @@
   "options": [
    "electron transfer",
    "end-on overlap",
-   "side-on overlap",
-   "proton sharing"
+   "proton sharing",
+   "side-on overlap"
   ],
   "answer_index": 1,
   "explanation": "End-on overlap of orbitals lies along the bond axis.",
@@ -54,8 +54,8 @@
   "difficulty": "easy",
   "question": "A pi bond is formed by:",
   "options": [
-   "end-on overlap",
    "ion pairing",
+   "end-on overlap",
    "hydrogen bonding",
    "side-on overlap"
   ],
@@ -103,8 +103,8 @@
   "question": "The bond angle at an sp carbon is about:",
   "options": [
    "109 degrees",
-   "90 degrees",
    "120 degrees",
+   "90 degrees",
    "180 degrees"
   ],
   "answer_index": 3,
@@ -118,10 +118,10 @@
   "difficulty": "easy",
   "question": "The bond angle in methane is about:",
   "options": [
-   "90 degrees",
+   "about 150 degrees",
    "120 degrees",
    "109.5 degrees",
-   "about 150 degrees"
+   "90 degrees"
   ],
   "answer_index": 2,
   "explanation": "A tetrahedron gives equal angles near 109.5 degrees.",
@@ -135,8 +135,8 @@
   "question": "A carbon to carbon double bond contains:",
   "options": [
    "one sigma, one pi",
-   "two pi bonds",
    "two sigma bonds",
+   "two pi bonds",
    "three sigma bonds"
   ],
   "answer_index": 0,
@@ -150,9 +150,9 @@
   "difficulty": "easy",
   "question": "A carbon to carbon triple bond contains:",
   "options": [
-   "two sigma and one pi",
    "three pi bonds",
    "three sigma bonds",
+   "two sigma and one pi",
    "one sigma and two pi"
   ],
   "answer_index": 3,
@@ -167,9 +167,9 @@
   "question": "As bond order rises the bond length:",
   "options": [
    "rises",
-   "stays fixed",
+   "doubles",
    "falls",
-   "doubles"
+   "stays fixed"
   ],
   "answer_index": 2,
   "explanation": "Stronger multiple bonds pull the nuclei closer.",
@@ -182,10 +182,10 @@
   "difficulty": "easy",
   "question": "Electronegativity is the pull an atom exerts on:",
   "options": [
-   "solvent molecules",
+   "its own nucleus",
    "shared electrons",
    "lone protons",
-   "its own nucleus"
+   "solvent molecules"
   ],
   "answer_index": 1,
   "explanation": "It measures attraction for the bonding pair.",
@@ -214,10 +214,10 @@
   "difficulty": "easy",
   "question": "Compounds with the same molecular formula but different structures are:",
   "options": [
-   "isotopes",
+   "polymers",
    "isomers",
-   "allotropes",
-   "polymers"
+   "isotopes",
+   "allotropes"
   ],
   "answer_index": 1,
   "explanation": "The same atoms are joined in a different order.",
@@ -230,9 +230,9 @@
   "difficulty": "easy",
   "question": "Isomers that differ in the order of atom connections are:",
   "options": [
-   "conformers",
-   "optical isomers",
    "geometric isomers",
+   "optical isomers",
+   "conformers",
    "structural"
   ],
   "answer_index": 3,
@@ -263,8 +263,8 @@
   "question": "A functional group is the part of a molecule that:",
   "options": [
    "holds the carbon chain",
-   "fixes its boiling point",
    "gives its mass",
+   "fixes its boiling point",
    "sets its chemistry"
   ],
   "answer_index": 3,
@@ -280,8 +280,8 @@
   "options": [
    "one CH2 unit",
    "one double bond",
-   "one oxygen atom",
-   "one charge"
+   "one charge",
+   "one oxygen atom"
   ],
   "answer_index": 0,
   "explanation": "Each step adds a carbon and two hydrogens.",
@@ -294,9 +294,9 @@
   "difficulty": "easy",
   "question": "A saturated hydrocarbon contains:",
   "options": [
-   "one double bond",
-   "a triple bond",
    "an aromatic ring",
+   "a triple bond",
+   "one double bond",
    "single bonds"
   ],
   "answer_index": 3,
@@ -310,10 +310,10 @@
   "difficulty": "easy",
   "question": "The formula that shows how atoms are connected is the:",
   "options": [
-   "molecular formula",
+   "the molar mass",
    "structural",
-   "empirical formula",
-   "the molar mass"
+   "molecular formula",
+   "empirical formula"
   ],
   "answer_index": 1,
   "explanation": "Connectivity is drawn in the structural formula.",
@@ -326,10 +326,10 @@
   "difficulty": "medium",
   "question": "Resonance describes a molecule by:",
   "options": [
-   "free bond rotation",
+   "one fixed structure",
    "several Lewis forms",
    "complete electron transfer",
-   "one fixed structure"
+   "free bond rotation"
   ],
   "answer_index": 1,
   "explanation": "The real structure is a hybrid of the forms.",
@@ -343,8 +343,8 @@
   "question": "Delocalisation of pi electrons does what to stability?",
   "options": [
    "raises it",
-   "has no effect",
    "destroys the ring",
+   "has no effect",
    "lowers it"
   ],
   "answer_index": 0,
@@ -359,9 +359,9 @@
   "question": "The inductive effect is transmitted:",
   "options": [
    "through sigma bonds",
-   "Through pi bonds",
    "through hydrogen bonds",
-   "through space"
+   "through space",
+   "Through pi bonds"
   ],
   "answer_index": 0,
   "explanation": "It fades quickly as the number of bonds grows.",
@@ -374,10 +374,10 @@
   "difficulty": "medium",
   "question": "Hyperconjugation uses electrons from a:",
   "options": [
+   "lone pair",
    "a metal d orbital",
-   "pi bond",
    "sigma bond",
-   "lone pair"
+   "pi bond"
   ],
   "answer_index": 2,
   "explanation": "A filled sigma bond feeds an adjacent empty p orbital.",
@@ -390,10 +390,10 @@
   "difficulty": "medium",
   "question": "Rotation about a carbon to carbon double bond is blocked because:",
   "options": [
-   "the atoms are charged",
+   "hydrogen bonds form",
    "the pi bond breaks",
    "the sigma bond breaks",
-   "hydrogen bonds form"
+   "the atoms are charged"
   ],
   "answer_index": 1,
   "explanation": "Turning the bond would rupture the pi overlap.",
@@ -407,9 +407,9 @@
   "question": "Geometric isomerism needs a double bond with:",
   "options": [
    "unlike groups",
-   "Single bonds",
    "a triple bond",
-   "a chiral carbon"
+   "a chiral carbon",
+   "Single bonds"
   ],
   "answer_index": 0,
   "explanation": "Each double bond carbon must carry two unlike groups.",
@@ -423,9 +423,9 @@
   "question": "A chiral carbon carries:",
   "options": [
    "four different groups",
-   "a double bond",
    "three groups",
-   "four identical groups"
+   "four identical groups",
+   "a double bond"
   ],
   "answer_index": 0,
   "explanation": "Four unlike groups make the carbon asymmetric.",
@@ -438,9 +438,9 @@
   "difficulty": "medium",
   "question": "Two mirror images that cannot be superimposed are:",
   "options": [
-   "regioisomers",
-   "conformers",
    "diastereomers",
+   "conformers",
+   "regioisomers",
    "enantiomers"
   ],
   "answer_index": 3,
@@ -455,9 +455,9 @@
   "question": "Diastereomers differ at:",
   "options": [
    "some centres",
-   "no centre",
    "the molecular formula",
-   "every stereocentre"
+   "one stereocentre",
+   "no centre"
   ],
   "answer_index": 0,
   "explanation": "They are stereoisomers but not mirror images.",
@@ -470,10 +470,10 @@
   "difficulty": "medium",
   "question": "A racemic mixture holds:",
   "options": [
-   "two diastereomers",
    "a meso form",
+   "One enantiomer",
    "both equally",
-   "One enantiomer"
+   "two diastereomers"
   ],
   "answer_index": 2,
   "explanation": "Equal amounts of the two enantiomers cancel rotation.",
@@ -487,9 +487,9 @@
   "question": "A meso compound is:",
   "options": [
    "achiral",
-   "a racemic pair",
+   "a conformer",
    "chiral in form",
-   "a conformer"
+   "a racemic pair"
   ],
   "answer_index": 0,
   "explanation": "Its internal plane of symmetry cancels the asymmetry.",
@@ -504,8 +504,8 @@
   "options": [
    "chiral",
    "achiral",
-   "a racemate",
-   "optically active"
+   "optically active",
+   "a racemate"
   ],
   "answer_index": 1,
   "explanation": "The mirror image is identical, so no rotation occurs.",
@@ -534,10 +534,10 @@
   "difficulty": "medium",
   "question": "The six carbons of benzene lie in a ring that is:",
   "options": [
-   "puckered",
+   "folded",
    "planar",
-   "twisted",
-   "folded"
+   "puckered",
+   "twisted"
   ],
   "answer_index": 1,
   "explanation": "All six sp2 carbons share one plane.",
@@ -550,10 +550,10 @@
   "difficulty": "medium",
   "question": "The pi electrons of benzene are:",
   "options": [
-   "on one carbon",
+   "absent",
    "delocalised",
    "localised in three bonds",
-   "absent"
+   "on one carbon"
   ],
   "answer_index": 1,
   "explanation": "Six electrons spread over the whole ring.",
@@ -566,8 +566,8 @@
   "difficulty": "medium",
   "question": "A carbocation is stabilised by:",
   "options": [
-   "electron withdrawal",
    "loss of a proton",
+   "electron withdrawal",
    "a positive charge nearby",
    "electron release"
   ],
@@ -582,10 +582,10 @@
   "difficulty": "medium",
   "question": "The stability order of free radicals matches that of:",
   "options": [
-   "alkynes",
+   "simple carbanions",
    "alkanes",
    "carbocations",
-   "simple carbanions"
+   "alkynes"
   ],
   "answer_index": 2,
   "explanation": "Both are electron deficient and helped by donors.",
@@ -598,8 +598,8 @@
   "difficulty": "medium",
   "question": "The pi bond of an alkene uses:",
   "options": [
-   "an sp3 orbital",
    "two p orbitals each",
+   "an sp3 orbital",
    "one p orbital each",
    "a sigma orbital"
   ],
@@ -614,8 +614,8 @@
   "difficulty": "medium",
   "question": "Bond polarity is expressed as a:",
   "options": [
-   "bond length",
    "rotation angle",
+   "bond length",
    "dipole moment",
    "bond energy"
   ],
@@ -631,8 +631,8 @@
   "question": "The carbon to carbon bond in ethane can:",
   "options": [
    "not rotate",
-   "form a pi bond",
    "break at room heat",
+   "form a pi bond",
    "rotate freely"
   ],
   "answer_index": 3,
@@ -646,8 +646,8 @@
   "difficulty": "hard",
   "question": "In 2-butene the two methyl groups on the same side give the:",
   "options": [
-   "meso form",
    "trans form",
+   "meso form",
    "cis form",
    "racemic form"
   ],
@@ -678,9 +678,9 @@
   "difficulty": "hard",
   "question": "More s character in a hybrid orbital does what to that carbon?",
   "options": [
-   "reverses its charge",
-   "no change",
    "lowers its electronegativity",
+   "no change",
+   "reverses its charge",
    "raises its electronegativity"
   ],
   "answer_index": 3,
@@ -695,9 +695,9 @@
   "question": "Compared with an alkene hydrogen, the terminal alkyne hydrogen is:",
   "options": [
    "more acidic",
+   "not acidic",
    "less acidic",
-   "strongly basic",
-   "not acidic"
+   "strongly basic"
   ],
   "answer_index": 0,
   "explanation": "The sp carbon holds the pair closely, so it leaves.",
@@ -710,10 +710,10 @@
   "difficulty": "hard",
   "question": "The C-C bond in ethane compared with ethene is:",
   "options": [
-   "unrelated",
-   "longer in ethane",
    "shorter in ethane",
-   "equal in both"
+   "longer in ethane",
+   "equal in both",
+   "unrelated"
   ],
   "answer_index": 1,
   "explanation": "A single bond is longer than a double bond.",
@@ -742,10 +742,10 @@
   "difficulty": "hard",
   "question": "Optical purity is expressed as the:",
   "options": [
-   "sum of both forms",
-   "enantiomer excess",
    "ratio of diastereomers",
-   "melting range"
+   "enantiomer excess",
+   "melting range",
+   "sum of both forms"
   ],
   "answer_index": 1,
   "explanation": "It reports how far one enantiomer dominates.",
@@ -758,10 +758,10 @@
   "difficulty": "hard",
   "question": "An sp hybridised carbon keeps how many unhybridised p orbitals?",
   "options": [
-   "three",
-   "two",
    "one",
-   "none"
+   "two",
+   "zero orbitals",
+   "three"
   ],
   "answer_index": 1,
   "explanation": "Two p orbitals stay free for the two pi bonds.",
@@ -775,8 +775,8 @@
   "question": "An alcohol and an ether with the same formula are:",
   "options": [
    "geometric isomers",
-   "conformers",
    "optical isomers",
+   "conformers",
    "functional"
   ],
   "answer_index": 3,
@@ -791,9 +791,9 @@
   "question": "A carbanion is stabilised by:",
   "options": [
    "electron pull",
-   "electron release",
    "alkyl groups",
-   "more protons"
+   "more protons",
+   "electron release"
   ],
   "answer_index": 0,
   "explanation": "Groups that pull density away ease the negative charge.",
@@ -806,9 +806,9 @@
   "difficulty": "easy",
   "question": "The general formula of the alkane series is:",
   "options": [
-   "CnH2n-2",
    "CnH2n",
    "CnHn",
+   "CnH2n-2",
    "CnH2n+2"
   ],
   "answer_index": 3,
@@ -823,8 +823,8 @@
   "question": "The general formula of the alkene series is:",
   "options": [
    "CnH2n-2",
-   "CnH2n+2",
    "CnH2n-4",
+   "CnH2n+2",
    "CnH2n"
   ],
   "answer_index": 3,
@@ -838,10 +838,10 @@
   "difficulty": "easy",
   "question": "The general formula of the alkyne series is:",
   "options": [
-   "CnHn",
-   "CnH2n-2",
    "CnH2n+2",
-   "CnH2n-4"
+   "CnH2n-2",
+   "CnH2n-4",
+   "CnHn"
   ],
   "answer_index": 1,
   "explanation": "A triple bond removes four hydrogens from the alkane.",
@@ -870,10 +870,10 @@
   "difficulty": "easy",
   "question": "Alkenes react with halogens by:",
   "options": [
+   "an oxidation",
    "substitution",
-   "elimination",
    "addition",
-   "an oxidation"
+   "elimination"
   ],
   "answer_index": 2,
   "explanation": "The pi bond opens and both atoms join the molecule.",
@@ -902,8 +902,8 @@
   "difficulty": "easy",
   "question": "Every carbon of a simple alkane is:",
   "options": [
-   "sp",
    "sp2",
+   "sp",
    "sp3",
    "sp3d"
   ],
@@ -918,9 +918,9 @@
   "difficulty": "easy",
   "question": "The defining feature of an alkene is a:",
   "options": [
-   "carbon to carbon single bond",
    "carbon to oxygen bond",
    "carbon to nitrogen bond",
+   "carbon to carbon single bond",
    "carbon to carbon double bond"
   ],
   "answer_index": 3,
@@ -935,9 +935,9 @@
   "question": "Ethyne carries a:",
   "options": [
    "triple bond",
+   "aromatic ring",
    "single bond",
-   "double bond",
-   "aromatic ring"
+   "double bond"
   ],
   "answer_index": 0,
   "explanation": "Two carbons joined by three shared pairs.",
@@ -951,8 +951,8 @@
   "question": "Hydrogenation of an alkene gives an:",
   "options": [
    "alkane",
-   "alcohol",
    "alkyne",
+   "alcohol",
    "acid"
   ],
   "answer_index": 0,
@@ -966,9 +966,9 @@
   "difficulty": "easy",
   "question": "Hydration of an alkene gives an:",
   "options": [
-   "acid",
-   "ketone",
    "an alkane",
+   "ketone",
+   "acid",
    "alcohol"
   ],
   "answer_index": 3,
@@ -982,10 +982,10 @@
   "difficulty": "easy",
   "question": "Markovnikov's rule puts the hydrogen on the carbon holding:",
   "options": [
-   "fewer hydrogens",
    "more alkyl groups",
+   "the halogen",
    "more hydrogens",
-   "the halogen"
+   "fewer hydrogens"
   ],
   "answer_index": 2,
   "explanation": "The hydrogen goes where hydrogens are already richer.",
@@ -1014,10 +1014,10 @@
   "difficulty": "easy",
   "question": "Bromine water is used to test for:",
   "options": [
-   "aromatic character",
+   "acidity",
    "unsaturation",
    "alkanes",
-   "acidity"
+   "aromatic character"
   ],
   "answer_index": 1,
   "explanation": "The orange tint fades at a double or triple bond.",
@@ -1030,9 +1030,9 @@
   "difficulty": "easy",
   "question": "Complete combustion of an alkane gives:",
   "options": [
+   "Carbon dioxide",
    "an alcohol",
    "carbon monoxide and water",
-   "Carbon dioxide",
    "carbon dioxide and water"
   ],
   "answer_index": 3,
@@ -1064,8 +1064,8 @@
   "options": [
    "CnH2n",
    "CnH2n-2",
-   "CnH2n+4",
-   "CnH2n+1"
+   "CnH2n+1",
+   "CnH2n+4"
   ],
   "answer_index": 0,
   "explanation": "Ring closure costs the two terminal hydrogens.",
@@ -1094,10 +1094,10 @@
   "difficulty": "easy",
   "question": "An alkene with a cis and a trans form shows:",
   "options": [
-   "functional isomerism",
+   "optical isomerism",
    "no isomerism",
    "geometric isomerism",
-   "optical isomerism"
+   "functional isomerism"
   ],
   "answer_index": 2,
   "explanation": "The double bond blocks rotation, so forms persist.",
@@ -1110,9 +1110,9 @@
   "difficulty": "easy",
   "question": "Catalytic hydrogenation commonly uses:",
   "options": [
-   "sulphuric acid",
-   "nickel",
    "sodium",
+   "nickel",
+   "sulphuric acid",
    "water"
   ],
   "answer_index": 1,
@@ -1127,9 +1127,9 @@
   "question": "Free radical halogenation of an alkane begins with:",
   "options": [
    "homolysis of the halogen",
+   "hydride transfer",
    "proton loss",
-   "heterolysis of the alkane",
-   "hydride transfer"
+   "heterolysis of the alkane"
   ],
   "answer_index": 0,
   "explanation": "Light splits the halogen molecule into two radicals.",
@@ -1143,9 +1143,9 @@
   "question": "The slow step of alkane chlorination is:",
   "options": [
    "hydrogen removal",
-   "chlorine addition",
    "proton transfer",
-   "radical coupling"
+   "radical coupling",
+   "chlorine addition"
   ],
   "answer_index": 0,
   "explanation": "Taking the hydrogen costs the most energy.",
@@ -1158,8 +1158,8 @@
   "difficulty": "medium",
   "question": "Among simple alkyl radicals the most stable is the:",
   "options": [
-   "secondary",
    "methyl",
+   "secondary",
    "primary",
    "tertiary"
   ],
@@ -1174,8 +1174,8 @@
   "difficulty": "medium",
   "question": "Ozonolysis of an alkene followed by hydrolysis gives:",
   "options": [
-   "alkanes",
    "two alcohols",
+   "alkanes",
    "two carbonyls",
    "alkyl halides"
   ],
@@ -1190,10 +1190,10 @@
   "difficulty": "medium",
   "question": "Cold dilute permanganate turns an alkene into a:",
   "options": [
-   "ketone",
    "alkane",
+   "halide",
    "diol",
-   "halide"
+   "ketone"
   ],
   "answer_index": 2,
   "explanation": "Both carbons gain a hydroxyl group.",
@@ -1206,10 +1206,10 @@
   "difficulty": "medium",
   "question": "Acid catalysed hydration of a terminal alkyne gives a:",
   "options": [
-   "alkane",
-   "ketone",
    "diol",
-   "carboxylic acid"
+   "ketone",
+   "carboxylic acid",
+   "alkane"
   ],
   "answer_index": 1,
   "explanation": "The unstable enol rearranges to the ketone.",
@@ -1238,10 +1238,10 @@
   "difficulty": "medium",
   "question": "Hydrogen with Lindlar catalyst converts an alkyne to a:",
   "options": [
-   "trans alkene",
+   "diene",
    "cis alkene",
    "alkane",
-   "diene"
+   "trans alkene"
   ],
   "answer_index": 1,
   "explanation": "The poisoned catalyst stops at the cis alkene.",
@@ -1271,9 +1271,9 @@
   "question": "Adding one mole of HBr to propyne follows:",
   "options": [
    "Markovnikov",
+   "neither rule",
    "random addition",
-   "anti-Markovnikov",
-   "neither rule"
+   "anti-Markovnikov"
   ],
   "answer_index": 0,
   "explanation": "The halogen lands on the more substituted carbon.",
@@ -1303,9 +1303,9 @@
   "question": "The bond angle in ethene is about:",
   "options": [
    "120 degrees",
-   "104.5 degrees",
    "60 degrees",
-   "180 degrees"
+   "180 degrees",
+   "104.5 degrees"
   ],
   "answer_index": 0,
   "explanation": "Three sigma bonds around an sp2 carbon spread to 120.",
@@ -1318,9 +1318,9 @@
   "difficulty": "medium",
   "question": "The shape of the ethyne molecule is:",
   "options": [
-   "bent",
-   "trigonal planar",
    "tetrahedral",
+   "trigonal planar",
+   "bent",
    "linear"
   ],
   "answer_index": 3,
@@ -1336,8 +1336,8 @@
   "options": [
    "polystyrene",
    "polyethene",
-   "polyester",
-   "nylon"
+   "nylon",
+   "polyester"
   ],
   "answer_index": 1,
   "explanation": "Ethene units join head to tail into long chains.",
@@ -1350,10 +1350,10 @@
   "difficulty": "medium",
   "question": "Free radical addition of HBr to an alkene needs:",
   "options": [
-   "water",
+   "a base",
    "a peroxide",
    "a strong acid",
-   "a base"
+   "water"
   ],
   "answer_index": 1,
   "explanation": "The peroxide supplies the first radical.",
@@ -1366,8 +1366,8 @@
   "difficulty": "medium",
   "question": "During an addition reaction the pi bond of the alkene:",
   "options": [
-   "stays intact",
    "forms a ring",
+   "stays intact",
    "opens",
    "moves away"
   ],
@@ -1383,9 +1383,9 @@
   "question": "An alkene shaken with cold dilute permanganate gives a:",
   "options": [
    "glycol",
-   "ketone",
    "alkane",
-   "carboxylic acid"
+   "carboxylic acid",
+   "ketone"
   ],
   "answer_index": 0,
   "explanation": "The two carbons each gain an OH group.",
@@ -1399,9 +1399,9 @@
   "question": "Which alkene can show geometric isomerism?",
   "options": [
    "but-2-ene",
+   "ethene",
    "but-1-ene",
-   "propene",
-   "ethene"
+   "propene"
   ],
   "answer_index": 0,
   "explanation": "Each double bond carbon needs two unlike groups.",
@@ -1416,8 +1416,8 @@
   "options": [
    "a strong base",
    "light or heat",
-   "a cold solvent",
-   "an acid catalyst"
+   "an acid catalyst",
+   "a cold solvent"
   ],
   "answer_index": 1,
   "explanation": "Energy starts the radical chain.",
@@ -1462,10 +1462,10 @@
   "difficulty": "hard",
   "question": "The intermediate of electrophilic addition to an alkene is a:",
   "options": [
-   "carbene",
+   "radical",
    "a carbanion",
    "carbocation",
-   "radical"
+   "carbene"
   ],
   "answer_index": 2,
   "explanation": "The pi pair goes to the electrophile and leaves a cation.",
@@ -1479,9 +1479,9 @@
   "question": "Which alkene gives the more stable carbocation on protonation?",
   "options": [
    "propene",
-   "neither forms one",
+   "ethene",
    "both equal",
-   "ethene"
+   "neither forms one"
   ],
   "answer_index": 0,
   "explanation": "The methyl group donates density to the cation.",
@@ -1495,9 +1495,9 @@
   "question": "A terminal alkyne with ammoniacal silver nitrate gives a:",
   "options": [
    "precipitate",
-   "clear solution",
+   "gas",
    "diol",
-   "gas"
+   "clear solution"
   ],
   "answer_index": 0,
   "explanation": "The silver salt of the alkyne is insoluble.",
@@ -1510,10 +1510,10 @@
   "difficulty": "hard",
   "question": "Ring strain is greatest in:",
   "options": [
-   "cyclohexane",
+   "cyclopentane",
    "cyclopropane",
-   "cyclooctane",
-   "cyclopentane"
+   "cyclohexane",
+   "cyclooctane"
   ],
   "answer_index": 1,
   "explanation": "Three carbons cannot reach the normal bond angle.",
@@ -1526,9 +1526,9 @@
   "difficulty": "hard",
   "question": "The lowest energy conformer of ethane is the:",
   "options": [
-   "gauche",
    "eclipsed form",
    "skew",
+   "gauche",
    "staggered"
   ],
   "answer_index": 3,
@@ -1543,9 +1543,9 @@
   "question": "Chlorine added to an alkene in water gives a:",
   "options": [
    "a dihalide",
-   "ketone",
+   "alcohol",
    "halohydrin",
-   "alcohol"
+   "ketone"
   ],
   "answer_index": 2,
   "explanation": "Water competes with chloride for the second carbon.",
@@ -1574,10 +1574,10 @@
   "difficulty": "hard",
   "question": "The rate of electrophilic addition to alkenes rises with:",
   "options": [
-   "hydrogen count",
+   "ring size",
    "substitution",
    "solvent polarity",
-   "ring size"
+   "hydrogen count"
   ],
   "answer_index": 1,
   "explanation": "Alkyl groups steady the cation in the slow step.",
@@ -1592,8 +1592,8 @@
   "options": [
    "primary product",
    "secondary",
-   "no product",
-   "tertiary product"
+   "tertiary product",
+   "no product"
   ],
   "answer_index": 1,
   "explanation": "The more stable secondary cation decides the product.",
@@ -1622,8 +1622,8 @@
   "difficulty": "easy",
   "question": "Benzene is aromatic because the ring is:",
   "options": [
-   "a straight chain",
    "an open alkene",
+   "a straight chain",
    "a saturated ring",
    "cyclic, planar"
   ],
@@ -1638,9 +1638,9 @@
   "difficulty": "easy",
   "question": "The number of pi electrons in benzene is:",
   "options": [
-   "eight",
-   "six",
    "four",
+   "six",
+   "eight",
    "three"
   ],
   "answer_index": 1,
@@ -1670,10 +1670,10 @@
   "difficulty": "easy",
   "question": "The six carbon to carbon bonds of benzene are:",
   "options": [
-   "unequal in length",
+   "single bonds",
    "alternating long and short",
    "equal in length",
-   "all single bonds"
+   "unequal in length"
   ],
   "answer_index": 2,
   "explanation": "Delocalisation makes every bond the same.",
@@ -1687,9 +1687,9 @@
   "question": "The aromatic sextet gives benzene:",
   "options": [
    "a strong dipole",
-   "high reactivity",
+   "ring strain",
    "extra stability",
-   "ring strain"
+   "high reactivity"
   ],
   "answer_index": 2,
   "explanation": "Spreading the six electrons lowers the energy.",
@@ -1719,9 +1719,9 @@
   "question": "A planar ring holding 4n pi electrons is:",
   "options": [
    "aromatic",
-   "a nonaromatic ring",
+   "saturated",
    "antiaromatic",
-   "saturated"
+   "a nonaromatic ring"
   ],
   "answer_index": 2,
   "explanation": "Filling the antibonding level makes it unstable.",
@@ -1734,10 +1734,10 @@
   "difficulty": "easy",
   "question": "The number of fused rings in naphthalene is:",
   "options": [
+   "one",
    "three",
-   "four",
    "two",
-   "one"
+   "four"
   ],
   "answer_index": 2,
   "explanation": "Two benzene rings share a pair of carbons.",
@@ -1750,9 +1750,9 @@
   "difficulty": "easy",
   "question": "Electrophilic substitution on benzene replaces:",
   "options": [
-   "the whole ring",
-   "a hydrogen",
    "two hydrogens",
+   "a hydrogen",
+   "the whole ring",
    "a carbon"
   ],
   "answer_index": 1,
@@ -1767,9 +1767,9 @@
   "question": "Nitration of benzene uses:",
   "options": [
    "mixed acid",
+   "sodium nitrate",
    "ammonia",
-   "dilute nitric acid",
-   "sodium nitrate"
+   "dilute nitric acid"
   ],
   "answer_index": 0,
   "explanation": "Nitric acid with sulphuric acid makes the electrophile.",
@@ -1783,9 +1783,9 @@
   "question": "The electrophile of nitration is:",
   "options": [
    "NO2+",
-   "NO2-",
+   "SO3",
    "HNO3",
-   "SO3"
+   "NO2-"
   ],
   "answer_index": 0,
   "explanation": "The nitronium ion carries the positive charge.",
@@ -1799,8 +1799,8 @@
   "question": "Halogenation of benzene needs:",
   "options": [
    "a strong base",
-   "ultraviolet light",
    "water",
+   "ultraviolet light",
    "a Lewis acid"
   ],
   "answer_index": 3,
@@ -1814,9 +1814,9 @@
   "difficulty": "easy",
   "question": "Sulphonation of benzene uses:",
   "options": [
-   "sodium sulphite",
-   "sulphur trioxide",
    "dilute sulphuric",
+   "sulphur trioxide",
+   "sodium sulphite",
    "nitric acid"
   ],
   "answer_index": 1,
@@ -1846,10 +1846,10 @@
   "difficulty": "easy",
   "question": "An alkyl group on the ring does what to reactivity?",
   "options": [
-   "deactivates it",
+   "stops reaction",
    "activates it",
-   "no effect",
-   "stops reaction"
+   "deactivates it",
+   "no effect"
   ],
   "answer_index": 1,
   "explanation": "Donor groups feed density into the ring.",
@@ -1862,10 +1862,10 @@
   "difficulty": "easy",
   "question": "A nitro group on the ring is:",
   "options": [
-   "an activator",
+   "a catalyst",
    "deactivating",
    "neutral",
-   "a catalyst"
+   "an activator"
   ],
   "answer_index": 1,
   "explanation": "It pulls electron density out of the ring.",
@@ -1879,9 +1879,9 @@
   "question": "An alkyl group sends the next substituent to the:",
   "options": [
    "meta position",
-   "side chain",
+   "ring centre",
    "o and p",
-   "ring centre"
+   "side chain"
   ],
   "answer_index": 2,
   "explanation": "Donor groups steady the ortho and para cations.",
@@ -1894,9 +1894,9 @@
   "difficulty": "easy",
   "question": "A nitro group sends the next substituent to the:",
   "options": [
+   "both rings",
    "ortho and para",
    "side chain",
-   "both rings",
    "meta position"
   ],
   "answer_index": 3,
@@ -1911,9 +1911,9 @@
   "question": "The intermediate of electrophilic substitution is called the:",
   "options": [
    "carbanion",
-   "alkoxide",
+   "enol",
    "arenium",
-   "enol"
+   "alkoxide"
   ],
   "answer_index": 2,
   "explanation": "The ring keeps only four pi electrons there.",
@@ -1942,10 +1942,10 @@
   "difficulty": "medium",
   "question": "The resonance energy of benzene shows its:",
   "options": [
+   "poor overlap",
    "ring strain",
-   "strong dipole",
    "stability",
-   "poor overlap"
+   "strong dipole"
   ],
   "answer_index": 2,
   "explanation": "It measures the gain over a single Kekule form.",
@@ -1959,9 +1959,9 @@
   "question": "The first step of nitration is:",
   "options": [
    "NO2+ formation",
+   "hydride shift",
    "loss of a proton",
-   "ring opening",
-   "hydride shift"
+   "ring opening"
   ],
   "answer_index": 0,
   "explanation": "The acid mixture generates NO2 plus.",
@@ -1975,9 +1975,9 @@
   "question": "The slow step of nitration is:",
   "options": [
    "the attack",
-   "proton loss",
    "acid mixing",
-   "ring closure"
+   "ring closure",
+   "proton loss"
   ],
   "answer_index": 0,
   "explanation": "Joining the ring costs the most energy.",
@@ -1991,8 +1991,8 @@
   "question": "Which substituent is activating and ortho/para directing?",
   "options": [
    "the chloro group",
-   "the nitro group",
    "the cyano group",
+   "the nitro group",
    "the methyl group"
   ],
   "answer_index": 3,
@@ -2006,8 +2006,8 @@
   "difficulty": "medium",
   "question": "A chloro substituent on benzene is:",
   "options": [
-   "activating",
    "neutral",
+   "activating",
    "deactivating",
    "meta directing"
   ],
@@ -2023,9 +2023,9 @@
   "question": "Friedel-Crafts acylation of benzene gives a:",
   "options": [
    "ketone",
-   "carboxylic acid",
    "alcohol",
-   "alkane"
+   "alkane",
+   "carboxylic acid"
   ],
   "answer_index": 0,
   "explanation": "The acyl group stays and becomes a ketone.",
@@ -2038,10 +2038,10 @@
   "difficulty": "medium",
   "question": "Friedel-Crafts alkylation can suffer from:",
   "options": [
-   "a ring opening side path",
+   "hydrolysis",
    "repeat attack",
-   "oxidation",
-   "hydrolysis"
+   "a ring opening side path",
+   "oxidation"
   ],
   "answer_index": 1,
   "explanation": "The product is more reactive than the starting ring.",
@@ -2086,10 +2086,10 @@
   "difficulty": "medium",
   "question": "Oxidation of toluene with hot permanganate gives:",
   "options": [
-   "benzaldehyde",
+   "benzene",
    "benzoic acid",
-   "phenol",
-   "benzene"
+   "benzaldehyde",
+   "phenol"
   ],
   "answer_index": 1,
   "explanation": "The side chain is oxidised all the way to the acid.",
@@ -2118,10 +2118,10 @@
   "difficulty": "medium",
   "question": "Pyrrole is aromatic although its nitrogen:",
   "options": [
-   "has no electrons",
-   "donates its pair",
    "holds the pair back",
-   "carries a charge"
+   "donates its pair",
+   "carries a charge",
+   "has no electrons"
   ],
   "answer_index": 1,
   "explanation": "The lone pair joins the ring to make six electrons.",
@@ -2134,9 +2134,9 @@
   "difficulty": "medium",
   "question": "Pyridine is aromatic because its nitrogen:",
   "options": [
+   "has no pair",
    "donates the pair in",
    "carries a proton",
-   "has no pair",
    "keeps the pair out"
   ],
   "answer_index": 3,
@@ -2150,9 +2150,9 @@
   "difficulty": "medium",
   "question": "Ortho and para direction comes mainly from:",
   "options": [
-   "ring strain",
-   "resonance donation",
    "The inductive effect",
+   "resonance donation",
+   "ring strain",
    "steric bulk"
   ],
   "answer_index": 1,
@@ -2167,9 +2167,9 @@
   "question": "Meta direction comes mainly from:",
   "options": [
    "withdrawal",
-   "ring strain",
+   "steric hindrance",
    "electron release",
-   "steric hindrance"
+   "ring strain"
   ],
   "answer_index": 0,
   "explanation": "Withdrawal leaves the meta cation least unstable.",
@@ -2182,10 +2182,10 @@
   "difficulty": "medium",
   "question": "Steric hindrance from a large group makes the:",
   "options": [
-   "meta product favoured",
+   "ring open",
    "para product favoured",
    "ortho product favoured",
-   "ring open"
+   "meta product favoured"
   ],
   "answer_index": 1,
   "explanation": "The para position is far from the bulky group.",
@@ -2198,10 +2198,10 @@
   "difficulty": "medium",
   "question": "Among these the strongest activator of the ring is:",
   "options": [
-   "CH3",
+   "NO2",
    "NH2",
-   "Cl",
-   "NO2"
+   "CH3",
+   "Cl"
   ],
   "answer_index": 1,
   "explanation": "The amino pair is donated straight into the ring.",
@@ -2214,10 +2214,10 @@
   "difficulty": "medium",
   "question": "The arenium ion is stabilised by:",
   "options": [
-   "ring strain",
-   "delocalisation",
    "a dipole",
-   "hydrogen bonds"
+   "delocalisation",
+   "hydrogen bonds",
+   "ring strain"
   ],
   "answer_index": 1,
   "explanation": "The positive charge is spread over the ring.",
@@ -2230,9 +2230,9 @@
   "difficulty": "medium",
   "question": "Nitration of nitrobenzene is slow because the ring is:",
   "options": [
+   "saturated",
    "electron rich",
    "strained",
-   "saturated",
    "electron poor"
   ],
   "answer_index": 3,
@@ -2247,9 +2247,9 @@
   "question": "Which of these rings is antiaromatic?",
   "options": [
    "cyclobutadiene",
-   "naphthalene",
+   "benzene",
    "pyrrole itself",
-   "benzene"
+   "naphthalene"
   ],
   "answer_index": 0,
   "explanation": "Four pi electrons in a planar ring are unstable.",
@@ -2262,10 +2262,10 @@
   "difficulty": "hard",
   "question": "Furan is aromatic because one oxygen lone pair:",
   "options": [
-   "is lost",
+   "forms a bond to H",
    "stays outside",
    "joins the ring",
-   "forms a bond to H"
+   "is lost"
   ],
   "answer_index": 2,
   "explanation": "The donated pair completes the sextet.",
@@ -2279,9 +2279,9 @@
   "question": "Toluene nitrates faster than benzene and gives mainly the:",
   "options": [
    "o and p",
+   "no product",
    "the meta product",
-   "side chain",
-   "no product"
+   "side chain"
   ],
   "answer_index": 0,
   "explanation": "The methyl group is an ortho/para director.",
@@ -2294,10 +2294,10 @@
   "difficulty": "hard",
   "question": "Friedel-Crafts acylation avoids polyacylation because the product is:",
   "options": [
+   "strongly activated",
    "volatile",
-   "saturated",
    "deactivated",
-   "strongly activated"
+   "saturated"
   ],
   "answer_index": 2,
   "explanation": "The new acyl group withdraws density.",
@@ -2311,9 +2311,9 @@
   "question": "An alkyl halide that rearranges before attack gives in Friedel-Crafts:",
   "options": [
    "a rearranged product",
-   "the normal product",
+   "a ring-opened product",
    "No product",
-   "a ring-opened product"
+   "the normal product"
   ],
   "answer_index": 0,
   "explanation": "The rearranged cation decides what is attached.",
@@ -2343,9 +2343,9 @@
   "question": "A ring carrying both an activator and a deactivator is attacked where the:",
   "options": [
    "activator",
+   "solvent",
    "deactivator",
-   "first group added",
-   "solvent"
+   "first group added"
   ],
   "answer_index": 0,
   "explanation": "The activator controls the position.",
@@ -2374,8 +2374,8 @@
   "difficulty": "hard",
   "question": "Benzylic cations are stabilised by:",
   "options": [
-   "the sp3 carbon",
    "hydrogen bonding",
+   "the sp3 carbon",
    "ring strain",
    "delocalisation"
   ],
@@ -2391,8 +2391,8 @@
   "question": "Chlorobenzene resists nucleophilic substitution because the C-Cl bond has:",
   "options": [
    "no polarity",
-   "high strain",
    "ionic character",
+   "high strain",
    "conjugation"
   ],
   "answer_index": 3,
@@ -2406,10 +2406,10 @@
   "difficulty": "easy",
   "question": "An alkyl halide carries a halogen bonded to:",
   "options": [
-   "a carbonyl carbon",
+   "an sp2 carbon",
    "a ring nitrogen",
    "an sp3 carbon",
-   "an sp2 carbon"
+   "a carbonyl carbon"
   ],
   "answer_index": 2,
   "explanation": "The halogen sits on a saturated tetrahedral carbon.",
@@ -2455,9 +2455,9 @@
   "question": "A primary alkyl halide carries:",
   "options": [
    "one carbon group",
+   "no carbon group",
    "three carbon groups",
-   "two carbon groups",
-   "no carbon group"
+   "two carbon groups"
   ],
   "answer_index": 0,
   "explanation": "Only one carbon is attached to the bearing carbon.",
@@ -2470,8 +2470,8 @@
   "difficulty": "easy",
   "question": "The carbon that holds the halogen is called the:",
   "options": [
-   "beta carbon",
    "ring carbon",
+   "beta carbon",
    "alpha carbon",
    "carbonyl carbon"
   ],
@@ -2486,10 +2486,10 @@
   "difficulty": "easy",
   "question": "A substitution that is bimolecular is called:",
   "options": [
-   "unimolecular",
+   "a catalytic route",
    "SN2",
    "a radical route",
-   "a catalytic route"
+   "unimolecular"
   ],
   "answer_index": 1,
   "explanation": "Two species meet in the slow step.",
@@ -2503,9 +2503,9 @@
   "question": "A substitution that is unimolecular is called:",
   "options": [
    "SN1",
-   "bimolecular",
    "a catalytic route",
-   "a radical route"
+   "a radical route",
+   "bimolecular"
   ],
   "answer_index": 0,
   "explanation": "Only the halide is involved in the slow step.",
@@ -2534,9 +2534,9 @@
   "difficulty": "easy",
   "question": "SN2 at a chiral carbon gives:",
   "options": [
-   "retention",
-   "inversion",
    "no change",
+   "inversion",
+   "retention",
    "racemisation"
   ],
   "answer_index": 1,
@@ -2552,8 +2552,8 @@
   "options": [
    "inversion",
    "racemisation",
-   "no reaction",
-   "full retention"
+   "full retention",
+   "no reaction"
   ],
   "answer_index": 1,
   "explanation": "A flat cation is attacked from both faces.",
@@ -2566,9 +2566,9 @@
   "difficulty": "easy",
   "question": "The best leaving group among the halides is:",
   "options": [
-   "chloride",
-   "iodide",
    "fluoride",
+   "iodide",
+   "chloride",
    "bromide"
   ],
   "answer_index": 1,
@@ -2582,10 +2582,10 @@
   "difficulty": "easy",
   "question": "The poorest leaving group among the halides is:",
   "options": [
-   "chloride",
    "bromide",
+   "iodide",
    "fluoride",
-   "iodide"
+   "chloride"
   ],
   "answer_index": 2,
   "explanation": "The strongest base holds on hardest.",
@@ -2599,8 +2599,8 @@
   "question": "The rate of SN2 depends on:",
   "options": [
    "both partners",
-   "The solvent",
    "The temperature",
+   "The solvent",
    "The halide"
   ],
   "answer_index": 0,
@@ -2614,10 +2614,10 @@
   "difficulty": "easy",
   "question": "The rate of SN1 depends on:",
   "options": [
-   "both partners",
+   "The nucleophile",
    "the pressure",
    "the halide only",
-   "The nucleophile"
+   "both partners"
   ],
   "answer_index": 2,
   "explanation": "Ionisation of the halide is the slow step.",
@@ -2631,9 +2631,9 @@
   "question": "A strong nucleophile speeds up:",
   "options": [
    "SN1",
-   "both equally",
+   "neither route",
    "SN2",
-   "neither route"
+   "both equally"
   ],
   "answer_index": 2,
   "explanation": "The nucleophile is part of the SN2 slow step.",
@@ -2662,9 +2662,9 @@
   "difficulty": "easy",
   "question": "A polar aprotic solvent favours:",
   "options": [
+   "E1 mainly",
    "SN1",
    "neither route",
-   "E1 mainly",
    "SN2"
   ],
   "answer_index": 3,
@@ -2679,9 +2679,9 @@
   "question": "E2 elimination removes from the molecule:",
   "options": [
    "H and X",
-   "two halides",
    "two protons",
-   "a single proton"
+   "a single proton",
+   "two halides"
   ],
   "answer_index": 0,
   "explanation": "A proton and the halide leave together.",
@@ -2694,10 +2694,10 @@
   "difficulty": "easy",
   "question": "The major alkene from E2 usually follows:",
   "options": [
-   "Markovnikov's rule",
+   "Hofmann's rule",
    "Zaitsev's rule",
    "Huckel's rule",
-   "Hofmann's rule"
+   "Markovnikov's rule"
   ],
   "answer_index": 1,
   "explanation": "The more substituted alkene is preferred.",
@@ -2743,9 +2743,9 @@
   "question": "SN1 is fastest at a:",
   "options": [
    "tertiary halide",
-   "methyl halide",
    "a primary halide",
-   "vinyl halide"
+   "vinyl halide",
+   "methyl halide"
   ],
   "answer_index": 0,
   "explanation": "Three donor groups steady the cation.",
@@ -2758,10 +2758,10 @@
   "difficulty": "medium",
   "question": "Aryl halides resist SN2 because the carbon is:",
   "options": [
-   "part of a chain",
+   "positively charged",
    "sp2 and hindered",
    "sp3 and open",
-   "positively charged"
+   "part of a chain"
   ],
   "answer_index": 1,
   "explanation": "The flat ring blocks back side approach.",
@@ -2774,8 +2774,8 @@
   "difficulty": "medium",
   "question": "Vinyl halides are unreactive because their bond has:",
   "options": [
-   "ionic character",
    "no polarity",
+   "ionic character",
    "conjugation",
    "a short bond"
   ],
@@ -2790,8 +2790,8 @@
   "difficulty": "medium",
   "question": "A Grignard reagent is made from an alkyl halide and:",
   "options": [
-   "lithium metal",
    "sodium",
+   "lithium metal",
    "zinc",
    "magnesium"
   ],
@@ -2807,8 +2807,8 @@
   "question": "The carbon of a Grignard reagent is:",
   "options": [
    "electrophilic",
-   "neutral",
    "acidic",
+   "neutral",
    "nucleophilic"
   ],
   "answer_index": 3,
@@ -2824,8 +2824,8 @@
   "options": [
    "water",
    "ether",
-   "nitrogen",
-   "glass"
+   "glass",
+   "nitrogen"
   ],
   "answer_index": 0,
   "explanation": "Water destroys the reagent at once.",
@@ -2839,9 +2839,9 @@
   "question": "SN2 on a chiral halide gives:",
   "options": [
    "inversion only",
-   "a racemic pair",
    "the same product",
-   "a mixture of both"
+   "a mixture of both",
+   "a racemic pair"
   ],
   "answer_index": 0,
   "explanation": "One face is attacked, so one product forms.",
@@ -2854,10 +2854,10 @@
   "difficulty": "medium",
   "question": "E1 shares its first step with:",
   "options": [
-   "addition",
-   "SN1",
    "SN2",
-   "E2"
+   "SN1",
+   "E2",
+   "addition"
   ],
   "answer_index": 1,
   "explanation": "Both begin with ionisation of the halide.",
@@ -2870,8 +2870,8 @@
   "difficulty": "medium",
   "question": "Raising the temperature favours:",
   "options": [
-   "no reaction",
    "substitution",
+   "no reaction",
    "elimination",
    "polymerisation"
   ],
@@ -2919,9 +2919,9 @@
   "question": "A carbocation can rearrange by:",
   "options": [
    "bond rotation",
-   "proton loss",
+   "ring opening",
    "a 1,2 shift",
-   "ring opening"
+   "proton loss"
   ],
   "answer_index": 2,
   "explanation": "A hydride or alkyl group hops to the cation.",
@@ -2934,9 +2934,9 @@
   "difficulty": "medium",
   "question": "Neopentyl halide reacts slowly in SN2 because of:",
   "options": [
-   "a poor leaving group",
-   "steric crowding",
    "low polarity",
+   "steric crowding",
+   "a poor leaving group",
    "ring strain"
   ],
   "answer_index": 1,
@@ -2967,8 +2967,8 @@
   "question": "A secondary halide with a strong base gives mainly the:",
   "options": [
    "no product",
-   "ether",
    "alcohol",
+   "ether",
    "alkene"
   ],
   "answer_index": 3,
@@ -2982,9 +2982,9 @@
   "difficulty": "medium",
   "question": "Allylic halides react fast in SN1 because the cation is:",
   "options": [
-   "sp3 hybridised",
-   "delocalised",
    "highly strained",
+   "delocalised",
+   "sp3 hybridised",
    "electron poor"
   ],
   "answer_index": 1,
@@ -2998,8 +2998,8 @@
   "difficulty": "medium",
   "question": "Benzylic halides are reactive because their cation:",
   "options": [
-   "is strained",
    "is sp3",
+   "is strained",
    "lacks a proton",
    "is delocalised"
   ],
@@ -3014,10 +3014,10 @@
   "difficulty": "medium",
   "question": "The Finkelstein reaction swaps the halogen for:",
   "options": [
+   "fluoride",
    "hydroxide",
-   "chloride",
    "iodide",
-   "fluoride"
+   "chloride"
   ],
   "answer_index": 2,
   "explanation": "Iodide replaces the halide in acetone.",
@@ -3031,9 +3031,9 @@
   "question": "Hydrolysis of a tertiary halide in water goes mainly by:",
   "options": [
    "SN1",
-   "E2",
+   "SN2",
    "a radical route",
-   "SN2"
+   "E2"
   ],
   "answer_index": 0,
   "explanation": "A stable cation forms before water attacks.",
@@ -3062,9 +3062,9 @@
   "difficulty": "hard",
   "question": "A reaction first order in halide and zero order in nucleophile is:",
   "options": [
+   "SN2",
    "second order",
    "E2",
-   "SN2",
    "SN1"
   ],
   "answer_index": 3,
@@ -3078,8 +3078,8 @@
   "difficulty": "hard",
   "question": "E2 with potassium tert-butoxide on 2-bromobutane gives mainly:",
   "options": [
-   "butan-2-ol",
    "but-2-ene",
+   "butan-2-ol",
    "but-1-ene",
    "butane"
   ],
@@ -3094,9 +3094,9 @@
   "difficulty": "hard",
   "question": "Which halide gives the fastest SN1?",
   "options": [
+   "ethyl chloride",
    "secondary isopropyl chloride",
    "methyl chloride",
-   "ethyl chloride",
    "benzhydryl chloride"
   ],
   "answer_index": 3,
@@ -3110,9 +3110,9 @@
   "difficulty": "hard",
   "question": "E2 is second order overall because the base attacks:",
   "options": [
-   "after the halide leaves",
-   "in the same step",
    "before the halide leaves",
+   "in the same step",
+   "after the halide leaves",
    "after the cation forms"
   ],
   "answer_index": 1,
@@ -3127,9 +3127,9 @@
   "question": "A bulky leaving group in E2 favours the:",
   "options": [
    "Hofmann product",
+   "cis product",
    "no alkene",
-   "Zaitsev product",
-   "cis product"
+   "Zaitsev product"
   ],
   "answer_index": 0,
   "explanation": "The crowded inner proton is out of reach.",
@@ -3142,9 +3142,9 @@
   "difficulty": "hard",
   "question": "SN2 at a tertiary carbon fails because of:",
   "options": [
-   "no leaving group",
    "low polarity",
    "a weak bond",
+   "no leaving group",
    "steric block"
   ],
   "answer_index": 3,
@@ -3160,8 +3160,8 @@
   "options": [
    "solvent",
    "catalyst",
-   "halide",
-   "base"
+   "base",
+   "halide"
   ],
   "answer_index": 0,
   "explanation": "The solvent itself acts as the nucleophile.",
@@ -3175,8 +3175,8 @@
   "question": "The SN2 order of halide reactivity is:",
   "options": [
    "I > Br > Cl > F",
-   "F > Cl > Br > I",
    "Cl > I > F > Br",
+   "F > Cl > Br > I",
    "Br > I > Cl > F"
   ],
   "answer_index": 0,
@@ -3191,9 +3191,9 @@
   "question": "A primary halide with a hindered base gives mostly the:",
   "options": [
    "alkene",
-   "ether",
+   "alcohol",
    "amine",
-   "alcohol"
+   "ether"
   ],
   "answer_index": 0,
   "explanation": "A bulky base takes the proton instead of the carbon.",
@@ -3206,8 +3206,8 @@
   "difficulty": "easy",
   "question": "An alcohol carries its hydroxyl group on:",
   "options": [
-   "a carbonyl carbon",
    "a benzene ring",
+   "a carbonyl carbon",
    "an sp3 carbon",
    "a ring nitrogen"
   ],
@@ -3224,8 +3224,8 @@
   "options": [
    "an sp3 carbon",
    "a benzene ring",
-   "a carbonyl carbon",
-   "an alkene carbon"
+   "an alkene carbon",
+   "a carbonyl carbon"
   ],
   "answer_index": 1,
   "explanation": "The OH sits directly on the aromatic ring.",
@@ -3238,10 +3238,10 @@
   "difficulty": "easy",
   "question": "In an ether the oxygen is bonded to:",
   "options": [
-   "three carbons",
-   "two carbon groups",
    "one carbon and one H",
-   "two hydrogens"
+   "two carbon groups",
+   "two hydrogens",
+   "three carbons"
   ],
   "answer_index": 1,
   "explanation": "Two carbon groups flank the ether oxygen.",
@@ -3255,8 +3255,8 @@
   "question": "The simplest alcohol is:",
   "options": [
    "methanol",
-   "ethanol",
    "propanol",
+   "ethanol",
    "butanol"
   ],
   "answer_index": 0,
@@ -3270,10 +3270,10 @@
   "difficulty": "easy",
   "question": "Ethanol is made by fermentation of:",
   "options": [
+   "starch",
    "protein",
-   "fat",
    "sugar",
-   "starch"
+   "fat"
   ],
   "answer_index": 2,
   "explanation": "Yeast turns sugar into ethanol and carbon dioxide.",
@@ -3286,10 +3286,10 @@
   "difficulty": "easy",
   "question": "Alcohols boil higher than alkanes of similar mass because of:",
   "options": [
-   "a bigger mass",
+   "a dipole moment",
    "H bonds",
-   "ring strain",
-   "a dipole moment"
+   "a bigger mass",
+   "ring strain"
   ],
   "answer_index": 1,
   "explanation": "OH groups link molecules to each other.",
@@ -3302,8 +3302,8 @@
   "difficulty": "easy",
   "question": "Lower alcohols mix with water because they:",
   "options": [
-   "have big chains",
    "are nonpolar",
+   "have big chains",
    "are ionic",
    "form H bonds"
   ],
@@ -3319,9 +3319,9 @@
   "question": "An alcohol with sodium metal gives off:",
   "options": [
    "hydrogen",
-   "a sodium salt",
+   "oxygen",
    "water",
-   "oxygen"
+   "a sodium salt"
   ],
   "answer_index": 0,
   "explanation": "Sodium takes the hydroxyl hydrogen.",
@@ -3334,8 +3334,8 @@
   "difficulty": "easy",
   "question": "Oxidation of a primary alcohol gives first an:",
   "options": [
-   "ether",
    "a ketone",
+   "ether",
    "acid",
    "aldehyde"
   ],
@@ -3350,10 +3350,10 @@
   "difficulty": "easy",
   "question": "Oxidation of a secondary alcohol gives a:",
   "options": [
-   "acid",
+   "aldehyde",
    "ketone",
    "ester",
-   "aldehyde"
+   "acid"
   ],
   "answer_index": 1,
   "explanation": "The carbon keeps its carbon groups and loses two H.",
@@ -3366,10 +3366,10 @@
   "difficulty": "easy",
   "question": "A tertiary alcohol resists oxidation because it has no:",
   "options": [
-   "OH group",
    "carbon chain",
+   "beta carbon",
    "alpha H",
-   "beta carbon"
+   "OH group"
   ],
   "answer_index": 2,
   "explanation": "Nothing can be removed from the bearing carbon.",
@@ -3383,9 +3383,9 @@
   "question": "Dehydration of an alcohol with hot acid gives an:",
   "options": [
    "alkene",
+   "ester",
    "alkane",
-   "ether",
-   "ester"
+   "ether"
   ],
   "answer_index": 0,
   "explanation": "Water is lost and a double bond forms.",
@@ -3399,8 +3399,8 @@
   "question": "Alcohols heated with hydrogen halides give:",
   "options": [
    "alkanes",
-   "ethers",
    "esters",
+   "ethers",
    "halides"
   ],
   "answer_index": 3,
@@ -3414,8 +3414,8 @@
   "difficulty": "easy",
   "question": "The Lucas test uses concentrated:",
   "options": [
-   "sulphuric acid",
    "nitric acid",
+   "sulphuric acid",
    "HCl and ZnCl2",
    "acetic acid"
   ],
@@ -3432,8 +3432,8 @@
   "options": [
    "delocalises it",
    "blocks the hydroxyl",
-   "adds a proton",
-   "holds water"
+   "holds water",
+   "adds a proton"
   ],
   "answer_index": 0,
   "explanation": "The negative charge spreads into the ring.",
@@ -3447,8 +3447,8 @@
   "question": "Phenol with ferric chloride gives a:",
   "options": [
    "violet tint",
-   "brisk gas",
    "white solid",
+   "brisk gas",
    "clear acid"
   ],
   "answer_index": 0,
@@ -3478,10 +3478,10 @@
   "difficulty": "easy",
   "question": "The Williamson synthesis makes an ether from an alkoxide and an:",
   "options": [
-   "alkene",
-   "halide",
    "aldehyde",
-   "acid"
+   "halide",
+   "acid",
+   "alkene"
   ],
   "answer_index": 1,
   "explanation": "The alkoxide attacks the halogen bearing carbon.",
@@ -3494,10 +3494,10 @@
   "difficulty": "easy",
   "question": "Ethers are split by hot concentrated:",
   "options": [
-   "NaOH",
+   "water",
    "NaCl",
    "HI",
-   "water"
+   "NaOH"
   ],
   "answer_index": 2,
   "explanation": "The strong acid gives an alcohol and an alkyl iodide.",
@@ -3510,9 +3510,9 @@
   "difficulty": "easy",
   "question": "Phenol with bromine water gives:",
   "options": [
-   "no change",
-   "a brisk gas",
    "a violet tint",
+   "a brisk gas",
+   "no change",
    "a white solid"
   ],
   "answer_index": 3,
@@ -3526,9 +3526,9 @@
   "difficulty": "medium",
   "question": "Among alcohols the weakest acid is the:",
   "options": [
-   "primary alcohol",
    "methyl alcohol",
-   "they are all equal",
+   "primary alcohol",
+   "they are equal",
    "tertiary alcohol"
   ],
   "answer_index": 3,
@@ -3543,9 +3543,9 @@
   "question": "Phenol is a stronger acid than water because its anion:",
   "options": [
    "is delocalised",
-   "holds a proton",
+   "is very small",
    "is neutral",
-   "is very small"
+   "holds a proton"
   ],
   "answer_index": 0,
   "explanation": "The charge is shared with the ring.",
@@ -3558,9 +3558,9 @@
   "difficulty": "medium",
   "question": "An electron withdrawing group on phenol makes it:",
   "options": [
+   "neutral",
    "less acidic",
    "a base",
-   "neutral",
    "more acidic"
   ],
   "answer_index": 3,
@@ -3575,9 +3575,9 @@
   "question": "Alcohols act as nucleophiles through their:",
   "options": [
    "OH bond",
-   "alpha proton",
+   "carbon chain",
    "lone pair",
-   "carbon chain"
+   "alpha proton"
   ],
   "answer_index": 2,
   "explanation": "The oxygen pair is offered to an electrophile.",
@@ -3590,10 +3590,10 @@
   "difficulty": "medium",
   "question": "A protonated alcohol reacts with halides because water is a:",
   "options": [
-   "a good nucleophile",
+   "weak acid",
    "leaving group",
-   "strong base",
-   "weak acid"
+   "a good nucleophile",
+   "strong base"
   ],
   "answer_index": 1,
   "explanation": "Water departs and the halide takes its place.",
@@ -3606,9 +3606,9 @@
   "difficulty": "medium",
   "question": "Phosphorus trichloride turns an alcohol into an:",
   "options": [
-   "alkene",
-   "chloride",
    "ether",
+   "chloride",
+   "alkene",
    "aldehyde"
   ],
   "answer_index": 1,
@@ -3622,8 +3622,8 @@
   "difficulty": "medium",
   "question": "Thionyl chloride is preferred because its by-products are:",
   "options": [
-   "toxic salts",
    "heavy oils",
+   "toxic salts",
    "gases",
    "strong acids"
   ],
@@ -3639,9 +3639,9 @@
   "question": "Oxidising a primary alcohol all the way to an acid needs:",
   "options": [
    "more oxidant",
-   "a cold bath",
+   "no water",
    "a mild agent",
-   "no water"
+   "a cold bath"
   ],
   "answer_index": 0,
   "explanation": "The aldehyde must be oxidised again.",
@@ -3671,9 +3671,9 @@
   "question": "A phenol is weaker than a carboxylic acid because the ring:",
   "options": [
    "donates density",
-   "blocks the OH",
+   "pulls density out",
    "adds a charge",
-   "pulls density out"
+   "blocks the OH"
   ],
   "answer_index": 0,
   "explanation": "Donation works against losing the proton.",
@@ -3686,10 +3686,10 @@
   "difficulty": "medium",
   "question": "Ethers form explosive peroxides on long standing in:",
   "options": [
-   "acid",
+   "the dark shelf",
    "air in light",
-   "water",
-   "the dark shelf"
+   "acid",
+   "water"
   ],
   "answer_index": 1,
   "explanation": "Oxygen inserts into the carbon hydrogen bond.",
@@ -3702,10 +3702,10 @@
   "difficulty": "medium",
   "question": "The C-O-C angle of an ether is about:",
   "options": [
-   "90 degrees",
+   "180 degrees",
    "110 degrees",
    "120 degrees",
-   "180 degrees"
+   "90 degrees"
   ],
   "answer_index": 1,
   "explanation": "The bent oxygen gives an angle near the tetrahedral value.",
@@ -3720,8 +3720,8 @@
   "options": [
    "the cumene route",
    "direct hydration",
-   "fermentation",
-   "cracking"
+   "cracking",
+   "fermentation"
   ],
   "answer_index": 0,
   "explanation": "Cumene hydroperoxide is split into phenol and acetone.",
@@ -3734,10 +3734,10 @@
   "difficulty": "medium",
   "question": "The Kolbe reaction on sodium phenoxide adds a:",
   "options": [
-   "nitro group",
-   "a COOH group",
    "methyl group",
-   "chloro group"
+   "a COOH group",
+   "chloro group",
+   "nitro group"
   ],
   "answer_index": 1,
   "explanation": "Carbon dioxide is fixed onto the ring.",
@@ -3750,10 +3750,10 @@
   "difficulty": "medium",
   "question": "Dehydration of an alcohol is favoured by:",
   "options": [
-   "a base",
-   "hot acid",
    "cold water",
-   "a mild oxidant"
+   "hot acid",
+   "a mild oxidant",
+   "a base"
   ],
   "answer_index": 1,
   "explanation": "Heat and acid pull water out of the molecule.",
@@ -3782,9 +3782,9 @@
   "difficulty": "medium",
   "question": "Crown ethers are able to bind:",
   "options": [
-   "halides",
-   "acids",
    "alkanes",
+   "acids",
+   "halides",
    "cations"
   ],
   "answer_index": 3,
@@ -3798,10 +3798,10 @@
   "difficulty": "medium",
   "question": "Ethers boil lower than alcohols because they cannot:",
   "options": [
+   "form a dipole",
    "rotate freely",
-   "accept a proton",
    "donate a proton",
-   "form a dipole"
+   "accept a proton"
   ],
   "answer_index": 2,
   "explanation": "No OH means no hydrogen bonding between molecules.",
@@ -3814,10 +3814,10 @@
   "difficulty": "medium",
   "question": "Sodium ethoxide in ethanol is a:",
   "options": [
-   "weak base",
-   "strong base",
    "strong acid",
-   "mild acid"
+   "strong base",
+   "mild acid",
+   "weak base"
   ],
   "answer_index": 1,
   "explanation": "The alkoxide ion takes protons readily.",
@@ -3847,8 +3847,8 @@
   "question": "Reducing a ketone that has no symmetry gives an alcohol as:",
   "options": [
    "a racemic pair",
-   "one enantiomer",
    "no product",
+   "one enantiomer",
    "a meso form"
   ],
   "answer_index": 0,
@@ -3862,10 +3862,10 @@
   "difficulty": "hard",
   "question": "Nitration of phenol gives mainly the:",
   "options": [
-   "meta product",
+   "the ortho product",
    "para product",
    "side chain",
-   "the ortho product"
+   "meta product"
   ],
   "answer_index": 1,
   "explanation": "The para position is least crowded and activated.",
@@ -3878,9 +3878,9 @@
   "difficulty": "hard",
   "question": "Cleaving an ether with HI gives an alcohol and an:",
   "options": [
-   "aldehyde",
    "ester",
    "alkene",
+   "aldehyde",
    "iodide"
   ],
   "answer_index": 3,
@@ -3894,10 +3894,10 @@
   "difficulty": "hard",
   "question": "Aryl ethers resist the Williamson route at the ring carbon because it is:",
   "options": [
-   "weakly bonded",
+   "strained",
    "poorly polar overall",
    "sp2 and blocked",
-   "strained"
+   "weakly bonded"
   ],
   "answer_index": 2,
   "explanation": "A flat sp2 ring carbon blocks the back side attack.",
@@ -3910,9 +3910,9 @@
   "difficulty": "hard",
   "question": "Phenol with excess bromine water gives the:",
   "options": [
-   "monobromo product",
-   "a quinone",
    "no product",
+   "a quinone",
+   "monobromo product",
    "tribromo product"
   ],
   "answer_index": 3,
@@ -3926,10 +3926,10 @@
   "difficulty": "hard",
   "question": "Oxidation of a primary alcohol with pyridinium chlorochromate stops at the:",
   "options": [
-   "acid",
    "ketone",
+   "an ester",
    "aldehyde",
-   "an ester"
+   "acid"
   ],
   "answer_index": 2,
   "explanation": "The mild reagent cannot touch the aldehyde further.",
@@ -3942,9 +3942,9 @@
   "difficulty": "hard",
   "question": "A nitro group raises phenol acidity least when it sits at the:",
   "options": [
-   "ortho position",
-   "side chain",
    "para position",
+   "side chain",
+   "ortho position",
    "meta position"
   ],
   "answer_index": 3,
@@ -3958,9 +3958,9 @@
   "difficulty": "hard",
   "question": "An alkoxide is a stronger base than hydroxide when its alkyl group is:",
   "options": [
+   "absent",
    "aromatic",
    "straight",
-   "absent",
    "branched"
   ],
   "answer_index": 3,
@@ -3975,9 +3975,9 @@
   "question": "An ether is usually recovered from a reaction mixture by:",
   "options": [
    "distillation",
-   "filtration",
+   "electrolysis",
    "centrifuging",
-   "electrolysis"
+   "filtration"
   ],
   "answer_index": 0,
   "explanation": "Its low boiling point allows easy distillation.",
@@ -3990,10 +3990,10 @@
   "difficulty": "hard",
   "question": "The main hazard of an old ether container is:",
   "options": [
-   "acid formation",
+   "gas pressure",
    "salt deposit",
    "old peroxides",
-   "gas pressure"
+   "acid formation"
   ],
   "answer_index": 2,
   "explanation": "Stored peroxides can detonate on handling.",
@@ -4023,9 +4023,9 @@
   "question": "In an aldehyde the carbonyl carbon carries:",
   "options": [
    "at least one H",
-   "three carbon groups",
    "a halogen",
-   "two carbon groups"
+   "two carbon groups",
+   "three carbon groups"
   ],
   "answer_index": 0,
   "explanation": "One hydrogen sits on the carbonyl carbon.",
@@ -4038,8 +4038,8 @@
   "difficulty": "easy",
   "question": "In a ketone the carbonyl carbon carries:",
   "options": [
-   "three carbon groups",
    "at least one H",
+   "three carbon groups",
    "two carbon groups",
    "a hydroxyl"
   ],
@@ -4054,9 +4054,9 @@
   "difficulty": "easy",
   "question": "The carbonyl carbon is:",
   "options": [
+   "sp3",
    "sp",
    "sp3d2",
-   "sp3",
    "sp2"
   ],
   "answer_index": 3,
@@ -4086,10 +4086,10 @@
   "difficulty": "easy",
   "question": "Reduction of an aldehyde gives a:",
   "options": [
-   "ketone",
+   "ether",
    "primary alcohol",
-   "carboxylic acid",
-   "ether"
+   "ketone",
+   "carboxylic acid"
   ],
   "answer_index": 1,
   "explanation": "Hydrogen adds and the carbonyl becomes CH2OH.",
@@ -4134,9 +4134,9 @@
   "difficulty": "easy",
   "question": "Ketones resist mild oxidation because they have no:",
   "options": [
-   "alkyl chain",
    "oxygen atom",
    "OH group",
+   "alkyl chain",
    "alpha H"
   ],
   "answer_index": 3,
@@ -4150,10 +4150,10 @@
   "difficulty": "easy",
   "question": "Tollens' reagent gives with an aldehyde a:",
   "options": [
+   "white gas",
    "green solution",
-   "red solid",
    "silver mirror",
-   "white gas"
+   "red solid"
   ],
   "answer_index": 2,
   "explanation": "Silver ions are reduced onto the glass.",
@@ -4166,10 +4166,10 @@
   "difficulty": "easy",
   "question": "Fehling's solution gives with an aldehyde a:",
   "options": [
-   "clear gas",
+   "blue solution",
    "red solid",
-   "silver mirror",
-   "blue solution"
+   "clear gas",
+   "silver mirror"
   ],
   "answer_index": 1,
   "explanation": "Copper two is reduced to red copper one oxide.",
@@ -4183,9 +4183,9 @@
   "question": "The iodoform test detects a:",
   "options": [
    "carboxylic acid",
-   "primary alcohol",
+   "tertiary alcohol",
    "methyl ketone",
-   "tertiary alcohol"
+   "primary alcohol"
   ],
   "answer_index": 2,
   "explanation": "A CH3CO group gives the yellow solid.",
@@ -4198,9 +4198,9 @@
   "difficulty": "easy",
   "question": "Both aldehydes and ketones undergo:",
   "options": [
-   "free radical addition",
-   "nucleophilic addition",
    "ring opening",
+   "nucleophilic addition",
+   "free radical addition",
    "decarboxylation"
   ],
   "answer_index": 1,
@@ -4215,9 +4215,9 @@
   "question": "Hydrogen cyanide adds to a carbonyl to give a:",
   "options": [
    "cyanohydrin",
+   "oxime",
    "acetal",
-   "a hydrazone",
-   "oxime"
+   "a hydrazone"
   ],
   "answer_index": 0,
   "explanation": "The cyanide carbon joins the carbonyl carbon.",
@@ -4230,8 +4230,8 @@
   "difficulty": "easy",
   "question": "Hydroxylamine with a carbonyl gives an:",
   "options": [
-   "imine",
    "hydrazone",
+   "imine",
    "acetal",
    "oxime"
   ],
@@ -4263,9 +4263,9 @@
   "question": "An acetal is made from a carbonyl and:",
   "options": [
    "two alcohols",
+   "water",
    "an amine",
-   "One alcohol",
-   "water"
+   "One alcohol"
   ],
   "answer_index": 0,
   "explanation": "Two alcohol molecules replace the carbonyl oxygen.",
@@ -4278,10 +4278,10 @@
   "difficulty": "easy",
   "question": "The carbonyl oxygen of an aldehyde acts as a:",
   "options": [
-   "a free radical",
    "a halide source",
+   "proton donor",
    "proton acceptor",
-   "proton donor"
+   "a free radical"
   ],
   "answer_index": 2,
   "explanation": "Its lone pairs take a proton from acid.",
@@ -4294,9 +4294,9 @@
   "difficulty": "easy",
   "question": "Formaldehyde at room temperature is a:",
   "options": [
-   "solid",
-   "liquid",
    "plasma",
+   "liquid",
+   "solid",
    "gas"
   ],
   "answer_index": 3,
@@ -4311,8 +4311,8 @@
   "question": "The simplest ketone is:",
   "options": [
    "propanone",
-   "methanal",
    "ethanal itself",
+   "methanal",
    "butanone"
   ],
   "answer_index": 0,
@@ -4327,8 +4327,8 @@
   "question": "The most reactive carbonyl toward nucleophiles is:",
   "options": [
    "acetone",
-   "benzaldehyde",
    "benzophenone",
+   "benzaldehyde",
    "formaldehyde"
   ],
   "answer_index": 3,
@@ -4342,10 +4342,10 @@
   "difficulty": "medium",
   "question": "Aldehydes are more reactive than ketones because of:",
   "options": [
-   "ring strain",
+   "more crowding",
    "less crowding",
    "a bigger dipole",
-   "more crowding"
+   "ring strain"
   ],
   "answer_index": 1,
   "explanation": "Two carbon groups shield a ketone carbonyl.",
@@ -4374,10 +4374,10 @@
   "difficulty": "medium",
   "question": "Keto and enol forms of a compound are:",
   "options": [
-   "conformers",
-   "tautomers",
    "enantiomers",
-   "polymers"
+   "tautomers",
+   "polymers",
+   "conformers"
   ],
   "answer_index": 1,
   "explanation": "A proton moves and the double bond shifts.",
@@ -4392,8 +4392,8 @@
   "options": [
    "less stable",
    "more stable",
-   "equally stable",
-   "the major form"
+   "the major form",
+   "equally stable"
   ],
   "answer_index": 0,
   "explanation": "The strong C=O bond is lost in the enol.",
@@ -4407,8 +4407,8 @@
   "question": "Aldol condensation needs:",
   "options": [
    "a strong oxidant",
-   "no catalyst",
    "a metal",
+   "no catalyst",
    "a base or acid"
   ],
   "answer_index": 3,
@@ -4422,8 +4422,8 @@
   "difficulty": "medium",
   "question": "The Cannizzaro reaction needs an aldehyde with:",
   "options": [
-   "a methyl group",
    "two alpha hydrogens",
+   "a methyl group",
    "no alpha hydrogen",
    "an acid group"
   ],
@@ -4438,10 +4438,10 @@
   "difficulty": "medium",
   "question": "Clemmensen reduction uses:",
   "options": [
-   "sodium borohydride",
+   "lithium aluminium hydride",
    "zinc amalgam and acid",
    "hydrogen with nickel",
-   "lithium aluminium hydride"
+   "sodium borohydride"
   ],
   "answer_index": 1,
   "explanation": "Zinc in acid strips the oxygen completely.",
@@ -4455,9 +4455,9 @@
   "question": "Wolff-Kishner reduction uses:",
   "options": [
    "acid and zinc",
-   "a borohydride",
+   "hydrogen and nickel",
    "hydrazine and base",
-   "hydrogen and nickel"
+   "a borohydride"
   ],
   "answer_index": 2,
   "explanation": "The hydrazone loses nitrogen in strong base.",
@@ -4470,10 +4470,10 @@
   "difficulty": "medium",
   "question": "A Grignard reagent with formaldehyde gives a:",
   "options": [
-   "ketone",
+   "tertiary alcohol",
    "secondary alcohol",
    "primary alcohol",
-   "tertiary alcohol"
+   "ketone"
   ],
   "answer_index": 2,
   "explanation": "Only hydrogens sit on that carbonyl carbon.",
@@ -4486,10 +4486,10 @@
   "difficulty": "medium",
   "question": "A Grignard reagent with a ketone gives a:",
   "options": [
+   "aldehyde",
    "primary alcohol",
-   "secondary alcohol",
    "tertiary alcohol",
-   "aldehyde"
+   "secondary alcohol"
   ],
   "answer_index": 2,
   "explanation": "Two carbon groups already block that carbon.",
@@ -4502,9 +4502,9 @@
   "difficulty": "medium",
   "question": "The haloform reaction on a methyl ketone gives:",
   "options": [
-   "an alcohol",
-   "haloform",
    "an amine",
+   "haloform",
+   "an alcohol",
    "an alkene"
   ],
   "answer_index": 1,
@@ -4518,9 +4518,9 @@
   "difficulty": "medium",
   "question": "Sodium borohydride reduces a ketone to an:",
   "options": [
-   "amine",
-   "an alkane",
    "acid",
+   "an alkane",
+   "amine",
    "alcohol"
   ],
   "answer_index": 3,
@@ -4534,10 +4534,10 @@
   "difficulty": "medium",
   "question": "A hemiacetal forms when an alcohol adds to the:",
   "options": [
-   "oxygen atom",
-   "carbonyl C",
    "alkyl chain",
-   "alpha carbon"
+   "carbonyl C",
+   "alpha carbon",
+   "oxygen atom"
   ],
   "answer_index": 1,
   "explanation": "The oxygen of the alcohol bonds to that carbon.",
@@ -4550,10 +4550,10 @@
   "difficulty": "medium",
   "question": "Schiff bases form between a carbonyl and a:",
   "options": [
-   "carboxylic acid",
    "secondary amine",
+   "tertiary amine",
    "primary amine",
-   "tertiary amine"
+   "carboxylic acid"
   ],
   "answer_index": 2,
   "explanation": "The primary amine closes a C=N bond.",
@@ -4568,8 +4568,8 @@
   "options": [
    "benzoic acid",
    "benzene",
-   "benzyl alcohol",
-   "phenol"
+   "phenol",
+   "benzyl alcohol"
   ],
   "answer_index": 0,
   "explanation": "The aldehyde group is oxidised to the acid.",
@@ -4582,9 +4582,9 @@
   "difficulty": "medium",
   "question": "The carbonyl stretch in an infrared spectrum lies near:",
   "options": [
-   "2200 per cm",
-   "3300 per cm",
    "1000 per cm",
+   "3300 per cm",
+   "2200 per cm",
    "1700 per cm"
   ],
   "answer_index": 3,
@@ -4600,8 +4600,8 @@
   "options": [
    "iodoform",
    "an oxime",
-   "an acetal",
-   "a cyanohydrin"
+   "a cyanohydrin",
+   "an acetal"
   ],
   "answer_index": 0,
   "explanation": "The methyl group is fully iodinated and leaves.",
@@ -4614,10 +4614,10 @@
   "difficulty": "medium",
   "question": "Among these the ketone is:",
   "options": [
-   "propanal",
+   "propan-1-ol",
    "propanone",
    "propanoic acid",
-   "propan-1-ol"
+   "propanal"
   ],
   "answer_index": 1,
   "explanation": "Propanone has the carbonyl between two carbons.",
@@ -4632,8 +4632,8 @@
   "options": [
    "a hydroxy acid",
    "an aldehyde",
-   "a primary amine",
-   "an alcohol"
+   "an alcohol",
+   "a primary amine"
   ],
   "answer_index": 0,
   "explanation": "The nitrile becomes a carboxyl next to the OH.",
@@ -4647,9 +4647,9 @@
   "question": "Nucleophilic addition slows as the carbonyl carbon becomes:",
   "options": [
    "more polar",
-   "less crowded",
+   "more planar",
    "more crowded",
-   "more planar"
+   "less crowded"
   ],
   "answer_index": 2,
   "explanation": "Bulky groups block the approach of the nucleophile.",
@@ -4663,8 +4663,8 @@
   "question": "An aldehyde with no alpha hydrogen and strong base undergoes:",
   "options": [
    "esterification",
-   "aldol addition",
    "haloform",
+   "aldol addition",
    "Cannizzaro"
   ],
   "answer_index": 3,
@@ -4695,8 +4695,8 @@
   "question": "Which reagent reduces a ketone but not an acid?",
   "options": [
    "sodium borohydride",
-   "hydrogen with nickel",
    "lithium aluminium hydride",
+   "hydrogen with nickel",
    "zinc with acid"
   ],
   "answer_index": 0,
@@ -4711,9 +4711,9 @@
   "question": "An amide carbonyl is less reactive because the nitrogen:",
   "options": [
    "donates its pair",
-   "pulls the pair away",
+   "blocks the ring",
    "adds a proton",
-   "blocks the ring"
+   "pulls the pair away"
   ],
   "answer_index": 0,
   "explanation": "Conjugation stiffens the carbon oxygen bond.",
@@ -4726,10 +4726,10 @@
   "difficulty": "hard",
   "question": "Two carbonyls joined by one CH2 come from an:",
   "options": [
+   "an oxidation",
    "a haloform step",
-   "a Grignard step",
    "aldol addition",
-   "an oxidation"
+   "a Grignard step"
   ],
   "answer_index": 2,
   "explanation": "The enolate attacks the second carbonyl.",
@@ -4742,9 +4742,9 @@
   "difficulty": "hard",
   "question": "In keto-enol tautomerism the alpha proton:",
   "options": [
+   "moves to carbon",
    "is lost as gas",
    "stays in place",
-   "moves to carbon",
    "moves to oxygen"
   ],
   "answer_index": 3,
@@ -4759,9 +4759,9 @@
   "question": "The iodoform test is positive for ethanol because it is first oxidised to:",
   "options": [
    "acetaldehyde",
+   "acetic acid first",
    "acetone",
-   "methane",
-   "acetic acid first"
+   "methane"
   ],
   "answer_index": 0,
   "explanation": "The alcohol becomes a methyl ketone type group.",
@@ -4775,9 +4775,9 @@
   "question": "Aromatic aldehydes are less reactive than aliphatic ones because the ring:",
   "options": [
    "donates density",
-   "pulls density out",
+   "adds a proton",
    "blocks the oxygen",
-   "adds a proton"
+   "pulls density out"
   ],
   "answer_index": 0,
   "explanation": "Donation reduces the pull on the carbonyl carbon.",
@@ -4791,8 +4791,8 @@
   "question": "Converting an aldehyde into the acid requires:",
   "options": [
    "a reductant",
-   "a base",
    "no reagent",
+   "a base",
    "an oxidant"
   ],
   "answer_index": 3,
@@ -4806,10 +4806,10 @@
   "difficulty": "easy",
   "question": "A carboxylic acid contains the group:",
   "options": [
-   "an amino group",
-   "a carboxyl",
    "A hydroxyl",
-   "A carbonyl"
+   "a carboxyl",
+   "A carbonyl",
+   "an amino group"
   ],
   "answer_index": 1,
   "explanation": "The COOH group carries both carbonyl and hydroxyl.",
@@ -4839,9 +4839,9 @@
   "question": "Carboxylic acids are acidic because they:",
   "options": [
    "release a proton",
-   "hold no hydrogen",
    "release hydroxide",
-   "accept protons"
+   "accept protons",
+   "hold no hydrogen"
   ],
   "answer_index": 0,
   "explanation": "The OH hydrogen leaves as a proton.",
@@ -4871,9 +4871,9 @@
   "question": "Carboxylic acids are stronger acids than:",
   "options": [
    "phenols",
-   "sulphonic acids",
    "mineral acids",
-   "hydrogen chloride"
+   "hydrogen chloride",
+   "sulphonic acids"
   ],
   "answer_index": 0,
   "explanation": "A phenol gives up its proton far less readily.",
@@ -4888,8 +4888,8 @@
   "options": [
    "oxygen",
    "CO2",
-   "ammonia",
-   "hydrogen"
+   "hydrogen",
+   "ammonia"
   ],
   "answer_index": 1,
   "explanation": "The carbonate is displaced by the stronger acid.",
@@ -4903,9 +4903,9 @@
   "question": "Carboxylic acids react with alcohols to give:",
   "options": [
    "esters",
-   "amides",
    "alkenes",
-   "ethers"
+   "ethers",
+   "amides"
   ],
   "answer_index": 0,
   "explanation": "Water is lost and an ester forms.",
@@ -4918,10 +4918,10 @@
   "difficulty": "easy",
   "question": "Ester formation is catalysed by:",
   "options": [
-   "a strong base",
+   "light",
    "a little acid",
-   "a metal",
-   "light"
+   "a strong base",
+   "a metal"
   ],
   "answer_index": 1,
   "explanation": "Acid protonates the carbonyl and speeds the attack.",
@@ -4934,9 +4934,9 @@
   "difficulty": "easy",
   "question": "Hydrolysis of an ester with base is called:",
   "options": [
-   "nitration",
    "esterification",
    "decarboxylation",
+   "nitration",
    "saponification"
   ],
   "answer_index": 3,
@@ -4950,9 +4950,9 @@
   "difficulty": "easy",
   "question": "The most reactive acid derivative is the:",
   "options": [
-   "ester",
-   "chloride",
    "amide",
+   "chloride",
+   "ester",
    "anhydride"
   ],
   "answer_index": 1,
@@ -4966,9 +4966,9 @@
   "difficulty": "easy",
   "question": "The least reactive acid derivative is the:",
   "options": [
-   "anhydride",
-   "ester",
    "acid chloride",
+   "ester",
+   "anhydride",
    "amide"
   ],
   "answer_index": 3,
@@ -4983,9 +4983,9 @@
   "question": "Acid chlorides are made from acids with:",
   "options": [
    "sodium chloride",
-   "chlorine water",
+   "zinc chloride",
    "SOCl2",
-   "zinc chloride"
+   "chlorine water"
   ],
   "answer_index": 2,
   "explanation": "Thionyl chloride swaps OH for Cl.",
@@ -4998,9 +4998,9 @@
   "difficulty": "easy",
   "question": "Acid chlorides with water give:",
   "options": [
-   "an alkene",
-   "an amide",
    "an ester",
+   "an amide",
+   "an alkene",
    "the acid"
   ],
   "answer_index": 3,
@@ -5014,10 +5014,10 @@
   "difficulty": "easy",
   "question": "Acid chlorides with ammonia give:",
   "options": [
+   "an acid",
    "a nitrile",
-   "an ester",
    "an amide",
-   "an acid"
+   "an ester"
   ],
   "answer_index": 2,
   "explanation": "Ammonia replaces the chlorine.",
@@ -5030,8 +5030,8 @@
   "difficulty": "easy",
   "question": "Two carboxylic acid molecules joined by loss of water form an:",
   "options": [
-   "amide",
    "ester",
+   "amide",
    "anhydride",
    "an alkene"
   ],
@@ -5047,9 +5047,9 @@
   "question": "Amides can be dehydrated to:",
   "options": [
    "the amines",
-   "esters",
+   "alkenes",
    "nitriles",
-   "alkenes"
+   "esters"
   ],
   "answer_index": 2,
   "explanation": "Loss of water leaves a carbon nitrogen triple bond.",
@@ -5062,10 +5062,10 @@
   "difficulty": "easy",
   "question": "Carboxylic acids boil higher than alcohols of similar mass because they:",
   "options": [
-   "are lighter",
+   "have no dipole",
    "form dimers",
-   "are ionic",
-   "have no dipole"
+   "are lighter",
+   "are ionic"
   ],
   "answer_index": 1,
   "explanation": "Two hydrogen bonds hold each pair together.",
@@ -5078,10 +5078,10 @@
   "difficulty": "easy",
   "question": "Lower carboxylic acids dissolve in water because they:",
   "options": [
-   "carry no oxygen",
+   "are nonpolar",
    "are ionic",
    "bond to water",
-   "are nonpolar"
+   "carry no oxygen"
   ],
   "answer_index": 2,
   "explanation": "The carboxyl group joins the water network.",
@@ -5094,9 +5094,9 @@
   "difficulty": "easy",
   "question": "Heating sodium acetate with soda lime gives:",
   "options": [
-   "ethanol",
    "ethene",
    "ethane",
+   "ethanol",
    "methane"
   ],
   "answer_index": 3,
@@ -5111,9 +5111,9 @@
   "question": "Oxidation of a primary alcohol with excess oxidant gives a:",
   "options": [
    "ester",
-   "ether",
+   "ketone",
    "acid",
-   "ketone"
+   "ether"
   ],
   "answer_index": 2,
   "explanation": "The aldehyde is oxidised again to the acid.",
@@ -5142,9 +5142,9 @@
   "difficulty": "medium",
   "question": "A chlorine on the alpha carbon makes the acid:",
   "options": [
-   "much weaker",
-   "neutral",
    "a base",
+   "neutral",
+   "much weaker",
    "stronger"
   ],
   "answer_index": 3,
@@ -5174,10 +5174,10 @@
   "difficulty": "medium",
   "question": "A Grignard reagent with carbon dioxide gives after acid work-up a:",
   "options": [
-   "ketone",
+   "amide",
    "an acid",
-   "alcohol",
-   "amide"
+   "ketone",
+   "alcohol"
   ],
   "answer_index": 1,
   "explanation": "The carbanion adds to the carbon of CO2.",
@@ -5190,8 +5190,8 @@
   "difficulty": "medium",
   "question": "Hydrolysis of a nitrile gives a:",
   "options": [
-   "amine",
    "ketone",
+   "amine",
    "an acid",
    "an amide"
   ],
@@ -5206,8 +5206,8 @@
   "difficulty": "medium",
   "question": "Fischer esterification is reversible, so the yield is raised by:",
   "options": [
-   "adding water",
    "adding base",
+   "adding water",
    "drying",
    "cooling"
   ],
@@ -5238,9 +5238,9 @@
   "difficulty": "medium",
   "question": "Nucleophilic acyl substitution at a carbonyl proceeds through a:",
   "options": [
+   "carbocation",
    "free radical",
    "carbene",
-   "carbocation",
    "adduct"
   ],
   "answer_index": 3,
@@ -5270,9 +5270,9 @@
   "difficulty": "medium",
   "question": "Amides are far less reactive than esters because the nitrogen:",
   "options": [
-   "is sp3 hybridised",
-   "carries a charge",
    "pulls its pair away",
+   "carries a charge",
+   "is sp3 hybridised",
    "donates its pair in"
   ],
   "answer_index": 3,
@@ -5287,9 +5287,9 @@
   "question": "Heating a carboxylic acid with phosphorus pentachloride gives an:",
   "options": [
    "an acid chloride",
-   "an ester",
+   "an amide",
    "a cyclic anhydride",
-   "an amide"
+   "an ester"
   ],
   "answer_index": 0,
   "explanation": "The hydroxyl is replaced by chlorine.",
@@ -5320,8 +5320,8 @@
   "options": [
    "a ketone",
    "an alkene",
-   "an amine",
-   "an acid"
+   "an acid",
+   "an amine"
   ],
   "answer_index": 0,
   "explanation": "The enol of the ketone drives the loss of CO2.",
@@ -5334,9 +5334,9 @@
   "difficulty": "medium",
   "question": "Two carboxyl groups on adjacent carbons give on heating an:",
   "options": [
-   "an amide",
-   "an anhydride",
    "an ester",
+   "an anhydride",
+   "an amide",
    "a simple ketone"
   ],
   "answer_index": 1,
@@ -5350,9 +5350,9 @@
   "difficulty": "medium",
   "question": "Soaps are the sodium salts of:",
   "options": [
-   "esters",
-   "amines",
    "long chain alcohols",
+   "amines",
+   "esters",
    "fatty acids"
   ],
   "answer_index": 3,
@@ -5366,10 +5366,10 @@
   "difficulty": "medium",
   "question": "Which derivative reacts with an amine fastest?",
   "options": [
+   "nitrile",
    "ketone",
-   "an amide group",
    "acid chloride",
-   "nitrile"
+   "an amide group"
   ],
   "answer_index": 2,
   "explanation": "Chloride is lost most easily.",
@@ -5383,9 +5383,9 @@
   "question": "Ester hydrolysis in acid gives an alcohol and a:",
   "options": [
    "an acid",
-   "nitrile",
+   "salt",
    "ketone",
-   "salt"
+   "nitrile"
   ],
   "answer_index": 0,
   "explanation": "The acid form is the product under acid conditions.",
@@ -5400,8 +5400,8 @@
   "options": [
    "unequal",
    "equal",
-   "both single",
-   "both double"
+   "both double",
+   "both single"
   ],
   "answer_index": 1,
   "explanation": "Resonance shares the charge over both oxygens.",
@@ -5416,8 +5416,8 @@
   "options": [
    "an amide",
    "an amine",
-   "a nitrile",
-   "an ester"
+   "an ester",
+   "a nitrile"
   ],
   "answer_index": 0,
   "explanation": "The ammonium salt loses water to the amide.",
@@ -5430,9 +5430,9 @@
   "difficulty": "medium",
   "question": "Esters are hydrolysed fastest in:",
   "options": [
+   "dilute acid",
    "dry ether",
    "cold water",
-   "dilute acid",
    "hot alkali"
   ],
   "answer_index": 3,
@@ -5448,8 +5448,8 @@
   "options": [
    "trichloroacetic",
    "benzoic acid",
-   "propanoic acid itself",
-   "acetic acid"
+   "acetic acid",
+   "propanoic acid itself"
   ],
   "answer_index": 0,
   "explanation": "Three chlorines withdraw strongly from the carboxylate.",
@@ -5463,8 +5463,8 @@
   "question": "An ester with a bulky alcohol is best made by:",
   "options": [
    "the chloride route",
-   "Fischer esterification",
    "decarboxylation",
+   "Fischer esterification",
    "direct heating"
   ],
   "answer_index": 0,
@@ -5478,10 +5478,10 @@
   "difficulty": "hard",
   "question": "A cyclic ester from a hydroxy acid is called a:",
   "options": [
-   "amide",
+   "lactam",
    "lactone",
-   "anhydride",
-   "lactam"
+   "amide",
+   "anhydride"
   ],
   "answer_index": 1,
   "explanation": "Ring closure by loss of water gives a lactone.",
@@ -5496,8 +5496,8 @@
   "options": [
    "lactam",
    "ester",
-   "anhydride",
-   "lactone"
+   "lactone",
+   "anhydride"
   ],
   "answer_index": 0,
   "explanation": "The ring closes between the acid and the amine.",
@@ -5511,8 +5511,8 @@
   "question": "Basic hydrolysis of an amide gives a carboxylate and:",
   "options": [
    "a nitrile",
-   "a ketone",
    "an alcohol",
+   "a ketone",
    "ammonia"
   ],
   "answer_index": 3,
@@ -5526,8 +5526,8 @@
   "difficulty": "hard",
   "question": "Which reagent converts an acid straight into an ester in one pot with an alcohol?",
   "options": [
-   "sodium chloride",
    "sodium hydroxide",
+   "sodium chloride",
    "zinc dust",
    "a trace of acid"
   ],
@@ -5543,9 +5543,9 @@
   "question": "Acid strength rises as the substituent on the ring becomes:",
   "options": [
    "withdrawing",
+   "saturated",
    "larger",
-   "more donating",
-   "saturated"
+   "more donating"
   ],
   "answer_index": 0,
   "explanation": "Withdrawal steadies the carboxylate ion.",
@@ -5559,9 +5559,9 @@
   "question": "An acid chloride fuming in moist air shows that it:",
   "options": [
    "is a base",
-   "is unreactive",
+   "holds no chlorine",
    "reacts with water",
-   "holds no chlorine"
+   "is unreactive"
   ],
   "answer_index": 2,
   "explanation": "Water vapour is attacked to give the acid.",
@@ -5574,10 +5574,10 @@
   "difficulty": "hard",
   "question": "The rate of ester hydrolysis is slowest for an ester with:",
   "options": [
-   "no alkyl group",
-   "a bulky alkyl group",
    "an aromatic acid",
-   "a small alkyl group"
+   "a bulky alkyl group",
+   "a small alkyl group",
+   "no alkyl group"
   ],
   "answer_index": 1,
   "explanation": "Bulk blocks the approach of hydroxide.",
@@ -5591,9 +5591,9 @@
   "question": "Which product forms when an acid anhydride reacts with ammonia?",
   "options": [
    "amide and salt",
+   "a nitrile compound",
    "an ester",
-   "an alkene",
-   "a nitrile compound"
+   "an alkene"
   ],
   "answer_index": 0,
   "explanation": "Ammonia opens the anhydride to the amide.",
@@ -5606,9 +5606,9 @@
   "difficulty": "easy",
   "question": "An amine can be regarded as a derivative of:",
   "options": [
-   "water",
-   "methane",
    "carbon dioxide",
+   "methane",
+   "water",
    "ammonia"
   ],
   "answer_index": 3,
@@ -5671,9 +5671,9 @@
   "question": "Amines are basic because nitrogen keeps a:",
   "options": [
    "lone pair",
-   "positive charge",
    "proton",
-   "double bond"
+   "double bond",
+   "positive charge"
   ],
   "answer_index": 0,
   "explanation": "The unshared pair accepts a proton.",
@@ -5686,8 +5686,8 @@
   "difficulty": "easy",
   "question": "Amines with acids give:",
   "options": [
-   "esters",
    "amides",
+   "esters",
    "salts",
    "alcohols"
   ],
@@ -5704,8 +5704,8 @@
   "options": [
    "are nonpolar",
    "bond to water",
-   "are ionic",
-   "hold no nitrogen"
+   "hold no nitrogen",
+   "are ionic"
   ],
   "answer_index": 1,
   "explanation": "They join the water hydrogen bond network.",
@@ -5735,8 +5735,8 @@
   "question": "Aniline is the amine of:",
   "options": [
    "toluene",
-   "phenol",
    "pyridine",
+   "phenol",
    "benzene"
   ],
   "answer_index": 3,
@@ -5750,10 +5750,10 @@
   "difficulty": "easy",
   "question": "Aniline is classified as a:",
   "options": [
-   "secondary amine",
+   "quaternary salt",
    "tertiary amine",
    "primary amine",
-   "quaternary salt"
+   "secondary amine"
   ],
   "answer_index": 2,
   "explanation": "One ring carbon is bonded to the nitrogen.",
@@ -5766,8 +5766,8 @@
   "difficulty": "easy",
   "question": "Nitrobenzene reduced with tin and acid gives:",
   "options": [
-   "toluene",
    "phenol",
+   "toluene",
    "benzoic acid",
    "aniline"
   ],
@@ -5799,9 +5799,9 @@
   "question": "Hofmann degradation of an amide gives an amine with:",
   "options": [
    "one carbon less",
-   "the same carbons",
    "two carbons less",
-   "one carbon more"
+   "one carbon more",
+   "the same carbons"
   ],
   "answer_index": 0,
   "explanation": "The carbonyl carbon leaves as carbonate.",
@@ -5814,10 +5814,10 @@
   "difficulty": "easy",
   "question": "The Gabriel synthesis is used to make:",
   "options": [
-   "secondary amines",
+   "tertiary amines",
    "quaternary salts",
    "primary amines",
-   "tertiary amines"
+   "secondary amines"
   ],
   "answer_index": 2,
   "explanation": "Phthalimide blocks the second alkylation.",
@@ -5832,8 +5832,8 @@
   "options": [
    "a diazonium salt",
    "an amide compound",
-   "an ester",
-   "a nitrile"
+   "a nitrile",
+   "an ester"
   ],
   "answer_index": 0,
   "explanation": "The ring keeps the nitrogen as a diazonium group.",
@@ -5846,10 +5846,10 @@
   "difficulty": "easy",
   "question": "Diazonium salts survive only when kept:",
   "options": [
-   "in light",
    "hot",
+   "dry",
    "cold",
-   "dry"
+   "in light"
   ],
   "answer_index": 2,
   "explanation": "Warmth drives off the nitrogen gas.",
@@ -5863,8 +5863,8 @@
   "question": "Coupling a diazonium salt with phenol gives:",
   "options": [
    "a nitrile",
-   "an amide compound",
    "an ester",
+   "an amide compound",
    "an azo compound"
   ],
   "answer_index": 3,
@@ -5880,8 +5880,8 @@
   "options": [
    "four carbons",
    "three carbons",
-   "two carbons",
-   "one carbon"
+   "one carbon",
+   "two carbons"
   ],
   "answer_index": 0,
   "explanation": "Four carbon groups and a positive charge.",
@@ -5894,10 +5894,10 @@
   "difficulty": "easy",
   "question": "Amines are stronger bases than:",
   "options": [
-   "ammonia",
+   "amides",
    "alcohols",
    "hydroxide",
-   "amides"
+   "ammonia"
   ],
   "answer_index": 1,
   "explanation": "An alkoxide is far less willing to take a proton.",
@@ -5926,9 +5926,9 @@
   "difficulty": "medium",
   "question": "In water the basicity order of the simple amines is:",
   "options": [
-   "primary highest",
+   "equal in water",
    "secondary best",
-   "all equal",
+   "primary highest",
    "tertiary highest"
   ],
   "answer_index": 1,
@@ -5943,8 +5943,8 @@
   "question": "In the gas phase the strongest base is the:",
   "options": [
    "tertiary",
-   "secondary",
    "primary",
+   "secondary",
    "ammonia"
   ],
   "answer_index": 0,
@@ -5958,9 +5958,9 @@
   "difficulty": "medium",
   "question": "Aniline is a weaker base than ammonia because the ring:",
   "options": [
-   "adds a proton",
-   "pushes the pair out",
    "blocks the nitrogen",
+   "pushes the pair out",
+   "adds a proton",
    "shares the pair"
   ],
   "answer_index": 3,
@@ -5974,10 +5974,10 @@
   "difficulty": "medium",
   "question": "A nitro group on aniline makes it a:",
   "options": [
-   "strong acid",
-   "weaker base",
    "stronger base",
-   "neutral molecule"
+   "weaker base",
+   "neutral molecule",
+   "strong acid"
   ],
   "answer_index": 1,
   "explanation": "Withdrawal leaves the pair less available.",
@@ -5990,10 +5990,10 @@
   "difficulty": "medium",
   "question": "A methyl group on aniline makes it a:",
   "options": [
-   "neutral molecule",
    "weaker base",
+   "an acid",
    "stronger base",
-   "an acid"
+   "neutral molecule"
   ],
   "answer_index": 2,
   "explanation": "Donation pushes density onto the nitrogen.",
@@ -6022,9 +6022,9 @@
   "difficulty": "medium",
   "question": "Nitrous acid with a secondary amine gives:",
   "options": [
+   "a diazonium salt",
    "a nitrile",
    "an amide",
-   "a diazonium salt",
    "a nitroso amine"
   ],
   "answer_index": 3,
@@ -6054,10 +6054,10 @@
   "difficulty": "medium",
   "question": "The Sandmeyer reaction replaces the diazonium group with a:",
   "options": [
-   "hydroxyl group",
    "amine",
+   "methyl group",
    "halogen",
-   "methyl group"
+   "hydroxyl group"
   ],
   "answer_index": 2,
   "explanation": "Copper halide swaps the nitrogen for halogen.",
@@ -6087,9 +6087,9 @@
   "question": "A diazonium salt with copper cyanide gives:",
   "options": [
    "nitrile",
-   "a phenol",
    "an amide",
-   "an ester"
+   "an ester",
+   "a phenol"
   ],
   "answer_index": 0,
   "explanation": "The cyanide group takes the place of nitrogen.",
@@ -6102,10 +6102,10 @@
   "difficulty": "medium",
   "question": "Amines act as nucleophiles through their:",
   "options": [
+   "N-H bond",
    "carbon chain",
-   "ring",
    "lone pair",
-   "N-H bond"
+   "ring"
   ],
   "answer_index": 2,
   "explanation": "The unshared pair attacks an electron poor centre.",
@@ -6119,9 +6119,9 @@
   "question": "Excess alkyl halide with ammonia finally gives:",
   "options": [
    "a quaternary salt",
-   "a secondary amine",
    "a tertiary amine",
-   "a primary amine"
+   "a primary amine",
+   "a secondary amine"
   ],
   "answer_index": 0,
   "explanation": "Alkylation runs on until nitrogen is fully loaded.",
@@ -6134,9 +6134,9 @@
   "difficulty": "medium",
   "question": "Reducing a nitrile with lithium aluminium hydride gives a:",
   "options": [
-   "amide",
-   "secondary amine",
    "tertiary amine",
+   "secondary amine",
+   "amide",
    "primary amine"
   ],
   "answer_index": 3,
@@ -6151,8 +6151,8 @@
   "question": "Lithium aluminium hydride reduces an amide to an:",
   "options": [
    "acid",
-   "alcohol",
    "ester",
+   "alcohol",
    "amine"
   ],
   "answer_index": 3,
@@ -6166,10 +6166,10 @@
   "difficulty": "medium",
   "question": "A halogen on the ring weakens amine basicity because it:",
   "options": [
-   "pushes density in",
+   "blocks the ring",
    "pulls density out",
    "adds a proton",
-   "blocks the ring"
+   "pushes density in"
   ],
   "answer_index": 1,
   "explanation": "Withdrawal leaves the pair less available.",
@@ -6182,9 +6182,9 @@
   "difficulty": "medium",
   "question": "Diazonium coupling is fastest with a ring carrying:",
   "options": [
-   "a nitro group",
-   "a chloro group",
    "no group",
+   "a chloro group",
+   "a nitro group",
    "an OH group"
   ],
   "answer_index": 3,
@@ -6215,9 +6215,9 @@
   "question": "Aromatic amines are weaker bases than aliphatic ones because of:",
   "options": [
    "resonance",
-   "steric bulk",
+   "low mass",
    "ring strain",
-   "low mass"
+   "steric bulk"
   ],
   "answer_index": 0,
   "explanation": "The pair is shared with the aromatic ring.",
@@ -6232,8 +6232,8 @@
   "options": [
    "Hofmann product",
    "an alcohol",
-   "no alkene",
-   "Zaitsev product"
+   "Zaitsev product",
+   "no alkene"
   ],
   "answer_index": 0,
   "explanation": "The bulky leaving group takes the outer proton.",
@@ -6246,10 +6246,10 @@
   "difficulty": "hard",
   "question": "The strongest base in water among these is:",
   "options": [
-   "ethylamine",
-   "diethylamine",
    "aniline",
-   "triethylamine"
+   "diethylamine",
+   "triethylamine",
+   "ethylamine"
   ],
   "answer_index": 1,
   "explanation": "Two donors with good solvation give the best result.",
@@ -6264,8 +6264,8 @@
   "options": [
    "a monobromo product",
    "a tribromo product",
-   "no product",
-   "a phenol"
+   "a phenol",
+   "no product"
   ],
   "answer_index": 1,
   "explanation": "The activated ring takes bromine at all free positions.",
@@ -6279,9 +6279,9 @@
   "question": "A diazonium salt with hypophosphorous acid gives:",
   "options": [
    "benzene",
-   "phenol",
+   "toluene",
    "aniline",
-   "toluene"
+   "phenol"
   ],
   "answer_index": 0,
   "explanation": "The group is replaced by hydrogen.",
@@ -6295,9 +6295,9 @@
   "question": "A diazonium salt must be kept cold because it:",
   "options": [
    "absorbs water",
-   "turns basic",
+   "gains oxygen",
    "loses N2",
-   "gains oxygen"
+   "turns basic"
   ],
   "answer_index": 2,
   "explanation": "Warmth releases nitrogen gas and phenol forms.",
@@ -6310,9 +6310,9 @@
   "difficulty": "hard",
   "question": "A tertiary amine cannot form an amide with an acid chloride because it has:",
   "options": [
-   "a lone pair",
-   "no N-H",
    "three groups",
+   "no N-H",
+   "a lone pair",
    "a charge"
   ],
   "answer_index": 1,
@@ -6326,10 +6326,10 @@
   "difficulty": "hard",
   "question": "In water the basicity falls from secondary to tertiary amine because of:",
   "options": [
-   "ring strain",
-   "less solvated",
    "low mass",
-   "steric relief"
+   "less solvated",
+   "steric relief",
+   "ring strain"
   ],
   "answer_index": 1,
   "explanation": "The cation of the tertiary amine is less solvated.",
@@ -6342,10 +6342,10 @@
   "difficulty": "hard",
   "question": "An azo dye is tinted because of its:",
   "options": [
-   "The salt form",
+   "lone pair",
    "conjugation",
    "ring size",
-   "lone pair"
+   "The salt form"
   ],
   "answer_index": 1,
   "explanation": "The long conjugated path absorbs visible light.",
@@ -6359,8 +6359,8 @@
   "question": "The Hinsberg test identifies primary amines because their product is:",
   "options": [
    "volatile",
+   "insoluble in both",
    "base soluble",
-   "insoluble in all",
    "acid soluble"
   ],
   "answer_index": 3,
@@ -6374,10 +6374,10 @@
   "difficulty": "hard",
   "question": "Amine basicity is reported as the:",
   "options": [
-   "melting point",
    "pH of the salt",
+   "density",
    "pKb value",
-   "density"
+   "melting point"
   ],
   "answer_index": 2,
   "explanation": "A small pKb means a strong base.",
@@ -6391,8 +6391,8 @@
   "question": "Reductive amination of a ketone with a primary amine gives a:",
   "options": [
    "a secondary amine",
-   "a primary amine again",
    "a tertiary amine",
+   "a primary amine again",
    "an amide"
   ],
   "answer_index": 0,
@@ -6406,10 +6406,10 @@
   "difficulty": "easy",
   "question": "A molecule that is not superimposable on its mirror image is:",
   "options": [
-   "achiral",
+   "meso",
    "planar",
    "chiral",
-   "meso"
+   "achiral"
   ],
   "answer_index": 2,
   "explanation": "The two mirror forms are different molecules.",
@@ -6423,9 +6423,9 @@
   "question": "The instrument used to measure optical rotation is the:",
   "options": [
    "polarimeter",
+   "refractometer",
    "photometer",
-   "calorimeter",
-   "refractometer"
+   "calorimeter"
   ],
   "answer_index": 0,
   "explanation": "It reads the turned plane of polarised light.",
@@ -6455,9 +6455,9 @@
   "question": "A mixture of equal amounts of two enantiomers is:",
   "options": [
    "inactive",
+   "a meso form",
    "a diastereomer",
-   "optically active",
-   "a meso form"
+   "optically active"
   ],
   "answer_index": 0,
   "explanation": "The two rotations cancel exactly.",
@@ -6470,10 +6470,10 @@
   "difficulty": "easy",
   "question": "A carbon bonded to four different groups is a:",
   "options": [
-   "prochiral centre",
    "meso centre",
+   "planar centre",
    "stereocentre",
-   "planar centre"
+   "prochiral centre"
   ],
   "answer_index": 2,
   "explanation": "Four unlike groups make the centre asymmetric.",
@@ -6486,8 +6486,8 @@
   "difficulty": "easy",
   "question": "Enantiomers have the same melting point and the same:",
   "options": [
-   "retention time on a chiral column",
    "reaction rate with chiral reagents",
+   "retention time on a chiral column",
    "optical rotation sign",
    "solubility in achiral solvents"
   ],
@@ -6503,9 +6503,9 @@
   "question": "Two stereoisomers that are not mirror images are:",
   "options": [
    "enantiomers",
-   "the tautomers",
+   "conformers",
    "diastereomers",
-   "conformers"
+   "the tautomers"
   ],
   "answer_index": 2,
   "explanation": "Diastereomers differ in some but not all centres.",
@@ -6518,10 +6518,10 @@
   "difficulty": "easy",
   "question": "A meso compound is optically:",
   "options": [
-   "variable",
-   "inactive",
    "active to the left",
-   "active to the right"
+   "inactive",
+   "active to the right",
+   "variable"
   ],
   "answer_index": 1,
   "explanation": "Its plane of symmetry cancels the rotation.",
@@ -6534,9 +6534,9 @@
   "difficulty": "easy",
   "question": "The R and S labels describe the:",
   "options": [
-   "conformation",
-   "configuration",
    "the constitution",
+   "configuration",
+   "conformation",
    "conjugation"
   ],
   "answer_index": 1,
@@ -6566,10 +6566,10 @@
   "difficulty": "easy",
   "question": "The shape of a cyclohexane ring at rest is the:",
   "options": [
-   "planar hexagon",
+   "envelope",
    "boat",
    "chair",
-   "envelope"
+   "planar hexagon"
   ],
   "answer_index": 2,
   "explanation": "The chair keeps every bond staggered.",
@@ -6582,9 +6582,9 @@
   "difficulty": "easy",
   "question": "A bond drawn as a wedge points:",
   "options": [
-   "away from the reader",
-   "in the plane",
    "behind the paper",
+   "in the plane",
+   "away from the reader",
    "toward the reader"
   ],
   "answer_index": 3,
@@ -6599,8 +6599,8 @@
   "question": "A bond drawn as a dash points:",
   "options": [
    "toward the reader",
-   "up the page",
    "to the right",
+   "up the page",
    "away"
   ],
   "answer_index": 3,
@@ -6615,8 +6615,8 @@
   "question": "In a Fischer projection the vertical bonds point:",
   "options": [
    "at an angle",
-   "toward you",
    "to the sides",
+   "toward you",
    "away"
   ],
   "answer_index": 3,
@@ -6630,8 +6630,8 @@
   "difficulty": "easy",
   "question": "Conformers differ only by:",
   "options": [
-   "the number of atoms",
    "the position of a proton",
+   "the number of atoms",
    "rotation about one bond",
    "the functional group"
   ],
@@ -6662,10 +6662,10 @@
   "difficulty": "easy",
   "question": "The specific rotation depends on the:",
   "options": [
-   "The lamp used",
+   "mass of the sample",
    "strength and path",
-   "shape of the flask",
-   "mass of the sample"
+   "The lamp used",
+   "shape of the flask"
   ],
   "answer_index": 1,
   "explanation": "It is defined for a set concentration and length.",
@@ -6678,10 +6678,10 @@
   "difficulty": "easy",
   "question": "A reaction that gives mostly one stereoisomer is called:",
   "options": [
+   "stereospecific",
    "concerted",
-   "regiospecific",
    "selective",
-   "stereospecific"
+   "regiospecific"
   ],
   "answer_index": 2,
   "explanation": "One product is favoured over the others.",
@@ -6710,10 +6710,10 @@
   "difficulty": "easy",
   "question": "The step with the highest energy barrier in a mechanism is the:",
   "options": [
-   "last step",
-   "the slow step",
    "the first step",
-   "work-up"
+   "the slow step",
+   "work-up",
+   "last step"
   ],
   "answer_index": 1,
   "explanation": "The slowest step sets the overall rate.",
@@ -6726,10 +6726,10 @@
   "difficulty": "medium",
   "question": "Resolution of a racemic mixture needs a:",
   "options": [
+   "metal catalyst",
    "hot solvent",
-   "strong acid",
    "chiral reagent",
-   "metal catalyst"
+   "strong acid"
   ],
   "answer_index": 2,
   "explanation": "A chiral partner makes the two salts differ.",
@@ -6743,9 +6743,9 @@
   "question": "The number of stereoisomers for a compound with two unlike centres is:",
   "options": [
    "four",
-   "eight",
    "three",
-   "two"
+   "two",
+   "eight"
   ],
   "answer_index": 0,
   "explanation": "Each centre doubles the count.",
@@ -6758,9 +6758,9 @@
   "difficulty": "medium",
   "question": "A compound with two unlike centres and a plane of symmetry has how many stereoisomers?",
   "options": [
+   "two",
    "four groups",
    "one",
-   "two",
    "three"
   ],
   "answer_index": 3,
@@ -6776,8 +6776,8 @@
   "options": [
    "the heaviest atom",
    "lowest atomic number",
-   "largest mass number",
-   "fewest atoms"
+   "fewest atoms",
+   "largest mass number"
   ],
   "answer_index": 0,
   "explanation": "The heavier atom ranks first.",
@@ -6791,9 +6791,9 @@
   "question": "An equatorial substituent on a chair is favoured because it:",
   "options": [
    "points upward",
-   "is nearer the ring",
+   "locks the ring",
    "avoids 1,3 strain",
-   "locks the ring"
+   "is nearer the ring"
   ],
   "answer_index": 2,
   "explanation": "It stays clear of the axial hydrogens.",
@@ -6838,9 +6838,9 @@
   "difficulty": "medium",
   "question": "A reaction that is stereospecific in SN2 gives:",
   "options": [
-   "racemisation",
-   "inversion",
    "retention",
+   "inversion",
+   "racemisation",
    "no product"
   ],
   "answer_index": 1,
@@ -6856,8 +6856,8 @@
   "options": [
    "two",
    "three",
-   "four bonds",
-   "five"
+   "five",
+   "four bonds"
   ],
   "answer_index": 1,
   "explanation": "Three bonds lie in a plane at an sp2 carbon.",
@@ -6870,10 +6870,10 @@
   "difficulty": "medium",
   "question": "The Hammond postulate links the transition state to the:",
   "options": [
-   "the product",
+   "catalyst",
    "next state",
-   "solvent",
-   "catalyst"
+   "the product",
+   "solvent"
   ],
   "answer_index": 1,
   "explanation": "A high energy transition state looks like its neighbour.",
@@ -6886,8 +6886,8 @@
   "difficulty": "medium",
   "question": "An intermediate differs from a transition state because it:",
   "options": [
-   "does not form",
    "has no bonds",
+   "does not form",
    "sits in a well",
    "is the highest point"
   ],
@@ -6903,8 +6903,8 @@
   "question": "A reaction with a large negative entropy of activation is likely:",
   "options": [
    "unimolecular",
-   "radical",
    "photochemical",
+   "radical",
    "bimolecular"
   ],
   "answer_index": 3,
@@ -6919,8 +6919,8 @@
   "question": "A kinetic isotope effect shows that a bond to hydrogen is:",
   "options": [
    "reformed later",
-   "formed after the slow step",
    "not involved",
+   "formed after the slow step",
    "broken in the slow step"
   ],
   "answer_index": 3,
@@ -6934,9 +6934,9 @@
   "difficulty": "medium",
   "question": "A reaction under thermodynamic control gives the:",
   "options": [
-   "fastest product",
-   "most stable product",
    "least stable product",
+   "most stable product",
+   "fastest product",
    "racemic product"
   ],
   "answer_index": 1,
@@ -6951,8 +6951,8 @@
   "question": "A reaction under kinetic control gives the:",
   "options": [
    "most stable product",
-   "racemic product",
    "no product",
+   "racemic product",
    "fastest product"
   ],
   "answer_index": 3,
@@ -6966,10 +6966,10 @@
   "difficulty": "medium",
   "question": "An acid catalyst works by:",
   "options": [
-   "donating a proton to a base",
+   "removing a hydride",
    "adding electrons",
    "accepting a proton",
-   "removing a hydride"
+   "donating a proton to a base"
   ],
   "answer_index": 2,
   "explanation": "It makes a group a better leaving group.",
@@ -6984,8 +6984,8 @@
   "options": [
    "carbocation",
    "carbanion",
-   "carbene",
-   "radical"
+   "radical",
+   "carbene"
   ],
   "answer_index": 1,
   "explanation": "Taking a proton leaves a negative centre.",
@@ -7014,8 +7014,8 @@
   "difficulty": "medium",
   "question": "A carbene has a carbon with:",
   "options": [
-   "three bonds",
    "four bonds",
+   "three bonds",
    "one bond",
    "two bonds"
   ],
@@ -7030,10 +7030,10 @@
   "difficulty": "medium",
   "question": "Two enantiomers differ in their:",
   "options": [
-   "density",
-   "rotation sign",
    "solubility",
-   "melting point"
+   "rotation sign",
+   "melting point",
+   "density"
   ],
   "answer_index": 1,
   "explanation": "Only the direction of rotation tells them apart.",
@@ -7063,9 +7063,9 @@
   "question": "Enantiomers can be separated on a column that is:",
   "options": [
    "chiral",
-   "nonpolar",
    "ionic",
-   "achiral"
+   "achiral",
+   "nonpolar"
   ],
   "answer_index": 0,
   "explanation": "A chiral phase makes the two forms differ.",
@@ -7096,8 +7096,8 @@
   "options": [
    "groups on one face",
    "no product",
-   "a racemic pair",
-   "one inverted product"
+   "one inverted product",
+   "a racemic pair"
   ],
   "answer_index": 0,
   "explanation": "Both new bonds form from one side.",
@@ -7111,8 +7111,8 @@
   "question": "An anti addition to an alkene gives:",
   "options": [
    "on opposite faces",
-   "a radical",
    "a flat product",
+   "a radical",
    "groups on the same face"
   ],
   "answer_index": 0,
@@ -7143,8 +7143,8 @@
   "question": "The energy of a transition state can be lowered by:",
   "options": [
    "a catalyst",
-   "raising the temperature",
    "cooling the flask",
+   "raising the temperature",
    "diluting the mixture"
   ],
   "answer_index": 0,
@@ -7158,9 +7158,9 @@
   "difficulty": "hard",
   "question": "A reaction with a single peak on its energy profile has:",
   "options": [
-   "no intermediate",
-   "one step",
    "two steps",
+   "one step",
+   "no intermediate",
    "a catalyst"
   ],
   "answer_index": 1,
@@ -7191,8 +7191,8 @@
   "question": "A pericyclic reaction is one that proceeds:",
   "options": [
    "in one loop",
-   "through ions",
    "through a metal",
+   "through ions",
    "through radicals"
   ],
   "answer_index": 0,
@@ -7206,10 +7206,10 @@
   "difficulty": "easy",
   "question": "A heterocyclic compound has a ring in which:",
   "options": [
-   "all atoms are carbon",
    "no ring is present",
+   "Hydrogen sits",
    "one atom differs",
-   "Hydrogen sits"
+   "the atoms are carbon"
   ],
   "answer_index": 2,
   "explanation": "At least one ring atom is a heteroatom.",
@@ -7222,9 +7222,9 @@
   "difficulty": "easy",
   "question": "Pyridine is a six membered ring holding:",
   "options": [
-   "one oxygen atom",
    "two nitrogen atoms",
    "one sulphur atom",
+   "one oxygen atom",
    "one nitrogen atom"
   ],
   "answer_index": 3,
@@ -7238,10 +7238,10 @@
   "difficulty": "easy",
   "question": "Furan is a five membered ring holding:",
   "options": [
-   "one sulphur atom",
+   "one nitrogen atom",
    "one oxygen atom",
-   "two oxygens",
-   "one nitrogen atom"
+   "one sulphur atom",
+   "two oxygens"
   ],
   "answer_index": 1,
   "explanation": "Oxygen sits in the furan ring.",
@@ -7254,10 +7254,10 @@
   "difficulty": "easy",
   "question": "Pyrrole is a five membered ring holding:",
   "options": [
+   "one sulphur atom",
    "one oxygen atom",
-   "two nitrogens",
    "one nitrogen",
-   "one sulphur atom"
+   "two nitrogens"
   ],
   "answer_index": 2,
   "explanation": "Nitrogen carries the hydrogen in pyrrole.",
@@ -7271,9 +7271,9 @@
   "question": "Thiophene is a five membered ring holding:",
   "options": [
    "one sulphur atom",
-   "two sulphurs",
    "one nitrogen atom",
-   "one oxygen atom"
+   "one oxygen atom",
+   "two sulphurs"
   ],
   "answer_index": 0,
   "explanation": "Sulphur takes the place of a ring carbon.",
@@ -7288,8 +7288,8 @@
   "options": [
    "pyridine ring",
    "pyrrole ring",
-   "furan ring",
-   "pyran ring"
+   "pyran ring",
+   "furan ring"
   ],
   "answer_index": 1,
   "explanation": "A pyrrole ring shares a bond with benzene.",
@@ -7302,10 +7302,10 @@
   "difficulty": "easy",
   "question": "Quinoline is formed from benzene fused to a:",
   "options": [
-   "furan ring",
+   "thiophene ring",
    "pyridine ring",
-   "pyrrole ring",
-   "thiophene ring"
+   "furan ring",
+   "pyrrole ring"
   ],
   "answer_index": 1,
   "explanation": "A pyridine ring is fused to the benzene.",
@@ -7318,10 +7318,10 @@
   "difficulty": "easy",
   "question": "Piperidine is a saturated ring holding:",
   "options": [
-   "no heteroatom",
+   "one oxygen atom",
    "one sulphur atom",
    "one nitrogen",
-   "one oxygen atom"
+   "no heteroatom"
   ],
   "answer_index": 2,
   "explanation": "Six atoms with one nitrogen and no double bonds.",
@@ -7350,9 +7350,9 @@
   "difficulty": "easy",
   "question": "The lone pair of pyrrole nitrogen is:",
   "options": [
+   "absent",
    "in the ring",
    "on a carbon",
-   "absent",
    "outside it"
   ],
   "answer_index": 3,
@@ -7382,10 +7382,10 @@
   "difficulty": "easy",
   "question": "Pyridine is a base because its nitrogen keeps:",
   "options": [
-   "a double bond",
+   "a proton",
    "a free lone pair",
    "a positive charge",
-   "a proton"
+   "a double bond"
   ],
   "answer_index": 1,
   "explanation": "The pair is not needed for aromaticity.",
@@ -7398,10 +7398,10 @@
   "difficulty": "easy",
   "question": "Pyrrole is a very weak base because its pair is:",
   "options": [
-   "lost",
-   "in the ring",
    "free",
-   "on a carbon"
+   "in the ring",
+   "on a carbon",
+   "lost"
   ],
   "answer_index": 1,
   "explanation": "Protonation would destroy the aromatic ring.",
@@ -7415,8 +7415,8 @@
   "question": "The two rings of naphthalene are fused and share:",
   "options": [
    "one atom",
-   "no atoms",
    "three atoms",
+   "no atoms",
    "two atoms"
   ],
   "answer_index": 3,
@@ -7430,8 +7430,8 @@
   "difficulty": "easy",
   "question": "Purine is built from a pyrimidine ring fused to an:",
   "options": [
-   "furan ring",
    "indole ring",
+   "furan ring",
    "an imidazole",
    "oxazole ring"
   ],
@@ -7446,9 +7446,9 @@
   "difficulty": "easy",
   "question": "A named reaction is one that:",
   "options": [
-   "needs no reagent",
-   "bears a name",
    "gives no product",
+   "bears a name",
+   "needs no reagent",
    "has no mechanism"
   ],
   "answer_index": 1,
@@ -7462,9 +7462,9 @@
   "difficulty": "easy",
   "question": "The Diels-Alder reaction joins a diene with a:",
   "options": [
-   "base",
-   "radical",
    "dienophile",
+   "radical",
+   "base",
    "metal"
   ],
   "answer_index": 1,
@@ -7480,8 +7480,8 @@
   "options": [
    "double bond",
    "triple bond",
-   "single bond",
-   "ring"
+   "ring",
+   "single bond"
   ],
   "answer_index": 0,
   "explanation": "A phosphorus ylide replaces the carbonyl oxygen.",
@@ -7526,9 +7526,9 @@
   "difficulty": "medium",
   "question": "Pyrrole is attacked most easily by:",
   "options": [
+   "nucleophiles",
    "radicals",
    "bases",
-   "nucleophiles",
    "electrophiles"
   ],
   "answer_index": 3,
@@ -7542,9 +7542,9 @@
   "difficulty": "medium",
   "question": "Pyridine is attacked most easily by:",
   "options": [
-   "electrophiles",
    "radicals",
    "acids",
+   "electrophiles",
    "nucleophiles"
   ],
   "answer_index": 3,
@@ -7575,9 +7575,9 @@
   "question": "Protonation of pyrrole happens on the:",
   "options": [
    "sulphur",
-   "nitrogen",
+   "oxygen",
    "carbon",
-   "oxygen"
+   "nitrogen"
   ],
   "answer_index": 2,
   "explanation": "Attack on carbon keeps the ring intact.",
@@ -7590,9 +7590,9 @@
   "difficulty": "medium",
   "question": "Furan is less aromatic than benzene because oxygen:",
   "options": [
+   "carries a charge",
    "donates poorly",
    "is too large",
-   "carries a charge",
    "donates well"
   ],
   "answer_index": 3,
@@ -7606,10 +7606,10 @@
   "difficulty": "medium",
   "question": "The Skraup synthesis builds:",
   "options": [
-   "indole itself",
+   "pyrrole",
    "quinoline",
    "furan",
-   "pyrrole"
+   "indole itself"
   ],
   "answer_index": 1,
   "explanation": "Aniline is heated with glycerol and acid.",
@@ -7623,9 +7623,9 @@
   "question": "The Fischer indole synthesis starts from a:",
   "options": [
    "a hydrazone",
-   "phenol",
    "nitrile",
-   "a ketone"
+   "a ketone",
+   "phenol"
   ],
   "answer_index": 0,
   "explanation": "The hydrazone closes the five membered ring.",
@@ -7639,8 +7639,8 @@
   "question": "The Claisen condensation joins two:",
   "options": [
    "alcohols",
-   "alkenes",
    "esters",
+   "alkenes",
    "the amines"
   ],
   "answer_index": 0,
@@ -7654,10 +7654,10 @@
   "difficulty": "medium",
   "question": "The Perkin reaction makes an unsaturated acid from an aldehyde and:",
   "options": [
-   "a simple ketone",
+   "an alcohol",
    "an anhydride",
-   "a nitrile",
-   "an alcohol"
+   "a simple ketone",
+   "a nitrile"
   ],
   "answer_index": 1,
   "explanation": "The anhydride supplies the carbon chain.",
@@ -7686,9 +7686,9 @@
   "difficulty": "medium",
   "question": "The Michael addition adds a nucleophile to an:",
   "options": [
-   "arene",
    "alkyne",
    "an alkene",
+   "arene",
    "enone"
   ],
   "answer_index": 3,
@@ -7702,10 +7702,10 @@
   "difficulty": "medium",
   "question": "Pyridine undergoes nucleophilic substitution at the:",
   "options": [
-   "nitrogen",
+   "the four position",
    "the three position",
    "the two position",
-   "the four position"
+   "nitrogen"
   ],
   "answer_index": 2,
   "explanation": "The positions next to nitrogen are most activated.",
@@ -7720,8 +7720,8 @@
   "options": [
    "electron rich",
    "electron poor",
-   "aromatic",
-   "saturated"
+   "saturated",
+   "aromatic"
   ],
   "answer_index": 1,
   "explanation": "The nitrogen has drained the ring.",
@@ -7750,8 +7750,8 @@
   "difficulty": "medium",
   "question": "A saturated nitrogen heterocycle such as piperidine behaves as an:",
   "options": [
-   "ether",
    "alkene",
+   "ether",
    "acid",
    "amine"
   ],
@@ -7783,8 +7783,8 @@
   "question": "An ylide used in the Wittig reaction carries:",
   "options": [
    "no charge",
-   "a radical",
    "two charges",
+   "a radical",
    "three charges"
   ],
   "answer_index": 0,
@@ -7814,9 +7814,9 @@
   "difficulty": "medium",
   "question": "The ring system of adenine is:",
   "options": [
-   "a quinoline ring",
-   "indole",
    "a pyrimidine ring",
+   "indole",
+   "a quinoline ring",
    "purine"
   ],
   "answer_index": 3,
@@ -7830,10 +7830,10 @@
   "difficulty": "medium",
   "question": "The ring system of thymine is:",
   "options": [
-   "a purine ring",
    "a pyrrole",
+   "furan",
    "pyrimidine",
-   "furan"
+   "a purine ring"
   ],
   "answer_index": 2,
   "explanation": "A single six membered ring with two nitrogens.",
@@ -7846,10 +7846,10 @@
   "difficulty": "hard",
   "question": "Pyrrole with a strong acid polymerises because protonation gives a:",
   "options": [
-   "carbanion",
+   "radical",
    "stable cation",
    "unstable ion",
-   "radical"
+   "carbanion"
   ],
   "answer_index": 2,
   "explanation": "Losing aromaticity leaves a fragile cation.",
@@ -7862,8 +7862,8 @@
   "difficulty": "hard",
   "question": "The most basic nitrogen in imidazole is the one:",
   "options": [
-   "In the ring",
    "carrying the hydrogen",
+   "In the ring",
    "without the hydrogen",
    "Bonded to carbon"
   ],
@@ -7878,9 +7878,9 @@
   "difficulty": "hard",
   "question": "Quinoline is nitrated mainly at the:",
   "options": [
-   "the five position",
    "two position",
    "nitrogen",
+   "the five position",
    "eight position"
   ],
   "answer_index": 3,
@@ -7894,10 +7894,10 @@
   "difficulty": "hard",
   "question": "The Diels-Alder reaction is favoured by:",
   "options": [
-   "a radical initiator",
+   "a strong base",
    "electron rich diene",
-   "electron poor diene",
-   "a strong base"
+   "a radical initiator",
+   "electron poor diene"
   ],
   "answer_index": 1,
   "explanation": "Donor groups on the diene raise the rate.",
@@ -7911,9 +7911,9 @@
   "question": "The Claisen rearrangement moves an allyl group to the:",
   "options": [
    "ring carbon",
-   "halogen",
    "the oxygen atom",
-   "nitrogen"
+   "nitrogen",
+   "halogen"
   ],
   "answer_index": 0,
   "explanation": "The allyl group shifts to the ortho carbon.",
@@ -7926,10 +7926,10 @@
   "difficulty": "hard",
   "question": "A heterocycle that is aromatic but protonates on carbon is:",
   "options": [
+   "pyran",
    "pyridine",
-   "piperidine",
    "pyrrole",
-   "pyran"
+   "piperidine"
   ],
   "answer_index": 2,
   "explanation": "Carbon attack protects the aromatic sextet.",
@@ -7942,10 +7942,10 @@
   "difficulty": "hard",
   "question": "The basicity order of these rings is:",
   "options": [
-   "neither basic",
-   "pyridine above pyrrole",
    "both equal",
-   "pyrrole above pyridine"
+   "pyridine above pyrrole",
+   "pyrrole above pyridine",
+   "neither basic"
   ],
   "answer_index": 1,
   "explanation": "Only pyridine keeps a pair free for a proton.",
@@ -7959,8 +7959,8 @@
   "question": "An enamine is formed from a ketone and a:",
   "options": [
    "a secondary amine",
-   "a tertiary amine",
    "a primary amine",
+   "a tertiary amine",
    "a carboxylic acid"
   ],
   "answer_index": 0,
@@ -7974,9 +7974,9 @@
   "difficulty": "hard",
   "question": "The Robinson annulation builds a ring using an enolate and a:",
   "options": [
-   "enone",
-   "alkyne",
    "halide",
+   "alkyne",
+   "enone",
    "nitrile"
   ],
   "answer_index": 1,
@@ -7990,9 +7990,9 @@
   "difficulty": "hard",
   "question": "The Hantzsch synthesis is used to make a:",
   "options": [
-   "an indole compound",
    "pyrrole",
    "furan",
+   "an indole compound",
    "dihydropyridine"
   ],
   "answer_index": 3,

@@ -6,10 +6,10 @@
   "difficulty": "easy",
   "question": "A structure lying closer to the midline than another is described as:",
   "options": [
-   "Distal",
    "Lateral",
+   "Superficial",
    "Medial",
-   "Superficial"
+   "Distal"
   ],
   "answer_index": 2,
   "explanation": "Medial means nearer the median plane of the body.",
@@ -38,9 +38,9 @@
   "difficulty": "easy",
   "question": "Which movement turns the palm of the hand to face upward?",
   "options": [
-   "Pronation of the forearm",
-   "Supination",
    "Flexion",
+   "Supination",
+   "Pronation of the forearm",
    "Adduction"
   ],
   "answer_index": 1,
@@ -70,10 +70,10 @@
   "difficulty": "easy",
   "question": "The fibrous layer covering bone except at its articular surfaces is the:",
   "options": [
+   "Endosteum",
    "Perichondrium",
-   "Synovial membrane",
    "Periosteum",
-   "Endosteum"
+   "Synovial membrane"
   ],
   "answer_index": 2,
   "explanation": "The periosteum clothes the bone surface and carries its blood supply.",
@@ -103,8 +103,8 @@
   "question": "Which cell type resorbs bone?",
   "options": [
    "Osteoblast",
-   "Osteocyte",
    "Chondrocyte",
+   "Osteocyte",
    "Osteoclast"
   ],
   "answer_index": 3,
@@ -118,8 +118,8 @@
   "difficulty": "easy",
   "question": "A bone that develops within a tendon is called a:",
   "options": [
-   "Flat bone",
    "Irregular bone",
+   "Flat bone",
    "Sesamoid bone",
    "Pneumatic bone"
   ],
@@ -135,8 +135,8 @@
   "question": "Which type of joint allows movement in one plane only?",
   "options": [
    "A hinge joint",
-   "A saddle joint",
    "A ball and socket joint",
+   "A saddle joint",
    "A plane joint"
   ],
   "answer_index": 0,
@@ -151,8 +151,8 @@
   "question": "Which epithelium lines the inner surface of the urinary bladder?",
   "options": [
    "Stratified squamous epithelium",
-   "Simple columnar epithelium",
    "Simple squamous epithelium",
+   "Simple columnar epithelium",
    "Transitional epithelium"
   ],
   "answer_index": 3,
@@ -166,10 +166,10 @@
   "difficulty": "easy",
   "question": "Which muscle type is involuntary and striated?",
   "options": [
+   "Smooth muscle",
    "Skeletal muscle",
-   "Myoepithelium",
    "Cardiac muscle",
-   "Smooth muscle"
+   "Myoepithelium"
   ],
   "answer_index": 2,
   "explanation": "Cardiac muscle has striations but contracts without voluntary control.",
@@ -182,10 +182,10 @@
   "difficulty": "easy",
   "question": "The layer of skin that contains hair follicles and sweat glands is the:",
   "options": [
-   "Hypodermis",
+   "Stratum corneum",
    "Dermis",
    "Epidermis",
-   "Stratum corneum"
+   "Hypodermis"
   ],
   "answer_index": 1,
   "explanation": "Glands and follicles sit in the fibrous dermis.",
@@ -199,9 +199,9 @@
   "question": "Which structure connects a muscle to bone?",
   "options": [
    "A tendon",
+   "A retinaculum",
    "A bursa",
-   "A ligament",
-   "A retinaculum"
+   "A ligament"
   ],
   "answer_index": 0,
   "explanation": "Tendons transmit muscle pull to the bone.",
@@ -214,10 +214,10 @@
   "difficulty": "easy",
   "question": "Which connective tissue cell stores fat?",
   "options": [
-   "The fibroblast",
-   "The adipocyte",
    "The macrophage",
-   "The mast cell"
+   "The adipocyte",
+   "The mast cell",
+   "The fibroblast"
   ],
   "answer_index": 1,
   "explanation": "Adipocytes hold lipid droplets in adipose tissue.",
@@ -230,9 +230,9 @@
   "difficulty": "easy",
   "question": "Fibrocartilage is found in which structure?",
   "options": [
-   "The epiphyseal plate",
-   "The tracheal rings of the airway",
    "The pinna of the ear",
+   "The tracheal rings of the airway",
+   "The epiphyseal plate",
    "The intervertebral disc"
   ],
   "answer_index": 3,
@@ -246,10 +246,10 @@
   "difficulty": "easy",
   "question": "The shaft of a long bone is called the:",
   "options": [
+   "Apophysis",
    "Epiphysis",
-   "Metaphysis",
    "Diaphysis",
-   "Apophysis"
+   "Metaphysis"
   ],
   "answer_index": 2,
   "explanation": "The diaphysis is the tubular shaft between the ends.",
@@ -262,9 +262,9 @@
   "difficulty": "easy",
   "question": "Which marking is a raised prominence on a bone?",
   "options": [
+   "A fossa on the bone surface",
    "A foramen",
    "A sulcus",
-   "A fossa on the bone surface",
    "A tuberosity"
   ],
   "answer_index": 3,
@@ -294,9 +294,9 @@
   "difficulty": "easy",
   "question": "Which membrane lines the medullary cavity?",
   "options": [
-   "The perichondrium",
-   "The periosteum",
    "The synovial membrane",
+   "The periosteum",
+   "The perichondrium",
    "The endosteum"
   ],
   "answer_index": 3,
@@ -310,10 +310,10 @@
   "difficulty": "easy",
   "question": "Which connective tissue is the most widely distributed in the body?",
   "options": [
-   "Dense regular tissue",
+   "Adipose tissue",
    "Loose areolar tissue",
-   "Hyaline cartilage",
-   "Adipose tissue"
+   "Dense regular tissue",
+   "Hyaline cartilage"
   ],
   "answer_index": 1,
   "explanation": "Areolar tissue fills spaces and wraps vessels, nerves and organs.",
@@ -326,9 +326,9 @@
   "difficulty": "medium",
   "question": "Why does a fracture through a child's metaphysis heal quickly?",
   "options": [
-   "The metaphysis has no periosteum",
-   "The metaphysis has a rich blood supply",
    "The metaphysis is avascular cartilage",
+   "The metaphysis has a rich blood supply",
+   "The metaphysis has no periosteum",
    "The metaphysis lacks osteoblasts"
   ],
   "answer_index": 1,
@@ -343,9 +343,9 @@
   "question": "Which structure must be preserved for a bone to grow in width?",
   "options": [
    "The periosteum with its osteogenic layer",
-   "The endosteum lining the medullary cavity",
    "The medullary cavity",
-   "The articular cartilage"
+   "The articular cartilage",
+   "The endosteum lining the medullary cavity"
   ],
   "answer_index": 0,
   "explanation": "Appositional growth adds bone from the periosteal osteogenic layer.",
@@ -359,9 +359,9 @@
   "question": "Why does articular cartilage heal poorly after injury?",
   "options": [
    "It is avascular and lacks perichondrium",
-   "It has a rich blood supply from the synovium",
+   "It contains many osteoblasts",
    "It is replaced by bone quickly",
-   "It contains many osteoblasts"
+   "It has a rich blood supply from the synovium"
   ],
   "answer_index": 0,
   "explanation": "Without vessels and a perichondrium, repair tissue cannot form easily.",
@@ -407,9 +407,9 @@
   "question": "Which arrangement makes a muscle suited to fine control rather than power?",
   "options": [
    "Many small motor units",
-   "Few large motor units",
+   "A large physiological cross section",
    "Long parallel fibres",
-   "A large physiological cross section"
+   "Few large motor units"
   ],
   "answer_index": 0,
   "explanation": "Small motor units allow graded, precise force.",
@@ -423,9 +423,9 @@
   "question": "Why is the epiphyseal plate radiolucent in a child's radiograph?",
   "options": [
    "It is cartilage not yet ossified",
-   "It is made of fibrous tissue",
    "It is denser than cortical bone on the film",
-   "It contains air spaces"
+   "It contains air spaces",
+   "It is made of fibrous tissue"
   ],
   "answer_index": 0,
   "explanation": "Cartilage is less dense than bone, so it appears dark on film.",
@@ -438,9 +438,9 @@
   "difficulty": "medium",
   "question": "Which type of bone formation occurs in the flat bones of the skull?",
   "options": [
+   "Endochondral ossification of a cartilage model",
    "Appositional growth",
    "Calcification of a tendon",
-   "Endochondral ossification of a cartilage model",
    "Intramembranous ossification"
   ],
   "answer_index": 3,
@@ -455,9 +455,9 @@
   "question": "Why do tendons heal more slowly than skin?",
   "options": [
    "They are relatively avascular with few cells",
+   "They are covered by epithelium",
    "They contain no collagen in the matrix",
-   "They have an abundant blood supply",
-   "They are covered by epithelium"
+   "They have an abundant blood supply"
   ],
   "answer_index": 0,
   "explanation": "Sparse vessels and cells slow the repair of dense collagen.",
@@ -470,10 +470,10 @@
   "difficulty": "medium",
   "question": "Which structure reduces friction where a tendon crosses a bony prominence?",
   "options": [
+   "A sesamoid bone",
    "A retinaculum",
-   "A fascia",
    "A bursa",
-   "A sesamoid bone"
+   "A fascia"
   ],
   "answer_index": 2,
   "explanation": "A bursa is a fluid filled sac that cushions the moving tendon.",
@@ -488,8 +488,8 @@
   "options": [
    "It joins bone to bone",
    "It joins muscle to bone",
-   "It contains elastic fibres",
-   "It has no collagen"
+   "It has no collagen",
+   "It contains elastic fibres"
   ],
   "answer_index": 0,
   "explanation": "Ligaments bind bone to bone and check movement.",
@@ -518,10 +518,10 @@
   "difficulty": "medium",
   "question": "Which cell junction allows ions to pass directly between epithelial cells?",
   "options": [
-   "The hemidesmosome",
    "The desmosome",
+   "The tight junction",
    "The gap junction",
-   "The tight junction"
+   "The hemidesmosome"
   ],
   "answer_index": 2,
   "explanation": "Gap junctions join the cytoplasm of adjacent cells.",
@@ -550,10 +550,10 @@
   "difficulty": "medium",
   "question": "Which layer of the epidermis is the site of mitosis?",
   "options": [
-   "The stratum corneum",
-   "The stratum basale",
    "The stratum granulosum",
-   "The stratum lucidum"
+   "The stratum basale",
+   "The stratum lucidum",
+   "The stratum corneum"
   ],
   "answer_index": 1,
   "explanation": "New keratinocytes are produced in the basal layer.",
@@ -566,9 +566,9 @@
   "difficulty": "medium",
   "question": "Which muscle attachment moves the bone when the muscle contracts?",
   "options": [
+   "The origin of the muscle",
    "The belly",
    "The fascia",
-   "The origin of the muscle",
    "The insertion"
   ],
   "answer_index": 3,
@@ -582,10 +582,10 @@
   "difficulty": "medium",
   "question": "Why does bone remodelling follow lines of stress?",
   "options": [
-   "Cartilage is replaced by bone at random in the epiphysis",
+   "Bone has no blood supply",
    "Bone grows in length",
    "Osteoblasts and osteoclasts respond to load",
-   "Bone has no blood supply"
+   "Cartilage is replaced by bone at random in the epiphysis"
   ],
   "answer_index": 2,
   "explanation": "Mechanical load guides where bone is added or removed.",
@@ -598,10 +598,10 @@
   "difficulty": "medium",
   "question": "Which canal carries vessels from the periosteum into compact bone?",
   "options": [
-   "A lacuna",
    "A canaliculus",
+   "A Haversian canal",
    "A Volkmann canal",
-   "A Haversian canal"
+   "A lacuna"
   ],
   "answer_index": 2,
   "explanation": "Volkmann canals run transversely and link the periosteal and Haversian systems.",
@@ -614,10 +614,10 @@
   "difficulty": "medium",
   "question": "Why is red marrow found in the ends of adult long bones?",
   "options": [
-   "The periosteum makes blood cells",
    "Cartilage produces blood cells",
+   "The diaphysis is filled with red marrow in the adult",
    "Trabecular spaces there retain haemopoietic tissue",
-   "The diaphysis is filled with red marrow in the adult"
+   "The periosteum makes blood cells"
   ],
   "answer_index": 2,
   "explanation": "Spongy bone between the trabeculae houses marrow that forms blood cells.",
@@ -630,8 +630,8 @@
   "difficulty": "medium",
   "question": "Which factor explains the wide range of movement at a ball and socket joint?",
   "options": [
-   "A tight interosseous membrane",
    "Flat opposing bone surfaces",
+   "A tight interosseous membrane",
    "Strong collateral ligaments on both sides",
    "A spherical head in a matching socket"
   ],
@@ -646,10 +646,10 @@
   "difficulty": "hard",
   "question": "A patient cannot abduct the arm and the deltoid is wasted. Which structure is most likely injured?",
   "options": [
-   "The radial nerve",
+   "The long thoracic nerve",
    "The musculocutaneous nerve",
    "The axillary nerve",
-   "The long thoracic nerve"
+   "The radial nerve"
   ],
   "answer_index": 2,
   "explanation": "The axillary nerve supplies the deltoid and the skin over it.",
@@ -678,9 +678,9 @@
   "difficulty": "hard",
   "question": "Which finding indicates an upper brachial plexus injury of C5 and C6?",
   "options": [
-   "Paralysis of the diaphragm",
    "Weakness of finger flexion with a claw hand deformity in the hand",
    "Loss of sensation over the little finger",
+   "Paralysis of the diaphragm",
    "Weakness of abduction and lateral rotation at the shoulder"
   ],
   "answer_index": 3,
@@ -710,9 +710,9 @@
   "difficulty": "hard",
   "question": "Why does a paralysed muscle become flaccid before it becomes fibrotic?",
   "options": [
-   "The joint is disused for a long period",
-   "Loss of neural input abolishes resting tone",
    "The tendon is divided at the same time as the nerve",
+   "Loss of neural input abolishes resting tone",
+   "The joint is disused for a long period",
    "The overlying skin becomes tight"
   ],
   "answer_index": 1,
@@ -727,9 +727,9 @@
   "question": "Which observation shows that a muscle is acting as a fixator rather than a prime mover?",
   "options": [
    "It steadies the proximal segment during movement",
-   "It produces the main movement at the joint itself",
    "It acts against gravity",
-   "It relaxes during the movement"
+   "It relaxes during the movement",
+   "It produces the main movement at the joint itself"
   ],
   "answer_index": 0,
   "explanation": "A fixator holds the origin steady so the mover can work efficiently.",
@@ -742,10 +742,10 @@
   "difficulty": "hard",
   "question": "Why does the periosteum of a child's bone produce a more complete repair than in an adult?",
   "options": [
-   "It is thinner in children",
+   "It contains no vessels in children",
    "Its osteogenic layer is more active",
-   "It is replaced by cartilage in adults",
-   "It contains no vessels in children"
+   "It is thinner in children",
+   "It is replaced by cartilage in adults"
   ],
   "answer_index": 1,
   "explanation": "A thick active cambium layer forms callus rapidly in the young.",
@@ -774,9 +774,9 @@
   "difficulty": "hard",
   "question": "A nerve injury leaves sensation intact but abolishes sweating in its territory. This indicates:",
   "options": [
+   "Complete division of the nerve trunk at the limb",
    "Injury confined to the muscle belly",
    "A lesion of the dorsal root",
-   "Complete division of the nerve trunk at the limb",
    "A lesion distal to the sensory ganglion"
   ],
   "answer_index": 3,
@@ -791,8 +791,8 @@
   "question": "If a muscle's cross sectional area doubles while its fibre length is unchanged, its force of contraction:",
   "options": [
    "Doubles",
-   "Stays the same",
    "Halves",
+   "Stays the same",
    "Falls to a quarter"
   ],
   "answer_index": 0,
@@ -806,9 +806,9 @@
   "difficulty": "easy",
   "question": "Which bone forms the anterior part of the shoulder girdle?",
   "options": [
+   "The scapula on the posterior chest wall",
    "The humerus",
    "The sternum",
-   "The scapula on the posterior chest wall",
    "The clavicle"
   ],
   "answer_index": 3,
@@ -838,10 +838,10 @@
   "difficulty": "easy",
   "question": "Which muscle forms the rounded contour of the shoulder?",
   "options": [
-   "The supraspinatus",
-   "The deltoid",
    "The biceps brachii",
-   "The teres major"
+   "The deltoid",
+   "The teres major",
+   "The supraspinatus"
   ],
   "answer_index": 1,
   "explanation": "The deltoid caps the shoulder and abducts the arm.",
@@ -870,10 +870,10 @@
   "difficulty": "easy",
   "question": "Which muscle flexes the elbow and supinates the forearm?",
   "options": [
-   "The pronator teres",
    "The triceps brachii",
+   "The brachioradialis",
    "The biceps brachii",
-   "The brachioradialis"
+   "The pronator teres"
   ],
   "answer_index": 2,
   "explanation": "The biceps is a strong flexor and supinator of the forearm.",
@@ -886,9 +886,9 @@
   "difficulty": "easy",
   "question": "The tendon of which muscle forms the rounded medial border of the cubital fossa?",
   "options": [
-   "The brachialis",
-   "The triceps brachii",
    "The pronator teres",
+   "The triceps brachii",
+   "The brachialis",
    "The biceps brachii"
   ],
   "answer_index": 3,
@@ -902,10 +902,10 @@
   "difficulty": "easy",
   "question": "Which bone lies on the lateral side of the forearm in the anatomical position?",
   "options": [
-   "The scaphoid",
    "The humerus",
+   "The ulna",
    "The radius",
-   "The ulna"
+   "The scaphoid"
   ],
   "answer_index": 2,
   "explanation": "The radius is lateral with the thumb and the ulna medial.",
@@ -935,9 +935,9 @@
   "question": "The flexor retinaculum forms the roof of which space?",
   "options": [
    "The carpal tunnel",
-   "The cubital fossa",
+   "The anatomical snuffbox",
    "The quadrangular space",
-   "The anatomical snuffbox"
+   "The cubital fossa"
   ],
   "answer_index": 0,
   "explanation": "The retinaculum converts the carpal arch into the tunnel for the tendons and median nerve.",
@@ -952,8 +952,8 @@
   "options": [
    "The radial artery",
    "The ulnar artery",
-   "The axillary artery",
-   "The subclavian artery"
+   "The subclavian artery",
+   "The axillary artery"
   ],
   "answer_index": 0,
   "explanation": "The brachial artery divides into radial and ulnar arteries in the cubital fossa.",
@@ -966,9 +966,9 @@
   "difficulty": "easy",
   "question": "Which muscle group occupies the anterior compartment of the arm?",
   "options": [
-   "The extensors of the wrist",
    "The extensors of the elbow",
    "The abductors of the shoulder",
+   "The extensors of the wrist",
    "The flexors of the elbow"
   ],
   "answer_index": 3,
@@ -983,9 +983,9 @@
   "question": "Which carpal bone lies in the floor of the anatomical snuffbox?",
   "options": [
    "The hamate",
-   "The pisiform",
+   "The trapezium",
    "The scaphoid",
-   "The trapezium"
+   "The pisiform"
   ],
   "answer_index": 2,
   "explanation": "The scaphoid is palpable in the floor of the snuffbox and is easily fractured.",
@@ -1000,8 +1000,8 @@
   "options": [
    "The ulnar nerve",
    "The median nerve",
-   "The radial nerve",
-   "The musculocutaneous nerve"
+   "The musculocutaneous nerve",
+   "The radial nerve"
   ],
   "answer_index": 0,
   "explanation": "The ulnar nerve supplies the interossei, the two medial lumbricals and most of the hypothenar group.",
@@ -1014,10 +1014,10 @@
   "difficulty": "easy",
   "question": "Which muscle extends the elbow?",
   "options": [
-   "The biceps brachii",
+   "The coracobrachialis",
    "The triceps brachii",
    "The brachialis",
-   "The coracobrachialis"
+   "The biceps brachii"
   ],
   "answer_index": 1,
   "explanation": "The triceps is the only extensor of the elbow.",
@@ -1030,9 +1030,9 @@
   "difficulty": "easy",
   "question": "Which structure forms the medial boundary of the axilla?",
   "options": [
-   "The pectoralis minor",
-   "The humerus of the arm on the lateral side",
    "The clavicle",
+   "The humerus of the arm on the lateral side",
+   "The pectoralis minor",
    "The serratus anterior on the chest wall"
   ],
   "answer_index": 3,
@@ -1046,10 +1046,10 @@
   "difficulty": "easy",
   "question": "Which nerve runs in the spiral groove of the humerus?",
   "options": [
-   "The ulnar nerve",
+   "The axillary nerve",
    "The median nerve",
    "The radial nerve",
-   "The axillary nerve"
+   "The ulnar nerve"
   ],
   "answer_index": 2,
   "explanation": "The radial nerve lies against the bone in the groove.",
@@ -1063,9 +1063,9 @@
   "question": "The thenar eminence is formed mainly by muscles supplied by which nerve?",
   "options": [
    "The median nerve",
+   "The axillary nerve",
    "The radial nerve",
-   "The ulnar nerve",
-   "The axillary nerve"
+   "The ulnar nerve"
   ],
   "answer_index": 0,
   "explanation": "The median nerve supplies abductor pollicis brevis, flexor pollicis brevis and opponens pollicis.",
@@ -1079,8 +1079,8 @@
   "question": "Which joint allows pronation and supination of the forearm?",
   "options": [
    "The wrist joint",
-   "The shoulder joint",
    "The elbow joint between humerus and ulna",
+   "The shoulder joint",
    "The proximal radioulnar joint"
   ],
   "answer_index": 3,
@@ -1095,9 +1095,9 @@
   "question": "Which vein is commonly used for venepuncture in the cubital fossa?",
   "options": [
    "The basilic vein in the arm",
-   "The cephalic vein in the forearm",
+   "The axillary vein",
    "The median cubital vein",
-   "The axillary vein"
+   "The cephalic vein in the forearm"
   ],
   "answer_index": 2,
   "explanation": "The median cubital vein links the cephalic and basilic veins in front of the elbow.",
@@ -1112,8 +1112,8 @@
   "options": [
    "The deltoid",
    "The supraspinatus",
-   "The teres major",
-   "The latissimus dorsi"
+   "The latissimus dorsi",
+   "The teres major"
   ],
   "answer_index": 1,
   "explanation": "Supraspinatus starts abduction before the deltoid takes over.",
@@ -1127,9 +1127,9 @@
   "question": "Why is a fracture of the surgical neck of the humerus likely to paralyse the deltoid?",
   "options": [
    "The axillary nerve lies against the bone there",
-   "The median nerve wraps the surgical neck",
    "The ulnar nerve passes through the neck",
-   "The radial nerve crosses the surgical neck of the bone"
+   "The radial nerve crosses the surgical neck of the bone",
+   "The median nerve wraps the surgical neck"
   ],
   "answer_index": 0,
   "explanation": "The axillary nerve runs close to the surgical neck before entering the deltoid.",
@@ -1143,9 +1143,9 @@
   "question": "Why does the median nerve supply the lateral two lumbricals?",
   "options": [
    "Its fibres join the median nerve in the palm",
-   "It crosses the carpal tunnel with the tendons",
+   "It gives a branch in the forearm",
    "It supplies the hypothenar muscles",
-   "It gives a branch in the forearm"
+   "It crosses the carpal tunnel with the tendons"
   ],
   "answer_index": 0,
   "explanation": "The two lateral lumbricals receive their nerve supply from the median nerve in the palm.",
@@ -1158,9 +1158,9 @@
   "difficulty": "medium",
   "question": "Which movement is lost first when the supraspinatus tendon is torn?",
   "options": [
-   "Extension of the wrist",
    "Opposition of the thumb",
    "Flexion of the elbow",
+   "Extension of the wrist",
    "The start of abduction"
   ],
   "answer_index": 3,
@@ -1191,9 +1191,9 @@
   "question": "Why does an injury at the elbow spare the flexor muscles of the forearm but paralyse the hand muscles?",
   "options": [
    "The radial nerve supplies the intrinsic muscles",
-   "The median nerve supplies the hand",
+   "The ulnar nerve has no forearm branches below the elbow joint",
    "The ulnar nerve gives its forearm branches before the elbow",
-   "The ulnar nerve has no forearm branches below the elbow joint"
+   "The median nerve supplies the hand"
   ],
   "answer_index": 2,
   "explanation": "Forearm branches arise above the elbow, so lesions at the elbow spare them.",
@@ -1208,8 +1208,8 @@
   "options": [
    "The clavipectoral fascia",
    "The axillary sheath",
-   "The pectoralis minor",
-   "The suspensory ligament"
+   "The suspensory ligament",
+   "The pectoralis minor"
   ],
   "answer_index": 1,
   "explanation": "The sheath encloses the artery and the cords as they run together.",
@@ -1222,10 +1222,10 @@
   "difficulty": "medium",
   "question": "Why does the ulnar nerve injury produce a claw hand?",
   "options": [
-   "The extensor tendons are cut",
+   "The median nerve is divided at the wrist",
    "The interossei and medial lumbricals are paralysed",
    "The long flexors of the fingers are divided at the wrist",
-   "The median nerve is divided at the wrist"
+   "The extensor tendons are cut"
   ],
   "answer_index": 1,
   "explanation": "Loss of intrinsic muscle action lets the extensors pull the fingers into a claw.",
@@ -1238,10 +1238,10 @@
   "difficulty": "medium",
   "question": "Which muscle stabilises the scapula against the chest wall and is paralysed in a long thoracic nerve injury?",
   "options": [
-   "The rhomboid major",
+   "The trapezius of the shoulder girdle",
    "The serratus anterior",
-   "The levator scapulae",
-   "The trapezius of the shoulder girdle"
+   "The rhomboid major",
+   "The levator scapulae"
   ],
   "answer_index": 1,
   "explanation": "Serratus anterior holds the scapula forward; its loss gives winging.",
@@ -1286,10 +1286,10 @@
   "difficulty": "medium",
   "question": "Why does the biceps brachii act as a supinator even when the elbow is flexed?",
   "options": [
-   "It inserts on the ulna at the elbow joint instead",
+   "It arises from the humerus",
    "It crosses the wrist joint",
    "Its tendon wraps the radial tuberosity",
-   "It arises from the humerus"
+   "It inserts on the ulna at the elbow joint instead"
   ],
   "answer_index": 2,
   "explanation": "Its insertion on the radial tuberosity lets it rotate the radius.",
@@ -1318,8 +1318,8 @@
   "difficulty": "medium",
   "question": "Why is the elbow joint stable in extension?",
   "options": [
-   "The radial head locks against the capitulum",
    "The annular ligament tightens",
+   "The radial head locks against the capitulum",
    "The collateral ligaments slacken",
    "The olecranon enters the olecranon fossa"
   ],
@@ -1334,10 +1334,10 @@
   "difficulty": "medium",
   "question": "Which muscle of the rotator cuff laterally rotates the arm?",
   "options": [
-   "The teres major",
-   "The infraspinatus",
    "The pectoralis major",
-   "The subscapularis"
+   "The infraspinatus",
+   "The subscapularis",
+   "The teres major"
   ],
   "answer_index": 1,
   "explanation": "Infraspinatus and teres minor are the lateral rotators of the cuff.",
@@ -1350,10 +1350,10 @@
   "difficulty": "medium",
   "question": "Why does the radial nerve injury in the spiral groove spare elbow extension?",
   "options": [
-   "The triceps is a smooth muscle",
-   "Branches to the triceps arise above the groove",
    "The triceps is supplied by the axillary nerve",
-   "The triceps has a double nerve supply from the median nerve"
+   "Branches to the triceps arise above the groove",
+   "The triceps has a double nerve supply from the median nerve",
+   "The triceps is a smooth muscle"
   ],
   "answer_index": 1,
   "explanation": "Triceps branches leave the nerve before it reaches the groove.",
@@ -1366,10 +1366,10 @@
   "difficulty": "medium",
   "question": "Which structure passes through the carpal tunnel with the flexor tendons?",
   "options": [
+   "The ulnar artery",
    "The ulnar nerve",
-   "The radial artery",
    "The median nerve",
-   "The ulnar artery"
+   "The radial artery"
   ],
   "answer_index": 2,
   "explanation": "The median nerve is the only nerve in the tunnel.",
@@ -1400,8 +1400,8 @@
   "options": [
    "The annular ligament",
    "The radial collateral ligament",
-   "The ulnar collateral ligament",
-   "The interosseous membrane"
+   "The interosseous membrane",
+   "The ulnar collateral ligament"
   ],
   "answer_index": 0,
   "explanation": "The annular ligament forms a ring around the radial head.",
@@ -1414,10 +1414,10 @@
   "difficulty": "medium",
   "question": "Why does paralysis of the serratus anterior impair raising the arm above the head?",
   "options": [
-   "The clavicle becomes fixed",
+   "The humerus does not rotate at the shoulder joint",
    "The scapula cannot rotate upwards",
-   "The elbow does not extend",
-   "The humerus does not rotate at the shoulder joint"
+   "The clavicle becomes fixed",
+   "The elbow does not extend"
   ],
   "answer_index": 1,
   "explanation": "Upward rotation of the scapula is needed for full elevation.",
@@ -1430,10 +1430,10 @@
   "difficulty": "hard",
   "question": "A patient cannot extend the wrist or the fingers and has numbness over the dorsum of the first web space. The lesion is most likely at:",
   "options": [
+   "The median nerve at the wrist",
    "The ulnar nerve behind the medial epicondyle",
-   "The axillary nerve in the quadrangular space",
    "The radial nerve in the spiral groove",
-   "The median nerve at the wrist"
+   "The axillary nerve in the quadrangular space"
   ],
   "answer_index": 2,
   "explanation": "Wrist drop with first web space sensory loss fits a radial nerve lesion above the elbow.",
@@ -1447,9 +1447,9 @@
   "question": "Why does a lesion of the median nerve at the wrist spare flexion of the distal interphalangeal joint of the index finger?",
   "options": [
    "The flexor digitorum profundus is supplied in the forearm",
+   "The joint is moved by the interossei muscles of the hand",
    "The ulnar nerve supplies that joint",
-   "The tendon is independent of any nerve",
-   "The joint is moved by the interossei muscles of the hand"
+   "The tendon is independent of any nerve"
   ],
   "answer_index": 0,
   "explanation": "Profundus fibres to the index come from the anterior interosseous nerve above the wrist.",
@@ -1463,9 +1463,9 @@
   "question": "Which finding distinguishes a rupture of the biceps tendon from a median nerve lesion?",
   "options": [
    "Loss of sensation over the thumb and index finger",
-   "Wasting of the thenar muscles",
+   "Loss of finger flexion",
    "A palpable gap with a preserved skin sensation",
-   "Loss of finger flexion"
+   "Wasting of the thenar muscles"
   ],
   "answer_index": 2,
   "explanation": "Tendon rupture leaves sensation intact and leaves a palpable defect.",
@@ -1479,8 +1479,8 @@
   "question": "Why does an ulnar nerve lesion at the wrist spare the flexor carpi ulnaris?",
   "options": [
    "Its branch leaves the nerve in the forearm",
-   "The muscle is supplied by the median nerve",
    "The muscle is supplied by the radial nerve",
+   "The muscle is supplied by the median nerve",
    "The muscle has no nerve supply"
   ],
   "answer_index": 0,
@@ -1495,9 +1495,9 @@
   "question": "Which vascular arrangement maintains hand perfusion when the radial artery is occluded?",
   "options": [
    "The palmar arches link the radial and ulnar arteries",
-   "The median artery replaces both",
+   "The dorsal venous arch carries arterial blood",
    "The interosseous artery supplies the fingers",
-   "The dorsal venous arch carries arterial blood"
+   "The median artery replaces both"
   ],
   "answer_index": 0,
   "explanation": "The superficial and deep palmar arches connect the two arterial supplies.",
@@ -1510,9 +1510,9 @@
   "difficulty": "hard",
   "question": "Why is the shoulder joint the most commonly dislocated large joint?",
   "options": [
-   "The ligaments are the strongest in the body",
-   "The glenoid is shallow and the capsule is loose",
    "The humeral head is small and the socket deep",
+   "The glenoid is shallow and the capsule is loose",
+   "The ligaments are the strongest in the body",
    "The joint has no muscles around it"
   ],
   "answer_index": 1,
@@ -1526,9 +1526,9 @@
   "difficulty": "hard",
   "question": "Which nerve is at risk in a fracture of the shaft of the humerus, and what is the resulting deformity?",
   "options": [
-   "The axillary nerve with deltoid wasting",
    "The median nerve with claw hand",
    "The ulnar nerve with thenar wasting",
+   "The axillary nerve with deltoid wasting",
    "The radial nerve with wrist drop"
   ],
   "answer_index": 3,
@@ -1543,9 +1543,9 @@
   "question": "Why does the first carpometacarpal joint allow opposition of the thumb?",
   "options": [
    "It is a pivot joint within a ring",
-   "It is a hinge joint with one axis of movement",
+   "It is a plane joint with flat surfaces",
    "It is a saddle joint with two axes of movement",
-   "It is a plane joint with flat surfaces"
+   "It is a hinge joint with one axis of movement"
   ],
   "answer_index": 2,
   "explanation": "The saddle shape permits flexion, abduction and rotation together.",
@@ -1558,9 +1558,9 @@
   "difficulty": "hard",
   "question": "Which feature of the axillary nerve makes it vulnerable in anterior shoulder dislocation?",
   "options": [
-   "It crosses the wrist superficially",
-   "It lies close to the inferior capsule",
    "It passes through the carpal tunnel",
+   "It lies close to the inferior capsule",
+   "It crosses the wrist superficially",
    "It runs behind the medial epicondyle of the humerus"
   ],
   "answer_index": 1,
@@ -1574,10 +1574,10 @@
   "difficulty": "hard",
   "question": "A patient's hand shows wasting of the interossei with sensory loss over the little finger but normal thumb sensation. This points to:",
   "options": [
-   "A lesion of the radial nerve in the groove",
-   "A lesion of the ulnar nerve at the elbow",
    "A lesion of the musculocutaneous nerve",
-   "A lesion of the median nerve at the wrist"
+   "A lesion of the ulnar nerve at the elbow",
+   "A lesion of the median nerve at the wrist",
+   "A lesion of the radial nerve in the groove"
   ],
   "answer_index": 1,
   "explanation": "Ulnar territory sensory loss with intrinsic wasting fits an ulnar lesion above the wrist.",
@@ -1590,10 +1590,10 @@
   "difficulty": "medium",
   "question": "Why does the median nerve injury at the elbow weaken the thenar muscles but spare the forearm flexors?",
   "options": [
-   "It has no forearm branches",
+   "The ulnar nerve supplies the forearm flexors",
    "Its forearm branches leave above the elbow",
    "The radial nerve supplies the thenar muscles",
-   "The ulnar nerve supplies the forearm flexors"
+   "It has no forearm branches"
   ],
   "answer_index": 1,
   "explanation": "Branches to the forearm flexors arise before the nerve reaches the elbow.",
@@ -1606,10 +1606,10 @@
   "difficulty": "easy",
   "question": "Which bone is the longest and strongest in the body?",
   "options": [
-   "The humerus",
-   "The femur",
    "The fibula",
-   "The tibia"
+   "The femur",
+   "The tibia",
+   "The humerus"
   ],
   "answer_index": 1,
   "explanation": "The femur transmits body weight from the hip to the knee.",
@@ -1623,8 +1623,8 @@
   "question": "Which bone lies on the lateral side of the leg?",
   "options": [
    "The talus",
-   "The femur",
    "The tibia on the medial side",
+   "The femur",
    "The fibula"
   ],
   "answer_index": 3,
@@ -1670,10 +1670,10 @@
   "difficulty": "easy",
   "question": "Which muscle extends the knee?",
   "options": [
-   "The gracilis",
    "The semitendinosus",
+   "The biceps femoris of the hamstrings",
    "The quadriceps femoris",
-   "The biceps femoris of the hamstrings"
+   "The gracilis"
   ],
   "answer_index": 2,
   "explanation": "The quadriceps acts through the patellar tendon to extend the knee.",
@@ -1686,10 +1686,10 @@
   "difficulty": "easy",
   "question": "Which structure forms the lateral boundary of the femoral triangle?",
   "options": [
-   "The inguinal ligament",
    "The iliotibial tract",
+   "The medial border of adductor longus",
    "The medial border of sartorius",
-   "The medial border of adductor longus"
+   "The inguinal ligament"
   ],
   "answer_index": 2,
   "explanation": "Sartorius forms the lateral border and adductor longus the medial one.",
@@ -1702,10 +1702,10 @@
   "difficulty": "easy",
   "question": "Which artery is the main continuation of the external iliac artery in the thigh?",
   "options": [
+   "The profunda femoris",
    "The popliteal artery",
-   "The anterior tibial artery",
    "The femoral artery",
-   "The profunda femoris"
+   "The anterior tibial artery"
   ],
   "answer_index": 2,
   "explanation": "The external iliac becomes the femoral artery under the inguinal ligament.",
@@ -1734,10 +1734,10 @@
   "difficulty": "easy",
   "question": "Which muscle plantar flexes the ankle and forms the calf?",
   "options": [
-   "The peroneus longus",
+   "The extensor digitorum longus",
    "The tibialis anterior",
    "The gastrocnemius",
-   "The extensor digitorum longus"
+   "The peroneus longus"
   ],
   "answer_index": 2,
   "explanation": "Gastrocnemius and soleus make up the triceps surae.",
@@ -1750,10 +1750,10 @@
   "difficulty": "easy",
   "question": "Which nerve supplies the muscles of the anterior compartment of the leg?",
   "options": [
-   "The tibial nerve",
+   "The superficial peroneal nerve",
    "The deep peroneal nerve",
-   "The sural nerve",
-   "The superficial peroneal nerve"
+   "The tibial nerve",
+   "The sural nerve"
   ],
   "answer_index": 1,
   "explanation": "The deep peroneal nerve serves dorsiflexion.",
@@ -1767,9 +1767,9 @@
   "question": "Which tarsal bone transmits body weight to the calcaneus?",
   "options": [
    "The talus",
+   "The cuneiform",
    "The navicular",
-   "The cuboid",
-   "The cuneiform"
+   "The cuboid"
   ],
   "answer_index": 0,
   "explanation": "The talus articulates above with the tibia and below with the calcaneus.",
@@ -1783,8 +1783,8 @@
   "question": "Which muscle adducts the thigh?",
   "options": [
    "The adductor longus",
-   "The gluteus medius",
    "The sartorius",
+   "The gluteus medius",
    "The tensor fasciae latae"
   ],
   "answer_index": 0,
@@ -1798,9 +1798,9 @@
   "difficulty": "easy",
   "question": "Which ligament runs from the anterior superior iliac spine to the pubic tubercle?",
   "options": [
+   "The sacrotuberous ligament",
    "The pubofemoral ligament",
    "The iliofemoral ligament",
-   "The sacrotuberous ligament",
    "The inguinal ligament"
   ],
   "answer_index": 3,
@@ -1816,8 +1816,8 @@
   "options": [
    "The iliopsoas",
    "The sartorius",
-   "The rectus femoris",
-   "The gracilis"
+   "The gracilis",
+   "The rectus femoris"
   ],
   "answer_index": 1,
   "explanation": "Sartorius crosses from the ilium to the tibia.",
@@ -1846,9 +1846,9 @@
   "difficulty": "easy",
   "question": "Which arch of the foot lies between the calcaneus and the metatarsal heads?",
   "options": [
-   "The medial longitudinal arch",
-   "The lateral longitudinal arch",
    "The transverse arch of the foot",
+   "The lateral longitudinal arch",
+   "The medial longitudinal arch",
    "The tarsal tunnel"
   ],
   "answer_index": 1,
@@ -1862,9 +1862,9 @@
   "difficulty": "easy",
   "question": "Which muscle dorsiflexes and inverts the foot?",
   "options": [
-   "The soleus",
-   "The tibialis anterior",
    "The gastrocnemius of the calf",
+   "The tibialis anterior",
+   "The soleus",
    "The peroneus brevis"
   ],
   "answer_index": 1,
@@ -1878,10 +1878,10 @@
   "difficulty": "easy",
   "question": "Which vein is commonly used for a coronary bypass graft?",
   "options": [
-   "The femoral vein",
    "The popliteal vein",
+   "The small saphenous vein",
    "The great saphenous vein",
-   "The small saphenous vein"
+   "The femoral vein"
   ],
   "answer_index": 2,
   "explanation": "The long great saphenous vein runs up the medial side of the leg.",
@@ -1894,9 +1894,9 @@
   "difficulty": "easy",
   "question": "Which structure passes through the adductor hiatus?",
   "options": [
-   "The obturator nerve",
-   "The sciatic nerve",
    "The great saphenous vein",
+   "The sciatic nerve",
+   "The obturator nerve",
    "The femoral artery"
   ],
   "answer_index": 3,
@@ -1911,9 +1911,9 @@
   "question": "Which muscle group is paralysed when the common peroneal nerve is injured?",
   "options": [
    "The plantar flexors of the ankle joint",
-   "The adductors of the thigh",
+   "The extensors of the knee",
    "The dorsiflexors and evertors of the foot",
-   "The extensors of the knee"
+   "The adductors of the thigh"
   ],
   "answer_index": 2,
   "explanation": "Its deep and superficial branches serve the anterior and lateral compartments.",
@@ -1926,10 +1926,10 @@
   "difficulty": "medium",
   "question": "Why does the head of the femur resist dislocation so strongly?",
   "options": [
+   "The joint is supported by muscle",
    "The head is flat and the socket shallow in the hip",
-   "The joint has no ligaments",
    "The acetabulum is deep and the capsule is strong",
-   "The joint is supported by muscle"
+   "The joint has no ligaments"
   ],
   "answer_index": 2,
   "explanation": "A deep socket and stout capsular ligaments give the hip great stability.",
@@ -1942,10 +1942,10 @@
   "difficulty": "medium",
   "question": "Why is the neck of the femur at risk of avascular necrosis after an intracapsular fracture?",
   "options": [
-   "It receives blood from the sciatic nerve",
+   "It is supplied by the obturator artery",
    "It has a direct supply from the patella",
    "Its blood supply runs through the capsule",
-   "It is supplied by the obturator artery"
+   "It receives blood from the sciatic nerve"
   ],
   "answer_index": 2,
   "explanation": "Retinacular vessels travelling along the capsule are torn in intracapsular fractures.",
@@ -1975,9 +1975,9 @@
   "question": "Why does paralysis of the gluteus medius cause a lurching gait?",
   "options": [
    "The pelvis drops on the opposite side during stance",
+   "The knee does not extend",
    "The hip does not flex at the joint during walking",
-   "The ankle does not dorsiflex",
-   "The knee does not extend"
+   "The ankle does not dorsiflex"
   ],
   "answer_index": 0,
   "explanation": "The muscle holds the pelvis level over the standing leg.",
@@ -1990,8 +1990,8 @@
   "difficulty": "medium",
   "question": "Why does the femoral artery lie superficially in the femoral triangle?",
   "options": [
-   "It runs inside the knee joint",
    "It is covered by the patella",
+   "It runs inside the knee joint",
    "It lies deep to the adductor muscles of the thigh",
    "It lies between the fascia and the muscles"
   ],
@@ -2007,9 +2007,9 @@
   "question": "Which structure crosses the knee joint but lies outside its capsule?",
   "options": [
    "The anterior cruciate ligament",
-   "The posterior cruciate ligament",
+   "The medial meniscus",
    "The iliotibial tract",
-   "The medial meniscus"
+   "The posterior cruciate ligament"
   ],
   "answer_index": 2,
   "explanation": "The tract is a thickening of fascia lata running down the lateral thigh.",
@@ -2023,9 +2023,9 @@
   "question": "Why is the medial meniscus more often torn than the lateral one?",
   "options": [
    "It is attached to the medial collateral ligament",
-   "It is larger than the lateral meniscus in the knee",
+   "It lies outside the joint capsule",
    "It has no blood supply",
-   "It lies outside the joint capsule"
+   "It is larger than the lateral meniscus in the knee"
   ],
   "answer_index": 0,
   "explanation": "Its firm capsular attachment limits its movement during rotation.",
@@ -2038,10 +2038,10 @@
   "difficulty": "medium",
   "question": "Which muscle unlocks the knee from full extension?",
   "options": [
-   "The biceps femoris",
+   "The sartorius",
    "The popliteus",
    "The gastrocnemius",
-   "The sartorius"
+   "The biceps femoris"
   ],
   "answer_index": 1,
   "explanation": "Popliteus rotates the tibia to release the locked joint.",
@@ -2054,9 +2054,9 @@
   "difficulty": "medium",
   "question": "Why does the tibia carry the weight of the body while the fibula does not?",
   "options": [
-   "The tibia has no marrow cavity",
    "The fibula lies within the knee capsule of the joint",
    "The fibula is thicker than the tibia",
+   "The tibia has no marrow cavity",
    "The tibial plateau articulates with the femur"
   ],
   "answer_index": 3,
@@ -2071,8 +2071,8 @@
   "question": "Which structure forms the roof of the popliteal fossa?",
   "options": [
    "The fascia lata with the semimembranosus medially",
-   "The patellar ligament running in front of the knee joint",
    "The inguinal ligament",
+   "The patellar ligament running in front of the knee joint",
    "The iliotibial tract"
   ],
   "answer_index": 0,
@@ -2086,10 +2086,10 @@
   "difficulty": "medium",
   "question": "Why is the anterior tibial artery vulnerable in a fracture of the upper tibia?",
   "options": [
-   "It is a branch of the popliteal vein",
-   "It passes through the interosseous membrane near the neck",
    "It runs on the surface of the skin of the leg in some people",
-   "It lies inside the knee joint"
+   "It passes through the interosseous membrane near the neck",
+   "It lies inside the knee joint",
+   "It is a branch of the popliteal vein"
   ],
   "answer_index": 1,
   "explanation": "The artery crosses the membrane close to the bone.",
@@ -2120,8 +2120,8 @@
   "options": [
    "The quadriceps",
    "The hamstrings",
-   "The adductors",
-   "The calf muscles"
+   "The calf muscles",
+   "The adductors"
   ],
   "answer_index": 1,
   "explanation": "The hamstrings extend the hip and steady the pelvis on the femur.",
@@ -2134,9 +2134,9 @@
   "difficulty": "medium",
   "question": "Why do the deep veins of the leg have valves?",
   "options": [
-   "To supply the skin with blood",
    "To store blood in the foot",
    "To slow arterial inflow to the foot during exercise",
+   "To supply the skin with blood",
    "To direct blood upwards against gravity"
   ],
   "answer_index": 3,
@@ -2150,10 +2150,10 @@
   "difficulty": "medium",
   "question": "Which ligament prevents the tibia from sliding forward on the femur?",
   "options": [
-   "The medial collateral ligament",
+   "The posterior cruciate ligament",
    "The anterior cruciate ligament",
-   "The patellar ligament",
-   "The posterior cruciate ligament"
+   "The medial collateral ligament",
+   "The patellar ligament"
   ],
   "answer_index": 1,
   "explanation": "The anterior cruciate checks anterior translation of the tibia.",
@@ -2167,9 +2167,9 @@
   "question": "Why does the medial longitudinal arch act as a spring?",
   "options": [
    "Its bones and ligaments store and release energy",
-   "It contains no ligaments",
    "It is supported by the skin",
-   "It is made of a single flat bone of the foot"
+   "It is made of a single flat bone of the foot",
+   "It contains no ligaments"
   ],
   "answer_index": 0,
   "explanation": "The arch flattens under load and recoils during walking.",
@@ -2182,10 +2182,10 @@
   "difficulty": "medium",
   "question": "Which muscle is the main flexor of the hip when climbing stairs?",
   "options": [
-   "The gastrocnemius",
-   "The iliopsoas",
    "The adductor magnus",
-   "The gluteus maximus"
+   "The iliopsoas",
+   "The gluteus maximus",
+   "The gastrocnemius"
   ],
   "answer_index": 1,
   "explanation": "Iliopsoas is the strongest hip flexor.",
@@ -2200,8 +2200,8 @@
   "options": [
    "The artery lies at the pubic tubercle of the pelvis rather than at the midpoint of the ligament",
    "The artery lies midway between the pubic symphysis and the anterior superior iliac spine",
-   "The artery lies lateral to the sartorius",
-   "The artery lies behind the knee"
+   "The artery lies behind the knee",
+   "The artery lies lateral to the sartorius"
   ],
   "answer_index": 1,
   "explanation": "This midpoint marks the arterial path as it enters the thigh.",
@@ -2214,10 +2214,10 @@
   "difficulty": "medium",
   "question": "Which muscle everts the foot and is supplied by the superficial peroneal nerve?",
   "options": [
-   "The tibialis anterior",
+   "The tibialis posterior",
    "The peroneus longus",
    "The extensor hallucis longus",
-   "The tibialis posterior"
+   "The tibialis anterior"
   ],
   "answer_index": 1,
   "explanation": "The peroneal muscles lie in the lateral compartment and evert the foot.",
@@ -2230,9 +2230,9 @@
   "difficulty": "medium",
   "question": "Why does the soleus act as a peripheral heart?",
   "options": [
-   "It stores blood during exercise",
    "It filters the blood in the leg",
    "It produces red blood cells in the marrow",
+   "It stores blood during exercise",
    "Its contraction pumps venous blood upwards"
   ],
   "answer_index": 3,
@@ -2247,8 +2247,8 @@
   "question": "A patient cannot dorsiflex the foot and has numbness over the dorsum of the foot after a fibular neck injury. The damaged nerve is:",
   "options": [
    "The common peroneal nerve",
-   "The tibial nerve in the calf",
    "The femoral nerve",
+   "The tibial nerve in the calf",
    "The obturator nerve"
   ],
   "answer_index": 0,
@@ -2262,10 +2262,10 @@
   "difficulty": "hard",
   "question": "Why does an intracapsular femoral neck fracture endanger the blood supply more than an intertrochanteric fracture?",
   "options": [
+   "The obturator artery supplies the head",
    "The marrow supply is greater in the neck than the head",
-   "The intertrochanteric region has no vessels",
    "The retinacular vessels are torn at the capsule",
-   "The obturator artery supplies the head"
+   "The intertrochanteric region has no vessels"
   ],
   "answer_index": 2,
   "explanation": "Intertrochanteric fractures are extracapsular and spare the retinacular supply.",
@@ -2294,8 +2294,8 @@
   "difficulty": "hard",
   "question": "Why is the ankle joint more stable in dorsiflexion than in plantar flexion?",
   "options": [
-   "The ligaments are shorter in plantar flexion of the foot",
    "The fibula rotates away in dorsiflexion",
+   "The ligaments are shorter in plantar flexion of the foot",
    "The talus is wider anteriorly and fills the mortise",
    "The capsule is thicker behind the joint"
   ],
@@ -2311,9 +2311,9 @@
   "question": "Why does a fracture of the tibial shaft threaten the skin over its medial surface?",
   "options": [
    "The bone lies subcutaneously with little soft tissue cover",
+   "The medial surface is covered by muscle",
    "The skin is supplied by the fibular artery of the leg",
-   "The tibia has no periosteum medially",
-   "The medial surface is covered by muscle"
+   "The tibia has no periosteum medially"
   ],
   "answer_index": 0,
   "explanation": "Thin soft tissue cover allows the bone end to threaten the skin.",
@@ -2328,8 +2328,8 @@
   "options": [
    "The popliteal artery",
    "The great saphenous vein",
-   "The femoral nerve",
-   "The patellar ligament"
+   "The patellar ligament",
+   "The femoral nerve"
   ],
   "answer_index": 0,
   "explanation": "The popliteal artery is tethered across the back of the joint.",
@@ -2358,9 +2358,9 @@
   "difficulty": "hard",
   "question": "Which arrangement explains why the small saphenous vein is at risk in a posterior calf incision?",
   "options": [
-   "It crosses the dorsum of the foot",
    "It runs along the medial border of the tibia in the leg",
    "It lies deep to the deep fascia",
+   "It crosses the dorsum of the foot",
    "It runs in the midline of the calf to the popliteal vein"
   ],
   "answer_index": 3,
@@ -2390,8 +2390,8 @@
   "difficulty": "hard",
   "question": "A patient has foot drop, loss of sensation over the first web space and a steppage gait. Which nerve is affected?",
   "options": [
-   "The sural nerve",
    "The tibial nerve behind the medial malleolus",
+   "The sural nerve",
    "The obturator nerve",
    "The deep peroneal nerve"
   ],
@@ -2406,8 +2406,8 @@
   "difficulty": "easy",
   "question": "Which ribs are classified as true ribs?",
   "options": [
-   "The last five pairs",
    "The eighth to tenth pairs",
+   "The last five pairs",
    "The first seven pairs",
    "The eleventh and twelfth pairs"
   ],
@@ -2423,9 +2423,9 @@
   "question": "Which structure lies in the midline of the anterior chest wall?",
   "options": [
    "The sternum",
-   "The vertebral column",
    "The scapula",
-   "The clavicle"
+   "The clavicle",
+   "The vertebral column"
   ],
   "answer_index": 0,
   "explanation": "The sternum forms the anterior midline of the thorax.",
@@ -2438,10 +2438,10 @@
   "difficulty": "easy",
   "question": "Which muscle separates the thoracic cavity from the abdominal cavity?",
   "options": [
+   "The serratus anterior",
    "The transversus thoracis",
-   "The pectoralis major",
    "The diaphragm",
-   "The serratus anterior"
+   "The pectoralis major"
   ],
   "answer_index": 2,
   "explanation": "The diaphragm is the dome shaped partition between the two cavities.",
@@ -2471,9 +2471,9 @@
   "question": "Which lung has three lobes?",
   "options": [
    "The left lung",
-   "Both lungs equally",
+   "Neither lung",
    "The right lung",
-   "Neither lung"
+   "Both lungs equally"
   ],
   "answer_index": 2,
   "explanation": "The right lung has upper, middle and lower lobes.",
@@ -2486,10 +2486,10 @@
   "difficulty": "easy",
   "question": "The heart lies in which cavity?",
   "options": [
-   "The anterior mediastinum",
+   "The superior mediastinum",
    "The middle mediastinum",
    "The posterior mediastinum",
-   "The superior mediastinum"
+   "The anterior mediastinum"
   ],
   "answer_index": 1,
   "explanation": "The fibrous pericardium and heart occupy the middle mediastinum.",
@@ -2518,10 +2518,10 @@
   "difficulty": "easy",
   "question": "Which chamber of the heart has the thickest wall?",
   "options": [
-   "The left atrium",
+   "The right atrium",
    "The left ventricle",
    "The right ventricle",
-   "The right atrium"
+   "The left atrium"
   ],
   "answer_index": 1,
   "explanation": "It pumps against systemic pressure.",
@@ -2534,9 +2534,9 @@
   "difficulty": "easy",
   "question": "Which nerve supplies the diaphragm?",
   "options": [
-   "The vagus nerve",
-   "The phrenic nerve",
    "The intercostal nerve",
+   "The phrenic nerve",
+   "The vagus nerve",
    "The sympathetic trunk"
   ],
   "answer_index": 1,
@@ -2550,10 +2550,10 @@
   "difficulty": "easy",
   "question": "Which structure carries oxygenated blood from the left ventricle?",
   "options": [
-   "The coronary sinus",
-   "The aorta",
    "The superior vena cava",
-   "The pulmonary trunk"
+   "The aorta",
+   "The pulmonary trunk",
+   "The coronary sinus"
   ],
   "answer_index": 1,
   "explanation": "The aorta is the systemic artery leaving the left ventricle.",
@@ -2566,10 +2566,10 @@
   "difficulty": "easy",
   "question": "Which intercostal structure lies immediately inferior to the rib?",
   "options": [
-   "The intercostal artery",
+   "The endothoracic fascia",
    "The intercostal vein",
-   "The intercostal nerve",
-   "The endothoracic fascia"
+   "The intercostal artery",
+   "The intercostal nerve"
   ],
   "answer_index": 1,
   "explanation": "The order from above down is vein, artery, nerve.",
@@ -2600,8 +2600,8 @@
   "options": [
    "The tricuspid valve",
    "The aortic valve",
-   "The mitral valve",
-   "The pulmonary valve"
+   "The pulmonary valve",
+   "The mitral valve"
   ],
   "answer_index": 0,
   "explanation": "The tricuspid valve guards the right atrioventricular opening.",
@@ -2630,10 +2630,10 @@
   "difficulty": "easy",
   "question": "The trachea divides into the two main bronchi at which level?",
   "options": [
-   "The level of the third lumbar vertebra",
    "The level of the first rib",
+   "The level of the xiphisternum",
    "The level of the sternal angle",
-   "The level of the xiphisternum"
+   "The level of the third lumbar vertebra"
   ],
   "answer_index": 2,
   "explanation": "The bifurcation lies at the level of the sternal angle.",
@@ -2648,8 +2648,8 @@
   "options": [
    "The right lung",
    "The left lung",
-   "Both lungs equally",
-   "Neither lung"
+   "Neither lung",
+   "Both lungs equally"
   ],
   "answer_index": 1,
   "explanation": "The aortic arch grooves the left lung above the hilum.",
@@ -2662,9 +2662,9 @@
   "difficulty": "easy",
   "question": "Which vessel drains into the left atrium?",
   "options": [
-   "The superior vena cava",
-   "The inferior vena cava",
    "The coronary sinus",
+   "The inferior vena cava",
+   "The superior vena cava",
    "The pulmonary vein"
   ],
   "answer_index": 3,
@@ -2679,9 +2679,9 @@
   "question": "Which rib articulates with the sternal angle?",
   "options": [
    "The second rib",
-   "The seventh rib",
    "The first rib",
-   "The fourth rib"
+   "The fourth rib",
+   "The seventh rib"
   ],
   "answer_index": 0,
   "explanation": "The second costal cartilage marks the sternal angle.",
@@ -2710,9 +2710,9 @@
   "difficulty": "easy",
   "question": "Which structure lies immediately behind the sternum in the anterior mediastinum?",
   "options": [
+   "The oesophagus",
    "The descending aorta of the thorax",
    "The thoracic duct",
-   "The oesophagus",
    "The thymus in the child"
   ],
   "answer_index": 3,
@@ -2726,9 +2726,9 @@
   "difficulty": "medium",
   "question": "Why does a penetrating wound above the second rib endanger a large vessel?",
   "options": [
-   "The aorta reaches the chest wall there",
-   "The subclavian vessels lie above the second rib",
    "The internal thoracic vein lies below the second rib",
+   "The subclavian vessels lie above the second rib",
+   "The aorta reaches the chest wall there",
    "The pulmonary trunk crosses the apex of the lung"
   ],
   "answer_index": 1,
@@ -2758,10 +2758,10 @@
   "difficulty": "medium",
   "question": "Why does the left lung have a cardiac notch?",
   "options": [
-   "The aorta indents the lung from behind the hilum",
+   "The left lung is smaller at birth",
    "The heart occupies space on the left side",
-   "The oesophagus presses on the lung",
-   "The left lung is smaller at birth"
+   "The aorta indents the lung from behind the hilum",
+   "The oesophagus presses on the lung"
   ],
   "answer_index": 1,
   "explanation": "The pericardium and heart displace the anterior border of the left lung.",
@@ -2774,10 +2774,10 @@
   "difficulty": "medium",
   "question": "Why does the phrenic nerve injury paralyse half of the diaphragm?",
   "options": [
-   "The diaphragm is supplied by intercostal nerves",
    "The nerve supplies the pleura",
+   "The nerve crosses to the opposite side of the body",
    "Each phrenic nerve supplies its own hemidiaphragm",
-   "The nerve crosses to the opposite side of the body"
+   "The diaphragm is supplied by intercostal nerves"
   ],
   "answer_index": 2,
   "explanation": "The two phrenic nerves act independently on their own halves.",
@@ -2791,8 +2791,8 @@
   "question": "Which intercostal structure is most likely injured in a rib fracture?",
   "options": [
    "The sympathetic trunk",
-   "The phrenic nerve",
    "The intercostal vein in the groove",
+   "The phrenic nerve",
    "The intercostal artery"
   ],
   "answer_index": 3,
@@ -2806,9 +2806,9 @@
   "difficulty": "medium",
   "question": "Why does the pleura have a parietal and a visceral layer?",
   "options": [
+   "The layers are fused into one sheet of tissue",
    "The parietal layer covers the lung surface",
    "The visceral layer lines the chest wall",
-   "The layers are fused into one sheet of tissue",
    "The layers slide on each other with a film of fluid"
   ],
   "answer_index": 3,
@@ -2823,9 +2823,9 @@
   "question": "Why is the mitral valve described as a bicuspid valve?",
   "options": [
    "It has two cusps between atrium and ventricle",
-   "It has three cusps like the tricuspid valve",
+   "It has semilunar cusps in the aortic root",
    "It has a single muscular ring",
-   "It has semilunar cusps in the aortic root"
+   "It has three cusps like the tricuspid valve"
   ],
   "answer_index": 0,
   "explanation": "Two leaflets guard the left atrioventricular opening.",
@@ -2840,8 +2840,8 @@
   "options": [
    "The ribs rise and the diaphragm descends",
    "The intercostal muscles relax fully",
-   "The ribs fall and the diaphragm rises at once",
-   "The sternum moves backward"
+   "The sternum moves backward",
+   "The ribs fall and the diaphragm rises at once"
   ],
   "answer_index": 0,
   "explanation": "Both movements increase thoracic volume and lower pressure.",
@@ -2887,8 +2887,8 @@
   "question": "Why does the coronary circulation fill mainly during diastole?",
   "options": [
    "The coronary arteries arise from the pulmonary trunk",
-   "The coronary veins drain into the right ventricle",
    "The arteries have no valves at their origin",
+   "The coronary veins drain into the right ventricle",
    "Ventricular contraction compresses the coronary vessels"
   ],
   "answer_index": 3,
@@ -2918,10 +2918,10 @@
   "difficulty": "medium",
   "question": "Which muscle group elevates the ribs in forced inspiration?",
   "options": [
+   "The transversus abdominis",
    "The rectus abdominis muscle of the abdominal wall",
-   "The latissimus dorsi",
    "The scalene and sternocleidomastoid muscles",
-   "The transversus abdominis"
+   "The latissimus dorsi"
   ],
   "answer_index": 2,
   "explanation": "Neck muscles fix and raise the upper ribs when breathing is forced.",
@@ -2934,9 +2934,9 @@
   "difficulty": "medium",
   "question": "Why does the thoracic duct lie in the posterior mediastinum?",
   "options": [
-   "It runs in front of the sternum in the upper chest",
-   "It ascends between the aorta and the azygos vein",
    "It lies inside the pericardium",
+   "It ascends between the aorta and the azygos vein",
+   "It runs in front of the sternum in the upper chest",
    "It crosses the anterior chest wall"
   ],
   "answer_index": 1,
@@ -2950,10 +2950,10 @@
   "difficulty": "medium",
   "question": "Why is the aortic valve closed during ventricular filling?",
   "options": [
-   "The atria contract during filling",
    "The ventricle contracts during filling of the chamber",
+   "The pulmonary valve opens at the same moment",
    "Pressure in the aorta exceeds that in the ventricle",
-   "The pulmonary valve opens at the same moment"
+   "The atria contract during filling"
   ],
   "answer_index": 2,
   "explanation": "Higher aortic pressure closes the semilunar cusps.",
@@ -2966,9 +2966,9 @@
   "difficulty": "medium",
   "question": "Which feature of the right ventricle makes it a low pressure pump?",
   "options": [
-   "A thick wall with a circular cavity in the chamber",
-   "A wall as thick as the left ventricle",
    "A cavity larger than the left atrium",
+   "A wall as thick as the left ventricle",
+   "A thick wall with a circular cavity in the chamber",
    "A thin wall with a crescent shaped cavity"
   ],
   "answer_index": 3,
@@ -2984,8 +2984,8 @@
   "options": [
    "The visceral pleura becomes thicker",
    "The negative intrapleural pressure is lost",
-   "The bronchi are blocked by blood in the airway",
-   "The alveoli are filled with fluid"
+   "The alveoli are filled with fluid",
+   "The bronchi are blocked by blood in the airway"
   ],
   "answer_index": 1,
   "explanation": "Elastic recoil of the lung is no longer opposed by the chest wall.",
@@ -2998,9 +2998,9 @@
   "difficulty": "medium",
   "question": "Which structure marks the level of the tracheal bifurcation on a radiograph?",
   "options": [
-   "The first costal cartilage",
-   "The xiphisternal joint",
    "The eighth thoracic vertebra",
+   "The xiphisternal joint",
+   "The first costal cartilage",
    "The sternal angle"
   ],
   "answer_index": 3,
@@ -3014,10 +3014,10 @@
   "difficulty": "hard",
   "question": "Why does a stab wound at the level of the eighth intercostal space on the right risk injury to the liver?",
   "options": [
-   "The liver lies above the fourth rib on the right side",
+   "The kidney lies against the chest wall",
    "The pleura ends at the eighth rib in inspiration",
    "The right dome of the diaphragm reaches this level in expiration",
-   "The kidney lies against the chest wall"
+   "The liver lies above the fourth rib on the right side"
   ],
   "answer_index": 2,
   "explanation": "The right hemidiaphragm rises high in expiration, exposing the liver to thoracic injury.",
@@ -3031,9 +3031,9 @@
   "question": "Why does obstruction of the superior vena cava cause swelling of the face and arms?",
   "options": [
    "Venous return from the upper body cannot reach the heart",
-   "Arterial supply to the head is reduced at once in the neck",
    "The pulmonary veins are compressed",
-   "Lymph from the legs is blocked"
+   "Lymph from the legs is blocked",
+   "Arterial supply to the head is reduced at once in the neck"
   ],
   "answer_index": 0,
   "explanation": "Blood backs up in the drained territories when the channel is blocked.",
@@ -3046,9 +3046,9 @@
   "difficulty": "hard",
   "question": "Which finding indicates that a penetrating wound has entered the pericardium?",
   "options": [
-   "Tracheal deviation to the opposite side",
-   "Absent breath sounds on the left side of the chest",
    "Surgical emphysema of the neck",
+   "Absent breath sounds on the left side of the chest",
+   "Tracheal deviation to the opposite side",
    "Blood in the pericardial sac with muffled heart sounds"
   ],
   "answer_index": 3,
@@ -3078,10 +3078,10 @@
   "difficulty": "hard",
   "question": "Why does the left ventricle hypertrophy more than the right in systemic hypertension?",
   "options": [
-   "It is supplied by the pulmonary artery",
    "It receives more blood from the lungs",
+   "It has a thinner wall to begin with",
    "It pumps against a higher afterload",
-   "It has a thinner wall to begin with"
+   "It is supplied by the pulmonary artery"
   ],
   "answer_index": 2,
   "explanation": "Chronic pressure overload thickens the wall that must overcome it.",
@@ -3094,8 +3094,8 @@
   "difficulty": "hard",
   "question": "Which anatomical relation explains why an enlarged left atrium may cause hoarseness?",
   "options": [
-   "The vagus nerve crosses the anterior chest wall of the thorax",
    "The phrenic nerve passes through the left atrium",
+   "The vagus nerve crosses the anterior chest wall of the thorax",
    "The sympathetic trunk lies inside the pericardium",
    "The left recurrent laryngeal nerve runs under the aortic arch near it"
   ],
@@ -3110,10 +3110,10 @@
   "difficulty": "hard",
   "question": "Why is the second intercostal space used for emergency needle decompression of a tension pneumothorax?",
   "options": [
-   "The diaphragm reaches this level",
+   "The heart lies directly under this space in the chest",
    "The pleura is thin there and the lung apex is below",
-   "The internal thoracic artery lies lateral to it",
-   "The heart lies directly under this space in the chest"
+   "The diaphragm reaches this level",
+   "The internal thoracic artery lies lateral to it"
   ],
   "answer_index": 1,
   "explanation": "The space is above the lung hilum and free of major vessels in the midclavicular line.",
@@ -3142,9 +3142,9 @@
   "difficulty": "hard",
   "question": "Which structure's compression explains the falling blood pressure in cardiac tamponade?",
   "options": [
+   "The thick walled left ventricle of the heart",
    "The pulmonary veins",
    "The aorta at the arch",
-   "The thick walled left ventricle of the heart",
    "The thin walled right atrium and ventricle"
   ],
   "answer_index": 3,
@@ -3160,8 +3160,8 @@
   "options": [
    "The right dome of the diaphragm is higher",
    "The heart displaces the right lung downwards",
-   "The right lung has fewer lobes",
-   "The liver pushes the left lung upwards"
+   "The liver pushes the left lung upwards",
+   "The right lung has fewer lobes"
   ],
   "answer_index": 0,
   "explanation": "A higher right hemidiaphragm lifts the right lung base.",
@@ -3175,9 +3175,9 @@
   "question": "Why is the right ventricle thin walled while the left is thick?",
   "options": [
    "The pulmonary circuit offers low resistance",
-   "The left ventricle pumps against low pressure",
+   "The right ventricle pumps more blood",
    "The right ventricle has a larger cavity",
-   "The right ventricle pumps more blood"
+   "The left ventricle pumps against low pressure"
   ],
   "answer_index": 0,
   "explanation": "Wall thickness follows the pressure each ventricle must overcome.",
@@ -3191,9 +3191,9 @@
   "question": "Why does a rib fracture produce pain on deep inspiration?",
   "options": [
    "The fractured ends move against each other",
+   "The lung collapses at once",
    "The pleura secretes excess fluid into the cavity",
-   "The diaphragm is paralysed",
-   "The lung collapses at once"
+   "The diaphragm is paralysed"
   ],
   "answer_index": 0,
   "explanation": "Movement of the fragments during chest expansion causes pain.",
@@ -3206,10 +3206,10 @@
   "difficulty": "easy",
   "question": "Which muscle forms the posterior wall of the rectus sheath above the arcuate line?",
   "options": [
-   "The rectus abdominis",
    "The external oblique of the abdominal wall",
+   "The internal oblique",
    "The transversus abdominis only",
-   "The internal oblique"
+   "The rectus abdominis"
   ],
   "answer_index": 2,
   "explanation": "Below the arcuate line all three flat muscles pass in front of the rectus.",
@@ -3270,10 +3270,10 @@
   "difficulty": "easy",
   "question": "Which structure attaches the small intestine to the posterior abdominal wall?",
   "options": [
-   "The mesocolon",
    "The falciform ligament",
+   "The omentum",
    "The mesentery",
-   "The omentum"
+   "The mesocolon"
   ],
   "answer_index": 2,
   "explanation": "The mesentery carries vessels and nerves to the jejunum and ileum.",
@@ -3302,8 +3302,8 @@
   "difficulty": "easy",
   "question": "Which duct carries bile from the liver to the duodenum?",
   "options": [
-   "The hepatic vein",
    "The cystic duct",
+   "The hepatic vein",
    "The pancreatic duct",
    "The common bile duct"
   ],
@@ -3334,9 +3334,9 @@
   "difficulty": "easy",
   "question": "Which organ lies in the left hypochondrium behind the stomach?",
   "options": [
+   "The liver",
    "The caecum",
    "The gallbladder",
-   "The liver",
    "The spleen"
   ],
   "answer_index": 3,
@@ -3350,9 +3350,9 @@
   "difficulty": "easy",
   "question": "Which part of the large intestine is retroperitoneal and has no mesentery?",
   "options": [
-   "The caecum",
-   "The ascending colon",
    "The transverse colon",
+   "The ascending colon",
+   "The caecum",
    "The sigmoid colon"
   ],
   "answer_index": 1,
@@ -3366,10 +3366,10 @@
   "difficulty": "easy",
   "question": "Which structure guards the entrance to the lesser sac?",
   "options": [
-   "The pyloric sphincter",
+   "The hepatopancreatic ampulla",
    "The ileocaecal valve",
    "The epiploic foramen",
-   "The hepatopancreatic ampulla"
+   "The pyloric sphincter"
   ],
   "answer_index": 2,
   "explanation": "The omental foramen connects the greater and lesser sacs.",
@@ -3383,9 +3383,9 @@
   "question": "Which artery supplies the midgut?",
   "options": [
    "The superior mesenteric artery",
+   "The inferior mesenteric artery",
    "The coeliac trunk",
-   "The internal iliac artery",
-   "The inferior mesenteric artery"
+   "The internal iliac artery"
   ],
   "answer_index": 0,
   "explanation": "The superior mesenteric artery serves the gut from duodenum to the transverse colon.",
@@ -3398,9 +3398,9 @@
   "difficulty": "easy",
   "question": "Which organ is both endocrine and exocrine?",
   "options": [
-   "The gallbladder",
    "The liver",
    "The spleen",
+   "The gallbladder",
    "The pancreas"
   ],
   "answer_index": 3,
@@ -3414,10 +3414,10 @@
   "difficulty": "easy",
   "question": "Which muscle forms the anterior wall of the inguinal canal?",
   "options": [
-   "The rectus abdominis",
    "The transversalis fascia of the canal",
+   "The internal oblique",
    "The external oblique aponeurosis",
-   "The internal oblique"
+   "The rectus abdominis"
   ],
   "answer_index": 2,
   "explanation": "The aponeurosis of external oblique forms the anterior wall.",
@@ -3431,9 +3431,9 @@
   "question": "Which structure is a remnant of the umbilical vein in the adult?",
   "options": [
    "The ligamentum teres",
+   "The ligamentum venosum",
    "The median umbilical ligament",
-   "The medial umbilical ligament",
-   "The ligamentum venosum"
+   "The medial umbilical ligament"
   ],
   "answer_index": 0,
   "explanation": "The round ligament of the liver runs in the free edge of the falciform ligament.",
@@ -3463,9 +3463,9 @@
   "question": "Which valve prevents reflux from the caecum into the ileum?",
   "options": [
    "The anal sphincter",
-   "The pyloric sphincter",
+   "The hepatopancreatic sphincter",
    "The ileocaecal valve",
-   "The hepatopancreatic sphincter"
+   "The pyloric sphincter"
   ],
   "answer_index": 2,
   "explanation": "The ileocaecal valve guards the junction of the two segments.",
@@ -3494,10 +3494,10 @@
   "difficulty": "easy",
   "question": "Which layer of the gut wall lies immediately outside the mucosa?",
   "options": [
-   "The serosa",
+   "The adventitia",
    "The muscularis externa",
    "The submucosa",
-   "The adventitia"
+   "The serosa"
   ],
   "answer_index": 2,
   "explanation": "The submucosa lies between mucosa and muscularis externa.",
@@ -3527,8 +3527,8 @@
   "question": "Why does the pain of early appendicitis begin around the umbilicus?",
   "options": [
    "The parietal peritoneum is inflamed at once",
-   "The phrenic nerve is irritated",
    "The appendix lies at the umbilicus in most people",
+   "The phrenic nerve is irritated",
    "Visceral afferents from the midgut enter at that segment"
   ],
   "answer_index": 3,
@@ -3543,9 +3543,9 @@
   "question": "Why does the pain of cholecystitis settle in the right shoulder?",
   "options": [
    "The phrenic nerve carries the afferents",
-   "The vagus nerve refers pain to the shoulder",
    "The intercostal nerves supply the gallbladder",
-   "The splanchnic nerves refer to the neck"
+   "The splanchnic nerves refer to the neck",
+   "The vagus nerve refers pain to the shoulder"
   ],
   "answer_index": 0,
   "explanation": "Diaphragmatic irritation refers pain through C3 to C5.",
@@ -3559,8 +3559,8 @@
   "question": "Why does portal hypertension produce dilated veins around the umbilicus?",
   "options": [
    "The inferior vena cava dilates at the umbilicus",
-   "The umbilical artery reopens in the adult",
    "The lymphatics of the gut enlarge",
+   "The umbilical artery reopens in the adult",
    "Portal blood diverts into paraumbilical veins"
   ],
   "answer_index": 3,
@@ -3574,10 +3574,10 @@
   "difficulty": "medium",
   "question": "Why is the jejunum more vascular and has thicker walls than the ileum?",
   "options": [
-   "It stores faecal material before it passes on",
+   "It carries no mesentery",
    "It has no villi on its surface",
    "It absorbs most nutrients with prominent folds",
-   "It carries no mesentery"
+   "It stores faecal material before it passes on"
   ],
   "answer_index": 2,
   "explanation": "Greater absorptive demand gives more folds, villi and vessels.",
@@ -3590,10 +3590,10 @@
   "difficulty": "medium",
   "question": "Why does the ascending colon have no mesentery?",
   "options": [
-   "It lies inside the lesser sac",
+   "It is suspended by the transverse mesocolon above",
    "It is retroperitoneal against the posterior wall",
-   "It is attached to the greater omentum",
-   "It is suspended by the transverse mesocolon above"
+   "It lies inside the lesser sac",
+   "It is attached to the greater omentum"
   ],
   "answer_index": 1,
   "explanation": "Retroperitoneal parts of the colon are fixed to the body wall.",
@@ -3606,10 +3606,10 @@
   "difficulty": "medium",
   "question": "Which structure prevents the liver from moving upwards with the diaphragm?",
   "options": [
-   "The falciform ligament in the midline",
+   "The greater omentum",
    "The coronary and triangular ligaments",
-   "The mesentery of the small gut",
-   "The greater omentum"
+   "The falciform ligament in the midline",
+   "The mesentery of the small gut"
   ],
   "answer_index": 1,
   "explanation": "The coronary ligaments fix the bare area of the liver to the diaphragm.",
@@ -3622,10 +3622,10 @@
   "difficulty": "medium",
   "question": "Why does obstruction of the common bile duct cause jaundice?",
   "options": [
+   "The spleen destroys more red cells",
    "The liver stops making bile salts at once in the organ",
-   "The portal vein carries bile to the skin",
    "Bilirubin cannot reach the gut and enters the blood",
-   "The spleen destroys more red cells"
+   "The portal vein carries bile to the skin"
   ],
   "answer_index": 2,
   "explanation": "Conjugated bilirubin backs up into the blood when outflow is blocked.",
@@ -3639,9 +3639,9 @@
   "question": "Why does the greater omentum limit the spread of infection?",
   "options": [
    "It wraps inflamed organs with its fatty apron",
-   "It carries blood away from the peritoneum of the cavity",
    "It is a closed sac with no vessels",
-   "It secretes acid into the cavity"
+   "It secretes acid into the cavity",
+   "It carries blood away from the peritoneum of the cavity"
   ],
   "answer_index": 0,
   "explanation": "The omentum migrates to inflamed areas and walls them off.",
@@ -3654,9 +3654,9 @@
   "difficulty": "medium",
   "question": "Why is the spleen at risk of rupture in left lower rib fractures?",
   "options": [
-   "It is fixed to the anterior abdominal wall of the body",
-   "It is covered by the greater omentum",
    "It lies behind the rectum",
+   "It is covered by the greater omentum",
+   "It is fixed to the anterior abdominal wall of the body",
    "It lies just under the left dome of the diaphragm"
   ],
   "answer_index": 3,
@@ -3686,10 +3686,10 @@
   "difficulty": "medium",
   "question": "Why does the duodenum receive both bile and pancreatic juice at one papilla?",
   "options": [
-   "The bile duct opens into the colon",
-   "The two ducts unite at the hepatopancreatic ampulla",
    "The pancreatic duct opens into the stomach",
-   "The ducts open separately into the jejunum below"
+   "The two ducts unite at the hepatopancreatic ampulla",
+   "The ducts open separately into the jejunum below",
+   "The bile duct opens into the colon"
   ],
   "answer_index": 1,
   "explanation": "The ampulla opens on the major duodenal papilla.",
@@ -3704,8 +3704,8 @@
   "options": [
    "The gut has no mesentery to hold it in place",
    "The kidney develops behind the peritoneal cavity",
-   "The kidney lies inside the lesser sac",
-   "The gut is fixed to the posterior wall"
+   "The gut is fixed to the posterior wall",
+   "The kidney lies inside the lesser sac"
   ],
   "answer_index": 1,
   "explanation": "Retroperitoneal organs develop outside the peritoneal lining.",
@@ -3719,8 +3719,8 @@
   "question": "Why does the internal oblique contribute to the inguinal canal's shutter mechanism?",
   "options": [
    "Its fibres arch over the cord and contract on straining",
-   "It forms the posterior wall",
    "It lies behind the peritoneum of the abdominal wall",
+   "It forms the posterior wall",
    "It has no relation to the canal"
   ],
   "answer_index": 0,
@@ -3750,10 +3750,10 @@
   "difficulty": "medium",
   "question": "Why is the anal canal sensitive to pain while the rectum is not?",
   "options": [
-   "The rectum has no nerve supply of any kind in its muscular wall",
+   "The anal canal is lined by peritoneum",
    "The anal canal has somatic innervation below the pectinate line",
    "The rectum receives somatic nerves",
-   "The anal canal is lined by peritoneum"
+   "The rectum has no nerve supply of any kind in its muscular wall"
   ],
   "answer_index": 1,
   "explanation": "Below the pectinate line, somatic nerves give sharp localised pain.",
@@ -3768,8 +3768,8 @@
   "options": [
    "The artery runs along the lesser curvature",
    "The artery lies inside the greater omentum",
-   "The artery crosses the pylorus",
-   "The artery passes behind the duodenum"
+   "The artery passes behind the duodenum",
+   "The artery crosses the pylorus"
   ],
   "answer_index": 0,
   "explanation": "The left gastric artery follows the lesser curvature in the lesser omentum.",
@@ -3782,9 +3782,9 @@
   "difficulty": "medium",
   "question": "Why is the transverse colon prone to volvulus?",
   "options": [
-   "It is fixed to the posterior wall",
-   "It has no mesentery",
    "It lies inside the lesser sac",
+   "It has no mesentery",
+   "It is fixed to the posterior wall",
    "It hangs on a long mesocolon"
   ],
   "answer_index": 3,
@@ -3798,8 +3798,8 @@
   "difficulty": "medium",
   "question": "Why does the liver receive most of its blood from the portal vein?",
   "options": [
-   "The hepatic veins supply the liver",
    "Hepatic arterial flow is the larger fraction",
+   "The hepatic veins supply the liver",
    "Portal flow is large though low in oxygen",
    "The portal vein carries oxygen rich blood"
   ],
@@ -3814,10 +3814,10 @@
   "difficulty": "medium",
   "question": "Which feature of the small intestine increases its absorptive surface most?",
   "options": [
-   "A smooth flat mucosa without any folds or villi",
+   "Thick longitudinal muscle",
    "Villi and microvilli with circular folds",
-   "A single layer of squamous cells",
-   "Thick longitudinal muscle"
+   "A smooth flat mucosa without any folds or villi",
+   "A single layer of squamous cells"
   ],
   "answer_index": 1,
   "explanation": "Folds, villi and microvilli multiply the surface many times over.",
@@ -3832,8 +3832,8 @@
   "options": [
    "The midgut rotates so the caecum settles there",
    "The hindgut descends on the right side of the abdomen",
-   "The liver pushes it downwards",
-   "The kidney holds it in place"
+   "The kidney holds it in place",
+   "The liver pushes it downwards"
   ],
   "answer_index": 0,
   "explanation": "Normal rotation places the caecum in the right lower quadrant.",
@@ -3862,9 +3862,9 @@
   "difficulty": "hard",
   "question": "Why does obstruction of the superior mesenteric artery threaten the whole midgut?",
   "options": [
-   "It anastomoses freely with the inferior mesenteric artery",
-   "It is the sole arterial supply to that segment",
    "It supplies the stomach",
+   "It is the sole arterial supply to that segment",
+   "It anastomoses freely with the inferior mesenteric artery",
    "It drains the portal vein"
   ],
   "answer_index": 1,
@@ -3878,9 +3878,9 @@
   "difficulty": "hard",
   "question": "Which anatomical relation explains why an enlarged pancreas may cause jaundice?",
   "options": [
+   "The pancreas lies inside the gallbladder wall in some cases",
    "The pancreas drains into the portal vein",
    "The pancreatic duct opens into the stomach",
-   "The pancreas lies inside the gallbladder wall in some cases",
    "The head of the pancreas surrounds the common bile duct"
   ],
   "answer_index": 3,
@@ -3910,9 +3910,9 @@
   "difficulty": "hard",
   "question": "Why does a femoral hernia risk strangulation more than an inguinal hernia?",
   "options": [
-   "The femoral canal is wide and short in the thigh",
-   "The femoral vein dilates with the hernia",
    "The inguinal canal has a tighter neck",
+   "The femoral vein dilates with the hernia",
+   "The femoral canal is wide and short in the thigh",
    "The femoral ring is narrow and unyielding"
   ],
   "answer_index": 3,
@@ -3927,9 +3927,9 @@
   "question": "Why does caput medusae appear with portal hypertension?",
   "options": [
    "The umbilical artery reopens in the adult",
-   "The inferior vena cava becomes visible under the skin",
+   "The lymphatics of the groin enlarge",
    "Paraumbilical veins dilate and radiate from the umbilicus",
-   "The lymphatics of the groin enlarge"
+   "The inferior vena cava becomes visible under the skin"
   ],
   "answer_index": 2,
   "explanation": "Blood diverts through paraumbilical anastomoses into systemic veins.",
@@ -3942,8 +3942,8 @@
   "difficulty": "hard",
   "question": "Which feature of the peritoneal cavity explains the spread of infection from a perforated appendix to the pelvis?",
   "options": [
-   "The omentum carries infection upwards",
    "The cavity is divided into closed compartments",
+   "The omentum carries infection upwards",
    "Lymphatics move fluid against gravity",
    "Fluid collects in the lowest dependent part"
   ],
@@ -3958,9 +3958,9 @@
   "difficulty": "hard",
   "question": "Why does a splenic injury bleed heavily but slowly tamponade?",
   "options": [
+   "The splenic artery is a low pressure vein",
    "The spleen lies inside the peritoneum with no capsule",
    "The spleen has no blood supply of its own",
-   "The splenic artery is a low pressure vein",
    "The spleen is soft and enclosed by a capsule"
   ],
   "answer_index": 3,
@@ -3975,9 +3975,9 @@
   "question": "Why does the ileum absorb vitamin B12 in its terminal part?",
   "options": [
    "Intrinsic factor receptors are confined to that segment",
+   "The caecum secretes intrinsic factor",
    "The jejunum has no villi",
-   "Bile salts are absorbed there in the terminal gut",
-   "The caecum secretes intrinsic factor"
+   "Bile salts are absorbed there in the terminal gut"
   ],
   "answer_index": 0,
   "explanation": "The ileum carries the receptors for the intrinsic factor complex.",
@@ -4070,10 +4070,10 @@
   "difficulty": "easy",
   "question": "Which structure carries urine from the bladder to the outside?",
   "options": [
-   "The ureter",
+   "The ejaculatory duct",
    "The urethra",
    "The vas deferens",
-   "The ejaculatory duct"
+   "The ureter"
   ],
   "answer_index": 1,
   "explanation": "The urethra is the outlet of the bladder.",
@@ -4086,9 +4086,9 @@
   "difficulty": "easy",
   "question": "Which organ lies between the bladder and the rectum in the female?",
   "options": [
-   "The ovary",
-   "The uterus",
    "The urethra",
+   "The uterus",
+   "The ovary",
    "The cervix"
   ],
   "answer_index": 1,
@@ -4104,8 +4104,8 @@
   "options": [
    "The ductus deferens",
    "The ureter",
-   "The ejaculatory duct",
-   "The epididymis"
+   "The epididymis",
+   "The ejaculatory duct"
   ],
   "answer_index": 0,
   "explanation": "The ductus deferens ascends from the scrotum through the inguinal canal.",
@@ -4118,10 +4118,10 @@
   "difficulty": "easy",
   "question": "Which structure produces oocytes?",
   "options": [
-   "The uterus",
+   "The fallopian tube",
    "The ovary",
-   "The cervix",
-   "The fallopian tube"
+   "The uterus",
+   "The cervix"
   ],
   "answer_index": 1,
   "explanation": "The ovary holds and releases the oocytes.",
@@ -4150,8 +4150,8 @@
   "difficulty": "easy",
   "question": "Which muscle forms the external anal sphincter?",
   "options": [
-   "The levator ani of the pelvic floor",
    "The internal oblique",
+   "The levator ani of the pelvic floor",
    "The sphincter ani externus",
    "The bulbospongiosus"
   ],
@@ -4166,10 +4166,10 @@
   "difficulty": "easy",
   "question": "Which triangle of the perineum contains the anus?",
   "options": [
-   "The femoral triangle",
-   "The anal triangle",
    "The ischioanal triangle",
-   "The urogenital triangle"
+   "The anal triangle",
+   "The urogenital triangle",
+   "The femoral triangle"
   ],
   "answer_index": 1,
   "explanation": "The perineum is divided into urogenital and anal triangles.",
@@ -4182,10 +4182,10 @@
   "difficulty": "easy",
   "question": "Which artery supplies the pelvic organs?",
   "options": [
-   "The femoral artery",
+   "The inferior mesenteric artery",
    "The external iliac artery",
    "The internal iliac artery",
-   "The inferior mesenteric artery"
+   "The femoral artery"
   ],
   "answer_index": 2,
   "explanation": "The internal iliac artery supplies the pelvic viscera and perineum.",
@@ -4200,8 +4200,8 @@
   "options": [
    "The ureter opens into the urethra below",
    "The ureter passes obliquely through the bladder wall",
-   "The ureter drains into the rectum",
-   "The ureter enters the renal vein"
+   "The ureter enters the renal vein",
+   "The ureter drains into the rectum"
   ],
   "answer_index": 1,
   "explanation": "The oblique course prevents reflux of urine.",
@@ -4215,8 +4215,8 @@
   "question": "Which ligament attaches the ovary to the uterus?",
   "options": [
    "The ovarian ligament",
-   "The round ligament",
    "The broad ligament",
+   "The round ligament",
    "The suspensory ligament"
   ],
   "answer_index": 0,
@@ -4230,9 +4230,9 @@
   "difficulty": "easy",
   "question": "Which structure is the narrowest part of the male urethra?",
   "options": [
-   "The navicular fossa",
-   "The prostatic urethra in the gland",
    "The spongy urethra",
+   "The prostatic urethra in the gland",
+   "The navicular fossa",
    "The membranous urethra"
   ],
   "answer_index": 3,
@@ -4246,9 +4246,9 @@
   "difficulty": "easy",
   "question": "Which gland lies on either side of the prostate and stores sperm?",
   "options": [
+   "The bulbourethral gland",
    "The thyroid gland",
    "The adrenal gland",
-   "The bulbourethral gland",
    "The seminal vesicle"
   ],
   "answer_index": 3,
@@ -4263,8 +4263,8 @@
   "question": "Which structure forms the birth canal at delivery?",
   "options": [
    "The cervix and vagina",
-   "The urethra in the female",
    "The rectum",
+   "The urethra in the female",
    "The anal canal"
   ],
   "answer_index": 0,
@@ -4278,10 +4278,10 @@
   "difficulty": "easy",
   "question": "Which fascia lines the inner surface of the pelvic bones?",
   "options": [
+   "The transversalis fascia",
    "The perineal membrane",
-   "The endopelvic septum",
    "The obturator fascia",
-   "The transversalis fascia"
+   "The endopelvic septum"
   ],
   "answer_index": 2,
   "explanation": "Obturator internus is covered by fascia that thickens into the arcus tendineus.",
@@ -4294,9 +4294,9 @@
   "difficulty": "easy",
   "question": "Which structure lies in the ischioanal fossa?",
   "options": [
+   "The bladder of the pelvis",
    "The uterus",
    "The prostate",
-   "The bladder of the pelvis",
    "Fat surrounding the anal canal"
   ],
   "answer_index": 3,
@@ -4311,9 +4311,9 @@
   "question": "Which vein drains the pelvic viscera into the portal system?",
   "options": [
    "The superior rectal vein",
+   "The obturator vein",
    "The internal iliac vein of the pelvis",
-   "The femoral vein",
-   "The obturator vein"
+   "The femoral vein"
   ],
   "answer_index": 0,
   "explanation": "Superior rectal blood passes to the inferior mesenteric vein and the portal system.",
@@ -4326,8 +4326,8 @@
   "difficulty": "medium",
   "question": "Why is the female pelvis wider than the male pelvis?",
   "options": [
-   "It has a longer sacrum",
    "It contains larger muscles",
+   "It has a longer sacrum",
    "It carries more body weight in the trunk",
    "It is adapted for childbirth"
   ],
@@ -4342,10 +4342,10 @@
   "difficulty": "medium",
   "question": "Why does the oblique passage of the ureter through the bladder wall matter?",
   "options": [
-   "It carries arterial blood to the bladder",
+   "It anchors the kidney in place",
    "It is compressed as the bladder fills",
    "It prevents urine from entering the ureter",
-   "It anchors the kidney in place"
+   "It carries arterial blood to the bladder"
   ],
   "answer_index": 1,
   "explanation": "Rising bladder pressure closes the intramural segment.",
@@ -4358,9 +4358,9 @@
   "difficulty": "medium",
   "question": "Why is the prostatic urethra at risk when the prostate enlarges?",
   "options": [
-   "The urethra passes through the perineal membrane",
-   "The gland surrounds the urethra at its base",
    "The urethra lies outside the gland",
+   "The gland surrounds the urethra at its base",
+   "The urethra passes through the perineal membrane",
    "The gland lies above the bladder"
   ],
   "answer_index": 1,
@@ -4376,8 +4376,8 @@
   "options": [
    "It is attached to the sacrum",
    "Levator ani resists rises in abdominal pressure",
-   "It is a bony shelf under the bladder and uterus",
-   "It contains no muscle fibres"
+   "It contains no muscle fibres",
+   "It is a bony shelf under the bladder and uterus"
   ],
   "answer_index": 1,
   "explanation": "The muscular sling holds the organs against gravity and straining.",
@@ -4392,8 +4392,8 @@
   "options": [
    "It supplies the skin and muscles of the perineum",
    "It carries parasympathetic fibres to the gut",
-   "It supplies the bladder mucosa in the pelvis",
-   "It is a branch of the femoral nerve"
+   "It is a branch of the femoral nerve",
+   "It supplies the bladder mucosa in the pelvis"
   ],
   "answer_index": 0,
   "explanation": "The pudendal nerve is the somatic nerve of the perineum.",
@@ -4438,9 +4438,9 @@
   "difficulty": "medium",
   "question": "Why is the rectum supported by the pelvic floor rather than by a mesentery?",
   "options": [
-   "It hangs freely in the peritoneal cavity of the pelvis",
-   "It is retroperitoneal in its upper part and fixed below",
    "It is attached to the anterior abdominal wall",
+   "It is retroperitoneal in its upper part and fixed below",
+   "It hangs freely in the peritoneal cavity of the pelvis",
    "It lies inside the lesser sac"
   ],
   "answer_index": 1,
@@ -4454,10 +4454,10 @@
   "difficulty": "medium",
   "question": "Why does the anal canal above the pectinate line drain to the portal system?",
   "options": [
+   "It is supplied by the pudendal artery",
    "It is lined by skin with somatic nerves",
-   "It drains to the femoral vein",
    "It is derived from the hindgut",
-   "It is supplied by the pudendal artery"
+   "It drains to the femoral vein"
   ],
   "answer_index": 2,
   "explanation": "Hindgut derived tissue keeps its portal venous drainage.",
@@ -4470,8 +4470,8 @@
   "difficulty": "medium",
   "question": "Why is a pelvic fracture dangerous for the urethra in the male?",
   "options": [
-   "The bladder is fixed to the sacrum",
    "The prostatic urethra lies free in the pelvis above",
+   "The bladder is fixed to the sacrum",
    "The membranous urethra is fixed to the pubic bones",
    "The urethra is attached to the rectum"
   ],
@@ -4502,10 +4502,10 @@
   "difficulty": "medium",
   "question": "Which feature of the uterine tube explains ectopic pregnancy?",
   "options": [
-   "The tube opens into the cervix",
+   "The tube has no cilia",
    "Fertilisation normally occurs in its ampulla",
    "The tube is lined by stratified squamous epithelium",
-   "The tube has no cilia"
+   "The tube opens into the cervix"
   ],
   "answer_index": 1,
   "explanation": "A fertilised ovum may implant in the tube before reaching the uterus.",
@@ -4550,10 +4550,10 @@
   "difficulty": "medium",
   "question": "Why does the prostate lie below the bladder?",
   "options": [
-   "It lies inside the perineal membrane",
    "It lies above the bladder fundus in the pelvis",
+   "It is attached to the rectum",
    "It surrounds the urethra as it leaves the bladder",
-   "It is attached to the rectum"
+   "It lies inside the perineal membrane"
   ],
   "answer_index": 2,
   "explanation": "The gland sits at the bladder neck around the urethra.",
@@ -4567,9 +4567,9 @@
   "question": "Why does the perineal body matter in childbirth?",
   "options": [
    "It is the fibromuscular point where perineal muscles meet",
+   "It is part of the bladder wall",
    "It is a bony landmark of the pelvis on the floor",
-   "It contains the pudendal artery",
-   "It is part of the bladder wall"
+   "It contains the pudendal artery"
   ],
   "answer_index": 0,
   "explanation": "The perineal body anchors the muscles and is stretched or torn in delivery.",
@@ -4582,9 +4582,9 @@
   "difficulty": "medium",
   "question": "Why is the kidney's position above the pelvic brim relevant to the ureter's course?",
   "options": [
-   "The ureter enters the urethra directly",
    "The ureter runs inside the inguinal canal of the wall",
    "The ureter passes through the rectum",
+   "The ureter enters the urethra directly",
    "The ureter crosses the brim to reach the bladder"
   ],
   "answer_index": 3,
@@ -4599,8 +4599,8 @@
   "question": "Which muscle forms the lateral wall of the ischioanal fossa?",
   "options": [
    "The obturator internus",
-   "The levator ani of the pelvic floor",
    "The coccygeus",
+   "The levator ani of the pelvic floor",
    "The gluteus maximus"
   ],
   "answer_index": 0,
@@ -4614,10 +4614,10 @@
   "difficulty": "medium",
   "question": "Why is the internal iliac artery ligated rather than the external in pelvic haemorrhage?",
   "options": [
-   "It supplies the lower limb in the body",
-   "It supplies the pelvic viscera without cutting off the leg",
    "It drains the pelvic veins",
-   "It is the artery of the pelvis"
+   "It supplies the pelvic viscera without cutting off the leg",
+   "It is the artery of the pelvis",
+   "It supplies the lower limb in the body"
   ],
   "answer_index": 1,
   "explanation": "Ligation reduces pelvic flow while the external iliac keeps the limb supplied.",
@@ -4631,8 +4631,8 @@
   "question": "Why does a ruptured bladder produce blood at the external urethral meatus after pelvic trauma?",
   "options": [
    "Intraperitoneal rupture spills into the cavity and out of the urethra",
-   "The urethra is divided above the sphincter in the pelvis",
    "The rectum communicates with the bladder",
+   "The urethra is divided above the sphincter in the pelvis",
    "The ureters open into the perineum"
   ],
   "answer_index": 0,
@@ -4647,9 +4647,9 @@
   "question": "Why does an enlarged prostate cause retention with overflow rather than complete anuria?",
   "options": [
    "The sphincter becomes permanently open",
-   "The ureters empty directly to the outside of the body",
+   "The kidneys stop making urine at once",
    "The bladder distends until pressure overcomes the obstruction",
-   "The kidneys stop making urine at once"
+   "The ureters empty directly to the outside of the body"
   ],
   "answer_index": 2,
   "explanation": "Chronic retention leaves a distended bladder that leaks intermittently.",
@@ -4663,8 +4663,8 @@
   "question": "Which anatomical reason explains why a pelvic abscess may track into the ischioanal fossa?",
   "options": [
    "The fossa contains the femoral vessels",
+   "The fossa is closed by bone on the sides of the pelvis",
    "The fossa opens into the hip joint",
-   "The fossa is closed by bone on every side of the pelvis",
    "The fossa communicates with the pelvirectal space"
   ],
   "answer_index": 3,
@@ -4680,8 +4680,8 @@
   "options": [
    "The ureter lies in the inguinal canal",
    "The ureter passes below the artery near the lateral fornix",
-   "The ureter runs inside the uterine wall in the pelvis",
-   "The ureter crosses anterior to the bladder"
+   "The ureter crosses anterior to the bladder",
+   "The ureter runs inside the uterine wall in the pelvis"
   ],
   "answer_index": 1,
   "explanation": "Water under the bridge: the ureter passes beneath the uterine artery.",
@@ -4695,9 +4695,9 @@
   "question": "Why does a fracture of the pubic rami injure the bladder more often than the rectum?",
   "options": [
    "The bladder lies directly behind the pubic bones",
-   "The rectum lies immediately behind the symphysis",
+   "The bladder is fixed to the sacrum",
    "The rectum is retroperitoneal at this level",
-   "The bladder is fixed to the sacrum"
+   "The rectum lies immediately behind the symphysis"
   ],
   "answer_index": 0,
   "explanation": "The bladder rests against the pubis and is pierced by bone fragments.",
@@ -4726,10 +4726,10 @@
   "difficulty": "hard",
   "question": "Why is the levator ani described as the main support of the uterus?",
   "options": [
-   "It is a ligament running to the sacrum",
+   "It contains smooth muscle",
    "It is attached to the uterine fundus above the floor",
    "It forms a muscular shelf under the pelvic viscera",
-   "It contains smooth muscle"
+   "It is a ligament running to the sacrum"
   ],
   "answer_index": 2,
   "explanation": "The pelvic floor bears the weight of the viscera above it.",
@@ -4742,9 +4742,9 @@
   "difficulty": "hard",
   "question": "Which feature explains why the female urethra is more prone to ascending infection?",
   "options": [
-   "It is longer than the male urethra",
-   "It is lined by transitional epithelium",
    "It contains many mucous glands",
+   "It is lined by transitional epithelium",
+   "It is longer than the male urethra",
    "It is short and opens near the vestibule"
   ],
   "answer_index": 3,
@@ -4759,9 +4759,9 @@
   "question": "Why does the pudendal canal transmit the nerve safely during sitting?",
   "options": [
    "The nerve lies in fascia on the lateral wall of the fossa",
-   "The nerve runs in the fat of the fossa freely",
+   "The nerve crosses the anal canal",
    "The nerve lies inside the prostate",
-   "The nerve crosses the anal canal"
+   "The nerve runs in the fat of the fossa freely"
   ],
   "answer_index": 0,
   "explanation": "The canal holds the nerve against the obturator fascia away from pressure.",
@@ -4775,9 +4775,9 @@
   "question": "Why does a sacral fracture threaten bowel and bladder control?",
   "options": [
    "Sacral roots S2 to S4 supply the sphincters",
+   "The pudendal nerve arises from L1 and L2",
    "The pelvic floor is supplied by the femoral nerve",
-   "The sacrum contains no nerve roots",
-   "The pudendal nerve arises from L1 and L2"
+   "The sacrum contains no nerve roots"
   ],
   "answer_index": 0,
   "explanation": "The sacral plexus supplies the pelvic sphincters and floor.",
@@ -4790,9 +4790,9 @@
   "difficulty": "medium",
   "question": "Why does the bladder lie behind the pubic symphysis rather than in the abdomen?",
   "options": [
+   "It is pushed down by the liver of the abdomen",
    "It is attached to the rectum",
    "It develops inside the perineal membrane",
-   "It is pushed down by the liver of the abdomen",
    "It descends into the pelvis as the pelvis grows"
   ],
   "answer_index": 3,
@@ -4808,8 +4808,8 @@
   "options": [
    "The hyoid bone",
    "The mandible",
-   "The maxilla",
-   "The zygomatic bone"
+   "The zygomatic bone",
+   "The maxilla"
   ],
   "answer_index": 1,
   "explanation": "The mandible is the only mobile bone of the skull.",
@@ -4822,10 +4822,10 @@
   "difficulty": "easy",
   "question": "Which muscle closes the jaw?",
   "options": [
+   "The digastric",
    "The platysma",
-   "The geniohyoid",
    "The masseter",
-   "The digastric"
+   "The geniohyoid"
   ],
   "answer_index": 2,
   "explanation": "Masseter is one of the muscles of mastication elevating the mandible.",
@@ -4840,8 +4840,8 @@
   "options": [
    "The facial nerve",
    "The glossopharyngeal nerve",
-   "The trigeminal nerve",
-   "The hypoglossal nerve"
+   "The hypoglossal nerve",
+   "The trigeminal nerve"
   ],
   "answer_index": 0,
   "explanation": "Facial nerve branches spread through the parotid gland to the face.",
@@ -4872,8 +4872,8 @@
   "options": [
    "The thyroid gland",
    "The occipital artery",
-   "The trapezius",
-   "The suboccipital muscles"
+   "The suboccipital muscles",
+   "The trapezius"
   ],
   "answer_index": 0,
   "explanation": "The anterior triangle contains the thyroid, larynx and carotid sheath.",
@@ -4886,10 +4886,10 @@
   "difficulty": "easy",
   "question": "Which cartilage forms the laryngeal prominence?",
   "options": [
-   "The epiglottis",
+   "The cricoid cartilage",
    "The thyroid cartilage",
-   "The arytenoid cartilage",
-   "The cricoid cartilage"
+   "The epiglottis",
+   "The arytenoid cartilage"
   ],
   "answer_index": 1,
   "explanation": "The thyroid cartilage forms the Adam's apple.",
@@ -4904,8 +4904,8 @@
   "options": [
    "The hypoglossal nerve",
    "The vagus nerve in the pharynx",
-   "The trigeminal nerve",
-   "The facial nerve"
+   "The facial nerve",
+   "The trigeminal nerve"
   ],
   "answer_index": 0,
   "explanation": "The hypoglossal nerve is the motor nerve of the tongue.",
@@ -4920,8 +4920,8 @@
   "options": [
    "The parotid gland",
    "The pituitary gland",
-   "The thyroid gland of the neck",
-   "The pineal gland"
+   "The pineal gland",
+   "The thyroid gland of the neck"
   ],
   "answer_index": 1,
   "explanation": "The pituitary sits in the hypophyseal fossa of the sphenoid.",
@@ -4934,9 +4934,9 @@
   "difficulty": "easy",
   "question": "Which muscle turns the head to the opposite side?",
   "options": [
-   "The splenius capitis",
-   "The trapezius",
    "The mylohyoid",
+   "The trapezius",
+   "The splenius capitis",
    "The sternocleidomastoid"
   ],
   "answer_index": 3,
@@ -4950,10 +4950,10 @@
   "difficulty": "easy",
   "question": "Which artery is the main supply of the brain?",
   "options": [
-   "The occipital artery",
-   "The internal carotid artery",
    "The external carotid artery",
-   "The facial artery"
+   "The internal carotid artery",
+   "The facial artery",
+   "The occipital artery"
   ],
   "answer_index": 1,
   "explanation": "Internal carotid and vertebral arteries supply the brain.",
@@ -4966,9 +4966,9 @@
   "difficulty": "easy",
   "question": "Which structure passes through the foramen magnum?",
   "options": [
-   "The internal carotid artery",
-   "The optic nerve",
    "The trigeminal nerve",
+   "The optic nerve",
+   "The internal carotid artery",
    "The medulla oblongata"
   ],
   "answer_index": 3,
@@ -4998,9 +4998,9 @@
   "difficulty": "easy",
   "question": "Which gland produces saliva and lies in front of the ear?",
   "options": [
-   "The thyroid gland",
-   "The submandibular gland",
    "The sublingual gland",
+   "The submandibular gland",
+   "The thyroid gland",
    "The parotid gland"
   ],
   "answer_index": 3,
@@ -5014,10 +5014,10 @@
   "difficulty": "easy",
   "question": "Which cavity of the skull contains the eyeball?",
   "options": [
-   "The infratemporal fossa",
    "The middle cranial fossa",
+   "The nasal cavity",
    "The orbit",
-   "The nasal cavity"
+   "The infratemporal fossa"
   ],
   "answer_index": 2,
   "explanation": "The orbit is a pyramid of bones enclosing the eye.",
@@ -5046,10 +5046,10 @@
   "difficulty": "easy",
   "question": "Which muscle elevates the hyoid bone during swallowing?",
   "options": [
+   "The temporalis",
    "The masseter",
-   "The buccinator",
    "The digastric",
-   "The temporalis"
+   "The buccinator"
   ],
   "answer_index": 2,
   "explanation": "Suprahyoid muscles lift the hyoid and larynx in swallowing.",
@@ -5062,10 +5062,10 @@
   "difficulty": "easy",
   "question": "Which vein drains blood from the face into the internal jugular vein?",
   "options": [
-   "The superficial temporal vein",
+   "The posterior auricular vein",
    "The facial vein",
-   "The occipital vein",
-   "The posterior auricular vein"
+   "The superficial temporal vein",
+   "The occipital vein"
   ],
   "answer_index": 1,
   "explanation": "The facial vein communicates with the cavernous sinus through the ophthalmic veins.",
@@ -5078,10 +5078,10 @@
   "difficulty": "easy",
   "question": "Which nerve mediates the gag reflex?",
   "options": [
-   "The hypoglossal nerve",
    "The accessory nerve",
+   "The optic nerve of the eye",
    "The glossopharyngeal nerve",
-   "The optic nerve of the eye"
+   "The hypoglossal nerve"
   ],
   "answer_index": 2,
   "explanation": "Glossopharyngeal sensation from the pharynx triggers the reflex.",
@@ -5095,8 +5095,8 @@
   "question": "Which bone forms the upper jaw and the floor of the orbit?",
   "options": [
    "The frontal bone",
-   "The temporal bone",
    "The mandible",
+   "The temporal bone",
    "The maxilla"
   ],
   "answer_index": 3,
@@ -5110,10 +5110,10 @@
   "difficulty": "easy",
   "question": "Which structure is the opening between the vocal cords?",
   "options": [
-   "The vestibule of the larynx",
    "The cricothyroid membrane",
+   "The epiglottis",
    "The glottis",
-   "The epiglottis"
+   "The vestibule of the larynx"
   ],
   "answer_index": 2,
   "explanation": "The glottis is the narrowest part of the airway in the larynx.",
@@ -5126,8 +5126,8 @@
   "difficulty": "medium",
   "question": "Why does a fractured hyoid threaten the airway more than a fractured mandible?",
   "options": [
-   "The hyoid lies within the larynx of the neck",
    "The mandible is fixed to the skull",
+   "The hyoid lies within the larynx of the neck",
    "The mandible carries the vocal cords",
    "The hyoid supports the pharynx and tongue"
   ],
@@ -5142,9 +5142,9 @@
   "difficulty": "medium",
   "question": "Why does the facial nerve pass through the parotid gland?",
   "options": [
-   "It is a branch of the gland's duct",
    "It arises inside the gland substance itself",
    "It ends inside the gland",
+   "It is a branch of the gland's duct",
    "Its branches divide in the gland"
   ],
   "answer_index": 3,
@@ -5160,8 +5160,8 @@
   "options": [
    "The facial artery drains into the sinus of the skull",
    "Facial veins communicate with the ophthalmic veins",
-   "The parotid gland opens into the sinus",
-   "The sinus lies under the skin of the cheek"
+   "The sinus lies under the skin of the cheek",
+   "The parotid gland opens into the sinus"
   ],
   "answer_index": 1,
   "explanation": "Valveless venous connections allow retrograde spread.",
@@ -5174,10 +5174,10 @@
   "difficulty": "medium",
   "question": "Why does the thyroid gland move with the trachea on swallowing?",
   "options": [
-   "It is attached to the mandible above the neck",
-   "Its capsule binds the cricoid and trachea",
    "It is bound to the clavicle",
-   "It lies inside the larynx"
+   "Its capsule binds the cricoid and trachea",
+   "It lies inside the larynx",
+   "It is attached to the mandible above the neck"
   ],
   "answer_index": 1,
   "explanation": "The gland follows the trachea because of this attachment.",
@@ -5190,8 +5190,8 @@
   "difficulty": "medium",
   "question": "Why does the recurrent laryngeal nerve injury cause hoarseness?",
   "options": [
-   "The vocal cord loses its blood supply",
    "The epiglottis does not close",
+   "The vocal cord loses its blood supply",
    "The vocal cord loses its motor supply",
    "The tongue does not move"
   ],
@@ -5206,10 +5206,10 @@
   "difficulty": "medium",
   "question": "Why does the middle meningeal artery lie at risk in a temporal blow?",
   "options": [
-   "It runs on the outer surface of the skull vault",
+   "It crosses the orbit",
    "It lies inside the brain substance",
    "It grooves the inner temporal bone",
-   "It crosses the orbit"
+   "It runs on the outer surface of the skull vault"
   ],
   "answer_index": 2,
   "explanation": "The artery grooves the thin pterion area of the skull.",
@@ -5222,10 +5222,10 @@
   "difficulty": "medium",
   "question": "Why is the cricothyroid membrane used for an emergency airway?",
   "options": [
-   "It lies deep inside the pharynx of the neck",
+   "It is covered by the mandible",
    "It lies superficial below the cartilage",
-   "It contains the vocal cords",
-   "It is covered by the mandible"
+   "It lies deep inside the pharynx of the neck",
+   "It contains the vocal cords"
   ],
   "answer_index": 1,
   "explanation": "The membrane is thin, accessible and below the vocal cords.",
@@ -5238,9 +5238,9 @@
   "difficulty": "medium",
   "question": "Why does the tongue deviate towards the side of a hypoglossal nerve lesion?",
   "options": [
-   "The trigeminal nerve moves the tongue",
    "The lingual nerve supplies the tongue muscles",
    "The tongue is pulled by the facial muscles of expression",
+   "The trigeminal nerve moves the tongue",
    "The paralysed genioglossus cannot oppose the healthy one"
   ],
   "answer_index": 3,
@@ -5270,9 +5270,9 @@
   "difficulty": "medium",
   "question": "Which feature of the cervical vertebrae allows rotation of the head?",
   "options": [
+   "The cervical spines are long",
    "The cervical bodies are fused",
    "The atlas has a large body",
-   "The cervical spines are long",
    "The atlas rotates on the axis"
   ],
   "answer_index": 3,
@@ -5319,8 +5319,8 @@
   "question": "Why is the internal jugular vein favoured for central venous access?",
   "options": [
    "It runs a straight course to the brachiocephalic vein",
-   "It lies inside the carotid sheath anterior to the artery",
    "It is the smallest vein of the neck",
+   "It lies inside the carotid sheath anterior to the artery",
    "It has no relation to the pleura"
   ],
   "answer_index": 0,
@@ -5350,9 +5350,9 @@
   "difficulty": "medium",
   "question": "Which feature of the neonatal skull allows moulding during birth?",
   "options": [
-   "Absence of the cranial vault",
-   "Complete fusion of all sutures at birth",
+   "Complete fusion of the sutures at birth",
    "A single flat cranial bone",
+   "Absence of the cranial vault",
    "Unossified sutures and fontanelles"
   ],
   "answer_index": 3,
@@ -5366,8 +5366,8 @@
   "difficulty": "medium",
   "question": "Why does the maxillary sinus drain poorly?",
   "options": [
-   "The ostium opens into the mouth",
    "It lies above the orbit of the eye",
+   "The ostium opens into the mouth",
    "Its ostium lies high on the wall",
    "The sinus has no lining"
   ],
@@ -5383,9 +5383,9 @@
   "question": "Why does the vertebral artery injury cause brainstem ischaemia?",
   "options": [
    "It feeds the brainstem",
-   "It supplies the face in the head",
    "It drains the cavernous sinus",
-   "It is a branch of the external carotid"
+   "It is a branch of the external carotid",
+   "It supplies the face in the head"
   ],
   "answer_index": 0,
   "explanation": "Vertebral arteries join to form the basilar artery feeding the brainstem.",
@@ -5415,9 +5415,9 @@
   "question": "Why is the pretracheal fascia clinically important in the neck?",
   "options": [
    "It encloses the thyroid and binds the trachea",
-   "It encloses the carotid vessels in the neck",
    "It lies inside the larynx",
-   "It is continuous with the pleura"
+   "It is continuous with the pleura",
+   "It encloses the carotid vessels in the neck"
   ],
   "answer_index": 0,
   "explanation": "The fascial layer binds the thyroid and allows movement with swallowing.",
@@ -5431,8 +5431,8 @@
   "question": "Why does an epidural haematoma from a torn middle meningeal artery enlarge quickly?",
   "options": [
    "The vein is the source of bleeding",
-   "The dura is loosely attached to the skull",
    "The brain substance bleeds into the space",
+   "The dura is loosely attached to the skull",
    "Arterial pressure fills the space rapidly"
   ],
   "answer_index": 3,
@@ -5447,8 +5447,8 @@
   "question": "Why does a lesion of the mandibular division of the trigeminal weaken jaw opening?",
   "options": [
    "The mylohyoid and digastric are denervated",
-   "The facial nerve supplies the digastric",
    "The masseter loses its nerve supply at once",
+   "The facial nerve supplies the digastric",
    "The hypoglossal nerve is divided"
   ],
   "answer_index": 0,
@@ -5478,10 +5478,10 @@
   "difficulty": "hard",
   "question": "Why is the pterion a dangerous site for a blow to the head?",
   "options": [
-   "It is the thickest part of the skull vault",
+   "It contains no sutures",
    "Bones meet there over the meningeal artery",
    "It overlies the cerebellum",
-   "It contains no sutures"
+   "It is the thickest part of the skull vault"
   ],
   "answer_index": 1,
   "explanation": "Four bones meet at a thin point above the artery.",
@@ -5495,9 +5495,9 @@
   "question": "Why does a unilateral vocal cord palsy cause aspiration?",
   "options": [
    "The cord cannot close the glottis",
-   "The epiglottis is paralysed on that side",
    "The pharynx does not contract",
-   "The tongue falls backwards"
+   "The tongue falls backwards",
+   "The epiglottis is paralysed on that side"
   ],
   "answer_index": 0,
   "explanation": "Incomplete glottic closure lets fluid enter the airway.",
@@ -5510,9 +5510,9 @@
   "difficulty": "hard",
   "question": "Why does an abscess in the retropharyngeal space threaten the mediastinum?",
   "options": [
-   "The space contains the carotid artery",
    "The space ends at the hyoid bone",
    "The space is closed by the skull base",
+   "The space contains the carotid artery",
    "The space continues into the mediastinum"
   ],
   "answer_index": 3,
@@ -5526,9 +5526,9 @@
   "difficulty": "hard",
   "question": "Why is the airway narrower in a child's larynx than in an adult's?",
   "options": [
-   "The glottis is the narrowest part in children",
-   "The trachea is wider in children",
    "The larynx is larger in children",
+   "The trachea is wider in children",
+   "The glottis is the narrowest part in children",
    "The cricoid ring is narrowest in children"
   ],
   "answer_index": 3,
@@ -5543,9 +5543,9 @@
   "question": "Why does a fracture of the cribriform plate cause clear fluid from the nose?",
   "options": [
    "Cerebrospinal fluid leaks through the dura",
-   "The maxillary sinus drains into the nose above",
+   "Nasal glands secrete more fluid",
    "The lacrimal duct opens into the nose",
-   "Nasal glands secrete more fluid"
+   "The maxillary sinus drains into the nose above"
   ],
   "answer_index": 0,
   "explanation": "The plate separates the nasal cavity from the anterior cranial fossa.",
@@ -5558,10 +5558,10 @@
   "difficulty": "hard",
   "question": "Why does Horner's syndrome follow injury to the cervical sympathetic chain?",
   "options": [
+   "The trigeminal ganglion is damaged",
    "The parasympathetic fibres are divided in the neck",
-   "The facial nerve is stretched",
    "Loss of sympathetic tone affects pupil and eyelid",
-   "The trigeminal ganglion is damaged"
+   "The facial nerve is stretched"
   ],
   "answer_index": 2,
   "explanation": "Ptosis, miosis and anhidrosis follow loss of sympathetic supply.",
@@ -5591,9 +5591,9 @@
   "question": "Why does the thyroid enlarge downwards rather than upwards?",
   "options": [
    "Its tracheal attachments limit upward spread",
-   "The oesophagus pulls it downward",
    "The sternum holds it in place",
-   "The mandible blocks upward spread of the gland"
+   "The mandible blocks upward spread of the gland",
+   "The oesophagus pulls it downward"
   ],
   "answer_index": 0,
   "explanation": "Fascial attachment to the trachea guides the gland's enlargement.",
@@ -5606,9 +5606,9 @@
   "difficulty": "easy",
   "question": "Which lobe of the brain contains the primary motor cortex?",
   "options": [
-   "The temporal lobe",
    "The occipital lobe",
    "The parietal lobe",
+   "The temporal lobe",
    "The frontal lobe"
   ],
   "answer_index": 3,
@@ -5622,10 +5622,10 @@
   "difficulty": "easy",
   "question": "Which lobe contains the primary visual cortex?",
   "options": [
-   "The frontal lobe of the hemisphere",
-   "The occipital lobe",
    "The temporal lobe",
-   "The parietal lobe"
+   "The occipital lobe",
+   "The parietal lobe",
+   "The frontal lobe of the hemisphere"
   ],
   "answer_index": 1,
   "explanation": "The occipital cortex receives the optic radiation.",
@@ -5638,8 +5638,8 @@
   "difficulty": "easy",
   "question": "Which structure connects the two cerebral hemispheres?",
   "options": [
-   "The thalamus",
    "The internal capsule",
+   "The thalamus",
    "The fornix",
    "The corpus callosum"
   ],
@@ -5687,9 +5687,9 @@
   "question": "Which meningeal layer is closest to the brain surface?",
   "options": [
    "The periosteum",
-   "The arachnoid mater",
+   "The dura mater",
    "The pia mater",
-   "The dura mater"
+   "The arachnoid mater"
   ],
   "answer_index": 2,
   "explanation": "The pia follows every sulcus of the brain surface.",
@@ -5702,10 +5702,10 @@
   "difficulty": "easy",
   "question": "Which fluid fills the ventricles of the brain?",
   "options": [
-   "Lymph from the meningeal spaces",
-   "Cerebrospinal fluid",
    "Synovial fluid",
-   "Plasma"
+   "Cerebrospinal fluid",
+   "Plasma",
+   "Lymph from the meningeal spaces"
   ],
   "answer_index": 1,
   "explanation": "Choroid plexuses secrete cerebrospinal fluid into the ventricles.",
@@ -5718,10 +5718,10 @@
   "difficulty": "easy",
   "question": "Which nerve carries visual information from the retina?",
   "options": [
-   "The facial nerve",
+   "The trigeminal nerve",
    "The oculomotor nerve",
    "The optic nerve",
-   "The trigeminal nerve"
+   "The facial nerve"
   ],
   "answer_index": 2,
   "explanation": "The optic nerve is the second cranial nerve.",
@@ -5734,9 +5734,9 @@
   "difficulty": "easy",
   "question": "Which spinal tract carries fine touch and proprioception?",
   "options": [
+   "The spinothalamic tract",
    "The spinocerebellar tract",
    "The corticospinal tract",
-   "The spinothalamic tract",
    "The dorsal column pathway"
   ],
   "answer_index": 3,
@@ -5750,10 +5750,10 @@
   "difficulty": "easy",
   "question": "Which tract carries pain and temperature sensation?",
   "options": [
-   "The rubrospinal tract",
    "The dorsal column pathway",
+   "The corticospinal tract",
    "The spinothalamic tract",
-   "The corticospinal tract"
+   "The rubrospinal tract"
   ],
   "answer_index": 2,
   "explanation": "Pain and temperature cross the cord and ascend in the spinothalamic tract.",
@@ -5814,10 +5814,10 @@
   "difficulty": "easy",
   "question": "Which cells form myelin in the central nervous system?",
   "options": [
-   "Schwann cells of the peripheral nerves",
+   "Microglia",
    "Astrocytes",
    "Oligodendrocytes",
-   "Microglia"
+   "Schwann cells of the peripheral nerves"
   ],
   "answer_index": 2,
   "explanation": "Oligodendrocytes myelinate several axons each in the brain and cord.",
@@ -5832,8 +5832,8 @@
   "options": [
    "The thalamus",
    "The hippocampus",
-   "The amygdala",
-   "The pons"
+   "The pons",
+   "The amygdala"
   ],
   "answer_index": 0,
   "explanation": "All sensory paths except smell relay in the thalamus.",
@@ -5846,10 +5846,10 @@
   "difficulty": "easy",
   "question": "Which nerve supplies the muscles that move the eye?",
   "options": [
-   "The vestibulocochlear nerve",
+   "The olfactory nerve",
    "The optic nerve",
    "The oculomotor nerve",
-   "The olfactory nerve"
+   "The vestibulocochlear nerve"
   ],
   "answer_index": 2,
   "explanation": "The oculomotor nerve supplies most extraocular muscles.",
@@ -5862,9 +5862,9 @@
   "difficulty": "easy",
   "question": "Which part of the spinal cord contains the cell bodies of motor neurons?",
   "options": [
+   "The lateral column",
    "The posterior horn",
    "The central canal",
-   "The lateral column",
    "The anterior horn"
   ],
   "answer_index": 3,
@@ -5879,9 +5879,9 @@
   "question": "Which membrane covers the brain and encloses the venous sinuses?",
   "options": [
    "The dura mater",
-   "The pia mater",
+   "The arachnoid mater",
    "The ependyma",
-   "The arachnoid mater"
+   "The pia mater"
   ],
   "answer_index": 0,
   "explanation": "The dura splits to form the dural venous sinuses.",
@@ -5894,10 +5894,10 @@
   "difficulty": "easy",
   "question": "Which structure connects the third and fourth ventricles?",
   "options": [
-   "The median aperture",
+   "The foramen of Monro in the brain",
    "The cerebral aqueduct",
-   "The central canal",
-   "The foramen of Monro in the brain"
+   "The median aperture",
+   "The central canal"
   ],
   "answer_index": 1,
   "explanation": "The aqueduct runs through the midbrain.",
@@ -5910,10 +5910,10 @@
   "difficulty": "easy",
   "question": "Which part of the nervous system controls the gut and glands automatically?",
   "options": [
-   "The cerebellar system",
    "The somatic nervous system of the body wall",
+   "The pyramidal system",
    "The autonomic nervous system",
-   "The pyramidal system"
+   "The cerebellar system"
   ],
   "answer_index": 2,
   "explanation": "Autonomic fibres regulate smooth muscle, heart and glands.",
@@ -5928,8 +5928,8 @@
   "options": [
    "The capsule contains sensory fibres",
    "Motor fibres are tightly packed there",
-   "The capsule lies in the cerebellum",
-   "The capsule has no blood supply"
+   "The capsule has no blood supply",
+   "The capsule lies in the cerebellum"
   ],
   "answer_index": 1,
   "explanation": "A small lesion interrupts fibres for the whole contralateral body.",
@@ -5943,8 +5943,8 @@
   "question": "Why does damage to the left cerebral hemisphere affect speech in most people?",
   "options": [
    "The language areas lie in the dominant hemisphere",
-   "Speech is controlled by the right hemisphere in every person",
    "The cerebellum generates speech",
+   "Speech is controlled by the right hemisphere",
    "Both hemispheres share speech equally"
   ],
   "answer_index": 0,
@@ -5958,9 +5958,9 @@
   "difficulty": "medium",
   "question": "Why does the cerebellum not initiate movement?",
   "options": [
-   "It contains no neurons of any kind",
-   "It has no connections to the cortex",
    "It secretes hormones",
+   "It has no connections to the cortex",
+   "It contains no neurons of any kind",
    "It compares plan with movement"
   ],
   "answer_index": 3,
@@ -5974,10 +5974,10 @@
   "difficulty": "medium",
   "question": "Why does an extradural haemorrhage show a lucid interval?",
   "options": [
-   "The venous pressure rises at once",
+   "The skull fractures instantly",
    "Arterial bleeding is slow to compress",
    "The brain swells immediately after the blow",
-   "The skull fractures instantly"
+   "The venous pressure rises at once"
   ],
   "answer_index": 1,
   "explanation": "Compression develops gradually after the initial impact.",
@@ -5990,8 +5990,8 @@
   "difficulty": "medium",
   "question": "Why does cerebrospinal fluid obstruction cause hydrocephalus?",
   "options": [
-   "The ventricles collapse",
    "Too little fluid is produced by the plexus",
+   "The ventricles collapse",
    "Fluid cannot circulate or be absorbed",
    "The brain stops producing myelin"
   ],
@@ -6007,8 +6007,8 @@
   "question": "Why does the spinothalamic tract lesion cause contralateral loss of pain?",
   "options": [
    "It relays in the cerebellum",
-   "It carries touch sensation",
    "It carries fibres that not cross the midline",
+   "It carries touch sensation",
    "Its fibres cross within the spinal cord"
   ],
   "answer_index": 3,
@@ -6023,8 +6023,8 @@
   "question": "Why does the dorsal column lesion cause loss of vibration sense on the same side?",
   "options": [
    "It carries motor fibres",
-   "It relays in the cerebellum",
    "Its fibres cross in the cord below the lesion",
+   "It relays in the cerebellum",
    "Its fibres cross in the medulla"
   ],
   "answer_index": 3,
@@ -6040,8 +6040,8 @@
   "options": [
    "Loss of descending inhibition increases reflex activity",
    "Muscle fibres are replaced by fibrous tissue in the limb",
-   "The anterior horn cells are destroyed",
-   "The sensory nerve is divided"
+   "The sensory nerve is divided",
+   "The anterior horn cells are destroyed"
   ],
   "answer_index": 0,
   "explanation": "Release from cortical inhibition raises reflex tone.",
@@ -6055,9 +6055,9 @@
   "question": "Why does a lower motor neuron lesion cause muscle fasciculation?",
   "options": [
    "The cerebellum loses its input",
-   "The reflex arc becomes overactive in the cord",
+   "The cortex sends extra impulses",
    "Denervated fibres become hypersensitive",
-   "The cortex sends extra impulses"
+   "The reflex arc becomes overactive in the cord"
   ],
   "answer_index": 2,
   "explanation": "Denervated fibres discharge spontaneously.",
@@ -6070,10 +6070,10 @@
   "difficulty": "medium",
   "question": "Why is the blood brain barrier absent at the area postrema?",
   "options": [
-   "It has no blood vessels of any kind",
+   "It lies outside the brain",
    "It samples blood for toxins",
    "It secretes cerebrospinal fluid",
-   "It lies outside the brain"
+   "It has no blood vessels of any kind"
   ],
   "answer_index": 1,
   "explanation": "A leaky capillary bed lets the area sample blood chemistry.",
@@ -6088,8 +6088,8 @@
   "options": [
    "Only two muscles act unopposed",
    "The levator palpebrae is spared",
-   "All muscles of the eye are paralysed at once",
-   "The optic nerve is divided"
+   "The optic nerve is divided",
+   "The muscles of the eye are paralysed at once"
   ],
   "answer_index": 0,
   "explanation": "Unopposed action of the two spared muscles produces that position.",
@@ -6102,10 +6102,10 @@
   "difficulty": "medium",
   "question": "Why does the hippocampus matter for memory?",
   "options": [
+   "It stores memories permanently in the cortex",
    "It controls breathing",
-   "It regulates body temperature",
    "It consolidates new declarative memories",
-   "It stores all memories permanently in the cortex"
+   "It regulates body temperature"
   ],
   "answer_index": 2,
   "explanation": "Bilateral loss prevents new lasting declarative memories.",
@@ -6119,8 +6119,8 @@
   "question": "Why does a subdural haematoma follow a minor injury in the elderly?",
   "options": [
    "Bridging veins stretch as the brain shrinks",
-   "Arteries in the dura are torn by the injury",
    "The skull becomes thicker",
+   "Arteries in the dura are torn by the injury",
    "The ventricles enlarge rapidly"
   ],
   "answer_index": 0,
@@ -6134,8 +6134,8 @@
   "difficulty": "medium",
   "question": "Why does a cerebellar lesion cause intention tremor?",
   "options": [
-   "Sensation from the limb is absent",
    "Muscle power is lost in the limb",
+   "Sensation from the limb is absent",
    "The reflex arc is destroyed",
    "Correction is applied late in the movement"
   ],
@@ -6150,9 +6150,9 @@
   "difficulty": "medium",
   "question": "Why does the spinal cord end at the first lumbar vertebra in the adult?",
   "options": [
-   "The cord stops growing in the fetus at once",
-   "The sacrum pulls the cord upwards",
    "The lumbar vertebrae contain no cord",
+   "The sacrum pulls the cord upwards",
+   "The cord stops growing in the fetus at once",
    "The vertebral column outgrows the cord"
   ],
   "answer_index": 3,
@@ -6166,10 +6166,10 @@
   "difficulty": "medium",
   "question": "Why is the parasympathetic outflow described as craniosacral?",
   "options": [
-   "It leaves through the thoracic cord",
+   "It arises in the cerebellum",
    "It leaves by cranial and sacral roots",
    "It leaves through the lumbar roots",
-   "It arises in the cerebellum"
+   "It leaves through the thoracic cord"
   ],
   "answer_index": 1,
   "explanation": "Cranial nerves three, seven, nine and ten plus S2 to S4 carry it.",
@@ -6183,8 +6183,8 @@
   "question": "Why does the sympathetic chain lie alongside the vertebral column?",
   "options": [
    "The chain is part of the brainstem",
-   "Ganglia lie inside the spinal cord itself",
    "Fibres run directly to the organs",
+   "Ganglia lie inside the spinal cord itself",
    "Preganglionic fibres are short"
   ],
   "answer_index": 3,
@@ -6198,7 +6198,7 @@
   "difficulty": "medium",
   "question": "Why does a lesion of the optic chiasma cause bitemporal hemianopia?",
   "options": [
-   "All fibres from one eye are cut at the chiasma",
+   "The fibres from one eye are cut at the chiasma",
    "Crossing fibres from the nasal retina are cut",
    "The temporal retina is destroyed",
    "The occipital cortex is infarcted"
@@ -6215,9 +6215,9 @@
   "question": "Why does the brain depend on continuous glucose supply?",
   "options": [
    "It stores very little fuel of its own",
-   "It stores large amounts of glycogen",
+   "It can use fat freely for fuel",
    "It produces glucose from amino acids rapidly",
-   "It can use fat freely for fuel"
+   "It stores large amounts of glycogen"
   ],
   "answer_index": 0,
   "explanation": "Almost no reserve exists, so supply must be continuous.",
@@ -6231,8 +6231,8 @@
   "question": "Why does a middle cerebral artery occlusion spare the leg more than the face and arm?",
   "options": [
    "The leg area is fed by the anterior artery",
-   "The leg area has a double blood supply",
    "The leg area lies in the cerebellum of the brain",
+   "The leg area has a double blood supply",
    "The leg area lies in the occipital lobe"
   ],
   "answer_index": 0,
@@ -6246,10 +6246,10 @@
   "difficulty": "hard",
   "question": "Why does a lesion of the lateral medulla cause loss of pain on the opposite side of the body but the same side of the face?",
   "options": [
-   "The facial nerve carries body sensation",
+   "The lesion spares the spinothalamic tract",
    "The descending trigeminal tract stays uncrossed",
    "The spinothalamic fibres cross twice in the cord",
-   "The lesion spares the spinothalamic tract"
+   "The facial nerve carries body sensation"
   ],
   "answer_index": 1,
   "explanation": "Descending trigeminal fibres stay uncrossed while the spinothalamic tract is crossed.",
@@ -6262,10 +6262,10 @@
   "difficulty": "hard",
   "question": "Why does an upper cervical cord lesion spare the diaphragm?",
   "options": [
-   "The diaphragm works without nerves",
-   "The phrenic nucleus lies at C3 to C5",
    "The phrenic nerve arises from the thoracic cord",
-   "The diaphragm is supplied by the vagus"
+   "The phrenic nucleus lies at C3 to C5",
+   "The diaphragm is supplied by the vagus",
+   "The diaphragm works without nerves"
   ],
   "answer_index": 1,
   "explanation": "A lesion above C3 to C5 leaves the phrenic nucleus intact.",
@@ -6279,8 +6279,8 @@
   "question": "Why does a lesion of the right optic tract cause a left homonymous hemianopia?",
   "options": [
    "Both left retinae send fibres to the right tract",
-   "The nasal retina of the right eye is affected",
    "The right eye becomes blind in the temporal field",
+   "The nasal retina of the right eye is affected",
    "Both temporal fields are lost"
   ],
   "answer_index": 0,
@@ -6310,9 +6310,9 @@
   "difficulty": "hard",
   "question": "Why does a lesion above the decussation of the pyramids cause contralateral weakness?",
   "options": [
-   "The motor cortex is destroyed on both sides",
-   "Crossed fibres are cut below their origin",
    "The lesion interrupts uncrossed fibres",
+   "Crossed fibres are cut below their origin",
+   "The motor cortex is destroyed on both sides",
    "The muscles lose their blood supply"
   ],
   "answer_index": 1,
@@ -6326,10 +6326,10 @@
   "difficulty": "hard",
   "question": "Why does a lesion of the posterior columns cause a positive Romberg sign?",
   "options": [
-   "The vestibular apparatus is inflamed",
-   "Loss of proprioception removes feedback",
    "The cerebellum is destroyed",
-   "The motor cortex is damaged on both sides"
+   "Loss of proprioception removes feedback",
+   "The motor cortex is damaged on both sides",
+   "The vestibular apparatus is inflamed"
   ],
   "answer_index": 1,
   "explanation": "Without joint sense, balance fails when vision is removed.",
@@ -6344,8 +6344,8 @@
   "options": [
    "Nerve fibres link the two structures",
    "Nerve fibres and portal vessels link them",
-   "The bloodstream links them",
-   "They are unconnected"
+   "They are unconnected",
+   "The bloodstream links them"
   ],
   "answer_index": 1,
   "explanation": "The posterior lobe is neural; the anterior lobe is controlled by portal blood.",
@@ -6358,9 +6358,9 @@
   "difficulty": "hard",
   "question": "Why does hydrocephalus in an infant enlarge the head while in an adult it raises pressure?",
   "options": [
-   "Adults absorb fluid faster",
    "The adult skull has more space",
    "Infants produce less cerebrospinal fluid",
+   "Adults absorb fluid faster",
    "The infant's sutures are not yet fused"
   ],
   "answer_index": 3,
@@ -6375,9 +6375,9 @@
   "question": "Why does a lesion of the left frontal lobe impair voluntary movement of the right leg more than the left arm?",
   "options": [
    "The leg fibres do not cross",
-   "The leg area lies in the cerebellum",
+   "The arm area lies in the temporal lobe of the brain",
    "The leg area lies on the medial surface",
-   "The arm area lies in the temporal lobe of the brain"
+   "The leg area lies in the cerebellum"
   ],
   "answer_index": 2,
   "explanation": "The homunculus places the leg in the paracentral lobule medially.",
@@ -6406,8 +6406,8 @@
   "difficulty": "easy",
   "question": "Fertilisation normally occurs in which part of the uterine tube?",
   "options": [
-   "The uterine cavity",
    "The isthmus",
+   "The uterine cavity",
    "The ampulla",
    "The cervix"
   ],
@@ -6424,8 +6424,8 @@
   "options": [
    "The blastocyst",
    "The morula of the early cleavage",
-   "The zygote",
-   "The gastrula"
+   "The gastrula",
+   "The zygote"
   ],
   "answer_index": 0,
   "explanation": "The blastocyst hatches from its coat and implants in the endometrium.",
@@ -6440,8 +6440,8 @@
   "options": [
    "The mesoderm",
    "The ectoderm",
-   "The endoderm",
-   "The trophoblast"
+   "The trophoblast",
+   "The endoderm"
   ],
   "answer_index": 1,
   "explanation": "Neural tissue arises from ectoderm along the neural plate.",
@@ -6471,9 +6471,9 @@
   "question": "Which germ layer gives rise to muscle and bone?",
   "options": [
    "The trophoblast",
-   "The endoderm",
+   "The ectoderm",
    "The mesoderm",
-   "The ectoderm"
+   "The endoderm"
   ],
   "answer_index": 2,
   "explanation": "Mesoderm forms connective tissue, muscle, bone and blood.",
@@ -6486,9 +6486,9 @@
   "difficulty": "easy",
   "question": "Which structure provides the fetal blood supply from the placenta?",
   "options": [
-   "The ductus arteriosus",
    "The foramen ovale",
    "The umbilical artery",
+   "The ductus arteriosus",
    "The umbilical vein"
   ],
   "answer_index": 3,
@@ -6503,9 +6503,9 @@
   "question": "Which structure shunts blood from the right to the left atrium in the fetus?",
   "options": [
    "The ductus arteriosus",
-   "The ductus venosus",
+   "The umbilical vein",
    "The foramen ovale",
-   "The umbilical vein"
+   "The ductus venosus"
   ],
   "answer_index": 2,
   "explanation": "The foramen ovale bypasses the pulmonary circulation.",
@@ -6534,10 +6534,10 @@
   "difficulty": "easy",
   "question": "Which structure becomes the umbilical cord's connection to the liver?",
   "options": [
-   "The ductus arteriosus",
+   "The allantois",
    "The ductus venosus",
    "The foramen ovale",
-   "The allantois"
+   "The ductus arteriosus"
   ],
   "answer_index": 1,
   "explanation": "The ductus venosus carries umbilical blood to the inferior vena cava.",
@@ -6566,10 +6566,10 @@
   "difficulty": "easy",
   "question": "Which structure is the fetal source of blood cells in early development?",
   "options": [
+   "The amnion around the embryo",
    "The chorion",
-   "The decidua",
    "The yolk sac",
-   "The amnion around the embryo"
+   "The decidua"
   ],
   "answer_index": 2,
   "explanation": "Blood islands in the yolk sac wall form the first blood cells.",
@@ -6582,8 +6582,8 @@
   "difficulty": "easy",
   "question": "Which part of the placenta is maternal?",
   "options": [
-   "The umbilical cord",
    "The amnion",
+   "The umbilical cord",
    "The chorionic villi",
    "The decidua basalis"
   ],
@@ -6598,9 +6598,9 @@
   "difficulty": "easy",
   "question": "Which structure gives rise to the vertebral column?",
   "options": [
+   "The endoderm",
    "The neural crest",
    "The trophoblast",
-   "The endoderm",
    "The somites"
   ],
   "answer_index": 3,
@@ -6630,10 +6630,10 @@
   "difficulty": "easy",
   "question": "Which process forms the neural tube?",
   "options": [
-   "Gastrulation",
+   "Cleavage",
    "Implantation",
    "Neurulation",
-   "Cleavage"
+   "Gastrulation"
   ],
   "answer_index": 2,
   "explanation": "The neural plate folds and closes into the tube.",
@@ -6646,9 +6646,9 @@
   "difficulty": "easy",
   "question": "Which structure connects the yolk sac to the midgut in the adult as a remnant?",
   "options": [
-   "The ductus venosus",
    "The umbilical artery",
    "The urachus from the bladder",
+   "The ductus venosus",
    "The vitelline duct remnant"
   ],
   "answer_index": 3,
@@ -6662,10 +6662,10 @@
   "difficulty": "easy",
   "question": "Which structure is the remnant of the urachus in the adult?",
   "options": [
-   "The ligamentum teres",
+   "The ligamentum venosum",
    "The median umbilical ligament",
    "The medial umbilical ligament",
-   "The ligamentum venosum"
+   "The ligamentum teres"
   ],
   "answer_index": 1,
   "explanation": "The urachus connects the fetal bladder to the umbilicus and becomes a cord.",
@@ -6678,8 +6678,8 @@
   "difficulty": "easy",
   "question": "Which trimester is organogenesis concentrated in?",
   "options": [
-   "The second trimester",
    "The third trimester",
+   "The second trimester",
    "The first trimester",
    "The period after birth"
   ],
@@ -6694,10 +6694,10 @@
   "difficulty": "easy",
   "question": "Which structure separates the fetal from the maternal blood in the placenta?",
   "options": [
-   "The decidua",
    "The umbilical cord",
+   "The amnion of the fetal membranes",
    "Trophoblast and fetal endothelium",
-   "The amnion of the fetal membranes"
+   "The decidua"
   ],
   "answer_index": 2,
   "explanation": "Several layers separate the two circulations.",
@@ -6710,10 +6710,10 @@
   "difficulty": "easy",
   "question": "Which hormone maintains the corpus luteum in early pregnancy?",
   "options": [
-   "Progesterone from the placenta",
+   "Oestrogen from the fetus",
    "Human chorionic gonadotropin",
-   "Prolactin from the pituitary",
-   "Oestrogen from the fetus"
+   "Progesterone from the placenta",
+   "Prolactin from the pituitary"
   ],
   "answer_index": 1,
   "explanation": "Chorionic gonadotropin from the trophoblast sustains the corpus luteum.",
@@ -6726,8 +6726,8 @@
   "difficulty": "medium",
   "question": "Why does the fetus tolerate lower oxygen saturation than the adult?",
   "options": [
-   "The fetal lungs are fully expanded",
    "The fetal heart is larger than the adult heart",
+   "The fetal lungs are fully expanded",
    "Fetal haemoglobin has a higher oxygen affinity",
    "The fetus has more red cell enzymes"
   ],
@@ -6743,9 +6743,9 @@
   "question": "Why does the foramen ovale close at birth?",
   "options": [
    "Left atrial pressure rises above right atrial pressure",
+   "The right atrium pressure rises sharply above the left",
    "The ductus arteriosus constricts first",
-   "The lungs collapse after birth",
-   "The right atrium pressure rises sharply above the left"
+   "The lungs collapse after birth"
   ],
   "answer_index": 0,
   "explanation": "Increased pulmonary return raises left sided pressure and shuts the flap.",
@@ -6759,8 +6759,8 @@
   "question": "Why is the first trimester the most vulnerable period for malformation?",
   "options": [
    "The amniotic fluid appears later",
-   "The placenta forms later",
    "The fetus grows fastest later",
+   "The placenta forms later",
    "Organogenesis occurs then"
   ],
   "answer_index": 3,
@@ -6775,9 +6775,9 @@
   "question": "Why does the amniotic fluid increase in volume as pregnancy advances?",
   "options": [
    "Fetal urine contributes to it",
-   "The amnion secretes all of it",
-   "Maternal blood filters into it directly",
-   "The placenta produces it"
+   "The placenta produces it",
+   "The amnion secretes the fluid",
+   "Maternal blood filters into it directly"
   ],
   "answer_index": 0,
   "explanation": "Fetal urine makes up most of the fluid in later pregnancy.",
@@ -6806,10 +6806,10 @@
   "difficulty": "medium",
   "question": "Why does the ductus arteriosus constrict after birth?",
   "options": [
-   "Oxygen tension falls at birth in the circulation",
+   "The umbilical vein closes first",
    "Oxygen tension rises and prostaglandins fall",
    "Prostaglandin levels rise sharply",
-   "The umbilical vein closes first"
+   "Oxygen tension falls at birth in the circulation"
   ],
   "answer_index": 1,
   "explanation": "Rising oxygen and falling prostaglandins close the shunt.",
@@ -6822,10 +6822,10 @@
   "difficulty": "medium",
   "question": "Why does a failure of neural tube closure cause a spinal defect?",
   "options": [
-   "The heart septa fail",
    "The somites are absent in the embryo",
+   "The gut fails to rotate",
    "The neural arches fail to close",
-   "The gut fails to rotate"
+   "The heart septa fail"
   ],
   "answer_index": 2,
   "explanation": "An open neural tube leaves the cord exposed at the surface.",
@@ -6838,10 +6838,10 @@
   "difficulty": "medium",
   "question": "Why does the midgut rotate during development?",
   "options": [
-   "The rectum draws it downwards",
-   "It must fit the enlarging abdominal cavity",
    "The liver pushes it into the pelvis of the fetus",
-   "The stomach pulls it upward"
+   "It must fit the enlarging abdominal cavity",
+   "The stomach pulls it upward",
+   "The rectum draws it downwards"
   ],
   "answer_index": 1,
   "explanation": "Rotation brings the gut into its adult position.",
@@ -6854,10 +6854,10 @@
   "difficulty": "medium",
   "question": "Why does a patent vitelline duct cause discharge at the umbilicus?",
   "options": [
-   "The urachus remains open to the umbilicus",
+   "The ductus venosus fails to close",
    "A channel persists to the umbilicus",
    "The umbilical vein stays patent",
-   "The ductus venosus fails to close"
+   "The urachus remains open to the umbilicus"
   ],
   "answer_index": 1,
   "explanation": "Intestinal contents can leak through the persistent channel.",
@@ -6870,10 +6870,10 @@
   "difficulty": "medium",
   "question": "Why does the fetus need a shunt past the liver?",
   "options": [
-   "The portal vein is absent in the fetus",
+   "The liver does not receive any blood",
    "The ductus venosus directs blood to the heart",
-   "The liver is bypassed by the umbilical artery",
-   "The liver does not receive any blood"
+   "The portal vein is absent in the fetus",
+   "The liver is bypassed by the umbilical artery"
   ],
   "answer_index": 1,
   "explanation": "Most umbilical blood bypasses the hepatic sinusoids through the ductus venosus.",
@@ -6886,10 +6886,10 @@
   "difficulty": "medium",
   "question": "Why is the placenta described as a barrier with limits?",
   "options": [
-   "It allows water to pass",
+   "It excludes proteins and gases",
    "No substance can cross it",
    "Many drugs and viruses cross it",
-   "It excludes all proteins and gases"
+   "It allows water to pass"
   ],
   "answer_index": 2,
   "explanation": "The barrier is selective but permeable to many molecules.",
@@ -6902,9 +6902,9 @@
   "difficulty": "medium",
   "question": "Why does the neural crest origin of a tissue matter clinically?",
   "options": [
-   "It has no clinical significance",
    "It forms the skin of the body",
    "It gives rise to bone",
+   "It has no clinical significance",
    "Its derivatives fail together"
   ],
   "answer_index": 3,
@@ -6918,8 +6918,8 @@
   "difficulty": "medium",
   "question": "Why is the second trimester safer for the fetus than the first?",
   "options": [
-   "Organogenesis begins then in the embryo",
    "The placenta has not formed",
+   "Organogenesis begins then in the embryo",
    "The amniotic fluid is absent",
    "Organs are formed and now grow in size"
   ],
@@ -6934,10 +6934,10 @@
   "difficulty": "medium",
   "question": "Why does the umbilical artery carry deoxygenated blood?",
   "options": [
-   "It carries mixed blood",
-   "It carries fetal blood to the placenta",
    "It has no connection to the fetus",
-   "It carries blood from placenta to fetus"
+   "It carries fetal blood to the placenta",
+   "It carries blood from placenta to fetus",
+   "It carries mixed blood"
   ],
   "answer_index": 1,
   "explanation": "Fetal arteries carry blood away from the fetus to the placenta.",
@@ -6966,10 +6966,10 @@
   "difficulty": "medium",
   "question": "Why does the decidua shed after delivery?",
   "options": [
-   "It is the amniotic epithelium",
    "It is part of the fetal membrane of the placenta",
+   "It belongs to the umbilical cord",
    "It is the maternal layer of the placental bed",
-   "It belongs to the umbilical cord"
+   "It is the amniotic epithelium"
   ],
   "answer_index": 2,
   "explanation": "The maternal decidua separates and is shed with the placenta.",
@@ -6984,8 +6984,8 @@
   "options": [
    "It forms the placenta of the fetus",
    "It creates the three germ layers",
-   "It closes the neural tube",
-   "It implants the blastocyst"
+   "It implants the blastocyst",
+   "It closes the neural tube"
   ],
   "answer_index": 1,
   "explanation": "The three layers set the fate of every later tissue.",
@@ -7000,8 +7000,8 @@
   "options": [
    "The midgut fails to return to the cavity",
    "The rectum fails to canalise",
-   "The stomach fails to rotate in the abdomen",
-   "The liver fails to form"
+   "The liver fails to form",
+   "The stomach fails to rotate in the abdomen"
   ],
   "answer_index": 0,
   "explanation": "Return of the herniated midgut is the final step of rotation.",
@@ -7014,9 +7014,9 @@
   "difficulty": "medium",
   "question": "Why is the fetal heart rate faster than the adult rate?",
   "options": [
+   "The fetal heart has more chambers than the adult",
    "Fetal blood carries more oxygen",
    "The fetal vagus dominates at rest",
-   "The fetal heart has more chambers than the adult",
    "The shunts need a high output"
   ],
   "answer_index": 3,
@@ -7030,10 +7030,10 @@
   "difficulty": "hard",
   "question": "Why does a ventricular septal defect in the fetus cause few symptoms before birth?",
   "options": [
-   "The foramen ovale is closed",
-   "Both ventricles face equal pressures",
    "The lungs are fully expanded in utero",
-   "The ductus arteriosus is closed"
+   "Both ventricles face equal pressures",
+   "The ductus arteriosus is closed",
+   "The foramen ovale is closed"
   ],
   "answer_index": 1,
   "explanation": "Equal pressures mean little shunt until pulmonary resistance falls after birth.",
@@ -7048,8 +7048,8 @@
   "options": [
    "It obliterates into a fibrous cord",
    "It becomes the inferior vena cava",
-   "It becomes the portal vein of the liver",
-   "It remains open in the adult"
+   "It remains open in the adult",
+   "It becomes the portal vein of the liver"
   ],
   "answer_index": 0,
   "explanation": "Obliteration of the intra-abdominal part leaves the round ligament of the liver.",
@@ -7063,9 +7063,9 @@
   "question": "Why does a lesion of the neural crest produce both cardiac and facial defects?",
   "options": [
    "Crest cells form septa and facial bones",
-   "The crest forms the skin of the face",
+   "The crest has no role in the heart",
    "The crest is confined to the spinal cord",
-   "The crest has no role in the heart"
+   "The crest forms the skin of the face"
   ],
   "answer_index": 0,
   "explanation": "One cell population contributes to both regions.",
@@ -7080,7 +7080,7 @@
   "options": [
    "The dose not affects the outcome",
    "The fetus grows at a constant rate",
-   "The placenta blocks all agents early",
+   "The placenta blocks the agents early",
    "Each organ has a critical period"
   ],
   "answer_index": 3,
@@ -7127,9 +7127,9 @@
   "question": "Why does a neural tube defect at the cranial end cause anencephaly?",
   "options": [
    "The forebrain and vault fail to form",
-   "The spinal cord is affected below",
    "The gut fails to close",
-   "The heart septa fail"
+   "The heart septa fail",
+   "The spinal cord is affected below"
   ],
   "answer_index": 0,
   "explanation": "Failure of anterior neuropore closure leaves the brain exposed and undeveloped.",
@@ -7143,9 +7143,9 @@
   "question": "Why does a persistent urachus cause urine to leak from the umbilicus?",
   "options": [
    "A channel persists to the umbilicus",
-   "The vitelline duct stays open to the gut",
    "The umbilical artery remains patent",
-   "The allantois forms a cyst"
+   "The allantois forms a cyst",
+   "The vitelline duct stays open to the gut"
   ],
   "answer_index": 0,
   "explanation": "The urachus connects bladder to umbilicus and may stay patent.",
@@ -7158,10 +7158,10 @@
   "difficulty": "hard",
   "question": "Why does the placenta support both fetal respiration and nutrition?",
   "options": [
-   "The fetus stores oxygen in the liver",
-   "Maternal and fetal blood exchange closely",
    "The placenta produces red cells for the fetus",
-   "The fetal lungs function in utero before birth"
+   "Maternal and fetal blood exchange closely",
+   "The fetal lungs function in utero before birth",
+   "The fetus stores oxygen in the liver"
   ],
   "answer_index": 1,
   "explanation": "Gases, nutrients and waste cross the placental barrier by diffusion and transport.",
@@ -7175,9 +7175,9 @@
   "question": "Why does the fetus have a higher haemoglobin concentration than the adult?",
   "options": [
    "Low fetal oxygen drives production",
+   "The placenta removes fetal red cells",
    "Fetal blood has no plasma",
-   "The fetus has no bone marrow of its own",
-   "The placenta removes fetal red cells"
+   "The fetus has no bone marrow of its own"
   ],
   "answer_index": 0,
   "explanation": "A low oxygen environment drives erythropoiesis to a higher concentration.",
@@ -7191,9 +7191,9 @@
   "question": "Why does the fetal adrenal gland regress after birth?",
   "options": [
    "The fetal zone is no longer needed",
-   "It turns into the gonads",
    "It becomes the adult medulla of the gland",
-   "It is replaced by the kidney"
+   "It is replaced by the kidney",
+   "It turns into the gonads"
   ],
   "answer_index": 0,
   "explanation": "The inner fetal zone involutes once its hormonal role ends.",
@@ -7206,10 +7206,10 @@
   "difficulty": "easy",
   "question": "Which tissue type lines surfaces and forms glands?",
   "options": [
-   "Nervous tissue",
    "Connective tissue",
+   "Muscle tissue",
    "Epithelium",
-   "Muscle tissue"
+   "Nervous tissue"
   ],
   "answer_index": 2,
   "explanation": "Epithelium covers surfaces, lines cavities and forms glands.",
@@ -7223,8 +7223,8 @@
   "question": "Which cells produce collagen fibres?",
   "options": [
    "Plasma cells",
-   "Adipocytes",
    "Mast cells",
+   "Adipocytes",
    "Fibroblasts"
   ],
   "answer_index": 3,
@@ -7238,9 +7238,9 @@
   "difficulty": "easy",
   "question": "Which cell type is the structural unit of the nervous system?",
   "options": [
-   "The keratinocyte",
-   "The neuron",
    "The fibroblast",
+   "The neuron",
+   "The keratinocyte",
    "The osteocyte"
   ],
   "answer_index": 1,
@@ -7254,10 +7254,10 @@
   "difficulty": "easy",
   "question": "Which protein forms the main contractile element of muscle?",
   "options": [
-   "Collagen",
+   "Elastin",
    "Keratin",
    "Actin",
-   "Elastin"
+   "Collagen"
   ],
   "answer_index": 2,
   "explanation": "Actin and myosin slide past each other during contraction.",
@@ -7288,8 +7288,8 @@
   "options": [
    "Stratified squamous epithelium",
    "Simple columnar epithelium",
-   "Simple cuboidal epithelium",
-   "Transitional epithelium"
+   "Transitional epithelium",
+   "Simple cuboidal epithelium"
   ],
   "answer_index": 1,
   "explanation": "Columnar cells with microvilli absorb nutrients.",
@@ -7302,10 +7302,10 @@
   "difficulty": "easy",
   "question": "Which cell type secretes mucus in the respiratory tract?",
   "options": [
-   "The chief cell",
+   "The acinar cell",
    "The goblet cell",
    "The parietal cell",
-   "The acinar cell"
+   "The chief cell"
   ],
   "answer_index": 1,
   "explanation": "Goblet cells release mucin onto the epithelial surface.",
@@ -7350,9 +7350,9 @@
   "difficulty": "easy",
   "question": "Which muscle type has no striations?",
   "options": [
-   "Voluntary muscle",
    "Skeletal muscle",
    "Cardiac muscle",
+   "Voluntary muscle",
    "Smooth muscle"
   ],
   "answer_index": 3,
@@ -7366,10 +7366,10 @@
   "difficulty": "easy",
   "question": "Which structure increases the surface area of the small intestine?",
   "options": [
-   "Alveoli",
+   "Nephrons",
    "Glomeruli",
    "Villi",
-   "Nephrons"
+   "Alveoli"
   ],
   "answer_index": 2,
   "explanation": "Villi project into the lumen and carry absorptive cells.",
@@ -7384,8 +7384,8 @@
   "options": [
    "The chondroblast",
    "The osteocyte",
-   "The osteoblast",
-   "The osteoclast"
+   "The osteoclast",
+   "The osteoblast"
   ],
   "answer_index": 1,
   "explanation": "Osteocytes occupy lacunae between lamellae.",
@@ -7398,10 +7398,10 @@
   "difficulty": "easy",
   "question": "Which layer of the skin is keratinised?",
   "options": [
-   "The dermis",
-   "The epidermis",
    "The fascia",
-   "The hypodermis"
+   "The epidermis",
+   "The hypodermis",
+   "The dermis"
   ],
   "answer_index": 1,
   "explanation": "Keratinocytes of the epidermis produce the protective keratin layer.",
@@ -7415,8 +7415,8 @@
   "question": "Which organ is made of lobules with a central vein?",
   "options": [
    "The spleen",
-   "The pancreas",
    "The kidney",
+   "The pancreas",
    "The liver"
   ],
   "answer_index": 3,
@@ -7430,8 +7430,8 @@
   "difficulty": "easy",
   "question": "Which structure filters blood in the kidney?",
   "options": [
-   "The collecting duct",
    "The loop of Henle",
+   "The collecting duct",
    "The glomerulus",
    "The ureter"
   ],
@@ -7446,9 +7446,9 @@
   "difficulty": "easy",
   "question": "Which cells line the alveoli and secrete surfactant?",
   "options": [
-   "Alveolar macrophages",
-   "Type II pneumocytes",
    "Type I pneumocytes",
+   "Type II pneumocytes",
+   "Alveolar macrophages",
    "Ciliated cells"
   ],
   "answer_index": 1,
@@ -7464,8 +7464,8 @@
   "options": [
    "Fibrocartilage",
    "Hyaline cartilage",
-   "Elastic cartilage",
-   "Dense bone"
+   "Dense bone",
+   "Elastic cartilage"
   ],
   "answer_index": 1,
   "explanation": "A cartilage plate allows growth in length.",
@@ -7495,9 +7495,9 @@
   "question": "Which muscle type has intercalated discs?",
   "options": [
    "Cardiac muscle",
-   "Skeletal muscle",
+   "Myoepithelium",
    "Smooth muscle",
-   "Myoepithelium"
+   "Skeletal muscle"
   ],
   "answer_index": 0,
   "explanation": "Discs join cardiac muscle cells electrically.",
@@ -7511,9 +7511,9 @@
   "question": "Which structure in the trachea keeps the lumen open?",
   "options": [
    "Bone plates",
-   "Smooth muscle",
+   "Elastic fibres",
    "Cartilage rings",
-   "Elastic fibres"
+   "Smooth muscle"
   ],
   "answer_index": 2,
   "explanation": "C shaped hyaline cartilage rings prevent collapse.",
@@ -7526,9 +7526,9 @@
   "difficulty": "medium",
   "question": "Why is simple squamous epithelium suited to exchange surfaces?",
   "options": [
-   "It contains many mitochondria",
    "It secretes large amounts of mucus",
    "It has many layers of protective cells",
+   "It contains many mitochondria",
    "It is thin and allows rapid diffusion"
   ],
   "answer_index": 3,
@@ -7542,9 +7542,9 @@
   "difficulty": "medium",
   "question": "Why does stratified squamous epithelium line the oesophagus?",
   "options": [
-   "It exchanges gases",
    "It secretes digestive enzymes",
    "It absorbs nutrients from the lumen",
+   "It exchanges gases",
    "It resists abrasion by food"
   ],
   "answer_index": 3,
@@ -7559,9 +7559,9 @@
   "question": "Why do epithelial cells need desmosomes?",
   "options": [
    "They bind cells against stress",
-   "They allow ions to pass between the cells",
    "They digest extracellular matrix",
-   "They secrete mucus"
+   "They secrete mucus",
+   "They allow ions to pass between the cells"
   ],
   "answer_index": 0,
   "explanation": "Desmosomes anchor neighbouring cells at stress points.",
@@ -7574,10 +7574,10 @@
   "difficulty": "medium",
   "question": "Why does cartilage heal slowly?",
   "options": [
-   "It has a rich nerve supply",
+   "It is replaced by muscle",
    "It contains too many blood vessels",
    "It is avascular with sparse cells",
-   "It is replaced by muscle"
+   "It has a rich nerve supply"
   ],
   "answer_index": 2,
   "explanation": "Diffusion from the perichondrium limits repair.",
@@ -7590,9 +7590,9 @@
   "difficulty": "medium",
   "question": "Why is bone matrix described as calcified?",
   "options": [
+   "It contains no organic material of any kind",
    "It is formed of cells",
    "It contains cartilage",
-   "It contains no organic material of any kind",
    "Mineral crystals coat the collagen fibres"
   ],
   "answer_index": 3,
@@ -7606,10 +7606,10 @@
   "difficulty": "medium",
   "question": "Why do red and white muscle fibres differ in colour?",
   "options": [
-   "The number of nuclei differs",
+   "The bone attachment differs",
    "Myoglobin content differs",
    "The nerve supply differs",
-   "The bone attachment differs"
+   "The number of nuclei differs"
   ],
   "answer_index": 1,
   "explanation": "More myoglobin in red fibres gives them their colour.",
@@ -7623,8 +7623,8 @@
   "question": "Why does the liver lobule need sinusoids?",
   "options": [
    "Blood flows slowly past hepatocytes",
-   "It stores air between cells",
    "It secretes bile into the hepatic veins",
+   "It stores air between cells",
    "It has no blood supply"
   ],
   "answer_index": 0,
@@ -7671,8 +7671,8 @@
   "question": "Why does the trachea have cartilage rings but the oesophagus does not?",
   "options": [
    "The airway must stay open, the gut distends",
-   "The oesophagus needs rigid support to stay open",
    "The trachea must collapse on swallowing",
+   "The oesophagus needs rigid support to stay open",
    "The oesophagus carries air"
   ],
   "answer_index": 0,
@@ -7686,9 +7686,9 @@
   "difficulty": "medium",
   "question": "Why do alveolar walls contain capillaries in close contact with air spaces?",
   "options": [
-   "The blood must be warmed before it leaves the lung",
-   "The air must be filtered by blood",
    "The capillaries secrete surfactant",
+   "The air must be filtered by blood",
+   "The blood must be warmed before it leaves the lung",
    "The barrier for gas exchange must be thin"
   ],
   "answer_index": 3,
@@ -7702,10 +7702,10 @@
   "difficulty": "medium",
   "question": "Why is hyaline cartilage found on articular surfaces?",
   "options": [
-   "It calcifies rapidly",
    "It is highly vascular with many capillaries",
+   "It contains many nerves",
    "It is smooth and resists compression",
-   "It contains many nerves"
+   "It calcifies rapidly"
   ],
   "answer_index": 2,
   "explanation": "Smooth cartilage gives low friction and spreads load.",
@@ -7735,9 +7735,9 @@
   "question": "Why are goblet cells numerous in the bronchial epithelium?",
   "options": [
    "Mucus traps particles for the cilia",
-   "Mucus digests inhaled protein particles",
    "Mucus carries oxygen to the alveoli",
-   "Mucus forms cartilage"
+   "Mucus forms cartilage",
+   "Mucus digests inhaled protein particles"
   ],
   "answer_index": 0,
   "explanation": "The mucociliary escalator clears inhaled debris.",
@@ -7750,8 +7750,8 @@
   "difficulty": "medium",
   "question": "Why does lymphoid tissue contain germinal centres?",
   "options": [
-   "Nerves synapse there",
    "Red cells mature there before entering the blood",
+   "Nerves synapse there",
    "Cartilage forms there",
    "B cells proliferate during the response"
   ],
@@ -7767,9 +7767,9 @@
   "question": "Why does smooth muscle have no sarcomeres visible by light microscopy?",
   "options": [
    "Its filaments are not aligned in bands",
-   "It has no myosin filaments",
    "It contains no cells",
-   "It has no actin filaments in its cells"
+   "It has no actin filaments in its cells",
+   "It has no myosin filaments"
   ],
   "answer_index": 0,
   "explanation": "Lack of regular alignment means no striations.",
@@ -7784,7 +7784,7 @@
   "options": [
    "Its layers exclude large proteins",
    "It retains water and passes protein",
-   "It passes all plasma proteins equally into the tubule",
+   "It passes the plasma proteins equally into the tubule",
    "It has no pores"
   ],
   "answer_index": 0,
@@ -7800,8 +7800,8 @@
   "options": [
    "Wear demands replacement from stem cells",
    "It must store nutrients for months in its cells",
-   "It must calcify with age",
-   "It has no blood supply"
+   "It has no blood supply",
+   "It must calcify with age"
   ],
   "answer_index": 0,
   "explanation": "Crypt stem cells replace cells shed from the villi.",
@@ -7814,8 +7814,8 @@
   "difficulty": "medium",
   "question": "Why is adipose tissue important beyond storage?",
   "options": [
-   "It conducts nerve impulses along its surface",
    "It produces keratin",
+   "It conducts nerve impulses along its surface",
    "It filters blood",
    "It insulates and cushions organs"
   ],
@@ -7846,10 +7846,10 @@
   "difficulty": "hard",
   "question": "Why does a deficiency of vitamin C impair wound healing in connective tissue?",
   "options": [
+   "It prevents epithelial mitosis",
    "It destroys existing collagen fibres in the wound",
-   "It blocks fibroblast division",
    "Collagen cross linking depends on the vitamin",
-   "It prevents epithelial mitosis"
+   "It blocks fibroblast division"
   ],
   "answer_index": 2,
   "explanation": "Hydroxylation of collagen needs the vitamin, so fibres are weak.",
@@ -7862,10 +7862,10 @@
   "difficulty": "hard",
   "question": "Why does the alveolar epithelium have two cell types?",
   "options": [
+   "Both types secrete surfactant",
    "Both types are ciliated",
-   "Type I secretes surfactant and type II covers the surface",
    "Type I covers the surface and type II secretes surfactant",
-   "Both types secrete surfactant"
+   "Type I secretes surfactant and type II covers the surface"
   ],
   "answer_index": 2,
   "explanation": "Thin covering cells and secretory cells divide the work.",
@@ -7878,9 +7878,9 @@
   "difficulty": "hard",
   "question": "Why does the kidney tubule epithelium differ along its length?",
   "options": [
-   "The epithelium is uniform throughout",
    "The tubule has no epithelial lining",
-   "All segments absorb water equally along the tubule",
+   "The segments absorb water equally along the tubule",
+   "The epithelium is uniform throughout",
    "Each segment has a different transport task"
   ],
   "answer_index": 3,
@@ -7894,10 +7894,10 @@
   "difficulty": "hard",
   "question": "Why does bone remodelling require both osteoblasts and osteoclasts?",
   "options": [
-   "Neither cell acts after growth",
-   "Formation and resorption must stay balanced",
    "Formation is needed in the adult skeleton",
-   "Resorption is needed in adults"
+   "Formation and resorption must stay balanced",
+   "Resorption is needed in adults",
+   "Neither cell acts after growth"
   ],
   "answer_index": 1,
   "explanation": "Balanced activity renews bone and regulates calcium.",
@@ -7911,9 +7911,9 @@
   "question": "Why does the liver have a dual blood supply?",
   "options": [
    "Portal and arterial blood mix in the sinusoids",
-   "It has no venous drainage",
+   "The portal vein carries oxygen rich blood",
    "The hepatic artery supplies the bile ducts",
-   "The portal vein carries oxygen rich blood"
+   "It has no venous drainage"
   ],
   "answer_index": 0,
   "explanation": "Nutrient rich portal blood and oxygen rich arterial blood both enter the lobule.",
@@ -7927,9 +7927,9 @@
   "question": "Why does the epidermis depend on the dermis for nutrition?",
   "options": [
    "The epidermis stores fat",
-   "The epidermis has its own arteries",
+   "The dermis has no vessels",
    "The epidermis is avascular",
-   "The dermis has no vessels"
+   "The epidermis has its own arteries"
   ],
   "answer_index": 2,
   "explanation": "Nutrients diffuse from dermal capillaries.",
@@ -7944,8 +7944,8 @@
   "options": [
    "It stores oxygen in the mitochondrial matrix",
    "Constant aerobic work needs much energy",
-   "It conducts nerve impulses",
-   "It secretes hormones into blood"
+   "It secretes hormones into blood",
+   "It conducts nerve impulses"
   ],
   "answer_index": 1,
   "explanation": "Constant contraction requires a large aerobic capacity.",
@@ -7959,9 +7959,9 @@
   "question": "Why does the respiratory epithelium change along the airway?",
   "options": [
    "Cell types match local needs",
+   "It contains cartilage throughout",
    "It is absent in the bronchi",
-   "It stays identical from the nose to the alveoli",
-   "It contains cartilage throughout"
+   "It stays identical from the nose to the alveoli"
   ],
   "answer_index": 0,
   "explanation": "Ciliated, mucus secreting and squamous cells appear where each is needed.",
@@ -7974,9 +7974,9 @@
   "difficulty": "hard",
   "question": "Why does a defect in the glomerular basement membrane cause protein in the urine?",
   "options": [
-   "The bladder absorbs protein",
-   "The barrier loses its selectivity",
    "The tubules secrete protein into the urine",
+   "The barrier loses its selectivity",
+   "The bladder absorbs protein",
    "The kidney stops filtering water"
   ],
   "answer_index": 1,
@@ -7990,9 +7990,9 @@
   "difficulty": "hard",
   "question": "Why does lymphoid tissue sit at the entrance of the gut and airway?",
   "options": [
-   "It filters urine",
    "It stores fat for the surrounding organs",
    "It produces surfactant",
+   "It filters urine",
    "It samples antigens at entry"
   ],
   "answer_index": 3,

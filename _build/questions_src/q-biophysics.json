@@ -24,8 +24,8 @@
   "options": [
    "lipid bilayer",
    "protein sheet",
-   "water layer",
-   "sugar layer"
+   "sugar layer",
+   "water layer"
   ],
   "answer_index": 0,
   "explanation": "Two layers of lipid form the core of every membrane.",
@@ -54,9 +54,9 @@
   "difficulty": "easy",
   "question": "A molecule with a water loving and a water hating end is:",
   "options": [
-   "A hydrophilic molecule",
    "A neutral molecule",
    "A hydrophobic molecule",
+   "A hydrophilic molecule",
    "An amphipathic molecule"
   ],
   "answer_index": 3,
@@ -70,8 +70,8 @@
   "difficulty": "easy",
   "question": "The fluid mosaic model treats the membrane as a:",
   "options": [
-   "A fixed grid of protein fibres",
    "A rigid wall of polysaccharide",
+   "A fixed grid of protein fibres",
    "A moving sea of lipid molecules",
    "A solid crystal lattice of lipid"
   ],
@@ -86,9 +86,9 @@
   "difficulty": "easy",
   "question": "A protein buried in the bilayer is called:",
   "options": [
+   "A soluble protein of the cytosol",
    "A free protein inside the cytoplasm",
    "A peripheral protein on the surface",
-   "A soluble protein of the cytosol",
    "An integral protein of the bilayer"
   ],
   "answer_index": 3,
@@ -103,8 +103,8 @@
   "question": "A protein resting on the membrane surface is called:",
   "options": [
    "A transmembrane protein of the pore",
-   "A buried protein inside the core",
    "An integral protein of the bilayer",
+   "A buried protein inside the core",
    "A peripheral membrane protein"
   ],
   "answer_index": 3,
@@ -118,10 +118,10 @@
   "difficulty": "easy",
   "question": "Cholesterol in an animal membrane mainly changes its:",
   "options": [
-   "thickness",
+   "charge",
    "weight",
    "fluidity",
-   "charge"
+   "thickness"
   ],
   "answer_index": 2,
   "explanation": "The sterol ring alters how freely lipids move.",
@@ -135,8 +135,8 @@
   "question": "The carbohydrate coat on a cell surface is the:",
   "options": [
    "The glycocalyx coat on the cell surface",
-   "The extracellular matrix of the tissue",
    "A thick capsule of polysaccharide",
+   "The extracellular matrix of the tissue",
    "The waxy cuticle of the leaf surface"
   ],
   "answer_index": 0,
@@ -150,9 +150,9 @@
   "difficulty": "easy",
   "question": "Membranes are asymmetric because the two layers differ in their:",
   "options": [
-   "Their salt concentration in the water",
    "Their gas pressure across the layer",
    "Their water content inside the layer",
+   "Their salt concentration in the water",
    "Their lipid and protein composition"
   ],
   "answer_index": 3,
@@ -166,10 +166,10 @@
   "difficulty": "easy",
   "question": "A liposome is a:",
   "options": [
-   "A crystal formed of membrane protein",
+   "A salt particle coated with lipid",
    "A sugar bead inside a lipid shell",
    "A closed vesicle of lipid bilayer",
-   "A salt particle coated with lipid"
+   "A crystal formed of membrane protein"
   ],
   "answer_index": 2,
   "explanation": "A bilayer curls into a hollow ball.",
@@ -182,10 +182,10 @@
   "difficulty": "easy",
   "question": "The hydrophobic core of a bilayer resists:",
   "options": [
-   "Lipids and other fatty acids",
+   "Oxygen and other small gases",
    "Water molecules and small ions",
-   "Alcohol and other small molecules",
-   "Oxygen and other small gases"
+   "Lipids and other fatty acids",
+   "Alcohol and other small molecules"
   ],
   "answer_index": 1,
   "explanation": "Water is kept out of the oily core.",
@@ -199,9 +199,9 @@
   "question": "Membrane thickness is measured in:",
   "options": [
    "nanometres",
+   "millimetres",
    "metres",
-   "centimetres",
-   "millimetres"
+   "centimetres"
   ],
   "answer_index": 0,
   "explanation": "A bilayer is a few nanometres across.",
@@ -214,10 +214,10 @@
   "difficulty": "easy",
   "question": "The red cell membrane is studied as a:",
   "options": [
-   "thick wall",
+   "complex tissue",
    "simple model",
-   "rigid shell",
-   "complex tissue"
+   "thick wall",
+   "rigid shell"
   ],
   "answer_index": 1,
   "explanation": "It is easy to obtain and holds few organelles.",
@@ -230,9 +230,9 @@
   "difficulty": "easy",
   "question": "Raising temperature generally makes a membrane:",
   "options": [
-   "thicker",
-   "more rigid",
    "charged",
+   "more rigid",
+   "thicker",
    "more fluid"
   ],
   "answer_index": 3,
@@ -247,9 +247,9 @@
   "question": "A membrane protein that binds a hormone is a:",
   "options": [
    "A channel protein that passes ions",
-   "A pump that uses the energy of ATP",
+   "An anchor that holds the cytoskeleton",
    "A receptor that binds the hormone",
-   "An anchor that holds the cytoskeleton"
+   "A pump that uses the energy of ATP"
   ],
   "answer_index": 2,
   "explanation": "Binding starts a signal inside the cell.",
@@ -262,9 +262,9 @@
   "difficulty": "easy",
   "question": "Plant membranes contain sterols such as:",
   "options": [
-   "Ergosterol of the fungal membrane",
    "Lanosterol of the fungal type",
    "Cholesterol esters of the plasma",
+   "Ergosterol of the fungal membrane",
    "Stigmasterol and sitosterol"
   ],
   "answer_index": 3,
@@ -279,9 +279,9 @@
   "question": "Fungal membranes contain mainly:",
   "options": [
    "ergosterol",
-   "cholesterol",
    "stigmasterol",
-   "squalene"
+   "squalene",
+   "cholesterol"
   ],
   "answer_index": 0,
   "explanation": "Ergosterol is the fungal sterol.",
@@ -295,8 +295,8 @@
   "question": "Membranes separate the cell from its:",
   "options": [
    "The genetic material inside the nucleus",
-   "The cytoskeleton of a neighbouring cell",
    "The ribosomes that make its own proteins",
+   "The cytoskeleton of a neighbouring cell",
    "Its surroundings in the extracellular fluid"
   ],
   "answer_index": 3,
@@ -310,10 +310,10 @@
   "difficulty": "easy",
   "question": "A lipid raft is a region of the membrane that is:",
   "options": [
-   "Thinner and loosely held than the rest",
+   "Pure protein with no lipid in it",
    "Thicker and more ordered than the rest",
    "Full of water and free of any lipid",
-   "Pure protein with no lipid in it"
+   "Thinner and loosely held than the rest"
   ],
   "answer_index": 1,
   "explanation": "Rafts pack sterol and saturated chains tightly.",
@@ -328,8 +328,8 @@
   "options": [
    "Reacts chemically with the lipid tails",
    "Orders itself around the free chains",
-   "Dissolves the polar head groups away",
-   "Loses all of its ions near the bilayer"
+   "Loses its ions near the bilayer",
+   "Dissolves the polar head groups away"
   ],
   "answer_index": 1,
   "explanation": "Free chains force water into ordered cages.",
@@ -359,9 +359,9 @@
   "question": "Shortening the fatty acid chains of a membrane lipid makes the bilayer:",
   "options": [
    "more fluid",
-   "more ordered",
+   "more rigid",
    "thicker",
-   "more rigid"
+   "more ordered"
   ],
   "answer_index": 0,
   "explanation": "Short chains interact less with each other.",
@@ -374,10 +374,10 @@
   "difficulty": "medium",
   "question": "The number of double bonds in a membrane lipid affects its:",
   "options": [
-   "density",
+   "charge",
    "mass",
    "packing",
-   "charge"
+   "density"
   ],
   "answer_index": 2,
   "explanation": "Bent chains cannot pack closely.",
@@ -390,10 +390,10 @@
   "difficulty": "medium",
   "question": "Freeze fracture shows membrane proteins as:",
   "options": [
-   "A single flat layer of pure protein",
-   "Particles embedded in the bilayer",
    "A smooth sheet that has no particles",
-   "Hollow tubes that cross the bilayer"
+   "Particles embedded in the bilayer",
+   "Hollow tubes that cross the bilayer",
+   "A single flat layer of pure protein"
   ],
   "answer_index": 1,
   "explanation": "The split face shows proteins as bumps.",
@@ -407,9 +407,9 @@
   "question": "Membrane proteins can move sideways because the bilayer is:",
   "options": [
    "A two dimensional fluid",
-   "A solid sheet of crystal",
+   "A rigid grid built of lipid",
    "A highly charged surface",
-   "A rigid grid built of lipid"
+   "A solid sheet of crystal"
   ],
   "answer_index": 0,
   "explanation": "Lateral motion is free within the plane.",
@@ -423,9 +423,9 @@
   "question": "A transmembrane protein crosses the bilayer with:",
   "options": [
    "Hydrophobic stretches of amino acids",
+   "Sugar chains attached to the protein",
    "Charged loops of protein and of ions",
-   "Lipid tails attached to the protein",
-   "Sugar chains attached to the protein"
+   "Lipid tails attached to the protein"
   ],
   "answer_index": 0,
   "explanation": "Oily amino acids sit in the core.",
@@ -438,9 +438,9 @@
   "difficulty": "medium",
   "question": "The capacitance of a cell membrane is set mainly by its:",
   "options": [
+   "Protein content and the membrane mass",
    "Viscosity of the surrounding fluid",
    "Net charge on the membrane proteins",
-   "Protein content and the membrane mass",
    "Area and its thickness as a dielectric"
   ],
   "answer_index": 3,
@@ -455,9 +455,9 @@
   "question": "A membrane that is too fluid loses its:",
   "options": [
    "Barrier function and its selectivity",
-   "Protein content inside the bilayer",
+   "Net charge on its own outer surface",
    "Water content inside the lipid layer",
-   "Net charge on its own outer surface"
+   "Protein content inside the bilayer"
   ],
   "answer_index": 0,
   "explanation": "A leaky layer no longer keeps ions apart.",
@@ -470,8 +470,8 @@
   "difficulty": "medium",
   "question": "Cholesterol fits into the bilayer with its:",
   "options": [
-   "tail in the water",
    "sugar in the core",
+   "tail in the water",
    "ring near the heads",
    "a charge at the core"
   ],
@@ -487,9 +487,9 @@
   "question": "Spectrin in the red cell membrane forms a:",
   "options": [
    "A supporting mesh under the membrane",
+   "A sugar coat over the outer surface",
    "A channel that passes the sodium ions",
-   "A second lipid layer inside the cell",
-   "A sugar coat over the outer surface"
+   "A second lipid layer inside the cell"
   ],
   "answer_index": 0,
   "explanation": "The mesh keeps the cell shape.",
@@ -502,10 +502,10 @@
   "difficulty": "medium",
   "question": "Glycolipids of the outer leaflet face the:",
   "options": [
-   "Cytoskeleton inside the cell wall",
-   "Outside of the cell and its fluid",
    "Lipid core of the bilayer itself",
-   "Inside of the cell and its cytosol"
+   "Outside of the cell and its fluid",
+   "Inside of the cell and its cytosol",
+   "Cytoskeleton inside the cell wall"
   ],
   "answer_index": 1,
   "explanation": "Their sugars point into the surroundings.",
@@ -536,8 +536,8 @@
   "options": [
    "Whole organs and their own function",
    "Pure lipid layers in the laboratory",
-   "Bone strength in the limbs of animals",
-   "Blood flow inside the large blood vessels"
+   "Blood flow inside the large blood vessels",
+   "Bone strength in the limbs of animals"
   ],
   "answer_index": 1,
   "explanation": "It is an artificial bilayer for measurements.",
@@ -550,9 +550,9 @@
   "difficulty": "medium",
   "question": "The transition temperature of a membrane rises when its chains are:",
   "options": [
-   "Short and sharply bent along the chain",
-   "Long and fully saturated in the chain",
    "Charged along the whole of their length",
+   "Long and fully saturated in the chain",
+   "Short and sharply bent along the chain",
    "Hydrated by the water molecules around"
   ],
   "answer_index": 1,
@@ -566,9 +566,9 @@
   "difficulty": "medium",
   "question": "Membrane domains differ from the rest of the bilayer in their:",
   "options": [
-   "pressure",
-   "salt level",
    "water content",
+   "salt level",
+   "pressure",
    "lipid mix"
   ],
   "answer_index": 3,
@@ -582,10 +582,10 @@
   "difficulty": "medium",
   "question": "An anchor protein holds the membrane to the:",
   "options": [
-   "mitochondrion",
+   "ribosome",
    "nucleus",
    "cytoskeleton",
-   "ribosome"
+   "mitochondrion"
   ],
   "answer_index": 2,
   "explanation": "It ties the bilayer to inner filaments.",
@@ -598,10 +598,10 @@
   "difficulty": "medium",
   "question": "A lipid with no net charge on its head group is:",
   "options": [
+   "A basic head that carries a charge",
    "Ionic and carrying a full charge",
-   "Acidic and negatively charged",
    "Neutral in its overall charge",
-   "A basic head that carries a charge"
+   "Acidic and negatively charged"
   ],
   "answer_index": 2,
   "explanation": "Equal opposite charges leave it neutral.",
@@ -630,9 +630,9 @@
   "difficulty": "medium",
   "question": "Membrane fusion requires the two bilayers to come within:",
   "options": [
+   "a few metres",
    "a whole millimetre",
    "a micrometre",
-   "a few metres",
    "a few nanometres"
   ],
   "answer_index": 3,
@@ -662,10 +662,10 @@
   "difficulty": "hard",
   "question": "Burying a polar group in the bilayer core costs energy, which is why membranes:",
   "options": [
-   "Stay flat and not bend in it",
+   "Need many enzymes in order to be made",
    "Self assemble in water without help",
-   "Carry a net charge on the surface",
-   "Need many enzymes in order to be made"
+   "Stay flat and not bend in it",
+   "Carry a net charge on the surface"
   ],
   "answer_index": 1,
   "explanation": "Lipids arrange themselves to hide their tails.",
@@ -695,9 +695,9 @@
   "question": "Adding cholesterol above the transition temperature makes a membrane:",
   "options": [
    "less fluid",
-   "more fluid",
    "more polar",
-   "thicker"
+   "thicker",
+   "more fluid"
   ],
   "answer_index": 0,
   "explanation": "The rigid rings restrain chain motion.",
@@ -710,10 +710,10 @@
   "difficulty": "hard",
   "question": "A lipid raft resists detergent because its chains are:",
   "options": [
-   "Charged along the whole of the chain",
+   "Freely moving about in the bilayer",
    "Tightly packed with each other",
-   "Short and sharply bent at the end",
-   "Freely moving about in the bilayer"
+   "Charged along the whole of the chain",
+   "Short and sharply bent at the end"
   ],
   "answer_index": 1,
   "explanation": "Packed saturated chains hold together.",
@@ -727,9 +727,9 @@
   "question": "The main evidence that membrane proteins move is that labelled proteins:",
   "options": [
    "Mix on fusion of two cells",
+   "Change their size when labelled",
    "Stay fixed in the same place",
-   "Lose their charge on the surface",
-   "Change their size when labelled"
+   "Lose their charge on the surface"
   ],
   "answer_index": 0,
   "explanation": "Labels from two cells spread into one patch.",
@@ -742,9 +742,9 @@
   "difficulty": "hard",
   "question": "A cell keeps its membrane fluid in the cold by:",
   "options": [
-   "Adding saturated lipid chains",
-   "Adding unsaturated lipid chains",
    "Raising the pH inside the cell",
+   "Adding unsaturated lipid chains",
+   "Adding saturated lipid chains",
    "Removing the sterols"
   ],
   "answer_index": 1,
@@ -774,8 +774,8 @@
   "difficulty": "hard",
   "question": "Membrane curvature costs energy because it:",
   "options": [
-   "Bends the inner layer and nothing else",
    "Adds a net charge to the bilayer surface",
+   "Bends the inner layer and nothing else",
    "Removes water from the bilayer surface",
    "Stretches the outer layer of the bilayer"
   ],
@@ -791,9 +791,9 @@
   "question": "A protein that spans the bilayer keeps its charged groups:",
   "options": [
    "At the two surfaces",
+   "Replaced by sugar chains",
    "Removed from the protein",
-   "In the hydrophobic core",
-   "Replaced by sugar chains"
+   "In the hydrophobic core"
   ],
   "answer_index": 0,
   "explanation": "Charge belongs in water, not in oil.",
@@ -806,9 +806,9 @@
   "difficulty": "easy",
   "question": "Simple diffusion across a membrane:",
   "options": [
-   "Moves against the concentration gradient",
    "Requires ATP hydrolysis by a pump",
    "Requires a carrier protein in it",
+   "Moves against the concentration gradient",
    "Needs no carrier protein and no energy"
   ],
   "answer_index": 3,
@@ -822,9 +822,9 @@
   "difficulty": "easy",
   "question": "Facilitated diffusion requires:",
   "options": [
-   "Energy but no carrier protein in it",
-   "Neither a protein nor any energy",
    "A pump protein that uses ATP hydrolysis",
+   "Neither a protein nor any energy",
+   "Energy but no carrier protein in it",
    "A carrier protein but no energy input"
   ],
   "answer_index": 3,
@@ -838,10 +838,10 @@
   "difficulty": "easy",
   "question": "Active transport is characterized by:",
   "options": [
-   "Movement down a concentration gradient",
+   "Free movement of water across the membrane",
    "Uphill movement driven by metabolic energy",
-   "Movement without any protein",
-   "Free movement of water across the membrane"
+   "Movement down a concentration gradient",
+   "Movement without any protein"
   ],
   "answer_index": 1,
   "explanation": "The cell spends energy to move substances uphill.",
@@ -855,8 +855,8 @@
   "question": "Primary active transport uses energy directly from:",
   "options": [
    "A concentration gradient across it",
-   "Heat from the surrounding medium there",
    "Light absorbed by the pump protein",
+   "Heat from the surrounding medium there",
    "ATP hydrolysis at the pump protein"
   ],
   "answer_index": 3,
@@ -870,8 +870,8 @@
   "difficulty": "easy",
   "question": "Secondary active transport is driven by:",
   "options": [
-   "ATP hydrolysis at the transporter protein",
    "Random thermal motion of the solute",
+   "ATP hydrolysis at the transporter protein",
    "The electrochemical gradient",
    "Water flow through the membrane channels"
   ],
@@ -886,9 +886,9 @@
   "difficulty": "easy",
   "question": "In symport, the transported substances move:",
   "options": [
+   "In opposite directions across the membrane",
    "One inward and the other outward together",
    "Down their own gradients with no carrier",
-   "In opposite directions across the membrane",
    "Both across the membrane in the same direction"
   ],
   "answer_index": 3,
@@ -902,10 +902,10 @@
   "difficulty": "easy",
   "question": "In antiport, the transported substances move:",
   "options": [
-   "Out of the cell and not back into it",
+   "Into the cell and not back out of it",
    "In the same direction across the membrane",
    "In opposite directions across the membrane",
-   "Into the cell and not back out of it"
+   "Out of the cell and not back into it"
   ],
   "answer_index": 2,
   "explanation": "One enters while the other leaves.",
@@ -918,9 +918,9 @@
   "difficulty": "easy",
   "question": "A uniport transports:",
   "options": [
-   "Water molecules across the membrane",
-   "Two substances in opposite directions",
    "Two substances in the same direction",
+   "Two substances in opposite directions",
+   "Water molecules across the membrane",
    "A single substance in one direction"
   ],
   "answer_index": 3,
@@ -951,9 +951,9 @@
   "question": "An ion channel allows ions to cross by:",
   "options": [
    "Opening a water filled pore in the bilayer",
-   "Binding the ion and flipping it across",
    "Hydrolysing ATP at the channel protein",
-   "Endocytosis of the surrounding fluid phase"
+   "Endocytosis of the surrounding fluid phase",
+   "Binding the ion and flipping it across"
   ],
   "answer_index": 0,
   "explanation": "The pore provides a selective pathway.",
@@ -966,9 +966,9 @@
   "difficulty": "easy",
   "question": "A carrier protein transports a solute by:",
   "options": [
-   "Splitting the solute into two smaller parts",
-   "Fusing with the plasma membrane itself",
    "Opening a permanent water filled pore",
+   "Fusing with the plasma membrane itself",
+   "Splitting the solute into two smaller parts",
    "Binding it and changing its conformation"
   ],
   "answer_index": 3,
@@ -982,8 +982,8 @@
   "difficulty": "easy",
   "question": "Membrane potential is defined as:",
   "options": [
-   "The pH difference between the two sides",
    "The osmotic pressure inside the whole cell",
+   "The pH difference between the two sides",
    "The charge difference across the membrane",
    "The rate of diffusion across the membrane"
   ],
@@ -1014,10 +1014,10 @@
   "difficulty": "easy",
   "question": "Hyperpolarization of a cell membrane means the membrane potential becomes:",
   "options": [
-   "Zero across the membrane at rest",
-   "More negative than it was at rest",
    "Less negative than it was at rest",
-   "Positive inside the cell at rest"
+   "More negative than it was at rest",
+   "Positive inside the cell at rest",
+   "Zero across the membrane at rest"
   ],
   "answer_index": 1,
   "explanation": "The interior becomes more negative.",
@@ -1030,9 +1030,9 @@
   "difficulty": "easy",
   "question": "The equilibrium potential for an ion is the membrane potential at which:",
   "options": [
-   "ATP is fully consumed by the pump",
-   "All the ions cross the membrane freely",
    "The ion stops moving across",
+   "ATP is fully consumed by the pump",
+   "The ions cross the membrane freely",
    "The net flux of that ion is zero"
   ],
   "answer_index": 3,
@@ -1046,8 +1046,8 @@
   "difficulty": "easy",
   "question": "The Nernst equation is used to calculate:",
   "options": [
-   "The rate of water osmosis across it",
    "The ATP yield of one pump cycle",
+   "The rate of water osmosis across it",
    "The equilibrium voltage for one ion",
    "The thickness of the membrane itself"
   ],
@@ -1063,8 +1063,8 @@
   "question": "The Goldman equation is used to calculate:",
   "options": [
    "The potential from several permeant ions",
-   "The osmotic pressure inside the cell",
    "The diffusion coefficient of one ion",
+   "The osmotic pressure inside the cell",
    "The surface tension of the bilayer"
   ],
   "answer_index": 0,
@@ -1078,9 +1078,9 @@
   "difficulty": "easy",
   "question": "Aquaporins are membrane proteins that transport:",
   "options": [
-   "Proteins out of the cell membrane",
    "Sodium ions across the cell membrane",
    "Glucose into the cell cytoplasm",
+   "Proteins out of the cell membrane",
    "Water molecules across the membrane"
   ],
   "answer_index": 3,
@@ -1095,9 +1095,9 @@
   "question": "The electrochemical gradient for an ion depends on:",
   "options": [
    "Its size and its hydrated radius in water",
-   "Its concentration on the inner side of it",
+   "The membrane potential that acts on its own",
    "Its concentration on both sides and the voltage",
-   "The membrane potential that acts on its own"
+   "Its concentration on the inner side of it"
   ],
   "answer_index": 2,
   "explanation": "Chemical and electrical forces act together.",
@@ -1110,10 +1110,10 @@
   "difficulty": "easy",
   "question": "Endocytosis is the process by which a cell:",
   "options": [
-   "Divides its nucleus into two parts",
+   "Releases material by vesicle fusion",
    "Takes material in by infolding",
    "Pumps ions outward using the ATP",
-   "Releases material by vesicle fusion"
+   "Divides its nucleus into two parts"
   ],
   "answer_index": 1,
   "explanation": "The membrane folds inward to form a vesicle.",
@@ -1128,8 +1128,8 @@
   "options": [
    "Both against their own concentration gradients",
    "Both down their own concentration gradients",
-   "Both without any use of metabolic energy",
-   "Sodium into the cell and potassium out of it"
+   "Sodium into the cell and potassium out of it",
+   "Both without any use of metabolic energy"
   ],
   "answer_index": 0,
   "explanation": "ATP energy drives both ions uphill.",
@@ -1143,9 +1143,9 @@
   "question": "The sodium potassium pump is called electrogenic because it:",
   "options": [
    "Moves unequal numbers of positive charges",
-   "Moves negatively charged ions across it",
    "Moves equal numbers of charges in and out",
-   "Moves no charge across the membrane"
+   "Moves no charge across the membrane",
+   "Moves negatively charged ions across it"
   ],
   "answer_index": 0,
   "explanation": "The imbalance contributes to the membrane potential.",
@@ -1158,9 +1158,9 @@
   "difficulty": "medium",
   "question": "Intestinal glucose uptake driven by the sodium gradient is an example of:",
   "options": [
-   "Primary active transport using ATP directly",
    "Osmosis of water that follows the solute",
    "Simple diffusion through the lipid bilayer",
+   "Primary active transport using ATP directly",
    "Secondary active transport with a carrier"
   ],
   "answer_index": 3,
@@ -1174,8 +1174,8 @@
   "difficulty": "medium",
   "question": "The sodium calcium exchanger works by:",
   "options": [
-   "Simple diffusion through a membrane pore",
    "Symport driven directly by ATP energy",
+   "Simple diffusion through a membrane pore",
    "Antiport driven by the sodium gradient",
    "Endocytosis of the calcium ions there"
   ],
@@ -1190,10 +1190,10 @@
   "difficulty": "medium",
   "question": "Voltage gated channels open when:",
   "options": [
-   "Water enters the channel pore",
    "A ligand binds to the channel",
+   "The cell membrane is stretched hard",
    "The voltage crosses a set value",
-   "The cell membrane is stretched hard"
+   "Water enters the channel pore"
   ],
   "answer_index": 2,
   "explanation": "The voltage sensor responds to depolarization.",
@@ -1206,9 +1206,9 @@
   "difficulty": "medium",
   "question": "Ligand gated channels open when:",
   "options": [
-   "The membrane is stretched hard",
-   "Its ligand binds to the channel",
    "The membrane potential changes",
+   "Its ligand binds to the channel",
+   "The membrane is stretched hard",
    "ATP is hydrolysed by the channel"
   ],
   "answer_index": 1,
@@ -1222,10 +1222,10 @@
   "difficulty": "medium",
   "question": "The resting membrane potential of most cells is closest to the equilibrium potential of:",
   "options": [
-   "Chloride ions across the membrane",
-   "Potassium ions across the membrane",
    "Sodium ions across the membrane",
-   "Calcium ions across the membrane"
+   "Potassium ions across the membrane",
+   "Calcium ions across the membrane",
+   "Chloride ions across the membrane"
   ],
   "answer_index": 1,
   "explanation": "Potassium permeability dominates at rest.",
@@ -1238,10 +1238,10 @@
   "difficulty": "medium",
   "question": "The rapid upstroke of an action potential is caused by:",
   "options": [
-   "Chloride efflux out of the cell",
+   "Potassium entry through open channels",
    "Sodium entry through open channels",
-   "Calcium release from internal stores",
-   "Potassium entry through open channels"
+   "Chloride efflux out of the cell",
+   "Calcium release from internal stores"
   ],
   "answer_index": 1,
   "explanation": "Sodium influx makes the interior less negative.",
@@ -1254,9 +1254,9 @@
   "difficulty": "medium",
   "question": "Repolarization of the membrane is caused mainly by:",
   "options": [
-   "Chloride entry into the cell body",
    "Sodium influx into the cell body",
    "Calcium influx into the cell body",
+   "Chloride entry into the cell body",
    "Potassium efflux out of the cell"
   ],
   "answer_index": 3,
@@ -1271,9 +1271,9 @@
   "question": "The threshold of an excitable cell is:",
   "options": [
    "The voltage at which the cell fires",
-   "The peak of the action potential",
+   "The resting potential of the cell",
    "The equilibrium potential of sodium",
-   "The resting potential of the cell"
+   "The peak of the action potential"
   ],
   "answer_index": 0,
   "explanation": "Reaching it opens enough voltage gated channels.",
@@ -1286,10 +1286,10 @@
   "difficulty": "medium",
   "question": "Aquaporins increase water permeability without:",
   "options": [
-   "Changing their own shape in it",
+   "Using any ATP for the transport itself",
    "Allowing any water to pass through it",
    "Allowing ions to pass through the pore",
-   "Using any ATP for the transport itself"
+   "Changing their own shape in it"
   ],
   "answer_index": 2,
   "explanation": "The pore is selective for water.",
@@ -1303,9 +1303,9 @@
   "question": "Receptor mediated endocytosis is characterized by:",
   "options": [
    "Uptake of ligands bound to receptors",
+   "Release of vesicle contents out",
    "Random engulfment of the fluid",
-   "Ion pumping across the membrane",
-   "Release of vesicle contents out"
+   "Ion pumping across the membrane"
   ],
   "answer_index": 0,
   "explanation": "Binding concentrates the ligand before internalization.",
@@ -1318,9 +1318,9 @@
   "difficulty": "medium",
   "question": "The selectivity filter of an ion channel works by:",
   "options": [
-   "Using ATP to pull the ions inside",
    "Changing the membrane potential value",
-   "Blocking all of the charged particles",
+   "Blocking the charged particles",
+   "Using ATP to pull the ions inside",
    "Coordinating the ion along the pore"
   ],
   "answer_index": 3,
@@ -1334,10 +1334,10 @@
   "difficulty": "medium",
   "question": "Primary active transport pumps consume ATP because they:",
   "options": [
-   "Move solutes down their own gradients fast",
+   "Transport water across the lipid bilayer",
    "Move solutes uphill against their gradients",
    "Open pores that let solutes pass down it",
-   "Transport water across the lipid bilayer"
+   "Move solutes down their own gradients fast"
   ],
   "answer_index": 1,
   "explanation": "Uphill movement requires free energy.",
@@ -1366,10 +1366,10 @@
   "difficulty": "medium",
   "question": "Electrochemical equilibrium for an ion exists when:",
   "options": [
-   "The pump stops working inside the cell",
    "The ion concentration is zero everywhere",
+   "The membrane is impermeable to the ion",
    "The two driving forces cancel each other",
-   "The membrane is impermeable to the ion"
+   "The pump stops working inside the cell"
   ],
   "answer_index": 2,
   "explanation": "Net flux becomes zero at equilibrium.",
@@ -1383,9 +1383,9 @@
   "question": "Intracellular proteins contribute to the membrane potential because they:",
   "options": [
    "Carry a fixed negative charge on them",
-   "Are neutral inside the cell cytoplasm",
+   "Cross the membrane freely in and out of it",
    "Hydrolyse ATP for the cell pumps there",
-   "Cross the membrane freely in and out of it"
+   "Are neutral inside the cell cytoplasm"
   ],
   "answer_index": 0,
   "explanation": "Fixed charges affect the distribution of permeant ions.",
@@ -1399,9 +1399,9 @@
   "question": "If the sodium potassium pump fails, the cell tends to:",
   "options": [
    "Swell as ions and water enter",
-   "Keep its volume as before",
+   "Lose its membrane",
    "Shrink as water leaves the cell",
-   "Lose its membrane"
+   "Keep its volume as before"
   ],
   "answer_index": 0,
   "explanation": "Loss of ion gradients allows water to follow solutes inward.",
@@ -1414,10 +1414,10 @@
   "difficulty": "medium",
   "question": "Facilitated diffusion of glucose into cells is characterized by:",
   "options": [
-   "Free movement through the lipid",
-   "Specificity and saturation",
    "The use of ATP by a carrier",
-   "Movement against the gradient"
+   "Specificity and saturation",
+   "Movement against the gradient",
+   "Free movement through the lipid"
   ],
   "answer_index": 1,
   "explanation": "Carrier proteins show specificity and a maximum rate.",
@@ -1447,8 +1447,8 @@
   "question": "The Nernst equation predicts that the equilibrium potential shifts when:",
   "options": [
    "The ion's concentration ratio changes",
-   "The membrane thickness changes slightly",
    "The shape of the whole cell changes",
+   "The membrane thickness changes slightly",
    "The ATP level inside the cell changes"
   ],
   "answer_index": 0,
@@ -1463,9 +1463,9 @@
   "question": "The Goldman equation is needed rather than the Nernst equation because real membranes:",
   "options": [
    "Contain no ion channels in their lipids",
-   "Are permeable to one ion and no other",
+   "Have no resting potential across them",
    "Are permeable to several ions together",
-   "Have no resting potential across them"
+   "Are permeable to one ion and no other"
   ],
   "answer_index": 2,
   "explanation": "It weights each ion by its relative permeability.",
@@ -1495,9 +1495,9 @@
   "question": "Potassium dominates the resting potential because at rest the membrane:",
   "options": [
    "Is far more permeable to potassium",
-   "Has no ion channels in its lipid",
+   "Is impermeable to potassium",
    "Contains no sodium ions inside it",
-   "Is impermeable to potassium"
+   "Has no ion channels in its lipid"
   ],
   "answer_index": 0,
   "explanation": "Relative permeability determines the weighting.",
@@ -1510,10 +1510,10 @@
   "difficulty": "hard",
   "question": "Secondary active transport can move a solute against its gradient because:",
   "options": [
-   "The membrane is leaky to that solute",
-   "Another ion's downhill flow is coupled",
    "Water carries the solute along with it",
-   "The transporter hydrolyses ATP directly"
+   "Another ion's downhill flow is coupled",
+   "The transporter hydrolyses ATP directly",
+   "The membrane is leaky to that solute"
   ],
   "answer_index": 1,
   "explanation": "The two movements are coupled in one protein.",
@@ -1527,8 +1527,8 @@
   "question": "Pump failure leads to cell swelling because:",
   "options": [
    "Proteins leave the cell through pores",
-   "The membrane becomes rigid and thick",
    "Water is actively pumped into the cell",
+   "The membrane becomes rigid and thick",
    "Trapped ions inside draw water in"
   ],
   "answer_index": 3,
@@ -1558,10 +1558,10 @@
   "difficulty": "hard",
   "question": "An ion's equilibrium potential can have the opposite sign to the resting potential because:",
   "options": [
-   "The membrane has no ion channels in it",
-   "Its gradient needs an opposing voltage",
    "The ions carry no charge in the cell",
-   "All of the ions are distributed equally"
+   "Its gradient needs an opposing voltage",
+   "The membrane has no ion channels in it",
+   "The ions are distributed equally"
   ],
   "answer_index": 1,
   "explanation": "The sign follows the direction needed to balance diffusion.",
@@ -1606,10 +1606,10 @@
   "difficulty": "easy",
   "question": "Dendrites of a neuron mainly:",
   "options": [
-   "Store the neurotransmitters inside vesicles",
+   "Produce myelin sheaths around the whole axon",
    "Receive signals from other neurons at synapses",
    "Transmit the signals out to the muscle fibres",
-   "Produce myelin sheaths around the whole axon"
+   "Store the neurotransmitters inside vesicles"
   ],
   "answer_index": 1,
   "explanation": "They are the input region of the neuron.",
@@ -1622,9 +1622,9 @@
   "difficulty": "easy",
   "question": "The axon of a neuron functions mainly to:",
   "options": [
-   "Store calcium ions inside the terminal",
    "Synthesize myelin around the whole nerve",
    "Receive synaptic input from many cells",
+   "Store calcium ions inside the terminal",
    "Conduct impulses away from the cell body"
   ],
   "answer_index": 3,
@@ -1654,9 +1654,9 @@
   "difficulty": "easy",
   "question": "Nodes of Ranvier are:",
   "options": [
-   "Dendritic spines along the whole cell body",
-   "Synaptic vesicles stored inside the terminal",
    "Regions where the myelin is unusually thick",
+   "Synaptic vesicles stored inside the terminal",
+   "Dendritic spines along the whole cell body",
    "Gaps in the myelin sheath of the axon"
   ],
   "answer_index": 3,
@@ -1670,10 +1670,10 @@
   "difficulty": "easy",
   "question": "Saltatory conduction means the action potential:",
   "options": [
-   "Stops at each node along the whole axon",
    "Travels continuously along the membrane",
+   "Moves backward along the whole axon length",
    "Jumps from one node of Ranvier to the next",
-   "Moves backward along the whole axon length"
+   "Stops at each node along the whole axon"
   ],
   "answer_index": 2,
   "explanation": "Conduction is faster because it is discontinuous.",
@@ -1686,8 +1686,8 @@
   "difficulty": "easy",
   "question": "An action potential is:",
   "options": [
-   "A permanent depolarization of the cell",
    "A slow change in the volume of the cell",
+   "A permanent depolarization of the cell",
    "A rapid propagated voltage transient",
    "A change in the pH of the cytoplasm"
   ],
@@ -1702,10 +1702,10 @@
   "difficulty": "easy",
   "question": "The resting membrane potential of a neuron is:",
   "options": [
-   "Constantly changing at random in the cell",
    "Zero across the whole membrane of the cell",
+   "Positive inside the cell relative to outside",
    "Negative inside the cell relative to outside",
-   "Positive inside the cell relative to outside"
+   "Constantly changing at random in the cell"
   ],
   "answer_index": 2,
   "explanation": "The interior is negative at rest.",
@@ -1734,10 +1734,10 @@
   "difficulty": "easy",
   "question": "The refractory period is the time during which:",
   "options": [
-   "No ions can move across the membrane",
    "The membrane is fully at its rest again",
+   "The neuron is dead and does not fire again",
    "A second impulse cannot easily be fired",
-   "The neuron is dead and does not fire again"
+   "No ions can move across the membrane"
   ],
   "answer_index": 2,
   "explanation": "It follows an action potential.",
@@ -1750,10 +1750,10 @@
   "difficulty": "easy",
   "question": "At a neuronal junction, a synapse is:",
   "options": [
-   "The axon hillock of the whole nerve cell",
+   "The nucleus inside a single nerve neuron",
    "The junction where two neurons communicate",
    "The myelin sheath that wraps the axon",
-   "The nucleus inside a single nerve neuron"
+   "The axon hillock of the whole nerve cell"
   ],
   "answer_index": 1,
   "explanation": "Signals are transmitted across this junction.",
@@ -1767,9 +1767,9 @@
   "question": "A neurotransmitter is:",
   "options": [
    "A chemical that carries the signal across",
-   "A structural protein of the myelin sheath",
    "A membrane lipid inside the synapse",
-   "An ion channel that crosses the membrane"
+   "An ion channel that crosses the membrane",
+   "A structural protein of the myelin sheath"
   ],
   "answer_index": 0,
   "explanation": "It carries information across the synaptic cleft.",
@@ -1783,9 +1783,9 @@
   "question": "The synaptic cleft is:",
   "options": [
    "The gap between the two membranes",
-   "The myelin sheath around the axon",
+   "The cell body of the whole neuron",
    "The interior space of the axon",
-   "The cell body of the whole neuron"
+   "The myelin sheath around the axon"
   ],
   "answer_index": 0,
   "explanation": "Neurotransmitter diffuses across this gap.",
@@ -1798,9 +1798,9 @@
   "difficulty": "easy",
   "question": "An excitatory postsynaptic potential is:",
   "options": [
-   "A hyperpolarization that makes firing unlikely",
    "An action potential of the muscle fibres",
    "A resting potential of the whole membrane",
+   "A hyperpolarization that makes firing unlikely",
    "A depolarization that makes firing more likely"
   ],
   "answer_index": 3,
@@ -1816,8 +1816,8 @@
   "options": [
    "A contraction of the muscle fibre itself",
    "A hyperpolarization that makes firing unlikely",
-   "An action potential of the whole nerve cell",
-   "A depolarization that makes firing more likely"
+   "A depolarization that makes firing more likely",
+   "An action potential of the whole nerve cell"
   ],
   "answer_index": 1,
   "explanation": "It moves the membrane away from threshold.",
@@ -1830,8 +1830,8 @@
   "difficulty": "easy",
   "question": "An excitatory synapse is one whose transmitter:",
   "options": [
-   "Blocks all of the channels in the membrane",
    "Has no effect on the postsynaptic cell",
+   "Blocks the channels in the membrane",
    "Hyperpolarizes the postsynaptic membrane",
    "Depolarizes the postsynaptic membrane"
   ],
@@ -1846,10 +1846,10 @@
   "difficulty": "easy",
   "question": "An inhibitory synapse is one whose transmitter:",
   "options": [
-   "Causes an action potential in the cell",
-   "Hyperpolarizes the postsynaptic membrane",
    "Increases the permeability to nothing",
-   "Depolarizes the postsynaptic membrane"
+   "Hyperpolarizes the postsynaptic membrane",
+   "Depolarizes the postsynaptic membrane",
+   "Causes an action potential in the cell"
   ],
   "answer_index": 1,
   "explanation": "Hyperpolarization opposes firing.",
@@ -1862,10 +1862,10 @@
   "difficulty": "easy",
   "question": "Conduction velocity of a nerve fibre is the:",
   "options": [
-   "Amplitude of the action potential",
-   "Speed of the travelling impulse",
    "Duration of the refractory period",
-   "Frequency of the action potentials"
+   "Speed of the travelling impulse",
+   "Frequency of the action potentials",
+   "Amplitude of the action potential"
   ],
   "answer_index": 1,
   "explanation": "It is usually expressed as a distance per unit time.",
@@ -1878,10 +1878,10 @@
   "difficulty": "easy",
   "question": "An action potential is described as all or none because:",
   "options": [
+   "It not reaches the threshold in a neuron",
    "It occurs in muscle fibres and not in nerves",
-   "It varies continuously with the stimulus",
    "Its size is fixed once threshold is reached",
-   "It not reaches the threshold in a neuron"
+   "It varies continuously with the stimulus"
   ],
   "answer_index": 2,
   "explanation": "The response is stereotyped once initiated.",
@@ -1894,9 +1894,9 @@
   "difficulty": "easy",
   "question": "Increasing the diameter of an axon generally:",
   "options": [
-   "Decreases the conduction velocity",
    "Has no effect on conduction",
    "Stops the conduction",
+   "Decreases the conduction velocity",
    "Increases the conduction velocity"
   ],
   "answer_index": 3,
@@ -1926,10 +1926,10 @@
   "difficulty": "medium",
   "question": "Myelin increases conduction velocity because it:",
   "options": [
-   "Increases the diameter of the axon",
-   "Blocks all ion channels permanently",
+   "Increases the membrane capacitance",
+   "Blocks ion channels permanently",
    "Lowers capacitance and limits leak",
-   "Increases the membrane capacitance"
+   "Increases the diameter of the axon"
   ],
   "answer_index": 2,
   "explanation": "Current flows further before the membrane charges.",
@@ -1943,9 +1943,9 @@
   "question": "Demyelinating disease slows nerve conduction because:",
   "options": [
    "The refractory period becomes shorter",
-   "More sodium channels appear in it",
+   "The axon becomes much wider than before",
    "Current leaks out of the axon there",
-   "The axon becomes much wider than before"
+   "More sodium channels appear in it"
   ],
   "answer_index": 2,
   "explanation": "Loss of insulation degrades cable properties.",
@@ -1959,9 +1959,9 @@
   "question": "The absolute refractory period occurs because:",
   "options": [
    "The sodium channels are inactivated",
+   "Potassium channels are still closed",
    "The membrane is strongly hyperpolarized",
-   "ATP is fully exhausted in the cell",
-   "Potassium channels are still closed"
+   "ATP is fully exhausted in the cell"
   ],
   "answer_index": 0,
   "explanation": "Inactivated channels cannot reopen immediately.",
@@ -1976,8 +1976,8 @@
   "options": [
    "A stronger stimulus can fire the cell",
    "No stimulus can trigger an impulse",
-   "The membrane is still fully depolarized",
-   "The membrane is at its resting state"
+   "The membrane is at its resting state",
+   "The membrane is still fully depolarized"
   ],
   "answer_index": 0,
   "explanation": "Some channels have recovered from inactivation.",
@@ -1990,9 +1990,9 @@
   "difficulty": "medium",
   "question": "Synaptic transmission involves a delay because:",
   "options": [
-   "The axon is too long for the signal",
    "Myelin slows the signal down a lot",
    "The ions move too fast in the cleft",
+   "The axon is too long for the signal",
    "The transmitter must diffuse across"
   ],
   "answer_index": 3,
@@ -2006,8 +2006,8 @@
   "difficulty": "medium",
   "question": "Neurotransmitter release from the presynaptic terminal requires:",
   "options": [
-   "Potassium entry into the terminal",
    "Chloride entry into the terminal",
+   "Potassium entry into the terminal",
    "Calcium entry into the terminal",
    "Sodium efflux out of the terminal"
   ],
@@ -2023,9 +2023,9 @@
   "question": "The action of acetylcholine at a synapse is terminated mainly by:",
   "options": [
    "Enzymatic breakdown in the synaptic cleft",
-   "Binding to the myelin sheath around it",
+   "Reuptake into the presynaptic axon terminal",
    "Diffusion into the bloodstream nearby",
-   "Reuptake into the presynaptic axon terminal"
+   "Binding to the myelin sheath around it"
   ],
   "answer_index": 0,
   "explanation": "Cholinesterase hydrolyses the transmitter.",
@@ -2038,10 +2038,10 @@
   "difficulty": "medium",
   "question": "An excitatory postsynaptic potential is produced by:",
   "options": [
-   "Closing all of the channels in the membrane",
-   "Opening channels that let positive charge enter",
    "Blocking the sodium pump of the whole membrane",
-   "Opening channels that let positive charge leave"
+   "Opening channels that let positive charge enter",
+   "Opening channels that let positive charge leave",
+   "Closing the channels in the membrane"
   ],
   "answer_index": 1,
   "explanation": "Net inward positive current depolarizes the membrane.",
@@ -2054,9 +2054,9 @@
   "difficulty": "medium",
   "question": "Spatial summation refers to:",
   "options": [
-   "Combining potentials from one synapse in time",
    "Summing the refractory periods of the axons",
    "Summing the action potential amplitudes",
+   "Combining potentials from one synapse in time",
    "Adding the inputs from different synapses"
   ],
   "answer_index": 3,
@@ -2072,8 +2072,8 @@
   "options": [
    "Adding successive potentials from one synapse",
    "Summing the refractory periods of the axons",
-   "Combining potentials from several synapses",
-   "Adding the action potentials all together"
+   "Adding the action potentials together",
+   "Combining potentials from several synapses"
   ],
   "answer_index": 0,
   "explanation": "Rapid repeated input builds up the potential.",
@@ -2088,8 +2088,8 @@
   "options": [
    "How thick the myelin sheath around it is",
    "How far a potential change spreads",
-   "How fast the fibre conducts impulses",
-   "How long an action potential lasts in it"
+   "How long an action potential lasts in it",
+   "How fast the fibre conducts impulses"
   ],
   "answer_index": 1,
   "explanation": "It describes the decay of a steady signal with distance.",
@@ -2103,9 +2103,9 @@
   "question": "The time constant of a membrane indicates:",
   "options": [
    "How fast the membrane voltage reacts",
-   "How fast the axon conducts impulses",
+   "How long the refractory period lasts",
    "How far the signal spreads along it",
-   "How long the refractory period lasts"
+   "How fast the axon conducts impulses"
   ],
   "answer_index": 0,
   "explanation": "It depends on membrane resistance and capacitance.",
@@ -2120,8 +2120,8 @@
   "options": [
    "Myelinated axons jumping between nodes",
    "Unmyelinated axons along their length",
-   "Muscle fibres at the motor end plate",
-   "Dendrites of the sensory nerve cells"
+   "Dendrites of the sensory nerve cells",
+   "Muscle fibres at the motor end plate"
   ],
   "answer_index": 1,
   "explanation": "Every patch of membrane generates the potential.",
@@ -2134,8 +2134,8 @@
   "difficulty": "medium",
   "question": "A compound action potential recorded from a whole nerve:",
   "options": [
+   "Has a fixed amplitude in the whole nerve",
    "Comes from a single axon inside the nerve",
-   "Has a fixed amplitude in every whole nerve",
    "Is identical in shape and in size",
    "Is the sum of the potentials"
   ],
@@ -2150,10 +2150,10 @@
   "difficulty": "medium",
   "question": "Quantal release of neurotransmitter means that transmitter is:",
   "options": [
-   "Released continuously and evenly over time",
+   "Not released at the synapse",
    "Released in packets from the vesicles",
    "Released once per neuron in its life",
-   "Not released at the synapse"
+   "Released continuously and evenly over time"
   ],
   "answer_index": 1,
   "explanation": "Release occurs in multiples of a basic unit.",
@@ -2168,8 +2168,8 @@
   "options": [
    "Acetylcholine acting on the receptors",
    "Noradrenaline acting on the receptors",
-   "Potassium efflux out of the muscle",
-   "Direct current flow from the nerve"
+   "Direct current flow from the nerve",
+   "Potassium efflux out of the muscle"
   ],
   "answer_index": 0,
   "explanation": "The transmitter opens cation channels in the muscle membrane.",
@@ -2182,10 +2182,10 @@
   "difficulty": "medium",
   "question": "Electrical synapses differ from chemical synapses in that they:",
   "options": [
-   "Does not transmit any signals",
-   "Use gap junctions between the cells",
    "Use neurotransmitters inside the cleft",
-   "Have a long synaptic delay in them"
+   "Use gap junctions between the cells",
+   "Have a long synaptic delay in them",
+   "Does not transmit any signals"
   ],
   "answer_index": 1,
   "explanation": "Current passes directly between cells.",
@@ -2198,10 +2198,10 @@
   "difficulty": "medium",
   "question": "Receptor adaptation means that a sensory receptor:",
   "options": [
-   "Increases its response over a long time",
+   "Stops working permanently after it",
    "Responds less to a steady stimulus",
-   "Becomes an action potential in time",
-   "Stops working permanently after it"
+   "Increases its response over a long time",
+   "Becomes an action potential in time"
   ],
   "answer_index": 1,
   "explanation": "The response declines with sustained stimulation.",
@@ -2216,8 +2216,8 @@
   "options": [
    "Decreases sharply as the channels close",
    "Increases sharply as the channels open",
-   "Becomes zero at the peak of the spike",
-   "Remains at the resting level throughout"
+   "Remains at the resting level throughout",
+   "Becomes zero at the peak of the spike"
   ],
   "answer_index": 1,
   "explanation": "Voltage gated sodium channels open.",
@@ -2230,9 +2230,9 @@
   "difficulty": "medium",
   "question": "The after hyperpolarization following an action potential is caused by:",
   "options": [
+   "Continued sodium influx into the cell",
    "Chloride influx into the cell body itself",
    "Calcium release from the internal stores",
-   "Continued sodium influx into the cell",
    "Potassium continuing to leave the cell"
   ],
   "answer_index": 3,
@@ -2247,9 +2247,9 @@
   "question": "Saltatory conduction is faster than continuous conduction mainly because:",
   "options": [
    "Fewer openings and a lower capacitance",
-   "The axon is much shorter than is usual",
+   "Myelin conducts the electricity by itself",
    "Sodium channels are absent from the nerve",
-   "Myelin conducts the electricity by itself"
+   "The axon is much shorter than is usual"
   ],
   "answer_index": 0,
   "explanation": "The signal regenerates only at the nodes.",
@@ -2263,9 +2263,9 @@
   "question": "The length constant increases when:",
   "options": [
    "Myelin is lost from the whole axon",
-   "The axon diameter falls sharply",
+   "The membrane capacitance rises",
    "The membrane resistance rises",
-   "The membrane capacitance rises"
+   "The axon diameter falls sharply"
   ],
   "answer_index": 2,
   "explanation": "Better insulation and a wider core spread the signal further.",
@@ -2279,8 +2279,8 @@
   "question": "The time constant of a membrane is increased by:",
   "options": [
    "Higher capacitance and resistance",
-   "Lower membrane resistance overall",
    "Higher axial resistance of the axon",
+   "Lower membrane resistance overall",
    "A smaller axon diameter than usual"
   ],
   "answer_index": 0,
@@ -2294,8 +2294,8 @@
   "difficulty": "hard",
   "question": "The refractory period ensures that an action potential travels in one direction because:",
   "options": [
-   "Myelin blocks the backward flow",
    "The axon is too short for it to turn",
+   "Myelin blocks the backward flow",
    "The region behind it is refractory",
    "Sodium channels are kept open"
   ],
@@ -2311,9 +2311,9 @@
   "question": "An excitatory postsynaptic potential triggers an action potential only when:",
   "options": [
    "The summed input reaches threshold",
-   "The membrane hyperpolarizes",
+   "A single synapse is activated",
    "Chloride channels open",
-   "A single synapse is activated"
+   "The membrane hyperpolarizes"
   ],
   "answer_index": 0,
   "explanation": "Integration occurs at the trigger zone.",
@@ -2327,9 +2327,9 @@
   "question": "Evidence for quantal release came from:",
   "options": [
    "Spontaneous potentials in fixed steps",
-   "Direct measurement of vesicle diameter",
    "Myelin thickness in the nerve fibre",
-   "Action potential amplitude in nerves"
+   "Action potential amplitude in nerves",
+   "Direct measurement of vesicle diameter"
   ],
   "answer_index": 0,
   "explanation": "The stepwise potentials indicated a basic unit of release.",
@@ -2358,9 +2358,9 @@
   "difficulty": "hard",
   "question": "Electrical synapses transmit faster than chemical synapses because they:",
   "options": [
+   "Use much more of the neurotransmitter",
    "Have a much larger cleft between them",
    "Require calcium entry into the cell",
-   "Use much more of the neurotransmitter",
    "Avoid the chemical delay at the cleft"
   ],
   "answer_index": 3,
@@ -2390,9 +2390,9 @@
   "difficulty": "hard",
   "question": "Inhibitory synapses can reduce firing even when excitatory input is present because they:",
   "options": [
+   "Increase the sodium conductance of it",
    "Reduce the diameter of the whole axon",
    "Release an excitatory transmitter there",
-   "Increase the sodium conductance of it",
    "Raise the chloride conductance there"
   ],
   "answer_index": 3,
@@ -2406,8 +2406,8 @@
   "difficulty": "easy",
   "question": "Thermodynamics is the study of:",
   "options": [
-   "The anatomy of the human body systems",
    "The structure of atoms in a crystal",
+   "The anatomy of the human body systems",
    "Energy changes and their transformations",
    "The genetics of inherited human disease"
   ],
@@ -2423,8 +2423,8 @@
   "question": "In thermodynamics, a system is:",
   "options": [
    "The part of the universe under study",
-   "A living cell and the water around it",
    "Everything except the sample studied",
+   "A living cell and the water around it",
    "A gas held inside a closed container"
   ],
   "answer_index": 0,
@@ -2455,9 +2455,9 @@
   "question": "An open system exchanges with its surroundings:",
   "options": [
    "Both matter and energy",
-   "Energy but no matter",
+   "Neither matter nor energy",
    "Matter but no energy",
-   "Neither matter nor energy"
+   "Energy but no matter"
   ],
   "answer_index": 0,
   "explanation": "Living organisms are open systems.",
@@ -2470,8 +2470,8 @@
   "difficulty": "easy",
   "question": "A closed system exchanges with its surroundings:",
   "options": [
-   "Both matter and energy",
    "Matter but not energy",
+   "Both matter and energy",
    "Energy but not matter",
    "Neither matter nor energy"
   ],
@@ -2488,8 +2488,8 @@
   "options": [
    "Energy but no matter at any time",
    "Neither matter nor energy at all",
-   "Both matter and energy freely",
-   "Matter but no energy at any time"
+   "Matter but no energy at any time",
+   "Both matter and energy freely"
   ],
   "answer_index": 1,
   "explanation": "No exchange occurs across the boundary.",
@@ -2503,8 +2503,8 @@
   "question": "The first law of thermodynamics states that:",
   "options": [
    "Energy is conserved in any process",
-   "Entropy decreases in a system",
    "Energy is created in the reactions",
+   "Entropy decreases in a system",
    "Heat does not flow from hot to cold"
   ],
   "answer_index": 0,
@@ -2518,10 +2518,10 @@
   "difficulty": "easy",
   "question": "The second law of thermodynamics states that:",
   "options": [
-   "Energy is destroyed in every reaction",
+   "Heat flows from cold bodies to hot ones",
    "The total entropy of the universe increases",
    "Entropy decreases in any process",
-   "Heat flows from cold bodies to hot ones"
+   "Energy is destroyed in the reaction"
   ],
   "answer_index": 1,
   "explanation": "Spontaneous change increases total disorder.",
@@ -2534,9 +2534,9 @@
   "difficulty": "easy",
   "question": "Enthalpy is a measure of:",
   "options": [
-   "The rate of a chemical reaction",
-   "The heat content of a system",
    "The disorder present in a system",
+   "The heat content of a system",
+   "The rate of a chemical reaction",
    "The volume of a gas at rest in it"
   ],
   "answer_index": 1,
@@ -2550,9 +2550,9 @@
   "difficulty": "easy",
   "question": "Entropy is a measure of:",
   "options": [
-   "The heat content of the whole system",
-   "The disorder present in a system",
    "The rate of a chemical reaction in it",
+   "The disorder present in a system",
+   "The heat content of the whole system",
    "The pressure inside a gas sample"
   ],
   "answer_index": 1,
@@ -2566,10 +2566,10 @@
   "difficulty": "easy",
   "question": "Gibbs free energy is the energy that is:",
   "options": [
-   "Lost as heat in the course of a real reaction",
+   "Stored in the bonds of the water molecules there",
    "Available to do useful work at constant pressure",
-   "Independent of the temperature of the system",
-   "Stored in the bonds of the water molecules there"
+   "Lost as heat in the course of a real reaction",
+   "Independent of the temperature of the system"
   ],
   "answer_index": 1,
   "explanation": "Its change predicts the direction of a reaction.",
@@ -2582,8 +2582,8 @@
   "difficulty": "easy",
   "question": "An exergonic reaction is one that:",
   "options": [
-   "Absorbs free energy from the surroundings",
    "Has no energy change in the process",
+   "Absorbs free energy from the surroundings",
    "Releases free energy to the surroundings",
    "Does not occur under any conditions"
   ],
@@ -2599,9 +2599,9 @@
   "question": "An endergonic reaction is one that:",
   "options": [
    "Requires a net input of free energy",
+   "Has a zero free energy change in it",
    "Releases free energy to the outside",
-   "Is spontaneous inside the cell",
-   "Has a zero free energy change in it"
+   "Is spontaneous inside the cell"
   ],
   "answer_index": 0,
   "explanation": "It is not spontaneous without energy input.",
@@ -2615,9 +2615,9 @@
   "question": "At chemical equilibrium:",
   "options": [
    "The reaction has stopped in it",
-   "No molecules are present",
+   "The free energy is at a maximum value",
    "The forward and reverse rates are equal",
-   "The free energy is at a maximum value"
+   "No molecules are present"
   ],
   "answer_index": 2,
   "explanation": "Concentrations stay constant although exchange continues.",
@@ -2630,10 +2630,10 @@
   "difficulty": "easy",
   "question": "A catalyst is a substance that:",
   "options": [
-   "Supplies free energy to the whole reaction",
+   "Is a protein inside the living cell",
    "Changes the equilibrium constant of it",
    "Speeds up a reaction without being used up",
-   "Is a protein inside the living cell"
+   "Supplies free energy to the whole reaction"
   ],
   "answer_index": 2,
   "explanation": "It provides an alternative reaction pathway.",
@@ -2646,10 +2646,10 @@
   "difficulty": "easy",
   "question": "Activation energy is:",
   "options": [
-   "The total energy released by the reaction",
+   "The heat capacity of the reacting system",
    "The energy barrier that must be crossed",
-   "The free energy change of the reaction",
-   "The heat capacity of the reacting system"
+   "The total energy released by the reaction",
+   "The free energy change of the reaction"
   ],
   "answer_index": 1,
   "explanation": "It determines how fast a reaction goes.",
@@ -2662,9 +2662,9 @@
   "difficulty": "easy",
   "question": "ATP is called the energy currency of the cell because it:",
   "options": [
-   "Acts as a catalyst for all of the reactions",
-   "Forms the membranes of the cell organelles",
    "Stores the genetic information of the cell",
+   "Acts as a catalyst for the reactions of the cell",
+   "Forms the membranes of the cell organelles",
    "Transfers free energy between reactions"
   ],
   "answer_index": 3,
@@ -2679,8 +2679,8 @@
   "question": "Hydrolysis of ATP is:",
   "options": [
    "An exergonic reaction that releases energy",
-   "An endergonic reaction that needs energy",
    "A reaction with no energy change",
+   "An endergonic reaction that needs energy",
    "A reduction reaction that needs electrons"
   ],
   "answer_index": 0,
@@ -2694,10 +2694,10 @@
   "difficulty": "easy",
   "question": "Coupled reactions in cells are reactions in which:",
   "options": [
-   "Both reactions release their energy",
-   "One step drives the other forward",
    "Two reactions proceed independently",
-   "Neither reaction occurs in the cell"
+   "One step drives the other forward",
+   "Neither reaction occurs in the cell",
+   "Both reactions release their energy"
   ],
   "answer_index": 1,
   "explanation": "The shared intermediate links them.",
@@ -2710,8 +2710,8 @@
   "difficulty": "easy",
   "question": "The joule is a unit of:",
   "options": [
-   "Pressure inside a closed vessel",
    "Temperature of the surroundings",
+   "Pressure inside a closed vessel",
    "Concentration of a solute in water",
    "Energy in the international system"
   ],
@@ -2726,10 +2726,10 @@
   "difficulty": "medium",
   "question": "A negative change in free energy indicates that a reaction:",
   "options": [
-   "Is at equilibrium at that very moment",
-   "Is spontaneous in the forward direction",
    "Does not occur under any of the conditions",
-   "Is not spontaneous in that direction"
+   "Is spontaneous in the forward direction",
+   "Is not spontaneous in that direction",
+   "Is at equilibrium at that very moment"
   ],
   "answer_index": 1,
   "explanation": "The sign of the free energy change predicts direction.",
@@ -2743,9 +2743,9 @@
   "question": "A free energy change of zero indicates that the system:",
   "options": [
    "Is at equilibrium at that point",
+   "Does not react under any conditions",
    "Has reached its maximum free energy",
-   "Is very far from equilibrium there",
-   "Does not react under any conditions"
+   "Is very far from equilibrium there"
   ],
   "answer_index": 0,
   "explanation": "There is no net driving force.",
@@ -2758,10 +2758,10 @@
   "difficulty": "medium",
   "question": "A positive change in free energy means that the reaction:",
   "options": [
-   "Is fast at any temperature",
-   "Needs an input of energy to proceed",
    "Has reached its equilibrium point",
-   "Releases energy to the surroundings"
+   "Needs an input of energy to proceed",
+   "Releases energy to the surroundings",
+   "Is fast at any temperature"
   ],
   "answer_index": 1,
   "explanation": "It is non spontaneous as written.",
@@ -2775,9 +2775,9 @@
   "question": "Spontaneous processes increase the entropy of:",
   "options": [
    "The surroundings and not the system",
-   "The system and not the surroundings",
+   "Neither the system nor the surroundings",
    "The universe, system plus surroundings",
-   "Neither the system nor the surroundings"
+   "The system and not the surroundings"
   ],
   "answer_index": 2,
   "explanation": "The total entropy change is positive.",
@@ -2823,9 +2823,9 @@
   "question": "Enzymes increase the rate of a reaction by:",
   "options": [
    "Lowering the activation energy barrier",
+   "Changing the equilibrium constant of it",
    "Changing the overall free energy change",
-   "Supplying ATP to the whole reaction",
-   "Changing the equilibrium constant of it"
+   "Supplying ATP to the whole reaction"
   ],
   "answer_index": 0,
   "explanation": "The barrier is reduced, not the energy difference.",
@@ -2839,8 +2839,8 @@
   "question": "Enzymes do not change the equilibrium constant of a reaction because they:",
   "options": [
    "Leave the free energy change unchanged",
-   "Add energy to the whole reaction mixture",
    "Are consumed in the reaction itself there",
+   "Add energy to the whole reaction mixture",
    "Remove the products as soon as they form"
   ],
   "answer_index": 0,
@@ -2854,10 +2854,10 @@
   "difficulty": "medium",
   "question": "A high energy phosphate compound is one whose phosphate group:",
   "options": [
-   "Has no energy content in it",
-   "Transfers readily to other molecules",
    "Is covalently inert inside the water",
-   "Does not be removed by any enzyme"
+   "Transfers readily to other molecules",
+   "Does not be removed by any enzyme",
+   "Has no energy content in it"
   ],
   "answer_index": 1,
   "explanation": "Transfer potential is high.",
@@ -2870,10 +2870,10 @@
   "difficulty": "medium",
   "question": "Phosphorylation of a substrate by transfer of a phosphate group is called:",
   "options": [
+   "Oxidative phosphorylation of ADP",
    "Hydrolysis of the phosphate group",
-   "Reduction of the substrate molecule",
    "Substrate level phosphorylation of ADP",
-   "Oxidative phosphorylation of ADP"
+   "Reduction of the substrate molecule"
   ],
   "answer_index": 2,
   "explanation": "The phosphate comes from a substrate molecule.",
@@ -2886,9 +2886,9 @@
   "difficulty": "medium",
   "question": "Oxidative phosphorylation produces ATP using energy from:",
   "options": [
-   "Direct phosphate transfer from a substrate",
-   "Hydrolysis of ATP by the membrane pumps",
    "Light absorbed by the photosynthetic pigments",
+   "Hydrolysis of ATP by the membrane pumps",
+   "Direct phosphate transfer from a substrate",
    "Electron transfer down the respiratory chain"
   ],
   "answer_index": 3,
@@ -2902,9 +2902,9 @@
   "difficulty": "medium",
   "question": "The free energy stored in a concentration gradient is:",
   "options": [
-   "Thermal energy that does not be used",
-   "Zero by definition in the cell",
    "Negative in a living cell",
+   "Zero by definition in the cell",
+   "Thermal energy that does not be used",
    "Stored as a chemical potential"
   ],
   "answer_index": 3,
@@ -2918,10 +2918,10 @@
   "difficulty": "medium",
   "question": "Standard free energy change refers to conditions in which:",
   "options": [
-   "All concentrations are zero in it",
    "Enzymes are absent from the mixture",
+   "No temperature is defined for it",
    "Both sides are in their standard state",
-   "No temperature is defined for it"
+   "The concentrations are zero in it"
   ],
   "answer_index": 2,
   "explanation": "It is a reference value for comparison.",
@@ -2934,10 +2934,10 @@
   "difficulty": "medium",
   "question": "For a reaction where both enthalpy and entropy changes are favourable, the reaction is:",
   "options": [
-   "Spontaneous at high temperatures",
+   "Spontaneous at low temperatures",
    "Spontaneous at every temperature",
    "Not spontaneous at any temperature",
-   "Spontaneous at low temperatures"
+   "Spontaneous at high temperatures"
   ],
   "answer_index": 1,
   "explanation": "Both terms drive the reaction forward.",
@@ -2950,10 +2950,10 @@
   "difficulty": "medium",
   "question": "A reversible reaction differs from an irreversible one in that it:",
   "options": [
-   "Releases no energy at any point",
+   "Requires no enzyme to proceed",
    "Not reaches equilibrium in the cell",
    "Runs in both directions in the cell",
-   "Requires no enzyme to proceed"
+   "Releases no energy at any point"
   ],
   "answer_index": 2,
   "explanation": "Both directions remain possible.",
@@ -2966,9 +2966,9 @@
   "difficulty": "medium",
   "question": "Living cells maintain a steady state rather than equilibrium because:",
   "options": [
+   "They contain no enzymes in their cytosol",
    "They are isolated systems in the body",
    "They have no gradients across membranes",
-   "They contain no enzymes in their cytosol",
    "Cells keep exchanging matter and energy"
   ],
   "answer_index": 3,
@@ -2982,10 +2982,10 @@
   "difficulty": "medium",
   "question": "Energy transduction in a cell is never completely efficient because:",
   "options": [
-   "ATP has no energy",
-   "Heat is always lost",
    "Entropy decreases",
-   "Cells create energy"
+   "Heat is always lost",
+   "Cells create energy",
+   "ATP has no energy"
   ],
   "answer_index": 1,
   "explanation": "The second law sets the limit.",
@@ -2999,8 +2999,8 @@
   "question": "Which process is endergonic?",
   "options": [
    "Oxidation of the fuel in the cell",
-   "Diffusion down a concentration gradient",
    "Hydrolysis of ATP by the cell enzyme",
+   "Diffusion down a concentration gradient",
    "Polymerising monomers into a chain"
   ],
   "answer_index": 3,
@@ -3031,8 +3031,8 @@
   "question": "A reaction at equilibrium has a net rate of:",
   "options": [
    "Zero",
-   "Maximum",
    "Negative",
+   "Maximum",
    "Undefined"
   ],
   "answer_index": 0,
@@ -3046,8 +3046,8 @@
   "difficulty": "hard",
   "question": "In the relation between free energy, enthalpy and entropy, a reaction with a positive enthalpy change can still be spontaneous if:",
   "options": [
-   "The entropy change is negative",
    "The temperature is zero in the cell",
+   "The entropy change is negative",
    "The pressure is removed from it",
    "The entropy gain is large enough"
   ],
@@ -3062,9 +3062,9 @@
   "difficulty": "hard",
   "question": "Cells avoid reaching equilibrium because at equilibrium:",
   "options": [
-   "The entropy of the cell becomes zero",
-   "The temperature rises without limit",
    "The enzymes stop existing in the cell",
+   "The temperature rises without limit",
+   "The entropy of the cell becomes zero",
    "No free energy is available for work"
   ],
   "answer_index": 3,
@@ -3078,10 +3078,10 @@
   "difficulty": "hard",
   "question": "Coupling of reactions requires a shared intermediate because:",
   "options": [
-   "Enzymes are absent",
    "ATP does not be hydrolysed",
+   "Heat does not be produced",
    "Energy moves chemically",
-   "Heat does not be produced"
+   "Enzymes are absent"
   ],
   "answer_index": 2,
   "explanation": "A common species links the two steps.",
@@ -3094,9 +3094,9 @@
   "difficulty": "hard",
   "question": "An enzyme can accelerate a reaction enormously yet not shift its equilibrium because the enzyme:",
   "options": [
-   "Changes the temperature",
    "Removes products continuously",
    "Adds free energy to products",
+   "Changes the temperature",
    "Both barriers fall equally"
   ],
   "answer_index": 3,
@@ -3110,10 +3110,10 @@
   "difficulty": "hard",
   "question": "The second law requires that in any spontaneous process:",
   "options": [
-   "The entropy of the system falls",
+   "The enthalpy falls in the system",
    "The total entropy of the universe rises",
    "The free energy rises in the cell",
-   "The enthalpy falls in the system"
+   "The entropy of the system falls"
   ],
   "answer_index": 1,
   "explanation": "Local order can rise only at the expense of the surroundings.",
@@ -3127,9 +3127,9 @@
   "question": "ATP drives an endergonic reaction most directly by:",
   "options": [
    "Phosphorylating a substrate molecule",
+   "Removing the enzyme from the reaction",
    "Raising the temperature of the cell",
-   "Increasing the entropy of the products",
-   "Removing the enzyme from the reaction"
+   "Increasing the entropy of the products"
   ],
   "answer_index": 0,
   "explanation": "The phosphorylated intermediate is more reactive.",
@@ -3142,9 +3142,9 @@
   "difficulty": "hard",
   "question": "A proton gradient across a membrane represents stored energy because:",
   "options": [
+   "The protons carry no charge in the cell",
    "It is at equilibrium across the membrane",
    "The membrane is impermeable to everything",
-   "The protons carry no charge in the cell",
    "It combines a gradient with a voltage"
   ],
   "answer_index": 3,
@@ -3159,8 +3159,8 @@
   "question": "Raising the temperature can make a non spontaneous reaction spontaneous when:",
   "options": [
    "The entropy change is positive",
-   "The enthalpy change is zero",
    "The entropy change is negative",
+   "The enthalpy change is zero",
    "The reaction is at equilibrium"
   ],
   "answer_index": 0,
@@ -3175,9 +3175,9 @@
   "question": "A steady state differs from equilibrium in that a steady state:",
   "options": [
    "Needs a constant input of energy",
-   "Does not exist inside living cells",
+   "Has zero net flux in the cell",
    "Has the maximum entropy possible",
-   "Has zero net flux in every direction"
+   "Does not exist inside living cells"
   ],
   "answer_index": 0,
   "explanation": "Constant concentrations are maintained by continuous flow.",
@@ -3191,9 +3191,9 @@
   "question": "Energy transduction in mitochondria is less than fully efficient mainly because:",
   "options": [
    "Some of the energy becomes heat",
+   "The membrane is at equilibrium",
    "Oxygen is not consumed",
-   "ATP contains no energy",
-   "The membrane is at equilibrium"
+   "ATP contains no energy"
   ],
   "answer_index": 0,
   "explanation": "Irreversible steps and leaks lose usable energy.",
@@ -3206,8 +3206,8 @@
   "difficulty": "easy",
   "question": "Proteins are polymers built from:",
   "options": [
-   "Fatty acids joined to a glycerol backbone",
    "Monosaccharides joined by glycosidic bonds",
+   "Fatty acids joined to a glycerol backbone",
    "Amino acid residues linked in a long chain",
    "Nucleotides joined by phosphodiester bonds"
   ],
@@ -3238,9 +3238,9 @@
   "difficulty": "easy",
   "question": "The primary structure of a protein is:",
   "options": [
-   "The association of the protein subunits",
-   "The sequence of amino acids in the chain",
    "The folding of the chain into a helix",
+   "The sequence of amino acids in the chain",
+   "The association of the protein subunits",
    "The three dimensional shape of the protein"
   ],
   "answer_index": 1,
@@ -3256,8 +3256,8 @@
   "options": [
    "Local regular folding into helices and sheets",
    "The complete denaturation of the whole chain",
-   "The amino acid sequence along the whole chain",
-   "The assembly of subunits into a complex"
+   "The assembly of subunits into a complex",
+   "The amino acid sequence along the whole chain"
   ],
   "answer_index": 0,
   "explanation": "It describes recurring local patterns.",
@@ -3270,10 +3270,10 @@
   "difficulty": "easy",
   "question": "An alpha helix is:",
   "options": [
+   "A random coil that has no regular shape",
    "A flat sheet held by backbone hydrogen bonds",
-   "A quaternary assembly of four subunits",
    "A coiled structure held by hydrogen bonds",
-   "A random coil that has no regular shape"
+   "A quaternary assembly of four subunits"
   ],
   "answer_index": 2,
   "explanation": "It is one of the common regular structures.",
@@ -3302,9 +3302,9 @@
   "difficulty": "easy",
   "question": "The tertiary structure of a protein is:",
   "options": [
+   "The sequence of the amino acids in it",
    "The assembly of the several subunits",
    "The local formation of an alpha helix",
-   "The sequence of the amino acids in it",
    "The overall shape of one folded chain"
   ],
   "answer_index": 3,
@@ -3319,8 +3319,8 @@
   "question": "The quaternary structure of a protein refers to:",
   "options": [
    "The arrangement of the several subunits",
-   "The order of the amino acids in the chain",
    "The loss of the native shape of the chain",
+   "The order of the amino acids in the chain",
    "The presence of helices in the chain"
   ],
   "answer_index": 0,
@@ -3334,9 +3334,9 @@
   "difficulty": "easy",
   "question": "Denaturation of a protein means:",
   "options": [
-   "Formation of an alpha helix in the chain",
+   "Breakdown of the peptide bonds in it",
    "Synthesis of a new protein chain inside it",
-   "Breakdown of all the peptide bonds in it",
+   "Formation of an alpha helix in the chain",
    "Loss of the native three dimensional shape"
   ],
   "answer_index": 3,
@@ -3350,10 +3350,10 @@
   "difficulty": "easy",
   "question": "Enzymes are proteins that function as:",
   "options": [
-   "Genetic material of the whole cell",
-   "Biological catalysts of reactions",
    "Energy stores inside the living cell",
-   "Structural lipids of the membranes"
+   "Biological catalysts of reactions",
+   "Structural lipids of the membranes",
+   "Genetic material of the whole cell"
   ],
   "answer_index": 1,
   "explanation": "They accelerate biochemical reactions.",
@@ -3367,9 +3367,9 @@
   "question": "A nucleotide consists of:",
   "options": [
    "Two bases joined to a single sugar",
-   "A phosphate group attached to a lipid",
+   "A base attached to one amino acid",
    "A base, a sugar and a phosphate group",
-   "A base attached to one amino acid"
+   "A phosphate group attached to a lipid"
   ],
   "answer_index": 2,
   "explanation": "All three components are required.",
@@ -3383,9 +3383,9 @@
   "question": "The bases found in DNA are:",
   "options": [
    "Adenine, guanine, cytosine and thymine",
+   "Adenine, guanine, cytosine and uracil",
    "Guanine and cytosine paired together",
-   "Adenine and thymine paired together",
-   "Adenine, guanine, cytosine and uracil"
+   "Adenine and thymine paired together"
   ],
   "answer_index": 0,
   "explanation": "Thymine replaces uracil in DNA.",
@@ -3399,8 +3399,8 @@
   "question": "The sugar in RNA is:",
   "options": [
    "Fructose",
-   "Deoxyribose",
    "Glucose",
+   "Deoxyribose",
    "Ribose"
   ],
   "answer_index": 3,
@@ -3415,9 +3415,9 @@
   "question": "In DNA, adenine pairs with:",
   "options": [
    "Cytosine",
-   "Guanine",
+   "Uracil",
    "Thymine",
-   "Uracil"
+   "Guanine"
   ],
   "answer_index": 2,
   "explanation": "The pairing is complementary.",
@@ -3431,9 +3431,9 @@
   "question": "The DNA double helix consists of:",
   "options": [
    "Two antiparallel strands paired together",
-   "Three parallel strands wound together there",
    "One single strand folded back on itself",
-   "A protein core with DNA around it all"
+   "Three parallel strands wound together there",
+   "A protein core with DNA around it"
   ],
   "answer_index": 0,
   "explanation": "The two strands are complementary.",
@@ -3463,9 +3463,9 @@
   "question": "Nucleotides in a DNA strand are joined by:",
   "options": [
    "Glycosidic bonds that link the bases",
-   "Hydrogen bonds that link the backbone",
+   "Peptide bonds that link the two sugars",
    "Phosphodiester bonds along the backbone",
-   "Peptide bonds that link the two sugars"
+   "Hydrogen bonds that link the backbone"
   ],
   "answer_index": 2,
   "explanation": "The backbone is a sugar phosphate chain.",
@@ -3478,9 +3478,9 @@
   "difficulty": "easy",
   "question": "A nucleoside consists of:",
   "options": [
-   "A base joined to a phosphate group",
-   "A base joined to a sugar molecule",
    "A sugar joined to a phosphate group",
+   "A base joined to a sugar molecule",
+   "A base joined to a phosphate group",
    "Two bases joined to a single sugar"
   ],
   "answer_index": 1,
@@ -3494,10 +3494,10 @@
   "difficulty": "easy",
   "question": "The N terminus of a polypeptide chain is the end with:",
   "options": [
-   "A sugar group that is attached to it",
    "A free carboxyl group of the chain",
+   "A phosphate group attached to it",
    "A free amino group at the end of it",
-   "A phosphate group attached to it"
+   "A sugar group that is attached to it"
   ],
   "answer_index": 2,
   "explanation": "Chains are read from this end.",
@@ -3510,9 +3510,9 @@
   "difficulty": "easy",
   "question": "RNA differs from DNA in that RNA is usually:",
   "options": [
-   "Without any bases",
-   "Made of amino acids",
    "Double stranded",
+   "Made of amino acids",
+   "Without any bases",
    "Single stranded"
   ],
   "answer_index": 3,
@@ -3526,9 +3526,9 @@
   "difficulty": "medium",
   "question": "Hydrophobic interactions in a folded protein arise because nonpolar side chains:",
   "options": [
+   "Prefer the aqueous surface of the protein",
    "Form hydrogen bonds with the water there",
    "Carry a full charge in the body water",
-   "Prefer the aqueous surface of the protein",
    "Cluster together inside the protein"
   ],
   "answer_index": 3,
@@ -3543,9 +3543,9 @@
   "question": "Disulfide bonds in a protein form between:",
   "options": [
    "Two cysteine residues of the chain",
+   "Two phosphate groups of the backbone",
    "Two lysine residues of the chain",
-   "A base and a sugar inside the chain",
-   "Two phosphate groups of the backbone"
+   "A base and a sugar inside the chain"
   ],
   "answer_index": 0,
   "explanation": "They are covalent cross links.",
@@ -3558,9 +3558,9 @@
   "difficulty": "medium",
   "question": "Denaturation usually leaves which level of structure intact?",
   "options": [
+   "Tertiary structure",
    "Quaternary structure",
    "Secondary structure",
-   "Tertiary structure",
    "Primary structure"
   ],
   "answer_index": 3,
@@ -3574,10 +3574,10 @@
   "difficulty": "medium",
   "question": "The observation that a denatured protein can refold into its native shape shows that:",
   "options": [
+   "Chaperones are needed",
    "Denaturation is irreversible",
-   "Folding requires no information",
    "Sequence determines structure",
-   "Chaperones are needed"
+   "Folding requires no information"
   ],
   "answer_index": 2,
   "explanation": "Sequence encodes structure.",
@@ -3590,10 +3590,10 @@
   "difficulty": "medium",
   "question": "Molecular chaperones assist protein folding by:",
   "options": [
-   "Synthesizing ATP for the folding process",
+   "Changing the amino acid sequence of it",
    "Preventing wrong aggregation of chains",
-   "Breaking the peptide bonds in the chain",
-   "Changing the amino acid sequence of it"
+   "Synthesizing ATP for the folding process",
+   "Breaking the peptide bonds in the chain"
   ],
   "answer_index": 1,
   "explanation": "They protect folding intermediates.",
@@ -3640,8 +3640,8 @@
   "options": [
    "Backbone groups only, not side chains",
    "Bases of the two DNA strands in it",
-   "Phosphate groups along the backbone",
-   "Side chains along a single protein strand"
+   "Side chains along a single protein strand",
+   "Phosphate groups along the backbone"
   ],
   "answer_index": 0,
   "explanation": "The strands are linked laterally.",
@@ -3655,8 +3655,8 @@
   "question": "DNA absorbs ultraviolet light strongly because of its:",
   "options": [
    "Hydrogen bonds",
-   "Sugar rings",
    "Phosphate groups",
+   "Sugar rings",
    "Aromatic bases"
   ],
   "answer_index": 3,
@@ -3671,8 +3671,8 @@
   "question": "The temperature at which a DNA double helix separates is raised by:",
   "options": [
    "A higher content of guanine and cytosine",
-   "A higher content of adenine and thymine",
    "Shorter strands making up the helix",
+   "A higher content of adenine and thymine",
    "Removal of the salts from the solution"
   ],
   "answer_index": 0,
@@ -3686,10 +3686,10 @@
   "difficulty": "medium",
   "question": "Base stacking contributes to DNA stability mainly through:",
   "options": [
-   "Covalent links between bases",
+   "Hydrogen bonds with water",
    "Stacking of aromatic rings",
    "Ionic bonds to phosphate",
-   "Hydrogen bonds with water"
+   "Covalent links between bases"
   ],
   "answer_index": 1,
   "explanation": "Stacking interactions are a major stabilizing force.",
@@ -3702,10 +3702,10 @@
   "difficulty": "medium",
   "question": "Histone proteins package DNA by:",
   "options": [
-   "Cutting the DNA into small fragments",
-   "Spooling the DNA into nucleosomes",
    "Removing the bases from the DNA",
-   "Synthesizing new DNA strands in it"
+   "Spooling the DNA into nucleosomes",
+   "Synthesizing new DNA strands in it",
+   "Cutting the DNA into small fragments"
   ],
   "answer_index": 1,
   "explanation": "The resulting complexes compact the chromosome.",
@@ -3734,9 +3734,9 @@
   "difficulty": "medium",
   "question": "The isoelectric point of a protein is the pH at which it:",
   "options": [
-   "Carries a maximum negative charge",
-   "Carries no net charge overall",
    "Denatures in the water",
+   "Carries no net charge overall",
+   "Carries a maximum negative charge",
    "Precipitates irreversibly"
   ],
   "answer_index": 1,
@@ -3750,10 +3750,10 @@
   "difficulty": "medium",
   "question": "Ultracentrifugation can be used to determine:",
   "options": [
-   "The base sequence of the DNA sample",
+   "The melting point of the protein sample",
    "The mass and shape of the particle",
    "The pH of the solution by itself there",
-   "The melting point of the protein sample"
+   "The base sequence of the DNA sample"
   ],
   "answer_index": 1,
   "explanation": "Sedimentation depends on mass and shape.",
@@ -3767,8 +3767,8 @@
   "question": "X ray crystallography of a protein yields information about:",
   "options": [
    "The positions of atoms in space",
-   "The amino acid sequence of it",
    "The rate of protein synthesis",
+   "The amino acid sequence of it",
    "The net charge of the protein"
   ],
   "answer_index": 0,
@@ -3798,10 +3798,10 @@
   "difficulty": "medium",
   "question": "Supercoiling of DNA refers to:",
   "options": [
+   "Removal of bases from the strand",
    "Addition of histones to the DNA",
-   "Separation of the two DNA strands",
    "Extra twisting of the double helix",
-   "Removal of bases from the strand"
+   "Separation of the two DNA strands"
   ],
   "answer_index": 2,
   "explanation": "It affects how compact the DNA is.",
@@ -3816,8 +3816,8 @@
   "options": [
    "Disulfide bonds between the two bases",
    "Hydrogen bonds between the paired bases",
-   "Phosphodiester bonds of the DNA backbone",
-   "Peptide bonds along the sugar backbone"
+   "Peptide bonds along the sugar backbone",
+   "Phosphodiester bonds of the DNA backbone"
   ],
   "answer_index": 1,
   "explanation": "Complementary pairing keeps the strands aligned.",
@@ -3831,9 +3831,9 @@
   "question": "Nuclear magnetic resonance can determine protein structure because it detects:",
   "options": [
    "The magnetism of atomic nuclei",
-   "The mass of the whole protein",
+   "The base composition of the sample",
    "The net charge on the protein",
-   "The base composition of the sample"
+   "The mass of the whole protein"
   ],
   "answer_index": 0,
   "explanation": "Distance restraints are derived from the spectra.",
@@ -3864,8 +3864,8 @@
   "options": [
    "Creates covalent links between bases",
    "Puts the aromatic rings face to face",
-   "Removes water from the double helix",
-   "Adds charges to the sugar backbone"
+   "Adds charges to the sugar backbone",
+   "Removes water from the double helix"
   ],
   "answer_index": 1,
   "explanation": "The stacking interactions are numerous and additive.",
@@ -3894,10 +3894,10 @@
   "difficulty": "hard",
   "question": "The principle that sequence determines structure was supported by experiments showing that:",
   "options": [
+   "Chaperones are required for folding",
    "Denaturation is irreversible",
-   "All proteins have the same shape",
    "A denatured protein refolds without help",
-   "Chaperones are required for folding"
+   "Proteins have the same shape after folding"
   ],
   "answer_index": 2,
   "explanation": "Refolding without external information indicates sequence sufficiency.",
@@ -3911,8 +3911,8 @@
   "question": "Disulfide bonds form most readily in an oxidizing environment because:",
   "options": [
    "Cysteine is positively charged there",
-   "The reaction requires an acidic pH",
    "The bond that is formed is ionic",
+   "The reaction requires an acidic pH",
    "Two thiol groups must be oxidized"
   ],
   "answer_index": 3,
@@ -3926,10 +3926,10 @@
   "difficulty": "hard",
   "question": "At its isoelectric point a protein has minimum solubility because:",
   "options": [
-   "Its peptide bonds are broken in it",
    "It is fully denatured in the water",
+   "Its peptide bonds are broken in it",
    "The molecules carry no net charge",
-   "Its disulfide bonds are all formed"
+   "Its disulfide bonds are broken at that pH"
   ],
   "answer_index": 2,
   "explanation": "Loss of net charge reduces electrostatic repulsion.",
@@ -3942,9 +3942,9 @@
   "difficulty": "hard",
   "question": "Protein folding is described as a search on a funnel shaped energy landscape because:",
   "options": [
-   "The native state is the highest in energy",
-   "All the paths are equally likely and flat",
    "Folding requires no energy change",
+   "The paths are equally likely and flat",
+   "The native state is the highest in energy",
    "Paths funnel down to one low energy state"
   ],
   "answer_index": 3,
@@ -3975,9 +3975,9 @@
   "question": "Cooperative unfolding of a protein produces a sharp transition because:",
   "options": [
    "One region destabilizes all the rest",
+   "The denaturant has no effect on it",
    "No energy is involved in the process",
-   "Each residue unfolds quite independently",
-   "The denaturant has no effect on it"
+   "Each residue unfolds quite independently"
   ],
   "answer_index": 0,
   "explanation": "Coupled interactions make unfolding all or none.",
@@ -3990,8 +3990,8 @@
   "difficulty": "hard",
   "question": "The negative charge of the DNA backbone affects its interaction with proteins by:",
   "options": [
+   "Repelling the histone proteins that bind it",
    "Preventing any binding",
-   "Repelling all proteins",
    "Attracting cations",
    "Making DNA neutral"
   ],
@@ -4006,10 +4006,10 @@
   "difficulty": "easy",
   "question": "Force is best described as:",
   "options": [
-   "The temperature of the body at rest",
    "The mass of a body that is in motion",
+   "The volume of a solid body in space",
    "An interaction that changes motion",
-   "The volume of a solid body in space"
+   "The temperature of the body at rest"
   ],
   "answer_index": 2,
   "explanation": "Force is measured in newtons.",
@@ -4023,8 +4023,8 @@
   "question": "Pressure is defined as:",
   "options": [
    "Force acting on a unit of area",
-   "Area per unit of applied force",
    "Mass per unit volume of the body",
+   "Area per unit of applied force",
    "Energy per unit mass of the body"
   ],
   "answer_index": 0,
@@ -4038,10 +4038,10 @@
   "difficulty": "easy",
   "question": "Stress in a material is:",
   "options": [
+   "Energy stored inside the material",
    "Change in the length of the sample",
-   "Change in the volume of the sample",
    "Force per unit cross sectional area",
-   "Energy stored inside the material"
+   "Change in the volume of the sample"
   ],
   "answer_index": 2,
   "explanation": "It describes the internal load carried.",
@@ -4055,8 +4055,8 @@
   "question": "Strain in a material is:",
   "options": [
    "The force acting per unit of area",
-   "The pressure acting per unit of area",
    "The mass per unit of volume of it",
+   "The pressure acting per unit of area",
    "The fractional change in dimension"
   ],
   "answer_index": 3,
@@ -4070,10 +4070,10 @@
   "difficulty": "easy",
   "question": "Elasticity is the property by which a material:",
   "options": [
-   "Permanently changes its own shape",
+   "Breaks immediately when it is loaded",
    "Springs back to its original shape",
-   "Flows like a liquid under any stress",
-   "Breaks immediately when it is loaded"
+   "Permanently changes its own shape",
+   "Flows like a liquid under any stress"
   ],
   "answer_index": 1,
   "explanation": "Elastic deformation is recoverable.",
@@ -4088,8 +4088,8 @@
   "options": [
    "Electrical conductivity inside it",
    "Stiffness under an applied stress",
-   "Viscosity when it flows very slowly",
-   "Density at a given temperature range"
+   "Density at a given temperature range",
+   "Viscosity when it flows very slowly"
   ],
   "answer_index": 1,
   "explanation": "A higher value means a stiffer material.",
@@ -4118,10 +4118,10 @@
   "difficulty": "easy",
   "question": "Cartilage in joints functions to:",
   "options": [
-   "Conduct nerve impulses to the muscle",
+   "Produce the blood cells in the body",
    "Provide a low friction bearing surface",
-   "Store fat for the energy of the body",
-   "Produce the blood cells in the body"
+   "Conduct nerve impulses to the muscle",
+   "Store fat for the energy of the body"
   ],
   "answer_index": 1,
   "explanation": "It cushions and lubricates the joint.",
@@ -4134,9 +4134,9 @@
   "difficulty": "easy",
   "question": "A tendon connects:",
   "options": [
+   "Bone to bone",
    "Muscle to muscle",
    "Nerve to muscle",
-   "Bone to bone",
    "A muscle to a bone"
   ],
   "answer_index": 3,
@@ -4150,10 +4150,10 @@
   "difficulty": "easy",
   "question": "A ligament connects:",
   "options": [
-   "A nerve to a bone of the limb",
+   "A muscle to a bone in the limb",
    "A muscle to the skin above it",
    "One bone to another bone",
-   "A muscle to a bone in the limb"
+   "A nerve to a bone of the limb"
   ],
   "answer_index": 2,
   "explanation": "Ligaments pass across the joint and stabilize it during movement.",
@@ -4168,8 +4168,8 @@
   "options": [
    "On a point mass located",
    "At a distance",
-   "At the axis of the rotation",
-   "Parallel to the axis"
+   "Parallel to the axis",
+   "At the axis of the rotation"
   ],
   "answer_index": 1,
   "explanation": "It causes or resists rotation.",
@@ -4182,10 +4182,10 @@
   "difficulty": "easy",
   "question": "The centre of gravity of a body is the point at which:",
   "options": [
-   "No force acts on the body",
+   "The body rotates about it",
    "Its mass becomes zero in space",
    "Its weight may be taken to act",
-   "The body rotates about it"
+   "No force acts on the body"
   ],
   "answer_index": 2,
   "explanation": "Balance depends on this point.",
@@ -4198,10 +4198,10 @@
   "difficulty": "easy",
   "question": "Friction is a force that:",
   "options": [
-   "Vanishes between any two real surfaces",
-   "Opposes relative sliding between surfaces",
    "Acts inside fluids but not in solids",
-   "Increases the motion between surfaces"
+   "Opposes relative sliding between surfaces",
+   "Increases the motion between surfaces",
+   "Vanishes between any two real surfaces"
   ],
   "answer_index": 1,
   "explanation": "Friction acts along the contact surface and resists sliding.",
@@ -4230,9 +4230,9 @@
   "difficulty": "easy",
   "question": "Turbulent flow is characterized by:",
   "options": [
-   "A constant velocity across the tube",
-   "No motion in the fluid body",
    "Smooth parallel layers",
+   "No motion in the fluid body",
+   "A constant velocity across the tube",
    "Chaotic eddies inside the fluid"
   ],
   "answer_index": 3,
@@ -4263,9 +4263,9 @@
   "question": "In Poiseuille flow, the volume flow rate depends strongly on:",
   "options": [
    "The fourth power of the tube radius",
+   "The roughness of the inner tube wall",
    "The temperature of the surrounding air",
-   "The length of the tube on its own",
-   "The roughness of the inner tube wall"
+   "The length of the tube on its own"
   ],
   "answer_index": 0,
   "explanation": "Small changes in radius alter flow greatly.",
@@ -4278,10 +4278,10 @@
   "difficulty": "easy",
   "question": "Bernoulli's principle relates fluid speed to:",
   "options": [
-   "The temperature of the moving fluid",
    "The density of the fluid by itself",
+   "The viscosity of the fluid inside it",
    "The pressure in the moving fluid",
-   "The viscosity of the fluid inside it"
+   "The temperature of the moving fluid"
   ],
   "answer_index": 2,
   "explanation": "Faster flow in a streamline is associated with lower pressure.",
@@ -4294,8 +4294,8 @@
   "difficulty": "easy",
   "question": "Blood pressure is the:",
   "options": [
-   "The speed of clotting in the plasma",
    "The number of red cells in the blood",
+   "The speed of clotting in the plasma",
    "The volume of blood inside the heart",
    "Force of the blood on the vessel wall"
   ],
@@ -4312,8 +4312,8 @@
   "options": [
    "How much it expands",
    "How thick its wall is",
-   "How much it resists flow",
-   "How fast blood flows"
+   "How fast blood flows",
+   "How much it resists flow"
   ],
   "answer_index": 0,
   "explanation": "Compliant vessels distend easily.",
@@ -4326,9 +4326,9 @@
   "difficulty": "medium",
   "question": "The strength of bone depends mainly on its:",
   "options": [
-   "Water content inside the bone matrix",
-   "The size of the mineral crystals in it",
    "The fat content in the marrow spaces",
+   "The size of the mineral crystals in it",
+   "Water content inside the bone matrix",
    "Mineral content and collagen fibres"
   ],
   "answer_index": 3,
@@ -4374,9 +4374,9 @@
   "difficulty": "medium",
   "question": "Plastic deformation of a material means that:",
   "options": [
-   "The material melts at that very point",
-   "The shape change stays after unloading",
    "It returns to its own original shape",
+   "The shape change stays after unloading",
+   "The material melts at that very point",
    "The material gains stiffness as it loads"
   ],
   "answer_index": 1,
@@ -4391,9 +4391,9 @@
   "question": "Tendons and ligaments are strong in tension because they contain:",
   "options": [
    "Collagen fibres aligned along the load",
-   "Minerals arranged at random in them",
+   "Large amounts of fat between the fibres",
    "Elastic fibres and no collagen",
-   "Large amounts of fat between the fibres"
+   "Minerals arranged at random in them"
   ],
   "answer_index": 0,
   "explanation": "The fibre alignment resists pulling forces.",
@@ -4406,9 +4406,9 @@
   "difficulty": "medium",
   "question": "Synovial fluid lubricates joints by:",
   "options": [
-   "Dissolving the bone inside the joint",
    "Hardening the cartilage at the joint",
    "Increasing the friction at the joint",
+   "Dissolving the bone inside the joint",
    "Lowering friction between the surfaces"
   ],
   "answer_index": 3,
@@ -4422,10 +4422,10 @@
   "difficulty": "medium",
   "question": "Muscle force depends on its length because:",
   "options": [
+   "The tendon length is fixed",
    "The muscle volume changes",
-   "The bone length changes",
    "Filament overlap changes",
-   "The tendon length is fixed"
+   "The bone length changes"
   ],
   "answer_index": 2,
   "explanation": "Optimal overlap gives maximal force.",
@@ -4438,9 +4438,9 @@
   "difficulty": "medium",
   "question": "In the body, most limb muscles act through levers that:",
   "options": [
-   "Provide no mechanical advantage",
-   "Favour speed over force",
    "Favour force over speed",
+   "Favour speed over force",
+   "Provide no mechanical advantage",
    "Eliminate the whole load"
   ],
   "answer_index": 1,
@@ -4455,9 +4455,9 @@
   "question": "Resistance to flow through a tube increases when:",
   "options": [
    "The pressure gradient across it increases",
-   "The length of the tube gets much shorter",
+   "The radius of the tube increases a lot",
    "The viscosity of the fluid increases",
-   "The radius of the tube increases a lot"
+   "The length of the tube gets much shorter"
   ],
   "answer_index": 2,
   "explanation": "Thicker fluid resists flow more.",
@@ -4471,9 +4471,9 @@
   "question": "According to Bernoulli's principle, in a narrowed region of a tube with steady flow:",
   "options": [
    "Both the speed and the pressure rise",
-   "Both speed and pressure stay constant",
+   "The speed falls and the pressure rises",
    "The speed rises and the pressure falls",
-   "The speed falls and the pressure rises"
+   "Both speed and pressure stay constant"
   ],
   "answer_index": 2,
   "explanation": "The energy balance shifts toward kinetic energy.",
@@ -4486,8 +4486,8 @@
   "difficulty": "medium",
   "question": "Turbulent flow is more likely when:",
   "options": [
-   "The flow velocity is very low in it",
    "The tube is very narrow for the flow",
+   "The flow velocity is very low in it",
    "The flow is fast inside a wide tube",
    "The viscosity of the fluid is very high"
   ],
@@ -4502,10 +4502,10 @@
   "difficulty": "medium",
   "question": "Arterial compliance affects the pulse because a compliant artery:",
   "options": [
-   "Stops the heart",
+   "Increases the viscosity",
    "Stores the systolic energy",
    "Prevents any flow",
-   "Increases the viscosity"
+   "Stops the heart"
   ],
   "answer_index": 1,
   "explanation": "The elastic recoil smooths the pressure wave.",
@@ -4550,8 +4550,8 @@
   "difficulty": "medium",
   "question": "Creep of a material is:",
   "options": [
-   "Immediate fracture of the whole material",
    "Instant recovery after the load is removed",
+   "Immediate fracture of the whole material",
    "Slow deformation under a steady load",
    "A change in the density of the material"
   ],
@@ -4567,9 +4567,9 @@
   "question": "Hysteresis in a viscoelastic material means that:",
   "options": [
    "Energy is lost as heat in the cycle",
-   "The load on the material stays at zero",
    "No energy is lost in the cycle",
-   "The material becomes stiffer forever"
+   "The material becomes stiffer forever",
+   "The load on the material stays at zero"
   ],
   "answer_index": 0,
   "explanation": "The loading and unloading curves differ.",
@@ -4582,9 +4582,9 @@
   "difficulty": "medium",
   "question": "Balance of the body depends on keeping the centre of gravity:",
   "options": [
+   "At the level of the head and the neck",
    "Below the feet, on the ground surface",
    "Outside the base of support of the body",
-   "At the level of the head and the neck",
    "Above the base of support of the body"
   ],
   "answer_index": 3,
@@ -4599,9 +4599,9 @@
   "question": "A ground reaction force during walking is:",
   "options": [
    "The force the ground exerts on the foot",
+   "The friction inside the ankle joint itself",
    "The weight of the shoe pressing on it",
-   "The force the foot exerts on the ground",
-   "The friction inside the ankle joint itself"
+   "The force the foot exerts on the ground"
   ],
   "answer_index": 0,
   "explanation": "It is equal and opposite to the foot's push.",
@@ -4614,10 +4614,10 @@
   "difficulty": "medium",
   "question": "Convection moves substances faster than diffusion over long distances because convection:",
   "options": [
-   "Depends on molecular motion",
+   "Occurs in solids but not",
    "Carries material by bulk flow",
    "Requires no concentration gradient",
-   "Occurs in solids but not"
+   "Depends on molecular motion"
   ],
   "answer_index": 1,
   "explanation": "Bulk transport covers distance quickly.",
@@ -4631,9 +4631,9 @@
   "question": "Pressure in a fluid at rest increases with:",
   "options": [
    "Depth below the surface",
-   "The shape of the vessel",
+   "Distance along the surface",
    "The shape of the container",
-   "Distance along the surface"
+   "The shape of the vessel"
   ],
   "answer_index": 0,
   "explanation": "The weight of fluid above adds pressure.",
@@ -4646,10 +4646,10 @@
   "difficulty": "hard",
   "question": "Bone is anisotropic, meaning its mechanical properties:",
   "options": [
-   "Are purely viscous in their nature",
-   "Are the same in all directions",
+   "Do not depend on its own structure",
+   "Are the same in the directions tested",
    "Depend on the direction of the load",
-   "Do not depend on its own structure"
+   "Are purely viscous in their nature"
   ],
   "answer_index": 2,
   "explanation": "The internal organization gives direction dependent strength.",
@@ -4662,9 +4662,9 @@
   "difficulty": "hard",
   "question": "Trabecular bone achieves strength with low mass because:",
   "options": [
-   "It contains no mineral",
-   "It is solid in its form",
    "It has no collagen",
+   "It is solid in its form",
+   "It contains no mineral",
    "Struts follow stress"
   ],
   "answer_index": 3,
@@ -4678,9 +4678,9 @@
   "difficulty": "hard",
   "question": "Flow through a tube is extremely sensitive to radius because:",
   "options": [
-   "Resistance is independent of the radius",
-   "Resistance varies with the fourth power",
    "Radius affects the viscosity of the fluid",
+   "Resistance varies with the fourth power",
+   "Resistance is independent of the radius",
    "Radius affects the density of the fluid"
   ],
   "answer_index": 1,
@@ -4695,8 +4695,8 @@
   "question": "Whether flow is laminar or turbulent is predicted by a dimensionless group that compares:",
   "options": [
    "Inertia to viscosity",
-   "Pressure with density",
    "Mass with charge",
+   "Pressure with density",
    "Length with time"
   ],
   "answer_index": 0,
@@ -4726,10 +4726,10 @@
   "difficulty": "hard",
   "question": "Hysteresis in a tendon during a stretch cycle means that:",
   "options": [
-   "All of the energy is returned to the tendon",
-   "The tendon lengthens permanently after it",
+   "The energy is returned to the tendon",
+   "The tendon melts at that body temperature",
    "Some of the energy is lost as heat in it",
-   "The tendon melts at that body temperature"
+   "The tendon lengthens permanently after it"
   ],
   "answer_index": 2,
   "explanation": "The loading curve lies above the unloading curve.",
@@ -4743,8 +4743,8 @@
   "question": "Muscle force decreases at high shortening velocity because:",
   "options": [
    "Calcium increases without any limit",
-   "The muscle becomes much longer than it was",
    "The tendon shortens at that very high speed",
+   "The muscle becomes much longer than it was",
    "Fewer cross bridges stay attached to it"
   ],
   "answer_index": 3,
@@ -4759,9 +4759,9 @@
   "question": "A third class lever in the body has a mechanical advantage less than one, which means it:",
   "options": [
    "Requires more force but gains speed",
+   "Eliminates the load on the whole muscle",
    "Requires less force and it gains speed",
-   "Provides no movement to the limb",
-   "Eliminates the load on the whole muscle"
+   "Provides no movement to the limb"
   ],
   "answer_index": 0,
   "explanation": "The load is closer to the pivot than the effort.",
@@ -4776,8 +4776,8 @@
   "options": [
    "Smooth the pulse pressure wave",
    "Increase the peripheral resistance",
-   "Increase the viscosity of the blood",
-   "Prevent the venous return to it"
+   "Prevent the venous return to it",
+   "Increase the viscosity of the blood"
   ],
   "answer_index": 0,
   "explanation": "Elastic storage and recoil damp the pressure pulse.",
@@ -4790,9 +4790,9 @@
   "difficulty": "hard",
   "question": "Cartilage maintains very low friction mainly because:",
   "options": [
-   "The surface is rough",
    "It is rigid and dry",
    "It contains no water",
+   "The surface is rough",
    "A fluid film forms"
   ],
   "answer_index": 3,
@@ -4806,9 +4806,9 @@
   "difficulty": "easy",
   "question": "Light is best described as:",
   "options": [
-   "A sound wave travelling through the air",
-   "An electromagnetic wave and a particle",
    "A stream of matter particles with mass",
+   "An electromagnetic wave and a particle",
+   "A sound wave travelling through the air",
    "A static field of force in empty space"
   ],
   "answer_index": 1,
@@ -4822,8 +4822,8 @@
   "difficulty": "easy",
   "question": "The wavelength of light determines its:",
   "options": [
-   "The rest mass of the photon itself",
    "The speed of light in a vacuum",
+   "The rest mass of the photon itself",
    "The energy carried by each photon",
    "The electric charge of the photon"
   ],
@@ -4839,8 +4839,8 @@
   "question": "The frequency of a light wave is:",
   "options": [
    "The number of oscillations per second",
-   "The brightness of the light beam used",
    "The distance between the two peaks",
+   "The brightness of the light beam used",
    "The intensity of the light beam used"
   ],
   "answer_index": 0,
@@ -4854,10 +4854,10 @@
   "difficulty": "easy",
   "question": "Refraction of light is the:",
   "options": [
-   "Absorption of the light by a medium",
-   "Bending of light between two media",
    "Bouncing of the light from a surface",
-   "Emission of the light from a source"
+   "Bending of light between two media",
+   "Emission of the light from a source",
+   "Absorption of the light by a medium"
   ],
   "answer_index": 1,
   "explanation": "The change in speed at the boundary causes bending.",
@@ -4872,8 +4872,8 @@
   "options": [
    "Bounces back from a surface",
    "Is emitted by a surface",
-   "Passes through a surface",
-   "Is absorbed in full measure"
+   "Is absorbed in full measure",
+   "Passes through a surface"
   ],
   "answer_index": 0,
   "explanation": "The angle of incidence equals the angle of reflection.",
@@ -4886,10 +4886,10 @@
   "difficulty": "easy",
   "question": "The refractive index of a medium compares the speed of light in vacuum with:",
   "options": [
-   "The frequency of the light inside it",
+   "The intensity of the incident beam",
    "The speed of light in that medium",
-   "The wavelength of light in vacuum",
-   "The intensity of the incident beam"
+   "The frequency of the light inside it",
+   "The wavelength of light in vacuum"
   ],
   "answer_index": 1,
   "explanation": "A higher index means slower light in the medium.",
@@ -4903,9 +4903,9 @@
   "question": "A convex lens is:",
   "options": [
    "A lens that converges light rays",
+   "A lens that diverges the light rays",
    "A lens with two flat parallel faces",
-   "A lens that absorbs all the light",
-   "A lens that diverges the light rays"
+   "A lens that absorbs the light that enters"
   ],
   "answer_index": 0,
   "explanation": "It brings parallel rays to a focus.",
@@ -4918,10 +4918,10 @@
   "difficulty": "easy",
   "question": "A concave lens is:",
   "options": [
-   "A lens that reflects the light back",
+   "A lens with two flat parallel faces",
    "A lens that diverges the light rays",
    "A lens that converges the light rays",
-   "A lens with two flat parallel faces"
+   "A lens that reflects the light back"
   ],
   "answer_index": 1,
   "explanation": "It spreads parallel rays apart.",
@@ -4934,9 +4934,9 @@
   "difficulty": "easy",
   "question": "The focal length of a lens is the distance from the lens to:",
   "options": [
+   "The edge of the lens mount itself there",
    "The object that is being viewed through it",
    "The image sensor that is behind the lens",
-   "The edge of the lens mount itself there",
    "The point where the parallel rays converge"
   ],
   "answer_index": 3,
@@ -4950,10 +4950,10 @@
   "difficulty": "easy",
   "question": "Accommodation of the eye is the ability to:",
   "options": [
-   "Change the whole volume of the eye",
+   "Change the position of the retina",
    "Change the focus of the lens",
    "Change the size of the eye pupil",
-   "Change the position of the retina"
+   "Change the whole volume of the eye"
   ],
   "answer_index": 1,
   "explanation": "The lens changes shape to focus.",
@@ -4966,9 +4966,9 @@
   "difficulty": "easy",
   "question": "Most of the refractive power of the eye comes from:",
   "options": [
-   "The vitreous humour of the eye",
    "The crystalline lens of the eye",
    "The retina at the back of it",
+   "The vitreous humour of the eye",
    "The cornea and not the lens"
   ],
   "answer_index": 3,
@@ -4998,8 +4998,8 @@
   "difficulty": "easy",
   "question": "Rods in the retina are specialized for:",
   "options": [
-   "Detecting the direction of movement",
    "Sharp detail in the bright daylight",
+   "Detecting the direction of movement",
    "Colour discrimination in the daylight",
    "Vision in dim light and at night"
   ],
@@ -5014,10 +5014,10 @@
   "difficulty": "easy",
   "question": "Cones in the retina are specialized for:",
   "options": [
-   "Producing the tears of the whole eye",
+   "Vision in the dim light of the night",
    "Detecting the infrared radiation from it",
    "Fine detail and colour vision of the eye",
-   "Vision in the dim light of the night"
+   "Producing the tears of the whole eye"
   ],
   "answer_index": 2,
   "explanation": "Different cone types respond to different wavelengths.",
@@ -5030,10 +5030,10 @@
   "difficulty": "easy",
   "question": "A photoreceptor is a cell that:",
   "options": [
+   "Reflects light",
    "Produces light",
-   "Focuses the light",
    "Absorbs light",
-   "Reflects light"
+   "Focuses the light"
   ],
   "answer_index": 2,
   "explanation": "It converts a photon signal into a nerve signal.",
@@ -5046,10 +5046,10 @@
   "difficulty": "easy",
   "question": "The pupil of the eye:",
   "options": [
-   "Produces the aqueous humour of it",
    "Focuses the image onto the retina",
+   "Detects the motion of objects",
    "Controls the entry of light into it",
-   "Detects the motion of objects"
+   "Produces the aqueous humour of it"
   ],
   "answer_index": 2,
   "explanation": "Its size is adjusted by the iris.",
@@ -5062,9 +5062,9 @@
   "difficulty": "easy",
   "question": "Myopia is a refractive error in which distant objects appear blurred because the image forms:",
   "options": [
-   "Behind the retina",
-   "Before the retina",
    "Outside the eye",
+   "Before the retina",
+   "Behind the retina",
    "On the cornea"
   ],
   "answer_index": 1,
@@ -5078,10 +5078,10 @@
   "difficulty": "easy",
   "question": "Hypermetropia is a refractive error in which near objects appear blurred because the image would form:",
   "options": [
+   "On the surface of the cornea",
    "In front of the retina of it",
-   "At the level of the pupil",
    "Behind the retina of the eye",
-   "On the surface of the cornea"
+   "At the level of the pupil"
   ],
   "answer_index": 2,
   "explanation": "The eye is too short or too weak.",
@@ -5094,8 +5094,8 @@
   "difficulty": "easy",
   "question": "Absorption of light by a molecule occurs when:",
   "options": [
-   "The molecule reflects all of the light",
-   "The molecule is transparent to all light",
+   "The molecule reflects the light that falls on it",
+   "The molecule is transparent to light",
    "The light is scattered by the molecule",
    "The photon energy matches an energy gap"
   ],
@@ -5110,10 +5110,10 @@
   "difficulty": "easy",
   "question": "Fluorescence is the emission of light:",
   "options": [
-   "In the dark and without any absorption",
+   "At a shorter wavelength than absorption",
    "At the same wavelength that was absorbed",
    "At a longer wavelength than the excitation",
-   "At a shorter wavelength than absorption"
+   "In the dark and without any absorption"
   ],
   "answer_index": 2,
   "explanation": "Energy is partly lost before emission.",
@@ -5126,9 +5126,9 @@
   "difficulty": "medium",
   "question": "The fovea of the retina gives the highest visual acuity because it:",
   "options": [
-   "Is covered by the optic nerve head there",
    "Contains rod cells in the retina",
    "Has no photoreceptor cells in it",
+   "Is covered by the optic nerve head there",
    "Is packed with cones and has private lines"
   ],
   "answer_index": 3,
@@ -5158,10 +5158,10 @@
   "difficulty": "medium",
   "question": "Rhodopsin bleaching occurs when:",
   "options": [
-   "The pupil dilates very widely in the dark",
+   "The eye closes for a long period of time",
    "The pigment breaks down in the light",
-   "The lens of the eye thickens in the dark",
-   "The eye closes for a long period of time"
+   "The pupil dilates very widely in the dark",
+   "The lens of the eye thickens in the dark"
   ],
   "answer_index": 1,
   "explanation": "The pigment must be regenerated afterwards.",
@@ -5222,10 +5222,10 @@
   "difficulty": "medium",
   "question": "Snell's law describes:",
   "options": [
-   "The angle of reflection from it",
+   "The absorption spectrum of it",
    "How light bends at a boundary",
    "The intensity of the light beam",
-   "The absorption spectrum of it"
+   "The angle of reflection from it"
   ],
   "answer_index": 1,
   "explanation": "The angles relate through the refractive indices.",
@@ -5238,9 +5238,9 @@
   "difficulty": "medium",
   "question": "Total internal reflection occurs when light travels from:",
   "options": [
+   "From a less dense medium into a denser one",
    "From vacuum into glass at any angle of entry",
    "Within one medium with no boundary",
-   "From a less dense medium into a denser one",
    "Dense to less dense beyond the critical angle"
   ],
   "answer_index": 3,
@@ -5254,10 +5254,10 @@
   "difficulty": "medium",
   "question": "The resolution of a microscope is limited mainly by:",
   "options": [
+   "The brightness of the lamp in the base",
    "The thickness of the specimen itself",
-   "The thickness of the glass slide used",
    "Diffraction of the light in the system",
-   "The brightness of the lamp in the base"
+   "The thickness of the glass slide used"
   ],
   "answer_index": 2,
   "explanation": "Two points closer than the diffraction limit merge.",
@@ -5270,9 +5270,9 @@
   "difficulty": "medium",
   "question": "The numerical aperture of an objective lens determines its:",
   "options": [
+   "Its correction of spherical aberration",
    "Its magnification power on its own",
    "Its field of view across the specimen",
-   "Its correction of spherical aberration",
    "Its light gathering and its resolution"
   ],
   "answer_index": 3,
@@ -5287,8 +5287,8 @@
   "question": "Magnification differs from resolution in that magnification:",
   "options": [
    "Only enlarges the image and adds no detail",
-   "Adds detail to the image formed",
    "Reduces the field of view",
+   "Adds detail to the image formed",
    "Depends on the wavelength of the light"
   ],
   "answer_index": 0,
@@ -5303,9 +5303,9 @@
   "question": "A light microscope cannot resolve structures much smaller than the wavelength of light because of:",
   "options": [
    "Diffraction",
-   "Absorption",
+   "Reflection",
    "Fluorescence",
-   "Reflection"
+   "Absorption"
   ],
   "answer_index": 0,
   "explanation": "The wave nature of light sets the limit.",
@@ -5319,8 +5319,8 @@
   "question": "Fluorescence microscopy is useful because the emitted light:",
   "options": [
    "Has a longer wavelength than the excitation",
-   "Has a shorter wavelength than the excitation",
    "Is brighter than the light of the sun itself",
+   "Has a shorter wavelength than the excitation",
    "Requires no optical filters in the path"
   ],
   "answer_index": 0,
@@ -5350,9 +5350,9 @@
   "difficulty": "medium",
   "question": "An absorption spectrum shows:",
   "options": [
-   "How much light is emitted by it",
    "The refractive index of the sample",
    "The speed of light in the sample",
+   "How much light is emitted by it",
    "The wavelengths that are absorbed"
   ],
   "answer_index": 3,
@@ -5366,10 +5366,10 @@
   "difficulty": "medium",
   "question": "According to the Beer Lambert law, absorbance is proportional to:",
   "options": [
+   "The frequency of the light in the incident beam",
    "The temperature of the sample in the cell",
-   "The refractive index of the sample solution",
    "Concentration of the solute and path length",
-   "The frequency of the light in the incident beam"
+   "The refractive index of the sample solution"
   ],
   "answer_index": 2,
   "explanation": "Both the amount of absorber and the distance matter.",
@@ -5400,8 +5400,8 @@
   "options": [
    "Passes through without interaction",
    "Is absorbed by bases and changes them",
-   "Heats the skin and does nothing else",
-   "Reflects off the DNA strands unchanged"
+   "Reflects off the DNA strands unchanged",
+   "Heats the skin and does nothing else"
   ],
   "answer_index": 1,
   "explanation": "Absorbed energy can alter base structure.",
@@ -5416,8 +5416,8 @@
   "options": [
    "Ciliary muscle contraction",
    "Contraction of the iris",
-   "Movement of the retina",
-   "Change in corneal curvature"
+   "Change in corneal curvature",
+   "Movement of the retina"
   ],
   "answer_index": 0,
   "explanation": "The lens becomes more or less convex.",
@@ -5430,9 +5430,9 @@
   "difficulty": "medium",
   "question": "Colour vision depends on:",
   "options": [
-   "The size of the pupil in the eye",
    "The shape of the cornea at the front",
    "The number of rods in the retina",
+   "The size of the pupil in the eye",
    "Three types of cone in the retina"
   ],
   "answer_index": 3,
@@ -5447,9 +5447,9 @@
   "question": "The resolution of a microscope improves with a shorter wavelength because:",
   "options": [
    "Smaller diffraction spot",
+   "The lens becomes thicker",
    "Absorption decreases",
-   "The light travels faster",
-   "The lens becomes thicker"
+   "The light travels faster"
   ],
   "answer_index": 0,
   "explanation": "Smaller wavelengths allow finer detail to be distinguished.",
@@ -5463,9 +5463,9 @@
   "question": "Immersion oil improves microscope resolution because it:",
   "options": [
    "Cuts index mismatch",
-   "Cools the specimen",
+   "Increases the wavelength",
    "Increases absorption",
-   "Increases the wavelength"
+   "Cools the specimen"
   ],
   "answer_index": 0,
   "explanation": "More light is collected at higher angles.",
@@ -5480,8 +5480,8 @@
   "options": [
    "The path length of the cell changes",
    "Absorbance becomes non linear",
-   "The light stops travelling in it",
-   "The wavelength of light doubles"
+   "The wavelength of light doubles",
+   "The light stops travelling in it"
   ],
   "answer_index": 1,
   "explanation": "The linear relation holds only in a limited range.",
@@ -5495,9 +5495,9 @@
   "question": "In fluorescence, the emitted photon has less energy than the absorbed photon because:",
   "options": [
    "Vibrational energy loss",
+   "The wavelength shortens",
    "Two photons are absorbed",
-   "The molecule gains mass",
-   "The wavelength shortens"
+   "The molecule gains mass"
   ],
   "answer_index": 0,
   "explanation": "This shift allows separation of excitation and emission.",
@@ -5510,9 +5510,9 @@
   "difficulty": "hard",
   "question": "Confocal microscopy achieves optical sectioning because:",
   "options": [
+   "The specimen is physically sliced",
    "The light used in it is polarized",
    "The objective lens used is achromatic",
-   "The specimen is physically sliced",
    "A pinhole blocks the stray light"
   ],
   "answer_index": 3,
@@ -5526,9 +5526,9 @@
   "difficulty": "hard",
   "question": "Rods saturate in bright light because:",
   "options": [
-   "They are absent in the fovea",
-   "They respond to motion",
    "They contain no pigment",
+   "They respond to motion",
+   "They are absent in the fovea",
    "Their pigment is bleached"
   ],
   "answer_index": 3,
@@ -5558,10 +5558,10 @@
   "difficulty": "hard",
   "question": "Two photon microscopy allows deeper imaging because:",
   "options": [
-   "It avoids scattering of light",
    "It needs no fluorescent label",
+   "It uses much brighter lamps than confocal",
    "Excitation happens only at the focus point",
-   "It uses much brighter lamps than confocal"
+   "It avoids scattering of light"
   ],
   "answer_index": 2,
   "explanation": "Reduced scattering and localized excitation improve depth.",
@@ -5574,9 +5574,9 @@
   "difficulty": "hard",
   "question": "A mismatch in refractive index between the specimen and the mounting medium causes:",
   "options": [
-   "A shorter wavelength inside the specimen",
-   "Aberration and blurring of the image formed",
    "Improved contrast in the final image formed",
+   "Aberration and blurring of the image formed",
+   "A shorter wavelength inside the specimen",
    "Total internal reflection at the coverslip"
   ],
   "answer_index": 1,
@@ -5591,9 +5591,9 @@
   "question": "The eye's ability to detect a single photon depends on:",
   "options": [
    "Amplification of the signal in the retina",
+   "The total size of the retina in the eye",
    "The thickness of the cornea at the front",
-   "The diameter of the pupil of the eye",
-   "The total size of the retina in the eye"
+   "The diameter of the pupil of the eye"
   ],
   "answer_index": 0,
   "explanation": "A biochemical cascade amplifies a tiny signal.",
@@ -5606,9 +5606,9 @@
   "difficulty": "easy",
   "question": "Radioactivity is the:",
   "options": [
+   "The reflection of sound from a surface",
    "The absorption of light by a molecule",
    "The flow of electric current in a wire",
-   "The reflection of sound from a surface",
    "Spontaneous emission from unstable nuclei"
   ],
   "answer_index": 3,
@@ -5655,9 +5655,9 @@
   "question": "Gamma radiation is:",
   "options": [
    "High energy electromagnetic radiation",
-   "A stream of electrons that leave nuclei",
    "A stream of neutrons from the reactor",
-   "A stream of helium nuclei in the air"
+   "A stream of helium nuclei in the air",
+   "A stream of electrons that leave nuclei"
   ],
   "answer_index": 0,
   "explanation": "It accompanies nuclear decay.",
@@ -5671,9 +5671,9 @@
   "question": "The half life of a radioisotope is the time needed for:",
   "options": [
    "Half of the atoms present to decay",
-   "All of the atoms present to decay",
-   "The activity of the sample to double",
-   "The sample to cool to room temperature"
+   "The sample to cool to room temperature",
+   "The atoms present to decay",
+   "The activity of the sample to double"
   ],
   "answer_index": 0,
   "explanation": "It is characteristic of each isotope.",
@@ -5686,8 +5686,8 @@
   "difficulty": "easy",
   "question": "Ionizing radiation is radiation that:",
   "options": [
-   "Does not penetrate a sheet of paper",
    "Heats the material that it enters",
+   "Does not penetrate a sheet of paper",
    "Can strip electrons away from atoms",
    "Is visible to the unaided human eye"
   ],
@@ -5702,10 +5702,10 @@
   "difficulty": "easy",
   "question": "Non ionizing radiation is radiation that:",
   "options": [
-   "Is emitted by atomic nuclei by itself",
+   "Ionizes atoms at the beam intensities used",
    "Lacks the energy needed to ionize atoms",
-   "Does not be absorbed by any material",
-   "Ionizes atoms at every beam intensity"
+   "Is emitted by atomic nuclei by itself",
+   "Does not be absorbed by any material"
   ],
   "answer_index": 1,
   "explanation": "It can excite molecules without ionizing them.",
@@ -5718,8 +5718,8 @@
   "difficulty": "easy",
   "question": "The gray is a unit of:",
   "options": [
-   "Radioactivity of a given source of it",
    "Equivalent dose of radiation to tissue",
+   "Radioactivity of a given source of it",
    "The absorbed radiation dose in tissue",
    "Frequency of the incident radiation beam"
   ],
@@ -5750,8 +5750,8 @@
   "difficulty": "easy",
   "question": "The becquerel is a unit of:",
   "options": [
-   "Equivalent dose given to a tissue mass",
    "Absorbed dose inside a tissue mass",
+   "Equivalent dose given to a tissue mass",
    "Radioactivity as decays per second",
    "The energy carried by the radiation"
   ],
@@ -5766,9 +5766,9 @@
   "difficulty": "easy",
   "question": "Background radiation is radiation that comes from:",
   "options": [
+   "Medical equipment that is used in hospitals",
    "Accidents in laboratories in the past",
    "Nuclear reactors during their operation",
-   "Medical equipment that is used in hospitals",
    "Natural sources around us at all times"
   ],
   "answer_index": 3,
@@ -5782,10 +5782,10 @@
   "difficulty": "easy",
   "question": "X rays are produced when:",
   "options": [
-   "Water is heated to a high temperature",
+   "Nuclei emit helium nuclei into the air",
    "Atoms absorb visible light inside a gas",
    "Fast electrons are decelerated in a target",
-   "Nuclei emit helium nuclei into the air"
+   "Water is heated to a high temperature"
   ],
   "answer_index": 2,
   "explanation": "They are electromagnetic radiation of short wavelength.",
@@ -5799,9 +5799,9 @@
   "question": "A radioisotope is an isotope that:",
   "options": [
    "Is unstable and emits radiation",
-   "Has no neutrons inside its nucleus",
+   "Does not be detected by any instrument",
    "Is stable inside the body",
-   "Does not be detected by any instrument"
+   "Has no neutrons inside its nucleus"
   ],
   "answer_index": 0,
   "explanation": "It decays toward stability.",
@@ -5831,9 +5831,9 @@
   "question": "A Geiger counter detects radiation by:",
   "options": [
    "Ionization of a gas",
-   "Weighing the sample",
+   "Measuring temperature",
    "Detecting visible light",
-   "Measuring temperature"
+   "Weighing the sample"
   ],
   "answer_index": 0,
   "explanation": "Each ionizing event produces a pulse.",
@@ -5846,8 +5846,8 @@
   "difficulty": "easy",
   "question": "Radiation shielding is used to:",
   "options": [
-   "Increase the dose",
    "Speed up decay",
+   "Increase the dose",
    "Lower the dose",
    "Change the isotope"
   ],
@@ -5862,9 +5862,9 @@
   "difficulty": "easy",
   "question": "Ultraviolet radiation from the sun can cause:",
   "options": [
-   "No biological effect",
    "Ionization of water",
    "Immediate radioactivity",
+   "No biological effect",
    "Skin and DNA damage"
   ],
   "answer_index": 3,
@@ -5879,9 +5879,9 @@
   "question": "Microwave radiation is:",
   "options": [
    "Non ionizing in its effect on tissue",
-   "A form of the gamma radiation from nuclei",
+   "Ionizing for the tissue that it enters",
    "A form of the alpha radiation from nuclei",
-   "Ionizing for the tissue that it enters"
+   "A form of the gamma radiation from nuclei"
   ],
   "answer_index": 0,
   "explanation": "Its photon energy is too low to ionize atoms.",
@@ -5910,10 +5910,10 @@
   "difficulty": "easy",
   "question": "A radioactive tracer is used to:",
   "options": [
-   "Measure viscosity",
+   "Heat a sample",
    "Sterilize equipment",
    "Trace a substance",
-   "Heat a sample"
+   "Measure viscosity"
   ],
   "answer_index": 2,
   "explanation": "The emitted radiation reveals where the substance goes.",
@@ -5926,10 +5926,10 @@
   "difficulty": "medium",
   "question": "Alpha particles are dangerous when inhaled or ingested because they:",
   "options": [
-   "Travel through the whole of the body",
+   "Are not emitted by natural sources",
    "Deposit their energy very densely",
-   "Are not ionizing inside tissue",
-   "Are not emitted by natural sources"
+   "Travel through the whole of the body",
+   "Are not ionizing inside tissue"
   ],
   "answer_index": 1,
   "explanation": "Their short range means concentrated damage.",
@@ -5943,9 +5943,9 @@
   "question": "Beta particles are more penetrating than alpha particles because they:",
   "options": [
    "Are smaller and much lighter",
-   "Travel at a much lower speed",
    "Are not ionizing inside the tissue",
-   "Have no electric charge"
+   "Have no electric charge",
+   "Travel at a much lower speed"
   ],
   "answer_index": 0,
   "explanation": "They lose energy less rapidly per unit path.",
@@ -5974,10 +5974,10 @@
   "difficulty": "medium",
   "question": "Lead is used to shield gamma radiation because of its:",
   "options": [
-   "Low atomic number",
+   "Low density",
    "High density",
    "Transparency",
-   "Low density"
+   "Low atomic number"
   ],
   "answer_index": 1,
   "explanation": "Dense, high atomic number material attenuates strongly.",
@@ -5990,10 +5990,10 @@
   "difficulty": "medium",
   "question": "After one half life, the activity of a sample has:",
   "options": [
+   "Remained unchanged at its first value",
    "Fallen to zero inside that time",
-   "Doubled from its own first value",
    "Fallen to half of its first value",
-   "Remained unchanged at its first value"
+   "Doubled from its own first value"
   ],
   "answer_index": 2,
   "explanation": "Each half life halves the remaining activity.",
@@ -6006,9 +6006,9 @@
   "difficulty": "medium",
   "question": "Radiocarbon dating relies on the fact that:",
   "options": [
-   "Carbon not decays",
    "Decay stops at death",
-   "All carbon is radioactive",
+   "Carbon in the sample is radioactive",
+   "Carbon not decays",
    "Uptake stops at death"
   ],
   "answer_index": 3,
@@ -6022,8 +6022,8 @@
   "difficulty": "medium",
   "question": "Radon is a health concern indoors because it is:",
   "options": [
-   "A solid mineral found in the walls",
    "A stable gas with no radioactivity",
+   "A solid mineral found in the walls",
    "A non ionizing source of radiation",
    "A radioactive gas that collects indoors"
   ],
@@ -6039,9 +6039,9 @@
   "question": "Radioisotopes used in medical imaging are chosen for:",
   "options": [
    "Their emission of gamma radiation",
+   "Their emission of alpha particles",
    "A very long half life in the body",
-   "Their high chemical purity in solution",
-   "Their emission of alpha particles"
+   "Their high chemical purity in solution"
   ],
   "answer_index": 0,
   "explanation": "The properties must suit imaging and safety.",
@@ -6054,10 +6054,10 @@
   "difficulty": "medium",
   "question": "Radiotherapy aims to:",
   "options": [
-   "An equal dose to the whole of the body",
    "An increase in the natural background dose",
+   "Treatment with the non ionizing radiation",
    "A high tumour dose with normal tissue spared",
-   "Treatment with the non ionizing radiation"
+   "An equal dose to the whole of the body"
   ],
   "answer_index": 2,
   "explanation": "Targeting improves the therapeutic ratio.",
@@ -6070,10 +6070,10 @@
   "difficulty": "medium",
   "question": "The biological effect of a given absorbed dose depends on:",
   "options": [
-   "The size of the source that is used",
+   "The time of day when exposure occurs",
    "The radiation type and the tissue",
-   "The size of the room that is used",
-   "The time of day when exposure occurs"
+   "The size of the source that is used",
+   "The size of the room that is used"
   ],
   "answer_index": 1,
   "explanation": "Different radiations cause different damage per unit dose.",
@@ -6134,9 +6134,9 @@
   "difficulty": "medium",
   "question": "Ultraviolet light damages DNA most commonly by forming:",
   "options": [
-   "Phosphodiester bonds along the strand",
-   "Disulfide bonds formed along the chain",
    "Peptide bonds formed along the chain",
+   "Disulfide bonds formed along the chain",
+   "Phosphodiester bonds along the strand",
    "Pyrimidine dimers formed in the strand"
   ],
   "answer_index": 3,
@@ -6166,9 +6166,9 @@
   "difficulty": "medium",
   "question": "The three basic means of reducing external radiation exposure are:",
   "options": [
-   "The temperature, pressure and volume",
-   "Time, distance and adequate shielding",
    "The mass, volume and density of it",
+   "Time, distance and adequate shielding",
+   "The temperature, pressure and volume",
    "The voltage, current and resistance"
   ],
   "answer_index": 1,
@@ -6182,9 +6182,9 @@
   "difficulty": "medium",
   "question": "Natural background radiation includes contributions from:",
   "options": [
-   "Industrial sources",
-   "Medical scans",
    "Nuclear power",
+   "Medical scans",
+   "Industrial sources",
    "Cosmic and soil sources"
   ],
   "answer_index": 3,
@@ -6198,10 +6198,10 @@
   "difficulty": "medium",
   "question": "A short lived radioisotope is preferred for a diagnostic tracer because it:",
   "options": [
-   "Does not be detected by the scanner",
-   "Lowers the radiation dose after the scan",
    "Emits alpha particles and no gamma rays",
-   "Lasts longer inside the patient body"
+   "Lowers the radiation dose after the scan",
+   "Lasts longer inside the patient body",
+   "Does not be detected by the scanner"
   ],
   "answer_index": 1,
   "explanation": "Activity falls away quickly.",
@@ -6231,8 +6231,8 @@
   "question": "Sterilization of medical supplies by radiation works because ionizing radiation:",
   "options": [
    "Kills the microbes that are present",
-   "Heats the container to a high level",
    "Adds water onto the whole surface",
+   "Heats the container to a high level",
    "Removes the oxygen from the air inside"
   ],
   "answer_index": 0,
@@ -6246,10 +6246,10 @@
   "difficulty": "hard",
   "question": "An alpha particle can cause more biological damage per unit absorbed dose than a gamma ray because it:",
   "options": [
-   "Travels much further in the tissue",
+   "Is a photon that carries high energy",
    "Loses its energy very densely in tissue",
    "Has no electric charge in the tissue",
-   "Is a photon that carries high energy"
+   "Travels much further in the tissue"
   ],
   "answer_index": 1,
   "explanation": "High linear energy transfer causes clustered damage.",
@@ -6264,8 +6264,8 @@
   "options": [
    "Absorbed dose does not be measured",
    "Radiations differ in the harm they cause",
-   "All radiations cause identical harm",
-   "The unit of dose that is used is arbitrary"
+   "The unit of dose that is used is arbitrary",
+   "Radiations cause identical harm"
   ],
   "answer_index": 1,
   "explanation": "The weighting converts absorbed dose to biological risk.",
@@ -6279,7 +6279,7 @@
   "question": "The oxygen effect in radiotherapy means that:",
   "options": [
    "Oxygen raises the radiosensitivity",
-   "Oxygen protects all of the cells equally",
+   "Oxygen protects the cells equally",
    "Oxygen has no effect on the response",
    "Hypoxia increases the sensitivity"
   ],
@@ -6294,10 +6294,10 @@
   "difficulty": "hard",
   "question": "Pyrimidine dimers are removed from DNA by:",
   "options": [
-   "Glycolysis in the cytoplasm",
    "Simple diffusion across it",
+   "Protein synthesis in the cell",
    "Excision repair of the strand",
-   "Protein synthesis in the cell"
+   "Glycolysis in the cytoplasm"
   ],
   "answer_index": 2,
   "explanation": "The damaged segment is excised and replaced.",
@@ -6326,10 +6326,10 @@
   "difficulty": "hard",
   "question": "Beta emitters are often shielded with plastic rather than lead because in lead:",
   "options": [
-   "The lead absorbs no electrons",
+   "The plastic is a denser material",
    "Secondary X rays are produced",
-   "The plastic stops the gamma rays",
-   "The plastic is a denser material"
+   "The lead absorbs no electrons",
+   "The plastic stops the gamma rays"
   ],
   "answer_index": 1,
   "explanation": "Bremsstrahlung production is greater in high atomic number material.",
@@ -6344,8 +6344,8 @@
   "options": [
    "No interaction with the material",
    "A recoil electron and a weaker photon",
-   "Pair production of an electron pair",
-   "Complete absorption with no photon left"
+   "Complete absorption with no photon left",
+   "Pair production of an electron pair"
   ],
   "answer_index": 1,
   "explanation": "Part of the photon energy goes to the electron.",
@@ -6358,9 +6358,9 @@
   "difficulty": "hard",
   "question": "The photoelectric effect is most important for:",
   "options": [
-   "Neutrons that are moving in air",
    "Electrons that move in a vacuum",
    "High energy photons inside water",
+   "Neutrons that are moving in air",
    "Low energy photons in a lead shield"
   ],
   "answer_index": 3,
@@ -6374,10 +6374,10 @@
   "difficulty": "hard",
   "question": "Cells in the most radiosensitive phase of the cell cycle are those:",
   "options": [
-   "That have the most repair enzymes",
    "That have the thickest membrane",
+   "That are in the resting phase of it",
    "That are in or very near mitosis",
-   "That are in the resting phase of it"
+   "That have the most repair enzymes"
   ],
   "answer_index": 2,
   "explanation": "Chromosome damage at division is poorly tolerated.",
@@ -6406,8 +6406,8 @@
   "difficulty": "easy",
   "question": "Spectroscopy is the study of:",
   "options": [
-   "The strength of the bones in the body",
    "The movement of fluids inside tubes",
+   "The strength of the bones in the body",
    "The interaction of radiation with matter",
    "The rate of diffusion of the solutes"
   ],
@@ -6423,9 +6423,9 @@
   "question": "Absorbance of a sample is a measure of:",
   "options": [
    "How much light the sample absorbs",
-   "The mass of the sample in the cell",
    "The density of the sample solution",
-   "How much light the sample transmits"
+   "How much light the sample transmits",
+   "The mass of the sample in the cell"
   ],
   "answer_index": 0,
   "explanation": "Absorbance rises as more light is absorbed.",
@@ -6438,10 +6438,10 @@
   "difficulty": "easy",
   "question": "Transmittance is the:",
   "options": [
-   "Fraction of light that is absorbed",
+   "Path length of the sample cell used",
    "Fraction of light passing through",
    "Wavelength of maximum absorption",
-   "Path length of the sample cell used"
+   "Fraction of light that is absorbed"
   ],
   "answer_index": 1,
   "explanation": "It falls as absorbance rises.",
@@ -6470,10 +6470,10 @@
   "difficulty": "easy",
   "question": "A monochromator in a spectrophotometer is used to:",
   "options": [
-   "Hold the sample inside the beam path",
    "Detect the light after the sample cell",
+   "Amplify the electrical signal from it",
    "Select a narrow band of wavelengths",
-   "Amplify the electrical signal from it"
+   "Hold the sample inside the beam path"
   ],
   "answer_index": 2,
   "explanation": "It isolates the wavelength of interest.",
@@ -6486,9 +6486,9 @@
   "difficulty": "easy",
   "question": "The detector in a spectrophotometer converts:",
   "options": [
-   "The mass of the sample into an electric charge",
-   "The heat of the sample into visible light rays",
    "The electrical energy into visible light rays",
+   "The heat of the sample into visible light rays",
+   "The mass of the sample into an electric charge",
    "Light intensity into an electrical signal"
   ],
   "answer_index": 3,
@@ -6503,9 +6503,9 @@
   "question": "A calibration curve relates:",
   "options": [
    "The mass of a solute to its own volume",
-   "The wavelength of light to photon energy",
+   "The time of a reaction to its temperature",
    "A measured signal to a known concentration",
-   "The time of a reaction to its temperature"
+   "The wavelength of light to photon energy"
   ],
   "answer_index": 2,
   "explanation": "It allows an unknown concentration to be found.",
@@ -6518,10 +6518,10 @@
   "difficulty": "easy",
   "question": "A blank solution is used in spectrophotometry to:",
   "options": [
-   "Cool the sample inside the cell",
+   "Increase the absorbance of the sample",
    "Correct for absorbance by the solvent",
    "Calibrate the wavelength scale of it",
-   "Increase the absorbance of the sample"
+   "Cool the sample inside the cell"
   ],
   "answer_index": 1,
   "explanation": "Its reading is subtracted from the sample reading.",
@@ -6534,10 +6534,10 @@
   "difficulty": "easy",
   "question": "Ultraviolet and visible spectroscopy uses radiation in the:",
   "options": [
-   "The radio frequency region of it",
+   "The microwave region of the spectrum",
    "The ultraviolet and visible regions",
    "The X ray region of the spectrum",
-   "The microwave region of the spectrum"
+   "The radio frequency region of it"
   ],
   "answer_index": 1,
   "explanation": "Many molecules absorb in these regions.",
@@ -6566,10 +6566,10 @@
   "difficulty": "easy",
   "question": "Flame photometry measures:",
   "options": [
-   "The mass of the ions in the flame",
+   "The charge of the proteins in a sample",
    "The light absorbed by the molecules",
    "Emission of light by excited atoms",
-   "The charge of the proteins in a sample"
+   "The mass of the ions in the flame"
   ],
   "answer_index": 2,
   "explanation": "Emission intensity indicates the element present.",
@@ -6582,9 +6582,9 @@
   "difficulty": "easy",
   "question": "Atomic absorption spectroscopy measures:",
   "options": [
+   "Emission from excited molecules",
    "Scattering by the particles in it",
    "Refraction by a glass prism in it",
-   "Emission from excited molecules",
    "Absorption by atoms in a flame"
   ],
   "answer_index": 3,
@@ -6630,10 +6630,10 @@
   "difficulty": "easy",
   "question": "Centrifugation separates particles on the basis of:",
   "options": [
+   "Their net charge in an electric field",
    "Their refractive index in the medium",
-   "Their pH in the buffer solution used",
    "Their sedimentation rate in a centrifuge",
-   "Their net charge in an electric field"
+   "Their pH in the buffer solution used"
   ],
   "answer_index": 2,
   "explanation": "Denser or larger particles sediment faster.",
@@ -6646,8 +6646,8 @@
   "difficulty": "easy",
   "question": "Electrophoresis separates molecules on the basis of:",
   "options": [
-   "Their boiling point in a capillary tube",
    "Their molecular mass in a gel matrix",
+   "Their boiling point in a capillary tube",
    "Their density in a gradient of sucrose",
    "Charge and size in an electric field"
   ],
@@ -6662,10 +6662,10 @@
   "difficulty": "easy",
   "question": "A pH meter works by measuring:",
   "options": [
-   "The absorbance of the solution sample",
+   "The turbidity of the solution sample",
    "The potential of the glass electrode",
    "The conductivity of the solution sample",
-   "The turbidity of the solution sample"
+   "The absorbance of the solution sample"
   ],
   "answer_index": 1,
   "explanation": "The electrode potential depends on hydrogen ion activity.",
@@ -6679,9 +6679,9 @@
   "question": "Nuclear magnetic resonance spectroscopy provides information about:",
   "options": [
    "The viscosity of the solution in the tube",
-   "The pH of the solution being studied",
+   "The mass of the molecule on its own",
    "The arrangement of atoms in a molecule",
-   "The mass of the molecule on its own"
+   "The pH of the solution being studied"
   ],
   "answer_index": 2,
   "explanation": "The magnetic environment of nuclei reveals structure.",
@@ -6694,10 +6694,10 @@
   "difficulty": "easy",
   "question": "Mass spectrometry provides information about:",
   "options": [
-   "The refractive index of the sample",
    "The solubility of a compound in water",
+   "The pH of a solution of the compound",
    "Mass and fragmentation of the molecule",
-   "The pH of a solution of the compound"
+   "The refractive index of the sample"
   ],
   "answer_index": 2,
   "explanation": "Ions are separated by their mass to charge ratio.",
@@ -6710,9 +6710,9 @@
   "difficulty": "easy",
   "question": "Infrared spectroscopy is most useful for identifying:",
   "options": [
-   "The pH of a solution",
-   "Functional groups",
    "The molecular mass",
+   "Functional groups",
+   "The pH of a solution",
    "The charge of a protein"
   ],
   "answer_index": 1,
@@ -6726,10 +6726,10 @@
   "difficulty": "medium",
   "question": "The Beer Lambert law is used in spectrophotometry to relate absorbance to:",
   "options": [
-   "The refractive index",
    "The temperature of the sample",
+   "The wavelength of the light",
    "Concentration and path length",
-   "The wavelength of the light"
+   "The refractive index"
   ],
   "answer_index": 2,
   "explanation": "Absorbance is proportional to both quantities.",
@@ -6744,8 +6744,8 @@
   "options": [
    "Solvent and cuvette absorbance",
    "The sample absorbs no light",
-   "The instrument has no detector",
-   "The wavelength does not be selected"
+   "The wavelength does not be selected",
+   "The instrument has no detector"
   ],
   "answer_index": 0,
   "explanation": "Its absorbance must be subtracted.",
@@ -6775,9 +6775,9 @@
   "question": "Measurements are usually made at the wavelength of maximum absorbance because:",
   "options": [
    "The signal is largest",
-   "The lamp is brighter there",
+   "The reading is more stable",
    "Absorbance is zero there",
-   "The reading is more stable"
+   "The lamp is brighter there"
   ],
   "answer_index": 0,
   "explanation": "The signal is largest at the peak.",
@@ -6790,8 +6790,8 @@
   "difficulty": "medium",
   "question": "A calibration curve is valid only within:",
   "options": [
-   "The wavelength range of the lamp used",
    "Any concentration of the analyte",
+   "The wavelength range of the lamp used",
    "The linear range of the method used",
    "The cuvette size range"
   ],
@@ -6806,10 +6806,10 @@
   "difficulty": "medium",
   "question": "Atomic absorption spectroscopy uses a hollow cathode lamp because it:",
   "options": [
-   "Ionizes the sample",
-   "Emits sharp lines",
    "Cools the flame",
-   "Provides white light"
+   "Emits sharp lines",
+   "Provides white light",
+   "Ionizes the sample"
   ],
   "answer_index": 1,
   "explanation": "The lamp radiation matches the analyte absorption.",
@@ -6823,9 +6823,9 @@
   "question": "Flame photometry is well suited to measuring:",
   "options": [
    "Lipids in a biological sample",
-   "Proteins in a biological sample",
+   "The nucleic acids in a sample",
    "Alkali metals in the sample",
-   "The nucleic acids in a sample"
+   "Proteins in a biological sample"
   ],
   "answer_index": 2,
   "explanation": "Alkali metals are easily excited in a flame.",
@@ -6838,10 +6838,10 @@
   "difficulty": "medium",
   "question": "Emission spectroscopy differs from absorption spectroscopy in that emission measures:",
   "options": [
-   "The light that is removed by the sample",
+   "The light that is reflected by a mirror",
    "The light given out by the sample",
-   "The light scattered by the particles",
-   "The light that is reflected by a mirror"
+   "The light that is removed by the sample",
+   "The light scattered by the particles"
   ],
   "answer_index": 1,
   "explanation": "The species must first be excited.",
@@ -6870,10 +6870,10 @@
   "difficulty": "medium",
   "question": "Nuclear magnetic resonance is possible only for nuclei that:",
   "options": [
-   "Have no electric charge",
+   "Are the heaviest",
    "Have a nonzero nuclear spin",
-   "Are radioactive",
-   "Are the heaviest"
+   "Have no electric charge",
+   "Are radioactive"
   ],
   "answer_index": 1,
   "explanation": "Spin gives a magnetic moment.",
@@ -6887,9 +6887,9 @@
   "question": "In mass spectrometry, molecules are first:",
   "options": [
    "Dissolved in water",
-   "Crystallized",
+   "Heated to boiling",
    "Ionized first",
-   "Heated to boiling"
+   "Crystallized"
   ],
   "answer_index": 2,
   "explanation": "Ionization is required for separation in the field.",
@@ -6903,8 +6903,8 @@
   "question": "Electrophoresis of proteins in a gel separates them mainly because:",
   "options": [
    "Their pH values differ inside the gel",
-   "Their solubility differs in the gel",
    "Their density differs inside the gel",
+   "Their solubility differs in the gel",
    "They differ in charge to size ratio"
   ],
   "answer_index": 3,
@@ -6918,9 +6918,9 @@
   "difficulty": "medium",
   "question": "Differential centrifugation separates cell components because they differ in:",
   "options": [
-   "Charge in an applied electric field",
    "pH under the standard conditions used",
    "Solubility in the buffer that is used",
+   "Charge in an applied electric field",
    "Size and the density of the particle"
   ],
   "answer_index": 3,
@@ -6934,10 +6934,10 @@
   "difficulty": "medium",
   "question": "Spectrofluorimetry is often more sensitive than absorption spectrophotometry because:",
   "options": [
-   "It needs no detector in the instrument",
+   "It uses a much brighter lamp source",
    "It has a very low background signal",
-   "It uses a much longer path length",
-   "It uses a much brighter lamp source"
+   "It needs no detector in the instrument",
+   "It uses a much longer path length"
   ],
   "answer_index": 1,
   "explanation": "Low background allows detection of small amounts.",
@@ -6950,9 +6950,9 @@
   "difficulty": "medium",
   "question": "Chemiluminescence differs from fluorescence in that the excited state is produced by:",
   "options": [
-   "Heating of the sample inside a flame",
-   "Absorption of light by the sample itself",
    "An electric field applied across it",
+   "Absorption of light by the sample itself",
+   "Heating of the sample inside a flame",
    "A chemical reaction inside the sample"
   ],
   "answer_index": 3,
@@ -6967,9 +6967,9 @@
   "question": "A polarimeter measures:",
   "options": [
    "The absorbance of a sample solution",
-   "The pH of the sample solution used",
+   "The mass of the sample that is used",
    "The rotation of polarized light",
-   "The mass of the sample that is used"
+   "The pH of the sample solution used"
   ],
   "answer_index": 2,
   "explanation": "Optically active substances rotate the plane of polarization.",
@@ -6984,8 +6984,8 @@
   "options": [
    "The flow rate of the sample through it",
    "The potential of the indicator electrode",
-   "The mass of the electrode that is used",
-   "The turbidity of the solution sample"
+   "The turbidity of the solution sample",
+   "The mass of the electrode that is used"
   ],
   "answer_index": 1,
   "explanation": "Ion selective electrodes respond to activity.",
@@ -6999,9 +6999,9 @@
   "question": "Nephelometry measures:",
   "options": [
    "Light scattered by particles",
-   "The mass of a precipitate",
+   "Light absorbed by a solution",
    "Light emitted after excitation",
-   "Light absorbed by a solution"
+   "The mass of a precipitate"
   ],
   "answer_index": 0,
   "explanation": "Scattered light intensity reflects particle concentration.",
@@ -7014,9 +7014,9 @@
   "difficulty": "medium",
   "question": "Which technique would best determine the secondary structure content of a protein in solution?",
   "options": [
-   "Atomic absorption spectroscopy of it",
    "Nephelometry of the protein solution",
    "Flame photometry of the solution",
+   "Atomic absorption spectroscopy of it",
    "Circular dichroism spectroscopy"
   ],
   "answer_index": 3,
@@ -7030,10 +7030,10 @@
   "difficulty": "medium",
   "question": "Turbidimetry differs from nephelometry in that turbidimetry measures:",
   "options": [
-   "The light emitted by the sample",
-   "The light transmitted through it",
    "The refractive index of the sample",
-   "The light scattered at an angle"
+   "The light transmitted through it",
+   "The light scattered at an angle",
+   "The light emitted by the sample"
   ],
   "answer_index": 1,
   "explanation": "Loss of transmitted light indicates turbidity.",
@@ -7047,9 +7047,9 @@
   "question": "Deviations from the Beer Lambert law at high concentration occur because:",
   "options": [
    "Solute interactions change the absorbance",
+   "The detector saturates at the levels used",
    "The wavelength of the light used doubles",
-   "The path length of the cell then changes",
-   "The detector saturates at every level"
+   "The path length of the cell then changes"
   ],
   "answer_index": 0,
   "explanation": "The simple linear model no longer holds.",
@@ -7063,9 +7063,9 @@
   "question": "Fluorescence detection is more sensitive than absorbance because:",
   "options": [
    "It has a very low background noise",
-   "The excitation light is much brighter",
    "The sample is much more concentrated",
-   "The path length used is much longer"
+   "The path length used is much longer",
+   "The excitation light is much brighter"
   ],
   "answer_index": 0,
   "explanation": "Signal to background ratio is much better.",
@@ -7095,8 +7095,8 @@
   "question": "A molecule absorbs infrared radiation only when the vibration causes:",
   "options": [
    "A dipole change",
-   "Ionization",
    "A change in mass",
+   "Ionization",
    "A change in spin"
   ],
   "answer_index": 0,
@@ -7111,9 +7111,9 @@
   "question": "The fragmentation pattern in mass spectrometry is useful because it:",
   "options": [
    "Fragments give clues",
+   "Measures the density",
    "Determines the density",
-   "Gives the pH of the sample",
-   "Measures the density"
+   "Gives the pH of the sample"
   ],
   "answer_index": 0,
   "explanation": "Bond cleavage follows structural patterns.",
@@ -7127,9 +7127,9 @@
   "question": "The sedimentation coefficient of a particle depends on:",
   "options": [
    "Mass, shape and drag on the particle",
-   "The pH of the solution by itself",
+   "Its absorbance at a given wavelength",
    "The charge on the particle on its own",
-   "Its absorbance at a given wavelength"
+   "The pH of the solution by itself"
   ],
   "answer_index": 0,
   "explanation": "Sedimentation balances centrifugal and frictional forces.",
@@ -7143,8 +7143,8 @@
   "question": "Electrophoretic mobility of an ion depends on:",
   "options": [
    "Charge over drag",
-   "Its absorbance",
    "Its molar mass",
+   "Its absorbance",
    "Its boiling point"
   ],
   "answer_index": 0,
@@ -7158,10 +7158,10 @@
   "difficulty": "hard",
   "question": "The inner filter effect reduces fluorescence because:",
   "options": [
-   "The detector is saturated",
-   "Inner filter absorption",
    "The wavelength is too long",
-   "The lamp is too weak"
+   "Inner filter absorption",
+   "The lamp is too weak",
+   "The detector is saturated"
   ],
   "answer_index": 1,
   "explanation": "High absorbance attenuates both excitation and emission.",
@@ -7191,9 +7191,9 @@
   "question": "Atomic absorption is more specific than flame emission because:",
   "options": [
    "Each element has its own spectral lines",
-   "It needs no flame in order to work",
+   "It measures the molecular absorption",
    "It uses a broad spectrum lamp source",
-   "It measures the molecular absorption"
+   "It needs no flame in order to work"
   ],
   "answer_index": 0,
   "explanation": "The sharp lines minimize overlap between elements.",
@@ -7206,8 +7206,8 @@
   "difficulty": "easy",
   "question": "Medical physics applies physical principles to:",
   "options": [
-   "The study of plants and their growth",
    "The classification of diseases by cause",
+   "The study of plants and their growth",
    "Diagnosis and treatment of disease",
    "Industrial processes and their control"
   ],
@@ -7223,8 +7223,8 @@
   "question": "X ray imaging depends on:",
   "options": [
    "Emission of visible light by the tissue",
-   "Reflection of sound waves by the tissue",
    "Nuclear magnetic resonance in the tissue",
+   "Reflection of sound waves by the tissue",
    "The differential absorption of X rays"
   ],
   "answer_index": 3,
@@ -7238,10 +7238,10 @@
   "difficulty": "easy",
   "question": "Computed tomography produces images by:",
   "options": [
-   "Magnetic fields combined with radio waves",
+   "The sound echoes recorded from the tissues",
    "Cross sections reconstructed from projections",
    "The light emitted by the tissues detected",
-   "The sound echoes recorded from the tissues"
+   "Magnetic fields combined with radio waves"
   ],
   "answer_index": 1,
   "explanation": "Multiple views are combined mathematically.",
@@ -7254,8 +7254,8 @@
   "difficulty": "easy",
   "question": "Magnetic resonance imaging uses:",
   "options": [
-   "The X ray absorption by the bone tissues",
    "The ultrasound echoes from the body tissues",
+   "The X ray absorption by the bone tissues",
    "Nuclear magnetic resonance of hydrogen nuclei",
    "The gamma emission from the radiotracers"
   ],
@@ -7271,9 +7271,9 @@
   "question": "Ultrasound imaging uses:",
   "options": [
    "Reflected high frequency sound waves",
+   "The gamma rays that come from a tracer",
    "The X rays that pass through the body",
-   "The magnetic fields of the scanner unit",
-   "The gamma rays that come from a tracer"
+   "The magnetic fields of the scanner unit"
   ],
   "answer_index": 0,
   "explanation": "Echoes from tissue interfaces form the image.",
@@ -7286,9 +7286,9 @@
   "difficulty": "easy",
   "question": "Doppler ultrasound is used to:",
   "options": [
-   "Image the lungs inside the chest",
-   "Measure the velocity of blood flow",
    "Measure the mineral density of bone",
+   "Measure the velocity of blood flow",
+   "Image the lungs inside the chest",
    "Measure the temperature of the body"
   ],
   "answer_index": 1,
@@ -7302,10 +7302,10 @@
   "difficulty": "easy",
   "question": "Positron emission tomography uses:",
   "options": [
-   "The sound echoes from the tissues",
+   "The magnetic resonance of the nuclei",
    "Radioactive tracers that emit positrons",
-   "The X ray absorption by the tissues",
-   "The magnetic resonance of the nuclei"
+   "The sound echoes from the tissues",
+   "The X ray absorption by the tissues"
   ],
   "answer_index": 1,
   "explanation": "Annihilation radiation is detected outside the body.",
@@ -7318,10 +7318,10 @@
   "difficulty": "easy",
   "question": "Radiotherapy treats disease using:",
   "options": [
-   "Magnetic fields applied to the tissue",
    "Ultrasound waves from a small transducer",
+   "Visible light from a bright lamp source",
    "Ionizing radiation aimed at the target",
-   "Visible light from a bright lamp source"
+   "Magnetic fields applied to the tissue"
   ],
   "answer_index": 2,
   "explanation": "The radiation damages target tissue.",
@@ -7336,7 +7336,7 @@
   "options": [
    "Kept far away from the patient's body",
    "External to the body the times",
-   "Not radioactive at any point of it all",
+   "Not radioactive at the point of insertion",
    "Placed inside or next to the target tissue"
   ],
   "answer_index": 3,
@@ -7350,9 +7350,9 @@
   "difficulty": "easy",
   "question": "A gamma camera is used to:",
   "options": [
+   "Generate ultrasound waves for imaging",
    "Produce the X rays used for imaging",
    "Measure the blood pressure of the patient",
-   "Generate ultrasound waves for imaging",
    "Detect gamma rays from a radiotracer"
   ],
   "answer_index": 3,
@@ -7367,9 +7367,9 @@
   "question": "Higher frequency ultrasound gives better resolution but:",
   "options": [
    "Does not be used on soft tissue",
-   "It penetrates more deeply into tissue",
+   "Requires no coupling gel on the skin",
    "It penetrates less deeply into tissue",
-   "Requires no coupling gel on the skin"
+   "It penetrates more deeply into tissue"
   ],
   "answer_index": 2,
   "explanation": "Attenuation rises with frequency.",
@@ -7382,10 +7382,10 @@
   "difficulty": "easy",
   "question": "Echocardiography uses ultrasound to examine:",
   "options": [
-   "The kidney and the ureter",
+   "The lungs inside the chest wall",
    "The heart muscle and its valves",
-   "The liver and the bile ducts",
-   "The lungs inside the chest wall"
+   "The kidney and the ureter",
+   "The liver and the bile ducts"
   ],
   "answer_index": 1,
   "explanation": "It images cardiac structure and motion.",
@@ -7398,9 +7398,9 @@
   "difficulty": "easy",
   "question": "A contrast agent in imaging is used to:",
   "options": [
-   "Reduce the quality of the final image",
-   "Raise the contrast between tissues",
    "Protect the patient against radiation",
+   "Raise the contrast between tissues",
+   "Reduce the quality of the final image",
    "Cool the patient during the whole scan"
   ],
   "answer_index": 1,
@@ -7414,8 +7414,8 @@
   "difficulty": "easy",
   "question": "Lasers are used in surgery because their light is:",
   "options": [
-   "Ionizing to the body tissue",
    "Of a very long wavelength band",
+   "Ionizing to the body tissue",
    "Incoherent and scattered very widely",
    "Coherent and can be focused sharply"
   ],
@@ -7446,10 +7446,10 @@
   "difficulty": "easy",
   "question": "A cardiac pacemaker works by:",
   "options": [
-   "Releasing a drug into the bloodstream",
+   "Delivering ultrasound waves to the heart",
    "Delivering electrical pacing stimuli",
    "Delivering X rays to the heart muscle",
-   "Delivering ultrasound waves to the heart"
+   "Releasing a drug into the bloodstream"
   ],
   "answer_index": 1,
   "explanation": "It sets the rhythm when natural conduction fails.",
@@ -7464,8 +7464,8 @@
   "options": [
    "Measure the blood glucose of a patient",
    "Deliver a shock that restores rhythm",
-   "Image the heart with the X ray beam",
-   "Filter the blood outside of the body"
+   "Filter the blood outside of the body",
+   "Image the heart with the X ray beam"
   ],
   "answer_index": 1,
   "explanation": "The shock depolarizes the heart muscle together.",
@@ -7479,8 +7479,8 @@
   "question": "Dialysis works on the principle of:",
   "options": [
    "Solute diffusion",
-   "Magnetic resonance",
    "Ionizing radiation",
+   "Magnetic resonance",
    "Ultrasound reflection"
   ],
   "answer_index": 0,
@@ -7495,9 +7495,9 @@
   "question": "Hyperthermia as a treatment means:",
   "options": [
    "Controlled heating of the body tissue",
+   "Applying ionizing radiation to the tissue",
    "Cooling the tissue down to freezing",
-   "Applying a strong magnetic field to it",
-   "Applying ionizing radiation to the tissue"
+   "Applying a strong magnetic field to it"
   ],
   "answer_index": 0,
   "explanation": "Elevated temperature can damage abnormal cells.",
@@ -7510,10 +7510,10 @@
   "difficulty": "easy",
   "question": "Radiation protection in medical imaging aims to keep doses:",
   "options": [
-   "Unmeasured and left unrecorded",
+   "Constant regardless of the need",
    "As high as it possibly can be",
    "As low as is reasonably achievable",
-   "Constant regardless of the need"
+   "Unmeasured and left unrecorded"
   ],
   "answer_index": 2,
   "explanation": "Benefit must justify the exposure.",
@@ -7526,9 +7526,9 @@
   "difficulty": "medium",
   "question": "Computed tomography provides better soft tissue detail than a plain radiograph because it:",
   "options": [
-   "It uses sound waves",
-   "Uses no radiation",
    "Uses visible light",
+   "Uses no radiation",
+   "It uses sound waves",
    "Depth from angles"
   ],
   "answer_index": 3,
@@ -7542,9 +7542,9 @@
   "difficulty": "medium",
   "question": "Magnetic resonance imaging avoids ionizing radiation because the signal comes from:",
   "options": [
+   "Gamma emission",
    "X ray absorption",
    "Ultrasound echoes",
-   "Gamma emission",
    "Spin excitation"
   ],
   "answer_index": 3,
@@ -7560,8 +7560,8 @@
   "options": [
    "Proton density and relaxation times",
    "Differences in the tissue density",
-   "Differences in the speed of sound",
-   "Differences in the atomic number"
+   "Differences in the atomic number",
+   "Differences in the speed of sound"
   ],
   "answer_index": 0,
   "explanation": "Tissue specific relaxation behaviour gives contrast.",
@@ -7574,10 +7574,10 @@
   "difficulty": "medium",
   "question": "Ultrasound imaging requires a coupling gel because:",
   "options": [
+   "The gel sterilizes the skin surface",
    "The gel cools the transducer head down",
-   "The gel generates the sound waves used",
    "Air blocks the sound waves completely",
-   "The gel sterilizes the skin surface"
+   "The gel generates the sound waves used"
   ],
   "answer_index": 2,
   "explanation": "The gel removes the air gap.",
@@ -7606,10 +7606,10 @@
   "difficulty": "medium",
   "question": "Doppler ultrasound measures flow velocity from:",
   "options": [
-   "The transit time of the pulse",
+   "The amplitude of the returning echo",
    "The frequency shift of the echo",
-   "The absorption of the sound beam",
-   "The amplitude of the returning echo"
+   "The transit time of the pulse",
+   "The absorption of the sound beam"
   ],
   "answer_index": 1,
   "explanation": "Motion changes the reflected frequency.",
@@ -7639,8 +7639,8 @@
   "question": "Fractionation of radiotherapy means:",
   "options": [
    "Splitting the total dose into fractions",
-   "Using brachytherapy and nothing else",
    "Using no radiation at any point in it",
+   "Using brachytherapy and nothing else",
    "Giving the whole dose in a single session"
   ],
   "answer_index": 0,
@@ -7654,10 +7654,10 @@
   "difficulty": "medium",
   "question": "Proton therapy spares tissue beyond the target because protons:",
   "options": [
-   "Are not ionizing inside the body tissue",
+   "Pass through the body without changing",
    "Deposit their energy at the end of the path",
-   "Emit gamma rays along the entire path",
-   "Pass through the body without changing"
+   "Are not ionizing inside the body tissue",
+   "Emit gamma rays along the entire path"
   ],
   "answer_index": 1,
   "explanation": "The energy deposition is concentrated at a depth.",
@@ -7672,8 +7672,8 @@
   "options": [
    "Absorb X rays far more than tissue does",
    "Reduce the radiation dose that is given",
-   "Increase the reflection of the sound waves",
-   "Emit visible light when they are irradiated"
+   "Emit visible light when they are irradiated",
+   "Increase the reflection of the sound waves"
   ],
   "answer_index": 0,
   "explanation": "Higher attenuation makes the structure stand out.",
@@ -7686,9 +7686,9 @@
   "difficulty": "medium",
   "question": "A laser differs from an ordinary light source in that its output is:",
   "options": [
+   "Incoherent and spread out",
    "Ultraviolet in its wavelength",
    "Ionizing to the body tissue",
-   "Incoherent and spread out",
    "Coherent and highly directional"
   ],
   "answer_index": 3,
@@ -7702,10 +7702,10 @@
   "difficulty": "medium",
   "question": "Electrosurgery cuts tissue using:",
   "options": [
+   "Ionizing radiation from a sealed source",
    "Ultrasound waves from a small probe",
-   "A strong magnetic field of the scanner",
    "An electrical current of high frequency",
-   "Ionizing radiation from a sealed source"
+   "A strong magnetic field of the scanner"
   ],
   "answer_index": 2,
   "explanation": "The current produces localized heating.",
@@ -7718,10 +7718,10 @@
   "difficulty": "medium",
   "question": "In haemodialysis, waste removal depends on:",
   "options": [
-   "Sound waves from the dialysis machine",
+   "Ionizing radiation from a dialysis machine",
    "The solute gradient across the membrane",
-   "A magnetic field from the coil inside it",
-   "Ionizing radiation from a dialysis machine"
+   "Sound waves from the dialysis machine",
+   "A magnetic field from the coil inside it"
   ],
   "answer_index": 1,
   "explanation": "Solutes diffuse from blood into the dialysate.",
@@ -7735,9 +7735,9 @@
   "question": "Peritoneal dialysis differs from haemodialysis in that it uses:",
   "options": [
    "The peritoneal membrane of the patient",
-   "A laser to remove the waste products",
+   "An artificial kidney machine outside it",
    "An X ray tube for the whole treatment",
-   "An artificial kidney machine outside it"
+   "A laser to remove the waste products"
   ],
   "answer_index": 0,
   "explanation": "The peritoneum acts as the semipermeable barrier.",
@@ -7750,8 +7750,8 @@
   "difficulty": "medium",
   "question": "A defibrillator must be applied promptly because:",
   "options": [
-   "The battery runs out very quickly in it",
    "The patient becomes radioactive in time",
+   "The battery runs out very quickly in it",
    "The pads dry out on the patient chest",
    "Delay lowers the chance of success"
   ],
@@ -7767,9 +7767,9 @@
   "question": "A pacemaker senses the heart's own activity in order to:",
   "options": [
    "Stimulate only when the rate falls too low",
-   "Deliver a shock that stops the rhythm",
+   "Image the heart with the ultrasound waves",
    "Stimulate continuously at a fixed rate",
-   "Image the heart with the ultrasound waves"
+   "Deliver a shock that stops the rhythm"
   ],
   "answer_index": 0,
   "explanation": "Demand pacing avoids competing with natural beats.",
@@ -7783,8 +7783,8 @@
   "question": "Which imaging method uses no ionizing radiation and no strong magnetic field?",
   "options": [
    "Ultrasound imaging of the tissues",
-   "Computed tomography scanning of it",
    "Positron emission tomography scanning",
+   "Computed tomography scanning of it",
    "Magnetic resonance imaging of it"
   ],
   "answer_index": 0,
@@ -7799,9 +7799,9 @@
   "question": "Image resolution in ultrasound improves with:",
   "options": [
    "A higher frequency of the beam",
+   "A longer wavelength of the beam",
    "A larger volume of coupling gel",
-   "A much lower frequency of the beam",
-   "A longer wavelength of the beam"
+   "A much lower frequency of the beam"
   ],
   "answer_index": 0,
   "explanation": "Shorter wavelengths resolve smaller structures.",
@@ -7814,8 +7814,8 @@
   "difficulty": "medium",
   "question": "The radiation dose from a diagnostic procedure should be justified by:",
   "options": [
-   "The workload of the whole department",
    "The convenience of the machine operator",
+   "The workload of the whole department",
    "The time of day when the scan is done",
    "The clinical benefit to the patient"
   ],
@@ -7830,10 +7830,10 @@
   "difficulty": "medium",
   "question": "Shielding in an X ray room protects staff mainly from:",
   "options": [
-   "The body heat of the patient nearby",
+   "The magnetic fields of the scanner",
    "Sound waves coming from the machine",
    "Scattered radiation in the room",
-   "The magnetic fields of the scanner"
+   "The body heat of the patient nearby"
   ],
   "answer_index": 2,
   "explanation": "Scatter is the main occupational exposure source.",
@@ -7846,10 +7846,10 @@
   "difficulty": "hard",
   "question": "The Bragg peak makes proton therapy advantageous because:",
   "options": [
-   "Protons penetrate infinitely in tissue",
    "Protons are not ionizing in the tissue",
+   "The dose is uniform along the whole path",
    "The maximum dose is at a set depth",
-   "The dose is uniform along the whole path"
+   "Protons penetrate infinitely in tissue"
   ],
   "answer_index": 2,
   "explanation": "The sharp distal fall off spares tissue beyond the target.",
@@ -7878,9 +7878,9 @@
   "difficulty": "hard",
   "question": "MRI contrast depends on relaxation times because after radiofrequency excitation:",
   "options": [
-   "The tissues reflect the sound waves back",
-   "All of the tissues relax at the same rate",
+   "The tissues relax at the same rate",
    "The tissues emit gamma rays from the body",
+   "The tissues reflect the sound waves back",
    "Different tissues relax at different rates"
   ],
   "answer_index": 3,
@@ -7894,10 +7894,10 @@
   "difficulty": "hard",
   "question": "There is a trade off in ultrasound between resolution and penetration because:",
   "options": [
-   "Resolution is independent of frequency",
-   "Higher frequency, more attenuation",
    "Attenuation is independent of frequency",
-   "Higher frequency penetrates better"
+   "Higher frequency, more attenuation",
+   "Higher frequency penetrates better",
+   "Resolution is independent of frequency"
   ],
   "answer_index": 1,
   "explanation": "The best compromise depends on depth.",
@@ -7911,8 +7911,8 @@
   "question": "A computed tomography scan gives depth information that a radiograph lacks because CT:",
   "options": [
    "Uses attenuation values",
-   "Uses no radiation",
    "Uses a single projection",
+   "Uses no radiation",
    "Uses the sound echoes"
   ],
   "answer_index": 0,
@@ -7942,10 +7942,10 @@
   "difficulty": "hard",
   "question": "The Doppler shift measured in blood flow depends on:",
   "options": [
-   "The blood pressure inside the vessel",
+   "The thickness of the vessel wall itself",
    "Blood velocity and the beam angle",
    "The temperature of the flowing blood",
-   "The thickness of the vessel wall itself"
+   "The blood pressure inside the vessel"
   ],
   "answer_index": 1,
   "explanation": "Alignment of the beam with flow changes the shift.",
@@ -7959,8 +7959,8 @@
   "question": "The amount of ultrasound reflected at an interface is determined by:",
   "options": [
    "The impedance mismatch at the boundary",
-   "The temperature of the two body media",
    "The flow velocity of the blood in it",
+   "The temperature of the two body media",
    "The length of the blood vessel itself"
   ],
   "answer_index": 0,
@@ -7974,10 +7974,10 @@
   "difficulty": "hard",
   "question": "Successful defibrillation requires that the shock be delivered:",
   "options": [
-   "After the heart has stopped",
+   "During a normal sinus rhythm of the heart",
    "At the right moment in the cardiac cycle",
-   "At any random moment of the cardiac cycle",
-   "During a normal sinus rhythm of the heart"
+   "After the heart has stopped",
+   "At any random moment of the cardiac cycle"
   ],
   "answer_index": 1,
   "explanation": "Timing relative to the cardiac cycle affects effectiveness and safety.",

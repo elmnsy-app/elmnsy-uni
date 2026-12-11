@@ -7,9 +7,9 @@
   "question": "Which property of water makes it a good solvent for ions?",
   "options": [
    "Its very low dielectric constant",
-   "Its nonpolar covalent bonds",
+   "Its low boiling point",
    "Its polarity hydrates ions",
-   "Its low boiling point"
+   "Its nonpolar covalent bonds"
   ],
   "answer_index": 2,
   "explanation": "Polar water molecules surround ions in hydration shells.",
@@ -38,10 +38,10 @@
   "difficulty": "easy",
   "question": "Which is the normal pH range of arterial blood?",
   "options": [
-   "7.50 to 7.60",
+   "7.00 to 7.10",
    "7.35 to 7.45",
-   "6.80 to 7.00",
-   "7.00 to 7.10"
+   "7.50 to 7.60",
+   "6.80 to 7.00"
   ],
   "answer_index": 1,
   "explanation": "Blood pH is held within a narrow range around 7.4.",
@@ -54,8 +54,8 @@
   "difficulty": "easy",
   "question": "Which buffer system is the main extracellular buffer?",
   "options": [
-   "The haemoglobin system",
    "The phosphate system",
+   "The haemoglobin system",
    "The protein system",
    "The bicarbonate system"
   ],
@@ -70,8 +70,8 @@
   "difficulty": "easy",
   "question": "An amino acid with an extra carboxyl group in its side chain is:",
   "options": [
-   "Neutral",
    "Basic",
+   "Neutral",
    "Acidic",
    "Aromatic"
   ],
@@ -86,9 +86,9 @@
   "difficulty": "easy",
   "question": "Which amino acid is the precursor of serotonin?",
   "options": [
+   "Histidine",
    "Tyrosine in the adrenal gland",
    "Glycine",
-   "Histidine",
    "Tryptophan"
   ],
   "answer_index": 3,
@@ -102,8 +102,8 @@
   "difficulty": "easy",
   "question": "Which bond joins two amino acids in a protein?",
   "options": [
-   "The glycosidic bond",
    "The ester bond",
+   "The glycosidic bond",
    "The disulphide bond",
    "The peptide bond"
   ],
@@ -118,10 +118,10 @@
   "difficulty": "easy",
   "question": "Which amino acid contains sulphur?",
   "options": [
-   "Valine",
+   "Alanine",
    "Serine in phosphoproteins",
    "Cysteine",
-   "Alanine"
+   "Valine"
   ],
   "answer_index": 2,
   "explanation": "Cysteine and methionine are the sulphur containing residues.",
@@ -167,9 +167,9 @@
   "question": "Which level of protein structure is the linear order of amino acids?",
   "options": [
    "Quaternary structure",
-   "Tertiary structure",
+   "Secondary structure",
    "Primary structure",
-   "Secondary structure"
+   "Tertiary structure"
   ],
   "answer_index": 2,
   "explanation": "The primary structure is the residue sequence.",
@@ -182,10 +182,10 @@
   "difficulty": "easy",
   "question": "Which interaction stabilises the alpha helix?",
   "options": [
-   "Hydrophobic bonds between bases",
+   "Disulphide bonds",
    "Hydrogen bonds along the backbone",
    "Ionic bonds between side chains",
-   "Disulphide bonds"
+   "Hydrophobic bonds between bases"
   ],
   "answer_index": 1,
   "explanation": "Backbone carbonyl and amide groups hydrogen bond along the helix.",
@@ -199,9 +199,9 @@
   "question": "Which amino acid is the main carrier of ammonia in blood?",
   "options": [
    "Glutamine",
-   "Urea",
    "Creatine",
-   "Alanine in the muscle"
+   "Alanine in the muscle",
+   "Urea"
   ],
   "answer_index": 0,
   "explanation": "Glutamine carries two nitrogen atoms safely between tissues.",
@@ -230,9 +230,9 @@
   "difficulty": "easy",
   "question": "An osmole measures:",
   "options": [
-   "The charge of the solute",
    "The volume of solvent",
    "The mass of solute",
+   "The charge of the solute",
    "Particle number"
   ],
   "answer_index": 3,
@@ -246,10 +246,10 @@
   "difficulty": "easy",
   "question": "Which is a major intracellular buffer besides bicarbonate?",
   "options": [
-   "Glucose",
+   "Chloride",
    "Sodium",
    "Protein",
-   "Chloride"
+   "Glucose"
   ],
   "answer_index": 2,
   "explanation": "Intracellular proteins and phosphate take up protons.",
@@ -262,9 +262,9 @@
   "difficulty": "easy",
   "question": "The isoelectric point of an amino acid is the pH at which it:",
   "options": [
+   "Carries maximum negative charge",
    "Does not dissolve in water",
    "Carries maximum positive charge",
-   "Carries maximum negative charge",
    "Carries no net charge"
   ],
   "answer_index": 3,
@@ -279,8 +279,8 @@
   "question": "Which amino acid is hydroxylated in collagen?",
   "options": [
    "Proline",
-   "Valine",
    "Alanine",
+   "Valine",
    "Leucine"
   ],
   "answer_index": 0,
@@ -310,9 +310,9 @@
   "difficulty": "easy",
   "question": "Which bond stabilises the tertiary structure of many extracellular proteins?",
   "options": [
-   "The hydrogen bond",
-   "The disulphide bond",
    "The peptide bond",
+   "The disulphide bond",
+   "The hydrogen bond",
    "The glycosidic bond"
   ],
   "answer_index": 1,
@@ -326,10 +326,10 @@
   "difficulty": "medium",
   "question": "Why does a buffer resist pH change?",
   "options": [
-   "It adds hydroxide ions to solution",
-   "It accepts or releases protons",
    "It dilutes the solution on demand",
-   "It removes all protons from solution"
+   "It accepts or releases protons",
+   "It removes protons from solution",
+   "It adds hydroxide ions to solution"
   ],
   "answer_index": 1,
   "explanation": "The conjugate pair absorbs added acid or base.",
@@ -343,9 +343,9 @@
   "question": "Why is the bicarbonate buffer effective in blood despite a low pKa?",
   "options": [
    "Carbon dioxide is removed by the lungs",
-   "Its pKa equals blood pH",
+   "Bicarbonate is not reabsorbed by the kidney",
    "It does not be regulated by the body",
-   "Bicarbonate is not reabsorbed by the kidney"
+   "Its pKa equals blood pH"
   ],
   "answer_index": 0,
   "explanation": "Ventilation keeps the acid member of the pair under control.",
@@ -360,8 +360,8 @@
   "options": [
    "Charges on side chains are altered",
    "Peptide bonds are hydrolysed at once",
-   "New disulphide bonds form",
-   "Water is excluded from the protein"
+   "Water is excluded from the protein",
+   "New disulphide bonds form"
   ],
   "answer_index": 0,
   "explanation": "Changing ionisation breaks the ionic and hydrogen bonds of the fold.",
@@ -374,10 +374,10 @@
   "difficulty": "medium",
   "question": "Why does haemoglobin release oxygen in acidic tissue?",
   "options": [
-   "Its affinity does not change with pH",
    "It binds carbon dioxide instead of oxygen",
+   "Its affinity rises as protons bind",
    "Its affinity falls as protons bind",
-   "Its affinity rises as protons bind"
+   "Its affinity does not change with pH"
   ],
   "answer_index": 2,
   "explanation": "The Bohr effect lowers affinity when protons accumulate.",
@@ -392,8 +392,8 @@
   "options": [
    "It has two amino groups",
    "No chiral carbon",
-   "It has no carboxyl group",
-   "It has no alpha carbon"
+   "It has no alpha carbon",
+   "It has no carboxyl group"
   ],
   "answer_index": 1,
   "explanation": "Two identical substituents on the alpha carbon remove chirality.",
@@ -407,9 +407,9 @@
   "question": "Why is proline a helix breaker?",
   "options": [
    "Its ring blocks rotation",
+   "It carries a positive charge",
    "It forms disulphide bonds",
-   "It has no side chain",
-   "It carries a positive charge"
+   "It has no side chain"
   ],
   "answer_index": 0,
   "explanation": "The rigid ring prevents the phi angle needed for a helix.",
@@ -423,9 +423,9 @@
   "question": "Why does the peptide bond have partial double bond character?",
   "options": [
    "Delocalisation blocks rotation",
-   "It contains a sulphur atom",
    "It is an ionic bond",
-   "It is a plain single bond of sp3 type"
+   "It is a plain single bond of sp3 type",
+   "It contains a sulphur atom"
   ],
   "answer_index": 0,
   "explanation": "Resonance between the carbonyl and amide nitrogen flattens the bond.",
@@ -438,9 +438,9 @@
   "difficulty": "medium",
   "question": "Why does urea excretion save water compared with ammonia?",
   "options": [
-   "It is insoluble in water",
    "It requires no energy to make",
    "It is more toxic and must be diluted",
+   "It is insoluble in water",
    "It is less toxic and concentrated"
   ],
   "answer_index": 3,
@@ -455,8 +455,8 @@
   "question": "Why is glutamine a good ammonia carrier?",
   "options": [
    "It holds two nitrogen atoms safely",
-   "It contains sulphur in its side chain",
    "It does not cross cell membranes",
+   "It contains sulphur in its side chain",
    "It is a basic protein"
   ],
   "answer_index": 0,
@@ -470,10 +470,10 @@
   "difficulty": "medium",
   "question": "Why does the phosphate buffer work well inside cells?",
   "options": [
-   "It binds bicarbonate",
    "It is a strong acid",
+   "Its pKa is near zero",
    "pKa near cell pH",
-   "Its pKa is near zero"
+   "It binds bicarbonate"
   ],
   "answer_index": 2,
   "explanation": "A pKa close to the working pH gives maximum buffering.",
@@ -488,8 +488,8 @@
   "options": [
    "Zero net charge makes them clump",
    "Net charge is maximal so they repel",
-   "It becomes a small molecule",
-   "Its peptide bonds break apart"
+   "Its peptide bonds break apart",
+   "It becomes a small molecule"
   ],
   "answer_index": 0,
   "explanation": "Without net charge, electrostatic repulsion disappears and molecules clump.",
@@ -502,9 +502,9 @@
   "difficulty": "medium",
   "question": "Why does an increased anion gap suggest an acid load?",
   "options": [
-   "Chloride falls without any protons",
-   "Unmeasured anions rise too",
    "Bicarbonate rises with protons",
+   "Unmeasured anions rise too",
+   "Chloride falls without any protons",
    "Potassium is lost in the urine"
   ],
   "answer_index": 1,
@@ -519,9 +519,9 @@
   "question": "Why does respiratory compensation for metabolic acidosis help?",
   "options": [
    "Bicarbonate is produced in the lung",
-   "Carbon dioxide is retained in the blood",
+   "Protons are excreted by the lung",
    "Carbon dioxide is blown off",
-   "Protons are excreted by the lung"
+   "Carbon dioxide is retained in the blood"
   ],
   "answer_index": 2,
   "explanation": "Lowering carbon dioxide pulls the bicarbonate ratio back towards normal.",
@@ -534,10 +534,10 @@
   "difficulty": "medium",
   "question": "Why do hydrophobic side chains cluster inside a folded protein?",
   "options": [
-   "They form peptide bonds with each other",
+   "They bind water strongly",
    "Water exclusion is favourable",
    "They carry electrical charges",
-   "They bind water strongly"
+   "They form peptide bonds with each other"
   ],
   "answer_index": 1,
   "explanation": "Burying nonpolar groups reduces the ordered water shell around them.",
@@ -552,8 +552,8 @@
   "options": [
    "It is the sequence of residues",
    "It is a local folding pattern",
-   "It is a covalent cross link",
-   "It is a multi subunit assembly"
+   "It is a multi subunit assembly",
+   "It is a covalent cross link"
   ],
   "answer_index": 1,
   "explanation": "Secondary structure is local folding of the backbone.",
@@ -566,8 +566,8 @@
   "difficulty": "medium",
   "question": "Why does hyperventilation raise blood pH?",
   "options": [
-   "Carbon dioxide rises so protons fall",
    "Bicarbonate rises in the blood",
+   "Carbon dioxide rises so protons fall",
    "Lactate falls in the blood",
    "Carbon dioxide falls so protons fall"
   ],
@@ -582,10 +582,10 @@
   "difficulty": "medium",
   "question": "Why is a homocysteine assay useful?",
   "options": [
-   "It measures renal clearance",
+   "It measures iron stores in the liver",
    "It measures thyroid function",
    "It reflects B12 and folate status",
-   "It measures iron stores in the liver"
+   "It measures renal clearance"
   ],
   "answer_index": 2,
   "explanation": "Remethylation of homocysteine needs B12 and folate.",
@@ -646,10 +646,10 @@
   "difficulty": "hard",
   "question": "A buffer has a pKa of 6.1 and the solution pH is 7.1. The ratio of base to acid is:",
   "options": [
-   "One hundred to one",
+   "One to one",
    "One to ten",
    "Ten to one",
-   "One to one"
+   "One hundred to one"
   ],
   "answer_index": 2,
   "explanation": "A pH one unit above the pKa gives a tenfold excess of base.",
@@ -662,10 +662,10 @@
   "difficulty": "hard",
   "question": "A low bicarbonate with a low carbon dioxide tension indicates:",
   "options": [
-   "Uncompensated respiratory acidosis",
-   "Compensated metabolic acidosis",
    "Respiratory alkalosis",
-   "Metabolic alkalosis"
+   "Compensated metabolic acidosis",
+   "Metabolic alkalosis",
+   "Uncompensated respiratory acidosis"
   ],
   "answer_index": 1,
   "explanation": "The primary acid excess is offset by hyperventilation.",
@@ -678,9 +678,9 @@
   "difficulty": "hard",
   "question": "Why does a protein with more acidic residues have a lower isoelectric point?",
   "options": [
-   "It does not carry any charge",
    "It has more positive charges at neutral pH",
    "Fewer protons are needed to neutralise it",
+   "It does not carry any charge",
    "More protons are needed to neutralise it"
   ],
   "answer_index": 3,
@@ -695,9 +695,9 @@
   "question": "Why is cysteine important for antibody structure?",
   "options": [
    "Disulphides link the two chains",
+   "It carries the carbohydrate chains",
    "It binds complement directly",
-   "It forms the antigen binding site",
-   "It carries the carbohydrate chains"
+   "It forms the antigen binding site"
   ],
   "answer_index": 0,
   "explanation": "Interchain disulphides hold the subunits together.",
@@ -742,10 +742,10 @@
   "difficulty": "hard",
   "question": "A patient has pH 7.25 with a low bicarbonate and a normal carbon dioxide tension. This is:",
   "options": [
-   "Compensated metabolic acidosis",
+   "Metabolic alkalosis",
    "Uncompensated acidosis",
    "Respiratory alkalosis",
-   "Metabolic alkalosis"
+   "Compensated metabolic acidosis"
   ],
   "answer_index": 1,
   "explanation": "Without respiratory compensation the carbon dioxide has not fallen yet.",
@@ -775,8 +775,8 @@
   "question": "Why is the Henderson-Hasselbalch equation useful clinically?",
   "options": [
    "It measures oxygen saturation",
-   "It gives the anion gap",
    "It gives the serum osmolality",
+   "It gives the anion gap",
    "It links pH with the buffer"
   ],
   "answer_index": 3,
@@ -791,9 +791,9 @@
   "question": "Two solutions hold 1 mmol per litre of sodium chloride and of glucose. Their osmolality ratio is:",
   "options": [
    "Two to one",
-   "One to two",
    "Four to one",
-   "One to one"
+   "One to one",
+   "One to two"
   ],
   "answer_index": 0,
   "explanation": "Sodium chloride dissociates into two particles per molecule.",
@@ -806,8 +806,8 @@
   "difficulty": "easy",
   "question": "Which protein is the most abundant in human plasma?",
   "options": [
-   "Fibrinogen",
    "Transferrin",
+   "Fibrinogen",
    "Immunoglobulin G",
    "Albumin"
   ],
@@ -822,9 +822,9 @@
   "difficulty": "easy",
   "question": "Which protein is the main fibrous component of connective tissue?",
   "options": [
+   "Keratin of the skin surface",
    "Myosin",
    "Albumin",
-   "Keratin of the skin surface",
    "Collagen"
   ],
   "answer_index": 3,
@@ -840,8 +840,8 @@
   "options": [
    "Raising activation energy",
    "Lowering activation energy",
-   "Increasing substrate concentration",
-   "Changing the equilibrium constant"
+   "Changing the equilibrium constant",
+   "Increasing substrate concentration"
   ],
   "answer_index": 1,
   "explanation": "A lower energy barrier lets more molecules react per unit time.",
@@ -854,9 +854,9 @@
   "difficulty": "easy",
   "question": "The active site of an enzyme is:",
   "options": [
+   "A carbohydrate chain",
    "A metal ion",
    "The whole protein surface",
-   "A carbohydrate chain",
    "Where substrate binds"
   ],
   "answer_index": 3,
@@ -870,10 +870,10 @@
   "difficulty": "easy",
   "question": "Which vitamin is the precursor of NAD?",
   "options": [
-   "Biotin",
+   "Thiamine",
    "Riboflavin",
    "Niacin",
-   "Thiamine"
+   "Biotin"
   ],
   "answer_index": 2,
   "explanation": "Niacin forms nicotinamide adenine dinucleotide.",
@@ -886,9 +886,9 @@
   "difficulty": "easy",
   "question": "Which protein carries oxygen in muscle?",
   "options": [
-   "Transferrin",
-   "Albumin",
    "Caeruloplasmin",
+   "Albumin",
+   "Transferrin",
    "Myoglobin"
   ],
   "answer_index": 3,
@@ -918,9 +918,9 @@
   "difficulty": "easy",
   "question": "The protein part of an enzyme without its cofactor is the:",
   "options": [
-   "Coenzyme",
    "Prosthetic group",
    "Holoenzyme",
+   "Coenzyme",
    "Apoenzyme"
   ],
   "answer_index": 3,
@@ -935,9 +935,9 @@
   "question": "Which amino acid residue is commonly phosphorylated in enzyme regulation?",
   "options": [
    "Serine",
-   "Leucine",
+   "Alanine",
    "Valine",
-   "Alanine"
+   "Leucine"
   ],
   "answer_index": 0,
   "explanation": "Serine, threonine and tyrosine carry the phosphate.",
@@ -951,9 +951,9 @@
   "question": "Which plasma protein binds free haemoglobin?",
   "options": [
    "Haptoglobin",
+   "Albumin",
    "Transferrin",
-   "Fibrinogen",
-   "Albumin"
+   "Fibrinogen"
   ],
   "answer_index": 0,
   "explanation": "Haptoglobin traps haemoglobin released by haemolysis.",
@@ -966,9 +966,9 @@
   "difficulty": "easy",
   "question": "Which immunoglobulin class crosses the placenta?",
   "options": [
-   "IgA",
    "IgE",
    "IgM",
+   "IgA",
    "IgG"
   ],
   "answer_index": 3,
@@ -983,9 +983,9 @@
   "question": "Which protein is the precursor of fibrin?",
   "options": [
    "Albumin",
-   "Plasminogen",
+   "Prothrombin",
    "Fibrinogen",
-   "Prothrombin"
+   "Plasminogen"
   ],
   "answer_index": 2,
   "explanation": "Thrombin converts fibrinogen into fibrin.",
@@ -999,9 +999,9 @@
   "question": "Which enzyme is measured to detect pancreatic disease?",
   "options": [
    "Amylase",
+   "Alkaline phosphatase",
    "Lactate dehydrogenase",
-   "Creatine kinase",
-   "Alkaline phosphatase"
+   "Creatine kinase"
   ],
   "answer_index": 0,
   "explanation": "Amylase and lipase rise in pancreatic injury.",
@@ -1016,8 +1016,8 @@
   "options": [
    "Myoglobin of muscle",
    "Haemoglobin",
-   "Trypsin",
-   "Lysozyme"
+   "Lysozyme",
+   "Trypsin"
   ],
   "answer_index": 1,
   "explanation": "Haemoglobin is built from four globin subunits.",
@@ -1030,9 +1030,9 @@
   "difficulty": "easy",
   "question": "Which interaction is broken first when a protein is denatured by heat?",
   "options": [
-   "Ester bonds",
-   "Glycosidic bonds of sugars",
    "Peptide bonds",
+   "Glycosidic bonds of sugars",
+   "Ester bonds",
    "Non covalent bonds"
   ],
   "answer_index": 3,
@@ -1046,10 +1046,10 @@
   "difficulty": "easy",
   "question": "Which enzyme is raised in obstructive liver disease?",
   "options": [
-   "Amylase",
    "Troponin",
+   "Creatine kinase of muscle",
    "Alkaline phosphatase",
-   "Creatine kinase of muscle"
+   "Amylase"
   ],
   "answer_index": 2,
   "explanation": "Biliary obstruction raises alkaline phosphatase from the canalicular membrane.",
@@ -1078,9 +1078,9 @@
   "difficulty": "easy",
   "question": "An isoenzyme is:",
   "options": [
-   "A cofactor of the enzyme",
    "A substrate analogue",
    "An inactive precursor",
+   "A cofactor of the enzyme",
    "A variant enzyme form"
   ],
   "answer_index": 3,
@@ -1094,10 +1094,10 @@
   "difficulty": "easy",
   "question": "Which enzyme transfers a phosphate group from ATP to a protein?",
   "options": [
-   "A protease",
    "A lipase",
+   "A phosphatase",
    "A kinase",
-   "A phosphatase"
+   "A protease"
   ],
   "answer_index": 2,
   "explanation": "Kinases phosphorylate; phosphatases remove the group.",
@@ -1110,10 +1110,10 @@
   "difficulty": "easy",
   "question": "Which protein stores iron inside cells?",
   "options": [
-   "Haptoglobin",
+   "Albumin",
    "Ferritin",
-   "Transferrin",
-   "Albumin"
+   "Haptoglobin",
+   "Transferrin"
   ],
   "answer_index": 1,
   "explanation": "Ferritin holds iron in a soluble storage complex.",
@@ -1128,8 +1128,8 @@
   "options": [
    "It is regenerated each cycle",
    "It is used up in the reaction",
-   "It raises the activation energy",
-   "It converts substrate into itself"
+   "It converts substrate into itself",
+   "It raises the activation energy"
   ],
   "answer_index": 0,
   "explanation": "The catalyst returns to its original state after releasing product.",
@@ -1143,7 +1143,7 @@
   "question": "Why does a competitive inhibitor raise the apparent Km?",
   "options": [
    "More substrate is needed to reach half Vmax",
-   "Vmax falls at every concentration",
+   "Vmax falls as the concentration rises",
    "Less substrate is needed to reach half Vmax",
    "The enzyme is destroyed"
   ],
@@ -1158,9 +1158,9 @@
   "difficulty": "medium",
   "question": "Why does a non-competitive inhibitor lower Vmax?",
   "options": [
-   "Km falls sharply",
    "The enzyme becomes more active",
    "The substrate does not bind",
+   "Km falls sharply",
    "Some enzyme is inactivated"
   ],
   "answer_index": 3,
@@ -1174,10 +1174,10 @@
   "difficulty": "medium",
   "question": "Why is the Michaelis constant a measure of affinity?",
   "options": [
-   "It is the rate of enzyme decay",
+   "It is the enzyme concentration",
    "It is the maximal velocity itself",
    "The substrate level at half Vmax",
-   "It is the enzyme concentration"
+   "It is the rate of enzyme decay"
   ],
   "answer_index": 2,
   "explanation": "A low Km means half maximal rate is reached at low substrate.",
@@ -1240,8 +1240,8 @@
   "options": [
    "Peptide bonds are not formed",
    "Proline hydroxylation fails",
-   "Collagen is not transcribed",
-   "Glycine is not absorbed"
+   "Glycine is not absorbed",
+   "Collagen is not transcribed"
   ],
   "answer_index": 1,
   "explanation": "Without hydroxylation the triple helix is unstable.",
@@ -1255,8 +1255,8 @@
   "question": "Why does an allosteric activator increase enzyme activity?",
   "options": [
    "It binds the active site permanently",
-   "It raises the substrate concentration",
    "It destroys the inhibitor",
+   "It raises the substrate concentration",
    "It shifts the enzyme shape"
   ],
   "answer_index": 3,
@@ -1271,9 +1271,9 @@
   "question": "Why is an enzyme assay measured at initial velocity?",
   "options": [
    "Substrate level is still known",
+   "Product inhibits at that stage",
    "The pH changes fastest then",
-   "The enzyme is fully saturated then",
-   "Product inhibits at that stage"
+   "The enzyme is fully saturated then"
   ],
   "answer_index": 0,
   "explanation": "Early rates are free of product inhibition and substrate depletion.",
@@ -1286,10 +1286,10 @@
   "difficulty": "medium",
   "question": "Why does a zymogen need activation?",
   "options": [
-   "Zymogens lack a peptide chain",
    "Activation removes the active site",
+   "Zymogens have more activity",
    "Enzymes must not act inside cells",
-   "Zymogens have more activity"
+   "Zymogens lack a peptide chain"
   ],
   "answer_index": 2,
   "explanation": "Proteolytic cleavage creates the active site where it is needed.",
@@ -1303,9 +1303,9 @@
   "question": "Why does serum albumin fall in chronic liver disease?",
   "options": [
    "Hepatocyte synthesis falls",
-   "It is converted into globulin",
    "It is lost through the gut wall",
-   "It is consumed by the spleen"
+   "It is consumed by the spleen",
+   "It is converted into globulin"
   ],
   "answer_index": 0,
   "explanation": "Albumin is made only in the liver, so failing synthesis lowers it.",
@@ -1318,9 +1318,9 @@
   "difficulty": "medium",
   "question": "Why is creatine kinase MB used in cardiac injury?",
   "options": [
-   "The MB form rises in bone disease",
    "The MB form is absent from muscle",
    "The MB form is found in the liver",
+   "The MB form rises in bone disease",
    "The MB form is rich in heart muscle"
   ],
   "answer_index": 3,
@@ -1334,10 +1334,10 @@
   "difficulty": "medium",
   "question": "Why does an enzyme lose activity above its optimum temperature?",
   "options": [
-   "Its pH rises",
+   "Its cofactor multiplies",
    "Its tertiary structure unfolds",
-   "Its substrate becomes unavailable",
-   "Its cofactor multiplies"
+   "Its pH rises",
+   "Its substrate becomes unavailable"
   ],
   "answer_index": 1,
   "explanation": "Denaturation destroys the active site geometry.",
@@ -1350,10 +1350,10 @@
   "difficulty": "medium",
   "question": "Why does a low Km indicate high affinity?",
   "options": [
-   "Much substrate is needed for half rate",
-   "Little substrate gives half rate",
    "The enzyme is being inhibited",
-   "The enzyme has a low turnover"
+   "Little substrate gives half rate",
+   "The enzyme has a low turnover",
+   "Much substrate is needed for half rate"
   ],
   "answer_index": 1,
   "explanation": "Affinity and the substrate needed for half saturation move in opposite directions.",
@@ -1384,8 +1384,8 @@
   "options": [
    "High oxygen drives binding",
    "Low oxygen tension drives binding",
-   "Body temperature drives binding",
-   "Carbon dioxide drives binding"
+   "Carbon dioxide drives binding",
+   "Body temperature drives binding"
   ],
   "answer_index": 0,
   "explanation": "A high partial pressure pushes the equilibrium towards oxyhaemoglobin.",
@@ -1399,9 +1399,9 @@
   "question": "Why do enzymes show specificity?",
   "options": [
    "The site fits one substrate",
+   "They bind any substrate equally",
    "They work without any fixed shape",
-   "They are consumed by the substrate",
-   "They bind any substrate equally"
+   "They are consumed by the substrate"
   ],
   "answer_index": 0,
   "explanation": "Shape and chemical complementarity select the substrate.",
@@ -1414,10 +1414,10 @@
   "difficulty": "medium",
   "question": "Why does a phosphatase reverse a kinase effect?",
   "options": [
-   "It binds the substrate",
+   "It adds a phosphate group",
    "It removes the phosphate",
    "It hydrolyses the protein",
-   "It adds a phosphate group"
+   "It binds the substrate"
   ],
   "answer_index": 1,
   "explanation": "Dephosphorylation returns the protein to its earlier state.",
@@ -1430,10 +1430,10 @@
   "difficulty": "medium",
   "question": "Why is enzyme activity reported in international units?",
   "options": [
-   "It measures the substrate stock",
+   "It measures the enzyme mass directly",
    "It measures the cofactor content",
    "It standardises product per minute",
-   "It measures the enzyme mass directly"
+   "It measures the substrate stock"
   ],
   "answer_index": 2,
   "explanation": "One unit is a fixed amount of product formed per minute.",
@@ -1447,9 +1447,9 @@
   "question": "An enzyme has a Km of 2 mmol per litre. At 2 mmol per litre the velocity is:",
   "options": [
    "Half of Vmax",
-   "Twice Vmax",
+   "Equal to Vmax",
    "A quarter of Vmax",
-   "Equal to Vmax"
+   "Twice Vmax"
   ],
   "answer_index": 0,
   "explanation": "By definition the velocity is half maximal at the Km.",
@@ -1462,10 +1462,10 @@
   "difficulty": "hard",
   "question": "Why does a suicide inhibitor act irreversibly?",
   "options": [
+   "It competes reversibly with substrate",
    "It binds the allosteric site",
-   "It removes the cofactor",
    "It binds covalently at the site",
-   "It competes reversibly with substrate"
+   "It removes the cofactor"
   ],
   "answer_index": 2,
   "explanation": "The enzyme converts the inhibitor into a reactive species that binds tightly.",
@@ -1543,9 +1543,9 @@
   "question": "Why is a Lineweaver-Burk plot useful?",
   "options": [
    "It shows the amino acid sequence",
-   "It measures protein concentration",
+   "It gives the isoelectric point",
    "It yields Km and Vmax",
-   "It gives the isoelectric point"
+   "It measures protein concentration"
   ],
   "answer_index": 2,
   "explanation": "Reciprocal plotting linearises the Michaelis-Menten curve.",
@@ -1560,8 +1560,8 @@
   "options": [
    "ATP rises and the cell swells",
    "Low NADPH lets the cell oxidise",
-   "The cell loses its nucleus early",
-   "Iron accumulates inside the cell"
+   "Iron accumulates inside the cell",
+   "The cell loses its nucleus early"
   ],
   "answer_index": 1,
   "explanation": "Without NADPH, glutathione cannot be kept reduced.",
@@ -1576,8 +1576,8 @@
   "options": [
    "It binds the column matrix",
    "It enters the bead pores",
-   "It is excluded from the beads",
-   "It carries more charge"
+   "It carries more charge",
+   "It is excluded from the beads"
   ],
   "answer_index": 1,
   "explanation": "Small molecules take a longer path through the bead pores.",
@@ -1590,9 +1590,9 @@
   "difficulty": "hard",
   "question": "An enzyme converts 2 micromoles of substrate per minute. Its activity in international units is:",
   "options": [
-   "One hundred and twenty",
-   "Two",
    "One",
+   "Two",
+   "One hundred and twenty",
    "Half"
   ],
   "answer_index": 1,
@@ -1606,10 +1606,10 @@
   "difficulty": "easy",
   "question": "Which monosaccharide is the main fuel of the brain?",
   "options": [
-   "Galactose",
+   "Fructose",
    "Glucose",
-   "Mannose",
-   "Fructose"
+   "Galactose",
+   "Mannose"
   ],
   "answer_index": 1,
   "explanation": "The brain depends on a steady glucose supply.",
@@ -1622,9 +1622,9 @@
   "difficulty": "easy",
   "question": "Which disaccharide is table sugar?",
   "options": [
+   "Lactose",
    "Trehalose",
    "Maltose",
-   "Lactose",
    "Sucrose"
   ],
   "answer_index": 3,
@@ -1640,8 +1640,8 @@
   "options": [
    "A peptide bond",
    "A glycosidic bond",
-   "A disulphide bond",
-   "An ester bond"
+   "An ester bond",
+   "A disulphide bond"
   ],
   "answer_index": 1,
   "explanation": "The anomeric carbon links to a hydroxyl of the next sugar.",
@@ -1654,9 +1654,9 @@
   "difficulty": "easy",
   "question": "Which polysaccharide stores glucose in the liver?",
   "options": [
+   "Cellulose",
    "Inulin",
    "Starch",
-   "Cellulose",
    "Glycogen"
   ],
   "answer_index": 3,
@@ -1670,10 +1670,10 @@
   "difficulty": "easy",
   "question": "Which enzyme catalyses the first step of glycolysis?",
   "options": [
-   "Enolase",
    "Pyruvate kinase",
+   "Aldolase",
    "Hexokinase",
-   "Aldolase"
+   "Enolase"
   ],
   "answer_index": 2,
   "explanation": "Hexokinase phosphorylates glucose to glucose-6-phosphate.",
@@ -1686,10 +1686,10 @@
   "difficulty": "easy",
   "question": "How many ATP are produced per glucose in anaerobic glycolysis?",
   "options": [
-   "Thirty two",
+   "Four",
    "Six",
    "Two",
-   "Four"
+   "Thirty two"
   ],
   "answer_index": 2,
   "explanation": "Two ATP are made and two are used, leaving a net of two.",
@@ -1702,10 +1702,10 @@
   "difficulty": "easy",
   "question": "Which product ends glycolysis under anaerobic conditions?",
   "options": [
-   "Acetyl-CoA",
    "Citrate",
+   "Pyruvate in the liver",
    "Lactate",
-   "Pyruvate in the liver"
+   "Acetyl-CoA"
   ],
   "answer_index": 2,
   "explanation": "Lactate dehydrogenase reduces pyruvate to lactate.",
@@ -1718,10 +1718,10 @@
   "difficulty": "easy",
   "question": "Which sugar is found in milk?",
   "options": [
-   "Maltose",
    "Fructose",
+   "Sucrose",
    "Lactose",
-   "Sucrose"
+   "Maltose"
   ],
   "answer_index": 2,
   "explanation": "Lactose is glucose joined to galactose.",
@@ -1734,8 +1734,8 @@
   "difficulty": "easy",
   "question": "Which sugar is a ketose?",
   "options": [
-   "Galactose",
    "Glucose",
+   "Galactose",
    "Fructose",
    "Ribose"
   ],
@@ -1768,8 +1768,8 @@
   "options": [
    "Phosphofructokinase-1",
    "Phosphoglycerate kinase",
-   "Hexokinase",
-   "Aldolase"
+   "Aldolase",
+   "Hexokinase"
   ],
   "answer_index": 0,
   "explanation": "This step commits the cell to glycolysis.",
@@ -1783,9 +1783,9 @@
   "question": "Glycogen is broken down by which enzyme?",
   "options": [
    "Glycogen phosphorylase",
+   "Alpha-amylase",
    "Hexokinase",
-   "Glycogen branching enzyme",
-   "Alpha-amylase"
+   "Glycogen branching enzyme"
   ],
   "answer_index": 0,
   "explanation": "Phosphorylase releases glucose-1-phosphate.",
@@ -1798,9 +1798,9 @@
   "difficulty": "easy",
   "question": "Which sugar is an aldose?",
   "options": [
+   "Dihydroxyacetone",
    "Ribulose",
    "Fructose",
-   "Dihydroxyacetone",
    "Glucose"
   ],
   "answer_index": 3,
@@ -1848,8 +1848,8 @@
   "options": [
    "Hexokinase",
    "Glucokinase",
-   "Aldolase",
-   "Phosphorylase"
+   "Phosphorylase",
+   "Aldolase"
   ],
   "answer_index": 1,
   "explanation": "Glucokinase handles glucose after a meal.",
@@ -1878,10 +1878,10 @@
   "difficulty": "easy",
   "question": "Which enzyme is deficient in classic galactosaemia?",
   "options": [
+   "Epimerase",
    "Fructokinase",
-   "Galactokinase in the liver",
    "Uridyltransferase",
-   "Epimerase"
+   "Galactokinase in the liver"
   ],
   "answer_index": 2,
   "explanation": "The block lets galactose-1-phosphate accumulate.",
@@ -1894,9 +1894,9 @@
   "difficulty": "easy",
   "question": "Which pathway supplies NADPH for reductive synthesis?",
   "options": [
+   "The TCA cycle in mitochondria",
    "Hepatic gluconeogenesis",
    "Cytosolic glycolysis",
-   "The TCA cycle in mitochondria",
    "The pentose phosphate pathway"
   ],
   "answer_index": 3,
@@ -1910,10 +1910,10 @@
   "difficulty": "easy",
   "question": "Which sugar is a pentose?",
   "options": [
+   "Fructose",
    "Glucose",
-   "Sucrose",
    "Ribose",
-   "Fructose"
+   "Sucrose"
   ],
   "answer_index": 2,
   "explanation": "Ribose has five carbon atoms.",
@@ -1926,10 +1926,10 @@
   "difficulty": "medium",
   "question": "Why is phosphorylation of glucose needed at the start of glycolysis?",
   "options": [
+   "It makes glucose lipid soluble",
    "It splits glucose in two",
-   "It lets glucose leave the cell",
    "It traps glucose in the cell",
-   "It makes glucose lipid soluble"
+   "It lets glucose leave the cell"
   ],
   "answer_index": 2,
   "explanation": "Charged glucose-6-phosphate cannot cross the membrane.",
@@ -1942,10 +1942,10 @@
   "difficulty": "medium",
   "question": "Why does anaerobic glycolysis produce only two ATP per glucose?",
   "options": [
-   "It makes no NADH",
+   "The pathway skips two ATP steps",
    "It uses twice as much glucose",
    "NADH is reoxidised by lactate",
-   "The pathway skips two ATP steps"
+   "It makes no NADH"
   ],
   "answer_index": 2,
   "explanation": "Without mitochondrial oxidation the NADH yield is not converted to ATP.",
@@ -1959,9 +1959,9 @@
   "question": "Why is phosphofructokinase-1 inhibited by ATP?",
   "options": [
    "High energy charge slows it",
+   "ATP is a substrate of the enzyme",
    "ATP removes the phosphate",
-   "ATP activates the enzyme",
-   "ATP is a substrate of the enzyme"
+   "ATP activates the enzyme"
   ],
   "answer_index": 0,
   "explanation": "The enzyme senses the energy state of the cell.",
@@ -1975,9 +1975,9 @@
   "question": "Why does glucokinase set the liver's glucose uptake?",
   "options": [
    "It has a high Km",
-   "It works in muscle",
+   "It has a low Km for glucose",
    "It is inhibited by glucose",
-   "It has a low Km for glucose"
+   "It works in muscle"
   ],
   "answer_index": 0,
   "explanation": "A high Km means it works only when glucose is plentiful.",
@@ -1990,9 +1990,9 @@
   "difficulty": "medium",
   "question": "Why is lactate produced in exercising muscle?",
   "options": [
-   "Pyruvate is not formed",
    "ATP is not needed",
    "Oxygen supply is excessive",
+   "Pyruvate is not formed",
    "NADH must be reoxidised"
   ],
   "answer_index": 3,
@@ -2007,9 +2007,9 @@
   "question": "Why does the pentose phosphate pathway matter in red cells?",
   "options": [
    "It supplies ATP for the pump",
-   "It stores glycogen",
+   "It produces lactate for energy",
    "It keeps glutathione reduced",
-   "It produces lactate for energy"
+   "It stores glycogen"
   ],
   "answer_index": 2,
   "explanation": "Reduced glutathione protects the membrane from oxidation.",
@@ -2023,9 +2023,9 @@
   "question": "Why does fructose enter glycolysis without hexokinase?",
   "options": [
    "It is phosphorylated by fructokinase",
+   "It is not metabolised",
    "It is converted to glycogen directly",
-   "It is absorbed as glucose",
-   "It is not metabolised"
+   "It is absorbed as glucose"
   ],
   "answer_index": 0,
   "explanation": "Fructokinase makes fructose-1-phosphate in the liver.",
@@ -2038,10 +2038,10 @@
   "difficulty": "medium",
   "question": "Why does a deficiency of pyruvate kinase cause haemolysis?",
   "options": [
-   "The cell takes up too much iron",
+   "The red cell makes too much NADPH",
    "It cannot make enough ATP",
    "The cell stores excess glycogen",
-   "The red cell makes too much NADPH"
+   "The cell takes up too much iron"
   ],
   "answer_index": 1,
   "explanation": "The pump fails when ATP falls, so the cell loses its shape.",
@@ -2054,8 +2054,8 @@
   "difficulty": "medium",
   "question": "Why is hexokinase inhibited by its product?",
   "options": [
-   "Glucose leaves the cell",
    "ATP accumulates in the cell",
+   "Glucose leaves the cell",
    "The enzyme is destroyed",
    "Glucose-6-phosphate rises"
   ],
@@ -2071,9 +2071,9 @@
   "question": "Why does glycogen have branch points?",
   "options": [
    "Many ends speed release",
-   "It stores phosphate",
+   "It makes glycogen insoluble",
    "It prevents glycogen synthesis",
-   "It makes glycogen insoluble"
+   "It stores phosphate"
   ],
   "answer_index": 0,
   "explanation": "Branching multiplies the ends available to phosphorylase.",
@@ -2103,8 +2103,8 @@
   "question": "Why is glycolysis able to run without oxygen?",
   "options": [
    "It needs no oxygen at any step",
-   "It uses the electron transport chain",
    "It needs oxygen for the kinase steps",
+   "It uses the electron transport chain",
    "It requires carbon dioxide"
   ],
   "answer_index": 0,
@@ -2134,8 +2134,8 @@
   "difficulty": "medium",
   "question": "Why is galactose harmful when its conversion fails?",
   "options": [
-   "Galactose does not enter cells",
    "Galactose is excreted unchanged",
+   "Galactose does not enter cells",
    "Galactose is stored as glycogen",
    "Galactose-1-phosphate builds up"
   ],
@@ -2150,10 +2150,10 @@
   "difficulty": "medium",
   "question": "Why does 2,3-diphosphoglycerate matter in red cells?",
   "options": [
-   "It destroys the cell membrane",
-   "It regulates oxygen release",
    "It carries glucose into the cell",
-   "It stores energy as ATP"
+   "It regulates oxygen release",
+   "It stores energy as ATP",
+   "It destroys the cell membrane"
   ],
   "answer_index": 1,
   "explanation": "The glycolytic side product lowers oxygen affinity.",
@@ -2168,8 +2168,8 @@
   "options": [
    "It supplies NADPH",
    "It supplies ATP for the pump",
-   "It stores glycogen",
-   "It breaks down fatty acids"
+   "It breaks down fatty acids",
+   "It stores glycogen"
   ],
   "answer_index": 0,
   "explanation": "Reducing power for synthesis comes from NADPH.",
@@ -2198,10 +2198,10 @@
   "difficulty": "medium",
   "question": "Why does the liver release glucose but muscle does not?",
   "options": [
-   "Muscle lacks phosphorylase",
-   "Glucose-6-phosphatase",
    "The liver has no glycogen",
-   "Muscle has more glycogen"
+   "Glucose-6-phosphatase",
+   "Muscle has more glycogen",
+   "Muscle lacks phosphorylase"
   ],
   "answer_index": 1,
   "explanation": "Only the liver can remove the phosphate to release free glucose.",
@@ -2214,9 +2214,9 @@
   "difficulty": "medium",
   "question": "Why is glycolysis described as both anaerobic and aerobic?",
   "options": [
-   "It does not run in the liver",
+   "It needs oxygen for the steps of the pathway",
    "Its end product depends on oxygen",
-   "It needs oxygen for every step",
+   "It does not run in the liver",
    "It produces carbon dioxide directly"
   ],
   "answer_index": 1,
@@ -2231,8 +2231,8 @@
   "question": "Why does aldolase split fructose-1,6-bisphosphate?",
   "options": [
    "It adds a phosphate group",
-   "It removes water",
    "It transfers an amino group",
+   "It removes water",
    "Two three-carbon units"
   ],
   "answer_index": 3,
@@ -2247,9 +2247,9 @@
   "question": "Which enzyme converts 1,3-bisphosphoglycerate to 3-phosphoglycerate?",
   "options": [
    "Phosphoglycerate kinase",
-   "Enolase",
    "Pyruvate kinase",
-   "Phosphoglycerate mutase"
+   "Phosphoglycerate mutase",
+   "Enolase"
   ],
   "answer_index": 0,
   "explanation": "It transfers a phosphate from the substrate to ADP.",
@@ -2262,10 +2262,10 @@
   "difficulty": "hard",
   "question": "How many net ATP come from one glycogen-derived glucose unit in anaerobic glycolysis?",
   "options": [
+   "Four ATP",
    "Two ATP",
-   "One ATP",
    "Three",
-   "Four ATP"
+   "One ATP"
   ],
   "answer_index": 2,
   "explanation": "Skipping hexokinase saves one ATP, so three are net.",
@@ -2279,9 +2279,9 @@
   "question": "Why does fluoride inhibit enolase?",
   "options": [
    "It binds magnesium",
+   "It destroys the substrate",
    "It removes phosphate",
-   "It blocks glucose uptake",
-   "It destroys the substrate"
+   "It blocks glucose uptake"
   ],
   "answer_index": 0,
   "explanation": "Fluoride complexes the magnesium the enzyme requires.",
@@ -2295,9 +2295,9 @@
   "question": "Why is phosphofructokinase-2 important in the liver?",
   "options": [
    "It splits glycogen into glucose",
-   "It makes ATP from ADP in the cytosol",
+   "It converts glucose to glycogen",
    "It makes fructose-2,6-bisphosphate",
-   "It converts glucose to glycogen"
+   "It makes ATP from ADP in the cytosol"
   ],
   "answer_index": 2,
   "explanation": "The signal molecule sets the rate of glycolysis.",
@@ -2311,9 +2311,9 @@
   "question": "Why does fructose-2,6-bisphosphate increase glycolysis?",
   "options": [
    "It activates phosphofructokinase-1",
-   "It removes phosphate",
    "It inhibits phosphofructokinase-1 directly",
-   "It blocks hexokinase"
+   "It blocks hexokinase",
+   "It removes phosphate"
   ],
   "answer_index": 0,
   "explanation": "It raises the enzyme's affinity for its substrate and lowers ATP inhibition.",
@@ -2328,8 +2328,8 @@
   "options": [
    "Oxaloacetate cannot be formed",
    "Glycogen does not be stored",
-   "Pyruvate does not be made",
-   "Lactate accumulates in muscle"
+   "Lactate accumulates in muscle",
+   "Pyruvate does not be made"
   ],
   "answer_index": 0,
   "explanation": "The first gluconeogenic step from pyruvate is blocked.",
@@ -2343,9 +2343,9 @@
   "question": "Why can intermediates of the pentose phosphate pathway re-enter glycolysis?",
   "options": [
    "It is partly reversible",
+   "It needs no coenzyme",
    "It makes ATP directly",
-   "It does not run in the liver",
-   "It needs no coenzyme"
+   "It does not run in the liver"
   ],
   "answer_index": 0,
   "explanation": "Ribulose-5-phosphate can be rearranged to glycolytic intermediates.",
@@ -2374,9 +2374,9 @@
   "difficulty": "hard",
   "question": "A red cell that cannot reduce oxidised glutathione shows haemolysis because:",
   "options": [
+   "Iron is exported from the cell",
    "The membrane thickens",
    "ATP rises in the cell",
-   "Iron is exported from the cell",
    "Glutathione stays oxidised"
   ],
   "answer_index": 3,
@@ -2406,8 +2406,8 @@
   "difficulty": "easy",
   "question": "The citric acid cycle takes place in the:",
   "options": [
-   "Nucleus",
    "Cytoplasm",
+   "Nucleus",
    "Mitochondrial matrix",
    "Inner mitochondrial membrane"
   ],
@@ -2423,9 +2423,9 @@
   "question": "Acetyl-CoA enters the citric acid cycle by combining with:",
   "options": [
    "Oxaloacetate",
-   "Pyruvate to form lactate",
    "Malate to form oxaloacetate",
-   "Succinate to form fumarate"
+   "Succinate to form fumarate",
+   "Pyruvate to form lactate"
   ],
   "answer_index": 0,
   "explanation": "Citrate synthase condenses the two carbon acetyl group with four carbon oxaloacetate.",
@@ -2438,10 +2438,10 @@
   "difficulty": "easy",
   "question": "The first reaction of the citric acid cycle is catalysed by:",
   "options": [
-   "Malate dehydrogenase",
    "Isocitrate dehydrogenase",
+   "Aconitase",
    "Citrate synthase",
-   "Aconitase"
+   "Malate dehydrogenase"
   ],
   "answer_index": 2,
   "explanation": "Citrate synthase forms citrate and is inhibited when ATP and NADH are abundant.",
@@ -2455,9 +2455,9 @@
   "question": "The rate limiting enzyme of the citric acid cycle is:",
   "options": [
    "Isocitrate dehydrogenase",
+   "Fumarase",
    "Succinate thiokinase",
-   "Citrate synthase in the matrix",
-   "Fumarase"
+   "Citrate synthase in the matrix"
   ],
   "answer_index": 0,
   "explanation": "Isocitrate dehydrogenase is activated by ADP and inhibited by ATP and NADH, so it responds to the energy state.",
@@ -2486,10 +2486,10 @@
   "difficulty": "easy",
   "question": "Carbon dioxide is released in the citric acid cycle during the conversion of:",
   "options": [
-   "Fumarate to malate",
-   "Isocitrate to alpha-ketoglutarate",
    "Malate to oxaloacetate",
-   "Succinate to fumarate in the cycle"
+   "Isocitrate to alpha-ketoglutarate",
+   "Succinate to fumarate in the cycle",
+   "Fumarate to malate"
   ],
   "answer_index": 1,
   "explanation": "The two oxidative decarboxylations release the two carbons that entered as acetyl-CoA.",
@@ -2503,9 +2503,9 @@
   "question": "The electron transport chain is located in the:",
   "options": [
    "Inner mitochondrial membrane",
-   "Mitochondrial matrix",
    "Outer mitochondrial membrane",
-   "Cytoplasm"
+   "Cytoplasm",
+   "Mitochondrial matrix"
   ],
   "answer_index": 0,
   "explanation": "The respiratory complexes and ATP synthase are embedded in the inner membrane, which is folded into cristae.",
@@ -2518,10 +2518,10 @@
   "difficulty": "easy",
   "question": "The final electron acceptor of the respiratory chain is:",
   "options": [
-   "NAD in the usual classification",
+   "Carbon dioxide",
    "Oxygen",
    "Pyruvate",
-   "Carbon dioxide"
+   "NAD in the usual classification"
   ],
   "answer_index": 1,
   "explanation": "Oxygen accepts electrons at cytochrome oxidase and is reduced to water.",
@@ -2534,10 +2534,10 @@
   "difficulty": "easy",
   "question": "ATP synthase produces ATP by using:",
   "options": [
-   "Hydrolysis of GTP",
-   "A proton gradient across the membrane",
    "Reduction of oxygen",
-   "Direct transfer of phosphate from NADH"
+   "A proton gradient across the membrane",
+   "Direct transfer of phosphate from NADH",
+   "Hydrolysis of GTP"
   ],
   "answer_index": 1,
   "explanation": "Protons flow back through the enzyme and drive the phosphorylation of ADP.",
@@ -2566,10 +2566,10 @@
   "difficulty": "easy",
   "question": "The complete oxidation of one glucose molecule yields approximately:",
   "options": [
-   "One hundred ATP molecules",
+   "Two ATP",
    "About thirty ATP",
    "Ten ATP",
-   "Two ATP"
+   "One hundred ATP molecules"
   ],
   "answer_index": 1,
   "explanation": "Most of the yield comes from the reduced coenzymes produced in glycolysis and the citric acid cycle.",
@@ -2599,9 +2599,9 @@
   "question": "Oxaloacetate is regenerated at the end of the citric acid cycle by the oxidation of:",
   "options": [
    "Malate",
-   "Fumarate",
+   "Citrate",
    "Succinate",
-   "Citrate"
+   "Fumarate"
   ],
   "answer_index": 0,
   "explanation": "Malate dehydrogenase converts malate to oxaloacetate with reduction of NAD.",
@@ -2614,8 +2614,8 @@
   "difficulty": "easy",
   "question": "Gluconeogenesis requires oxaloacetate because it is converted to:",
   "options": [
-   "Citrate for fatty acid synthesis",
    "Acetyl-CoA in the matrix",
+   "Citrate for fatty acid synthesis",
    "Phosphoenolpyruvate",
    "Lactate from muscle glycolysis"
   ],
@@ -2630,8 +2630,8 @@
   "difficulty": "easy",
   "question": "Which coenzyme is required by alpha-ketoglutarate dehydrogenase?",
   "options": [
-   "Pyridoxal phosphate as coenzyme",
    "Cobalamin in the cytosol",
+   "Pyridoxal phosphate as coenzyme",
    "Thiamine pyrophosphate",
    "Biotin, without thiamine"
   ],
@@ -2646,9 +2646,9 @@
   "difficulty": "easy",
   "question": "The citric acid cycle is described as amphibolic because it:",
   "options": [
-   "Uses both oxygen and carbon dioxide",
-   "Both catabolic and anabolic",
    "Occurs in two different organs",
+   "Both catabolic and anabolic",
+   "Uses both oxygen and carbon dioxide",
    "Requires no enzymes"
   ],
   "answer_index": 1,
@@ -2663,8 +2663,8 @@
   "question": "Which of the following is an anaplerotic reaction for the citric acid cycle?",
   "options": [
    "Conversion of citrate to acetyl-CoA",
-   "Oxidation of malate",
    "Formation of lactate from pyruvate",
+   "Oxidation of malate",
    "Pyruvate carboxylation"
   ],
   "answer_index": 3,
@@ -2679,9 +2679,9 @@
   "question": "NADH produced in glycolysis is transferred into the mitochondrion by:",
   "options": [
    "The malate-aspartate shuttle",
-   "Conversion to FADH2 in the cytoplasm",
    "Simple diffusion through the membrane",
-   "Active transport by ATP synthase"
+   "Active transport by ATP synthase",
+   "Conversion to FADH2 in the cytoplasm"
   ],
   "answer_index": 0,
   "explanation": "The inner membrane is impermeable to NADH, so shuttles carry the reducing equivalents inward.",
@@ -2694,10 +2694,10 @@
   "difficulty": "easy",
   "question": "Uncoupling agents such as dinitrophenol cause:",
   "options": [
-   "Loss of the mitochondrial matrix",
+   "Reduced oxygen consumption and more ATP",
    "Heat production with little ATP",
    "Complete inhibition of the respiratory chain",
-   "Reduced oxygen consumption and more ATP"
+   "Loss of the mitochondrial matrix"
   ],
   "answer_index": 1,
   "explanation": "Protons re-enter without passing through ATP synthase, so the gradient energy is released as heat.",
@@ -2710,9 +2710,9 @@
   "difficulty": "easy",
   "question": "The chemiosmotic theory states that ATP synthesis is driven by:",
   "options": [
-   "Hydrolysis of NADH",
    "Phosphorylation of glucose",
    "Direct binding of ATP to oxygen",
+   "Hydrolysis of NADH",
    "A proton gradient"
   ],
   "answer_index": 3,
@@ -2726,10 +2726,10 @@
   "difficulty": "medium",
   "question": "The conversion of pyruvate to acetyl-CoA is irreversible in human cells because:",
   "options": [
-   "Acetyl-CoA is toxic",
+   "Pyruvate does not enter mitochondria",
    "No enzyme reverses the reaction",
-   "The reaction requires no energy",
-   "Pyruvate does not enter mitochondria"
+   "Acetyl-CoA is toxic",
+   "The reaction requires no energy"
   ],
   "answer_index": 1,
   "explanation": "Animals cannot net synthesize glucose from acetyl-CoA, which is why fatty acids are not gluconeogenic.",
@@ -2743,9 +2743,9 @@
   "question": "Citrate synthase is inhibited by:",
   "options": [
    "ATP and NADH",
-   "Succinate and FAD",
+   "ADP and NAD",
    "AMP and CoA",
-   "ADP and NAD"
+   "Succinate and FAD"
   ],
   "answer_index": 0,
   "explanation": "High concentrations of products and of energy signal that the cycle should slow.",
@@ -2774,10 +2774,10 @@
   "difficulty": "medium",
   "question": "Succinyl-CoA is converted to succinate with the generation of:",
   "options": [
-   "NADH from NAD",
    "FADH2 from FAD",
+   "ATP from ADP by oxidative phosphorylation",
    "GTP from GDP and inorganic phosphate",
-   "ATP from ADP by oxidative phosphorylation"
+   "NADH from NAD"
   ],
   "answer_index": 2,
   "explanation": "This substrate level phosphorylation produces GTP, which can transfer its phosphate to ADP.",
@@ -2790,8 +2790,8 @@
   "difficulty": "medium",
   "question": "The respiratory chain complexes in order are:",
   "options": [
-   "ATP synthase, NADH dehydrogenase and cytochrome oxidase",
    "Cytochrome oxidase, cytochrome bc1, succinate dehydrogenase and NADH dehydrogenase",
+   "ATP synthase, NADH dehydrogenase and cytochrome oxidase",
    "Succinate dehydrogenase, ATP synthase and cytochrome bc1",
    "NADH dehydrogenase, succinate dehydrogenase, cytochrome bc1 and cytochrome oxidase"
   ],
@@ -2806,9 +2806,9 @@
   "difficulty": "medium",
   "question": "Ubiquinone and cytochrome c differ from the complexes because they are:",
   "options": [
-   "Enzymes of the citric acid cycle",
    "Proton channels",
    "Membrane pumps",
+   "Enzymes of the citric acid cycle",
    "Mobile electron carriers"
   ],
   "answer_index": 3,
@@ -2823,9 +2823,9 @@
   "question": "Oligomycin inhibits ATP synthesis by blocking:",
   "options": [
    "The proton channel",
-   "The phosphate carrier",
    "Complex I",
-   "The citric acid cycle"
+   "The citric acid cycle",
+   "The phosphate carrier"
   ],
   "answer_index": 0,
   "explanation": "When proton flow through ATP synthase stops, the gradient builds up and electron transport also slows.",
@@ -2840,8 +2840,8 @@
   "options": [
    "Complex I",
    "Complex II",
-   "Complex IV",
-   "Complex III"
+   "Complex III",
+   "Complex IV"
   ],
   "answer_index": 0,
   "explanation": "Blocking NADH dehydrogenase prevents electrons from NADH entering the chain.",
@@ -2856,8 +2856,8 @@
   "options": [
    "Complex II",
    "Complex III",
-   "Complex I",
-   "ATP synthase"
+   "ATP synthase",
+   "Complex I"
   ],
   "answer_index": 1,
   "explanation": "Inhibition of cytochrome bc1 interrupts the passage of electrons to cytochrome c.",
@@ -2870,10 +2870,10 @@
   "difficulty": "medium",
   "question": "The glycerol phosphate shuttle differs from the malate-aspartate shuttle in that it transfers electrons as:",
   "options": [
-   "NADPH",
    "ATP directly",
+   "NADH, yielding more ATP",
    "FADH2, not NADH",
-   "NADH, yielding more ATP"
+   "NADPH"
   ],
   "answer_index": 2,
   "explanation": "Because the electrons enter as FADH2 at complex II, the yield per cytoplasmic NADH is lower.",
@@ -2886,9 +2886,9 @@
   "difficulty": "medium",
   "question": "Gluconeogenesis bypasses the pyruvate kinase step by a sequence involving:",
   "options": [
-   "Aldolase and enolase",
    "Pyruvate dehydrogenase",
    "Hexokinase and glucose-6-phosphatase",
+   "Aldolase and enolase",
    "Pyruvate carboxylase and PEPCK"
   ],
   "answer_index": 3,
@@ -2903,8 +2903,8 @@
   "question": "The two bypass reactions of gluconeogenesis that replace phosphofructokinase-1 and hexokinase are catalysed by:",
   "options": [
    "Aldolase and enolase",
-   "Pyruvate kinase and lactate dehydrogenase",
    "Citrate synthase and aconitase",
+   "Pyruvate kinase and lactate dehydrogenase",
    "The two gluconeogenic phosphatases"
   ],
   "answer_index": 3,
@@ -2934,10 +2934,10 @@
   "difficulty": "medium",
   "question": "Fatty acids cannot be used for net gluconeogenesis because their oxidation produces:",
   "options": [
-   "Glucose in the liver",
+   "Oxaloacetate in large amounts",
    "Acetyl-CoA, not glucose",
-   "Pyruvate directly",
-   "Oxaloacetate in large amounts"
+   "Glucose in the liver",
+   "Pyruvate directly"
   ],
   "answer_index": 1,
   "explanation": "The two carbons of acetyl-CoA are lost as carbon dioxide in the cycle, so no net glucose can be formed.",
@@ -2966,9 +2966,9 @@
   "difficulty": "medium",
   "question": "Hypoxia reduces ATP production mainly because:",
   "options": [
+   "The citric acid cycle stops immediately",
    "Protons does not be pumped",
    "NADH does not be formed",
-   "The citric acid cycle stops immediately",
    "Oxygen is no longer the acceptor"
   ],
   "answer_index": 3,
@@ -2984,8 +2984,8 @@
   "options": [
    "Succinate",
    "Citrate",
-   "Malate in the cycle",
-   "Fumarate"
+   "Fumarate",
+   "Malate in the cycle"
   ],
   "answer_index": 1,
   "explanation": "Citrate carries acetyl units out of the mitochondrion for fatty acid and cholesterol synthesis.",
@@ -2998,9 +2998,9 @@
   "difficulty": "medium",
   "question": "The number of substrate level phosphorylations in one turn of the citric acid cycle is:",
   "options": [
-   "None",
-   "Two",
    "Three",
+   "Zero per turn",
+   "Two",
    "One"
   ],
   "answer_index": 3,
@@ -3014,10 +3014,10 @@
   "difficulty": "medium",
   "question": "A defect in the malate-aspartate shuttle would most affect the oxidation of:",
   "options": [
+   "Dietary fatty acids",
    "Ketone bodies",
-   "Mitochondrial FADH2",
    "Cytoplasmic NADH",
-   "Dietary fatty acids"
+   "Mitochondrial FADH2"
   ],
   "answer_index": 2,
   "explanation": "The shuttle is the main route for transferring cytoplasmic reducing equivalents into the mitochondrion.",
@@ -3032,8 +3032,8 @@
   "options": [
    "They replace cycle intermediates",
    "The cycle does not oxidize acetyl-CoA",
-   "They remove carbon dioxide from the cell",
-   "They generate oxygen"
+   "They generate oxygen",
+   "They remove carbon dioxide from the cell"
   ],
   "answer_index": 0,
   "explanation": "Without replenishment, withdrawal of intermediates such as oxaloacetate and alpha-ketoglutarate would stop the cycle.",
@@ -3046,9 +3046,9 @@
   "difficulty": "hard",
   "question": "Proton pumping by the respiratory chain creates:",
   "options": [
-   "A pH gradient inside the matrix that is alkaline relative to the intermembrane space",
    "No measurable gradient",
    "A sodium gradient",
+   "A pH gradient inside the matrix that is alkaline relative to the intermembrane space",
    "A chemical gradient of protons and an electrical potential across the inner membrane"
   ],
   "answer_index": 3,
@@ -3063,8 +3063,8 @@
   "question": "Fluoroacetate is toxic because it is converted to fluorocitrate, which inhibits:",
   "options": [
    "Succinate dehydrogenase",
-   "Isocitrate dehydrogenase",
    "Citrate synthase",
+   "Isocitrate dehydrogenase",
    "Aconitase"
   ],
   "answer_index": 3,
@@ -3095,8 +3095,8 @@
   "question": "The ATP synthase is a rotary motor in which proton flow drives:",
   "options": [
    "Oxidation of NADH",
-   "Opening of a channel for ATP",
    "Direct transfer of phosphate to ADP by the c ring",
+   "Opening of a channel for ATP",
    "Rotation of the c ring"
   ],
   "answer_index": 3,
@@ -3127,9 +3127,9 @@
   "question": "The malate-aspartate shuttle is especially important in the liver because it:",
   "options": [
    "It carries cytoplasmic NADH inward",
-   "Carries fatty acids into mitochondria",
    "Synthesizes glucose directly",
-   "Removes ammonia from the blood"
+   "Removes ammonia from the blood",
+   "Carries fatty acids into mitochondria"
   ],
   "answer_index": 0,
   "explanation": "Glycolysis needs a continuous supply of cytoplasmic NAD, which the shuttle regenerates.",
@@ -3191,9 +3191,9 @@
   "question": "The proton motive force is used for processes other than ATP synthesis such as:",
   "options": [
    "Metabolite and ion transport",
-   "Formation of urea",
    "Hydrolysis of glycogen",
-   "Synthesis of fatty acids in the cytoplasm"
+   "Synthesis of fatty acids in the cytoplasm",
+   "Formation of urea"
   ],
   "answer_index": 0,
   "explanation": "Secondary active transport of pyruvate, phosphate and calcium uses the gradient established by the respiratory chain.",
@@ -3207,9 +3207,9 @@
   "question": "A triglyceride consists of glycerol esterified with:",
   "options": [
    "Two fatty acids and a phosphate",
-   "Three glucose molecules",
+   "One fatty acid and choline",
    "Three fatty acids",
-   "One fatty acid and choline"
+   "Three glucose molecules"
   ],
   "answer_index": 2,
   "explanation": "Triacylglycerols are the main storage form of energy in adipose tissue.",
@@ -3224,8 +3224,8 @@
   "options": [
    "Contains at least one double bond",
    "It has no double bonds",
-   "Is essential in the diet",
-   "Contains no carboxyl group"
+   "Contains no carboxyl group",
+   "Is essential in the diet"
   ],
   "answer_index": 1,
   "explanation": "Saturation refers to the absence of double bonds, which makes the chain straight and the fat solid at room temperature.",
@@ -3238,9 +3238,9 @@
   "difficulty": "easy",
   "question": "An unsaturated fatty acid differs from a saturated one in that it:",
   "options": [
-   "Does not be oxidized for energy",
-   "Contains one or more double bonds",
    "Has no carboxyl group",
+   "Contains one or more double bonds",
+   "Does not be oxidized for energy",
    "Is solid at room temperature"
   ],
   "answer_index": 1,
@@ -3256,8 +3256,8 @@
   "options": [
    "Steroids",
    "Triglycerides",
-   "Fatty acids",
-   "Phospholipids"
+   "Phospholipids",
+   "Fatty acids"
   ],
   "answer_index": 0,
   "explanation": "Its four fused rings make it the parent compound of steroid hormones, bile acids and vitamin D.",
@@ -3303,8 +3303,8 @@
   "question": "Long chain fatty acids are transported into mitochondria as:",
   "options": [
    "Free fatty acids",
-   "Ketone bodies",
    "Cholesterol esters",
+   "Ketone bodies",
    "Carnitine esters"
   ],
   "answer_index": 3,
@@ -3335,8 +3335,8 @@
   "question": "Ketone bodies are important because they:",
   "options": [
    "Are the main form of dietary fat",
-   "Does not cross the blood brain barrier",
    "Are stored in adipose tissue",
+   "Does not cross the blood brain barrier",
    "They fuel the brain in fasting"
   ],
   "answer_index": 3,
@@ -3367,9 +3367,9 @@
   "question": "Low density lipoprotein mainly:",
   "options": [
    "Transports bile acids",
-   "Removes cholesterol from tissues",
+   "Carries triglycerides from the intestine",
    "Cholesterol to tissues",
-   "Carries triglycerides from the intestine"
+   "Removes cholesterol from tissues"
   ],
   "answer_index": 2,
   "explanation": "Cells take up LDL through the LDL receptor to obtain cholesterol for membranes and steroid synthesis.",
@@ -3383,9 +3383,9 @@
   "question": "High density lipoprotein is important because it:",
   "options": [
    "Cholesterol from tissues to liver",
-   "Carries oxygen",
+   "Delivers triglycerides to adipose tissue",
    "Transports dietary fat",
-   "Delivers triglycerides to adipose tissue"
+   "Carries oxygen"
   ],
   "answer_index": 0,
   "explanation": "Reverse cholesterol transport removes excess cholesterol from peripheral tissues, which is why higher levels are protective.",
@@ -3398,9 +3398,9 @@
   "difficulty": "easy",
   "question": "Lipoprotein lipase hydrolyses triglycerides in:",
   "options": [
-   "The mitochondrial matrix",
-   "The liver cytoplasm",
    "The intestinal lumen",
+   "The liver cytoplasm",
+   "The mitochondrial matrix",
    "Chylomicrons and VLDL"
   ],
   "answer_index": 3,
@@ -3432,8 +3432,8 @@
   "options": [
    "Cytoplasm",
    "Lysosome",
-   "Mitochondrial matrix",
-   "Nucleus"
+   "Nucleus",
+   "Mitochondrial matrix"
   ],
   "answer_index": 0,
   "explanation": "The synthetic enzymes are cytoplasmic, in contrast to the mitochondrial site of beta oxidation.",
@@ -3448,8 +3448,8 @@
   "options": [
    "Acetyl-CoA carboxylase",
    "Fatty acid synthase complex",
-   "Pyruvate kinase",
-   "HMG-CoA reductase"
+   "HMG-CoA reductase",
+   "Pyruvate kinase"
   ],
   "answer_index": 0,
   "explanation": "It carboxylates acetyl-CoA to malonyl-CoA, the committed step for the pathway.",
@@ -3462,10 +3462,10 @@
   "difficulty": "easy",
   "question": "Triglycerides are stored mainly in:",
   "options": [
-   "Skeletal muscle",
    "The brain",
+   "The liver of the body",
    "Adipose tissue",
-   "The liver of the body"
+   "Skeletal muscle"
   ],
   "answer_index": 2,
   "explanation": "Adipocytes store large amounts of lipid as an energy reserve and as insulation.",
@@ -3494,8 +3494,8 @@
   "difficulty": "easy",
   "question": "Fatty acids yield more energy per gram than carbohydrates because they are:",
   "options": [
-   "Smaller molecules",
    "More oxidized",
+   "Smaller molecules",
    "More reduced, more hydrogen",
    "Not metabolized in mitochondria"
   ],
@@ -3543,9 +3543,9 @@
   "question": "The four reactions of each beta oxidation cycle are oxidation, hydration, a second oxidation and:",
   "options": [
    "Thiolytic cleavage",
-   "Decarboxylation",
+   "Phosphorylation by a kinase",
    "Isomerization",
-   "Phosphorylation by a kinase"
+   "Decarboxylation"
   ],
   "answer_index": 0,
   "explanation": "Thiolysis releases acetyl-CoA and leaves the shortened fatty acyl-CoA.",
@@ -3558,9 +3558,9 @@
   "difficulty": "medium",
   "question": "Oxidation of an odd chain fatty acid produces propionyl-CoA, which is converted to succinyl-CoA with the help of:",
   "options": [
+   "Biotin",
    "Thiamine",
    "Pyridoxine phosphate",
-   "Biotin",
    "Vitamin B12"
   ],
   "answer_index": 3,
@@ -3606,10 +3606,10 @@
   "difficulty": "medium",
   "question": "Fatty acid synthesis requires NADPH, which is supplied mainly by:",
   "options": [
-   "The citric acid cycle directly",
+   "Glycolysis",
    "The pentose phosphate pathway",
    "Beta oxidation",
-   "Glycolysis"
+   "The citric acid cycle directly"
   ],
   "answer_index": 1,
   "explanation": "Reducing power for the reductive synthesis of fatty acids comes from these NADPH generating reactions.",
@@ -3622,10 +3622,10 @@
   "difficulty": "medium",
   "question": "Acetyl-CoA carboxylase is activated by:",
   "options": [
-   "AMP as generally understood",
+   "Palmitoyl-CoA",
    "Glucagon",
    "Citrate",
-   "Palmitoyl-CoA"
+   "AMP as generally understood"
   ],
   "answer_index": 2,
   "explanation": "Citrate signals abundant acetyl-CoA and energy, so fatty acid synthesis is promoted.",
@@ -3639,9 +3639,9 @@
   "question": "Bile acids, steroid hormones and vitamin D are all synthesized from:",
   "options": [
    "Cholesterol",
-   "Fatty acids",
    "Amino acids",
-   "Glucose"
+   "Glucose",
+   "Fatty acids"
   ],
   "answer_index": 0,
   "explanation": "Cholesterol is the parent compound of all three groups.",
@@ -3654,8 +3654,8 @@
   "difficulty": "medium",
   "question": "Familial hypercholesterolaemia results from defective:",
   "options": [
-   "Lipoprotein lipase",
    "HMG-CoA reductase",
+   "Lipoprotein lipase",
    "Apolipoprotein synthesis",
    "LDL receptors"
   ],
@@ -3672,8 +3672,8 @@
   "options": [
    "Activate enzymes",
    "Carry oxygen",
-   "Store cholesterol",
-   "Digest triglycerides"
+   "Digest triglycerides",
+   "Store cholesterol"
   ],
   "answer_index": 0,
   "explanation": "They provide structural stability and recognition signals for lipoprotein metabolism.",
@@ -3686,10 +3686,10 @@
   "difficulty": "medium",
   "question": "Insulin promotes lipid storage by:",
   "options": [
-   "Activating hormone-sensitive lipase",
+   "Stimulating ketogenesis",
    "Activating lipoprotein lipase",
    "Stimulating beta oxidation",
-   "Stimulating ketogenesis"
+   "Activating hormone-sensitive lipase"
   ],
   "answer_index": 1,
   "explanation": "After a meal, insulin favours uptake of fatty acids into adipose tissue and their esterification.",
@@ -3702,10 +3702,10 @@
   "difficulty": "medium",
   "question": "Carnitine deficiency impairs:",
   "options": [
-   "Ketone body use",
+   "Glucose uptake",
    "Fatty acid oxidation",
    "Cholesterol synthesis",
-   "Glucose uptake"
+   "Ketone body use"
   ],
   "answer_index": 1,
   "explanation": "Without carnitine the long chain fatty acids cannot enter mitochondria and accumulate in the cytoplasm.",
@@ -3719,9 +3719,9 @@
   "question": "Ketone bodies are acidic, so excessive production may cause:",
   "options": [
    "Metabolic acidosis",
-   "No change in acid base balance",
    "Metabolic alkalosis",
-   "Respiratory alkalosis"
+   "Respiratory alkalosis",
+   "No change in acid base balance"
   ],
   "answer_index": 0,
   "explanation": "Acetoacetate and beta-hydroxybutyrate lower plasma bicarbonate when produced in large amounts.",
@@ -3750,10 +3750,10 @@
   "difficulty": "medium",
   "question": "The liver exports triglycerides to peripheral tissues in:",
   "options": [
-   "Albumin",
+   "Chylomicrons",
    "VLDL particles",
    "High density lipoproteins",
-   "Chylomicrons"
+   "Albumin"
   ],
   "answer_index": 1,
   "explanation": "VLDL carries endogenously synthesized triglyceride to adipose tissue and muscle.",
@@ -3767,9 +3767,9 @@
   "question": "Beta oxidation and fatty acid synthesis are reciprocally regulated because:",
   "options": [
    "Their key enzymes respond oppositely",
-   "They use the same coenzymes in the same direction",
+   "They occur in the same compartment",
    "Both are activated by palmitoyl-CoA",
-   "They occur in the same compartment"
+   "They use the same coenzymes in the same direction"
   ],
   "answer_index": 0,
   "explanation": "When energy is plentiful synthesis is favoured, and during fasting oxidation predominates.",
@@ -3782,9 +3782,9 @@
   "difficulty": "medium",
   "question": "Glycerol released by lipolysis can be used for gluconeogenesis because it is converted to:",
   "options": [
-   "Palmitate",
    "Cholesterol",
    "Acetyl-CoA by beta oxidation",
+   "Palmitate",
    "Glyceraldehyde-3-phosphate"
   ],
   "answer_index": 3,
@@ -3798,10 +3798,10 @@
   "difficulty": "medium",
   "question": "Phospholipids are synthesized mainly in the:",
   "options": [
+   "Nucleus",
    "Mitochondrial inner matrix",
-   "Lysosome",
    "Endoplasmic reticulum",
-   "Nucleus"
+   "Lysosome"
   ],
   "answer_index": 2,
   "explanation": "Membrane phospholipids are assembled on the endoplasmic reticulum and distributed to membranes.",
@@ -3814,10 +3814,10 @@
   "difficulty": "medium",
   "question": "The essential fatty acids linoleic and linolenic acids are required because humans cannot:",
   "options": [
-   "Synthesize glycerol",
-   "No desaturase",
    "Oxidize fatty acids",
-   "Digest any fat"
+   "No desaturase",
+   "Digest any fat",
+   "Synthesize glycerol"
   ],
   "answer_index": 1,
   "explanation": "The desaturases needed to create the double bonds of these acids are absent in humans.",
@@ -3847,8 +3847,8 @@
   "question": "Medium chain acyl-CoA dehydrogenase deficiency causes hypoketotic hypoglycaemia because:",
   "options": [
    "Acetyl-CoA cannot be made",
-   "Insulin secretion increases",
    "Ketone bodies are overproduced",
+   "Insulin secretion increases",
    "Glucose absorption is blocked"
   ],
   "answer_index": 0,
@@ -3862,10 +3862,10 @@
   "difficulty": "hard",
   "question": "Statins lower plasma cholesterol by inhibiting HMG-CoA reductase, which also:",
   "options": [
-   "Increases bile acid excretion",
-   "It raises hepatic LDL receptors",
    "Blocks cholesterol absorption",
-   "Decreases LDL receptor expression"
+   "It raises hepatic LDL receptors",
+   "Decreases LDL receptor expression",
+   "Increases bile acid excretion"
   ],
   "answer_index": 1,
   "explanation": "Reduced intracellular cholesterol triggers receptor upregulation and greater clearance of LDL from plasma.",
@@ -3894,10 +3894,10 @@
   "difficulty": "hard",
   "question": "The energy yield from a fatty acid increases with chain length because:",
   "options": [
-   "Short chains bypass beta oxidation",
+   "Longer chains are more oxidized",
    "The first cycle yields energy",
    "Each cycle gives one acetyl-CoA",
-   "Longer chains are more oxidized"
+   "Short chains bypass beta oxidation"
   ],
   "answer_index": 2,
   "explanation": "Repeated cycles produce acetyl-CoA for the citric acid cycle together with NADH and FADH2 for the respiratory chain.",
@@ -3910,8 +3910,8 @@
   "difficulty": "hard",
   "question": "Peroxisomal beta oxidation differs from mitochondrial beta oxidation in that peroxisomal oxidation:",
   "options": [
-   "Requires carnitine",
    "Generates ATP directly",
+   "Requires carnitine",
    "Does not shorten the chain",
    "It uses FAD and oxygen"
   ],
@@ -3926,10 +3926,10 @@
   "difficulty": "hard",
   "question": "Ketone bodies are transported in plasma and taken up by tissues because they are:",
   "options": [
-   "Bound to albumin",
    "Converted to glucose in muscle",
+   "Insoluble in water",
    "They are water soluble",
-   "Insoluble in water"
+   "Bound to albumin"
   ],
   "answer_index": 2,
   "explanation": "Their solubility allows circulation, and tissues convert acetoacetate and beta-hydroxybutyrate to acetyl-CoA.",
@@ -3942,9 +3942,9 @@
   "difficulty": "hard",
   "question": "During fasting the liver does not use ketone bodies for its own energy mainly because it:",
   "options": [
-   "Does not oxidize acetyl-CoA",
    "Lacks ATP",
    "Has no mitochondria",
+   "Does not oxidize acetyl-CoA",
    "It lacks the enzyme"
   ],
   "answer_index": 3,
@@ -3958,9 +3958,9 @@
   "difficulty": "hard",
   "question": "Cholesterol synthesis and LDL uptake are co-regulated because:",
   "options": [
-   "Insulin inhibits the LDL receptor",
-   "Bile acids activate HMG-CoA reductase",
    "LDL uptake increases cholesterol synthesis",
+   "Bile acids activate HMG-CoA reductase",
+   "Insulin inhibits the LDL receptor",
    "Cholesterol inhibits both"
   ],
   "answer_index": 3,
@@ -3975,9 +3975,9 @@
   "question": "Carnitine palmitoyltransferase I is inhibited by malonyl-CoA, which means that:",
   "options": [
    "They cannot run together",
-   "Ketogenesis is active",
    "Glucose oxidation is blocked",
-   "Fatty acids does not be stored"
+   "Fatty acids does not be stored",
+   "Ketogenesis is active"
   ],
   "answer_index": 0,
   "explanation": "Malonyl-CoA signals active fat synthesis and shuts off the import of fatty acids into mitochondria.",
@@ -4006,8 +4006,8 @@
   "difficulty": "easy",
   "question": "The first step in the catabolism of most amino acids is:",
   "options": [
-   "Decarboxylation",
    "Phosphorylation",
+   "Decarboxylation",
    "Transamination",
    "Reduction of the side chain"
   ],
@@ -4023,9 +4023,9 @@
   "question": "Ammonia is toxic to the brain, so the liver converts it to:",
   "options": [
    "Urea",
-   "Uric acid",
    "Bilirubin",
-   "Creatine"
+   "Creatine",
+   "Uric acid"
   ],
   "answer_index": 0,
   "explanation": "Urea is water soluble and non-toxic and is excreted by the kidney.",
@@ -4038,10 +4038,10 @@
   "difficulty": "easy",
   "question": "The urea cycle takes place mainly in the:",
   "options": [
-   "Brain",
+   "Skeletal muscle",
    "Kidney medulla",
    "Liver",
-   "Skeletal muscle"
+   "Brain"
   ],
   "answer_index": 2,
   "explanation": "The liver possesses the full set of enzymes, and the cycle spans the mitochondrial matrix and the cytosol.",
@@ -4054,9 +4054,9 @@
   "difficulty": "easy",
   "question": "The rate limiting enzyme of the urea cycle is:",
   "options": [
+   "Ornithine transcarbamoylase",
    "Argininosuccinate lyase",
    "Ornithine transcarbamoylase in mitochondria",
-   "Ornithine transcarbamoylase",
    "Carbamoyl phosphate synthetase I"
   ],
   "answer_index": 3,
@@ -4070,10 +4070,10 @@
   "difficulty": "easy",
   "question": "In the urea cycle the second nitrogen atom is donated by:",
   "options": [
-   "Acetyl-CoA",
+   "Glucose",
    "Aspartate",
-   "Uric acid",
-   "Glucose"
+   "Acetyl-CoA",
+   "Uric acid"
   ],
   "answer_index": 1,
   "explanation": "Ammonia provides one nitrogen and the amino group of aspartate provides the other.",
@@ -4103,9 +4103,9 @@
   "question": "Glutamate dehydrogenase releases ammonia by:",
   "options": [
    "Oxidative deamination",
-   "Decarboxylation of glutamate",
    "Hydrolysis of glutamine",
-   "Transamination of aspartate"
+   "Transamination of aspartate",
+   "Decarboxylation of glutamate"
   ],
   "answer_index": 0,
   "explanation": "This mitochondrial enzyme regenerates alpha-ketoglutarate and frees ammonia for urea synthesis.",
@@ -4118,10 +4118,10 @@
   "difficulty": "easy",
   "question": "The alanine-glucose cycle transports nitrogen from muscle to liver in the form of:",
   "options": [
-   "Creatinine",
-   "Alanine",
    "Ammonium ions",
-   "Urea"
+   "Alanine",
+   "Urea",
+   "Creatinine"
   ],
   "answer_index": 1,
   "explanation": "Alanine carries the amino group to the liver, where it is used for gluconeogenesis and urea production.",
@@ -4134,9 +4134,9 @@
   "difficulty": "easy",
   "question": "Phenylalanine is converted to tyrosine by:",
   "options": [
+   "Homogentisate oxidase",
    "Transaminase",
    "Homogentisate oxidase in the liver",
-   "Homogentisate oxidase",
    "Phenylalanine hydroxylase"
   ],
   "answer_index": 3,
@@ -4150,8 +4150,8 @@
   "difficulty": "easy",
   "question": "Dopamine, adrenaline and thyroid hormones are all made from:",
   "options": [
-   "Histidine",
    "Tryptophan",
+   "Histidine",
    "Tyrosine",
    "Arginine"
   ],
@@ -4168,8 +4168,8 @@
   "options": [
    "Histamine",
    "Serotonin and niacin",
-   "Dopamine and adrenaline",
-   "Creatine"
+   "Creatine",
+   "Dopamine and adrenaline"
   ],
   "answer_index": 1,
   "explanation": "Hydroxylation and decarboxylation give serotonin, and part of the tryptophan pool can be converted to niacin.",
@@ -4182,10 +4182,10 @@
   "difficulty": "easy",
   "question": "Glycine can be formed in the body from which amino acid?",
   "options": [
-   "Lysine",
    "Phenylalanine",
+   "Leucine",
    "Serine",
-   "Leucine"
+   "Lysine"
   ],
   "answer_index": 2,
   "explanation": "Serine hydroxymethyltransferase transfers a hydroxymethyl group to tetrahydrofolate and leaves glycine.",
@@ -4198,10 +4198,10 @@
   "difficulty": "easy",
   "question": "Creatine is synthesized from glycine, arginine and:",
   "options": [
-   "Lysine",
-   "Methionine",
    "Proline",
-   "Tryptophan"
+   "Methionine",
+   "Tryptophan",
+   "Lysine"
   ],
   "answer_index": 1,
   "explanation": "S-adenosylmethionine donates the methyl group in the final step of creatine synthesis.",
@@ -4216,8 +4216,8 @@
   "options": [
    "Muscle creatine phosphate",
    "Dietary protein digestion",
-   "Purine synthesis",
-   "Urea hydrolysis"
+   "Urea hydrolysis",
+   "Purine synthesis"
   ],
   "answer_index": 0,
   "explanation": "Its steady production and renal clearance make it useful for estimating kidney function.",
@@ -4230,9 +4230,9 @@
   "difficulty": "easy",
   "question": "Histamine is formed by decarboxylation of:",
   "options": [
-   "Tyrosine residues",
-   "Arginine residues",
    "Serine residues",
+   "Arginine residues",
+   "Tyrosine residues",
    "Histidine"
   ],
   "answer_index": 3,
@@ -4246,8 +4246,8 @@
   "difficulty": "easy",
   "question": "Gamma-aminobutyric acid is formed from:",
   "options": [
-   "Glycine",
    "Aspartate",
+   "Glycine",
    "Alanine",
    "Glutamate"
   ],
@@ -4264,8 +4264,8 @@
   "options": [
    "Arginine",
    "Glutamine",
-   "Leucine",
-   "Serine"
+   "Serine",
+   "Leucine"
   ],
   "answer_index": 0,
   "explanation": "Nitric oxide synthase converts arginine to nitric oxide and citrulline.",
@@ -4278,8 +4278,8 @@
   "difficulty": "easy",
   "question": "Protein turnover refers to:",
   "options": [
-   "The conversion of protein to fat",
    "The absorption of dietary protein",
+   "The conversion of protein to fat",
    "Synthesis and degradation",
    "The loss of protein in urine"
   ],
@@ -4295,8 +4295,8 @@
   "question": "The main nitrogen containing waste product in human urine is:",
   "options": [
    "Ammonia",
-   "Creatine",
    "Uric acid",
+   "Creatine",
    "Urea"
   ],
   "answer_index": 3,
@@ -4327,8 +4327,8 @@
   "question": "Transamination reactions require which vitamin derived coenzyme?",
   "options": [
    "Thiamine pyrophosphate",
-   "Cobalamin",
    "Biotin",
+   "Cobalamin",
    "Pyridoxal phosphate"
   ],
   "answer_index": 3,
@@ -4344,8 +4344,8 @@
   "options": [
    "One ATP molecule",
    "Three ATP equivalents",
-   "No ATP in the step",
-   "Ten ATP molecules"
+   "Ten ATP molecules",
+   "No ATP in the step"
   ],
   "answer_index": 1,
   "explanation": "Two ATP are used in carbamoyl phosphate synthesis and one in argininosuccinate formation.",
@@ -4358,10 +4358,10 @@
   "difficulty": "medium",
   "question": "Hyperammonaemia is dangerous mainly because ammonia:",
   "options": [
-   "Destroys the liver",
-   "It disrupts brain energy",
    "Increases blood glucose",
-   "Causes haemolysis directly"
+   "It disrupts brain energy",
+   "Causes haemolysis directly",
+   "Destroys the liver"
   ],
   "answer_index": 1,
   "explanation": "Ammonia is detoxified to glutamine in the brain, which disturbs neurotransmitter balance and energy supply.",
@@ -4376,8 +4376,8 @@
   "options": [
    "Ketone bodies",
    "Glucose via pyruvate",
-   "Purines",
-   "Fatty acids directly"
+   "Fatty acids directly",
+   "Purines"
   ],
   "answer_index": 1,
   "explanation": "Their carbon skeletons enter gluconeogenesis, whereas ketogenic amino acids give acetyl-CoA or acetoacetate.",
@@ -4406,9 +4406,9 @@
   "difficulty": "medium",
   "question": "Phenylketonuria causes intellectual disability because phenylalanine:",
   "options": [
-   "Is converted to excess tyrosine",
-   "Is deficient in the brain",
    "Blocks oxygen transport",
+   "Is deficient in the brain",
+   "Is converted to excess tyrosine",
    "It accumulates in the brain"
   ],
   "answer_index": 3,
@@ -4423,9 +4423,9 @@
   "question": "Alkaptonuria results from deficiency of:",
   "options": [
    "Cystathionine synthase",
-   "Tyrosinase",
+   "Phenylalanine hydroxylase",
    "Homogentisate oxidase",
-   "Phenylalanine hydroxylase"
+   "Tyrosinase"
   ],
   "answer_index": 2,
   "explanation": "Homogentisic acid accumulates and darkens urine and connective tissue.",
@@ -4438,10 +4438,10 @@
   "difficulty": "medium",
   "question": "Maple syrup urine disease is caused by a defect in the degradation of:",
   "options": [
-   "Glycine",
+   "Sulfur containing amino acids",
    "Branched chain amino acids",
-   "Aromatic amino acids",
-   "Sulfur containing amino acids"
+   "Glycine",
+   "Aromatic amino acids"
   ],
   "answer_index": 1,
   "explanation": "Leucine, isoleucine and valine and their keto acids accumulate and are neurotoxic.",
@@ -4471,9 +4471,9 @@
   "question": "The synthesis of catecholamines from tyrosine proceeds through:",
   "options": [
    "Arginine and nitric oxide",
-   "Histidine and histamine",
+   "Tryptophan and serotonin",
    "DOPA and then dopamine",
-   "Tryptophan and serotonin"
+   "Histidine and histamine"
   ],
   "answer_index": 2,
   "explanation": "Tyrosine hydroxylase is the rate limiting step, and each subsequent reaction modifies the molecule.",
@@ -4487,9 +4487,9 @@
   "question": "Melanin is synthesized from tyrosine by:",
   "options": [
    "Monoamine oxidase",
-   "DOPA decarboxylase",
+   "Phenylalanine hydroxylase",
    "Tyrosinase",
-   "Phenylalanine hydroxylase"
+   "DOPA decarboxylase"
   ],
   "answer_index": 2,
   "explanation": "The enzyme converts tyrosine to DOPA quinone, which polymerizes to form pigment.",
@@ -4502,9 +4502,9 @@
   "difficulty": "medium",
   "question": "Creatine phosphate is important in muscle because it:",
   "options": [
-   "Buffers lactic acid",
-   "A phosphate reserve",
    "Carries oxygen",
+   "A phosphate reserve",
+   "Buffers lactic acid",
    "Stores glycogen"
   ],
   "answer_index": 1,
@@ -4518,9 +4518,9 @@
   "difficulty": "medium",
   "question": "The rate limiting enzyme of haem synthesis is:",
   "options": [
-   "Ferrochelatase",
    "Porphobilinogen deaminase",
    "ALA dehydratase",
+   "Ferrochelatase",
    "ALA synthase"
   ],
   "answer_index": 3,
@@ -4534,10 +4534,10 @@
   "difficulty": "medium",
   "question": "Bilirubin is produced by the breakdown of:",
   "options": [
-   "Purines",
-   "Haem",
    "Cholesterol",
-   "Dietary protein"
+   "Haem",
+   "Dietary protein",
+   "Purines"
   ],
   "answer_index": 1,
   "explanation": "Haem oxygenase releases iron and carbon monoxide and opens the ring to form biliverdin, which is reduced to bilirubin.",
@@ -4551,9 +4551,9 @@
   "question": "Ammonia produced in muscle is carried to the liver mainly as:",
   "options": [
    "Urea in the blood",
-   "Creatinine in plasma water",
+   "Uric acid crystals",
    "Alanine and glutamine",
-   "Uric acid crystals"
+   "Creatinine in plasma water"
   ],
   "answer_index": 2,
   "explanation": "These non-toxic carriers deliver nitrogen to the liver for urea synthesis.",
@@ -4599,9 +4599,9 @@
   "question": "Amino acids that cannot be synthesized in the body are called:",
   "options": [
    "Essential amino acids",
-   "Ketogenic amino acids",
    "Glucogenic amino acids",
-   "Nonessential amino acids"
+   "Nonessential amino acids",
+   "Ketogenic amino acids"
   ],
   "answer_index": 0,
   "explanation": "Their carbon skeletons are not produced in sufficient amounts, so they must be supplied in the diet.",
@@ -4614,9 +4614,9 @@
   "difficulty": "medium",
   "question": "The main site of amino acid absorption is the:",
   "options": [
-   "Large intestine",
-   "Small intestine",
    "Stomach",
+   "Small intestine",
+   "Large intestine",
    "Colon"
   ],
   "answer_index": 1,
@@ -4631,9 +4631,9 @@
   "question": "In the liver, amino acid carbon skeletons after deamination can be used for:",
   "options": [
    "Gluconeogenesis or energy",
-   "Haem synthesis",
    "Bile acid synthesis",
-   "Direct urea formation"
+   "Direct urea formation",
+   "Haem synthesis"
   ],
   "answer_index": 0,
   "explanation": "The keto acids enter the citric acid cycle or gluconeogenesis depending on the amino acid and the metabolic state.",
@@ -4662,9 +4662,9 @@
   "difficulty": "hard",
   "question": "Lead poisoning impairs haem synthesis by inhibiting:",
   "options": [
-   "Haem oxygenase",
    "Bilirubin conjugation in the liver",
    "ALA synthase",
+   "Haem oxygenase",
    "ALA dehydratase and ferrochelatase"
   ],
   "answer_index": 3,
@@ -4678,10 +4678,10 @@
   "difficulty": "hard",
   "question": "Homocysteine metabolism requires both vitamin B12 and folate because:",
   "options": [
-   "B12 activates homogentisate oxidase",
+   "Folate is the coenzyme of cystathionine synthase",
    "Methionine synthase needs both",
-   "Folate inhibits methionine synthase",
-   "Folate is the coenzyme of cystathionine synthase"
+   "B12 activates homogentisate oxidase",
+   "Folate inhibits methionine synthase"
   ],
   "answer_index": 1,
   "explanation": "Deficiency of either vitamin raises homocysteine, which is a risk marker for vascular disease.",
@@ -4695,9 +4695,9 @@
   "question": "S-adenosylmethionine is important because it:",
   "options": [
    "It donates methyl groups",
-   "Stores high energy phosphate",
+   "Carries ammonia to the liver",
    "Is the precursor of urea",
-   "Carries ammonia to the liver"
+   "Stores high energy phosphate"
   ],
   "answer_index": 0,
   "explanation": "It is the principal methyl donor for methylation of DNA, proteins and small molecules.",
@@ -4712,8 +4712,8 @@
   "options": [
    "A sulfhydryl group",
    "Carries oxygen",
-   "Acts as a hormone signal",
-   "Binds calcium"
+   "Binds calcium",
+   "Acts as a hormone signal"
   ],
   "answer_index": 0,
   "explanation": "The reduced sulfhydryl groups neutralize peroxides and are restored by glutathione reductase using NADPH.",
@@ -4726,10 +4726,10 @@
   "difficulty": "hard",
   "question": "Porphyrias are caused by deficiencies of enzymes in:",
   "options": [
+   "Purine degradation",
    "The urea cycle",
-   "Beta oxidation",
    "The haem pathway",
-   "Purine degradation"
+   "Beta oxidation"
   ],
   "answer_index": 2,
   "explanation": "Accumulated porphyrins and precursors produce abdominal, neurological and skin manifestations.",
@@ -4742,9 +4742,9 @@
   "difficulty": "hard",
   "question": "In untreated phenylketonuria, tyrosine becomes an essential amino acid because:",
   "options": [
+   "Tyrosine is destroyed in the gut",
    "Tyrosine is not absorbed",
    "Phenylalanine inhibits tyrosine transport",
-   "Tyrosine is destroyed in the gut",
    "The conversion is blocked"
   ],
   "answer_index": 3,
@@ -4759,8 +4759,8 @@
   "question": "One carbon metabolism transfers single carbon units using coenzymes derived from:",
   "options": [
    "Folate",
-   "Thiamine",
    "Ascorbate",
+   "Thiamine",
    "Riboflavin"
   ],
   "answer_index": 0,
@@ -4775,9 +4775,9 @@
   "question": "The alanine aminotransferase reaction is important clinically because it:",
   "options": [
    "Rises in liver cell injury",
-   "Is specific for kidney disease",
+   "Indicates muscle injury",
    "Falls in liver disease",
-   "Indicates muscle injury"
+   "Is specific for kidney disease"
   ],
   "answer_index": 0,
   "explanation": "Hepatocyte damage releases the enzyme into plasma, so its activity is used as a liver marker.",
@@ -4790,9 +4790,9 @@
   "difficulty": "hard",
   "question": "Ammonia detoxification in the brain depends mainly on:",
   "options": [
-   "Excretion of ammonium in urine",
    "Conversion to uric acid",
    "Formation of urea",
+   "Excretion of ammonium in urine",
    "Conversion to glutamine"
   ],
   "answer_index": 3,
@@ -4808,8 +4808,8 @@
   "options": [
    "Cytosine and thymine",
    "Adenine and guanine",
-   "Thymine and adenine",
-   "Uracil and cytosine"
+   "Uracil and cytosine",
+   "Thymine and adenine"
   ],
   "answer_index": 1,
   "explanation": "Adenine and guanine have the double ring purine structure, while cytosine, thymine and uracil are pyrimidines.",
@@ -4823,9 +4823,9 @@
   "question": "The pyrimidine bases found in DNA are:",
   "options": [
    "Guanine and cytosine",
-   "Uracil and thymine",
+   "Adenine and guanine",
    "Cytosine and thymine",
-   "Adenine and guanine"
+   "Uracil and thymine"
   ],
   "answer_index": 2,
   "explanation": "DNA contains cytosine and thymine, whereas RNA contains cytosine and uracil.",
@@ -4839,9 +4839,9 @@
   "question": "DNA differs from RNA in that DNA contains:",
   "options": [
    "Deoxyribose",
-   "Uracil",
    "A hydroxyl group on carbon two of the sugar",
-   "Ribose"
+   "Ribose",
+   "Uracil"
   ],
   "answer_index": 0,
   "explanation": "The absence of the hydroxyl group at the second carbon makes DNA more stable than RNA.",
@@ -4854,9 +4854,9 @@
   "difficulty": "easy",
   "question": "A nucleotide consists of a nitrogenous base, a pentose sugar and:",
   "options": [
-   "A fatty acid chain",
-   "Phosphate groups",
    "An amino acid residue",
+   "Phosphate groups",
+   "A fatty acid chain",
    "A fat soluble vitamin"
   ],
   "answer_index": 1,
@@ -4871,9 +4871,9 @@
   "question": "Which compound is the main energy currency of the cell?",
   "options": [
    "ATP",
-   "Acetyl-CoA",
+   "NADPH",
    "Glucose-6-phosphate",
-   "NADPH"
+   "Acetyl-CoA"
   ],
   "answer_index": 0,
   "explanation": "Its three phosphate groups carry high energy bonds that drive many cellular reactions.",
@@ -4886,10 +4886,10 @@
   "difficulty": "easy",
   "question": "The end product of purine catabolism in humans is:",
   "options": [
-   "Ammonia",
+   "Urea",
    "Uric acid",
    "Allantoin",
-   "Urea"
+   "Ammonia"
   ],
   "answer_index": 1,
   "explanation": "Humans lack uricase, so uric acid is the final product and can crystallize in tissues.",
@@ -4903,9 +4903,9 @@
   "question": "Gout is caused by deposition of:",
   "options": [
    "Urate crystals in joints",
-   "Bilirubin crystals",
+   "Calcium oxalate crystals",
    "Cholesterol crystals",
-   "Calcium oxalate crystals"
+   "Bilirubin crystals"
   ],
   "answer_index": 0,
   "explanation": "Supersaturation of urate leads to crystal formation and an inflammatory arthritis.",
@@ -4918,10 +4918,10 @@
   "difficulty": "easy",
   "question": "The activated sugar used in purine synthesis is:",
   "options": [
-   "Glucose-6-phosphate in muscle",
+   "UDP-glucose",
    "Phosphoribosyl pyrophosphate",
-   "Acetyl-CoA",
-   "UDP-glucose"
+   "Glucose-6-phosphate in muscle",
+   "Acetyl-CoA"
   ],
   "answer_index": 1,
   "explanation": "PRPP supplies the ribose phosphate on which the purine ring is built.",
@@ -4935,8 +4935,8 @@
   "question": "Salvage pathways for nucleotides are important because they:",
   "options": [
    "Transport nucleotides in blood",
-   "Degrade nucleotides",
    "Synthesize bases from scratch",
+   "Degrade nucleotides",
    "They reuse free bases"
   ],
   "answer_index": 3,
@@ -4950,10 +4950,10 @@
   "difficulty": "easy",
   "question": "Which compound donates atoms to the purine ring?",
   "options": [
-   "Bilirubin",
-   "Glycine",
    "Cholesterol",
-   "Fatty acids"
+   "Glycine",
+   "Fatty acids",
+   "Bilirubin"
   ],
   "answer_index": 1,
   "explanation": "The ring draws atoms from glycine, glutamine, aspartate, carbon dioxide and formate.",
@@ -4982,10 +4982,10 @@
   "difficulty": "easy",
   "question": "The first pyrimidine nucleotide formed is:",
   "options": [
+   "GMP",
    "TMP",
-   "AMP",
    "UMP",
-   "GMP"
+   "AMP"
   ],
   "answer_index": 2,
   "explanation": "UMP is the parent pyrimidine nucleotide from which CTP and thymidine nucleotides are made.",
@@ -4999,8 +4999,8 @@
   "question": "Thymidine nucleotide synthesis requires which vitamin derived coenzyme?",
   "options": [
    "Thiamine",
-   "Pyridoxal phosphate",
    "Biotin",
+   "Pyridoxal phosphate",
    "Tetrahydrofolate"
   ],
   "answer_index": 3,
@@ -5014,10 +5014,10 @@
   "difficulty": "easy",
   "question": "Ribonucleotide reductase converts ribonucleotides to:",
   "options": [
+   "Urea in the blood",
    "Uric acid crystals in joints",
-   "Purine bases",
    "Deoxyribonucleotides",
-   "Urea in the blood"
+   "Purine bases"
   ],
   "answer_index": 2,
   "explanation": "Reduction of the sugar at the second carbon produces the building blocks of DNA.",
@@ -5030,8 +5030,8 @@
   "difficulty": "easy",
   "question": "Methotrexate blocks nucleotide synthesis by inhibiting:",
   "options": [
-   "Ribonucleotide reductase",
    "Thymidylate synthase directly",
+   "Ribonucleotide reductase",
    "Dihydrofolate reductase",
    "Xanthine oxidase"
   ],
@@ -5046,10 +5046,10 @@
   "difficulty": "easy",
   "question": "5-fluorouracil inhibits:",
   "options": [
+   "Dihydrofolate reductase",
    "Xanthine oxidase",
-   "PRPP synthetase",
    "Thymidylate synthase",
-   "Dihydrofolate reductase"
+   "PRPP synthetase"
   ],
   "answer_index": 2,
   "explanation": "It forms a stable complex with the enzyme and blocks the synthesis of thymidylate.",
@@ -5062,9 +5062,9 @@
   "difficulty": "easy",
   "question": "Orotic aciduria results from a defect in:",
   "options": [
-   "Urea cycle",
-   "Pyrimidine synthesis",
    "Purine degradation in liver",
+   "Pyrimidine synthesis",
+   "Urea cycle",
    "Haem synthesis"
   ],
   "answer_index": 1,
@@ -5078,10 +5078,10 @@
   "difficulty": "easy",
   "question": "Lesch-Nyhan syndrome is caused by deficiency of:",
   "options": [
-   "Xanthine oxidase",
    "PRPP synthetase",
+   "Adenosine deaminase",
    "HGPRT",
-   "Adenosine deaminase"
+   "Xanthine oxidase"
   ],
   "answer_index": 2,
   "explanation": "Loss of the salvage enzyme leads to purine overproduction, hyperuricaemia and neurological symptoms.",
@@ -5094,9 +5094,9 @@
   "difficulty": "easy",
   "question": "In the fed state, the hormone that dominates metabolic regulation is:",
   "options": [
-   "Cortisol",
    "Adrenaline",
    "Glucagon",
+   "Cortisol",
    "Insulin"
   ],
   "answer_index": 3,
@@ -5127,8 +5127,8 @@
   "question": "Purine synthesis is regulated mainly by feedback inhibition of:",
   "options": [
    "Xanthine oxidase",
-   "Ribonucleotide reductase",
    "Adenosine deaminase",
+   "Ribonucleotide reductase",
    "PRPP amidotransferase"
   ],
   "answer_index": 3,
@@ -5158,9 +5158,9 @@
   "difficulty": "medium",
   "question": "Adenosine deaminase deficiency causes severe combined immunodeficiency because:",
   "options": [
-   "Antibodies are overproduced",
-   "Deoxyadenosine accumulates",
    "Purines does not be absorbed",
+   "Deoxyadenosine accumulates",
+   "Antibodies are overproduced",
    "Uric acid is deficient"
   ],
   "answer_index": 1,
@@ -5174,9 +5174,9 @@
   "difficulty": "medium",
   "question": "Allopurinol lowers uric acid by inhibiting:",
   "options": [
-   "Adenosine deaminase",
-   "Xanthine oxidase",
    "PRPP synthetase",
+   "Xanthine oxidase",
+   "Adenosine deaminase",
    "Uricase"
   ],
   "answer_index": 1,
@@ -5190,10 +5190,10 @@
   "difficulty": "medium",
   "question": "Uric acid is less soluble than urea, which explains why:",
   "options": [
-   "Gout is caused by infection",
+   "Purines are not metabolized",
    "Uric acid is excreted in large volumes",
    "Urate may form crystals",
-   "Purines are not metabolized"
+   "Gout is caused by infection"
   ],
   "answer_index": 2,
   "explanation": "The limited solubility of urate in plasma and joint fluid allows crystallization when levels rise.",
@@ -5207,9 +5207,9 @@
   "question": "Pyrimidine catabolism differs from purine catabolism in that pyrimidine products are:",
   "options": [
    "Insoluble crystals",
-   "Excreted unchanged in bile",
+   "Converted to uric acid",
    "Water soluble and excreted",
-   "Converted to uric acid"
+   "Excreted unchanged in bile"
   ],
   "answer_index": 2,
   "explanation": "The end products, such as beta-alanine and ammonia, are water soluble, so pyrimidines do not cause crystal disease.",
@@ -5222,10 +5222,10 @@
   "difficulty": "medium",
   "question": "Orotic aciduria is treated with uridine because uridine:",
   "options": [
-   "Blocks ribonucleotide reductase",
+   "Stimulates purine salvage",
    "It bypasses the blocked step",
-   "Inhibits xanthine oxidase",
-   "Stimulates purine salvage"
+   "Blocks ribonucleotide reductase",
+   "Inhibits xanthine oxidase"
   ],
   "answer_index": 1,
   "explanation": "Uridine is converted to UMP, restoring pyrimidine supply and reducing orotate accumulation.",
@@ -5238,9 +5238,9 @@
   "difficulty": "medium",
   "question": "Ribonucleotide reductase is regulated so that:",
   "options": [
-   "Purines are made faster than pyrimidines",
    "Nucleotides are degraded faster",
    "ATP is produced",
+   "Purines are made faster than pyrimidines",
    "Each deoxyribonucleotide is balanced"
   ],
   "answer_index": 3,
@@ -5254,8 +5254,8 @@
   "difficulty": "medium",
   "question": "In the well fed state, the liver:",
   "options": [
-   "Produces ketone bodies",
    "Breaks down glycogen rapidly",
+   "Produces ketone bodies",
    "It stores glycogen and makes fat",
    "Converts amino acids to glucose at a high rate"
   ],
@@ -5270,9 +5270,9 @@
   "difficulty": "medium",
   "question": "Red blood cells depend on glucose for energy because they:",
   "options": [
+   "Store large amounts of glycogen",
    "Does not take up glucose",
    "Produce ketone bodies",
-   "Store large amounts of glycogen",
    "They lack mitochondria"
   ],
   "answer_index": 3,
@@ -5287,9 +5287,9 @@
   "question": "During prolonged starvation, the brain adapts by using:",
   "options": [
    "Ketone bodies as a major fuel",
-   "Glucose from muscle glycogen",
    "Protein from the brain itself",
-   "Fatty acids directly"
+   "Fatty acids directly",
+   "Glucose from muscle glycogen"
   ],
   "answer_index": 0,
   "explanation": "Ketone bodies cross the blood brain barrier and reduce the brain's demand for glucose, sparing protein.",
@@ -5303,9 +5303,9 @@
   "question": "Protein is spared during prolonged starvation because:",
   "options": [
    "Fat and ketones replace glucose",
+   "Amino acids are stored in the liver",
    "Insulin rises",
-   "Protein synthesis stops",
-   "Amino acids are stored in the liver"
+   "Protein synthesis stops"
   ],
   "answer_index": 0,
   "explanation": "The shift to fat oxidation and ketone use lowers the need for gluconeogenesis from amino acids.",
@@ -5320,8 +5320,8 @@
   "options": [
    "Fat oxidation inhibits glucose use",
    "Glucose inhibits fatty acid synthesis",
-   "Ketones increase insulin secretion",
-   "Fatty acids stimulate glycolysis"
+   "Fatty acids stimulate glycolysis",
+   "Ketones increase insulin secretion"
   ],
   "answer_index": 0,
   "explanation": "Products of fatty acid oxidation inhibit pyruvate dehydrogenase and glycolysis, sparing glucose for the brain.",
@@ -5334,10 +5334,10 @@
   "difficulty": "medium",
   "question": "Adipose tissue is metabolically important because it:",
   "options": [
-   "Carries out gluconeogenesis",
-   "It stores and mobilizes fat",
    "Stores glycogen for the whole body",
-   "Produces bile"
+   "It stores and mobilizes fat",
+   "Produces bile",
+   "Carries out gluconeogenesis"
   ],
   "answer_index": 1,
   "explanation": "Insulin promotes storage and lipolysis is activated by glucagon and catecholamines during fasting or stress.",
@@ -5350,9 +5350,9 @@
   "difficulty": "medium",
   "question": "The liver acts as the central metabolic hub because it:",
   "options": [
-   "Produces insulin",
    "Does not oxidize fatty acids",
-   "Stores all body protein",
+   "Stores the body protein",
+   "Produces insulin",
    "It maintains blood glucose"
   ],
   "answer_index": 3,
@@ -5366,8 +5366,8 @@
   "difficulty": "medium",
   "question": "Ketone bodies are formed in the liver from acetyl-CoA when:",
   "options": [
-   "Insulin levels are high",
    "Glucose is abundant",
+   "Insulin levels are high",
    "Oxaloacetate is depleted",
    "Fatty acid synthesis is active"
   ],
@@ -5398,10 +5398,10 @@
   "difficulty": "medium",
   "question": "Ribose-5-phosphate for nucleotide synthesis comes mainly from:",
   "options": [
-   "Glycolysis directly",
-   "The pentose phosphate pathway",
    "The citric acid cycle in liver",
-   "Beta oxidation"
+   "The pentose phosphate pathway",
+   "Beta oxidation",
+   "Glycolysis directly"
   ],
   "answer_index": 1,
   "explanation": "Oxidative and nonoxidative phases of the pathway generate the ribose needed for PRPP.",
@@ -5415,9 +5415,9 @@
   "question": "Deoxyribonucleotides for DNA synthesis are produced mainly during:",
   "options": [
    "The S phase",
-   "The G1 phase",
    "The G2 phase",
-   "Mitosis"
+   "Mitosis",
+   "The G1 phase"
   ],
   "answer_index": 0,
   "explanation": "Ribonucleotide reductase activity rises in preparation for genome duplication.",
@@ -5430,9 +5430,9 @@
   "difficulty": "medium",
   "question": "A high ATP to AMP ratio in a cell indicates that:",
   "options": [
-   "The cell is synthesizing DNA",
    "The cell is dividing",
    "Energy is depleted and catabolism should increase",
+   "The cell is synthesizing DNA",
    "Energy is abundant"
   ],
   "answer_index": 3,
@@ -5447,8 +5447,8 @@
   "question": "The purine nucleotide cycle in skeletal muscle functions to:",
   "options": [
    "Replenish the cycle",
-   "Produce urea",
    "Store creatine",
+   "Produce urea",
    "Synthesize fatty acids"
   ],
   "answer_index": 0,
@@ -5463,9 +5463,9 @@
   "question": "In Lesch-Nyhan syndrome, purine overproduction occurs because:",
   "options": [
    "Loss of salvage feedback",
+   "Adenosine deaminase is absent",
    "Uricase is induced",
-   "Xanthine oxidase is overactive",
-   "Adenosine deaminase is absent"
+   "Xanthine oxidase is overactive"
   ],
   "answer_index": 0,
   "explanation": "Without the salvage enzyme, PRPP is not consumed and drives de novo synthesis, raising uric acid production.",
@@ -5495,9 +5495,9 @@
   "question": "The Warburg effect describes the observation that cancer cells:",
   "options": [
    "Lactate even with oxygen",
+   "Oxidize fatty acids",
    "Produce no ATP",
-   "Do not use glucose",
-   "Oxidize fatty acids"
+   "Do not use glucose"
   ],
   "answer_index": 0,
   "explanation": "Aerobic glycolysis supports rapid biosynthesis and provides intermediates for nucleotide and lipid synthesis.",
@@ -5510,9 +5510,9 @@
   "difficulty": "hard",
   "question": "Thymidylate synthesis is a target in cancer chemotherapy because:",
   "options": [
+   "It blocks fatty acid synthesis",
    "It inhibits the urea cycle",
    "Thymidine is needed for RNA synthesis",
-   "It blocks fatty acid synthesis",
    "Dividing cells need thymidine"
   ],
   "answer_index": 3,
@@ -5526,9 +5526,9 @@
   "difficulty": "hard",
   "question": "The availability of PRPP influences both purine and pyrimidine synthesis because PRPP is:",
   "options": [
-   "An enzyme inhibitor",
    "A product of purine degradation",
    "A pyrimidine base",
+   "An enzyme inhibitor",
    "The activated ribose donor"
   ],
   "answer_index": 3,
@@ -5543,8 +5543,8 @@
   "question": "During starvation, gluconeogenesis is sustained mainly by:",
   "options": [
    "Amino acids, glycerol and lactate",
-   "Ketone bodies converted to glucose",
    "Fatty acids converted to glucose",
+   "Ketone bodies converted to glucose",
    "Muscle glycogen"
   ],
   "answer_index": 0,
@@ -5558,10 +5558,10 @@
   "difficulty": "hard",
   "question": "Which response is produced by insulin?",
   "options": [
+   "Breakdown of liver glycogen",
    "Activation of hormone-sensitive lipase",
-   "Stimulation of hepatic glucose output",
    "Increased glucose uptake in muscle",
-   "Breakdown of liver glycogen"
+   "Stimulation of hepatic glucose output"
   ],
   "answer_index": 2,
   "explanation": "Insulin promotes uptake and storage and suppresses hepatic output.",
@@ -5574,10 +5574,10 @@
   "difficulty": "hard",
   "question": "A defect in the enzyme xanthine oxidase would be expected to cause:",
   "options": [
-   "Excess urea production",
+   "Absent purine synthesis",
    "Hypoxanthine accumulates",
-   "High uric acid with low xanthine",
-   "Absent purine synthesis"
+   "Excess urea production",
+   "High uric acid with low xanthine"
   ],
   "answer_index": 1,
   "explanation": "Because the enzyme carries out the last two steps of purine catabolism, its precursors accumulate and urate falls.",
@@ -5591,9 +5591,9 @@
   "question": "The energy charge of a cell is calculated from the relative concentrations of:",
   "options": [
    "ATP, ADP and AMP",
-   "NADH and NAD",
    "Pyruvate and acetyl-CoA",
-   "Glucose and lactate"
+   "Glucose and lactate",
+   "NADH and NAD"
   ],
   "answer_index": 0,
   "explanation": "The ratio reflects the balance between energy supply and demand and regulates key metabolic enzymes.",
@@ -5606,9 +5606,9 @@
   "difficulty": "easy",
   "question": "The fat soluble vitamins are:",
   "options": [
-   "C, D, E and K",
-   "A, B, C and D",
    "B and C",
+   "A, B, C and D",
+   "C, D, E and K",
    "A, D, E and K"
   ],
   "answer_index": 3,
@@ -5622,9 +5622,9 @@
   "difficulty": "easy",
   "question": "Vitamin C deficiency causes:",
   "options": [
-   "Rickets",
-   "Scurvy",
    "Beriberi",
+   "Scurvy",
+   "Rickets",
    "Pellagra"
   ],
   "answer_index": 1,
@@ -5638,9 +5638,9 @@
   "difficulty": "easy",
   "question": "Thiamine deficiency classically causes:",
   "options": [
+   "Rickets",
    "Scurvy",
    "Night blindness",
-   "Rickets",
    "Beriberi"
   ],
   "answer_index": 3,
@@ -5655,9 +5655,9 @@
   "question": "Niacin deficiency causes:",
   "options": [
    "Pellagra",
-   "Scurvy",
    "Haemophilia",
-   "Beriberi"
+   "Beriberi",
+   "Scurvy"
   ],
   "answer_index": 0,
   "explanation": "The classic picture involves dermatitis, diarrhoea and dementia.",
@@ -5671,9 +5671,9 @@
   "question": "Vitamin A deficiency leads to:",
   "options": [
    "Night blindness",
-   "Bleeding tendency",
    "Haemolysis",
-   "Rickets"
+   "Rickets",
+   "Bleeding tendency"
   ],
   "answer_index": 0,
   "explanation": "Retinal is required for the visual pigment rhodopsin, so dim light vision fails first.",
@@ -5687,9 +5687,9 @@
   "question": "Vitamin D deficiency in children causes:",
   "options": [
    "Pellagra",
-   "Scurvy",
+   "Beriberi",
    "Rickets",
-   "Beriberi"
+   "Scurvy"
   ],
   "answer_index": 2,
   "explanation": "Defective mineralisation of growing bone produces soft, deformed bones.",
@@ -5704,8 +5704,8 @@
   "options": [
    "Collagen",
    "Clotting factors",
-   "Thyroid hormones",
-   "Haemoglobin"
+   "Haemoglobin",
+   "Thyroid hormones"
   ],
   "answer_index": 1,
   "explanation": "It is needed for the carboxylation of glutamate residues in clotting proteins.",
@@ -5718,10 +5718,10 @@
   "difficulty": "easy",
   "question": "Vitamin B12 deficiency causes:",
   "options": [
-   "Night blindness in adults",
    "Scurvy",
+   "Rickets",
    "Megaloblastic anaemia",
-   "Rickets"
+   "Night blindness in adults"
   ],
   "answer_index": 2,
   "explanation": "Impaired DNA synthesis in the bone marrow produces large, immature red cell precursors.",
@@ -5735,8 +5735,8 @@
   "question": "Folate deficiency causes:",
   "options": [
    "Osteomalacia",
-   "Night blindness in adults",
    "Bleeding gums",
+   "Night blindness in adults",
    "Megaloblastic anaemia"
   ],
   "answer_index": 3,
@@ -5751,9 +5751,9 @@
   "question": "Vitamin E acts mainly as:",
   "options": [
    "A visual pigment",
-   "A clotting factor",
+   "A coenzyme for carboxylases",
    "A membrane antioxidant",
-   "A coenzyme for carboxylases"
+   "A clotting factor"
   ],
   "answer_index": 2,
   "explanation": "It limits lipid peroxidation and so protects polyunsaturated fatty acids in membranes.",
@@ -5766,9 +5766,9 @@
   "difficulty": "easy",
   "question": "Vitamin B1 is also known as:",
   "options": [
-   "Cobalamin",
-   "Niacin",
    "Riboflavin",
+   "Niacin",
+   "Cobalamin",
    "Thiamine"
   ],
   "answer_index": 3,
@@ -5782,10 +5782,10 @@
   "difficulty": "easy",
   "question": "Vitamin B2 is also known as:",
   "options": [
-   "Pyridoxine",
    "Biotin",
+   "Thiamine",
    "Riboflavin",
-   "Thiamine"
+   "Pyridoxine"
   ],
   "answer_index": 2,
   "explanation": "Riboflavin is the precursor of the coenzymes FAD and FMN.",
@@ -5814,10 +5814,10 @@
   "difficulty": "easy",
   "question": "Vitamin C is required for the hydroxylation of proline and lysine in:",
   "options": [
+   "Insulin",
    "Haemoglobin",
-   "Bile acids",
    "Collagen",
-   "Insulin"
+   "Bile acids"
   ],
   "answer_index": 2,
   "explanation": "Without these hydroxylations collagen triple helices are unstable and connective tissue weakens.",
@@ -5831,9 +5831,9 @@
   "question": "The main mineral stored in bone is:",
   "options": [
    "Calcium phosphate",
-   "Iron sulphate",
+   "Sodium chloride",
    "Potassium chloride",
-   "Sodium chloride"
+   "Iron sulphate"
   ],
   "answer_index": 0,
   "explanation": "Calcium and phosphate form the mineral crystals that give bone its strength.",
@@ -5846,8 +5846,8 @@
   "difficulty": "easy",
   "question": "Iron is essential because it:",
   "options": [
-   "Is part of thyroid hormone",
    "Forms bone crystals",
+   "Is part of thyroid hormone",
    "Binds oxygen in haemoglobin",
    "Acts as an antioxidant vitamin"
   ],
@@ -5862,8 +5862,8 @@
   "difficulty": "easy",
   "question": "Iodine is required for the synthesis of:",
   "options": [
-   "Haemoglobin synthesis",
    "Insulin",
+   "Haemoglobin synthesis",
    "Collagen",
    "Thyroid hormones"
   ],
@@ -5879,9 +5879,9 @@
   "question": "Zinc acts in the body mainly as:",
   "options": [
    "A cofactor for enzymes",
+   "A clotting factor",
    "A visual pigment",
-   "A component of haemoglobin",
-   "A clotting factor"
+   "A component of haemoglobin"
   ],
   "answer_index": 0,
   "explanation": "Zinc supports the activity of a large number of enzymes and is important in growth and immunity.",
@@ -5894,10 +5894,10 @@
   "difficulty": "easy",
   "question": "Biotin functions as a coenzyme in:",
   "options": [
-   "Hydroxylation of proline",
+   "Decarboxylation of amino acids",
    "Carboxylation reactions",
-   "Transamination",
-   "Decarboxylation of amino acids"
+   "Hydroxylation of proline",
+   "Transamination"
   ],
   "answer_index": 1,
   "explanation": "Biotin carries activated carbon dioxide for carboxylase enzymes.",
@@ -5926,9 +5926,9 @@
   "difficulty": "medium",
   "question": "Thiamine pyrophosphate is a coenzyme for:",
   "options": [
-   "Carboxylases",
-   "Two dehydrogenases",
    "Transaminases",
+   "Two dehydrogenases",
+   "Carboxylases",
    "Dehydrogenases using FAD"
   ],
   "answer_index": 1,
@@ -5943,8 +5943,8 @@
   "question": "Niacin is the precursor of the coenzymes:",
   "options": [
    "NAD and NADP",
-   "Coenzyme A",
    "FAD and FMN",
+   "Coenzyme A",
    "Thiamine pyrophosphate"
   ],
   "answer_index": 0,
@@ -5958,9 +5958,9 @@
   "difficulty": "medium",
   "question": "Riboflavin is the precursor of:",
   "options": [
-   "Pyridoxal phosphate",
    "Tetrahydrofolate",
    "NAD and NADP",
+   "Pyridoxal phosphate",
    "FAD and FMN"
   ],
   "answer_index": 3,
@@ -5976,8 +5976,8 @@
   "options": [
    "Thiamine pyrophosphate",
    "Coenzyme A",
-   "Tetrahydrofolate",
-   "Biotin"
+   "Biotin",
+   "Tetrahydrofolate"
   ],
   "answer_index": 1,
   "explanation": "Coenzyme A carries acyl groups, including acetyl groups, into many metabolic reactions.",
@@ -5990,10 +5990,10 @@
   "difficulty": "medium",
   "question": "Pyridoxal phosphate is the coenzyme for:",
   "options": [
-   "Reduction of ribonucleotides",
+   "Hydroxylation of proline",
    "Carboxylation reactions",
    "Transamination reactions",
-   "Hydroxylation of proline"
+   "Reduction of ribonucleotides"
   ],
   "answer_index": 2,
   "explanation": "It forms a Schiff base with amino acids and allows the amino group to be transferred to a keto acid.",
@@ -6006,9 +6006,9 @@
   "difficulty": "medium",
   "question": "Vitamin B12 is required by the enzyme:",
   "options": [
-   "Xanthine oxidase in liver",
-   "Hexokinase",
    "Pyruvate kinase",
+   "Hexokinase",
+   "Xanthine oxidase in liver",
    "Methylmalonyl-CoA mutase"
   ],
   "answer_index": 3,
@@ -6022,9 +6022,9 @@
   "difficulty": "medium",
   "question": "Tetrahydrofolate is important because it:",
   "options": [
-   "Binds calcium",
-   "Transfers electrons to oxygen",
    "Carries acyl groups",
+   "Transfers electrons to oxygen",
+   "Binds calcium",
    "It carries one carbon units"
   ],
   "answer_index": 3,
@@ -6040,8 +6040,8 @@
   "options": [
    "Carboxylation of glutamate",
    "Glycosylation of asparagine",
-   "Phosphorylation of serine residues",
-   "Hydroxylation of proline"
+   "Hydroxylation of proline",
+   "Phosphorylation of serine residues"
   ],
   "answer_index": 0,
   "explanation": "The extra carboxyl groups allow the proteins to bind calcium and assemble on phospholipid surfaces.",
@@ -6054,10 +6054,10 @@
   "difficulty": "medium",
   "question": "The active hormonal form of vitamin D is:",
   "options": [
-   "Ergocalciferol",
    "Retinol",
+   "Cholecalciferol",
    "Calcitriol",
-   "Cholecalciferol"
+   "Ergocalciferol"
   ],
   "answer_index": 2,
   "explanation": "Hydroxylation in the liver and kidney produces calcitriol, which acts on intestine, bone and kidney.",
@@ -6072,8 +6072,8 @@
   "options": [
    "Retinoic acid in the rod cells",
    "Retinal in rhodopsin",
-   "A coenzyme for transaminases",
-   "Beta carotene in the lens"
+   "Beta carotene in the lens",
+   "A coenzyme for transaminases"
   ],
   "answer_index": 1,
   "explanation": "Light isomerizes retinal and triggers the nerve signal, so deficiency impairs dim light vision.",
@@ -6087,9 +6087,9 @@
   "question": "Vitamin C supports collagen synthesis because it:",
   "options": [
    "It keeps iron in the ferrous state",
-   "Supplies sulphur for cross links",
    "Provides the peptide backbone",
-   "Acts as a coenzyme for glycosylation"
+   "Acts as a coenzyme for glycosylation",
+   "Supplies sulphur for cross links"
   ],
   "answer_index": 0,
   "explanation": "The hydroxylase enzymes require reduced iron, which ascorbate regenerates.",
@@ -6102,10 +6102,10 @@
   "difficulty": "medium",
   "question": "Vitamin C enhances the absorption of:",
   "options": [
-   "Vitamin A",
    "Phosphate in the gut",
+   "Vitamin A in the gut",
    "Non-haem iron",
-   "Vitamin A in the gut"
+   "Vitamin A"
   ],
   "answer_index": 2,
   "explanation": "Ascorbate reduces ferric iron to the ferrous form, which is absorbed more efficiently.",
@@ -6119,9 +6119,9 @@
   "question": "Selenium is required for the activity of:",
   "options": [
    "Glutathione peroxidase",
+   "Carbonic anhydrase",
    "Alcohol dehydrogenase in liver",
-   "Cytochrome oxidase",
-   "Carbonic anhydrase"
+   "Cytochrome oxidase"
   ],
   "answer_index": 0,
   "explanation": "The enzyme uses selenium to reduce peroxides and protect cells from oxidative damage.",
@@ -6134,9 +6134,9 @@
   "difficulty": "medium",
   "question": "Magnesium is important in energy metabolism because it:",
   "options": [
+   "Binds oxygen",
    "Forms bone crystals",
    "Is part of haemoglobin",
-   "Binds oxygen",
    "It complexes ATP"
   ],
   "answer_index": 3,
@@ -6166,7 +6166,7 @@
   "difficulty": "medium",
   "question": "Fluoride helps prevent dental caries mainly by:",
   "options": [
-   "Killing all oral bacteria",
+   "Killing the oral bacteria",
    "Forming fluorapatite in enamel",
    "Increasing saliva calcium",
    "Blocking sugar absorption"
@@ -6182,9 +6182,9 @@
   "difficulty": "medium",
   "question": "A deficiency of vitamin B6 may affect neurotransmitter synthesis because pyridoxal phosphate is needed for:",
   "options": [
-   "Synthesis of cholesterol",
    "Formation of urea",
    "Beta oxidation of fatty acids",
+   "Synthesis of cholesterol",
    "Amino acid decarboxylation"
   ],
   "answer_index": 3,
@@ -6198,9 +6198,9 @@
   "difficulty": "medium",
   "question": "Vitamin E and vitamin C act together because vitamin C:",
   "options": [
-   "Carries vitamin E in blood",
-   "It regenerates vitamin E",
    "Converts vitamin E to a hormone",
+   "It regenerates vitamin E",
+   "Carries vitamin E in blood",
    "Blocks vitamin E absorption"
   ],
   "answer_index": 1,
@@ -6231,9 +6231,9 @@
   "question": "Iron deficiency anaemia is characterized by:",
   "options": [
    "Microcytic hypochromic red cells",
-   "Spherocytes",
+   "Macrocytic red cells",
    "Normal red cells with low platelets",
-   "Macrocytic red cells"
+   "Spherocytes"
   ],
   "answer_index": 0,
   "explanation": "Without enough iron for haem synthesis, red cell precursors divide more times and become small and pale.",
@@ -6246,10 +6246,10 @@
   "difficulty": "hard",
   "question": "Treating vitamin B12 deficiency with folate alone is dangerous because:",
   "options": [
-   "It causes haemolysis",
+   "Folate destroys vitamin B12",
    "Nerve damage progresses",
-   "It blocks iron absorption",
-   "Folate destroys vitamin B12"
+   "It causes haemolysis",
+   "It blocks iron absorption"
   ],
   "answer_index": 1,
   "explanation": "Folate can correct the megaloblastic picture without correcting the underlying nerve damage.",
@@ -6279,9 +6279,9 @@
   "question": "Vitamin B12 absorption requires:",
   "options": [
    "Intrinsic factor",
-   "Pancreatic amylase",
    "Calcium binding protein",
-   "Bile salts"
+   "Bile salts",
+   "Pancreatic amylase"
   ],
   "answer_index": 0,
   "explanation": "The intrinsic factor cobalamin complex is absorbed in the ileum, so loss of intrinsic factor causes deficiency.",
@@ -6294,8 +6294,8 @@
   "difficulty": "hard",
   "question": "Wernicke encephalopathy results from thiamine deficiency because thiamine pyrophosphate is needed for:",
   "options": [
-   "Purine salvage",
    "Fatty acid synthesis",
+   "Purine salvage",
    "Glucose oxidation",
    "Urea formation"
   ],
@@ -6310,9 +6310,9 @@
   "difficulty": "hard",
   "question": "Niacin can be synthesized in the body from:",
   "options": [
-   "Lysine",
-   "Tryptophan",
    "Tyrosine",
+   "Tryptophan",
+   "Lysine",
    "Methionine"
   ],
   "answer_index": 1,
@@ -6326,10 +6326,10 @@
   "difficulty": "hard",
   "question": "Hypervitaminosis A is a risk because vitamin A is:",
   "options": [
-   "Not absorbed with fat",
-   "It is stored in the liver",
    "Synthesized in the skin",
-   "Excreted rapidly in urine"
+   "It is stored in the liver",
+   "Excreted rapidly in urine",
+   "Not absorbed with fat"
   ],
   "answer_index": 1,
   "explanation": "The fat soluble vitamin accumulates in body stores, so excessive intake can cause toxicity.",
@@ -6342,9 +6342,9 @@
   "difficulty": "hard",
   "question": "Newborns are given vitamin K after birth because:",
   "options": [
-   "They lack vitamin K dependent enzymes",
-   "Placental transfer is poor",
    "Their livers does not store iron",
+   "Placental transfer is poor",
+   "They lack vitamin K dependent enzymes",
    "Breast milk contains inhibitors of clotting"
   ],
   "answer_index": 1,
@@ -6391,9 +6391,9 @@
   "question": "A high intake of zinc can interfere with copper status because zinc:",
   "options": [
    "It blocks copper absorption",
-   "Converts copper to a toxic form",
+   "Destroys copper in the liver",
    "Increases urinary copper loss",
-   "Destroys copper in the liver"
+   "Converts copper to a toxic form"
   ],
   "answer_index": 0,
   "explanation": "Competition at the intestine reduces copper uptake, so prolonged excess zinc can lead to copper deficiency.",
@@ -6406,10 +6406,10 @@
   "difficulty": "easy",
   "question": "DNA replication is described as semi-conservative because:",
   "options": [
-   "New DNA is made of RNA",
+   "Both parental strands stay together",
    "One strand is copied",
    "One parental strand is kept",
-   "Both parental strands stay together"
+   "New DNA is made of RNA"
   ],
   "answer_index": 2,
   "explanation": "Each new double helix contains one old strand and one newly synthesized strand.",
@@ -6438,9 +6438,9 @@
   "difficulty": "easy",
   "question": "DNA polymerase synthesizes new DNA in which direction?",
   "options": [
-   "Both directions at once",
-   "Five prime to three prime",
    "Three prime to five prime",
+   "Five prime to three prime",
+   "Both directions at once",
    "It does not have a direction"
   ],
   "answer_index": 1,
@@ -6455,8 +6455,8 @@
   "question": "DNA ligase functions to:",
   "options": [
    "Join Okazaki fragments",
-   "Synthesize RNA primers",
    "Unwind the helix",
+   "Synthesize RNA primers",
    "Proofread the new strand"
   ],
   "answer_index": 0,
@@ -6486,9 +6486,9 @@
   "difficulty": "easy",
   "question": "Transcription is the process of:",
   "options": [
-   "Synthesizing protein from mRNA",
    "Copying DNA before division",
    "Synthesizing DNA from RNA",
+   "Synthesizing protein from mRNA",
    "RNA from a DNA template"
   ],
   "answer_index": 3,
@@ -6518,10 +6518,10 @@
   "difficulty": "easy",
   "question": "A codon consists of:",
   "options": [
-   "Four bases of DNA",
-   "Three bases",
    "Two bases of tRNA",
-   "One base of mRNA"
+   "Three bases",
+   "One base of mRNA",
+   "Four bases of DNA"
   ],
   "answer_index": 1,
   "explanation": "Each codon specifies one amino acid or a stop signal.",
@@ -6550,8 +6550,8 @@
   "difficulty": "easy",
   "question": "Which of the following is a stop codon?",
   "options": [
-   "AUG",
    "GGA",
+   "AUG",
    "CAA",
    "UGA"
   ],
@@ -6567,9 +6567,9 @@
   "question": "The molecule that carries the genetic message from DNA to the ribosome is:",
   "options": [
    "DNA polymerase",
-   "Ribosomal RNA",
+   "Transfer RNA",
    "Messenger RNA",
-   "Transfer RNA"
+   "Ribosomal RNA"
   ],
   "answer_index": 2,
   "explanation": "mRNA is a working copy of a gene that the ribosome can read.",
@@ -6582,9 +6582,9 @@
   "difficulty": "easy",
   "question": "Transfer RNA functions to:",
   "options": [
-   "Copy the DNA template",
-   "Form the ribosome core",
    "Carry the genetic message",
+   "Form the ribosome core",
+   "Copy the DNA template",
    "Deliver amino acids"
   ],
   "answer_index": 3,
@@ -6599,8 +6599,8 @@
   "question": "Translation takes place on:",
   "options": [
    "The nuclear membrane",
-   "Lysosomes",
    "The Golgi apparatus",
+   "Lysosomes",
    "Ribosomes"
   ],
   "answer_index": 3,
@@ -6614,8 +6614,8 @@
   "difficulty": "easy",
   "question": "The genetic code is described as degenerate because:",
   "options": [
-   "Codons overlap",
    "Some codons code for two amino acids",
+   "Codons overlap",
    "It differs between tissues",
    "One amino acid has several codons"
   ],
@@ -6630,8 +6630,8 @@
   "difficulty": "easy",
   "question": "A mutation is best defined as:",
   "options": [
-   "A change in enzyme activity",
    "A change in protein shape",
+   "A change in enzyme activity",
    "A change in the DNA sequence",
    "A change in cell size"
   ],
@@ -6646,9 +6646,9 @@
   "difficulty": "easy",
   "question": "The substitution of one base for another in DNA is called a:",
   "options": [
-   "Deletion",
    "Inversion",
    "Frameshift mutation",
+   "Deletion",
    "Point mutation"
   ],
   "answer_index": 3,
@@ -6664,8 +6664,8 @@
   "options": [
    "No change in the protein",
    "A frameshift mutation",
-   "A silent mutation",
-   "Duplication of the chromosome"
+   "Duplication of the chromosome",
+   "A silent mutation"
   ],
   "answer_index": 1,
   "explanation": "Shifting the reading frame changes every codon downstream and usually destroys protein function.",
@@ -6694,10 +6694,10 @@
   "difficulty": "easy",
   "question": "The nucleotides in a single DNA strand are linked by:",
   "options": [
+   "Hydrogen bonds",
    "Peptide bonds",
-   "Glycosidic bonds in sugars",
    "Phosphodiester bonds",
-   "Hydrogen bonds"
+   "Glycosidic bonds in sugars"
   ],
   "answer_index": 2,
   "explanation": "The phosphate of one nucleotide is joined to the sugar of the next, forming the backbone of the strand.",
@@ -6712,8 +6712,8 @@
   "options": [
    "Protein to RNA to DNA",
    "DNA to RNA to protein",
-   "Protein to DNA to RNA",
-   "RNA to DNA to lipid"
+   "RNA to DNA to lipid",
+   "Protein to DNA to RNA"
   ],
   "answer_index": 1,
   "explanation": "Genetic information is copied to RNA and then translated into protein, with exceptions such as reverse transcription.",
@@ -6726,8 +6726,8 @@
   "difficulty": "medium",
   "question": "The proofreading activity of DNA polymerase removes:",
   "options": [
-   "Supercoils in the helix",
    "RNA primers",
+   "Supercoils in the helix",
    "Mispairing at the 3 prime end",
    "Damaged bases anywhere in the genome"
   ],
@@ -6743,8 +6743,8 @@
   "question": "Topoisomerase enzymes are needed during replication because:",
   "options": [
    "They relieve supercoiling",
-   "They join Okazaki fragments",
    "They methylate DNA",
+   "They join Okazaki fragments",
    "They synthesize primers"
   ],
   "answer_index": 0,
@@ -6759,8 +6759,8 @@
   "question": "The lagging strand is synthesized discontinuously because:",
   "options": [
    "The lagging strand has no primer",
-   "Ligase acts on the leading strand",
    "The template is single stranded",
+   "Ligase acts on the leading strand",
    "Polymerase works only 5 to 3"
   ],
   "answer_index": 3,
@@ -6775,9 +6775,9 @@
   "question": "Telomeres are important because they:",
   "options": [
    "They cap chromosome ends",
-   "Encode most cellular proteins",
    "Serve as promoters",
-   "Join Okazaki fragments"
+   "Join Okazaki fragments",
+   "Encode most cellular proteins"
   ],
   "answer_index": 0,
   "explanation": "Repetitive end sequences cap the chromosome and are maintained by telomerase in some cells.",
@@ -6790,10 +6790,10 @@
   "difficulty": "medium",
   "question": "Reverse transcriptase synthesizes:",
   "options": [
-   "Protein from mRNA",
    "RNA from an RNA template",
+   "RNA from a DNA template",
    "DNA from an RNA template",
-   "RNA from a DNA template"
+   "Protein from mRNA"
   ],
   "answer_index": 2,
   "explanation": "The enzyme is used by retroviruses and is a standard tool in molecular biology.",
@@ -6808,8 +6808,8 @@
   "options": [
    "A five prime cap",
    "A poly-A tail",
-   "A signal peptide",
-   "An intron"
+   "An intron",
+   "A signal peptide"
   ],
   "answer_index": 1,
   "explanation": "The poly-A tail is added after transcription and protects the message.",
@@ -6822,10 +6822,10 @@
   "difficulty": "medium",
   "question": "Within a eukaryotic gene, introns are:",
   "options": [
-   "The ends of the chromosome",
+   "Sequences that code for protein",
    "Regions that bind ribosomes",
    "Non coding sequences",
-   "Sequences that code for protein"
+   "The ends of the chromosome"
   ],
   "answer_index": 2,
   "explanation": "They are transcribed but spliced out so that only exons remain in the mature message.",
@@ -6840,8 +6840,8 @@
   "options": [
    "Replicate faster",
    "Different protein variants",
-   "Change its chromosome location",
-   "Repair DNA"
+   "Repair DNA",
+   "Change its chromosome location"
   ],
   "answer_index": 1,
   "explanation": "Different exon combinations generate protein diversity from a limited number of genes.",
@@ -6854,10 +6854,10 @@
   "difficulty": "medium",
   "question": "Peptide bonds in the growing protein chain are formed by:",
   "options": [
-   "RNA polymerase",
+   "DNA polymerase",
    "Ribosomal RNA catalysis",
    "Aminoacyl tRNA synthetase",
-   "DNA polymerase"
+   "RNA polymerase"
   ],
   "answer_index": 1,
   "explanation": "The catalytic site lies in the large ribosomal subunit and is made of RNA rather than protein.",
@@ -6870,10 +6870,10 @@
   "difficulty": "medium",
   "question": "Aminoacyl tRNA synthetases are important because they:",
   "options": [
-   "Splice introns",
+   "Form the peptide bond",
    "They charge tRNA",
-   "Unwind DNA",
-   "Form the peptide bond"
+   "Splice introns",
+   "Unwind DNA"
   ],
   "answer_index": 1,
   "explanation": "Their specificity establishes the accuracy of translation, since the ribosome only reads codon-anticodon pairing.",
@@ -6886,10 +6886,10 @@
   "difficulty": "medium",
   "question": "Release factors terminate translation by:",
   "options": [
-   "Removing the poly-A tail",
    "Unwinding the DNA",
+   "Cutting the mRNA cap",
    "They read stop codons",
-   "Cutting the mRNA cap"
+   "Removing the poly-A tail"
   ],
   "answer_index": 2,
   "explanation": "They trigger hydrolysis of the completed peptide from its tRNA and disassembly of the ribosome.",
@@ -6902,9 +6902,9 @@
   "difficulty": "medium",
   "question": "A silent mutation is one that:",
   "options": [
-   "Shifts the reading frame",
    "Duplicates a chromosome",
    "Creates a stop codon",
+   "Shifts the reading frame",
    "No amino acid change"
   ],
   "answer_index": 3,
@@ -6918,9 +6918,9 @@
   "difficulty": "medium",
   "question": "A nonsense mutation produces:",
   "options": [
-   "No change in the protein",
    "A longer protein",
    "A different amino acid at one position",
+   "No change in the protein",
    "A premature stop codon"
   ],
   "answer_index": 3,
@@ -6936,8 +6936,8 @@
   "options": [
    "A premature stop codon",
    "One substitution",
-   "No change in the protein",
-   "A frameshift"
+   "A frameshift",
+   "No change in the protein"
   ],
   "answer_index": 1,
   "explanation": "The codon now specifies a different amino acid, which may or may not affect function.",
@@ -6982,10 +6982,10 @@
   "difficulty": "medium",
   "question": "In bacteria, an operon consists of:",
   "options": [
-   "A protein that binds RNA",
-   "Genes transcribed together",
    "A type of chromosome",
-   "A single gene with many introns"
+   "Genes transcribed together",
+   "A single gene with many introns",
+   "A protein that binds RNA"
   ],
   "answer_index": 1,
   "explanation": "The genes share one promoter and are regulated as a unit, as in bacterial sugar metabolism.",
@@ -6999,8 +6999,8 @@
   "question": "DNA methylation usually affects gene expression by:",
   "options": [
    "It silences transcription",
-   "Increasing transcription",
    "Removing introns",
+   "Increasing transcription",
    "Changing the coding sequence"
   ],
   "answer_index": 0,
@@ -7032,8 +7032,8 @@
   "options": [
    "In the nucleus on ribosomes",
    "In the cytoplasm",
-   "On the cell membrane",
-   "In mitochondria"
+   "In mitochondria",
+   "On the cell membrane"
   ],
   "answer_index": 1,
   "explanation": "The nuclear envelope separates the two processes, and mRNA is exported after processing.",
@@ -7048,8 +7048,8 @@
   "options": [
    "It cannot start synthesis itself",
    "Works faster on the leading strand",
-   "Does not use deoxyribonucleotides",
-   "Requires two primers per fragment"
+   "Requires two primers per fragment",
+   "Does not use deoxyribonucleotides"
   ],
   "answer_index": 0,
   "explanation": "The enzyme extends a primer in one direction only, so the opposite template is copied in short pieces.",
@@ -7063,9 +7063,9 @@
   "question": "A defect in nucleotide excision repair causes:",
   "options": [
    "Xeroderma pigmentosum",
-   "Cystic fibrosis of the lung",
    "Phenylketonuria",
-   "Sickle cell anaemia"
+   "Sickle cell anaemia",
+   "Cystic fibrosis of the lung"
   ],
   "answer_index": 0,
   "explanation": "Unrepaired ultraviolet damage causes mutations and skin cancer at an early age.",
@@ -7143,9 +7143,9 @@
   "question": "Induction of the lac operon occurs when:",
   "options": [
    "Lactose is present and glucose is absent",
-   "Neither sugar is present",
+   "Glucose is present and lactose is absent",
    "Both glucose and lactose are present",
-   "Glucose is present and lactose is absent"
+   "Neither sugar is present"
   ],
   "answer_index": 0,
   "explanation": "The inducer removes the repressor while low glucose raises cyclic AMP and activates the activator protein.",
@@ -7160,8 +7160,8 @@
   "options": [
    "Replication would stop",
    "The mutation rate would rise",
-   "Ligase would not function",
-   "RNA would be incorporated"
+   "RNA would be incorporated",
+   "Ligase would not function"
   ],
   "answer_index": 1,
   "explanation": "Replication errors would otherwise persist in both daughter molecules and accumulate over divisions.",
@@ -7175,9 +7175,9 @@
   "question": "Histone acetylation generally promotes transcription because it:",
   "options": [
    "It loosens chromatin",
-   "Adds methyl groups to DNA",
    "Removes exons",
-   "Cuts the DNA backbone"
+   "Cuts the DNA backbone",
+   "Adds methyl groups to DNA"
   ],
   "answer_index": 0,
   "explanation": "Neutralizing histone positive charges reduces their grip on DNA and opens the chromatin.",
@@ -7191,9 +7191,9 @@
   "question": "A frameshift mutation near the start of a gene is usually more damaging than a single missense change because it:",
   "options": [
    "Every codon downstream changes",
-   "Has no effect on protein length",
    "Affects the third base",
-   "Removes one amino acid"
+   "Removes one amino acid",
+   "Has no effect on protein length"
   ],
   "answer_index": 0,
   "explanation": "The reading frame is shifted, so the rest of the protein sequence is unrelated to the original.",
@@ -7222,8 +7222,8 @@
   "difficulty": "easy",
   "question": "Glucagon is secreted by:",
   "options": [
-   "The adrenal medulla",
    "Beta cells of the pancreatic islets",
+   "The adrenal medulla",
    "The thyroid gland",
    "Alpha cells of the islets"
   ],
@@ -7254,10 +7254,10 @@
   "difficulty": "easy",
   "question": "Glucagon raises blood glucose mainly by:",
   "options": [
-   "Reducing amino acid release",
+   "Increasing glucose uptake in muscle",
    "Inhibiting lipolysis",
    "Stimulating glycogenolysis",
-   "Increasing glucose uptake in muscle"
+   "Reducing amino acid release"
   ],
   "answer_index": 2,
   "explanation": "Its main target is the liver, where it mobilizes stored fuel.",
@@ -7271,8 +7271,8 @@
   "question": "Thyroid hormones mainly affect:",
   "options": [
    "The basal metabolic rate",
-   "Sodium reabsorption",
    "Blood calcium",
+   "Sodium reabsorption",
    "Water balance"
   ],
   "answer_index": 0,
@@ -7288,8 +7288,8 @@
   "options": [
    "Adrenal medulla",
    "Adrenal cortex",
-   "Pancreas",
-   "Thyroid gland"
+   "Thyroid gland",
+   "Pancreas"
   ],
   "answer_index": 1,
   "explanation": "It is the main glucocorticoid of the adrenal cortex.",
@@ -7302,9 +7302,9 @@
   "difficulty": "easy",
   "question": "Aldosterone regulates:",
   "options": [
-   "Blood glucose",
-   "Sodium retention",
    "Blood calcium",
+   "Sodium retention",
+   "Blood glucose",
    "Body temperature"
   ],
   "answer_index": 1,
@@ -7319,9 +7319,9 @@
   "question": "Antidiuretic hormone increases:",
   "options": [
    "Sodium excretion",
-   "Calcium excretion",
+   "Glucose reabsorption",
    "Water reabsorption",
-   "Glucose reabsorption"
+   "Calcium excretion"
   ],
   "answer_index": 2,
   "explanation": "It makes the collecting duct more permeable to water, so urine becomes concentrated.",
@@ -7334,9 +7334,9 @@
   "difficulty": "easy",
   "question": "Parathyroid hormone acts to:",
   "options": [
-   "Lower blood glucose",
    "Raise blood potassium",
    "Lower blood calcium",
+   "Lower blood glucose",
    "Raise blood calcium"
   ],
   "answer_index": 3,
@@ -7350,9 +7350,9 @@
   "difficulty": "easy",
   "question": "Calcitonin acts to:",
   "options": [
-   "Raise blood glucose",
    "Increase water reabsorption",
    "Raise blood calcium",
+   "Raise blood glucose",
    "Lower blood calcium"
   ],
   "answer_index": 3,
@@ -7366,10 +7366,10 @@
   "difficulty": "easy",
   "question": "Adrenaline is secreted by the:",
   "options": [
-   "Anterior pituitary",
    "Thyroid",
+   "Adrenal cortex",
    "Adrenal medulla",
-   "Adrenal cortex"
+   "Anterior pituitary"
   ],
   "answer_index": 2,
   "explanation": "The medulla releases catecholamines as part of the acute stress response.",
@@ -7382,10 +7382,10 @@
   "difficulty": "easy",
   "question": "Growth hormone is secreted by the:",
   "options": [
-   "Pancreas",
-   "Anterior pituitary",
    "Adrenal cortex",
-   "Posterior pituitary"
+   "Anterior pituitary",
+   "Posterior pituitary",
+   "Pancreas"
   ],
   "answer_index": 1,
   "explanation": "It promotes growth of tissues and influences protein, fat and carbohydrate metabolism.",
@@ -7398,9 +7398,9 @@
   "difficulty": "easy",
   "question": "Thyroid stimulating hormone is produced by the:",
   "options": [
-   "Thyroid gland",
-   "Anterior pituitary",
    "Adrenal cortex",
+   "Anterior pituitary",
+   "Thyroid gland",
    "The hypothalamus"
   ],
   "answer_index": 1,
@@ -7414,9 +7414,9 @@
   "difficulty": "easy",
   "question": "Adrenocorticotropic hormone stimulates:",
   "options": [
-   "The kidney to retain water",
    "The pancreas to release insulin",
    "The thyroid to release thyroxine",
+   "The kidney to retain water",
    "Cortisol release"
   ],
   "answer_index": 3,
@@ -7431,9 +7431,9 @@
   "question": "Insulin is chemically classified as:",
   "options": [
    "A fatty acid derivative",
-   "An amino acid derivative",
+   "A steroid hormone",
    "A polypeptide hormone",
-   "A steroid hormone"
+   "An amino acid derivative"
   ],
   "answer_index": 2,
   "explanation": "It is a small protein made of two chains linked by disulphide bonds.",
@@ -7446,10 +7446,10 @@
   "difficulty": "easy",
   "question": "Steroid hormones usually act by:",
   "options": [
-   "Entering the nucleus of bacteria",
+   "Binding surface receptors and making cyclic AMP",
    "Binding intracellular receptors",
    "Acting as enzymes in plasma",
-   "Binding surface receptors and making cyclic AMP"
+   "Entering the nucleus of bacteria"
   ],
   "answer_index": 1,
   "explanation": "Being lipid soluble, they cross the membrane and the receptor hormone complex acts as a transcription factor.",
@@ -7464,8 +7464,8 @@
   "options": [
    "Persistent hypoglycaemia at rest",
    "Persistent hyperglycaemia",
-   "High blood potassium",
-   "Low blood calcium"
+   "Low blood calcium",
+   "High blood potassium"
   ],
   "answer_index": 1,
   "explanation": "The diagnosis rests on raised glucose levels in blood.",
@@ -7479,9 +7479,9 @@
   "question": "Type 1 diabetes mellitus is due to:",
   "options": [
    "Beta cell destruction",
-   "Excess glucagon",
    "Renal loss of glucose",
-   "Insulin resistance with high insulin levels"
+   "Insulin resistance with high insulin levels",
+   "Excess glucagon"
   ],
   "answer_index": 0,
   "explanation": "Without beta cells the person needs insulin replacement.",
@@ -7495,9 +7495,9 @@
   "question": "Type 2 diabetes mellitus is characterized mainly by:",
   "options": [
    "Insulin resistance",
-   "Excess cortisol",
    "Low glucagon",
-   "Complete absence of insulin"
+   "Complete absence of insulin",
+   "Excess cortisol"
   ],
   "answer_index": 0,
   "explanation": "Tissues respond poorly to insulin, and beta cell function declines over time.",
@@ -7511,9 +7511,9 @@
   "question": "The most abundant plasma protein is:",
   "options": [
    "Immunoglobulin G",
-   "Transferrin",
+   "Fibrinogen",
    "Albumin",
-   "Fibrinogen"
+   "Transferrin"
   ],
   "answer_index": 2,
   "explanation": "Albumin contributes most of the plasma protein mass and much of the oncotic pressure.",
@@ -7526,8 +7526,8 @@
   "difficulty": "medium",
   "question": "Insulin increases glucose uptake in muscle and fat by:",
   "options": [
-   "Inhibiting glycolysis",
    "Increasing glucose synthesis",
+   "Inhibiting glycolysis",
    "Blocking the insulin receptor",
    "Moving GLUT4 to the surface"
   ],
@@ -7542,8 +7542,8 @@
   "difficulty": "medium",
   "question": "Cortisol raises blood glucose mainly by:",
   "options": [
-   "Stimulating glycogen synthesis",
    "Increasing insulin release",
+   "Stimulating glycogen synthesis",
    "Increasing glucose uptake in muscle",
    "Stimulating hepatic gluconeogenesis"
   ],
@@ -7559,8 +7559,8 @@
   "question": "Catecholamines raise blood glucose by:",
   "options": [
    "Hepatic glycogenolysis",
-   "Increasing insulin secretion",
    "Inhibiting glucagon",
+   "Increasing insulin secretion",
    "Reducing lipolysis"
   ],
   "answer_index": 0,
@@ -7574,10 +7574,10 @@
   "difficulty": "medium",
   "question": "Thyroid hormones increase oxygen consumption because they:",
   "options": [
+   "Reduce heart rate",
    "Block the electron transport chain",
-   "Inhibit protein synthesis",
    "They raise sodium pump activity",
-   "Reduce heart rate"
+   "Inhibit protein synthesis"
   ],
   "answer_index": 2,
   "explanation": "Increased energy use raises heat production, which is why the hormones affect body temperature and weight.",
@@ -7639,9 +7639,9 @@
   "question": "Insulin shifts potassium into cells, which is why:",
   "options": [
    "They treat hyperkalaemia",
-   "Insulin has no effect on potassium",
+   "Insulin raises serum potassium",
    "Potassium is excreted in urine by insulin",
-   "Insulin raises serum potassium"
+   "Insulin has no effect on potassium"
   ],
   "answer_index": 0,
   "explanation": "Activation of the sodium potassium pump moves potassium intracellularly and lowers plasma levels.",
@@ -7654,10 +7654,10 @@
   "difficulty": "medium",
   "question": "Diabetic ketoacidosis develops because:",
   "options": [
-   "Glucose is overused by tissues",
-   "Insulin lack drives lipolysis",
    "Bicarbonate production increases",
-   "Insulin excess blocks ketogenesis"
+   "Insulin lack drives lipolysis",
+   "Insulin excess blocks ketogenesis",
+   "Glucose is overused by tissues"
   ],
   "answer_index": 1,
   "explanation": "The resulting acids lower blood pH and produce the characteristic clinical picture.",
@@ -7686,8 +7686,8 @@
   "difficulty": "medium",
   "question": "Glucose appears in the urine in diabetes because:",
   "options": [
-   "Albumin carries glucose into urine",
    "The kidney secretes glucose",
+   "Albumin carries glucose into urine",
    "Glucagon increases urine glucose",
    "Filtered load exceeds reabsorption"
   ],
@@ -7703,9 +7703,9 @@
   "question": "Raised serum alanine aminotransferase suggests:",
   "options": [
    "Bone disease",
-   "Renal failure",
+   "Muscle hypertrophy in athletes",
    "Hepatocellular injury",
-   "Muscle hypertrophy in athletes"
+   "Renal failure"
   ],
   "answer_index": 2,
   "explanation": "The enzyme is concentrated in hepatocytes and leaks into plasma when they are damaged.",
@@ -7718,10 +7718,10 @@
   "difficulty": "medium",
   "question": "Jaundice results from accumulation of:",
   "options": [
-   "Cholesterol",
+   "Creatinine",
    "Bilirubin",
-   "Urea",
-   "Creatinine"
+   "Cholesterol",
+   "Urea"
   ],
   "answer_index": 1,
   "explanation": "Yellow discolouration of skin and sclera appears when bilirubin levels rise.",
@@ -7735,9 +7735,9 @@
   "question": "Albumin is important for maintaining:",
   "options": [
    "Plasma oncotic pressure",
-   "Blood clotting",
    "Oxygen transport in blood",
-   "Blood pH of the plasma"
+   "Blood pH of the plasma",
+   "Blood clotting"
   ],
   "answer_index": 0,
   "explanation": "Its high concentration and small size hold water in the vascular space.",
@@ -7767,9 +7767,9 @@
   "question": "Low density lipoprotein is often called bad cholesterol because:",
   "options": [
    "High levels cause atherosclerosis",
-   "It contains no protein",
+   "It carries cholesterol away from tissues",
    "It is the smallest lipoprotein",
-   "It carries cholesterol away from tissues"
+   "It contains no protein"
   ],
   "answer_index": 0,
   "explanation": "It delivers cholesterol to arterial walls, where accumulation contributes to plaque formation.",
@@ -7783,8 +7783,8 @@
   "question": "High density lipoprotein is protective because it:",
   "options": [
    "Reverse cholesterol transport",
-   "Carries triglycerides from the gut",
    "Delivers cholesterol to arteries",
+   "Carries triglycerides from the gut",
    "Contains no protein"
   ],
   "answer_index": 0,
@@ -7799,9 +7799,9 @@
   "question": "Troponin is measured in suspected myocardial infarction because it:",
   "options": [
    "It leaks from the heart",
+   "Is produced by the kidney",
    "Indicates infection",
-   "Rises in liver disease",
-   "Is produced by the kidney"
+   "Rises in liver disease"
   ],
   "answer_index": 0,
   "explanation": "Its presence in blood reflects injury to cardiac muscle cells.",
@@ -7814,9 +7814,9 @@
   "difficulty": "medium",
   "question": "During the acute phase response, the liver increases synthesis of:",
   "options": [
-   "Haemoglobin in red cells",
-   "Albumin",
    "Insulin",
+   "Albumin",
+   "Haemoglobin in red cells",
    "C reactive protein"
   ],
   "answer_index": 3,
@@ -7830,10 +7830,10 @@
   "difficulty": "medium",
   "question": "Glucagon and insulin are described as opposing hormones because:",
   "options": [
+   "Both raise blood glucose",
    "Both lower blood glucose",
-   "They are made in the same cells",
    "One stores, one mobilizes",
-   "Both raise blood glucose"
+   "They are made in the same cells"
   ],
   "answer_index": 2,
   "explanation": "The balance between them sets the direction of fuel metabolism in the fed and fasted states.",
@@ -7846,10 +7846,10 @@
   "difficulty": "hard",
   "question": "In insulin deficiency, the counter-regulatory response increases:",
   "options": [
-   "Lipoprotein lipase activity",
+   "Insulin sensitivity",
    "Glycogen synthesis",
    "Glucagon and cortisol",
-   "Insulin sensitivity"
+   "Lipoprotein lipase activity"
   ],
   "answer_index": 2,
   "explanation": "The unopposed catabolic hormones amplify hyperglycaemia and ketogenesis.",
@@ -7862,10 +7862,10 @@
   "difficulty": "hard",
   "question": "Cortisol is said to have a permissive effect on glucagon because:",
   "options": [
-   "It increases insulin release",
    "It inhibits liver enzymes",
+   "It blocks glucagon receptors",
    "It permits gluconeogenesis",
-   "It blocks glucagon receptors"
+   "It increases insulin release"
   ],
   "answer_index": 2,
   "explanation": "Some hormone actions need cortisol present at basal levels to occur at full strength.",
@@ -7894,9 +7894,9 @@
   "difficulty": "hard",
   "question": "In diabetic ketoacidosis, blood pH falls because ketone bodies:",
   "options": [
-   "Bind calcium",
-   "Are acids that consume bicarbonate",
    "Are strong bases",
+   "Are acids that consume bicarbonate",
+   "Bind calcium",
    "Increase renal hydrogen excretion"
   ],
   "answer_index": 1,
@@ -7912,8 +7912,8 @@
   "options": [
    "Increases renal phosphate excretion",
    "Increases intestinal phosphate absorption",
-   "Blocks vitamin D activation",
-   "Stimulates bone phosphate deposition"
+   "Stimulates bone phosphate deposition",
+   "Blocks vitamin D activation"
   ],
   "answer_index": 0,
   "explanation": "The hormone reduces tubular phosphate reabsorption, so more phosphate is lost in urine.",
@@ -7927,9 +7927,9 @@
   "question": "Most of the active thyroid hormone in tissues is derived from:",
   "options": [
    "Direct secretion of triiodothyronine",
-   "Secretion by the pituitary",
+   "Conversion of reverse triiodothyronine",
    "Peripheral conversion of thyroxine",
-   "Conversion of reverse triiodothyronine"
+   "Secretion by the pituitary"
   ],
   "answer_index": 2,
   "explanation": "Deiodination outside the thyroid supplies most of the biologically active hormone.",
@@ -7944,8 +7944,8 @@
   "options": [
    "Acute muscle injury",
    "Cholestatic liver disease",
-   "Renal failure",
-   "Haemolysis"
+   "Haemolysis",
+   "Renal failure"
   ],
   "answer_index": 1,
   "explanation": "Alkaline phosphatase is induced in the biliary tree when bile flow is obstructed.",
@@ -7959,9 +7959,9 @@
   "question": "Nephrotic syndrome lowers plasma albumin because of:",
   "options": [
    "Protein loss in the urine",
+   "Increased albumin synthesis",
    "Blocked bile flow",
-   "Reduced protein intake",
-   "Increased albumin synthesis"
+   "Reduced protein intake"
   ],
   "answer_index": 0,
   "explanation": "The resulting hypoalbuminaemia reduces oncotic pressure and causes oedema.",
@@ -7974,10 +7974,10 @@
   "difficulty": "hard",
   "question": "Unconjugated hyperbilirubinaemia occurs when:",
   "options": [
-   "The bile duct is obstructed",
-   "Production exceeds the liver",
    "Albumin is deficient",
-   "The kidney excretes bilirubin"
+   "Production exceeds the liver",
+   "The kidney excretes bilirubin",
+   "The bile duct is obstructed"
   ],
   "answer_index": 1,
   "explanation": "Excess haem breakdown or impaired conjugation raises the unconjugated fraction, which is not water soluble.",
@@ -7990,9 +7990,9 @@
   "difficulty": "hard",
   "question": "A patient with high blood glucose and very high serum osmolality without significant ketones most likely has:",
   "options": [
-   "Addisonian crisis",
-   "Hypoglycaemia",
    "Diabetic ketoacidosis",
+   "Hypoglycaemia",
+   "Addisonian crisis",
    "Hyperosmolar state"
   ],
   "answer_index": 3,

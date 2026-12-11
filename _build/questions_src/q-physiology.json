@@ -7,9 +7,9 @@
   "question": "The primary driving force for simple diffusion of a solute across a cell membrane is:",
   "options": [
    "Active shape change of carrier proteins",
-   "The electrical charge of the membrane",
+   "Hydrolysis of ATP by membrane pumps",
    "The gradient of solute concentration",
-   "Hydrolysis of ATP by membrane pumps"
+   "The electrical charge of the membrane"
   ],
   "answer_index": 2,
   "explanation": "Simple diffusion is passive movement of particles down their own concentration gradient, without energy input or a carrier.",
@@ -40,8 +40,8 @@
   "options": [
    "Two sodium ions out and three potassium ions in",
    "Three sodium ions out and two potassium ions in",
-   "Three sodium ions in and two potassium ions out",
-   "One sodium ion out and one potassium ion in"
+   "One sodium ion out and one potassium ion in",
+   "Three sodium ions in and two potassium ions out"
   ],
   "answer_index": 1,
   "explanation": "Each cycle of the pump expels three sodium ions and brings in two potassium ions against their gradients at the cost of ATP.",
@@ -54,9 +54,9 @@
   "difficulty": "easy",
   "question": "Which organelle is the main site of oxidative ATP production in the cell?",
   "options": [
-   "The smooth endoplasmic reticulum",
-   "The lysosome",
    "The Golgi apparatus",
+   "The lysosome",
+   "The smooth endoplasmic reticulum",
    "The mitochondrion"
   ],
   "answer_index": 3,
@@ -71,9 +71,9 @@
   "question": "Osmosis is the movement of:",
   "options": [
    "Solute particles across a membrane toward the lower solute concentration",
-   "Ions through protein channels in exchange for other ions",
+   "Water against its concentration gradient using ATP",
    "Water across a semipermeable membrane toward the solute",
-   "Water against its concentration gradient using ATP"
+   "Ions through protein channels in exchange for other ions"
   ],
   "answer_index": 2,
   "explanation": "Osmosis is passive water flow through a semipermeable membrane from the region of higher water concentration to the region of higher solute concentration.",
@@ -86,8 +86,8 @@
   "difficulty": "easy",
   "question": "Engulfment of a solid particle such as a bacterium by a cell is called:",
   "options": [
-   "Exocytosis",
    "Pinocytosis",
+   "Exocytosis",
    "Simple diffusion",
    "Phagocytosis"
   ],
@@ -103,8 +103,8 @@
   "question": "A red blood cell placed in a hypertonic solution will:",
   "options": [
    "Swell and burst as water enters",
-   "Actively pump water back into itself",
    "Stay unchanged in volume",
+   "Actively pump water back into itself",
    "Shrink as water leaves the cell"
   ],
   "answer_index": 3,
@@ -118,8 +118,8 @@
   "difficulty": "easy",
   "question": "The main function of a tight junction between epithelial cells is to:",
   "options": [
-   "Allow direct passage of ions between cell cytoplasms",
    "Anchor cells to the basement membrane",
+   "Allow direct passage of ions between cell cytoplasms",
    "Seal the gap between cells against paracellular flow",
    "Provide mechanical strength by intermediate filaments"
   ],
@@ -135,8 +135,8 @@
   "question": "Gap junctions allow adjacent cells to:",
   "options": [
    "Share ions and molecules between cells",
-   "Adhere firmly to each other by cadherins",
    "Attach the cell to the extracellular matrix",
+   "Adhere firmly to each other by cadherins",
    "Seal off the intercellular space"
   ],
   "answer_index": 0,
@@ -150,9 +150,9 @@
   "difficulty": "easy",
   "question": "Which of the following is an example of primary active transport?",
   "options": [
+   "Water flow through aquaporins",
    "Diffusion of oxygen through the lipid bilayer",
    "Glucose uptake by GLUT1",
-   "Water flow through aquaporins",
    "The sodium-potassium ATPase"
   ],
   "answer_index": 3,
@@ -166,10 +166,10 @@
   "difficulty": "easy",
   "question": "Homeostasis refers to:",
   "options": [
-   "The ability of cells to divide indefinitely",
-   "The sum of all anabolic reactions in the body",
+   "Complete absence of change in the body variables",
+   "The sum of the anabolic reactions in the body",
    "Maintenance of a stable internal environment",
-   "Complete absence of change in all body variables"
+   "The ability of cells to divide indefinitely"
   ],
   "answer_index": 2,
   "explanation": "Homeostasis is the dynamic constancy of internal conditions kept within limits compatible with cell function.",
@@ -182,10 +182,10 @@
   "difficulty": "easy",
   "question": "Insulin lowering blood glucose after a meal is an example of:",
   "options": [
-   "An open loop with no regulation",
-   "Negative feedback control",
    "Feed-forward control without a sensor",
-   "Positive feedback control"
+   "Negative feedback control",
+   "Positive feedback control",
+   "An open loop with no regulation"
   ],
   "answer_index": 1,
   "explanation": "The response opposes the initial change in glucose, which is the defining feature of negative feedback.",
@@ -199,9 +199,9 @@
   "question": "Uterine contractions that intensify during labour are an example of:",
   "options": [
    "Positive feedback",
-   "Homeostatic failure",
    "Feed-forward inhibition",
-   "Negative feedback"
+   "Negative feedback",
+   "Homeostatic failure"
   ],
   "answer_index": 0,
   "explanation": "In positive feedback the response amplifies the original stimulus, as when contractions promote stronger contractions.",
@@ -214,10 +214,10 @@
   "difficulty": "easy",
   "question": "Protein synthesis in the cytoplasm takes place on:",
   "options": [
-   "The Golgi apparatus",
+   "Peroxisomes",
    "Ribosomes",
-   "Lysosomes",
-   "Peroxisomes"
+   "The Golgi apparatus",
+   "Lysosomes"
   ],
   "answer_index": 1,
   "explanation": "Ribosomes translate messenger RNA into polypeptide chains, either free in the cytosol or attached to rough endoplasmic reticulum.",
@@ -230,9 +230,9 @@
   "difficulty": "easy",
   "question": "Lysosomes are organelles that:",
   "options": [
-   "Generate most of the cell ATP",
-   "Package proteins for secretion",
    "Synthesize steroid hormones",
+   "Package proteins for secretion",
+   "Generate most of the cell ATP",
    "Digestion with acid hydrolases"
   ],
   "answer_index": 3,
@@ -247,9 +247,9 @@
   "question": "The Golgi apparatus mainly:",
   "options": [
    "Stores genetic material",
-   "Synthesizes ribosomal RNA",
+   "Produces ATP by oxidative phosphorylation",
    "It modifies and packages proteins",
-   "Produces ATP by oxidative phosphorylation"
+   "Synthesizes ribosomal RNA"
   ],
   "answer_index": 2,
   "explanation": "The Golgi modifies proteins arriving from the endoplasmic reticulum and directs them to secretion, membranes or lysosomes.",
@@ -262,9 +262,9 @@
   "difficulty": "easy",
   "question": "Rough endoplasmic reticulum is characterized by:",
   "options": [
-   "Storage of calcium in muscle cells",
-   "Absence of ribosomes and lipid synthesis",
    "Digestion of intracellular debris",
+   "Absence of ribosomes and lipid synthesis",
+   "Storage of calcium in muscle cells",
    "Ribosomes bound to its surface membrane"
   ],
   "answer_index": 3,
@@ -294,8 +294,8 @@
   "difficulty": "easy",
   "question": "The structure that contains the cell genetic material is the:",
   "options": [
-   "Golgi apparatus",
    "The nucleolus of the cell",
+   "Golgi apparatus",
    "Smooth endoplasmic reticulum",
    "The nucleus of the cell"
   ],
@@ -312,8 +312,8 @@
   "options": [
    "The mitochondrion",
    "The ribosome",
-   "The lysosome",
-   "The nucleus"
+   "The nucleus",
+   "The lysosome"
   ],
   "answer_index": 1,
   "explanation": "Ribosomes are ribonucleoprotein particles without a surrounding membrane, unlike lysosomes, mitochondria and the nucleus.",
@@ -326,10 +326,10 @@
   "difficulty": "medium",
   "question": "Intestinal absorption of glucose together with sodium is an example of:",
   "options": [
-   "Receptor-mediated endocytosis",
-   "Secondary active transport by a carrier",
    "Simple diffusion through the lipid bilayer",
-   "Primary active transport by an ATPase"
+   "Secondary active transport by a carrier",
+   "Primary active transport by an ATPase",
+   "Receptor-mediated endocytosis"
   ],
   "answer_index": 1,
   "explanation": "The sodium-glucose cotransporter uses the sodium gradient built by the sodium pump to move glucose against its gradient, so it is secondary active transport.",
@@ -343,8 +343,8 @@
   "question": "Aquaporins are membrane proteins that:",
   "options": [
    "Form channels for rapid water movement",
-   "Pump sodium against its gradient",
    "Anchor the cytoskeleton to the membrane",
+   "Pump sodium against its gradient",
    "Bind hormones and activate G proteins"
   ],
   "answer_index": 0,
@@ -359,9 +359,9 @@
   "question": "Which property distinguishes facilitated diffusion from simple diffusion?",
   "options": [
    "It needs a carrier and saturates",
-   "It moves solute against its gradient",
    "It moves charged particles",
-   "It consumes ATP directly"
+   "It consumes ATP directly",
+   "It moves solute against its gradient"
   ],
   "answer_index": 0,
   "explanation": "Facilitated diffusion uses specific carriers or channels and shows saturation kinetics, but it is still passive and never moves solute uphill.",
@@ -390,9 +390,9 @@
   "difficulty": "medium",
   "question": "An increase in extracellular potassium concentration will:",
   "options": [
-   "Have no effect on the membrane potential",
-   "Depolarize the resting membrane potential",
    "Hyperpolarize the resting membrane potential",
+   "Depolarize the resting membrane potential",
+   "Have no effect on the membrane potential",
    "Abolish the sodium gradient without changing potential"
   ],
   "answer_index": 1,
@@ -423,9 +423,9 @@
   "question": "A hormone receptor that acts through a G protein typically changes cell function by:",
   "options": [
    "It alters second messenger production",
+   "Transporting the hormone into the nucleus",
    "Phosphorylating the hormone itself",
-   "Opening a channel by direct mechanical force",
-   "Transporting the hormone into the nucleus"
+   "Opening a channel by direct mechanical force"
   ],
   "answer_index": 0,
   "explanation": "G protein-coupled receptors activate effector enzymes or channels, changing second messenger levels such as cyclic AMP or calcium.",
@@ -439,8 +439,8 @@
   "question": "The insulin receptor belongs to which class of membrane receptors?",
   "options": [
    "G protein-coupled receptor",
-   "Nuclear receptor",
    "Ligand-gated ion channel",
+   "Nuclear receptor",
    "Receptor tyrosine kinase"
   ],
   "answer_index": 3,
@@ -455,9 +455,9 @@
   "question": "Calcium acts as an intracellular second messenger in processes such as:",
   "options": [
    "Muscle contraction and secretion",
-   "Collagen synthesis in the extracellular space",
+   "DNA replication",
    "Oxygen transport by haemoglobin",
-   "DNA replication"
+   "Collagen synthesis in the extracellular space"
   ],
   "answer_index": 0,
   "explanation": "A rise in cytosolic calcium triggers contraction, secretion and many enzyme activations by binding proteins such as calmodulin.",
@@ -470,10 +470,10 @@
   "difficulty": "medium",
   "question": "Uptake of low-density lipoprotein by a cell occurs by:",
   "options": [
-   "Primary active transport",
    "Simple diffusion",
+   "Phagocytosis of large particles",
    "Receptor-mediated endocytosis",
-   "Phagocytosis of large particles"
+   "Primary active transport"
   ],
   "answer_index": 2,
   "explanation": "LDL binds its receptor in coated pits, and the complex is internalized in clathrin-coated vesicles before delivery to lysosomes.",
@@ -487,9 +487,9 @@
   "question": "Pinocytosis differs from phagocytosis in that pinocytosis:",
   "options": [
    "It takes in fluid and solutes",
-   "Moves material out of the cell",
+   "Requires no membrane movement",
    "Occurs in phagocytic white cells",
-   "Requires no membrane movement"
+   "Moves material out of the cell"
   ],
   "answer_index": 0,
   "explanation": "Pinocytosis is the bulk uptake of extracellular fluid in small vesicles, while phagocytosis engulfs large solid particles.",
@@ -504,8 +504,8 @@
   "options": [
    "Increases fluidity without limit",
    "It reduces membrane fluidity",
-   "Serves as a second messenger",
-   "Acts as a water channel"
+   "Acts as a water channel",
+   "Serves as a second messenger"
   ],
   "answer_index": 1,
   "explanation": "Cholesterol packs between phospholipid tails, reducing their movement and buffering the membrane against changes in fluidity.",
@@ -518,10 +518,10 @@
   "difficulty": "medium",
   "question": "Cell volume is protected against swelling in a hypotonic medium mainly by:",
   "options": [
+   "Uptake of more sodium from the medium",
    "Immediate entry into mitosis",
-   "Rapid synthesis of new membrane lipid",
    "Ion extrusion then water loss",
-   "Uptake of more sodium from the medium"
+   "Rapid synthesis of new membrane lipid"
   ],
   "answer_index": 2,
   "explanation": "Cells regulate volume by activating ion transporters and channels that lose solute, so water follows out and volume returns toward normal.",
@@ -536,8 +536,8 @@
   "options": [
    "Ruptures the cell membrane and inflames tissue",
    "It is programmed and quiet",
-   "Is a form of cell division",
-   "Occurs after severe physical injury"
+   "Occurs after severe physical injury",
+   "Is a form of cell division"
   ],
   "answer_index": 1,
   "explanation": "Apoptosis is a controlled, ATP-dependent dismantling of the cell in which membrane integrity is preserved and inflammation is avoided.",
@@ -550,10 +550,10 @@
   "difficulty": "medium",
   "question": "During which phase of mitosis do chromosomes align along the cell equator?",
   "options": [
-   "Telophase",
+   "Anaphase",
    "Metaphase",
-   "Prophase",
-   "Anaphase"
+   "Telophase",
+   "Prophase"
   ],
   "answer_index": 1,
   "explanation": "In metaphase the condensed chromosomes line up at the metaphase plate before sister chromatids separate in anaphase.",
@@ -566,9 +566,9 @@
   "difficulty": "medium",
   "question": "DNA replication in a dividing cell takes place during:",
   "options": [
+   "Prophase of mitosis",
    "The G1 phase of interphase",
    "The G2 phase of interphase",
-   "Prophase of mitosis",
    "The S phase of interphase"
   ],
   "answer_index": 3,
@@ -582,10 +582,10 @@
   "difficulty": "medium",
   "question": "Cadherins are adhesion molecules that:",
   "options": [
+   "Form channels between cell cytoplasms",
    "Attach cells to collagen in the matrix",
-   "Act as intracellular motor proteins",
    "Calcium-dependent cell adhesion",
-   "Form channels between cell cytoplasms"
+   "Act as intracellular motor proteins"
   ],
   "answer_index": 2,
   "explanation": "Cadherins are transmembrane proteins whose extracellular domains bind cadherins on neighbouring cells in a calcium-dependent way.",
@@ -598,10 +598,10 @@
   "difficulty": "medium",
   "question": "The main role of integrins is to:",
   "options": [
+   "Bind steroid hormones in the cytoplasm",
    "Form gap junction channels",
-   "Hydrolyse ATP to move vesicles",
    "They link matrix to cytoskeleton",
-   "Bind steroid hormones in the cytoplasm"
+   "Hydrolyse ATP to move vesicles"
   ],
   "answer_index": 2,
   "explanation": "Integrins bind matrix ligands outside the cell and cytoskeletal and signalling proteins inside, connecting the two compartments.",
@@ -614,10 +614,10 @@
   "difficulty": "medium",
   "question": "In a transporting epithelial cell, the sodium-potassium ATPase is typically located on the:",
   "options": [
-   "Nuclear envelope",
    "Mitochondrial inner membrane",
+   "Apical membrane",
    "Basolateral membrane",
-   "Apical membrane"
+   "Nuclear envelope"
   ],
   "answer_index": 2,
   "explanation": "Basolateral placement of the pump keeps intracellular sodium low and drives apical sodium-dependent uptake of nutrients.",
@@ -630,8 +630,8 @@
   "difficulty": "medium",
   "question": "Plasma oncotic pressure is generated mainly by:",
   "options": [
-   "Plasma glucose",
    "Plasma sodium chloride",
+   "Plasma glucose",
    "Circulating red blood cells",
    "Plasma proteins"
   ],
@@ -646,10 +646,10 @@
   "difficulty": "hard",
   "question": "Ouabain inhibits the sodium-potassium ATPase. In cardiac muscle the resulting positive inotropic effect is explained by:",
   "options": [
-   "Reduced calcium sensitivity of the myofilaments",
+   "Direct opening of calcium channels by ouabain",
    "Increased calcium storage inside the sarcoplasmic reticulum",
    "Rising sodium reduces calcium extrusion by the exchanger",
-   "Direct opening of calcium channels by ouabain"
+   "Reduced calcium sensitivity of the myofilaments"
   ],
   "answer_index": 2,
   "explanation": "Pump inhibition raises intracellular sodium, the sodium-calcium exchanger then extrudes less calcium, and the higher intracellular calcium strengthens contraction.",
@@ -662,10 +662,10 @@
   "difficulty": "hard",
   "question": "The sodium-calcium exchanger of the sarcolemma is an example of:",
   "options": [
-   "A ligand-gated calcium channel",
+   "Facilitated diffusion of calcium with no energy",
    "Secondary active antiport driven by sodium",
-   "Primary active transport of calcium using ATP",
-   "Facilitated diffusion of calcium with no energy"
+   "A ligand-gated calcium channel",
+   "Primary active transport of calcium using ATP"
   ],
   "answer_index": 1,
   "explanation": "The exchanger moves calcium out while sodium moves in down its gradient, so it is a secondary active countertransporter.",
@@ -678,8 +678,8 @@
   "difficulty": "hard",
   "question": "Because the sodium-potassium pump exports three sodium ions for every two potassium ions imported, the pump:",
   "options": [
-   "Generates a positive intracellular potential",
    "Is electrically neutral and has no effect on membrane potential",
+   "Generates a positive intracellular potential",
    "Moves equal charge in both directions",
    "It is electrogenic and adds a negative component"
   ],
@@ -695,9 +695,9 @@
   "question": "Newly synthesized lysosomal enzymes are directed to lysosomes by:",
   "options": [
    "Mannose-6-phosphate tagging in the Golgi",
-   "A signal peptide that keeps them in the cytosol",
    "Binding to the sodium-potassium ATPase",
-   "A nuclear localization signal"
+   "A nuclear localization signal",
+   "A signal peptide that keeps them in the cytosol"
   ],
   "answer_index": 0,
   "explanation": "Mannose-6-phosphate acts as a sorting signal recognized by receptors in the trans-Golgi network that route the enzymes to endosomes and lysosomes.",
@@ -727,9 +727,9 @@
   "question": "A large rise in intracellular calcium or a fall in intracellular pH in an injured cell tends to:",
   "options": [
    "They close and isolate the damaged cell",
-   "Open gap junctions and spread damage",
    "Have no effect on junctional communication",
-   "Increase gap junction conductance permanently"
+   "Increase gap junction conductance permanently",
+   "Open gap junctions and spread damage"
   ],
   "answer_index": 0,
   "explanation": "Uncoupling of connexons by calcium and hydrogen ions electrically isolates an injured cell, limiting the spread of damage to healthy neighbours.",
@@ -742,9 +742,9 @@
   "difficulty": "hard",
   "question": "Opening chloride channels in a resting neuron usually produces:",
   "options": [
-   "No change because chloride is impermeant",
-   "Hyperpolarization with less excitability",
    "Depolarization and increased excitability",
+   "Hyperpolarization with less excitability",
+   "No change because chloride is impermeant",
    "A maintained action potential discharge"
   ],
   "answer_index": 1,
@@ -758,10 +758,10 @@
   "difficulty": "hard",
   "question": "Osmolarity and tonicity differ because tonicity depends on:",
   "options": [
-   "The total number of all dissolved particles",
+   "The total number of the dissolved particles",
    "The effective non-penetrating solutes",
-   "The osmotic coefficient of water",
-   "The temperature of the solution"
+   "The temperature of the solution",
+   "The osmotic coefficient of water"
   ],
   "answer_index": 1,
   "explanation": "Osmolarity counts every dissolved particle, whereas tonicity counts only solutes that cannot cross the membrane and therefore determine cell volume.",
@@ -774,9 +774,9 @@
   "difficulty": "hard",
   "question": "The sodium-potassium-two chloride cotransporter of the thick ascending limb of the loop of Henle:",
   "options": [
-   "Moves chloride out of the cell against its gradient using ATP",
    "Extrudes sodium into the tubular lumen by primary active transport",
-   "Moves all three ions together into the cell using the sodium gradient",
+   "Moves chloride out of the cell against its gradient using ATP",
+   "Moves the three ions in opposite directions across the membrane",
    "Is electrically neutral and is blocked by the loop diuretics"
   ],
   "answer_index": 3,
@@ -806,9 +806,9 @@
   "difficulty": "easy",
   "question": "The structural and functional unit of the nervous system is the:",
   "options": [
-   "Synaptic vesicle",
-   "Sarcomere",
    "Neuroglial cell",
+   "Sarcomere",
+   "Synaptic vesicle",
    "The neuron"
   ],
   "answer_index": 3,
@@ -822,8 +822,8 @@
   "difficulty": "easy",
   "question": "In peripheral nerves the myelin sheath is formed by:",
   "options": [
-   "Oligodendrocytes",
    "Astrocytes",
+   "Oligodendrocytes",
    "Microglia",
    "Schwann cells"
   ],
@@ -838,10 +838,10 @@
   "difficulty": "easy",
   "question": "The junction at which one neuron transmits a signal to another is called a:",
   "options": [
-   "Motor unit",
-   "The synapse",
    "Node of Ranvier",
-   "Sarcomere"
+   "The synapse",
+   "Sarcomere",
+   "Motor unit"
   ],
   "answer_index": 1,
   "explanation": "A synapse is the specialized contact where a presynaptic terminal releases transmitter onto a postsynaptic cell.",
@@ -855,8 +855,8 @@
   "question": "The neurotransmitter released at the neuromuscular junction is:",
   "options": [
    "Noradrenaline",
-   "Dopamine",
    "Gamma-aminobutyric acid",
+   "Dopamine",
    "Acetylcholine"
   ],
   "answer_index": 3,
@@ -870,10 +870,10 @@
   "difficulty": "easy",
   "question": "The plasma membrane of a skeletal muscle fibre is called the:",
   "options": [
-   "Perimysium",
+   "Sarcoplasm",
    "Sarcoplasmic reticulum",
    "Sarcolemma",
-   "Sarcoplasm"
+   "Perimysium"
   ],
   "answer_index": 2,
   "explanation": "The sarcolemma is the excitable membrane of the muscle fibre and conducts the action potential over its surface.",
@@ -886,9 +886,9 @@
   "difficulty": "easy",
   "question": "The functional contractile unit of a skeletal muscle fibre is the:",
   "options": [
+   "Motor unit",
    "Fasciculus",
    "Myofibril bundle",
-   "Motor unit",
    "The sarcomere"
   ],
   "answer_index": 3,
@@ -902,10 +902,10 @@
   "difficulty": "easy",
   "question": "Thin filaments of skeletal muscle are composed mainly of:",
   "options": [
-   "Collagen",
+   "Myosin",
    "Titin",
    "Actin",
-   "Myosin"
+   "Collagen"
   ],
   "answer_index": 2,
   "explanation": "Thin filaments consist of actin with tropomyosin and troponin, while thick filaments are built from myosin.",
@@ -918,8 +918,8 @@
   "difficulty": "easy",
   "question": "Thick filaments of the sarcomere are made of:",
   "options": [
-   "Troponin",
    "Actin",
+   "Troponin",
    "Desmin",
    "Myosin"
   ],
@@ -935,9 +935,9 @@
   "question": "In skeletal muscle, calcium initiates contraction by binding to:",
   "options": [
    "Troponin C",
-   "Calmodulin",
    "Tropomyosin",
-   "Myosin light chain kinase"
+   "Myosin light chain kinase",
+   "Calmodulin"
   ],
   "answer_index": 0,
   "explanation": "Calcium binding to troponin C moves tropomyosin away from actin, allowing myosin heads to attach.",
@@ -951,9 +951,9 @@
   "question": "The sarcoplasmic reticulum of a muscle fibre mainly stores:",
   "options": [
    "Calcium ions",
-   "Myoglobin",
+   "Sodium ions",
    "Glycogen granules",
-   "Sodium ions"
+   "Myoglobin"
   ],
   "answer_index": 0,
   "explanation": "The sarcoplasmic reticulum sequesters calcium, releasing it during excitation and recapturing it during relaxation.",
@@ -966,9 +966,9 @@
   "difficulty": "easy",
   "question": "T tubules of a muscle fibre function to:",
   "options": [
-   "Synthesize myosin",
    "Anchor the sarcomere to the membrane",
    "Store calcium at rest",
+   "Synthesize myosin",
    "Conducts the impulse inward"
   ],
   "answer_index": 3,
@@ -982,10 +982,10 @@
   "difficulty": "easy",
   "question": "Which muscle type is striated and involuntary?",
   "options": [
-   "Visceral smooth muscle",
    "Multi-unit smooth muscle",
+   "Skeletal muscle",
    "Cardiac muscle fibres",
-   "Skeletal muscle"
+   "Visceral smooth muscle"
   ],
   "answer_index": 2,
   "explanation": "Cardiac muscle shows striations from its regular sarcomeres but contracts without voluntary control.",
@@ -999,9 +999,9 @@
   "question": "Smooth muscle differs from skeletal muscle in that it:",
   "options": [
    "It lacks regular sarcomeres",
+   "Is voluntarily controlled",
    "Has no calcium requirement for contraction",
-   "Contains no actin",
-   "Is voluntarily controlled"
+   "Contains no actin"
   ],
   "answer_index": 0,
   "explanation": "Smooth muscle has no organized sarcomeres, so it is not striated, although it still uses actin and myosin.",
@@ -1014,10 +1014,10 @@
   "difficulty": "easy",
   "question": "A motor unit consists of:",
   "options": [
-   "One muscle fibre and its tendon",
-   "A motor neuron with all its fibres",
    "One sensory receptor and its afferent fibre",
-   "One sarcomere and its T tubules"
+   "A motor neuron with all its fibres",
+   "One sarcomere and its T tubules",
+   "One muscle fibre and its tendon"
   ],
   "answer_index": 1,
   "explanation": "The motor unit is the functional group recruited by a single alpha motor neuron.",
@@ -1031,8 +1031,8 @@
   "question": "The part of a neuron that receives most synaptic input is the:",
   "options": [
    "Axon terminal",
-   "Axon hillock",
    "The myelin sheath",
+   "Axon hillock",
    "Dendritic tree"
   ],
   "answer_index": 3,
@@ -1046,10 +1046,10 @@
   "difficulty": "easy",
   "question": "The action potential of a neuron normally begins at the:",
   "options": [
+   "Synaptic cleft",
    "Node of Ranvier of the last internode",
-   "Dendritic tip",
    "The axon hillock",
-   "Synaptic cleft"
+   "Dendritic tip"
   ],
   "answer_index": 2,
   "explanation": "The axon hillock has the highest density of voltage-gated sodium channels and the lowest threshold, so excitation starts there.",
@@ -1064,8 +1064,8 @@
   "options": [
    "Gaps in the myelin sheath where axon is bare",
    "The junctions between muscle fibres",
-   "Regions of the axon covered by the thickest myelin",
-   "The sites of neurotransmitter release"
+   "The sites of neurotransmitter release",
+   "Regions of the axon covered by the thickest myelin"
   ],
   "answer_index": 0,
   "explanation": "At these gaps the excitable membrane is exposed, so the action potential is regenerated there during saltatory conduction.",
@@ -1078,9 +1078,9 @@
   "difficulty": "easy",
   "question": "Saltatory conduction means that the action potential:",
   "options": [
-   "Moves backwards towards the cell body",
-   "Travels continuously along every patch of membrane",
    "Spreads through gap junctions",
+   "Travels continuously along the membrane",
+   "Moves backwards towards the cell body",
    "Jumps from one node of Ranvier to the next"
   ],
   "answer_index": 3,
@@ -1094,8 +1094,8 @@
   "difficulty": "easy",
   "question": "Acetylcholine released at the neuromuscular junction is removed mainly by:",
   "options": [
-   "Reuptake into the motor neuron",
    "Diffusion into the blood",
+   "Reuptake into the motor neuron",
    "Hydrolysis by acetylcholinesterase",
    "Active transport into the muscle fibre"
   ],
@@ -1110,10 +1110,10 @@
   "difficulty": "easy",
   "question": "Relaxation of a skeletal muscle fibre requires:",
   "options": [
-   "Binding of more acetylcholine to the end plate",
-   "Reuptake of calcium into the sarcoplasmic reticulum",
    "Opening of voltage-gated sodium channels",
-   "Continued release of calcium from the sarcoplasmic reticulum"
+   "Reuptake of calcium into the sarcoplasmic reticulum",
+   "Continued release of calcium from the sarcoplasmic reticulum",
+   "Binding of more acetylcholine to the end plate"
   ],
   "answer_index": 1,
   "explanation": "When calcium is pumped back into the sarcoplasmic reticulum, troponin releases it and tropomyosin again blocks the actin sites.",
@@ -1127,9 +1127,9 @@
   "question": "The depolarizing phase of a neuronal action potential is produced mainly by:",
   "options": [
    "Opening of voltage-gated sodium channels",
+   "Opening of voltage-gated potassium channels",
    "Closing of chloride channels",
-   "Activity of the sodium-potassium pump",
-   "Opening of voltage-gated potassium channels"
+   "Activity of the sodium-potassium pump"
   ],
   "answer_index": 0,
   "explanation": "Rapid sodium entry through voltage-gated channels reverses the membrane potential towards the sodium equilibrium potential.",
@@ -1143,8 +1143,8 @@
   "question": "Repolarization of the neuronal membrane is produced mainly by:",
   "options": [
    "Outward flow of potassium ions",
-   "Inward flow of calcium ions",
    "Continued inward flow of sodium ions",
+   "Inward flow of calcium ions",
    "Closing of potassium channels"
   ],
   "answer_index": 0,
@@ -1159,8 +1159,8 @@
   "question": "The absolute refractory period of an axon is caused by:",
   "options": [
    "Persistent opening of potassium channels",
-   "Exhaustion of acetylcholine stores",
    "Blockade of the sodium-potassium pump",
+   "Exhaustion of acetylcholine stores",
    "Inactivation of sodium channels"
   ],
   "answer_index": 3,
@@ -1174,10 +1174,10 @@
   "difficulty": "medium",
   "question": "The all-or-none principle of the action potential means that:",
   "options": [
+   "Subthreshold stimuli produce small action potentials",
    "Action potentials can summate to give a larger response",
-   "Stronger stimuli produce larger action potentials",
    "Amplitude is constant once threshold is reached",
-   "Subthreshold stimuli produce small action potentials"
+   "Stronger stimuli produce larger action potentials"
   ],
   "answer_index": 2,
   "explanation": "Above threshold the response is stereotyped; stimulus strength is coded by frequency and by the number of fibres activated.",
@@ -1190,8 +1190,8 @@
   "difficulty": "medium",
   "question": "Conduction velocity of a nerve fibre increases with:",
   "options": [
-   "Fewer nodes of Ranvier",
    "Smaller axon diameter and thinner myelin",
+   "Fewer nodes of Ranvier",
    "Larger axon diameter and thicker myelin",
    "Lower membrane resistance with no change in diameter"
   ],
@@ -1206,10 +1206,10 @@
   "difficulty": "medium",
   "question": "An excitatory postsynaptic potential is:",
   "options": [
-   "A fixed-amplitude impulse propagated along the axon",
+   "A change confined to the presynaptic terminal",
    "A graded depolarization toward threshold",
    "A hyperpolarization that inhibits firing",
-   "A change confined to the presynaptic terminal"
+   "A fixed-amplitude impulse propagated along the axon"
   ],
   "answer_index": 1,
   "explanation": "Excitatory transmitters open cation channels, producing a local graded depolarization that decays with distance and time.",
@@ -1224,8 +1224,8 @@
   "options": [
    "Opening of sodium channels that depolarizes the membrane",
    "Opening chloride or potassium channels",
-   "Closure of all ion channels in the membrane",
-   "Release of acetylcholine onto the end plate"
+   "Release of acetylcholine onto the end plate",
+   "Closure of the ion channels in the membrane"
   ],
   "answer_index": 1,
   "explanation": "Inhibitory transmitters increase chloride or potassium conductance, pushing the membrane potential below threshold.",
@@ -1238,10 +1238,10 @@
   "difficulty": "medium",
   "question": "Summation of postsynaptic potentials from several presynaptic terminals at the same time is called:",
   "options": [
-   "Saltatory conduction",
+   "Facilitation of conduction",
    "Spatial summation of EPSPs",
-   "Temporal summation",
-   "Facilitation of conduction"
+   "Saltatory conduction",
+   "Temporal summation"
   ],
   "answer_index": 1,
   "explanation": "Spatial summation adds simultaneous inputs arriving at different sites, while temporal summation adds inputs arriving in rapid succession.",
@@ -1254,9 +1254,9 @@
   "difficulty": "medium",
   "question": "According to the sliding filament theory, muscle shortening occurs because:",
   "options": [
-   "Myosin filaments are broken down to release energy",
-   "The Z lines dissolve during contraction",
    "The filaments themselves contract and become shorter",
+   "The Z lines dissolve during contraction",
+   "Myosin filaments are broken down to release energy",
    "Thin filaments slide over thick filaments"
   ],
   "answer_index": 3,
@@ -1286,8 +1286,8 @@
   "difficulty": "medium",
   "question": "Rigor mortis develops after death because:",
   "options": [
-   "Acetylcholine is no longer released",
    "Calcium is pumped back into the sarcoplasmic reticulum",
+   "Acetylcholine is no longer released",
    "ATP depletion stops myosin detaching",
    "Troponin is degraded first"
   ],
@@ -1303,8 +1303,8 @@
   "question": "The length-tension relationship of skeletal muscle shows that tension is greatest when:",
   "options": [
    "Optimal overlap between the filaments",
-   "The sarcomere is extremely shortened",
    "The muscle is stretched to its maximum length",
+   "The sarcomere is extremely shortened",
    "There is no overlap between filaments"
   ],
   "answer_index": 0,
@@ -1318,9 +1318,9 @@
   "difficulty": "medium",
   "question": "In an isometric contraction the muscle:",
   "options": [
+   "Lengthens under a constant load",
    "Shortens against a constant load",
    "Relaxes without tension",
-   "Lengthens under a constant load",
    "Tension rises without shortening"
   ],
   "answer_index": 3,
@@ -1336,8 +1336,8 @@
   "options": [
    "Less myoglobin and greater glycolytic capacity",
    "More myoglobin and more mitochondria",
-   "Larger diameter and fewer mitochondria",
-   "No capacity for oxidative metabolism"
+   "No capacity for oxidative metabolism",
+   "Larger diameter and fewer mitochondria"
   ],
   "answer_index": 1,
   "explanation": "Slow oxidative fibres are richly supplied with capillaries, myoglobin and mitochondria, which supports endurance.",
@@ -1366,10 +1366,10 @@
   "difficulty": "medium",
   "question": "Cardiac muscle fibres behave as a functional syncytium because they:",
   "options": [
-   "Contain no sarcoplasmic reticulum",
    "Contract when individually stimulated by nerves",
+   "Have multiple motor end plates from many neurons",
    "Gap junctions at intercalated discs",
-   "Have multiple motor end plates from many neurons"
+   "Contain no sarcoplasmic reticulum"
   ],
   "answer_index": 2,
   "explanation": "Gap junctions allow excitation to pass from fibre to fibre, so the heart chambers contract as coordinated units.",
@@ -1384,8 +1384,8 @@
   "options": [
    "Muscle length and speed of stretch",
    "The tension developed in the tendon",
-   "Pain from the muscle interior",
-   "Joint position in the skin"
+   "Joint position in the skin",
+   "Pain from the muscle interior"
   ],
   "answer_index": 0,
   "explanation": "Muscle spindles lie within the muscle belly and detect stretch and its rate, driving the stretch reflex.",
@@ -1399,9 +1399,9 @@
   "question": "The Golgi tendon organ signals:",
   "options": [
    "Tension developed by the muscle",
+   "Cutaneous touch",
    "Joint capsule pressure",
-   "Muscle length and rate of stretch",
-   "Cutaneous touch"
+   "Muscle length and rate of stretch"
   ],
   "answer_index": 0,
   "explanation": "Golgi tendon organs lie in series with the tendon and respond to force, providing feedback that limits excessive tension.",
@@ -1416,8 +1416,8 @@
   "options": [
    "Propagated without decrement along the muscle fibre",
    "A graded local potential that can sum",
-   "Inhibitory",
-   "Generated by voltage-gated sodium channels"
+   "Generated by voltage-gated sodium channels",
+   "Inhibitory"
   ],
   "answer_index": 1,
   "explanation": "Acetylcholine opens receptor channels to produce a graded depolarization that triggers a propagated action potential nearby.",
@@ -1431,9 +1431,9 @@
   "question": "Temporal summation of muscle twitches at a high stimulation frequency produces:",
   "options": [
    "A smaller contraction than a single twitch",
-   "Complete relaxation between stimuli",
+   "Permanent inactivation of the muscle fibre",
    "A sustained contraction known as tetanus",
-   "Permanent inactivation of the muscle fibre"
+   "Complete relaxation between stimuli"
   ],
   "answer_index": 2,
   "explanation": "When stimuli arrive before relaxation is complete, calcium remains high and individual twitches fuse into a smooth tetanic contraction.",
@@ -1447,9 +1447,9 @@
   "question": "Release of neurotransmitter from a presynaptic terminal depends on:",
   "options": [
    "Calcium entry through channels and vesicle fusion",
+   "Chloride influx into the terminal",
    "Direct transfer of transmitter through gap junctions",
-   "Potassium efflux from the terminal",
-   "Chloride influx into the terminal"
+   "Potassium efflux from the terminal"
   ],
   "answer_index": 0,
   "explanation": "Depolarization opens presynaptic calcium channels, and the calcium rise triggers SNARE-mediated fusion of transmitter vesicles.",
@@ -1462,8 +1462,8 @@
   "difficulty": "hard",
   "question": "Botulinum toxin causes paralysis because it:",
   "options": [
-   "Inhibits acetylcholinesterase in the cleft",
    "Blocks acetylcholine receptors on the end plate",
+   "Inhibits acetylcholinesterase in the cleft",
    "It blocks vesicle fusion with the membrane",
    "Prevents calcium release from the sarcoplasmic reticulum"
   ],
@@ -1479,9 +1479,9 @@
   "question": "In myasthenia gravis, weakness and fatigue arise because:",
   "options": [
    "Antibodies reduce the number of functional receptors",
-   "Too much acetylcholine is released from the nerve terminal",
    "Calcium channels of the sarcoplasmic reticulum are blocked",
-   "Acetylcholinesterase is absent from the synaptic cleft"
+   "Acetylcholinesterase is absent from the synaptic cleft",
+   "Too much acetylcholine is released from the nerve terminal"
   ],
   "answer_index": 0,
   "explanation": "Loss of end plate receptors lowers the safety margin of transmission, so repeated activity produces a declining end plate potential.",
@@ -1495,9 +1495,9 @@
   "question": "In skeletal muscle, calcium release from the sarcoplasmic reticulum is triggered by:",
   "options": [
    "Direct mechanical coupling between T tubule and channel",
-   "Phosphorylation of troponin by protein kinase A",
+   "Calcium entering through voltage-gated calcium channels of the sarcolemma",
    "Sodium influx into the sarcoplasmic reticulum",
-   "Calcium entering through voltage-gated calcium channels of the sarcolemma"
+   "Phosphorylation of troponin by protein kinase A"
   ],
   "answer_index": 0,
   "explanation": "In skeletal muscle the dihydropyridine receptor acts as a voltage sensor mechanically linked to the ryanodine receptor, so extracellular calcium entry is not required.",
@@ -1510,10 +1510,10 @@
   "difficulty": "hard",
   "question": "In cardiac muscle, calcium-induced calcium release means that:",
   "options": [
-   "Calcium entry activates myosin light chain kinase directly",
+   "Calcium is released from the sarcoplasmic reticulum without any trigger",
    "Calcium entry triggers release from the store",
    "Contraction does not depend on extracellular calcium",
-   "Calcium is released from the sarcoplasmic reticulum without any trigger"
+   "Calcium entry activates myosin light chain kinase directly"
   ],
   "answer_index": 1,
   "explanation": "The calcium that enters during the plateau acts on ryanodine receptors to release a larger store of calcium from the sarcoplasmic reticulum.",
@@ -1543,9 +1543,9 @@
   "question": "During the overshoot of an action potential the membrane potential approaches:",
   "options": [
    "The potassium equilibrium potential",
-   "Zero millivolts",
+   "The chloride equilibrium potential",
    "The sodium equilibrium potential",
-   "The chloride equilibrium potential"
+   "Zero millivolts"
   ],
   "answer_index": 2,
   "explanation": "As sodium channels open, the membrane moves toward the positive sodium equilibrium potential but does not reach it because sodium channels inactivate.",
@@ -1574,10 +1574,10 @@
   "difficulty": "hard",
   "question": "The latch mechanism of smooth muscle allows:",
   "options": [
-   "Voluntary control of visceral muscle",
-   "Tension kept up at low energy cost",
    "Contraction without any calcium",
-   "Rapid alternating contraction and relaxation"
+   "Tension kept up at low energy cost",
+   "Rapid alternating contraction and relaxation",
+   "Voluntary control of visceral muscle"
   ],
   "answer_index": 1,
   "explanation": "Dephosphorylated cross-bridges remain attached and cycle slowly, so smooth muscle holds tension while consuming little ATP.",
@@ -1606,10 +1606,10 @@
   "difficulty": "easy",
   "question": "The protein that carries oxygen in red blood cells is:",
   "options": [
-   "Transferrin",
+   "Fibrinogen",
    "Haemoglobin",
-   "Albumin",
-   "Fibrinogen"
+   "Transferrin",
+   "Albumin"
   ],
   "answer_index": 1,
   "explanation": "Haemoglobin binds oxygen reversibly at its iron-containing haem groups and gives blood its transport capacity for oxygen.",
@@ -1638,10 +1638,10 @@
   "difficulty": "easy",
   "question": "Erythropoiesis in the healthy adult takes place mainly in the:",
   "options": [
-   "Lymph nodes",
+   "Spleen",
    "Bone marrow",
-   "Liver",
-   "Spleen"
+   "Lymph nodes",
+   "Liver"
   ],
   "answer_index": 1,
   "explanation": "After childhood the red marrow of axial bones is the main site of red cell production.",
@@ -1654,9 +1654,9 @@
   "difficulty": "easy",
   "question": "Erythropoietin is produced mainly by the:",
   "options": [
-   "Spleen",
    "Bone marrow stromal cells",
    "Liver",
+   "Spleen",
    "Kidney"
   ],
   "answer_index": 3,
@@ -1671,9 +1671,9 @@
   "question": "The metal ion essential for oxygen binding by haemoglobin is:",
   "options": [
    "Copper",
-   "Magnesium",
+   "Zinc",
    "Iron",
-   "Zinc"
+   "Magnesium"
   ],
   "answer_index": 2,
   "explanation": "Each haem group holds a ferrous iron atom that binds one oxygen molecule reversibly.",
@@ -1702,10 +1702,10 @@
   "difficulty": "easy",
   "question": "Which leucocyte releases histamine and heparin in allergic reactions?",
   "options": [
-   "Platelet",
+   "Neutrophil",
    "Erythrocyte",
    "Basophil",
-   "Neutrophil"
+   "Platelet"
   ],
   "answer_index": 2,
   "explanation": "Basophils store histamine and heparin in their granules and degranulate in immediate hypersensitivity responses.",
@@ -1719,9 +1719,9 @@
   "question": "Platelets are cell fragments derived from:",
   "options": [
    "Monocytes",
-   "Endothelial cells",
+   "Reticulocytes",
    "Megakaryocytes",
-   "Reticulocytes"
+   "Endothelial cells"
   ],
   "answer_index": 2,
   "explanation": "Megakaryocytes in the bone marrow shed cytoplasmic fragments that circulate as platelets.",
@@ -1734,8 +1734,8 @@
   "difficulty": "easy",
   "question": "The most abundant plasma protein is:",
   "options": [
-   "Immunoglobulin G",
    "Fibrinogen",
+   "Immunoglobulin G",
    "Plasma albumin",
    "Transferrin"
   ],
@@ -1750,9 +1750,9 @@
   "difficulty": "easy",
   "question": "A major function of plasma albumin is to:",
   "options": [
-   "Form the fibrin mesh of a clot",
-   "Maintain plasma oncotic pressure",
    "Transport oxygen to tissues",
+   "Maintain plasma oncotic pressure",
+   "Form the fibrin mesh of a clot",
    "Neutralize bacterial toxins as an antibody"
   ],
   "answer_index": 1,
@@ -1767,8 +1767,8 @@
   "question": "Antibodies in plasma belong mainly to which protein fraction?",
   "options": [
    "Gamma globulins",
-   "Fibrinogen",
    "Albumin",
+   "Fibrinogen",
    "Alpha globulins"
   ],
   "answer_index": 0,
@@ -1783,9 +1783,9 @@
   "question": "A person of blood group A has:",
   "options": [
    "A antigen and anti-B antibodies",
+   "Both A and B antigens on red cells",
    "No antigens on red cells",
-   "B antigen on red cells and anti-A antibodies",
-   "Both A and B antigens on red cells"
+   "B antigen on red cells and anti-A antibodies"
   ],
   "answer_index": 0,
   "explanation": "Group A red cells carry the A antigen, and the plasma contains naturally occurring antibodies against the B antigen.",
@@ -1814,9 +1814,9 @@
   "difficulty": "easy",
   "question": "Fibrin is formed from fibrinogen by the action of:",
   "options": [
-   "Heparin",
-   "Thrombin",
    "Plasmin",
+   "Thrombin",
+   "Heparin",
    "Erythropoietin"
   ],
   "answer_index": 1,
@@ -1846,10 +1846,10 @@
   "difficulty": "easy",
   "question": "Which ion is required at several steps of the coagulation cascade?",
   "options": [
-   "Chloride",
+   "Magnesium",
    "Calcium",
    "Copper",
-   "Magnesium"
+   "Chloride"
   ],
   "answer_index": 1,
   "explanation": "Calcium links clotting factors to phospholipid surfaces and is needed for the assembly of the tenase and prothrombinase complexes.",
@@ -1878,10 +1878,10 @@
   "difficulty": "easy",
   "question": "The percentage of blood volume occupied by red cells is called the:",
   "options": [
-   "Osmotic fragility",
+   "Erythrocyte sedimentation rate",
    "Mean corpuscular volume",
    "The haematocrit value",
-   "Erythrocyte sedimentation rate"
+   "Osmotic fragility"
   ],
   "answer_index": 2,
   "explanation": "Haematocrit expresses the packed red cell volume as a fraction of the whole blood sample.",
@@ -1894,8 +1894,8 @@
   "difficulty": "easy",
   "question": "Serum differs from plasma in that serum:",
   "options": [
-   "Contains no proteins",
    "Contains more red cells than plasma",
+   "Contains no proteins",
    "Has a higher albumin concentration",
    "Lacks fibrinogen and other factors"
   ],
@@ -1910,10 +1910,10 @@
   "difficulty": "easy",
   "question": "Which blood group is often described as the universal donor of packed red cells?",
   "options": [
+   "Group A positive",
    "Group B negative",
-   "Group AB positive",
    "Group O negative",
-   "Group A positive"
+   "Group AB positive"
   ],
   "answer_index": 2,
   "explanation": "Group O negative red cells lack A, B and Rh D antigens, so they are least likely to be attacked by recipient antibodies.",
@@ -1926,10 +1926,10 @@
   "difficulty": "medium",
   "question": "Hypoxia stimulates red cell production through:",
   "options": [
+   "Reduced plasma volume with concentration of red cells",
    "Increased destruction of senescent red cells",
-   "Direct stimulation of marrow by carbon dioxide",
    "Increased erythropoietin secretion by the kidney",
-   "Reduced plasma volume with concentration of red cells"
+   "Direct stimulation of marrow by carbon dioxide"
   ],
   "answer_index": 2,
   "explanation": "Renal oxygen sensing raises erythropoietin output, which expands the erythroid compartment over the following days.",
@@ -1943,9 +1943,9 @@
   "question": "A reticulocyte is:",
   "options": [
    "A white cell with a segmented nucleus",
-   "A mature red cell without a nucleus",
+   "A platelet precursor in the marrow",
    "An immature red cell with RNA",
-   "A platelet precursor in the marrow"
+   "A mature red cell without a nucleus"
   ],
   "answer_index": 2,
   "explanation": "Reticulocytes have just lost their nucleus and retain ribosomal RNA, so a raised count indicates active red cell production.",
@@ -1959,8 +1959,8 @@
   "question": "Iron absorbed from the intestine is transported in plasma by:",
   "options": [
    "Transferrin",
-   "Albumin",
    "Haptoglobin",
+   "Albumin",
    "Ceruloplasmin"
   ],
   "answer_index": 0,
@@ -1975,9 +1975,9 @@
   "question": "A shift of the oxygen-haemoglobin dissociation curve to the right means that:",
   "options": [
    "Haemoglobin releases oxygen more readily",
-   "Less oxygen is carried per gram of haemoglobin",
    "Oxygen affinity is unchanged but capacity falls",
-   "Haemoglobin binds oxygen more tightly"
+   "Haemoglobin binds oxygen more tightly",
+   "Less oxygen is carried per gram of haemoglobin"
   ],
   "answer_index": 0,
   "explanation": "A right shift lowers affinity, so unloading of oxygen at the tissues is easier; it is produced by carbon dioxide, hydrogen ions, heat and 2,3-BPG.",
@@ -2023,8 +2023,8 @@
   "question": "Carbonic anhydrase in the red cell catalyses:",
   "options": [
    "Carbon dioxide to carbonic acid",
-   "The binding of oxygen to haemoglobin",
    "The synthesis of 2,3-BPG from glucose",
+   "The binding of oxygen to haemoglobin",
    "The reduction of methaemoglobin"
   ],
   "answer_index": 0,
@@ -2040,8 +2040,8 @@
   "options": [
    "Destroys the red cell membrane immediately",
    "It binds haemoglobin with high affinity",
-   "Blocks carbonic anhydrase irreversibly",
-   "Increases 2,3-BPG production"
+   "Increases 2,3-BPG production",
+   "Blocks carbonic anhydrase irreversibly"
   ],
   "answer_index": 1,
   "explanation": "Carboxyhaemoglobin forms readily and also shifts the dissociation curve left, so both capacity and unloading of oxygen fall.",
@@ -2055,8 +2055,8 @@
   "question": "The erythrocyte sedimentation rate is increased mainly by:",
   "options": [
    "A rise in the number of circulating platelets",
-   "Increased red cell deformability",
    "Low plasma protein concentration",
+   "Increased red cell deformability",
    "Raised fibrinogen and globulins"
   ],
   "answer_index": 3,
@@ -2088,8 +2088,8 @@
   "options": [
    "Viral infections",
    "Parasitic worms and allergy",
-   "Oxygen transport",
-   "Bacterial endotoxin neutralization"
+   "Bacterial endotoxin neutralization",
+   "Oxygen transport"
   ],
   "answer_index": 1,
   "explanation": "Eosinophil granule proteins damage parasite surfaces, and eosinophils are prominent in allergic inflammation.",
@@ -2103,9 +2103,9 @@
   "question": "B lymphocytes are responsible for:",
   "options": [
    "Antibody production by plasma cells",
+   "Phagocytosis of bacteria",
    "Release of histamine",
-   "Direct killing of virus-infected cells",
-   "Phagocytosis of bacteria"
+   "Direct killing of virus-infected cells"
   ],
   "answer_index": 0,
   "explanation": "B cells recognize antigen through surface immunoglobulin and differentiate into antibody-secreting plasma cells.",
@@ -2118,10 +2118,10 @@
   "difficulty": "medium",
   "question": "Monocytes that leave the blood and enter tissues become:",
   "options": [
-   "Neutrophils",
-   "Macrophages",
    "Platelets",
-   "Erythrocytes"
+   "Macrophages",
+   "Erythrocytes",
+   "Neutrophils"
   ],
   "answer_index": 1,
   "explanation": "Tissue macrophages are long-lived phagocytes derived from circulating monocytes and take part in defence and immune presentation.",
@@ -2134,9 +2134,9 @@
   "difficulty": "medium",
   "question": "Platelet adhesion to exposed subendothelial collagen requires:",
   "options": [
-   "Albumin protein",
-   "Erythropoietin hormone",
    "Haptoglobin protein",
+   "Erythropoietin hormone",
+   "Albumin protein",
    "Von Willebrand factor"
   ],
   "answer_index": 3,
@@ -2167,9 +2167,9 @@
   "question": "Naturally occurring antibodies of the ABO system are mainly of which class?",
   "options": [
    "Immunoglobulin M",
-   "Immunoglobulin D",
+   "Immunoglobulin E",
    "Immunoglobulin A",
-   "Immunoglobulin E"
+   "Immunoglobulin D"
   ],
   "answer_index": 0,
   "explanation": "ABO antibodies are large pentameric IgM molecules that agglutinate incompatible red cells rapidly.",
@@ -2198,10 +2198,10 @@
   "difficulty": "medium",
   "question": "Clot retraction is produced by:",
   "options": [
-   "Continued thrombin generation",
+   "Fibrinolysis by plasmin",
    "Platelets pulling on the fibrin mesh",
-   "Endothelial cell migration into the clot",
-   "Fibrinolysis by plasmin"
+   "Continued thrombin generation",
+   "Endothelial cell migration into the clot"
   ],
   "answer_index": 1,
   "explanation": "Actin and myosin in platelets shorten the fibrin strands, which squeezes serum out and draws the wound edges together.",
@@ -2214,10 +2214,10 @@
   "difficulty": "medium",
   "question": "The normal function of antithrombin is to:",
   "options": [
-   "Convert plasminogen to plasmin",
-   "Inhibit thrombin directly",
    "Promote platelet adhesion",
-   "Activate factor X"
+   "Inhibit thrombin directly",
+   "Activate factor X",
+   "Convert plasminogen to plasmin"
   ],
   "answer_index": 1,
   "explanation": "Antithrombin is an endogenous anticoagulant that neutralizes thrombin and factor Xa, and its action is accelerated by heparin.",
@@ -2262,10 +2262,10 @@
   "difficulty": "hard",
   "question": "Thalassaemia results from:",
   "options": [
-   "A deficiency of carbonic anhydrase",
    "An inability to absorb iron from the gut",
+   "Production of a structurally abnormal globin chain",
    "Reduced synthesis of globin chains",
-   "Production of a structurally abnormal globin chain"
+   "A deficiency of carbonic anhydrase"
   ],
   "answer_index": 2,
   "explanation": "Thalassaemias arise from unbalanced globin chain synthesis, which damages red cell precursors and shortens red cell survival.",
@@ -2279,9 +2279,9 @@
   "question": "Thrombin contributes to hemostasis beyond converting fibrinogen by:",
   "options": [
    "Activating factors V, VIII and XIII",
+   "Inhibiting factor X production in the liver",
    "Blocking platelet adhesion to collagen",
-   "Converting plasminogen to plasmin",
-   "Inhibiting factor X production in the liver"
+   "Converting plasminogen to plasmin"
   ],
   "answer_index": 0,
   "explanation": "Thrombin is the central enzyme of coagulation: it activates cofactors and factor XIII, activates platelets and feeds back on earlier steps.",
@@ -2311,9 +2311,9 @@
   "question": "Tissue plasminogen activator acts by:",
   "options": [
    "Converting plasminogen to plasmin",
-   "Inhibiting thrombin generation",
    "Preventing platelet aggregation",
-   "Directly digesting fibrin without an intermediate"
+   "Directly digesting fibrin without an intermediate",
+   "Inhibiting thrombin generation"
   ],
   "answer_index": 0,
   "explanation": "Tissue plasminogen activator binds fibrin and activates plasminogen there, so clot lysis is concentrated at the clot itself.",
@@ -2328,8 +2328,8 @@
   "options": [
    "Shifting the oxygen curve right and aiding unloading",
    "Shifting the curve left and increasing oxygen loading in the lung",
-   "Preventing carbon dioxide transport as bicarbonate",
-   "Reducing the oxygen carrying capacity of haemoglobin"
+   "Reducing the oxygen carrying capacity of haemoglobin",
+   "Preventing carbon dioxide transport as bicarbonate"
   ],
   "answer_index": 0,
   "explanation": "2,3-BPG binds deoxygenated haemoglobin, lowering affinity so more oxygen is unloaded to tissues despite a lower arterial oxygen level.",
@@ -2343,9 +2343,9 @@
   "question": "The ABO blood group antigens are produced by:",
   "options": [
    "Specific glycosyltransferases encoded by the ABO gene",
-   "Binding of plasma antibodies to the red cell membrane",
+   "Direct translation of the antigen from messenger RNA",
    "Attachment of lipid anchors to red cell proteins",
-   "Direct translation of the antigen from messenger RNA"
+   "Binding of plasma antibodies to the red cell membrane"
   ],
   "answer_index": 0,
   "explanation": "The ABO gene encodes enzymes that add or omit terminal sugar residues on a precursor oligosaccharide, which determines the antigen.",
@@ -2358,9 +2358,9 @@
   "difficulty": "hard",
   "question": "In primary hemostasis the platelet plug is formed, whereas secondary hemostasis refers to:",
   "options": [
+   "Vasoconstriction of the injured vessel",
    "Restoration of the endothelial lining",
    "Removal of the clot by macrophages",
-   "Vasoconstriction of the injured vessel",
    "Fibrinogen to fibrin by the cascade"
   ],
   "answer_index": 3,
@@ -2374,9 +2374,9 @@
   "difficulty": "hard",
   "question": "Chronic kidney disease commonly causes anaemia because the kidney fails to:",
   "options": [
-   "Clear bilirubin from plasma",
-   "Synthesize haemoglobin chains",
    "Reabsorb filtered iron",
+   "Synthesize haemoglobin chains",
+   "Clear bilirubin from plasma",
    "Produce erythropoietin"
   ],
   "answer_index": 3,
@@ -2390,8 +2390,8 @@
   "difficulty": "hard",
   "question": "In iron deficiency the red cells are typically:",
   "options": [
-   "Normocytic with normal haemoglobin content",
    "Macrocytic and hyperchromic",
+   "Normocytic with normal haemoglobin content",
    "Large with retained nuclei",
    "Microcytic and hypochromic"
   ],
@@ -2406,10 +2406,10 @@
   "difficulty": "easy",
   "question": "The natural pacemaker of the heart is the:",
   "options": [
-   "Bundle of His",
    "Purkinje fibre network",
+   "Atrioventricular node",
    "Sinoatrial node",
-   "Atrioventricular node"
+   "Bundle of His"
   ],
   "answer_index": 2,
   "explanation": "The sinoatrial node has the fastest spontaneous depolarization and therefore sets the rhythm of the heart.",
@@ -2439,9 +2439,9 @@
   "question": "The valve between the left atrium and left ventricle is the:",
   "options": [
    "Tricuspid valve",
-   "Pulmonary valve",
+   "Aortic valve",
    "Mitral valve",
-   "Aortic valve"
+   "Pulmonary valve"
   ],
   "answer_index": 2,
   "explanation": "The mitral, or bicuspid, valve prevents backflow from the left ventricle into the left atrium during systole.",
@@ -2455,9 +2455,9 @@
   "question": "The valve that guards the exit of the right ventricle is the:",
   "options": [
    "Pulmonary valve",
-   "Mitral valve",
+   "Aortic valve",
    "Tricuspid valve",
-   "Aortic valve"
+   "Mitral valve"
   ],
   "answer_index": 0,
   "explanation": "The pulmonary semilunar valve opens during right ventricular ejection and closes at the start of diastole.",
@@ -2470,10 +2470,10 @@
   "difficulty": "easy",
   "question": "The right side of the heart receives blood from:",
   "options": [
+   "The aorta",
    "The coronary arteries",
-   "The pulmonary veins",
    "The systemic veins",
-   "The aorta"
+   "The pulmonary veins"
   ],
   "answer_index": 2,
   "explanation": "Deoxygenated systemic venous blood enters the right atrium and is then pumped to the lungs.",
@@ -2486,10 +2486,10 @@
   "difficulty": "easy",
   "question": "Blood vessels with the thinnest walls and the largest total cross-sectional area are:",
   "options": [
-   "Arterioles",
+   "Arteries",
    "Capillaries",
-   "Large veins",
-   "Arteries"
+   "Arterioles",
+   "Large veins"
   ],
   "answer_index": 1,
   "explanation": "Thin capillary walls allow exchange, and their huge combined cross-section slows flow to favour diffusion.",
@@ -2503,8 +2503,8 @@
   "question": "The first heart sound is produced by:",
   "options": [
    "Closure of the atrioventricular valves",
-   "Opening of the atrioventricular valves",
    "Closure of the semilunar valves",
+   "Opening of the atrioventricular valves",
    "Blood flowing into the coronary arteries"
   ],
   "answer_index": 0,
@@ -2534,10 +2534,10 @@
   "difficulty": "easy",
   "question": "Cardiac output is calculated as:",
   "options": [
-   "End diastolic volume minus heart rate",
+   "Blood pressure multiplied by heart rate",
    "Heart rate multiplied by stroke volume",
-   "Stroke volume divided by heart rate",
-   "Blood pressure multiplied by heart rate"
+   "End diastolic volume minus heart rate",
+   "Stroke volume divided by heart rate"
   ],
   "answer_index": 1,
   "explanation": "Cardiac output is the volume ejected per minute, which equals the volume per beat times the number of beats per minute.",
@@ -2552,8 +2552,8 @@
   "options": [
    "Ejected by both ventricles in one minute",
    "Ejected by one ventricle in a single beat",
-   "Entering the atrium during diastole",
-   "Remaining in the ventricle after ejection"
+   "Remaining in the ventricle after ejection",
+   "Entering the atrium during diastole"
   ],
   "answer_index": 1,
   "explanation": "Stroke volume is the difference between end diastolic and end systolic ventricular volume.",
@@ -2566,10 +2566,10 @@
   "difficulty": "easy",
   "question": "The pericardium mainly:",
   "options": [
-   "Conducts electrical impulses to the ventricles",
+   "Generates the force of contraction",
    "It protects the heart and reduces friction",
-   "Supplies oxygen directly to the myocardium",
-   "Generates the force of contraction"
+   "Conducts electrical impulses to the ventricles",
+   "Supplies oxygen directly to the myocardium"
   ],
   "answer_index": 1,
   "explanation": "The fibrous and serous pericardial layers enclose the heart, and pericardial fluid lubricates the moving surfaces.",
@@ -2582,8 +2582,8 @@
   "difficulty": "easy",
   "question": "Which vessel carries oxygenated blood from the lungs to the heart?",
   "options": [
-   "The pulmonary artery",
    "The superior vena cava",
+   "The pulmonary artery",
    "The pulmonary vein",
    "The coronary sinus"
   ],
@@ -2599,9 +2599,9 @@
   "question": "Blood flow through the coronary arteries occurs mainly during:",
   "options": [
    "Ventricular diastole",
-   "Isovolumetric contraction",
    "Atrial systole",
-   "The first heart sound"
+   "The first heart sound",
+   "Isovolumetric contraction"
   ],
   "answer_index": 0,
   "explanation": "Coronary flow is highest in diastole, when the myocardium is relaxed and intramyocardial compression is least.",
@@ -2614,10 +2614,10 @@
   "difficulty": "easy",
   "question": "The phase of the cardiac cycle in which the ventricles fill with blood is:",
   "options": [
-   "The ejection phase",
+   "Ventricular systole",
    "Isovolumetric contraction",
    "Ventricular diastole",
-   "Ventricular systole"
+   "The ejection phase"
   ],
   "answer_index": 2,
   "explanation": "During diastole the atrioventricular valves are open and blood flows into the relaxing ventricles.",
@@ -2646,9 +2646,9 @@
   "difficulty": "easy",
   "question": "Veins are able to hold a large volume of blood at low pressure because they:",
   "options": [
-   "Contain the highest resistance to flow",
-   "They are distensible and have valves",
    "Have thick muscular walls like arteries",
+   "They are distensible and have valves",
+   "Contain the highest resistance to flow",
    "Have no endothelial lining"
   ],
   "answer_index": 1,
@@ -2711,8 +2711,8 @@
   "question": "Systemic arterial pressure is highest in the:",
   "options": [
    "Capillaries",
-   "Venules",
    "Venae cavae",
+   "Venules",
    "The aorta"
   ],
   "answer_index": 3,
@@ -2726,9 +2726,9 @@
   "difficulty": "medium",
   "question": "Spontaneous depolarization of sinoatrial node cells during diastole is largely due to:",
   "options": [
-   "Opening of voltage-gated sodium channels of the neuronal type",
-   "A funny inward current and decay of potassium conductance",
    "Rapid calcium entry through L type channels",
+   "A funny inward current and decay of potassium conductance",
+   "Opening of voltage-gated sodium channels of the neuronal type",
    "Acetylcholine acting on muscarinic receptors"
   ],
   "answer_index": 1,
@@ -2745,7 +2745,7 @@
    "Calcium influx with potassium efflux",
    "Rapid sodium influx",
    "Chloride influx",
-   "Closure of all channels in the membrane"
+   "Closure of the channels in the membrane"
   ],
   "answer_index": 0,
   "explanation": "Slow calcium channels keep the membrane depolarized while potassium efflux begins, which lengthens the action potential.",
@@ -2760,8 +2760,8 @@
   "options": [
    "Speeds conduction through the atrioventricular node",
    "It prevents tetanic contraction and allows filling",
-   "Allows the heart to contract tetanically when needed",
-   "Increases the strength of each contraction"
+   "Increases the strength of each contraction",
+   "Allows the heart to contract tetanically when needed"
   ],
   "answer_index": 1,
   "explanation": "Because the muscle cannot be re-excited until it has nearly repolarized, contraction is followed by relaxation and filling.",
@@ -2774,10 +2774,10 @@
   "difficulty": "medium",
   "question": "According to the Frank-Starling relationship, increasing ventricular filling volume:",
   "options": [
-   "Has no effect on contractile force",
    "Slows conduction through the ventricles",
+   "Reduces the force of the next contraction",
    "It increases the force of the next beat",
-   "Reduces the force of the next contraction"
+   "Has no effect on contractile force"
   ],
   "answer_index": 2,
   "explanation": "Greater filling stretches the myocardium and improves actin-myosin overlap and calcium sensitivity, so ejection is stronger.",
@@ -2790,8 +2790,8 @@
   "difficulty": "medium",
   "question": "Preload of the ventricle refers to:",
   "options": [
-   "The resistance of the systemic arterioles",
    "The pressure the ventricle must overcome to eject",
+   "The resistance of the systemic arterioles",
    "The rate of the sinoatrial node",
    "The filling volume and the stretch it causes"
   ],
@@ -2806,8 +2806,8 @@
   "difficulty": "medium",
   "question": "Afterload is increased by:",
   "options": [
-   "An increase in venous return",
    "A rise in heart rate at constant pressure",
+   "An increase in venous return",
    "Greater ventricular compliance",
    "Rising arterial pressure and resistance"
   ],
@@ -2824,8 +2824,8 @@
   "options": [
    "Atrial depolarization wave",
    "Atrioventricular nodal delay",
-   "Ventricular depolarization",
-   "Ventricular repolarization"
+   "Ventricular repolarization",
+   "Ventricular depolarization"
   ],
   "answer_index": 0,
   "explanation": "The P wave records the spread of excitation through the atria, and the QRS complex records ventricular depolarization.",
@@ -2839,8 +2839,8 @@
   "question": "On the electrocardiogram the T wave represents:",
   "options": [
    "Ventricular repolarization",
-   "Atrial depolarization",
    "Atrial repolarization",
+   "Atrial depolarization",
    "Bundle of His conduction time"
   ],
   "answer_index": 0,
@@ -2854,9 +2854,9 @@
   "difficulty": "medium",
   "question": "Sympathetic stimulation of the heart acts mainly through:",
   "options": [
-   "Alpha receptors constricting the coronary arteries",
-   "Beta-1 receptors raising rate and force",
    "Muscarinic receptors slowing the pacemaker",
+   "Beta-1 receptors raising rate and force",
+   "Alpha receptors constricting the coronary arteries",
    "Direct electrical coupling to the atria"
   ],
   "answer_index": 1,
@@ -2870,10 +2870,10 @@
   "difficulty": "medium",
   "question": "Vagal stimulation of the heart:",
   "options": [
-   "Increases conduction velocity through the atrioventricular node",
    "Has no effect on the sinoatrial node",
+   "Increases contractility of the ventricles strongly",
    "It slows the rate by raising potassium conductance",
-   "Increases contractility of the ventricles strongly"
+   "Increases conduction velocity through the atrioventricular node"
   ],
   "answer_index": 2,
   "explanation": "Acetylcholine acting on muscarinic receptors hyperpolarizes pacemaker cells and slows the rate, and it also slows atrioventricular conduction.",
@@ -2886,9 +2886,9 @@
   "difficulty": "medium",
   "question": "Arterial baroreceptors are located in the:",
   "options": [
+   "Right atrium and the venae cavae",
    "Coronary arteries",
    "Pulmonary capillaries",
-   "Right atrium and the venae cavae",
    "Carotid sinus and aortic arch"
   ],
   "answer_index": 3,
@@ -2902,8 +2902,8 @@
   "difficulty": "medium",
   "question": "A fall in arterial pressure produces a baroreflex that:",
   "options": [
-   "Increases vagal tone and reduces heart rate",
    "Reduces sympathetic outflow and increases vagal tone",
+   "Increases vagal tone and reduces heart rate",
    "Has no effect on peripheral resistance",
    "Increases sympathetic outflow and reduces vagal tone"
   ],
@@ -2918,8 +2918,8 @@
   "difficulty": "medium",
   "question": "According to Poiseuille's law, resistance to blood flow in a vessel is:",
   "options": [
-   "Independent of vessel length",
    "Directly proportional to the radius",
+   "Independent of vessel length",
    "Inversely with the fourth power of radius",
    "Proportional to the square of the pressure"
   ],
@@ -2936,8 +2936,8 @@
   "options": [
    "The artery wall vibrates at a constant frequency regardless of flow",
    "Turbulent flow when cuff pressure falls below systolic",
-   "Blood flow becomes laminar in the brachial artery",
-   "The cuff itself resonates with the heart rate"
+   "The cuff itself resonates with the heart rate",
+   "Blood flow becomes laminar in the brachial artery"
   ],
   "answer_index": 1,
   "explanation": "Partial occlusion produces turbulent, audible flow, and the sounds disappear when flow becomes laminar again below diastolic pressure.",
@@ -2950,10 +2950,10 @@
   "difficulty": "medium",
   "question": "Net capillary filtration at the arterial end is favoured by:",
   "options": [
-   "Lymphatic pumping inside the capillary",
+   "A higher oncotic pressure than hydrostatic pressure",
    "The absence of any pressure gradient",
    "Hydrostatic pressure exceeding oncotic pressure",
-   "A higher oncotic pressure than hydrostatic pressure"
+   "Lymphatic pumping inside the capillary"
   ],
   "answer_index": 2,
   "explanation": "At the arterial end capillary hydrostatic pressure is high, so fluid moves out; the balance reverses toward the venous end.",
@@ -2966,9 +2966,9 @@
   "difficulty": "medium",
   "question": "Lymphatic vessels are important because they:",
   "options": [
+   "Carry oxygen to the tissues",
    "Store red blood cells",
    "Generate the arterial pressure",
-   "Carry oxygen to the tissues",
    "Return tissue fluid to blood"
   ],
   "answer_index": 3,
@@ -2982,9 +2982,9 @@
   "difficulty": "medium",
   "question": "Venous return to the heart is assisted by:",
   "options": [
-   "Aortic compliance",
-   "Muscle pump, valves and respiratory pump",
    "Arteriolar constriction",
+   "Muscle pump, valves and respiratory pump",
+   "Aortic compliance",
    "Reduced right atrial pressure during inspiration"
   ],
   "answer_index": 1,
@@ -2998,8 +2998,8 @@
   "difficulty": "medium",
   "question": "Autoregulation of blood flow in organs such as the kidney and brain means that flow:",
   "options": [
-   "Depends on sympathetic nerve activity",
    "Changes in direct proportion to arterial pressure",
+   "Depends on sympathetic nerve activity",
    "Ceases when pressure falls slightly",
    "It stays constant despite pressure changes"
   ],
@@ -3014,8 +3014,8 @@
   "difficulty": "medium",
   "question": "The renin-angiotensin-aldosterone system raises blood pressure by:",
   "options": [
-   "Lowering cardiac contractility directly",
    "Reducing sympathetic outflow to vessels",
+   "Lowering cardiac contractility directly",
    "Vasoconstriction and sodium retention",
    "Lowering cardiac contractility"
   ],
@@ -3046,9 +3046,9 @@
   "difficulty": "hard",
   "question": "Ejection fraction is defined as:",
   "options": [
+   "End systolic volume divided by stroke volume",
    "Stroke volume multiplied by heart rate",
    "Cardiac output divided by heart rate",
-   "End systolic volume divided by stroke volume",
    "Stroke volume over end diastolic volume"
   ],
   "answer_index": 3,
@@ -3062,8 +3062,8 @@
   "difficulty": "hard",
   "question": "The Fick principle allows cardiac output to be calculated from:",
   "options": [
-   "Arterial pressure divided by peripheral resistance",
    "Heart rate multiplied by ejection fraction",
+   "Arterial pressure divided by peripheral resistance",
    "End diastolic volume minus end systolic volume",
    "Oxygen uptake divided by AV difference"
   ],
@@ -3078,8 +3078,8 @@
   "difficulty": "hard",
   "question": "The Frank-Starling mechanism is explained at the level of the sarcomere by:",
   "options": [
-   "Increased calcium release from a longer T tubule",
    "Greater numbers of mitochondria in stretched fibres",
+   "Increased calcium release from a longer T tubule",
    "Improved filament overlap and calcium sensitivity",
    "Reduced afterload on the stretched ventricle"
   ],
@@ -3094,8 +3094,8 @@
   "difficulty": "hard",
   "question": "Coronary blood flow depends most critically on:",
   "options": [
-   "Peak systolic ventricular pressure",
    "Right atrial pressure",
+   "Peak systolic ventricular pressure",
    "The rate of pulmonary blood flow",
    "Diastolic aortic pressure"
   ],
@@ -3110,10 +3110,10 @@
   "difficulty": "hard",
   "question": "The myocardium extracts which fraction of delivered oxygen at rest?",
   "options": [
-   "None, because it uses anaerobic metabolism",
+   "A very small fraction, so demand is met mainly by greater extraction",
    "A high fraction, so demand needs more flow",
-   "Half, so extraction and flow contribute equally",
-   "A very small fraction, so demand is met mainly by greater extraction"
+   "A negligible share, because it uses anaerobic metabolism",
+   "Half, so extraction and flow contribute equally"
   ],
   "answer_index": 1,
   "explanation": "Resting myocardial oxygen extraction is already near maximal, so any extra demand requires coronary vasodilatation and higher flow.",
@@ -3127,9 +3127,9 @@
   "question": "Atrial stretch as blood volume rises tends to increase heart rate through:",
   "options": [
    "The Bainbridge reflex cutting vagal tone",
-   "Closure of the atrioventricular valves",
    "A fall in sympathetic outflow to the heart",
-   "Direct inhibition of the sinoatrial node"
+   "Direct inhibition of the sinoatrial node",
+   "Closure of the atrioventricular valves"
   ],
   "answer_index": 0,
   "explanation": "Atrial stretch receptors signal the brainstem to reduce vagal tone and increase sympathetic drive, so the rate rises when volume load increases.",
@@ -3159,9 +3159,9 @@
   "question": "In severe haemorrhage, blood pressure is initially maintained by:",
   "options": [
    "Baroreflex vasoconstriction",
-   "A fall in circulating angiotensin",
+   "Immediate renal sodium excretion",
    "Vagal stimulation of the heart",
-   "Immediate renal sodium excretion"
+   "A fall in circulating angiotensin"
   ],
   "answer_index": 0,
   "explanation": "Baroreflex responses raise sympathetic tone, constricting arterioles and veins and increasing heart rate while fluid shifts into the capillaries.",
@@ -3175,9 +3175,9 @@
   "question": "Endothelial nitric oxide affects vascular smooth muscle by:",
   "options": [
    "Raising cyclic GMP and causing relaxation",
-   "Increasing endothelin release",
    "Raising cytosolic calcium and causing contraction",
-   "Blocking beta adrenergic receptors"
+   "Blocking beta adrenergic receptors",
+   "Increasing endothelin release"
   ],
   "answer_index": 0,
   "explanation": "Nitric oxide diffuses into smooth muscle, activates guanylate cyclase and lowers calcium, so the vessel dilates.",
@@ -3192,8 +3192,8 @@
   "options": [
    "Generates less pressure than a smaller ventricle",
    "Generates more pressure than a smaller ventricle",
-   "Does not eject any blood",
-   "Has the same pressure as a smaller ventricle"
+   "Has the same pressure as a smaller ventricle",
+   "Does not eject any blood"
   ],
   "answer_index": 0,
   "explanation": "Pressure equals tension times wall thickness divided by radius, so a larger radius means less pressure for the same tension, which worsens failure.",
@@ -3207,9 +3207,9 @@
   "question": "Gas exchange between air and blood takes place in the:",
   "options": [
    "Trachea",
-   "Pleural cavity",
+   "Bronchi",
    "Alveoli",
-   "Bronchi"
+   "Pleural cavity"
   ],
   "answer_index": 2,
   "explanation": "Alveoli have extremely thin walls and a large surface area, which allows rapid diffusion of oxygen and carbon dioxide.",
@@ -3222,10 +3222,10 @@
   "difficulty": "easy",
   "question": "The main muscle of quiet inspiration is the:",
   "options": [
-   "Sternocleidomastoid",
-   "The diaphragm muscle",
    "Internal intercostal muscle",
-   "Rectus abdominis"
+   "The diaphragm muscle",
+   "Rectus abdominis",
+   "Sternocleidomastoid"
   ],
   "answer_index": 1,
   "explanation": "Diaphragmatic contraction lowers the floor of the thorax and increases thoracic volume, drawing air in.",
@@ -3238,10 +3238,10 @@
   "difficulty": "easy",
   "question": "Pulmonary surfactant is secreted by:",
   "options": [
-   "Type I alveolar epithelial cells",
+   "Ciliated cells of the bronchi",
    "Type II alveolar cells",
    "Alveolar macrophages",
-   "Ciliated cells of the bronchi"
+   "Type I alveolar epithelial cells"
   ],
   "answer_index": 1,
   "explanation": "Type II pneumocytes produce surfactant, which lowers alveolar surface tension and prevents collapse at low lung volumes.",
@@ -3255,9 +3255,9 @@
   "question": "The main function of surfactant is to:",
   "options": [
    "Reduce surface tension and stabilize alveoli",
+   "Transport oxygen across the alveolar membrane",
    "Trap inhaled particles in mucus",
-   "Increase surface tension to keep alveoli open",
-   "Transport oxygen across the alveolar membrane"
+   "Increase surface tension to keep alveoli open"
   ],
   "answer_index": 0,
   "explanation": "By lowering surface tension surfactant reduces the pressure needed to keep alveoli open and prevents small alveoli from emptying into large ones.",
@@ -3270,10 +3270,10 @@
   "difficulty": "easy",
   "question": "Which lung volume cannot be measured by simple spirometry?",
   "options": [
+   "Inspiratory reserve volume",
    "Expiratory reserve volume",
-   "Tidal volume",
    "Residual volume",
-   "Inspiratory reserve volume"
+   "Tidal volume"
   ],
   "answer_index": 2,
   "explanation": "Residual volume stays in the lung after maximal expiration, so it cannot be exhaled into a spirometer and needs another method.",
@@ -3319,9 +3319,9 @@
   "question": "Most of the carbon dioxide in blood is transported as:",
   "options": [
    "Bicarbonate ions dissolved in plasma",
+   "Carbamino compounds with haemoglobin",
    "Carbonate crystals in red cells",
-   "Carbon dioxide dissolved in plasma",
-   "Carbamino compounds with haemoglobin"
+   "Carbon dioxide dissolved in plasma"
   ],
   "answer_index": 0,
   "explanation": "Carbonic anhydrase converts carbon dioxide to bicarbonate, which carries most of the carbon dioxide to the lungs.",
@@ -3334,8 +3334,8 @@
   "difficulty": "easy",
   "question": "Most oxygen in blood is carried:",
   "options": [
-   "As bicarbonate",
    "Dissolved in the plasma",
+   "As bicarbonate",
    "Bound to albumin",
    "Bound to haemoglobin"
   ],
@@ -3350,10 +3350,10 @@
   "difficulty": "easy",
   "question": "The rhythm of breathing is generated mainly in the:",
   "options": [
-   "The cerebral cortex",
+   "Hypothalamus",
    "Medulla oblongata",
    "Cerebellum",
-   "Hypothalamus"
+   "The cerebral cortex"
   ],
   "answer_index": 1,
   "explanation": "The medullary respiratory centres generate the basic rhythm, modified by higher centres and by sensory inputs.",
@@ -3366,8 +3366,8 @@
   "difficulty": "easy",
   "question": "The diaphragm is supplied by the:",
   "options": [
-   "Intercostal nerves",
    "Vagus nerve",
+   "Intercostal nerves",
    "Phrenic nerve",
    "Sympathetic chain"
   ],
@@ -3383,9 +3383,9 @@
   "question": "Intrapleural pressure in a healthy resting person is:",
   "options": [
    "Slightly negative to atmosphere",
+   "Higher than alveolar pressure during inspiration",
    "Positive and rising during expiration",
-   "Equal to atmospheric pressure",
-   "Higher than alveolar pressure during inspiration"
+   "Equal to atmospheric pressure"
   ],
   "answer_index": 0,
   "explanation": "Elastic recoil of the lung and outward pull of the chest wall keep the pleural space at subatmospheric pressure.",
@@ -3398,9 +3398,9 @@
   "difficulty": "easy",
   "question": "A pneumothorax means that:",
   "options": [
-   "Blood has entered the alveoli",
-   "The airways are obstructed by mucus",
    "Fluid has collected inside the alveoli",
+   "The airways are obstructed by mucus",
+   "Blood has entered the alveoli",
    "Air has entered the pleural space"
   ],
   "answer_index": 3,
@@ -3414,10 +3414,10 @@
   "difficulty": "easy",
   "question": "Anatomical dead space refers to:",
   "options": [
-   "The volume of a single alveolus",
    "The air remaining after maximal expiration",
+   "The volume of unperfused alveoli",
    "The volume of the conducting airways",
-   "The volume of unperfused alveoli"
+   "The volume of a single alveolus"
   ],
   "answer_index": 2,
   "explanation": "Air in the trachea and bronchi does not reach respiratory units, so it takes no part in gas exchange.",
@@ -3448,8 +3448,8 @@
   "options": [
    "It is much more soluble in the membrane",
    "Has a higher partial pressure in the atmosphere",
-   "Is carried by a specific channel protein",
-   "Is actively transported by type I cells"
+   "Is actively transported by type I cells",
+   "Is carried by a specific channel protein"
   ],
   "answer_index": 0,
   "explanation": "Diffusion depends on solubility as well as on the gradient, and carbon dioxide is far more soluble than oxygen.",
@@ -3463,9 +3463,9 @@
   "question": "Lung compliance is a measure of:",
   "options": [
    "The volume of air moved per minute",
-   "The rate of oxygen consumption",
+   "The resistance of the airways to flow",
    "How easily the lung expands",
-   "The resistance of the airways to flow"
+   "The rate of oxygen consumption"
   ],
   "answer_index": 2,
   "explanation": "Compliance is the change in lung volume divided by the change in distending pressure.",
@@ -3480,8 +3480,8 @@
   "options": [
    "The diaphragm contracts strongly",
    "Diaphragm relaxation and recoil",
-   "The external intercostals contract",
-   "Abdominal muscles contract forcefully"
+   "Abdominal muscles contract forcefully",
+   "The external intercostals contract"
   ],
   "answer_index": 1,
   "explanation": "Quiet expiration is passive, driven by the elastic recoil of the lung and chest wall as the inspiratory muscles relax.",
@@ -3494,8 +3494,8 @@
   "difficulty": "easy",
   "question": "The epiglottis functions to:",
   "options": [
-   "Produce surfactant",
    "Warm and humidify inspired air",
+   "Produce surfactant",
    "It keeps food out of the larynx",
    "Filter blood in the pulmonary capillary"
   ],
@@ -3510,9 +3510,9 @@
   "difficulty": "easy",
   "question": "The pleura and pleural fluid mainly serve to:",
   "options": [
-   "Filter inhaled dust",
-   "Generate the pressure for inspiration",
    "Carry oxygen to the lung tissue",
+   "Generate the pressure for inspiration",
+   "Filter inhaled dust",
    "Reduce friction between lung and wall"
   ],
   "answer_index": 3,
@@ -3526,9 +3526,9 @@
   "difficulty": "medium",
   "question": "Air moves into the lungs during inspiration because:",
   "options": [
-   "Pleural pressure becomes positive",
-   "The airways actively contract",
    "Alveolar pressure rises above atmospheric pressure",
+   "The airways actively contract",
+   "Pleural pressure becomes positive",
    "Alveolar pressure falls below atmospheric pressure"
   ],
   "answer_index": 3,
@@ -3544,8 +3544,8 @@
   "options": [
    "Thoracic expansion pulls the elastic lung outward",
    "The lung actively contracts",
-   "Alveolar pressure rises above atmospheric pressure",
-   "Air leaves the pleural space"
+   "Air leaves the pleural space",
+   "Alveolar pressure rises above atmospheric pressure"
   ],
   "answer_index": 0,
   "explanation": "As the chest wall moves outward the elastic lung resists stretching, so the pressure in the pleural space falls further.",
@@ -3558,9 +3558,9 @@
   "difficulty": "medium",
   "question": "Alveolar ventilation is calculated as:",
   "options": [
-   "Vital capacity multiplied by respiratory rate",
    "Residual volume plus tidal volume",
    "Tidal volume multiplied by respiratory rate",
+   "Vital capacity multiplied by respiratory rate",
    "Tidal volume minus dead space times rate"
   ],
   "answer_index": 3,
@@ -3574,10 +3574,10 @@
   "difficulty": "medium",
   "question": "Rapid shallow breathing reduces alveolar ventilation mainly because:",
   "options": [
+   "Surfactant production stops",
    "The diffusion distance increases",
-   "Haemoglobin saturation falls immediately",
    "More of each breath stays in dead space",
-   "Surfactant production stops"
+   "Haemoglobin saturation falls immediately"
   ],
   "answer_index": 2,
   "explanation": "With small tidal volumes the fixed dead space takes a larger share of each breath, so alveolar ventilation falls.",
@@ -3590,10 +3590,10 @@
   "difficulty": "medium",
   "question": "The ventilation to perfusion ratio of the lung is highest at the:",
   "options": [
-   "Hilum",
-   "Apex",
    "Middle zone",
-   "Base"
+   "Apex",
+   "Base",
+   "Hilum"
   ],
   "answer_index": 1,
   "explanation": "Gravity reduces blood flow more than ventilation at the apex, so ventilation exceeds perfusion there and the ratio is highest.",
@@ -3606,10 +3606,10 @@
   "difficulty": "medium",
   "question": "A shunt in the lung means:",
   "options": [
-   "Blood bypasses the left atrium",
-   "Blood perfuses regions that are not ventilated",
    "Ventilation and perfusion are perfectly matched",
-   "Air reaches regions that are not perfused"
+   "Blood perfuses regions that are not ventilated",
+   "Air reaches regions that are not perfused",
+   "Blood bypasses the left atrium"
   ],
   "answer_index": 1,
   "explanation": "In a shunt, deoxygenated blood passes through unventilated lung and returns to the arterial circulation without picking up oxygen.",
@@ -3623,9 +3623,9 @@
   "question": "The oxygen-haemoglobin dissociation curve is sigmoid shaped because:",
   "options": [
    "Oxygen is transported by active transport",
-   "Haemoglobin binds oxygen irreversibly",
+   "Plasma proteins bind oxygen",
    "One oxygen bound helps the next bind",
-   "Plasma proteins bind oxygen"
+   "Haemoglobin binds oxygen irreversibly"
   ],
   "answer_index": 2,
   "explanation": "Positive cooperativity between haem subunits produces the steep middle portion that allows both loading in the lung and unloading in tissue.",
@@ -3639,9 +3639,9 @@
   "question": "Hypoxia in a region of the lung causes local pulmonary vessels to:",
   "options": [
    "Constrict and divert blood elsewhere",
-   "Dilate, increasing blood flow to the hypoxic area",
    "Close and permanently",
-   "Show no change in tone"
+   "Show no change in tone",
+   "Dilate, increasing blood flow to the hypoxic area"
   ],
   "answer_index": 0,
   "explanation": "Hypoxic pulmonary vasoconstriction redirects blood away from poorly ventilated units and improves overall gas exchange.",
@@ -3654,9 +3654,9 @@
   "difficulty": "medium",
   "question": "The Haldane effect describes the fact that:",
   "options": [
-   "Carbon dioxide increases oxygen affinity",
    "Carbon monoxide displaces carbon dioxide",
    "Oxygenated haemoglobin carries more carbon dioxide",
+   "Carbon dioxide increases oxygen affinity",
    "Deoxygenated haemoglobin carries more CO2"
   ],
   "answer_index": 3,
@@ -3672,8 +3672,8 @@
   "options": [
    "CSF hydrogen ion concentration",
    "Arterial oxygen partial pressure",
-   "Lung stretch",
-   "Blood glucose concentration"
+   "Blood glucose concentration",
+   "Lung stretch"
   ],
   "answer_index": 0,
   "explanation": "Carbon dioxide crosses the blood brain barrier and generates hydrogen ions in the cerebrospinal fluid, which stimulates the central receptors.",
@@ -3704,8 +3704,8 @@
   "options": [
    "Increases the depth of each breath",
    "Limits inspiration when lungs inflate",
-   "Initiates coughing",
-   "Has no role in quiet breathing in adults"
+   "Has no role in quiet breathing in adults",
+   "Initiates coughing"
   ],
   "answer_index": 1,
   "explanation": "Stretch receptors in the airways signal through the vagus to terminate inspiration, protecting the lung from over inflation.",
@@ -3719,9 +3719,9 @@
   "question": "In pulmonary fibrosis, lung compliance is:",
   "options": [
    "Reduced, so more pressure is needed",
+   "Unchanged but resistance rises",
    "Increased during expiration",
-   "Increased, so less pressure is needed",
-   "Unchanged but resistance rises"
+   "Increased, so less pressure is needed"
   ],
   "answer_index": 0,
   "explanation": "Fibrotic lung tissue is stiff, so a larger pressure change is required for the same volume change, making breathing harder.",
@@ -3734,10 +3734,10 @@
   "difficulty": "medium",
   "question": "In emphysema, loss of elastic recoil leads to:",
   "options": [
-   "Reduced residual volume",
+   "Increased surfactant production",
    "Increased compliance and trapping",
-   "Decreased compliance and stiff lungs",
-   "Increased surfactant production"
+   "Reduced residual volume",
+   "Decreased compliance and stiff lungs"
   ],
   "answer_index": 1,
   "explanation": "Destruction of alveolar walls reduces elastic recoil, so the lung is easy to inflate but tends to trap air on expiration.",
@@ -3750,10 +3750,10 @@
   "difficulty": "medium",
   "question": "Functional residual capacity is the sum of:",
   "options": [
-   "Vital capacity and residual volume",
-   "Expiratory reserve plus residual volume",
    "Tidal volume and residual volume",
-   "Tidal volume and inspiratory reserve volume"
+   "Expiratory reserve plus residual volume",
+   "Tidal volume and inspiratory reserve volume",
+   "Vital capacity and residual volume"
   ],
   "answer_index": 1,
   "explanation": "Functional residual capacity is the air left in the lung at the end of a quiet expiration, when outward chest wall pull balances inward lung recoil.",
@@ -3768,8 +3768,8 @@
   "options": [
    "Larger area and thinner membrane",
    "A thicker membrane and a smaller area",
-   "Lower solubility of the gas",
-   "A lower partial pressure gradient"
+   "A lower partial pressure gradient",
+   "Lower solubility of the gas"
   ],
   "answer_index": 0,
   "explanation": "Diffusion is proportional to area and the pressure gradient and inversely proportional to thickness, so a thin, large membrane favours exchange.",
@@ -3782,8 +3782,8 @@
   "difficulty": "medium",
   "question": "Carbon dioxide is carried by haemoglobin as:",
   "options": [
-   "Bicarbonate bound to the haem group",
    "Carboxyhaemoglobin at the iron atom",
+   "Bicarbonate bound to the haem group",
    "Carbonate bound to albumin",
    "Carbamino compounds on globin"
   ],
@@ -3798,10 +3798,10 @@
   "difficulty": "medium",
   "question": "Minute ventilation is the product of:",
   "options": [
-   "Residual volume and respiratory rate",
+   "Alveolar ventilation and dead space",
    "Vital capacity and respiratory rate",
    "Tidal volume times respiratory rate",
-   "Alveolar ventilation and dead space"
+   "Residual volume and respiratory rate"
   ],
   "answer_index": 2,
   "explanation": "Minute ventilation is the total volume moved in or out per minute, before dead space is taken into account.",
@@ -3814,9 +3814,9 @@
   "difficulty": "medium",
   "question": "Mucociliary clearance in the airways depends on:",
   "options": [
-   "Surfactant dissolving inhaled particles",
+   "Alveolar macrophages digesting the particles",
    "Cilia moving mucus toward the pharynx",
-   "Alveolar macrophages digesting all particles",
+   "Surfactant dissolving inhaled particles",
    "Smooth muscle contraction of the alveoli"
   ],
   "answer_index": 1,
@@ -3847,9 +3847,9 @@
   "question": "The Bohr and Haldane effects together optimize gas exchange because they:",
   "options": [
    "They aid unloading in tissue and loading in lung",
-   "Maintain a constant haemoglobin affinity everywhere",
+   "Increase the oxygen capacity of haemoglobin in the lung",
    "Reduce the diffusion distance in the alveolus",
-   "Increase the oxygen capacity of haemoglobin in the lung"
+   "Maintain a constant haemoglobin affinity everywhere"
   ],
   "answer_index": 0,
   "explanation": "Each effect favours uptake of one gas where it is low and release where it is high, so both gases move in the right direction in each site.",
@@ -3862,9 +3862,9 @@
   "difficulty": "hard",
   "question": "A large physiological dead space will cause:",
   "options": [
-   "No change in carbon dioxide elimination",
-   "A widened arterial to alveolar carbon dioxide difference",
    "A fall in arterial carbon dioxide with a normal gradient",
+   "A widened arterial to alveolar carbon dioxide difference",
+   "No change in carbon dioxide elimination",
    "A rise in arterial oxygen with no change in carbon dioxide"
   ],
   "answer_index": 1,
@@ -3894,10 +3894,10 @@
   "difficulty": "hard",
   "question": "Surfactant reduces the tendency of small alveoli to collapse because surface tension:",
   "options": [
-   "Depends on alveolar wall thickness",
+   "Is the same in the alveoli of different sizes",
    "Rises in small alveoli and stabilizes them",
    "Surface tension falls more in small alveoli",
-   "Is the same in all alveoli regardless of size"
+   "Depends on alveolar wall thickness"
   ],
   "answer_index": 2,
   "explanation": "Compression of the surfactant film during expiration lowers surface tension more in small units, equalizing pressures and preventing collapse.",
@@ -3910,9 +3910,9 @@
   "difficulty": "hard",
   "question": "The alveolar gas equation allows estimation of:",
   "options": [
-   "Lung compliance from tidal volume",
    "Dead space from respiratory rate",
    "Arterial oxygen content from haemoglobin concentration",
+   "Lung compliance from tidal volume",
    "Alveolar oxygen partial pressure"
   ],
   "answer_index": 3,
@@ -3926,10 +3926,10 @@
   "difficulty": "hard",
   "question": "During exercise, ventilation increases sharply at a workload above which:",
   "options": [
+   "Surfactant production increases",
    "Dead space falls to zero",
-   "Arterial oxygen partial pressure falls below resting values",
    "Lactic acidosis adds a hydrogen ion stimulus to ventilation",
-   "Surfactant production increases"
+   "Arterial oxygen partial pressure falls below resting values"
   ],
   "answer_index": 2,
   "explanation": "Above the anaerobic threshold, lactic acid lowers pH and stimulates ventilation more steeply than oxygen consumption alone would predict.",
@@ -3942,9 +3942,9 @@
   "difficulty": "hard",
   "question": "Pulmonary vascular resistance is lowest when lung volume is:",
   "options": [
-   "At total lung capacity",
-   "At residual volume",
    "At maximal inspiration of a deep breath",
+   "At residual volume",
+   "At total lung capacity",
    "Near functional residual capacity"
   ],
   "answer_index": 3,
@@ -3958,9 +3958,9 @@
   "difficulty": "hard",
   "question": "J receptors in the pulmonary interstitium are stimulated by:",
   "options": [
+   "Stretch of the chest wall",
    "A fall in arterial oxygen",
    "A rise in arterial carbon dioxide",
-   "Stretch of the chest wall",
    "Interstitial fluid and oedema"
   ],
   "answer_index": 3,
@@ -3975,9 +3975,9 @@
   "question": "Diffusing capacity of the lung for carbon monoxide is used clinically because carbon monoxide:",
   "options": [
    "Its uptake is limited by diffusion",
-   "Diffuses through the airway wall",
    "Is produced by alveolar cells",
-   "Is not absorbed by haemoglobin"
+   "Is not absorbed by haemoglobin",
+   "Diffuses through the airway wall"
   ],
   "answer_index": 0,
   "explanation": "Because uptake is essentially complete once carbon monoxide reaches capillary blood, its transfer reflects the diffusion properties of the membrane.",
@@ -3991,9 +3991,9 @@
   "question": "In the upright lung, alveolar size is larger at the apex, which means apical alveoli:",
   "options": [
    "Have a higher blood flow than basal alveoli",
-   "Are more compliant and ventilate more",
+   "Receive most of the pulmonary blood flow",
    "Less compliant and ventilate less",
-   "Receive most of the pulmonary blood flow"
+   "Are more compliant and ventilate more"
   ],
   "answer_index": 2,
   "explanation": "Alveoli at the apex are already partly expanded and operate on a flatter part of the compliance curve, so they change volume less for the same pressure.",
@@ -4006,8 +4006,8 @@
   "difficulty": "easy",
   "question": "The functional unit of the kidney is the:",
   "options": [
-   "Renal pelvis",
    "Glomerulus",
+   "Renal pelvis",
    "The nephron unit",
    "Loop of Henle"
   ],
@@ -4023,9 +4023,9 @@
   "question": "Glomerular filtration takes place in the:",
   "options": [
    "Renal corpuscle",
-   "Collecting duct",
    "Proximal tubule",
-   "Thick ascending limb"
+   "Thick ascending limb",
+   "Collecting duct"
   ],
   "answer_index": 0,
   "explanation": "Plasma is filtered through the glomerular capillary wall into Bowman's capsule in the renal corpuscle.",
@@ -4039,9 +4039,9 @@
   "question": "Most reabsorption of filtered sodium, water and glucose occurs in the:",
   "options": [
    "Distal convoluted tubule",
-   "Descending limb of the loop of Henle",
+   "Collecting duct",
    "Proximal convoluted tubule",
-   "Collecting duct"
+   "Descending limb of the loop of Henle"
   ],
   "answer_index": 2,
   "explanation": "The proximal tubule reabsorbs the bulk of the filtered load, including nearly all glucose and amino acids.",
@@ -4054,9 +4054,9 @@
   "difficulty": "easy",
   "question": "Glucose is reabsorbed from the filtrate mainly in the:",
   "options": [
+   "Distal tubule",
    "Thin descending limb",
    "Collecting duct",
-   "Distal tubule",
    "Proximal tubule"
   ],
   "answer_index": 3,
@@ -4070,9 +4070,9 @@
   "difficulty": "easy",
   "question": "Water reabsorption in the collecting duct is regulated mainly by:",
   "options": [
-   "Aldosterone",
-   "Antidiuretic hormone",
    "Atrial natriuretic peptide",
+   "Antidiuretic hormone",
+   "Aldosterone",
    "Parathyroid hormone"
   ],
   "answer_index": 1,
@@ -4086,10 +4086,10 @@
   "difficulty": "easy",
   "question": "Aldosterone acts mainly to:",
   "options": [
-   "Increase glucose reabsorption",
+   "Reduce water reabsorption",
    "Sodium reabsorption and potassium loss",
-   "Increase sodium excretion and potassium retention",
-   "Reduce water reabsorption"
+   "Increase glucose reabsorption",
+   "Increase sodium excretion and potassium retention"
   ],
   "answer_index": 1,
   "explanation": "Aldosterone increases sodium channel and pump activity in the distal nephron, so sodium is retained and potassium is lost.",
@@ -4118,10 +4118,10 @@
   "difficulty": "easy",
   "question": "Renin is secreted by:",
   "options": [
-   "Macula densa cells",
-   "Juxtaglomerular cells",
    "Cells of the collecting duct",
-   "Podocytes"
+   "Juxtaglomerular cells",
+   "Podocytes",
+   "Macula densa cells"
   ],
   "answer_index": 1,
   "explanation": "Granular cells in the afferent arteriole release renin when renal perfusion pressure falls or sympathetic tone rises.",
@@ -4135,8 +4135,8 @@
   "question": "The macula densa senses:",
   "options": [
    "Arterial oxygen content",
-   "Blood pH in the renal artery",
    "Plasma glucose concentration",
+   "Blood pH in the renal artery",
    "Distal sodium chloride"
   ],
   "answer_index": 3,
@@ -4150,8 +4150,8 @@
   "difficulty": "easy",
   "question": "Which substance is normally not filtered at the glomerulus?",
   "options": [
-   "Sodium ions in plasma",
    "Glucose",
+   "Sodium ions in plasma",
    "Plasma albumin",
    "Urea"
   ],
@@ -4166,10 +4166,10 @@
   "difficulty": "easy",
   "question": "Glomerular filtration rate is best estimated in practice from:",
   "options": [
-   "Urine specific gravity",
+   "Urine pH",
    "Creatinine clearance",
    "Serum potassium concentration",
-   "Urine pH"
+   "Urine specific gravity"
   ],
   "answer_index": 1,
   "explanation": "Creatinine is filtered and barely reabsorbed, so its clearance approximates the filtration rate.",
@@ -4183,9 +4183,9 @@
   "question": "The kidney contributes to acid-base balance mainly by:",
   "options": [
    "Excreting bicarbonate and retaining hydrogen ions",
-   "Filtering plasma proteins",
+   "Producing lactic acid",
    "Hydrogen secretion and bicarbonate saving",
-   "Producing lactic acid"
+   "Filtering plasma proteins"
   ],
   "answer_index": 2,
   "explanation": "The tubules reclaim filtered bicarbonate and secrete hydrogen ions, which together restore alkali reserves.",
@@ -4198,10 +4198,10 @@
   "difficulty": "easy",
   "question": "The kidney produces which hormone that stimulates red cell production?",
   "options": [
-   "Calcitriol",
-   "Erythropoietin",
    "Aldosterone hormone",
-   "Renin"
+   "Erythropoietin",
+   "Renin",
+   "Calcitriol"
   ],
   "answer_index": 1,
   "explanation": "Renal interstitial cells release erythropoietin when oxygen delivery falls, stimulating erythroid precursors.",
@@ -4215,8 +4215,8 @@
   "question": "The active form of vitamin D is produced by the:",
   "options": [
    "Kidney",
-   "Skin",
    "Liver",
+   "Skin",
    "Intestine"
   ],
   "answer_index": 0,
@@ -4230,9 +4230,9 @@
   "difficulty": "easy",
   "question": "Urine passes from the kidney to the bladder through the:",
   "options": [
-   "Renal pelvis",
    "Collecting duct",
    "Urethra",
+   "Renal pelvis",
    "The ureter"
   ],
   "answer_index": 3,
@@ -4246,9 +4246,9 @@
   "difficulty": "easy",
   "question": "The micturition reflex is triggered by:",
   "options": [
+   "A rise in plasma glucose",
    "Stretch of the ureter",
    "A fall in blood pressure",
-   "A rise in plasma glucose",
    "Bladder wall stretch"
   ],
   "answer_index": 3,
@@ -4263,9 +4263,9 @@
   "question": "Obligatory water reabsorption in the proximal tubule occurs because:",
   "options": [
    "Water follows reabsorbed solutes osmotically",
+   "Water channels are inserted by antidiuretic hormone",
    "Water is secreted into the lumen",
-   "Water is actively pumped by the tubule cells",
-   "Water channels are inserted by antidiuretic hormone"
+   "Water is actively pumped by the tubule cells"
   ],
   "answer_index": 0,
   "explanation": "Solute reabsorption lowers luminal osmolarity, and water follows the osmotic gradient through a highly permeable epithelium.",
@@ -4278,10 +4278,10 @@
   "difficulty": "easy",
   "question": "The renal cortex differs from the medulla in that the cortex:",
   "options": [
-   "Contains the renal pelvis",
+   "Contains collecting ducts",
    "Has the highest osmolarity",
    "Contains glomeruli and tubules",
-   "Contains collecting ducts"
+   "Contains the renal pelvis"
   ],
   "answer_index": 2,
   "explanation": "Renal corpuscles and convoluted tubules lie in the cortex, while the loops and collecting ducts extend into the medulla.",
@@ -4294,9 +4294,9 @@
   "difficulty": "easy",
   "question": "Which change would reduce glomerular filtration rate?",
   "options": [
-   "A rise in pressure in Bowman's capsule",
-   "A rise in glomerular capillary pressure",
    "Dilatation of the afferent arteriole",
+   "A rise in glomerular capillary pressure",
+   "A rise in pressure in Bowman's capsule",
    "Constriction of the afferent arteriole"
   ],
   "answer_index": 3,
@@ -4311,8 +4311,8 @@
   "question": "Atrial natriuretic peptide is released in response to:",
   "options": [
    "Atrial stretch from more volume",
-   "A fall in blood volume",
    "Sympathetic stimulation of the kidney",
+   "A fall in blood volume",
    "A rise in plasma osmolarity"
   ],
   "answer_index": 0,
@@ -4326,9 +4326,9 @@
   "difficulty": "medium",
   "question": "Glomerular filtration rate depends directly on:",
   "options": [
-   "Urine flow rate",
-   "Tubular secretion rate",
    "The number of podocytes",
+   "Tubular secretion rate",
+   "Urine flow rate",
    "Net filtration pressure"
   ],
   "answer_index": 3,
@@ -4344,8 +4344,8 @@
   "options": [
    "Reduce glomerular capillary pressure and filtration",
    "Glomerular pressure and filtration rise",
-   "Increase urine sodium loss without changing filtration",
-   "Have no effect on filtration"
+   "Have no effect on filtration",
+   "Increase urine sodium loss without changing filtration"
   ],
   "answer_index": 1,
   "explanation": "Efferent constriction raises pressure upstream in the glomerulus, so filtration rises while renal blood flow falls.",
@@ -4374,9 +4374,9 @@
   "difficulty": "medium",
   "question": "Glucose appears in the urine when:",
   "options": [
-   "The proximal tubule reabsorbs glucose too quickly",
-   "Filtered load exceeds the transport maximum",
    "Plasma glucose is within the usual range",
+   "Filtered load exceeds the transport maximum",
+   "The proximal tubule reabsorbs glucose too quickly",
    "The collecting duct secretes glucose"
   ],
   "answer_index": 1,
@@ -4392,8 +4392,8 @@
   "options": [
    "It is filtered and avidly secreted",
    "Secreted by the collecting duct",
-   "Filtered and fully reabsorbed",
-   "Neither filtered nor secreted"
+   "Neither filtered nor secreted",
+   "Filtered and fully reabsorbed"
   ],
   "answer_index": 0,
   "explanation": "Almost complete extraction in a single passage means its clearance equals the effective renal plasma flow.",
@@ -4406,9 +4406,9 @@
   "difficulty": "medium",
   "question": "Inulin clearance is regarded as the reference measure of glomerular filtration rate because inulin is:",
   "options": [
-   "Bound to plasma protein",
-   "Secreted but not filtered",
    "Filtered and reabsorbed",
+   "Secreted but not filtered",
+   "Bound to plasma protein",
    "It is filtered and not reabsorbed"
   ],
   "answer_index": 3,
@@ -4438,9 +4438,9 @@
   "difficulty": "medium",
   "question": "Antidiuretic hormone increases water permeability by:",
   "options": [
-   "Constricting the afferent arteriole",
-   "Inserting aquaporins in the apical membrane",
    "Increasing sodium reabsorption in the proximal tubule",
+   "Inserting aquaporins in the apical membrane",
+   "Constricting the afferent arteriole",
    "Increasing urea excretion"
   ],
   "answer_index": 1,
@@ -4470,8 +4470,8 @@
   "difficulty": "medium",
   "question": "The thin descending limb of the loop of Henle is:",
   "options": [
-   "Impermeable to water and permeable to solute",
    "The site of active sodium chloride pumping",
+   "Impermeable to water and permeable to solute",
    "Permeable to water but not to solute",
    "The site of glucose reabsorption"
   ],
@@ -4518,9 +4518,9 @@
   "difficulty": "medium",
   "question": "Sympathetic stimulation of the kidney:",
   "options": [
-   "Increases sodium excretion directly",
-   "Has no effect on renal haemodynamics",
    "Increases renal blood flow and reduces renin release",
+   "Has no effect on renal haemodynamics",
+   "Increases sodium excretion directly",
    "Reduces renal blood flow and increases renin release"
   ],
   "answer_index": 3,
@@ -4534,10 +4534,10 @@
   "difficulty": "medium",
   "question": "A rise in renal perfusion pressure increases sodium excretion, a phenomenon called:",
   "options": [
-   "Osmotic diuresis",
-   "Pressure natriuresis",
    "Countercurrent exchange",
-   "Tubuloglomerular escape"
+   "Pressure natriuresis",
+   "Tubuloglomerular escape",
+   "Osmotic diuresis"
   ],
   "answer_index": 1,
   "explanation": "Higher pressure reduces tubular sodium reabsorption and increases the filtered load, so more sodium is excreted and volume is corrected.",
@@ -4550,8 +4550,8 @@
   "difficulty": "medium",
   "question": "The buffer system that allows the kidney to excrete hydrogen ions without excessive urine acidity is:",
   "options": [
-   "Bicarbonate secretion into the urine",
    "Phosphate filtration",
+   "Bicarbonate secretion into the urine",
    "Ammonium production by tubular cells",
    "Lactate production in the medulla"
   ],
@@ -4568,8 +4568,8 @@
   "options": [
    "Non-reabsorbed solute holds water in the tubule",
    "Antidiuretic hormone secretion increases",
-   "The collecting duct becomes impermeable to water",
-   "Aldosterone secretion increases"
+   "Aldosterone secretion increases",
+   "The collecting duct becomes impermeable to water"
   ],
   "answer_index": 0,
   "explanation": "Unreabsorbed solute raises luminal osmolarity and limits water reabsorption, so urine volume rises.",
@@ -4582,9 +4582,9 @@
   "difficulty": "medium",
   "question": "The ability to concentrate urine depends most on:",
   "options": [
-   "The thickness of the renal capsule",
-   "The rate of glucose reabsorption",
    "The number of glomeruli",
+   "The rate of glucose reabsorption",
+   "The thickness of the renal capsule",
    "Loop length and medullary gradient"
   ],
   "answer_index": 3,
@@ -4599,9 +4599,9 @@
   "question": "Proteinuria suggests damage to the:",
   "options": [
    "Glomerular filtration barrier",
-   "Collecting duct water channels",
+   "Proximal tubular sodium transporters",
    "Renal pelvis epithelium",
-   "Proximal tubular sodium transporters"
+   "Collecting duct water channels"
   ],
   "answer_index": 0,
   "explanation": "Loss of the charge and size selectivity of the glomerular barrier allows albumin and other proteins to escape into the filtrate.",
@@ -4631,9 +4631,9 @@
   "question": "Water reabsorption in the proximal tubule is described as isosmotic because:",
   "options": [
    "Water follows solute in the same proportion",
+   "Water is reabsorbed against an osmotic gradient",
    "Water is reabsorbed",
-   "Solute concentration in the lumen rises sharply",
-   "Water is reabsorbed against an osmotic gradient"
+   "Solute concentration in the lumen rises sharply"
   ],
   "answer_index": 0,
   "explanation": "Solutes and water are removed together, so the tubular fluid remains isosmotic to plasma along the proximal tubule.",
@@ -4647,9 +4647,9 @@
   "question": "The clearance of a substance is defined as:",
   "options": [
    "The amount of the substance filtered per nephron",
-   "The rate of secretion of the substance by the tubule",
+   "The concentration of the substance in the urine",
    "The plasma volume cleared of it per unit time",
-   "The concentration of the substance in the urine"
+   "The rate of secretion of the substance by the tubule"
   ],
   "answer_index": 2,
   "explanation": "Clearance combines urine concentration and flow with plasma concentration to give the virtual volume of plasma cleared per minute.",
@@ -4662,8 +4662,8 @@
   "difficulty": "hard",
   "question": "Free water clearance is negative when:",
   "options": [
-   "Antidiuretic hormone is absent",
    "The kidney produces dilute urine and excretes water",
+   "Antidiuretic hormone is absent",
    "Urine osmolarity equals plasma osmolarity",
    "The kidney concentrates urine and saves water"
   ],
@@ -4678,10 +4678,10 @@
   "difficulty": "hard",
   "question": "Increased chloride delivery to the macula densa causes afferent arteriolar constriction mediated mainly by:",
   "options": [
-   "Aldosterone acting on the distal tubule",
+   "Nitric oxide acting on the efferent arteriole",
    "Adenosine acting on the afferent arteriole",
-   "Angiotensin II acting on the efferent arteriole",
-   "Nitric oxide acting on the efferent arteriole"
+   "Aldosterone acting on the distal tubule",
+   "Angiotensin II acting on the efferent arteriole"
   ],
   "answer_index": 1,
   "explanation": "Adenosine released at the juxtaglomerular apparatus constricts the afferent arteriole and reduces filtration, and the same signal reduces renin release.",
@@ -4695,9 +4695,9 @@
   "question": "The sodium-potassium-two chloride cotransporter of the thick ascending limb is important because it:",
   "options": [
    "Salt reabsorption builds the gradient",
-   "Reabsorbs glucose against its gradient",
+   "Reabsorbs water directly from the lumen",
    "Secretes hydrogen ions into the lumen",
-   "Reabsorbs water directly from the lumen"
+   "Reabsorbs glucose against its gradient"
   ],
   "answer_index": 0,
   "explanation": "Salt uptake by this transporter, with potassium recycling, adds solute to the medulla and dilutes the tubular fluid, both needed for concentration.",
@@ -4711,9 +4711,9 @@
   "question": "In metabolic acidosis, the respiratory system compensates by:",
   "options": [
    "Increased ventilation lowers arterial CO2",
-   "Reducing renal hydrogen ion secretion",
+   "Reducing ventilation to raise arterial carbon dioxide",
    "Increasing oxygen carriage by haemoglobin",
-   "Reducing ventilation to raise arterial carbon dioxide"
+   "Reducing renal hydrogen ion secretion"
   ],
   "answer_index": 0,
   "explanation": "Hyperventilation removes carbon dioxide and raises pH toward normal, while the kidney gradually excretes more acid.",
@@ -4726,10 +4726,10 @@
   "difficulty": "hard",
   "question": "A patient losing large volumes of small intestinal fluid may develop:",
   "options": [
-   "No acid-base disturbance",
+   "Metabolic alkalosis from acid loss",
    "Respiratory acidosis from carbon dioxide retention",
    "Metabolic acidosis from bicarbonate loss",
-   "Metabolic alkalosis from acid loss"
+   "No acid-base disturbance"
   ],
   "answer_index": 2,
   "explanation": "Intestinal and pancreatic secretions are rich in bicarbonate, so heavy loss lowers plasma bicarbonate and produces a metabolic acidosis.",
@@ -4776,8 +4776,8 @@
   "options": [
    "They dissipate the medullary gradient",
    "Block water channels in the collecting duct",
-   "Block sodium reabsorption in the proximal tubule",
-   "Increase antidiuretic hormone secretion"
+   "Increase antidiuretic hormone secretion",
+   "Block sodium reabsorption in the proximal tubule"
   ],
   "answer_index": 0,
   "explanation": "Without salt uptake in the thick ascending limb, the medullary gradient cannot be maintained, so water reabsorption in the collecting duct falls.",
@@ -4790,9 +4790,9 @@
   "difficulty": "hard",
   "question": "The renal threshold for a filtered substance is reached when:",
   "options": [
+   "Tubular secretion begins at maximal rate",
    "The substance begins to be filtered at the glomerulus",
    "Its plasma concentration falls below normal",
-   "Tubular secretion begins at maximal rate",
    "Filtered load exceeds transport maximum"
   ],
   "answer_index": 3,
@@ -4840,8 +4840,8 @@
   "options": [
    "Parietal cells",
    "Chief cells",
-   "Enterochromaffin cells",
-   "G cells"
+   "G cells",
+   "Enterochromaffin cells"
   ],
   "answer_index": 0,
   "explanation": "Parietal cells secrete acid through the hydrogen-potassium ATPase and also release intrinsic factor.",
@@ -4854,10 +4854,10 @@
   "difficulty": "easy",
   "question": "Intrinsic factor is required for the absorption of:",
   "options": [
-   "Calcium ions",
-   "Vitamin B12",
    "Vitamin C in the diet",
-   "Iron salts"
+   "Vitamin B12",
+   "Iron salts",
+   "Calcium ions"
   ],
   "answer_index": 1,
   "explanation": "Intrinsic factor binds vitamin B12 so that it can be absorbed in the terminal ileum.",
@@ -4871,8 +4871,8 @@
   "question": "Gastrin is secreted by:",
   "options": [
    "G cells of the antrum",
-   "Acinar cells of the pancreas",
    "Parietal cells",
+   "Acinar cells of the pancreas",
    "Cells of the ileum"
   ],
   "answer_index": 0,
@@ -4886,10 +4886,10 @@
   "difficulty": "easy",
   "question": "Most nutrient absorption takes place in the:",
   "options": [
-   "Oesophagus",
+   "Large intestine",
    "Small intestine",
-   "Stomach",
-   "Large intestine"
+   "Oesophagus",
+   "Stomach"
   ],
   "answer_index": 1,
   "explanation": "Villi and microvilli give the small intestine an enormous surface area for absorbing digested nutrients.",
@@ -4903,9 +4903,9 @@
   "question": "Bile is produced by the liver and stored in the:",
   "options": [
    "Gallbladder",
+   "The stomach",
    "The spleen",
-   "The pancreas",
-   "The stomach"
+   "The pancreas"
   ],
   "answer_index": 0,
   "explanation": "Between meals bile is concentrated and stored in the gallbladder, which contracts to deliver it to the duodenum.",
@@ -4918,10 +4918,10 @@
   "difficulty": "easy",
   "question": "Bile salts aid fat digestion by:",
   "options": [
-   "Neutralizing gastric acid",
+   "Hydrolysing triglycerides into fatty acids",
    "Emulsifying fat into small droplets",
-   "Absorbing glucose",
-   "Hydrolysing triglycerides into fatty acids"
+   "Neutralizing gastric acid",
+   "Absorbing glucose"
   ],
   "answer_index": 1,
   "explanation": "Emulsification increases the surface area available to pancreatic lipase, and bile salts also form micelles for absorption.",
@@ -4952,8 +4952,8 @@
   "options": [
    "Hydrochloric acid",
    "Enterokinase",
-   "Bile salts",
-   "Pepsin"
+   "Pepsin",
+   "Bile salts"
   ],
   "answer_index": 1,
   "explanation": "Brush border enterokinase cleaves trypsinogen to trypsin, which then activates the other pancreatic zymogens.",
@@ -4983,9 +4983,9 @@
   "question": "Villi of the small intestine function to:",
   "options": [
    "Secrete hydrochloric acid into the lumen",
-   "Produce intrinsic factor for B12",
+   "Store bile between meals",
    "Increase absorptive surface area",
-   "Store bile between meals"
+   "Produce intrinsic factor for B12"
   ],
   "answer_index": 2,
   "explanation": "Finger-like projections of the mucosa greatly expand the absorptive surface, and each villus contains a capillary and a lacteal.",
@@ -4998,9 +4998,9 @@
   "difficulty": "easy",
   "question": "The large intestine absorbs mainly:",
   "options": [
-   "Iron, calcium and phosphate",
-   "Starch and glycogen",
    "Proteins and fats",
+   "Starch and glycogen",
+   "Iron, calcium and phosphate",
    "Water and electrolytes"
   ],
   "answer_index": 3,
@@ -5014,8 +5014,8 @@
   "difficulty": "easy",
   "question": "Peristalsis is a movement that:",
   "options": [
-   "Closes the pyloric sphincter",
    "Mixes contents in place without propulsion",
+   "Closes the pyloric sphincter",
    "Propels contents by a wave of contraction",
    "Reverses flow toward the stomach"
   ],
@@ -5031,9 +5031,9 @@
   "question": "The sphincter between the stomach and the duodenum is the:",
   "options": [
    "Internal anal sphincter",
-   "Ileocaecal valve",
+   "Lower oesophageal sphincter",
    "Pyloric sphincter",
-   "Lower oesophageal sphincter"
+   "Ileocaecal valve"
   ],
   "answer_index": 2,
   "explanation": "The pylorus regulates the rate at which chyme enters the duodenum.",
@@ -5046,10 +5046,10 @@
   "difficulty": "easy",
   "question": "The portal vein carries:",
   "options": [
+   "Bile from the liver to the gallbladder",
    "Lymph from the intestine to the heart",
-   "Oxygenated blood to the liver from the aorta",
    "Nutrient-rich blood from the intestine",
-   "Bile from the liver to the gallbladder"
+   "Oxygenated blood to the liver from the aorta"
   ],
   "answer_index": 2,
   "explanation": "Absorbed nutrients travel in the portal circulation so the liver can process them before they reach the systemic circulation.",
@@ -5062,10 +5062,10 @@
   "difficulty": "easy",
   "question": "Vitamin B12 is absorbed in the:",
   "options": [
-   "The ascending colon",
+   "The gastric fundus",
    "The terminal ileum",
    "The duodenal cap",
-   "The gastric fundus"
+   "The ascending colon"
   ],
   "answer_index": 1,
   "explanation": "The intrinsic factor and vitamin B12 complex is taken up by specific receptors in the terminal ileum.",
@@ -5078,10 +5078,10 @@
   "difficulty": "easy",
   "question": "Fat absorption requires the formation of:",
   "options": [
-   "Peptide bonds with amino acids",
    "Glycogen granules",
+   "Chylomicrons in the stomach",
    "Micelles with bile salts",
-   "Chylomicrons in the stomach"
+   "Peptide bonds with amino acids"
   ],
   "answer_index": 2,
   "explanation": "Micelles ferry the products of fat digestion to the brush border, where they are absorbed and repackaged into chylomicrons.",
@@ -5110,10 +5110,10 @@
   "difficulty": "easy",
   "question": "Which of the following is not a digestive enzyme?",
   "options": [
-   "Trypsin",
    "Lipase",
+   "Pepsin",
    "Insulin",
-   "Pepsin"
+   "Trypsin"
   ],
   "answer_index": 2,
   "explanation": "Insulin is a hormone of the endocrine pancreas, whereas pepsin, trypsin and lipase are digestive enzymes.",
@@ -5142,9 +5142,9 @@
   "difficulty": "medium",
   "question": "Pepsin digests:",
   "options": [
-   "Nucleic acids into nucleotides",
-   "Triglycerides into fatty acids",
    "Starch into maltose",
+   "Triglycerides into fatty acids",
+   "Nucleic acids into nucleotides",
    "Proteins into peptides"
   ],
   "answer_index": 3,
@@ -5158,10 +5158,10 @@
   "difficulty": "medium",
   "question": "Cholecystokinin stimulates:",
   "options": [
-   "Bicarbonate secretion by the pancreas",
-   "Gallbladder contraction and enzymes",
    "Water absorption in the colon",
-   "Gastric acid secretion and gastric emptying"
+   "Gallbladder contraction and enzymes",
+   "Gastric acid secretion and gastric emptying",
+   "Bicarbonate secretion by the pancreas"
   ],
   "answer_index": 1,
   "explanation": "Released from the duodenum in response to fat and protein, cholecystokinin delivers bile and enzymes for their digestion.",
@@ -5174,10 +5174,10 @@
   "difficulty": "medium",
   "question": "Secretin mainly stimulates:",
   "options": [
-   "Gallbladder contraction",
+   "Gastric acid secretion",
    "Bicarbonate-rich secretion",
-   "Pancreatic enzyme secretion",
-   "Gastric acid secretion"
+   "Gallbladder contraction",
+   "Pancreatic enzyme secretion"
   ],
   "answer_index": 1,
   "explanation": "Duodenal acid releases secretin, which drives bicarbonate secretion to neutralize the acid entering from the stomach.",
@@ -5191,9 +5191,9 @@
   "question": "Segmentation contractions of the small intestine mainly:",
   "options": [
    "Propagate chyme rapidly toward the colon",
-   "Empty the stomach",
+   "Close the ileocaecal valve",
    "Mix chyme with digestive secretions",
-   "Close the ileocaecal valve"
+   "Empty the stomach"
   ],
   "answer_index": 2,
   "explanation": "Localized rhythmic contractions chop and mix the contents, bringing them into contact with enzymes and the absorptive surface.",
@@ -5206,10 +5206,10 @@
   "difficulty": "medium",
   "question": "The migrating motor complex is a pattern of motility seen mainly:",
   "options": [
-   "In the colon",
+   "Immediately after a large meal",
    "During sleep",
    "During fasting between meals",
-   "Immediately after a large meal"
+   "In the colon"
   ],
   "answer_index": 2,
   "explanation": "The migrating complex sweeps the fasting gut clear of residual contents and debris between meals.",
@@ -5222,10 +5222,10 @@
   "difficulty": "medium",
   "question": "The pacemaker activity of gastrointestinal smooth muscle is generated by:",
   "options": [
-   "Acinar cells of the pancreas",
+   "Enteric neurons producing action potentials",
    "Interstitial cells of Cajal producing slow waves",
    "Parietal cells",
-   "Enteric neurons producing action potentials"
+   "Acinar cells of the pancreas"
   ],
   "answer_index": 1,
   "explanation": "These specialized cells generate rhythmic slow waves that set the frequency of contractions in each region.",
@@ -5238,8 +5238,8 @@
   "difficulty": "medium",
   "question": "Gastric emptying is slowed when:",
   "options": [
-   "Gastrin secretion rises",
    "The stomach is distended",
+   "Gastrin secretion rises",
    "The pyloric sphincter relaxes",
    "Acid, fat or hypertonicity"
   ],
@@ -5270,9 +5270,9 @@
   "difficulty": "medium",
   "question": "Long chain fatty acids absorbed by enterocytes are transported away mainly by:",
   "options": [
-   "The hepatic artery directly",
    "Bile returning to the liver",
    "The portal vein as free fatty acids",
+   "The hepatic artery directly",
    "Chylomicrons in the lymphatics"
   ],
   "answer_index": 3,
@@ -5287,8 +5287,8 @@
   "question": "Short and medium chain fatty acids differ from long chain fatty acids in that they:",
   "options": [
    "They pass into portal blood",
-   "Are packaged in chylomicrons",
    "Require bile salts for absorption",
+   "Are packaged in chylomicrons",
    "Does not be absorbed"
   ],
   "answer_index": 0,
@@ -5303,9 +5303,9 @@
   "question": "Bile salts are conserved by:",
   "options": [
    "Enterohepatic recirculation",
-   "Complete destruction in the colon",
    "Storage in the pancreas",
-   "Excretion in the urine"
+   "Excretion in the urine",
+   "Complete destruction in the colon"
   ],
   "answer_index": 0,
   "explanation": "Most bile salts are reabsorbed in the terminal ileum, returned to the liver by the portal vein and secreted again.",
@@ -5319,9 +5319,9 @@
   "question": "The gastric mucosal barrier protects the stomach by:",
   "options": [
    "A mucus and bicarbonate barrier layer",
-   "Rapid cell division replacing acid-damaged cells",
    "Continuous flow of bile over the mucosa",
-   "Secretion of acid-neutralizing pepsin"
+   "Secretion of acid-neutralizing pepsin",
+   "Rapid cell division replacing acid-damaged cells"
   ],
   "answer_index": 0,
   "explanation": "Mucus with trapped bicarbonate maintains a near neutral layer next to the epithelium, aided by mucosal blood flow and prostaglandins.",
@@ -5334,10 +5334,10 @@
   "difficulty": "medium",
   "question": "The liver contributes to digestion by:",
   "options": [
-   "Secreting pancreatic enzymes",
-   "Bile to emulsify fat",
    "Producing hydrochloric acid",
-   "Absorbing most dietary fat"
+   "Bile to emulsify fat",
+   "Absorbing most dietary fat",
+   "Secreting pancreatic enzymes"
   ],
   "answer_index": 1,
   "explanation": "Hepatic bile supplies bile salts and pigments to the duodenum, and the liver also processes absorbed nutrients.",
@@ -5350,9 +5350,9 @@
   "difficulty": "medium",
   "question": "Water absorption in the intestine follows:",
   "options": [
-   "Bile salt secretion",
-   "Filtration pressure in the portal vein",
    "Active transport by water pumps in the villus",
+   "Filtration pressure in the portal vein",
+   "Bile salt secretion",
    "The osmotic gradient from solute absorption"
   ],
   "answer_index": 3,
@@ -5366,10 +5366,10 @@
   "difficulty": "medium",
   "question": "The enterogastric reflex reduces gastric activity when:",
   "options": [
-   "The colon is distended",
+   "The stomach is empty",
    "Gastrin levels are high",
    "Duodenal acid and fat",
-   "The stomach is empty"
+   "The colon is distended"
   ],
   "answer_index": 2,
   "explanation": "Duodenal signals through enteric and autonomic pathways inhibit gastric acid secretion and slow emptying.",
@@ -5398,10 +5398,10 @@
   "difficulty": "medium",
   "question": "Pancreatic juice is alkaline mainly because of:",
   "options": [
-   "Amylase activity",
+   "Bile salts in the secretion",
    "Bicarbonate secreted by duct cells",
-   "Hydrochloric acid from acinar cells",
-   "Bile salts in the secretion"
+   "Amylase activity",
+   "Hydrochloric acid from acinar cells"
   ],
   "answer_index": 1,
   "explanation": "Duct cells secrete bicarbonate under secretin stimulation, neutralizing gastric acid and providing a suitable pH for pancreatic enzymes.",
@@ -5431,8 +5431,8 @@
   "question": "Which nutrient requires no luminal digestion before absorption?",
   "options": [
    "Protein",
-   "Triglyceride",
    "Starch",
+   "Triglyceride",
    "Glucose"
   ],
   "answer_index": 3,
@@ -5447,9 +5447,9 @@
   "question": "Activation of pancreatic zymogens inside the pancreas itself would cause:",
   "options": [
    "Autodigestion of the gland",
+   "Increased bicarbonate secretion",
    "Reduced enzyme synthesis",
-   "Improved protein digestion",
-   "Increased bicarbonate secretion"
+   "Improved protein digestion"
   ],
   "answer_index": 0,
   "explanation": "Trypsin and other proteases are synthesized as inactive precursors, and premature activation within the gland digests pancreatic tissue.",
@@ -5463,9 +5463,9 @@
   "question": "Micelle formation is essential for fat absorption because micelles:",
   "options": [
    "Carry fat to the brush border",
+   "Hydrolyse triglycerides at the brush border",
    "Enter the portal vein intact",
-   "Neutralize gastric acid",
-   "Hydrolyse triglycerides at the brush border"
+   "Neutralize gastric acid"
   ],
   "answer_index": 0,
   "explanation": "Bile salt micelles solubilize monoglycerides and fatty acids so they can diffuse across the aqueous layer next to the membrane.",
@@ -5478,10 +5478,10 @@
   "difficulty": "hard",
   "question": "The enterohepatic circulation of bile salts means that:",
   "options": [
-   "Bile salts are absorbed in the stomach",
-   "They are reabsorbed in the ileum and resecreted",
    "Bile salts are synthesized after a fatty meal",
-   "Bile salts are excreted in the faeces"
+   "They are reabsorbed in the ileum and resecreted",
+   "Bile salts are excreted in the faeces",
+   "Bile salts are absorbed in the stomach"
   ],
   "answer_index": 1,
   "explanation": "Recycling conserves the bile salt pool, which is used repeatedly during digestion of a meal.",
@@ -5496,8 +5496,8 @@
   "options": [
    "Osmotic diarrhoea after glucose",
    "Loss of vitamin B12 absorption",
-   "Improved glucose absorption with hyperglycaemia",
-   "Failure to absorb fats"
+   "Failure to absorb fats",
+   "Improved glucose absorption with hyperglycaemia"
   ],
   "answer_index": 0,
   "explanation": "Unabsorbed glucose and galactose remain in the lumen and hold water osmotically, producing fermentative osmotic diarrhoea.",
@@ -5526,9 +5526,9 @@
   "difficulty": "hard",
   "question": "Parietal cell acid secretion is stimulated by which combination of mediators?",
   "options": [
+   "Insulin, glucagon and somatostatin",
    "Secretin, cholecystokinin and somatostatin",
    "Secretin, histamine and somatostatin",
-   "Insulin, glucagon and somatostatin",
    "Histamine, gastrin and acetylcholine"
   ],
   "answer_index": 3,
@@ -5543,9 +5543,9 @@
   "question": "Somatostatin from D cells of the gut acts as:",
   "options": [
    "A paracrine inhibitor of acid secretion",
-   "The main hormone stimulating pancreatic enzymes",
    "A promoter of gallbladder contraction",
-   "A stimulant of parietal cell acid output"
+   "A stimulant of parietal cell acid output",
+   "The main hormone stimulating pancreatic enzymes"
   ],
   "answer_index": 0,
   "explanation": "Somatostatin released locally inhibits neighbouring endocrine and parietal cells, braking secretion after a meal.",
@@ -5559,9 +5559,9 @@
   "question": "The rate limiting step for iron absorption is influenced mainly by:",
   "options": [
    "Colonic water absorption",
-   "Gastric lipase activity",
+   "The fat content of the meal",
    "Iron stores in the body",
-   "The fat content of the meal"
+   "Gastric lipase activity"
   ],
   "answer_index": 2,
   "explanation": "Absorption is adjusted to need: it increases with depletion or increased erythropoiesis and falls when stores are replete.",
@@ -5574,10 +5574,10 @@
   "difficulty": "hard",
   "question": "Glucose absorbed into the enterocyte leaves the basolateral membrane by:",
   "options": [
-   "Simple diffusion through the lipid bilayer",
+   "Primary active transport by an ATPase",
    "Facilitated diffusion by a transporter",
-   "Sodium-coupled cotransport",
-   "Primary active transport by an ATPase"
+   "Simple diffusion through the lipid bilayer",
+   "Sodium-coupled cotransport"
   ],
   "answer_index": 1,
   "explanation": "The basolateral facilitative carrier moves glucose down its gradient into the interstitial fluid and then into the portal blood.",
@@ -5591,9 +5591,9 @@
   "question": "Vagovagal reflexes in the gastrointestinal tract mean that:",
   "options": [
    "Sensory fibres to brainstem, motor back",
-   "Sympathetic fibres are involved",
+   "Both sensory and motor limbs lie within the gut wall",
    "The reflex bypasses the central nervous system",
-   "Both sensory and motor limbs lie within the gut wall"
+   "Sympathetic fibres are involved"
   ],
   "answer_index": 0,
   "explanation": "Afferent vagal fibres reach the medulla, and efferent vagal fibres return to modulate secretion and motility, especially in the upper gut.",
@@ -5606,8 +5606,8 @@
   "difficulty": "easy",
   "question": "The pituitary gland is often called the master gland because it:",
   "options": [
+   "Produces the hormones of the body",
    "Is the largest endocrine gland",
-   "Produces all the hormones of the body",
    "Acts without any hypothalamic control",
    "It controls other endocrine glands"
   ],
@@ -5624,8 +5624,8 @@
   "options": [
    "Growth hormone and prolactin",
    "Antidiuretic hormone and oxytocin",
-   "Insulin and glucagon",
-   "Thyroid stimulating hormone and ACTH"
+   "Thyroid stimulating hormone and ACTH",
+   "Insulin and glucagon"
   ],
   "answer_index": 1,
   "explanation": "These two hormones are made in hypothalamic neurons and stored in the posterior pituitary before release.",
@@ -5639,8 +5639,8 @@
   "question": "Thyroid stimulating hormone is secreted by the:",
   "options": [
    "Posterior pituitary",
-   "Adrenal medulla",
    "Thyroid gland",
+   "Adrenal medulla",
    "Anterior pituitary"
   ],
   "answer_index": 3,
@@ -5655,8 +5655,8 @@
   "question": "Thyroid hormones are unique because they contain:",
   "options": [
    "Iodine",
-   "Selenium in the diet",
    "Zinc",
+   "Selenium in the diet",
    "Cobalt"
   ],
   "answer_index": 0,
@@ -5687,9 +5687,9 @@
   "question": "Glucagon is secreted by:",
   "options": [
    "Cells of the adrenal medulla",
-   "Acinar cells of the pancreas",
+   "Beta cells of the pancreatic islets",
    "Alpha cells of the islets",
-   "Beta cells of the pancreatic islets"
+   "Acinar cells of the pancreas"
   ],
   "answer_index": 2,
   "explanation": "Alpha cells release glucagon in response to a fall in blood glucose.",
@@ -5751,9 +5751,9 @@
   "question": "Calcitonin is secreted by:",
   "options": [
    "Chief cells of the parathyroid",
-   "Cells of the adrenal cortex",
+   "Beta cells of the pancreas",
    "The parafollicular C cells",
-   "Beta cells of the pancreas"
+   "Cells of the adrenal cortex"
   ],
   "answer_index": 2,
   "explanation": "C cells of the thyroid release calcitonin, which lowers plasma calcium by inhibiting bone resorption.",
@@ -5766,9 +5766,9 @@
   "difficulty": "easy",
   "question": "Cortisol is classified as a:",
   "options": [
-   "Thyroid hormone",
-   "Catecholamine",
    "Mineralocorticoid",
+   "Catecholamine",
+   "Thyroid hormone",
    "Glucocorticoid"
   ],
   "answer_index": 3,
@@ -5782,8 +5782,8 @@
   "difficulty": "easy",
   "question": "The adrenal glands are located:",
   "options": [
-   "Inside the pancreas",
    "In the neck beside the thyroid",
+   "Inside the pancreas",
    "On top of the kidneys",
    "At the base of the brain"
   ],
@@ -5832,8 +5832,8 @@
   "options": [
    "Glucagon",
    "Insulin",
-   "Aldosterone",
-   "Calcitonin"
+   "Calcitonin",
+   "Aldosterone"
   ],
   "answer_index": 0,
   "explanation": "Glucagon stimulates hepatic glycogenolysis and gluconeogenesis, so glucose output into the blood rises.",
@@ -5847,9 +5847,9 @@
   "question": "Insulin lowers blood glucose mainly by:",
   "options": [
    "Increasing hepatic glucose production",
-   "Increasing intestinal glucose absorption",
+   "Stimulating glucagon release",
    "Promoting glucose uptake and storage",
-   "Stimulating glucagon release"
+   "Increasing intestinal glucose absorption"
   ],
   "answer_index": 2,
   "explanation": "Insulin drives glucose into muscle and adipose tissue and promotes glycogen and fat synthesis, so plasma glucose falls.",
@@ -5862,9 +5862,9 @@
   "difficulty": "easy",
   "question": "Thyroid hormones increase:",
   "options": [
-   "Sodium reabsorption in the kidney",
-   "Plasma calcium concentration",
    "Uterine contractility",
+   "Plasma calcium concentration",
+   "Sodium reabsorption in the kidney",
    "The basal metabolic rate"
   ],
   "answer_index": 3,
@@ -5879,8 +5879,8 @@
   "question": "Deficiency of antidiuretic hormone causes:",
   "options": [
    "Diabetes insipidus with large volumes of dilute urine",
-   "Excessive water retention and dilutional hyponatraemia",
    "Diabetes mellitus with glucose in the urine",
+   "Excessive water retention and dilutional hyponatraemia",
    "Increased sodium reabsorption"
   ],
   "answer_index": 0,
@@ -5910,8 +5910,8 @@
   "difficulty": "easy",
   "question": "Melatonin is secreted by the:",
   "options": [
-   "Adrenal medulla",
    "Pituitary gland",
+   "Adrenal medulla",
    "The pineal body",
    "Thyroid gland"
   ],
@@ -5926,9 +5926,9 @@
   "difficulty": "medium",
   "question": "Hypothalamic control of the anterior pituitary is achieved through:",
   "options": [
-   "Hormones carried in the cerebrospinal fluid",
-   "Releasing hormones carried in portal blood",
    "Direct nerve fibres to each pituitary cell",
+   "Releasing hormones carried in portal blood",
+   "Hormones carried in the cerebrospinal fluid",
    "Feedback from the target glands"
   ],
   "answer_index": 1,
@@ -5943,8 +5943,8 @@
   "question": "A rise in plasma thyroid hormone concentration normally:",
   "options": [
    "It inhibits TRH and TSH secretion by feedback",
-   "Has no effect on the hypothalamus",
    "Stimulates more thyroid stimulating hormone secretion",
+   "Has no effect on the hypothalamus",
    "Increases thyroid stimulating hormone without affecting the hypothalamus"
   ],
   "answer_index": 0,
@@ -5958,9 +5958,9 @@
   "difficulty": "medium",
   "question": "Thyroid hormones act on target cells mainly by:",
   "options": [
+   "Opening ion channels in the plasma membrane",
    "Binding to mitochondrial ribosomes",
    "Activating adenylate cyclase at the surface",
-   "Opening ion channels in the plasma membrane",
    "Nuclear receptors and gene transcription"
   ],
   "answer_index": 3,
@@ -6006,9 +6006,9 @@
   "difficulty": "medium",
   "question": "Which action is suppressed by insulin?",
   "options": [
-   "Uptake of potassium into cells",
    "Protein synthesis",
    "Glycogen synthesis in muscle",
+   "Uptake of potassium into cells",
    "Hepatic glucose release"
   ],
   "answer_index": 3,
@@ -6022,8 +6022,8 @@
   "difficulty": "medium",
   "question": "Glucagon raises blood glucose by stimulating:",
   "options": [
-   "Glucose uptake by adipose tissue",
    "Muscle glycogen synthesis",
+   "Glucose uptake by adipose tissue",
    "Insulin secretion",
    "Hepatic glycogen breakdown"
   ],
@@ -6040,8 +6040,8 @@
   "options": [
    "Raising glucose and vascular tone",
    "Inhibiting gluconeogenesis",
-   "Lowering blood glucose and reducing protein breakdown",
-   "Reducing cardiac output"
+   "Reducing cardiac output",
+   "Lowering blood glucose and reducing protein breakdown"
   ],
   "answer_index": 0,
   "explanation": "Cortisol increases gluconeogenesis and has a permissive effect on catecholamine action on vessels, so pressure is maintained.",
@@ -6055,9 +6055,9 @@
   "question": "Adrenocorticotrophic hormone secretion is stimulated by:",
   "options": [
    "Dopamine from the hypothalamus",
-   "Thyrotrophin releasing hormone",
+   "A rise in plasma cortisol",
    "CRH from the hypothalamus",
-   "A rise in plasma cortisol"
+   "Thyrotrophin releasing hormone"
   ],
   "answer_index": 2,
   "explanation": "Corticotrophin releasing hormone drives ACTH release, and cortisol then feeds back negatively on both.",
@@ -6088,8 +6088,8 @@
   "options": [
    "Increases phosphate excretion in the urine",
    "Increases urinary calcium loss",
-   "Increases phosphate reabsorption in the urine",
-   "Reduces activation of vitamin D"
+   "Reduces activation of vitamin D",
+   "Increases phosphate reabsorption in the urine"
   ],
   "answer_index": 0,
   "explanation": "The hormone conserves calcium but promotes phosphate loss, which prevents calcium phosphate precipitation when calcium is mobilized.",
@@ -6102,10 +6102,10 @@
   "difficulty": "medium",
   "question": "The active form of vitamin D acts mainly to:",
   "options": [
-   "Lower plasma calcium",
    "Inhibit parathyroid hormone secretion",
+   "Reduce bone resorption",
    "Intestinal calcium absorption",
-   "Reduce bone resorption"
+   "Lower plasma calcium"
   ],
   "answer_index": 2,
   "explanation": "Calcitriol increases absorption of both minerals from the gut and supports normal bone mineralization.",
@@ -6119,9 +6119,9 @@
   "question": "Calcitonin lowers plasma calcium by:",
   "options": [
    "Inhibiting osteoclasts and resorption",
-   "Stimulating parathyroid hormone release",
+   "Increasing intestinal calcium absorption",
    "Increasing renal calcium reabsorption",
-   "Increasing intestinal calcium absorption"
+   "Stimulating parathyroid hormone release"
   ],
   "answer_index": 0,
   "explanation": "By suppressing osteoclasts it reduces the release of calcium from bone, so plasma calcium falls.",
@@ -6134,9 +6134,9 @@
   "difficulty": "medium",
   "question": "Growth hormone promotes growth mainly through:",
   "options": [
-   "Increasing insulin secretion",
    "Reducing protein synthesis in muscle",
    "Direct action on chondrocytes without any mediator",
+   "Increasing insulin secretion",
    "Stimulating IGF-1 production in the liver"
   ],
   "answer_index": 3,
@@ -6150,9 +6150,9 @@
   "difficulty": "medium",
   "question": "Excess growth hormone in an adult causes:",
   "options": [
+   "Gigantism with proportional overgrowth",
    "Diabetes insipidus",
    "Dwarfism with short stature",
-   "Gigantism with proportional overgrowth",
    "Acromegaly in the adult"
   ],
   "answer_index": 3,
@@ -6198,10 +6198,10 @@
   "difficulty": "medium",
   "question": "Stimulation of the adrenal medulla produces:",
   "options": [
-   "Reduced sweating and vasodilatation",
-   "Tachycardia and glucose mobilization",
    "Sodium retention with potassium loss",
-   "Bradycardia and increased intestinal motility"
+   "Tachycardia and glucose mobilization",
+   "Bradycardia and increased intestinal motility",
+   "Reduced sweating and vasodilatation"
   ],
   "answer_index": 1,
   "explanation": "Catecholamines prepare the body for vigorous activity by acting on the heart, airways, vessels and metabolism.",
@@ -6215,9 +6215,9 @@
   "question": "Somatostatin from the pancreatic delta cells:",
   "options": [
    "Inhibits insulin and glucagon",
-   "Stimulates glucagon secretion",
    "Has no effect on the islets",
-   "Stimulates insulin secretion"
+   "Stimulates insulin secretion",
+   "Stimulates glucagon secretion"
   ],
   "answer_index": 0,
   "explanation": "It acts as a paracrine brake within the islets, damping the release of both insulin and glucagon.",
@@ -6231,9 +6231,9 @@
   "question": "Hormone action on a target cell requires:",
   "options": [
    "A specific receptor for the hormone",
-   "A blood supply that bypasses the liver",
    "An intact nervous connection",
-   "Direct contact with the hormone producing gland"
+   "Direct contact with the hormone producing gland",
+   "A blood supply that bypasses the liver"
   ],
   "answer_index": 0,
   "explanation": "Specificity comes from receptors, which determine which tissues can respond to a circulating hormone.",
@@ -6246,9 +6246,9 @@
   "difficulty": "hard",
   "question": "A high thyroid stimulating hormone level with a low thyroxine level indicates:",
   "options": [
-   "Hyperthyroidism",
-   "Primary hypothyroidism",
    "Secondary hypothyroidism at the level of the pituitary",
+   "Primary hypothyroidism",
+   "Hyperthyroidism",
    "A normal thyroid axis"
   ],
   "answer_index": 1,
@@ -6262,10 +6262,10 @@
   "difficulty": "hard",
   "question": "Down regulation of a hormone receptor after prolonged exposure to high hormone levels means that:",
   "options": [
-   "Target cells become more responsive to the hormone",
-   "Target cells become less responsive to the hormone",
    "Hormone synthesis stops immediately",
-   "Receptor number increases"
+   "Target cells become less responsive to the hormone",
+   "Receptor number increases",
+   "Target cells become more responsive to the hormone"
   ],
   "answer_index": 1,
   "explanation": "Persistent stimulation reduces receptor number or sensitivity, which protects the cell from overstimulation.",
@@ -6279,9 +6279,9 @@
   "question": "Cortisol is said to have a permissive effect on catecholamines because it:",
   "options": [
    "It permits full catecholamine responses",
-   "Is converted to adrenaline in the adrenal medulla",
    "Increases catecholamine destruction in the liver",
-   "Blocks catecholamine receptors"
+   "Blocks catecholamine receptors",
+   "Is converted to adrenaline in the adrenal medulla"
   ],
   "answer_index": 0,
   "explanation": "Without cortisol, vessels lose much of their responsiveness to catecholamines, so blood pressure maintenance is impaired.",
@@ -6294,8 +6294,8 @@
   "difficulty": "hard",
   "question": "The insulin receptor signals mainly through:",
   "options": [
-   "A ligand-gated ion channel",
    "A G protein that activates adenylate cyclase",
+   "A ligand-gated ion channel",
    "Intrinsic tyrosine kinase and docking proteins",
    "Direct activation of gene transcription without second messengers"
   ],
@@ -6310,9 +6310,9 @@
   "difficulty": "hard",
   "question": "In hypoglycaemia, the main counter-regulatory hormones are:",
   "options": [
-   "Calcitonin, parathyroid hormone and vitamin D",
-   "Glucagon, adrenaline and cortisol",
    "Insulin, somatostatin and aldosterone",
+   "Glucagon, adrenaline and cortisol",
+   "Calcitonin, parathyroid hormone and vitamin D",
    "Prolactin and oxytocin"
   ],
   "answer_index": 1,
@@ -6326,9 +6326,9 @@
   "difficulty": "hard",
   "question": "Thyroid hormones increase heat production partly because they:",
   "options": [
-   "Block mitochondrial electron transport",
-   "They raise the sodium pump activity",
    "Reduce oxygen consumption in the liver",
+   "They raise the sodium pump activity",
+   "Block mitochondrial electron transport",
    "Inhibit the action of adrenaline"
   ],
   "answer_index": 1,
@@ -6342,10 +6342,10 @@
   "difficulty": "hard",
   "question": "Most circulating cortisol and thyroxine are bound to plasma proteins, which means that:",
   "options": [
-   "Bound hormone acts faster than free hormone",
+   "Bound hormone can enter target cells",
    "Only the free fraction is active",
    "Binding destroys the hormone",
-   "Bound hormone can enter target cells"
+   "Bound hormone acts faster than free hormone"
   ],
   "answer_index": 1,
   "explanation": "Binding acts as a circulating reservoir, and only the unbound fraction diffuses into tissues and binds receptors.",
@@ -6358,8 +6358,8 @@
   "difficulty": "hard",
   "question": "The milk ejection reflex during breastfeeding is an example of:",
   "options": [
-   "A purely local reflex within the breast",
    "Negative feedback control of prolactin",
+   "A purely local reflex within the breast",
    "An adrenal medullary response",
    "A neuroendocrine reflex with oxytocin"
   ],
@@ -6374,8 +6374,8 @@
   "difficulty": "hard",
   "question": "Nephrogenic diabetes insipidus differs from the central form in that:",
   "options": [
-   "Urine is concentrated in both forms",
    "The pituitary fails to secrete antidiuretic hormone",
+   "Urine is concentrated in both forms",
    "The kidney does not respond to antidiuretic hormone",
    "Plasma osmolarity is low"
   ],
@@ -6391,9 +6391,9 @@
   "question": "Insulin-like growth factor 1 feeds back on growth hormone secretion by:",
   "options": [
    "Inhibiting pituitary growth hormone release and its drive",
-   "Increasing hypothalamic growth hormone releasing hormone secretion",
    "Stimulating growth hormone release from the anterior pituitary",
-   "Acting on the liver without affecting the pituitary"
+   "Acting on the liver without affecting the pituitary",
+   "Increasing hypothalamic growth hormone releasing hormone secretion"
   ],
   "answer_index": 0,
   "explanation": "Growth hormone raises insulin-like growth factor 1, which then suppresses further growth hormone release, so the axis is self limiting.",
@@ -6407,9 +6407,9 @@
   "question": "The male gonad is the:",
   "options": [
    "Seminal vesicle",
-   "Prostate gland",
+   "Epididymis",
    "The testis",
-   "Epididymis"
+   "Prostate gland"
   ],
   "answer_index": 2,
   "explanation": "The testis produces sperm in its seminiferous tubules and secretes testosterone from its interstitial cells.",
@@ -6423,9 +6423,9 @@
   "question": "Spermatozoa are produced in the:",
   "options": [
    "Seminiferous tubules",
-   "The vas deferens",
+   "The epididymis",
    "The prostate gland tissue",
-   "The epididymis"
+   "The vas deferens"
   ],
   "answer_index": 0,
   "explanation": "Spermatogenesis takes place in the germinal epithelium lining the seminiferous tubules.",
@@ -6438,10 +6438,10 @@
   "difficulty": "easy",
   "question": "Testosterone is secreted mainly by:",
   "options": [
-   "Sertoli cells of the testis",
+   "Cells of the adrenal medulla",
    "Leydig cells of the testis",
    "Cells of the prostate",
-   "Cells of the adrenal medulla"
+   "Sertoli cells of the testis"
   ],
   "answer_index": 1,
   "explanation": "Interstitial Leydig cells respond to luteinizing hormone by secreting testosterone.",
@@ -6455,9 +6455,9 @@
   "question": "Sertoli cells of the testis function to:",
   "options": [
    "Helps sperm mature",
-   "Produce seminal fluid",
    "Secrete testosterone",
-   "Store mature sperm"
+   "Store mature sperm",
+   "Produce seminal fluid"
   ],
   "answer_index": 0,
   "explanation": "Sertoli cells form the blood-testis barrier, nourish germ cells and secrete inhibin and other products.",
@@ -6470,10 +6470,10 @@
   "difficulty": "easy",
   "question": "The female gonad is the:",
   "options": [
-   "Fallopian tube",
    "Cervix",
+   "Uterus",
    "The ovary",
-   "Uterus"
+   "Fallopian tube"
   ],
   "answer_index": 2,
   "explanation": "The ovary produces oocytes and secretes oestrogen and progesterone.",
@@ -6502,10 +6502,10 @@
   "difficulty": "easy",
   "question": "Progesterone prepares and maintains:",
   "options": [
-   "Sperm production in the testis",
    "Milk ejection from the breast",
+   "Follicular growth before ovulation",
    "The secretory endometrium",
-   "Follicular growth before ovulation"
+   "Sperm production in the testis"
   ],
   "answer_index": 2,
   "explanation": "Progesterone converts the proliferated endometrium into a secretory tissue that can support an early embryo.",
@@ -6518,9 +6518,9 @@
   "difficulty": "easy",
   "question": "Follicle stimulating hormone in the female stimulates:",
   "options": [
-   "Formation of the corpus luteum",
-   "Growth of ovarian follicles",
    "Ovulation directly",
+   "Growth of ovarian follicles",
+   "Formation of the corpus luteum",
    "Uterine contraction"
   ],
   "answer_index": 1,
@@ -6534,10 +6534,10 @@
   "difficulty": "easy",
   "question": "Ovulation is triggered by:",
   "options": [
-   "A fall in oestrogen before ovulation",
+   "A rise in prolactin",
    "A surge of luteinizing hormone",
-   "A fall in luteinizing hormone",
-   "A rise in prolactin"
+   "A fall in oestrogen before ovulation",
+   "A fall in luteinizing hormone"
   ],
   "answer_index": 1,
   "explanation": "The midcycle luteinizing hormone surge causes follicular rupture and release of the oocyte.",
@@ -6550,9 +6550,9 @@
   "difficulty": "easy",
   "question": "Fertilization normally takes place in the:",
   "options": [
-   "The cervical canal",
    "The ovary",
    "The uterine cavity wall",
+   "The cervical canal",
    "The ampulla of the tube"
   ],
   "answer_index": 3,
@@ -6566,8 +6566,8 @@
   "difficulty": "easy",
   "question": "Implantation of the blastocyst normally occurs in the:",
   "options": [
-   "Fallopian tube",
    "Cervical canal",
+   "Fallopian tube",
    "Endometrium",
    "Ovary"
   ],
@@ -6582,9 +6582,9 @@
   "difficulty": "easy",
   "question": "Human chorionic gonadotrophin is produced by:",
   "options": [
-   "The fetal adrenal gland",
-   "The corpus luteum",
    "The maternal pituitary",
+   "The corpus luteum",
+   "The fetal adrenal gland",
    "The trophoblast cells"
   ],
   "answer_index": 3,
@@ -6598,9 +6598,9 @@
   "difficulty": "easy",
   "question": "The placenta secretes which hormone that maintains the corpus luteum early in pregnancy?",
   "options": [
+   "Prolactin",
    "Oxytocin",
    "Follicle stimulating hormone",
-   "Prolactin",
    "Chorionic gonadotrophin"
   ],
   "answer_index": 3,
@@ -6614,9 +6614,9 @@
   "difficulty": "easy",
   "question": "Oxytocin is important during labour because it:",
   "options": [
-   "Inhibits cervical dilatation",
    "Reduces milk production",
    "Relaxes the uterus",
+   "Inhibits cervical dilatation",
    "It contracts uterine muscle"
   ],
   "answer_index": 3,
@@ -6631,9 +6631,9 @@
   "question": "Prolactin is responsible for:",
   "options": [
    "Milk ejection from the breast",
-   "Ovulation",
+   "Uterine contraction",
    "Milk secretion by the gland",
-   "Uterine contraction"
+   "Ovulation"
   ],
   "answer_index": 2,
   "explanation": "Prolactin promotes milk synthesis, whereas oxytocin produces ejection of the stored milk.",
@@ -6662,9 +6662,9 @@
   "difficulty": "easy",
   "question": "Menopause results mainly from:",
   "options": [
-   "Loss of pituitary function",
-   "Loss of ovarian follicles",
    "Failure of the uterus",
+   "Loss of ovarian follicles",
+   "Loss of pituitary function",
    "A fall in thyroid hormone"
   ],
   "answer_index": 1,
@@ -6678,8 +6678,8 @@
   "difficulty": "easy",
   "question": "The structure that carries sperm from the testis to the urethra is the:",
   "options": [
-   "Fallopian tube",
    "Ureter",
+   "Fallopian tube",
    "Vas deferens",
    "Ejaculatory gland"
   ],
@@ -6695,9 +6695,9 @@
   "question": "The prostate gland contributes to semen by:",
   "options": [
    "Producing spermatozoa",
-   "Secreting testosterone",
+   "Storing oocytes",
    "Sperm-supporting fluid",
-   "Storing oocytes"
+   "Secreting testosterone"
   ],
   "answer_index": 2,
   "explanation": "Prostatic secretion is alkaline and contains enzymes and nutrients that support sperm in the reproductive tract.",
@@ -6712,8 +6712,8 @@
   "options": [
    "Proliferative and secretory",
    "Follicular and luteal phase",
-   "Proliferative and luteal",
-   "Menstrual and ovulation"
+   "Menstrual and ovulation",
+   "Proliferative and luteal"
   ],
   "answer_index": 1,
   "explanation": "The ovarian cycle has a follicular phase before ovulation and a luteal phase after it.",
@@ -6726,8 +6726,8 @@
   "difficulty": "medium",
   "question": "Luteinizing hormone in the male stimulates:",
   "options": [
-   "Spermatogenesis directly in the tubules",
    "Inhibin secretion by Sertoli cells",
+   "Spermatogenesis directly in the tubules",
    "Testosterone secretion by Leydig cells",
    "Prostate secretion"
   ],
@@ -6744,8 +6744,8 @@
   "options": [
    "Sertoli cells for spermatogenesis",
    "Leydig cells to secrete testosterone",
-   "Cells of the epididymis",
-   "Cells of the prostate"
+   "Cells of the prostate",
+   "Cells of the epididymis"
   ],
   "answer_index": 0,
   "explanation": "Follicle stimulating hormone stimulates Sertoli cells, which nourish germ cells and secrete inhibin.",
@@ -6790,10 +6790,10 @@
   "difficulty": "medium",
   "question": "The blood-testis barrier is important because it:",
   "options": [
+   "Blocks follicle stimulating hormone action",
    "Stops sperm from leaving the testis",
-   "Prevents testosterone from reaching the tubules",
    "It protects germ cells from immune attack",
-   "Blocks follicle stimulating hormone action"
+   "Prevents testosterone from reaching the tubules"
   ],
   "answer_index": 2,
   "explanation": "Tight junctions between Sertoli cells isolate the later stages of spermatogenesis from circulating immune cells.",
@@ -6806,10 +6806,10 @@
   "difficulty": "medium",
   "question": "Sperm acquire full motility and fertilizing capacity mainly during passage through the:",
   "options": [
-   "Urethra",
-   "Epididymis",
    "Seminal vesicle",
-   "Prostate gland"
+   "Epididymis",
+   "Prostate gland",
+   "Urethra"
   ],
   "answer_index": 1,
   "explanation": "During epididymal transit sperm undergo maturation that confers progressive motility and the capacity to fertilize.",
@@ -6823,9 +6823,9 @@
   "question": "The primary oocyte remains arrested in which stage until the preovulatory surge?",
   "options": [
    "Interphase of mitosis",
-   "Telophase of the first meiotic division",
+   "Metaphase of the second meiotic division",
    "Prophase of the first meiotic division",
-   "Metaphase of the second meiotic division"
+   "Telophase of the first meiotic division"
   ],
   "answer_index": 2,
   "explanation": "The first meiotic division resumes only with the luteinizing hormone surge, and the second division is completed at fertilization.",
@@ -6838,10 +6838,10 @@
   "difficulty": "medium",
   "question": "The second meiotic division of the oocyte is completed:",
   "options": [
-   "During fetal life",
+   "Just before ovulation",
    "When the sperm enters",
-   "During the luteal phase",
-   "Just before ovulation"
+   "During fetal life",
+   "During the luteal phase"
   ],
   "answer_index": 1,
   "explanation": "The oocyte is ovulated in metaphase of the second division and completes it only when a sperm penetrates.",
@@ -6854,10 +6854,10 @@
   "difficulty": "medium",
   "question": "The midcycle luteinizing hormone surge is produced by:",
   "options": [
-   "A fall in inhibin",
+   "Negative feedback of progesterone",
    "Positive oestrogen feedback",
    "A rise in prolactin",
-   "Negative feedback of progesterone"
+   "A fall in inhibin"
   ],
   "answer_index": 1,
   "explanation": "Sustained high oestrogen from the mature follicle switches feedback from negative to positive and triggers the surge.",
@@ -6903,8 +6903,8 @@
   "question": "Basal body temperature rises slightly after ovulation because of:",
   "options": [
    "A rise in oestrogen before ovulation",
-   "A fall in progesterone",
    "Increased thyroid hormone secretion",
+   "A fall in progesterone",
    "Progesterone is thermogenic"
   ],
   "answer_index": 3,
@@ -6919,8 +6919,8 @@
   "question": "During the secretory phase of the endometrial cycle, the glands:",
   "options": [
    "Proliferate rapidly with straight glands",
-   "Undergo ischaemic necrosis",
    "Are shed with the menstrual flow",
+   "Undergo ischaemic necrosis",
    "Coiled glands secreting glycogen"
   ],
   "answer_index": 3,
@@ -6934,9 +6934,9 @@
   "difficulty": "medium",
   "question": "Puberty begins when:",
   "options": [
-   "Prolactin secretion rises sharply",
-   "GnRH pulses begin to increase",
    "Oestrogen secretion falls to zero",
+   "GnRH pulses begin to increase",
+   "Prolactin secretion rises sharply",
    "The adrenal medulla matures"
   ],
   "answer_index": 1,
@@ -6951,8 +6951,8 @@
   "question": "Human chorionic gonadotrophin is useful in early pregnancy because it:",
   "options": [
    "Directly stimulates uterine contractions",
-   "Reduces maternal blood glucose",
    "Triggers ovulation",
+   "Reduces maternal blood glucose",
    "It maintains the corpus luteum"
   ],
   "answer_index": 3,
@@ -6982,10 +6982,10 @@
   "difficulty": "medium",
   "question": "Uterine contractions in labour are reinforced by a reflex in which:",
   "options": [
-   "Prolactin rises with each contraction",
-   "Cervical stretch increases oxytocin release",
    "Progesterone rises sharply",
-   "Uterine contraction inhibits oxytocin release"
+   "Cervical stretch increases oxytocin release",
+   "Uterine contraction inhibits oxytocin release",
+   "Prolactin rises with each contraction"
   ],
   "answer_index": 1,
   "explanation": "Cervical and vaginal stretch signals the posterior pituitary to release more oxytocin, strengthening contractions in a positive feedback loop.",
@@ -7014,9 +7014,9 @@
   "difficulty": "medium",
   "question": "Combined oestrogen and progestogen contraceptives prevent pregnancy mainly by:",
   "options": [
-   "Blocking progesterone receptors in the uterus",
-   "Preventing implantation",
    "Killing sperm in the vagina",
+   "Preventing implantation",
+   "Blocking progesterone receptors in the uterus",
    "It suppresses gonadotrophin secretion"
   ],
   "answer_index": 3,
@@ -7032,8 +7032,8 @@
   "options": [
    "Testosterone synthesis requires a higher temperature",
    "Spermatogenesis requires a lower temperature",
-   "Follicle stimulating hormone acts at low temperature",
-   "The epididymis needs warmth"
+   "The epididymis needs warmth",
+   "Follicle stimulating hormone acts at low temperature"
   ],
   "answer_index": 1,
   "explanation": "The scrotal position and countercurrent heat exchange keep testicular temperature below core, which is needed for normal spermatogenesis.",
@@ -7047,9 +7047,9 @@
   "question": "Oestrogen switching from negative to positive feedback at midcycle depends on:",
   "options": [
    "Sustained high oestrogen for days",
-   "An increase in inhibin secretion",
    "A sudden fall in oestrogen concentration",
-   "A rise in progesterone before ovulation"
+   "A rise in progesterone before ovulation",
+   "An increase in inhibin secretion"
   ],
   "answer_index": 0,
   "explanation": "After a period of sustained high oestrogen, the hypothalamic-pituitary response reverses and gonadotrophin releasing hormone surges, producing the luteinizing hormone peak.",
@@ -7063,9 +7063,9 @@
   "question": "Capacitation of sperm in the female tract is required because it:",
   "options": [
    "It allows the acrosome reaction to occur",
+   "Allows sperm to swim in the epididymis",
    "Prevents sperm from binding to the oocyte",
-   "Increases sperm numbers in the ejaculate",
-   "Allows sperm to swim in the epididymis"
+   "Increases sperm numbers in the ejaculate"
   ],
   "answer_index": 0,
   "explanation": "Changes in the sperm membrane during capacitation make it competent to undergo the acrosome reaction and fuse with the oocyte.",
@@ -7079,8 +7079,8 @@
   "question": "The acrosome reaction releases enzymes that:",
   "options": [
    "Dissolve the endometrial lining",
-   "Stimulate uterine contractions",
    "Neutralize vaginal acidity",
+   "Stimulate uterine contractions",
    "Digest a path through the zona"
   ],
   "answer_index": 3,
@@ -7143,9 +7143,9 @@
   "question": "Inhibin and activin are related because they:",
   "options": [
    "They suppress and stimulate FSH",
-   "Are both produced by the pituitary",
    "Both act on the thyroid gland",
-   "Both increase luteinizing hormone secretion"
+   "Both increase luteinizing hormone secretion",
+   "Are both produced by the pituitary"
   ],
   "answer_index": 0,
   "explanation": "These related peptides from the gonads adjust follicle stimulating hormone secretion in opposite directions.",
@@ -7158,10 +7158,10 @@
   "difficulty": "hard",
   "question": "Dihydrotestosterone is important in male development because it:",
   "options": [
-   "Stimulates spermatogenesis directly",
+   "Causes regression of the Wolffian duct",
    "It develops the prostate gland",
    "Maintains the corpus luteum",
-   "Causes regression of the Wolffian duct"
+   "Stimulates spermatogenesis directly"
   ],
   "answer_index": 1,
   "explanation": "Conversion of testosterone by 5-alpha reductase produces the more potent androgen needed for external virilization.",
@@ -7176,8 +7176,8 @@
   "options": [
    "Regression of the Mullerian ducts",
    "Development of the fallopian tubes",
-   "Growth of the mammary gland",
-   "Descent of the testes"
+   "Descent of the testes",
+   "Growth of the mammary gland"
   ],
   "answer_index": 0,
   "explanation": "Regression of the Mullerian ducts, together with testosterone action on the Wolffian ducts, establishes the male internal genitalia.",
@@ -7192,8 +7192,8 @@
   "options": [
    "It maintains the secretory endometrium",
    "Reduce cervical mucus viscosity",
-   "Cause immediate shedding of the endometrium",
-   "Trigger a second ovulation in the same cycle"
+   "Trigger a second ovulation in the same cycle",
+   "Cause immediate shedding of the endometrium"
   ],
   "answer_index": 0,
   "explanation": "Progesterone withdrawal is what triggers menstrual shedding, so continued secretion keeps the endometrium in place.",
@@ -7206,10 +7206,10 @@
   "difficulty": "easy",
   "question": "The largest part of the human brain is the:",
   "options": [
+   "Medulla oblongata",
    "Cerebellum",
-   "Pons",
    "Cerebrum",
-   "Medulla oblongata"
+   "Pons"
   ],
   "answer_index": 2,
   "explanation": "The cerebrum forms the bulk of the brain and carries the cortex responsible for sensory, motor and higher functions.",
@@ -7254,8 +7254,8 @@
   "difficulty": "easy",
   "question": "Which function is controlled mainly by the cerebellum?",
   "options": [
-   "Control of the pituitary gland",
    "Regulation of body temperature",
+   "Control of the pituitary gland",
    "Skilled voluntary movement",
    "Regulation of hunger and thirst"
   ],
@@ -7272,8 +7272,8 @@
   "options": [
    "A relay station for sensory pathways",
    "The main motor output nucleus",
-   "The centre for temperature regulation",
-   "The site of cerebrospinal fluid production"
+   "The site of cerebrospinal fluid production",
+   "The centre for temperature regulation"
   ],
   "answer_index": 0,
   "explanation": "Almost all sensory pathways relay in the thalamus before projecting to the cerebral cortex.",
@@ -7286,9 +7286,9 @@
   "difficulty": "easy",
   "question": "The three layers of the meninges from outside inward are:",
   "options": [
-   "Arachnoid mater, pia mater, dura mater",
-   "Dura mater, arachnoid mater, pia mater",
    "Pia mater, dura mater, arachnoid mater",
+   "Dura mater, arachnoid mater, pia mater",
+   "Arachnoid mater, pia mater, dura mater",
    "Dura mater, pia mater, arachnoid mater"
   ],
   "answer_index": 1,
@@ -7302,9 +7302,9 @@
   "difficulty": "easy",
   "question": "Cerebrospinal fluid is produced mainly by the:",
   "options": [
-   "Pineal gland",
-   "Choroid plexus",
    "Pituitary gland",
+   "Choroid plexus",
+   "Pineal gland",
    "Corpus callosum"
   ],
   "answer_index": 1,
@@ -7318,10 +7318,10 @@
   "difficulty": "easy",
   "question": "The number of pairs of cranial nerves is:",
   "options": [
-   "Thirty one",
+   "Ten as it is usually defined",
    "Eight",
    "Twelve",
-   "Ten as it is usually defined"
+   "Thirty one"
   ],
   "answer_index": 2,
   "explanation": "Twelve pairs of cranial nerves emerge from the brain and brainstem, carrying sensory, motor and autonomic fibres.",
@@ -7335,8 +7335,8 @@
   "question": "In the spinal cord, grey matter is located:",
   "options": [
    "In the dorsal columns",
-   "In the ventral roots",
    "In the outer rim",
+   "In the ventral roots",
    "Centrally around the canal"
   ],
   "answer_index": 3,
@@ -7351,8 +7351,8 @@
   "question": "Ascending tracts of the spinal cord carry:",
   "options": [
    "Motor commands away from the brain",
-   "Blood to the cord",
    "Cerebrospinal fluid",
+   "Blood to the cord",
    "Sensory information to the brain"
   ],
   "answer_index": 3,
@@ -7382,10 +7382,10 @@
   "difficulty": "easy",
   "question": "The knee jerk reflex is an example of a:",
   "options": [
-   "Visceral reflex",
+   "Polysynaptic withdrawal reflex",
    "Monosynaptic stretch reflex",
-   "Conditioned reflex",
-   "Polysynaptic withdrawal reflex"
+   "Visceral reflex",
+   "Conditioned reflex"
   ],
   "answer_index": 1,
   "explanation": "Stretch of the quadriceps excites sensory fibres that synapse directly on motor neurons supplying the same muscle.",
@@ -7398,10 +7398,10 @@
   "difficulty": "easy",
   "question": "Rods of the retina are specialized for:",
   "options": [
-   "Detection of light direction",
-   "Vision in dim light",
    "Sharp visual acuity",
-   "Colour vision"
+   "Vision in dim light",
+   "Colour vision",
+   "Detection of light direction"
   ],
   "answer_index": 1,
   "explanation": "Rods are highly sensitive and function in low light, while cones provide colour vision and acuity.",
@@ -7414,8 +7414,8 @@
   "difficulty": "easy",
   "question": "Cones of the retina are responsible for:",
   "options": [
-   "Detection of temperature",
    "Vision in dim light",
+   "Detection of temperature",
    "Pupil constriction",
    "Colour vision and acuity"
   ],
@@ -7430,10 +7430,10 @@
   "difficulty": "easy",
   "question": "The region of the retina with the highest visual acuity is the:",
   "options": [
+   "Optic disc",
    "Periphery of the retina",
-   "Ciliary body",
    "Fovea centralis",
-   "Optic disc"
+   "Ciliary body"
   ],
   "answer_index": 2,
   "explanation": "The fovea contains a dense array of cones with minimal convergence, which gives the sharpest vision.",
@@ -7446,10 +7446,10 @@
   "difficulty": "easy",
   "question": "Taste buds are mainly located in the:",
   "options": [
-   "Cochlea",
+   "Cornea",
    "Tongue",
-   "Nasal cavity",
-   "Cornea"
+   "Cochlea",
+   "Nasal cavity"
   ],
   "answer_index": 1,
   "explanation": "Taste receptor cells are grouped in taste buds, most of which lie on the tongue surface.",
@@ -7462,10 +7462,10 @@
   "difficulty": "easy",
   "question": "Hearing depends on receptors located in the:",
   "options": [
-   "Tympanic membrane",
-   "Cochlea",
    "Saccule",
-   "Semicircular canals"
+   "Cochlea",
+   "Semicircular canals",
+   "Tympanic membrane"
   ],
   "answer_index": 1,
   "explanation": "Hair cells of the organ of Corti in the cochlea transduce sound into nerve impulses.",
@@ -7479,8 +7479,8 @@
   "question": "The semicircular canals of the inner ear detect:",
   "options": [
    "Rotational acceleration",
-   "Sound frequency",
    "Light intensity",
+   "Sound frequency",
    "Linear acceleration"
   ],
   "answer_index": 0,
@@ -7495,9 +7495,9 @@
   "question": "Pain is detected by sensory receptors called:",
   "options": [
    "The nociceptors",
+   "Thermoreceptors",
    "Mechanoreceptors",
-   "Photoreceptors",
-   "Thermoreceptors"
+   "Photoreceptors"
   ],
   "answer_index": 0,
   "explanation": "Nociceptors are free nerve endings that respond to tissue damaging mechanical, thermal and chemical stimuli.",
@@ -7510,10 +7510,10 @@
   "difficulty": "easy",
   "question": "Body temperature is regulated mainly by the:",
   "options": [
-   "Pineal gland",
    "Cerebral cortex",
+   "Medulla oblongata",
    "Hypothalamus",
-   "Medulla oblongata"
+   "Pineal gland"
   ],
   "answer_index": 2,
   "explanation": "The hypothalamic thermostat compares body temperature with a set point and drives heat gain or loss responses.",
@@ -7526,8 +7526,8 @@
   "difficulty": "medium",
   "question": "Broca's area in the dominant hemisphere is concerned with:",
   "options": [
-   "Processing of visual images",
    "Comprehension of spoken language",
+   "Processing of visual images",
    "Control of posture",
    "Motor production of speech"
   ],
@@ -7542,9 +7542,9 @@
   "difficulty": "medium",
   "question": "Wernicke's area is concerned with:",
   "options": [
-   "Voluntary movement of the limbs",
-   "Production of speech sounds",
    "Perception of pain",
+   "Production of speech sounds",
+   "Voluntary movement of the limbs",
    "Understanding language"
   ],
   "answer_index": 3,
@@ -7560,8 +7560,8 @@
   "options": [
    "Connect the two cerebral hemispheres",
    "Connect the cerebrum with the cerebellum",
-   "Produce cerebrospinal fluid",
-   "Carry motor fibres to the spinal cord"
+   "Carry motor fibres to the spinal cord",
+   "Produce cerebrospinal fluid"
   ],
   "answer_index": 0,
   "explanation": "Its commissural fibres transfer information between hemispheres so the two halves can cooperate.",
@@ -7574,10 +7574,10 @@
   "difficulty": "medium",
   "question": "The basal ganglia are mainly involved in:",
   "options": [
+   "Regulation of body temperature",
    "Secretion of cerebrospinal fluid",
-   "Processing of visual information",
    "Smooth initiation of movement",
-   "Regulation of body temperature"
+   "Processing of visual information"
   ],
   "answer_index": 2,
   "explanation": "They modulate cortical motor output through loops that adjust the selection and scaling of movement.",
@@ -7590,9 +7590,9 @@
   "difficulty": "medium",
   "question": "A lesion of the cerebellum typically produces:",
   "options": [
+   "Spastic paralysis with exaggerated reflexes",
    "Loss of colour vision",
    "Loss of pain sensation",
-   "Spastic paralysis with exaggerated reflexes",
    "Intention tremor and unsteady gait"
   ],
   "answer_index": 3,
@@ -7606,9 +7606,9 @@
   "difficulty": "medium",
   "question": "Cerebrospinal fluid serves to:",
   "options": [
-   "Conduct action potentials",
-   "It cushions the brain",
    "Carry oxygen to neurons",
+   "It cushions the brain",
+   "Conduct action potentials",
    "Store neurotransmitters"
   ],
   "answer_index": 1,
@@ -7623,9 +7623,9 @@
   "question": "The blood-brain barrier is formed mainly by:",
   "options": [
    "Endothelial tight junctions",
+   "Ependymal cells of the ventricles",
    "Neuronal membranes",
-   "Astrocyte cell bodies",
-   "Ependymal cells of the ventricles"
+   "Astrocyte cell bodies"
   ],
   "answer_index": 0,
   "explanation": "Endothelial tight junctions restrict the passage of many substances, while specific transporters allow needed molecules through.",
@@ -7654,10 +7654,10 @@
   "difficulty": "medium",
   "question": "The pupillary light reflex pathway involves:",
   "options": [
-   "Cerebellar control of the iris",
+   "Direct projection to the visual cortex",
    "Retina to midbrain to pupil",
-   "Sympathetic fibres",
-   "Direct projection to the visual cortex"
+   "Cerebellar control of the iris",
+   "Sympathetic fibres"
   ],
   "answer_index": 1,
   "explanation": "Light in one eye reaches the pretectal area and both Edinger-Westphal nuclei, so both pupils constrict.",
@@ -7671,9 +7671,9 @@
   "question": "Accommodation for near vision involves:",
   "options": [
    "Ciliary contraction and lens curvature",
-   "Movement of the retina forward",
    "Relaxation of the ciliary muscle and flattening of the lens",
-   "Dilatation of the pupil"
+   "Dilatation of the pupil",
+   "Movement of the retina forward"
   ],
   "answer_index": 0,
   "explanation": "Ciliary contraction slackens the zonules, and the elastic lens becomes more convex to increase refractive power.",
@@ -7686,9 +7686,9 @@
   "difficulty": "medium",
   "question": "Myopia is usually caused by:",
   "options": [
-   "Failure of the pupil to dilate",
-   "Loss of lens transparency",
    "An eyeball that is too short",
+   "Loss of lens transparency",
+   "Failure of the pupil to dilate",
    "An eyeball that is too long"
   ],
   "answer_index": 3,
@@ -7718,10 +7718,10 @@
   "difficulty": "medium",
   "question": "Conduction deafness results from:",
   "options": [
-   "Lesion of the auditory nerve",
+   "Damage to the cochlear hair cells",
    "Impaired sound transmission",
-   "Damage to the auditory cortex",
-   "Damage to the cochlear hair cells"
+   "Lesion of the auditory nerve",
+   "Damage to the auditory cortex"
   ],
   "answer_index": 1,
   "explanation": "Blockage or stiffness in the conducting apparatus reduces sound transmission, while the sensory apparatus remains intact.",
@@ -7735,9 +7735,9 @@
   "question": "Sensorineural deafness results from damage to:",
   "options": [
    "Cochlear hair cells",
+   "The ossicles",
    "The external auditory canal",
-   "The tympanic membrane",
-   "The ossicles"
+   "The tympanic membrane"
   ],
   "answer_index": 0,
   "explanation": "Loss of hair cells or of the eighth nerve fibres removes the sensory input regardless of how well sound is conducted.",
@@ -7750,9 +7750,9 @@
   "difficulty": "medium",
   "question": "The gate control theory of pain proposes that:",
   "options": [
-   "Descending pathways increase pain transmission",
-   "Pain is felt in the cerebral cortex",
    "Pain is transmitted by large myelinated fibres",
+   "Pain is felt in the cerebral cortex",
+   "Descending pathways increase pain transmission",
    "Non-painful input inhibits pain signals"
   ],
   "answer_index": 3,
@@ -7767,9 +7767,9 @@
   "question": "Referred pain is pain that:",
   "options": [
    "Felt far from the stimulus site",
-   "Occurs after nerve section",
    "Originates in the cerebral cortex",
-   "Is felt in the skin over the organ"
+   "Is felt in the skin over the organ",
+   "Occurs after nerve section"
   ],
   "answer_index": 0,
   "explanation": "Visceral and somatic afferents converge on the same spinal neurons, so the brain attributes the sensation to the corresponding skin area.",
@@ -7800,8 +7800,8 @@
   "options": [
    "Evaporation removes latent heat",
    "Sweat carries away large amounts of salt",
-   "Sweating dilates skin blood vessels",
-   "Sweat glands generate cool air"
+   "Sweat glands generate cool air",
+   "Sweating dilates skin blood vessels"
   ],
   "answer_index": 0,
   "explanation": "Each gram of water evaporated removes heat from the skin surface, so evaporation is the dominant cooling mechanism in heat.",
@@ -7814,9 +7814,9 @@
   "difficulty": "medium",
   "question": "Cutaneous vasodilatation in a hot environment:",
   "options": [
-   "Increases metabolic heat production",
-   "Reduces heat loss from the skin",
    "Triggers shivering",
+   "Reduces heat loss from the skin",
+   "Increases metabolic heat production",
    "More heat loss by radiation"
   ],
   "answer_index": 3,
@@ -7831,9 +7831,9 @@
   "question": "The withdrawal reflex in response to a painful stimulus is:",
   "options": [
    "A monosynaptic stretch reflex",
-   "A reflex that contracts the extensor muscles",
+   "A voluntary cortical response",
    "A polysynaptic flexor reflex",
-   "A voluntary cortical response"
+   "A reflex that contracts the extensor muscles"
   ],
   "answer_index": 2,
   "explanation": "Interneurons in the cord coordinate flexor contraction and extensor relaxation so the limb moves away quickly.",
@@ -7846,10 +7846,10 @@
   "difficulty": "hard",
   "question": "Fibres from the nasal half of each retina cross at the optic chiasm so that:",
   "options": [
-   "Visual information reaches the cerebellum first",
+   "Each eye projects to one hemisphere",
    "Both hemispheres receive identical input from one eye",
    "Each hemisphere sees the opposite field",
-   "Each eye projects to one hemisphere"
+   "Visual information reaches the cerebellum first"
   ],
   "answer_index": 2,
   "explanation": "The crossing rearranges the fibres so that the left hemisphere analyses the right half of the visual field and vice versa.",
@@ -7862,8 +7862,8 @@
   "difficulty": "hard",
   "question": "Rhodopsin is bleached by light and regenerated in darkness; its chromophore is derived from:",
   "options": [
-   "Vitamin K",
    "Vitamin C",
+   "Vitamin K",
    "Vitamin A",
    "Thiamine"
   ],
@@ -7878,9 +7878,9 @@
   "difficulty": "hard",
   "question": "Aqueous humour is drained mainly through the:",
   "options": [
-   "Optic disc",
    "Ciliary epithelium",
    "Vitreous body",
+   "Optic disc",
    "Canal of Schlemm"
   ],
   "answer_index": 3,
@@ -7896,8 +7896,8 @@
   "options": [
    "Spinocerebellar tract",
    "Dorsal column system",
-   "Spinothalamic tract",
-   "Corticospinal tract"
+   "Corticospinal tract",
+   "Spinothalamic tract"
   ],
   "answer_index": 1,
   "explanation": "The dorsal columns carry fine discriminative touch, vibration and proprioception, while pain and temperature use the spinothalamic tract.",
@@ -7926,10 +7926,10 @@
   "difficulty": "hard",
   "question": "Descending pathways from the brainstem can reduce pain transmission by:",
   "options": [
-   "Increasing sympathetic outflow to the skin",
+   "Blocking large afferent fibres",
    "Increasing the firing of nociceptors in the skin",
    "Inhibiting dorsal horn neurons",
-   "Blocking large afferent fibres"
+   "Increasing sympathetic outflow to the skin"
   ],
   "answer_index": 2,
   "explanation": "Descending inhibitory fibres release opioids and monoamines in the dorsal horn, which dampens the relay of pain signals.",
@@ -7959,9 +7959,9 @@
   "question": "Heat loss by evaporation is limited in a humid environment because:",
   "options": [
    "A smaller vapour pressure gradient",
+   "Skin blood flow falls in humidity",
    "Humidity increases metabolic rate",
-   "Sweat glands stop secreting in humidity",
-   "Skin blood flow falls in humidity"
+   "Sweat glands stop secreting in humidity"
   ],
   "answer_index": 0,
   "explanation": "Evaporation depends on the water vapour gradient, so high humidity slows it and heat tolerance falls.",
@@ -7974,9 +7974,9 @@
   "difficulty": "hard",
   "question": "Malignant hyperthermia illustrates that:",
   "options": [
-   "Sweat glands fail to respond to heat",
-   "Uncontrolled muscle calcium release",
    "The hypothalamic set point falls sharply",
+   "Uncontrolled muscle calcium release",
+   "Sweat glands fail to respond to heat",
    "Brown fat produces no heat"
   ],
   "answer_index": 1,
@@ -7991,8 +7991,8 @@
   "question": "Cerebrospinal fluid is absorbed mainly by:",
   "options": [
    "The choroid plexus",
-   "The central canal of the spinal cord",
    "The ependymal lining of the ventricles",
+   "The central canal of the spinal cord",
    "Arachnoid villi into the sinuses"
   ],
   "answer_index": 3,
