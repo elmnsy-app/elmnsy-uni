@@ -60,6 +60,7 @@ DISPLAY = {
     "Intensive Care": "الرعاية المركزة",
     "Computer Networks": "شبكات الحاسب",
     "Algorithms": "الخوارزميات وتركيب البيانات",
+    "Clinical Pharmacy and Practice": "الصيدلة الإكلينيكية",
     "Critical Care": "الرعاية المركزة",
     "Programming Fundamentals": "أساسيات البرمجة",
     "CS": "أساسيات البرمجة",
