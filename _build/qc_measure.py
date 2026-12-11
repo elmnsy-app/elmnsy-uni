@@ -164,7 +164,8 @@ def main():
     path = a[a.index("--file") + 1]
     url = a[a.index("--live-url") + 1] if "--live-url" in a else None
     doc = json.load(open(path, encoding="utf-8"))
-    cur = measure(chapters_of(doc))
+    cur_chapters = chapters_of(doc)
+    cur = measure(cur_chapters)
     show("NEW", cur)
     if "--live" not in a:
         return
@@ -175,15 +176,30 @@ def main():
             sid = base[2:-5] if base.startswith("q-") else base.split("-")[0]
         url = LIVE % sid
     try:
-        old = measure(chapters_of(json.loads(urllib.request.urlopen(url, timeout=30).read())))
+        old_doc = json.loads(urllib.request.urlopen(url, timeout=30).read())
+        old_chapters = chapters_of(old_doc)
+        old = measure(old_chapters)
     except Exception as e:
         raise SystemExit("مش قادر أسحب اللايف (%s): %s" % (url, e))
     show("LIVE", old)
 
-    dg = ((cur["Lv"] or cur["La"])["gain"] - (old["Lv"] or old["La"])["gain"]) if (cur["Lv"] or cur["La"]) else 0.0
-    dl = cur["low2"] - old["low2"]
-    de = cur["ex"]["pct"] - old["ex"]["pct"]
-    print("delta  gain %+.1f  LOW2 %+.1f  exploit %+.1f  | %s" % (dg, dl, de, url))
+    # Additions may shift whole-bank aggregates even when existing questions did not regress.
+    old_ids = {q.get("id", "") for _, rows in old_chapters for q in rows}
+    cur_ids = {q.get("id", "") for _, rows in cur_chapters for q in rows}
+    common = old_ids & cur_ids
+    if not common:
+        raise SystemExit("مفيش IDs مشتركة بين الملف واللايف؛ المقارنة التراجعية غير ممكنة")
+    cur_common = [(name, [q for q in rows if q.get("id", "") in common]) for name, rows in cur_chapters]
+    old_common = [(name, [q for q in rows if q.get("id", "") in common]) for name, rows in old_chapters]
+    cur_common = [(name, rows) for name, rows in cur_common if rows]
+    old_common = [(name, rows) for name, rows in old_common if rows]
+    cur_cmp, old_cmp = measure(cur_common), measure(old_common)
+    show("SAME IDs NEW", cur_cmp)
+    show("SAME IDs LIVE", old_cmp)
+    dg = ((cur_cmp["Lv"] or cur_cmp["La"])["gain"] - (old_cmp["Lv"] or old_cmp["La"])["gain"]) if (cur_cmp["Lv"] or cur_cmp["La"]) else 0.0
+    dl = cur_cmp["low2"] - old_cmp["low2"]
+    de = cur_cmp["ex"]["pct"] - old_cmp["ex"]["pct"]
+    print("delta same IDs (%d shared) gain %+.1f  LOW2 %+.1f  exploit %+.1f  | %s" % (len(common), dg, dl, de, url))
     bad = []
     if dg > D_GAIN:
         bad.append("الطول ساء (gain %+.1f)" % dg)
