@@ -6,12 +6,12 @@
   "difficulty": "easy",
   "question": "What is the limit of 2x^2 - 3x + 1 as x tends to 2?",
   "options": [
-   "3",
    "15",
    "4",
+   "3",
    "1"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The polynomial is continuous, so substitute x = 2: 8 - 6 + 1 = 3.",
   "topic_tag": "limits"
  },
@@ -22,12 +22,12 @@
   "difficulty": "easy",
   "question": "As x approaches 3, what value does x^2 + 2x - 5 approach?",
   "options": [
-   "8",
    "0",
+   "10",
    "11",
-   "10"
+   "8"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Substitute x = 3 into x^2 + 2x - 5: 9 + 6 - 5 = 10.",
   "topic_tag": "limits"
  },
@@ -38,12 +38,12 @@
   "difficulty": "easy",
   "question": "What is lim(x->1) (2x + 1)/(x + 3)?",
   "options": [
-   "0.75",
-   "4",
    "0.25",
-   "3"
+   "4",
+   "3",
+   "0.75"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The denominator is 4 at x = 1, so the value is 3/4 = 0.75.",
   "topic_tag": "limits"
  },
@@ -54,12 +54,12 @@
   "difficulty": "easy",
   "question": "The fraction (5x - 2)/(x - 1) is evaluated as x tends to 3. What value does it approach?",
   "options": [
-   "6.5",
-   "13",
+   "8.5",
    "2",
-   "8.5"
+   "6.5",
+   "13"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The denominator is 2 at x = 3, so the value is (15 - 2)/2 = 6.5.",
   "topic_tag": "limits"
  },
@@ -70,12 +70,12 @@
   "difficulty": "easy",
   "question": "What is the domain of f(x) = sqrt(x - 3)?",
   "options": [
-   "x <= 3",
-   "all reals",
+   "x >= 3",
    "x > 3",
-   "x >= 3"
+   "all reals",
+   "x <= 3"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The radicand may not be negative, so x - 3 >= 0 gives x >= 3.",
   "topic_tag": "domain"
  },
@@ -86,9 +86,9 @@
   "difficulty": "easy",
   "question": "For which values of x is sqrt(x - 10) defined?",
   "options": [
-   "every x above 10 only",
    "every real x",
    "every x below 10",
+   "every x above 10 only",
    "every x from 10 upward"
   ],
   "answer_index": 3,
@@ -102,12 +102,12 @@
   "difficulty": "easy",
   "question": "Where does f(x) = 1/(x - 2) have a vertical asymptote?",
   "options": [
+   "x = 0",
    "x = 2",
-   "x = -2",
    "y = 0",
-   "x = 0"
+   "x = -2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The denominator vanishes at x = 2 while the numerator stays 1, so the line x = 2 is an asymptote.",
   "topic_tag": "asymptotes"
  },
@@ -118,12 +118,12 @@
   "difficulty": "easy",
   "question": "The graph of y = 1/(x - 7) has which vertical asymptote?",
   "options": [
-   "the line y = 0",
+   "the line x = 7",
    "the line x = 0",
    "the line x = -7",
-   "the line x = 7"
+   "the line y = 0"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Only x = 7 makes x - 7 zero, so the vertical asymptote is the line x = 7.",
   "topic_tag": "asymptotes"
  },
@@ -134,12 +134,12 @@
   "difficulty": "easy",
   "question": "What is the domain of f(x) = 1/(x - 4)?",
   "options": [
-   "all real numbers except 4",
-   "all real numbers except -4",
    "every x at least 4",
-   "every real number"
+   "every real number",
+   "all real numbers except 4",
+   "all real numbers except -4"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The single value x = 4 makes the denominator zero, so every other real number is allowed.",
   "topic_tag": "domain"
  },
@@ -150,12 +150,12 @@
   "difficulty": "easy",
   "question": "What type of discontinuity does f(x) = (x^2 - 4)/(x - 2) have at x = 2?",
   "options": [
-   "infinite discontinuity",
    "jump discontinuity",
+   "removable discontinuity",
    "no discontinuity",
-   "removable discontinuity"
+   "infinite discontinuity"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The factor x - 2 cancels, so the function has a limit 4 at x = 2 but no value there: the break is removable.",
   "topic_tag": "discontinuity"
  },
@@ -166,12 +166,12 @@
   "difficulty": "easy",
   "question": "How is the break of f(x) = 1/x at x = 0 classified?",
   "options": [
-   "removable discontinuity",
-   "no discontinuity",
    "infinite discontinuity",
-   "jump discontinuity"
+   "jump discontinuity",
+   "no discontinuity",
+   "removable discontinuity"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The one-sided limits are unbounded in opposite directions, which is an infinite discontinuity.",
   "topic_tag": "discontinuity"
  },
@@ -183,11 +183,11 @@
   "question": "What kind of discontinuity does f(x) = |x|/x have at x = 0?",
   "options": [
    "no discontinuity",
+   "jump discontinuity",
    "infinite discontinuity",
-   "removable discontinuity",
-   "jump discontinuity"
+   "removable discontinuity"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The left limit is -1 and the right limit is 1, so the function jumps between two finite values.",
   "topic_tag": "discontinuity"
  },
@@ -198,12 +198,12 @@
   "difficulty": "easy",
   "question": "Which line is the horizontal asymptote of y = (3x + 1)/(x - 2)?",
   "options": [
-   "y = 0",
    "y = 3",
-   "x = 2",
-   "y = 1"
+   "y = 1",
+   "y = 0",
+   "x = 2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The numerator and denominator have the same degree, so the asymptote is y = 3/1 = 3.",
   "topic_tag": "asymptotes"
  },
@@ -214,8 +214,8 @@
   "difficulty": "easy",
   "question": "What is lim(x->infinity) (2x + 5)/(x + 1)?",
   "options": [
-   "0.5",
    "0",
+   "0.5",
    "2",
    "5"
   ],
@@ -230,12 +230,12 @@
   "difficulty": "easy",
   "question": "The function equals x + 1 for x < 2 and x^2 - 1 for x >= 2. What is its left-hand limit at x = 2?",
   "options": [
-   "3",
-   "4",
    "5",
-   "1"
+   "4",
+   "1",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "On the left branch the value at x = 2 is 2 + 1 = 3.",
   "topic_tag": "piecewise"
  },
@@ -247,11 +247,11 @@
   "question": "A function equals 2x for x < 1 and equals 3 for x >= 1. What is its right-hand limit at x = 1?",
   "options": [
    "1",
-   "0",
+   "3",
    "2",
-   "3"
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The right branch is the constant 3, so the right-hand limit is 3.",
   "topic_tag": "piecewise"
  },
@@ -262,12 +262,12 @@
   "difficulty": "easy",
   "question": "Two functions have limits 4 and 3 at a point. What is the limit of their sum there?",
   "options": [
-   "12",
    "7",
    "1",
+   "12",
    "4"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The limit of a sum is the sum of the limits: 4 + 3 = 7.",
   "topic_tag": "limit laws"
  },
@@ -278,10 +278,10 @@
   "difficulty": "easy",
   "question": "If lim f = 5 and lim g = 2 at the same point, what is lim (f times g)?",
   "options": [
-   "2.5",
+   "7",
    "3",
    "10",
-   "7"
+   "2.5"
   ],
   "answer_index": 2,
   "explanation": "The limit of a product is the product of the limits: 5 times 2 = 10.",
@@ -294,12 +294,12 @@
   "difficulty": "easy",
   "question": "If lim f = 8 and lim g = 2 at the same point, what is lim (f/g)?",
   "options": [
-   "0.25",
-   "4",
+   "6",
    "16",
-   "6"
+   "0.25",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The limit of a quotient is the quotient of the limits: 8/2 = 4.",
   "topic_tag": "limit laws"
  },
@@ -310,12 +310,12 @@
   "difficulty": "easy",
   "question": "A function equals 5 at every point except x = 3, where it equals 9. What is its limit at x = 3?",
   "options": [
-   "0",
-   "5",
    "9",
-   "3"
+   "3",
+   "0",
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A limit reads the nearby values, which are all 5, so the limit is 5 even though the value there is 9.",
   "topic_tag": "limits"
  },
@@ -326,10 +326,10 @@
   "difficulty": "medium",
   "question": "What is lim(x->2) (x^2 - 4)/(x - 2)?",
   "options": [
-   "5",
    "0",
+   "2",
    "4",
-   "2"
+   "5"
   ],
   "answer_index": 2,
   "explanation": "Factor x^2 - 4 as (x - 2)(x + 2), cancel x - 2, then substitute: 2 + 2 = 4.",
@@ -342,12 +342,12 @@
   "difficulty": "medium",
   "question": "Evaluate lim(x->7) (x^2 - 49)/(x - 7)?",
   "options": [
+   "49",
    "0",
    "14",
-   "7",
-   "49"
+   "7"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The numerator is (x - 7)(x + 7), so after cancelling the limit is 7 + 7 = 14.",
   "topic_tag": "limits"
  },
@@ -358,9 +358,9 @@
   "difficulty": "medium",
   "question": "What is lim(x->0) (sqrt(x + 4) - 2)/x?",
   "options": [
+   "4",
    "0",
    "0.5",
-   "4",
    "0.25"
   ],
   "answer_index": 3,
@@ -374,12 +374,12 @@
   "difficulty": "medium",
   "question": "What is lim(x->infinity) (6x^2 + 5x)/(3x^2 + 1)?",
   "options": [
-   "2",
-   "3",
    "0",
-   "0.5"
+   "2",
+   "0.5",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Both parts have degree 2, so the limit is the ratio of the leading coefficients 6/3 = 2.",
   "topic_tag": "infinite limits"
  },
@@ -406,12 +406,12 @@
   "difficulty": "medium",
   "question": "What is lim(x->infinity) (4x + 1)/(x^2 + 3)?",
   "options": [
-   "1",
+   "0",
    "4",
-   "0.25",
-   "0"
+   "1",
+   "0.25"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The denominator has the higher degree, so the fraction shrinks to 0.",
   "topic_tag": "degree comparison"
  },
@@ -422,10 +422,10 @@
   "difficulty": "medium",
   "question": "How does (2x^3 + 1)/(x^2 + 5) behave as x tends to infinity?",
   "options": [
-   "it tends to 1",
+   "it tends to 2",
    "it grows without bound",
    "it tends to 0",
-   "it tends to 2"
+   "it tends to 1"
   ],
   "answer_index": 1,
   "explanation": "The numerator has the higher degree, so the fraction is unbounded as x grows.",
@@ -439,9 +439,9 @@
   "question": "What is lim(x->0) sin(3x)/x?",
   "options": [
    "3",
+   "0",
    "9",
-   "0.3333",
-   "0"
+   "0.3333"
   ],
   "answer_index": 0,
   "explanation": "Write it as 3 times sin(3x)/(3x); the bracket tends to 1, so the limit is 3.",
@@ -454,12 +454,12 @@
   "difficulty": "medium",
   "question": "What is lim(x->0) sin(5x)/(2x)?",
   "options": [
+   "2.5",
    "10",
    "0.4",
-   "2.5",
    "5"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The ratio sin(5x)/(5x) tends to 1, so the limit is 5/2 = 2.5.",
   "topic_tag": "trig limits"
  },
@@ -470,12 +470,12 @@
   "difficulty": "medium",
   "question": "What is lim(x->0) (1 - cos(3x))/x^2?",
   "options": [
-   "4.5",
    "0.5",
+   "4.5",
    "9",
    "1.5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Since 1 - cos(t) is about t^2/2 with t = 3x, the quotient tends to 9/2 = 4.5.",
   "topic_tag": "trig limits"
  },
@@ -502,12 +502,12 @@
   "difficulty": "medium",
   "question": "The function equals kx + 3 for x < 4 and x^2 + 3 for x >= 4. What value of k makes it continuous there?",
   "options": [
+   "2.5",
    "4.75",
    "16",
-   "4",
-   "2.5"
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Both branches must agree at x = 4: 4k + 3 = 16 + 3, so k = 4.",
   "topic_tag": "continuity"
  },
@@ -519,11 +519,11 @@
   "question": "A continuous function has f(0) = -1 and f(1) = 2. What does the intermediate value theorem guarantee?",
   "options": [
    "no root can exist here",
-   "a root lies between 0 and 1",
    "the function is not continuous",
-   "a root lies above 1 only"
+   "a root lies above 1 only",
+   "a root lies between 0 and 1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The values -1 and 2 straddle zero, so continuity forces a root somewhere in between.",
   "topic_tag": "ivt"
  },
@@ -534,10 +534,10 @@
   "difficulty": "medium",
   "question": "A function is continuous on [2, 5] with f(2) = 3 and f(5) = 11. Must it take the value 7?",
   "options": [
-   "only if the function is increasing",
    "no, 7 is not an endpoint value",
+   "it cannot be decided from this data",
    "yes, at some x inside the interval",
-   "it cannot be decided from this data"
+   "only if the function is increasing"
   ],
   "answer_index": 2,
   "explanation": "The value 7 lies between the endpoint values, so some interior point takes it.",
@@ -551,11 +551,11 @@
   "question": "What is lim(x->3+) 1/(x - 3)?",
   "options": [
    "it tends to zero",
-   "negative infinity",
    "positive infinity",
+   "negative infinity",
    "it tends to one"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Just right of 3 the denominator is a small positive number, so the fraction grows without bound.",
   "topic_tag": "one sided"
  },
@@ -566,12 +566,12 @@
   "difficulty": "medium",
   "question": "Approaching 3 from the left, what value does 1/(x - 3) run to?",
   "options": [
-   "positive infinity",
-   "it tends to zero",
    "it tends to minus one",
-   "negative infinity"
+   "positive infinity",
+   "negative infinity",
+   "it tends to zero"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Just left of 3 the denominator is a small negative number, so the fraction falls without bound.",
   "topic_tag": "one sided"
  },
@@ -583,11 +583,11 @@
   "question": "What is the right-hand limit of |x - 2|/(x - 2) at x = 2?",
   "options": [
    "2",
-   "0",
+   "1",
    "-1",
-   "1"
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "For x just above 2 the absolute value equals x - 2, so the quotient is 1.",
   "topic_tag": "one sided"
  },
@@ -599,11 +599,11 @@
   "question": "What is lim(x->2) (x^2 - 5x + 6)/(x - 2)?",
   "options": [
    "1",
-   "0",
+   "-1",
    "5",
-   "-1"
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Factor the top as (x - 2)(x - 3), cancel, then put x = 2: 2 - 3 = -1.",
   "topic_tag": "limits"
  },
@@ -614,12 +614,12 @@
   "difficulty": "hard",
   "question": "What is lim(x->0) x^2 sin(1/x)?",
   "options": [
-   "0.5",
    "0",
+   "0.5",
    "-1",
    "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The sine factor stays between -1 and 1, so the product is trapped between -x^2 and x^2 and tends to 0.",
   "topic_tag": "squeeze"
  },
@@ -630,12 +630,12 @@
   "difficulty": "hard",
   "question": "What is lim(x->infinity) (sqrt(x^2 + 4x) - x)?",
   "options": [
-   "4",
-   "2",
    "0",
-   "1"
+   "1",
+   "2",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Multiply by the conjugate; the numerator becomes 4x and the denominator is about 2x, so the limit is 4/2 = 2.",
   "topic_tag": "radicals"
  },
@@ -646,12 +646,12 @@
   "difficulty": "hard",
   "question": "What is lim(x->infinity) (sqrt(x^2 + 6x + 1) - x)?",
   "options": [
-   "3",
-   "1",
    "0",
-   "6"
+   "6",
+   "1",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The conjugate leaves 6x + 1 over a denominator about 2x, so the limit is 6/2 = 3.",
   "topic_tag": "radicals"
  },
@@ -662,10 +662,10 @@
   "difficulty": "hard",
   "question": "What is lim(x->infinity) (sqrt(x + sqrt(x)) - sqrt(x))?",
   "options": [
+   "2",
    "0",
-   "1",
    "0.5",
-   "2"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "Multiply by the conjugate: the numerator is sqrt(x) and the denominator is about 2 sqrt(x), giving 1/2.",
@@ -679,11 +679,11 @@
   "question": "The function equals (x^2 - 9)/(x - 3) away from x = 3. Which value at x = 3 makes it continuous?",
   "options": [
    "3",
+   "9",
    "6",
-   "0",
-   "9"
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Near x = 3 the function equals x + 3, so the continuous value there is 6.",
   "topic_tag": "continuity"
  },
@@ -694,12 +694,12 @@
   "difficulty": "hard",
   "question": "What is lim(x->infinity) (sqrt(4x^2 + 3x) - 2x)?",
   "options": [
-   "0.75",
+   "0",
    "1.5",
    "3",
-   "0"
+   "0.75"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The conjugate gives 3x over a denominator close to 4x, so the limit is 3/4 = 0.75.",
   "topic_tag": "limits"
  },
@@ -710,10 +710,10 @@
   "difficulty": "hard",
   "question": "What is lim(x->0) tan(3x)/(5x)?",
   "options": [
-   "5",
+   "3",
    "0.6",
    "1.667",
-   "3"
+   "5"
   ],
   "answer_index": 1,
   "explanation": "tan(t)/t tends to 1, so the limit is 3/5 = 0.6.",
@@ -726,12 +726,12 @@
   "difficulty": "hard",
   "question": "For f(x) = 3x + 1 near x = 2, how large may delta be so that |f(x) - 7| < 0.6 whenever |x - 2| < delta?",
   "options": [
-   "1.8",
-   "0.2",
    "0.3",
-   "0.6"
+   "0.6",
+   "1.8",
+   "0.2"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The difference is 3|x - 2|, so it stays under 0.6 exactly when |x - 2| < 0.2.",
   "topic_tag": "continuity"
  },
@@ -743,9 +743,9 @@
   "question": "What is lim(x->infinity) (sqrt(x^2 + x) - x)?",
   "options": [
    "1",
-   "0",
+   "2",
    "0.5",
-   "2"
+   "0"
   ],
   "answer_index": 2,
   "explanation": "The conjugate leaves x over a denominator about 2x, so the limit is 1/2 = 0.5.",
@@ -758,12 +758,12 @@
   "difficulty": "hard",
   "question": "A function is continuous on the closed interval [0, 4]. What does the extreme value theorem promise?",
   "options": [
-   "it must be strictly increasing",
-   "it reaches a maximum and a minimum",
    "it must take the value zero",
-   "it must be constant everywhere"
+   "it must be strictly increasing",
+   "it must be constant everywhere",
+   "it reaches a maximum and a minimum"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Continuity on a closed bounded interval forces the function to reach a maximum and a minimum.",
   "topic_tag": "continuity"
  },
@@ -774,12 +774,12 @@
   "difficulty": "medium",
   "question": "What is lim(x->0) (sqrt(x + 9) - 3)/x?",
   "options": [
-   "6",
    "0.3333",
    "0.1667",
+   "6",
    "3"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The conjugate turns the numerator into x, so the limit is 1/(2 times 3) = 0.1667.",
   "topic_tag": "radicals"
  },
@@ -806,12 +806,12 @@
   "difficulty": "easy",
   "question": "If f(x) = x^3, what is f'(2)?",
   "options": [
-   "8",
-   "24",
+   "6",
    "12",
-   "6"
+   "8",
+   "24"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The power rule gives f'(x) = 3x^2, so at x = 2 the value is 3 times 4 = 12.",
   "topic_tag": "power rule"
  },
@@ -838,12 +838,12 @@
   "difficulty": "easy",
   "question": "What is the slope of y = x^2 at x = 7?",
   "options": [
-   "49",
-   "98",
    "7",
-   "14"
+   "14",
+   "98",
+   "49"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The derivative 2x gives 2 times 7 = 14.",
   "topic_tag": "power rule"
  },
@@ -870,12 +870,12 @@
   "difficulty": "easy",
   "question": "What is the derivative of x with respect to x?",
   "options": [
-   "2",
    "1",
    "0",
+   "2",
    "0.5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The function x changes at rate 1, so its derivative is 1.",
   "topic_tag": "constant rule"
  },
@@ -886,9 +886,9 @@
   "difficulty": "easy",
   "question": "If f'(x) = 4 and g'(x) = 6, what is the derivative of f + g?",
   "options": [
-   "2",
-   "24",
    "4",
+   "24",
+   "2",
    "10"
   ],
   "answer_index": 3,
@@ -902,12 +902,12 @@
   "difficulty": "easy",
   "question": "If f'(x) = 5, what is the derivative of 3f at the same point?",
   "options": [
+   "1.667",
    "8",
    "5",
-   "15",
-   "1.667"
+   "15"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A constant factor comes out of the derivative, giving 3 times 5 = 15.",
   "topic_tag": "linearity"
  },
@@ -918,12 +918,12 @@
   "difficulty": "easy",
   "question": "If f(x) = 2x^3 + x^2 - 4x + 3, what is f'(1)?",
   "options": [
-   "4",
    "2",
-   "5",
-   "0"
+   "4",
+   "0",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Differentiate term by term to 6x^2 + 2x - 4, then put x = 1: 6 + 2 - 4 = 4.",
   "topic_tag": "polynomial"
  },
@@ -934,12 +934,12 @@
   "difficulty": "easy",
   "question": "If f(x) = x^3 + 2x^2 - 3x + 1, what is f'(3)?",
   "options": [
-   "72",
-   "36",
    "46",
-   "12"
+   "12",
+   "72",
+   "36"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The derivative is 3x^2 + 4x - 3, which is 27 + 12 - 3 = 36 at x = 3.",
   "topic_tag": "polynomial"
  },
@@ -950,12 +950,12 @@
   "difficulty": "easy",
   "question": "What is the derivative of 1/x at x = 2?",
   "options": [
+   "-0.5",
    "-2",
    "-0.25",
-   "0.25",
-   "-0.5"
+   "0.25"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The derivative of 1/x is -1/x^2, so at x = 2 it is -1/4 = -0.25.",
   "topic_tag": "reciprocal"
  },
@@ -967,11 +967,11 @@
   "question": "What is the slope of y = 1/x at x = 4?",
   "options": [
    "0.0625",
-   "-0.25",
+   "-0.0625",
    "-4",
-   "-0.0625"
+   "-0.25"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The derivative -1/x^2 gives -1/16 = -0.0625 at x = 4.",
   "topic_tag": "reciprocal"
  },
@@ -982,12 +982,12 @@
   "difficulty": "easy",
   "question": "What is the derivative of sqrt(x) at x = 9?",
   "options": [
-   "6",
    "0.3333",
-   "3",
-   "0.1667"
+   "0.1667",
+   "6",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The derivative of sqrt(x) is 1/(2 sqrt(x)), which is 1/6 = 0.1667 at x = 9.",
   "topic_tag": "radicals"
  },
@@ -998,12 +998,12 @@
   "difficulty": "easy",
   "question": "What is the slope of the tangent to y = x^2 - 3 at x = 2?",
   "options": [
-   "4",
    "3",
+   "1",
    "5",
-   "1"
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The derivative is 2x, so the tangent slope at x = 2 is 4.",
   "topic_tag": "tangent"
  },
@@ -1015,9 +1015,9 @@
   "question": "What slope does the curve y = 2x^2 - x have at x = 1?",
   "options": [
    "3",
-   "2",
    "4",
-   "1"
+   "1",
+   "2"
   ],
   "answer_index": 0,
   "explanation": "The derivative is 4x - 1, which gives 4 - 1 = 3 at x = 1.",
@@ -1030,12 +1030,12 @@
   "difficulty": "easy",
   "question": "A particle has position s(t) = t^2 + 2 metres. What is its velocity at t = 3 seconds?",
   "options": [
-   "6",
-   "5",
    "8",
-   "11"
+   "11",
+   "6",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Velocity is the derivative 2t, which is 6 at t = 3.",
   "topic_tag": "velocity"
  },
@@ -1046,12 +1046,12 @@
   "difficulty": "easy",
   "question": "A particle has position s(t) = 2t^2 - 3t + 1 metres. What is its velocity at t = 2 seconds?",
   "options": [
-   "7",
-   "4",
    "5",
-   "3"
+   "7",
+   "3",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The velocity is 4t - 3, which is 5 at t = 2.",
   "topic_tag": "velocity"
  },
@@ -1063,11 +1063,11 @@
   "question": "For f(x) = x^5, what is f'(1)?",
   "options": [
    "25",
+   "4",
    "5",
-   "1",
-   "4"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The derivative is 5x^4, so at x = 1 the value is 5.",
   "topic_tag": "notation"
  },
@@ -1078,12 +1078,12 @@
   "difficulty": "easy",
   "question": "For f(x) = 3x^2, what is f'(2)?",
   "options": [
-   "6",
-   "24",
    "12",
-   "9"
+   "6",
+   "9",
+   "24"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The derivative is 6x, which is 12 at x = 2.",
   "topic_tag": "notation"
  },
@@ -1094,12 +1094,12 @@
   "difficulty": "easy",
   "question": "The area of a square is A(s) = s^2. How fast does the area change per unit of side at s = 5?",
   "options": [
-   "10",
-   "25",
    "20",
-   "11"
+   "11",
+   "25",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The derivative 2s gives 10 square units per unit of side at s = 5.",
   "topic_tag": "rate"
  },
@@ -1110,12 +1110,12 @@
   "difficulty": "easy",
   "question": "The volume of a cube is V(s) = s^3. What is the rate of change of the volume per unit of edge at s = 2?",
   "options": [
-   "8",
-   "24",
+   "12",
    "6",
-   "12"
+   "8",
+   "24"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The derivative 3s^2 gives 3 times 4 = 12 at s = 2.",
   "topic_tag": "rate"
  },
@@ -1126,12 +1126,12 @@
   "difficulty": "medium",
   "question": "If f(x) = (2x + 1)(x^2 + 3), what is f'(2)?",
   "options": [
-   "20",
    "8",
-   "34",
-   "14"
+   "14",
+   "20",
+   "34"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The product rule gives 2(x^2 + 3) + (2x + 1)(2x); at x = 2 that is 14 + 20 = 34.",
   "topic_tag": "product rule"
  },
@@ -1142,12 +1142,12 @@
   "difficulty": "medium",
   "question": "What is the derivative of (3x - 1)(2x^2 + 1) at x = 1?",
   "options": [
-   "17",
+   "9",
    "8",
    "12",
-   "9"
+   "17"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The product rule gives 3(2x^2 + 1) + (3x - 1)(4x); at x = 1 that is 9 + 8 = 17.",
   "topic_tag": "product rule"
  },
@@ -1158,12 +1158,12 @@
   "difficulty": "medium",
   "question": "If f(x) = (2x + 1)/(x + 2), what is f'(0)?",
   "options": [
-   "0",
-   "1.25",
+   "0.75",
    "2",
-   "0.75"
+   "1.25",
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The quotient rule gives (2(x + 2) - (2x + 1))/(x + 2)^2, which is 3/4 = 0.75 at x = 0.",
   "topic_tag": "quotient rule"
  },
@@ -1174,12 +1174,12 @@
   "difficulty": "medium",
   "question": "What is the derivative of (4x + 5)/(x + 4) at x = 0?",
   "options": [
-   "0.6875",
-   "1.312",
    "4",
-   "0"
+   "0.6875",
+   "0",
+   "1.312"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The rule gives (4(x + 4) - (4x + 5))/(x + 4)^2, which is 11/16 = 0.6875 at x = 0.",
   "topic_tag": "quotient rule"
  },
@@ -1191,11 +1191,11 @@
   "question": "If f(x) = (2x + 1)^3, what is f'(1)?",
   "options": [
    "162",
-   "54",
    "27",
-   "108"
+   "108",
+   "54"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The chain rule gives 3(2x + 1)^2 times 2; at x = 1 that is 6 times 9 = 54.",
   "topic_tag": "chain rule"
  },
@@ -1208,8 +1208,8 @@
   "options": [
    "10",
    "30",
-   "25",
-   "150"
+   "150",
+   "25"
   ],
   "answer_index": 1,
   "explanation": "The chain rule gives 2(3x - 1) times 3; at x = 2 that is 6 times 5 = 30.",
@@ -1224,8 +1224,8 @@
   "options": [
    "16",
    "32",
-   "64",
-   "42"
+   "42",
+   "64"
   ],
   "answer_index": 1,
   "explanation": "The derivative is 4(x + 2)^3, which is 4 times 8 = 32 at x = 0.",
@@ -1238,12 +1238,12 @@
   "difficulty": "medium",
   "question": "If f(x) = 5x^3 + 2x^2 - 3x + 1, what is f''(1)?",
   "options": [
-   "30",
-   "4",
+   "34",
    "12",
-   "34"
+   "30",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The first derivative is 15x^2 + 4x - 3 and the second is 30x + 4, which is 34 at x = 1.",
   "topic_tag": "second derivative"
  },
@@ -1254,12 +1254,12 @@
   "difficulty": "medium",
   "question": "If f(x) = 3x^3 - 2x^2 + x, what is f''(2)?",
   "options": [
-   "64",
-   "18",
    "32",
-   "29"
+   "29",
+   "18",
+   "64"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The second derivative is 18x - 4, which is 32 at x = 2.",
   "topic_tag": "second derivative"
  },
@@ -1271,11 +1271,11 @@
   "question": "The tangent to y = x^3 - 3x^2 + 2x + 5 at x = 2 meets the y-axis at which value?",
   "options": [
    "9",
-   "2",
+   "1",
    "5",
-   "1"
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "At x = 2 the value is 5 and the slope is 2, so the tangent is y = 5 + 2(x - 2) and its intercept is 1.",
   "topic_tag": "tangent"
  },
@@ -1286,12 +1286,12 @@
   "difficulty": "medium",
   "question": "What is the y-intercept of the tangent to y = 2x^3 + x^2 - 4x + 3 at x = 1?",
   "options": [
-   "6",
+   "-2",
    "2",
    "4",
-   "-2"
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The value is 2 and the slope is 4, so the tangent is y = 2 + 4(x - 1) and the intercept is -2.",
   "topic_tag": "tangent"
  },
@@ -1302,12 +1302,12 @@
   "difficulty": "medium",
   "question": "What is the slope of the normal line to y = x^2 at x = 2?",
   "options": [
-   "-4",
-   "4",
    "-0.25",
-   "-0.2"
+   "4",
+   "-0.2",
+   "-4"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The tangent slope is 4, so the normal slope is the negative reciprocal -1/4 = -0.25.",
   "topic_tag": "normal"
  },
@@ -1318,12 +1318,12 @@
   "difficulty": "medium",
   "question": "What is the slope of the normal line to y = x^2 + 1 at x = 1?",
   "options": [
-   "-0.5",
    "-0.3333",
    "-2",
-   "2"
+   "2",
+   "-0.5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The tangent slope is 2, so the normal slope is -1/2 = -0.5.",
   "topic_tag": "normal"
  },
@@ -1334,12 +1334,12 @@
   "difficulty": "medium",
   "question": "If f(x) = (2x + 1)^2(x + 3), what is f'(0)?",
   "options": [
-   "14",
    "3",
-   "12",
-   "13"
+   "13",
+   "14",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Product and chain rules give 4(2x + 1)(x + 3) + (2x + 1)^2; at x = 0 that is 12 + 1 = 13.",
   "topic_tag": "product chain"
  },
@@ -1350,12 +1350,12 @@
   "difficulty": "medium",
   "question": "If f(x) = (3x - 1)^2(2x + 4), what is f'(0)?",
   "options": [
+   "-11",
    "-44",
    "-22",
-   "4",
-   "-11"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The derivative is 6(3x - 1)(2x + 4) + 2(3x - 1)^2; at x = 0 that is -24 + 2 = -22.",
   "topic_tag": "product chain"
  },
@@ -1367,9 +1367,9 @@
   "question": "If f(x) = (x + 4)(3x^2 - 2), what is f'(2)?",
   "options": [
    "82",
+   "72",
    "10",
-   "12",
-   "72"
+   "12"
   ],
   "answer_index": 0,
   "explanation": "The product rule gives (3x^2 - 2) + (x + 4)(6x); at x = 2 that is 10 + 72 = 82.",
@@ -1383,11 +1383,11 @@
   "question": "If f(x) = x^4 - 2x^3, what is f'''(1)?",
   "options": [
    "18",
+   "6",
    "12",
-   "4",
-   "6"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The derivatives fall to 4x^3 - 6x^2, then 12x^2 - 12x, then 24x - 12, which is 12 at x = 1.",
   "topic_tag": "third derivative"
  },
@@ -1399,11 +1399,11 @@
   "question": "For f(x) = x^2, what is the difference quotient (f(3 + h) - f(3))/h simplified?",
   "options": [
    "6",
-   "6 + h",
    "3 + h",
-   "9 + h"
+   "9 + h",
+   "6 + h"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The numerator is 9 + 6h + h^2 - 9 = 6h + h^2, which divided by h is 6 + h.",
   "topic_tag": "definition"
  },
@@ -1414,8 +1414,8 @@
   "difficulty": "medium",
   "question": "The surface area of a sphere is A(r) = 4(3.14)r^2. What is dA/dr at r = 3?",
   "options": [
-   "37.68",
    "113",
+   "37.68",
    "75.36",
    "28.26"
   ],
@@ -1430,12 +1430,12 @@
   "difficulty": "medium",
   "question": "The volume of a sphere is V(r) = 4(3.14)r^3/3. What is dV/dr at r = 2?",
   "options": [
+   "50.24",
    "25.12",
    "12.56",
-   "50.24",
    "33.49"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The derivative is 4(3.14)r^2, which is 4 times 3.14 times 4 = 50.24 at r = 2.",
   "topic_tag": "rate"
  },
@@ -1478,12 +1478,12 @@
   "difficulty": "hard",
   "question": "For the curve xy = 8, what is dy/dx at the point (2, 4)?",
   "options": [
-   "-2",
-   "-0.5",
    "4",
+   "-0.5",
+   "-2",
    "2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Differentiating xy = 8 gives y + x y' = 0, so y' = -y/x = -4/2 = -2.",
   "topic_tag": "implicit"
  },
@@ -1495,9 +1495,9 @@
   "question": "If f(x) = (x - 1)(x - 2)(x - 3), what is f'(0)?",
   "options": [
    "11",
-   "0",
    "5",
-   "6"
+   "6",
+   "0"
   ],
   "answer_index": 0,
   "explanation": "Expanding gives x^3 - 6x^2 + 11x - 6, whose derivative 3x^2 - 12x + 11 equals 11 at x = 0.",
@@ -1510,12 +1510,12 @@
   "difficulty": "hard",
   "question": "If f(x) = (x + 1)(x + 2)(x + 4), what is f'(0)?",
   "options": [
-   "10",
    "6",
-   "14",
-   "8"
+   "10",
+   "8",
+   "14"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Expanding gives x^3 + 7x^2 + 14x + 8, whose derivative is 14 at x = 0.",
   "topic_tag": "three factors"
  },
@@ -1527,8 +1527,8 @@
   "question": "If f(x) = sqrt(x + 1)/(x + 3), what is f'(0)?",
   "options": [
    "0.05556",
-   "0.08333",
    "0.04167",
+   "0.08333",
    "0.25"
   ],
   "answer_index": 0,
@@ -1542,12 +1542,12 @@
   "difficulty": "hard",
   "question": "At which x does the curve y = x^3 - 3x have a horizontal tangent with x positive?",
   "options": [
-   "0",
+   "3",
    "1.732",
-   "1",
-   "3"
+   "0",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The derivative 3x^2 - 3 vanishes at x = 1 and x = -1, so the positive one is 1.",
   "topic_tag": "tangent"
  },
@@ -1574,12 +1574,12 @@
   "difficulty": "hard",
   "question": "For the curve x^3 + y^3 = 9, what is dy/dx at the point (1, 2)?",
   "options": [
-   "-0.25",
-   "-0.5",
+   "-4",
    "0.25",
-   "-4"
+   "-0.5",
+   "-0.25"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Differentiating gives 3x^2 + 3y^2 y' = 0, so y' = -x^2/y^2 = -1/4 = -0.25.",
   "topic_tag": "implicit"
  },
@@ -1590,12 +1590,12 @@
   "difficulty": "hard",
   "question": "For the curve xy = 12, what is dy/dx at the point (3, 4)?",
   "options": [
+   "-0.75",
    "1.333",
    "-1.333",
-   "4",
-   "-0.75"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "From y + x y' = 0 the slope is -y/x = -4/3 = -1.333.",
   "topic_tag": "implicit"
  },
@@ -1606,12 +1606,12 @@
   "difficulty": "easy",
   "question": "What is the slope of y = 3sin(2x) at x = 0?",
   "options": [
-   "2",
    "6",
-   "1.5",
-   "3"
+   "2",
+   "3",
+   "1.5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The derivative is 3 times 2 cos(2x), and cos(0) = 1, so the slope is 6.",
   "topic_tag": "sine"
  },
@@ -1622,12 +1622,12 @@
   "difficulty": "easy",
   "question": "What is the derivative of e^(3x) at x = 0?",
   "options": [
-   "1",
    "0",
-   "9",
-   "3"
+   "3",
+   "1",
+   "9"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The derivative is 3 e^(3x), and e^0 = 1, so the value is 3.",
   "topic_tag": "exponential"
  },
@@ -1639,11 +1639,11 @@
   "question": "What is the slope of y = ln(2x) at x = 2?",
   "options": [
    "1",
-   "2",
    "0.25",
-   "0.5"
+   "0.5",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The derivative of ln(2x) is 1/x, so the slope at x = 2 is 1/2 = 0.5.",
   "topic_tag": "logarithm"
  },
@@ -1654,12 +1654,12 @@
   "difficulty": "easy",
   "question": "If f(x) = 2e^(3x), what is f'(0)?",
   "options": [
-   "2",
    "5",
-   "3",
-   "6"
+   "2",
+   "6",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The derivative is 2 times 3 e^(3x), which is 6 at x = 0.",
   "topic_tag": "exponential"
  },
@@ -1670,12 +1670,12 @@
   "difficulty": "easy",
   "question": "What is the slope of y = tan(2x) at x = 0?",
   "options": [
-   "0.5",
-   "2",
    "4",
-   "1"
+   "1",
+   "0.5",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The derivative is 2 sec^2(2x), and sec^2(0) = 1, so the slope is 2.",
   "topic_tag": "tangent fn"
  },
@@ -1702,12 +1702,12 @@
   "difficulty": "easy",
   "question": "What is the slope of y = sin(x) at x = 0?",
   "options": [
-   "2",
    "1",
-   "3.14",
-   "0"
+   "2",
+   "0",
+   "3.14"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The derivative of sin(x) is cos(x), and cos(0) = 1.",
   "topic_tag": "sine"
  },
@@ -1718,12 +1718,12 @@
   "difficulty": "easy",
   "question": "What is the slope of y = cos(x) at x = 0?",
   "options": [
-   "3.14",
-   "0",
    "-1",
-   "1"
+   "1",
+   "3.14",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The derivative is -sin(x), which is 0 at x = 0.",
   "topic_tag": "cosine"
  },
@@ -1734,12 +1734,12 @@
   "difficulty": "easy",
   "question": "What is the derivative of e^x at x = 0?",
   "options": [
-   "0",
    "2",
+   "1",
    "2.718",
-   "1"
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The derivative of e^x is e^x, and e^0 = 1.",
   "topic_tag": "exponential"
  },
@@ -1750,9 +1750,9 @@
   "difficulty": "easy",
   "question": "What is the derivative of ln(x) at x = 4?",
   "options": [
-   "4",
    "0.5",
    "1",
+   "4",
    "0.25"
   ],
   "answer_index": 3,
@@ -1767,11 +1767,11 @@
   "question": "What is the derivative of sin(3x) at x = 0?",
   "options": [
    "9",
-   "0",
+   "3",
    "1",
-   "3"
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The derivative is 3 cos(3x), which equals 3 at x = 0.",
   "topic_tag": "sine"
  },
@@ -1798,12 +1798,12 @@
   "difficulty": "easy",
   "question": "What is the derivative of e^(-x) at x = 0?",
   "options": [
-   "2.718",
    "-1",
-   "0",
-   "1"
+   "1",
+   "2.718",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The derivative is -e^(-x), which equals -1 at x = 0.",
   "topic_tag": "exponential decay"
  },
@@ -1830,12 +1830,12 @@
   "difficulty": "easy",
   "question": "How fast is the function e^(2x) changing at x = 1?",
   "options": [
-   "14.78",
-   "2",
    "5.436",
-   "7.389"
+   "2",
+   "7.389",
+   "14.78"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The derivative is 2 e^(2x), which is 2 times 7.389 = 14.78 at x = 1.",
   "topic_tag": "exponential"
  },
@@ -1862,12 +1862,12 @@
   "difficulty": "medium",
   "question": "If f(x) = ln(x^2 + 3), what is f'(1)?",
   "options": [
+   "1.5",
    "0.25",
    "2",
-   "0.5",
-   "1.5"
+   "0.5"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The chain rule gives 2x/(x^2 + 3), which is 2/4 = 0.5 at x = 1.",
   "topic_tag": "logarithm"
  },
@@ -1894,12 +1894,12 @@
   "difficulty": "medium",
   "question": "What is lim(x->0) (e^(2x) - 1)/x?",
   "options": [
-   "0",
-   "2",
+   "1",
    "4",
-   "1"
+   "2",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Both parts vanish at 0, and one use of L'Hopital gives 2e^(2x), which tends to 2.",
   "topic_tag": "limits"
  },
@@ -1911,11 +1911,11 @@
   "question": "What is lim(x->0) ln(1 + 2x)/x?",
   "options": [
    "1",
-   "0.5",
    "2",
-   "4"
+   "4",
+   "0.5"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "L'Hopital gives 2/(1 + 2x), which tends to 2.",
   "topic_tag": "limits"
  },
@@ -1926,12 +1926,12 @@
   "difficulty": "medium",
   "question": "If f(x) = x e^x, what is f'(1)?",
   "options": [
-   "5.436",
    "3.718",
+   "5.436",
    "0",
    "2.718"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The derivative is e^x(1 + x), which is 2e = 5.436 at x = 1.",
   "topic_tag": "product exponential"
  },
@@ -1942,12 +1942,12 @@
   "difficulty": "medium",
   "question": "If f(x) = x e^(2x), what is f'(1)?",
   "options": [
-   "22.17",
-   "14.78",
+   "7.389",
    "29.56",
-   "7.389"
+   "22.17",
+   "14.78"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The derivative is e^(2x)(1 + 2x); at x = 1 that is 3 times 7.389 = 22.17.",
   "topic_tag": "product exponential"
  },
@@ -1958,12 +1958,12 @@
   "difficulty": "medium",
   "question": "If f(x) = e^(3x)/x, what is f'(1)?",
   "options": [
-   "20.09",
    "40.17",
+   "20.09",
    "60.26",
    "13.39"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The quotient rule gives e^(3x)(3x - 1)/x^2, which is 2e^3 = 40.17 at x = 1.",
   "topic_tag": "quotient exponential"
  },
@@ -1974,12 +1974,12 @@
   "difficulty": "medium",
   "question": "What is the derivative of 2^(3x) at x = 0?",
   "options": [
-   "6",
    "2.079",
-   "3",
-   "0.6931"
+   "0.6931",
+   "6",
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The derivative is 3 times 2^(3x) times ln(2), which is 3 times 0.6931 = 2.079 at x = 0.",
   "topic_tag": "exponential"
  },
@@ -1990,12 +1990,12 @@
   "difficulty": "medium",
   "question": "What is lim(x->0) sin(3x)/sin(2x)?",
   "options": [
-   "1.5",
-   "0.6667",
    "1",
+   "0.6667",
+   "1.5",
    "6"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Each sine is close to its own argument near 0, so the quotient tends to 3/2 = 1.5.",
   "topic_tag": "trig limits"
  },
@@ -2006,12 +2006,12 @@
   "difficulty": "medium",
   "question": "If f(x) = 3e^(2x), what is f''(0)?",
   "options": [
-   "3",
-   "6",
    "24",
-   "12"
+   "6",
+   "12",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Each differentiation multiplies by 2, so f''(0) is 3 times 4 = 12.",
   "topic_tag": "second derivative"
  },
@@ -2022,10 +2022,10 @@
   "difficulty": "medium",
   "question": "If f(x) = sin(2x) + cos(3x), what is f''(0)?",
   "options": [
-   "9",
+   "-4",
    "-9",
-   "0",
-   "-4"
+   "9",
+   "0"
   ],
   "answer_index": 1,
   "explanation": "The second derivative is -4sin(2x) - 9cos(3x); at x = 0 the cosine term gives -9.",
@@ -2038,12 +2038,12 @@
   "difficulty": "medium",
   "question": "What is lim(x->0) (e^(2x) - 1 - 2x)/x^2?",
   "options": [
-   "0",
-   "4",
    "1",
-   "2"
+   "2",
+   "4",
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Two uses of L'Hopital leave 4e^(2x)/2, which tends to 2.",
   "topic_tag": "limits"
  },
@@ -2054,12 +2054,12 @@
   "difficulty": "hard",
   "question": "If f(x) = x^2 ln(x), what is f'(1)?",
   "options": [
-   "1",
-   "0",
    "3",
-   "2"
+   "2",
+   "0",
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The product rule gives 2x ln(x) + x; at x = 1 the logarithm dies and the value is 1.",
   "topic_tag": "logarithm"
  },
@@ -2071,8 +2071,8 @@
   "question": "If f(x) = e^(x^2), what is f'(1)?",
   "options": [
    "7.389",
-   "2.718",
    "2",
+   "2.718",
    "5.436"
   ],
   "answer_index": 3,
@@ -2087,9 +2087,9 @@
   "question": "What is the derivative of arctan(2x) at x = 0?",
   "options": [
    "2",
-   "4",
+   "0.5",
    "1",
-   "0.5"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "The derivative is 2/(1 + 4x^2), which equals 2 at x = 0.",
@@ -2102,12 +2102,12 @@
   "difficulty": "hard",
   "question": "What is the derivative of arcsin(x) at x = 0.5?",
   "options": [
-   "0.866",
-   "0.5774",
+   "2",
    "1.155",
-   "2"
+   "0.866",
+   "0.5774"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The derivative is 1/sqrt(1 - x^2); at x = 0.5 the root of 0.75 is 0.866, so the value is 1.1547.",
   "topic_tag": "inverse trig"
  },
@@ -2118,12 +2118,12 @@
   "difficulty": "hard",
   "question": "If f(x) = x^x, what is f'(1)?",
   "options": [
-   "2.718",
    "0",
+   "1",
    "1.718",
-   "1"
+   "2.718"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Taking logarithms gives f'/f = ln(x) + 1, so f'(1) = 1 times 1 = 1.",
   "topic_tag": "logarithmic"
  },
@@ -2135,9 +2135,9 @@
   "question": "If f(x) = e^(sin x), what is f'(0)?",
   "options": [
    "1",
+   "2",
    "2.718",
-   "0",
-   "2"
+   "0"
   ],
   "answer_index": 0,
   "explanation": "The chain rule gives cos(x) e^(sin x), which is 1 at x = 0.",
@@ -2166,12 +2166,12 @@
   "difficulty": "hard",
   "question": "What is the second derivative of x^2 e^x at x = 1?",
   "options": [
-   "5.436",
    "29.56",
    "19.03",
-   "22.17"
+   "22.17",
+   "5.436"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The second derivative is e^x(x^2 + 4x + 2), which is 7e = 19.03 at x = 1.",
   "topic_tag": "second derivative"
  },
@@ -2183,8 +2183,8 @@
   "question": "What is lim(x->0) (tan(4x) - 4x)/x^3?",
   "options": [
    "21.33",
-   "64",
    "16",
+   "64",
    "5.333"
   ],
   "answer_index": 0,
@@ -2198,8 +2198,8 @@
   "difficulty": "hard",
   "question": "If f(x) = sin(x) e^(2x), what is f'(0)?",
   "options": [
-   "0",
    "3",
+   "0",
    "1",
    "2"
   ],
@@ -2215,11 +2215,11 @@
   "question": "What is the slope of y = 5sin(4x) at x = 0?",
   "options": [
    "4",
+   "1.25",
    "20",
-   "5",
-   "1.25"
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The chain rule gives 5 times 4 cos(4x), which is 20 at x = 0.",
   "topic_tag": "sine"
  },
@@ -2230,12 +2230,12 @@
   "difficulty": "easy",
   "question": "What is the derivative of e^(5x) at x = 0?",
   "options": [
+   "25",
    "5",
    "1",
-   "25",
    "0"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The derivative is 5 e^(5x), which equals 5 at x = 0.",
   "topic_tag": "exponential"
  },
@@ -2247,9 +2247,9 @@
   "question": "What is the slope of y = ln(5x) at x = 5?",
   "options": [
    "1",
-   "5",
+   "0.04",
    "0.2",
-   "0.04"
+   "5"
   ],
   "answer_index": 2,
   "explanation": "The derivative of ln(5x) is 1/x, so the slope at x = 5 is 1/5 = 0.2.",
@@ -2262,12 +2262,12 @@
   "difficulty": "easy",
   "question": "What is the slope of y = tan(5x) at x = 0?",
   "options": [
-   "5",
    "1",
-   "25",
-   "0.2"
+   "0.2",
+   "5",
+   "25"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The derivative is 5 sec^2(5x), which equals 5 at x = 0.",
   "topic_tag": "tangent fn"
  },
@@ -2278,12 +2278,12 @@
   "difficulty": "easy",
   "question": "What is the slope of y = 3^x at x = 0?",
   "options": [
+   "1",
    "0.9102",
    "3",
-   "1.099",
-   "1"
+   "1.099"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The derivative is 3^x ln(3), which is ln(3) = 1.0986 at x = 0.",
   "topic_tag": "exponential base"
  },
@@ -2294,12 +2294,12 @@
   "difficulty": "medium",
   "question": "If f(x) = e^(4x) sin(5x), what is f'(0)?",
   "options": [
-   "20",
-   "4",
    "5",
-   "9"
+   "20",
+   "9",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The derivative is e^(4x)(4sin(5x) + 5cos(5x)), which is 5 at x = 0.",
   "topic_tag": "product trig"
  },
@@ -2310,12 +2310,12 @@
   "difficulty": "medium",
   "question": "What is lim(x->0) (e^(5x) - 1)/x?",
   "options": [
-   "5",
    "0",
    "25",
+   "5",
    "1"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "L'Hopital gives 5e^(5x), whose limit at 0 is 5.",
   "topic_tag": "limits"
  },
@@ -2326,12 +2326,12 @@
   "difficulty": "medium",
   "question": "What is lim(x->0) ln(1 + 7x)/x?",
   "options": [
-   "1",
-   "0.1429",
+   "49",
    "7",
-   "49"
+   "1",
+   "0.1429"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Differentiating top and bottom gives 7/(1 + 7x), whose limit is 7.",
   "topic_tag": "limits"
  },
@@ -2342,12 +2342,12 @@
   "difficulty": "medium",
   "question": "What is the derivative of 3^(2x) at x = 0?",
   "options": [
-   "2.197",
    "9",
+   "1.099",
    "6",
-   "1.099"
+   "2.197"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The derivative is 2 times 3^(2x) times ln(3), which is 2 times 1.0986 = 2.197 at x = 0.",
   "topic_tag": "exponential"
  },
@@ -2374,12 +2374,12 @@
   "difficulty": "medium",
   "question": "If f(x) = sin(5x) + cos(4x), what is f''(0)?",
   "options": [
-   "-16",
-   "16",
+   "0",
    "-25",
-   "0"
+   "16",
+   "-16"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The second derivative is -25sin(5x) - 16cos(4x), which is -16 at x = 0.",
   "topic_tag": "second derivative"
  },
@@ -2407,11 +2407,11 @@
   "question": "At what x does f(x) = x^2 - 6x + 5 reach its extreme value?",
   "options": [
    "6",
+   "1.5",
    "0",
-   "3",
-   "1.5"
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A quadratic turns where x = -b/(2a) = 6/2 = 3.",
   "topic_tag": "vertex"
  },
@@ -2422,12 +2422,12 @@
   "difficulty": "easy",
   "question": "What is the x-coordinate of the vertex of y = x^2 - 8x + 12?",
   "options": [
-   "0",
    "4",
+   "2",
    "8",
-   "2"
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The vertex sits at -b/(2a) = 8/2 = 4.",
   "topic_tag": "vertex"
  },
@@ -2438,12 +2438,12 @@
   "difficulty": "easy",
   "question": "What is the minimum value of f(x) = x^2 - 4x + 1?",
   "options": [
-   "3",
    "-3",
+   "-4",
    "1",
-   "-4"
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The minimum of ax^2 + bx + c is c - b^2/(4a) = 1 - 16/4 = -3.",
   "topic_tag": "extreme value"
  },
@@ -2454,12 +2454,12 @@
   "difficulty": "easy",
   "question": "On which interval is f(x) = x^2 - 6x increasing?",
   "options": [
-   "x > 6",
-   "x > 3",
+   "x < 3",
    "0 < x < 6",
-   "x < 3"
+   "x > 3",
+   "x > 6"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The derivative 2x - 6 is positive exactly when x exceeds 3.",
   "topic_tag": "monotone"
  },
@@ -2470,9 +2470,9 @@
   "difficulty": "easy",
   "question": "How many critical points does f(x) = x^3 - 3x have?",
   "options": [
-   "0",
-   "2",
    "3",
+   "2",
+   "0",
    "1"
   ],
   "answer_index": 1,
@@ -2486,12 +2486,12 @@
   "difficulty": "easy",
   "question": "At what x does f(x) = x^3 - 6x^2 + 11x - 6 have its inflection point?",
   "options": [
-   "3",
+   "2",
    "0",
    "1",
-   "2"
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The second derivative is 6x - 12, which vanishes at x = 2.",
   "topic_tag": "inflection"
  },
@@ -2502,12 +2502,12 @@
   "difficulty": "easy",
   "question": "What is the largest value of f(x) = x^2 - 6x + 8 on the interval [0, 5]?",
   "options": [
-   "5",
    "8",
-   "3",
-   "0"
+   "5",
+   "0",
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The endpoint values are 8 and 3 and the vertex gives -1, so the largest is 8.",
   "topic_tag": "closed interval"
  },
@@ -2518,12 +2518,12 @@
   "difficulty": "easy",
   "question": "What is the largest value of f(x) = -x^2 + 6x + 2 on [0, 5]?",
   "options": [
-   "2",
-   "12",
    "7",
-   "11"
+   "2",
+   "11",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The vertex at x = 3 gives 11, which beats the endpoint values 2 and 7.",
   "topic_tag": "closed interval"
  },
@@ -2550,10 +2550,10 @@
   "difficulty": "easy",
   "question": "A function has f''(x) > 0 on an interval. How does its graph look there?",
   "options": [
-   "concave down",
+   "decreasing",
    "concave up",
-   "straight",
-   "decreasing"
+   "concave down",
+   "straight"
   ],
   "answer_index": 1,
   "explanation": "A positive second derivative bends the graph upward.",
@@ -2567,11 +2567,11 @@
   "question": "The derivative of f changes from positive to negative as x passes 4. What is at x = 4?",
   "options": [
    "an inflection point",
-   "a local minimum",
    "a vertical asymptote",
-   "a local maximum"
+   "a local maximum",
+   "a local minimum"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Rising before and falling after means the function peaks at x = 4.",
   "topic_tag": "sign change"
  },
@@ -2582,12 +2582,12 @@
   "difficulty": "easy",
   "question": "For f(x) = x^2 on [0, 4], what is the point c promised by the mean value theorem?",
   "options": [
-   "2",
-   "8",
    "4",
-   "1"
+   "2",
+   "1",
+   "8"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The mean slope is 4, and 2c = 4 gives c = 2.",
   "topic_tag": "mvt"
  },
@@ -2598,10 +2598,10 @@
   "difficulty": "easy",
   "question": "What is the x-coordinate of the vertex of y = -x^2 + 4x + 1?",
   "options": [
-   "0",
+   "4",
    "2",
-   "1",
-   "4"
+   "0",
+   "1"
   ],
   "answer_index": 1,
   "explanation": "Here a = -1 and b = 4, so x = -b/(2a) = 2.",
@@ -2614,12 +2614,12 @@
   "difficulty": "easy",
   "question": "What is the slope of the tangent to y = x^2 - 4x + 1 at its vertex?",
   "options": [
-   "1",
    "2",
-   "0",
-   "-4"
+   "1",
+   "-4",
+   "0"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The vertex is a turning point, so the tangent there is horizontal and its slope is 0.",
   "topic_tag": "tangent"
  },
@@ -2648,8 +2648,8 @@
   "options": [
    "5",
    "4",
-   "1",
-   "2"
+   "2",
+   "1"
   ],
   "answer_index": 0,
   "explanation": "Both endpoints give 5, which is above the vertex value 1.",
@@ -2662,12 +2662,12 @@
   "difficulty": "easy",
   "question": "How many critical points does f(x) = x^3 have?",
   "options": [
-   "1",
+   "0",
    "2",
-   "3",
-   "0"
+   "1",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The derivative 3x^2 vanishes only at x = 0, so there is one critical point.",
   "topic_tag": "critical points"
  },
@@ -2678,9 +2678,9 @@
   "difficulty": "medium",
   "question": "For f(x) = x^3 - 4x, at which positive x does f have a local minimum?",
   "options": [
-   "2.309",
-   "2",
    "0.5774",
+   "2",
+   "2.309",
    "1.155"
   ],
   "answer_index": 3,
@@ -2694,12 +2694,12 @@
   "difficulty": "medium",
   "question": "Where on the positive axis does f(x) = x^3 - 9x take its local minimum?",
   "options": [
-   "0.866",
-   "1.732",
+   "3",
    "1.5",
-   "3"
+   "1.732",
+   "0.866"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Solving 3x^2 - 9 = 0 gives x = 1.732, and f'' = 6x > 0 marks it as a minimum.",
   "topic_tag": "local extreme"
  },
@@ -2710,12 +2710,12 @@
   "difficulty": "medium",
   "question": "For f(x) = x^3 - 16x, at which positive x is the local minimum?",
   "options": [
-   "2.309",
    "1.155",
+   "2.309",
    "2",
    "4"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The derivative 3x^2 - 16 vanishes at 2.309, where the second derivative 6x is positive.",
   "topic_tag": "local extreme"
  },
@@ -2726,12 +2726,12 @@
   "difficulty": "medium",
   "question": "How many critical points does f(x) = x^3 + 3x have?",
   "options": [
-   "3",
    "2",
    "0",
+   "3",
    "1"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The derivative 3x^2 + 3 is always positive, so it never vanishes and there is no critical point.",
   "topic_tag": "critical points"
  },
@@ -2742,12 +2742,12 @@
   "difficulty": "medium",
   "question": "On which set is f(x) = x^3 - 3x^2 increasing?",
   "options": [
-   "x > 1",
-   "0 < x < 2",
    "x < 2",
-   "x < 0 or x > 2"
+   "x > 1",
+   "x < 0 or x > 2",
+   "0 < x < 2"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The derivative 3x(x - 2) is positive outside its two roots 0 and 2.",
   "topic_tag": "monotone"
  },
@@ -2758,12 +2758,12 @@
   "difficulty": "medium",
   "question": "At what x does f(x) = 2x^3 - 12x^2 + 5x + 1 have its inflection point?",
   "options": [
-   "3",
-   "0",
    "2",
-   "1"
+   "1",
+   "3",
+   "0"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The second derivative 12x - 24 vanishes at x = 2.",
   "topic_tag": "inflection"
  },
@@ -2774,12 +2774,12 @@
   "difficulty": "medium",
   "question": "At what x does f(x) = x^3 + 9x^2 + 2x have its inflection point?",
   "options": [
-   "-3",
    "3",
-   "-4.5",
-   "-1.5"
+   "-3",
+   "-1.5",
+   "-4.5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The second derivative 6x + 18 vanishes at x = -3.",
   "topic_tag": "inflection"
  },
@@ -2790,12 +2790,12 @@
   "difficulty": "medium",
   "question": "For which a does f(x) = x^3 + ax^2 have an inflection point at x = 1?",
   "options": [
-   "-2",
-   "-6",
+   "3",
    "-3",
-   "3"
+   "-2",
+   "-6"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The second derivative 6x + 2a must vanish at x = 1, so 6 + 2a = 0 and a = -3.",
   "topic_tag": "parameter"
  },
@@ -2806,12 +2806,12 @@
   "difficulty": "medium",
   "question": "A rectangle has perimeter 20 metres. What is the largest possible area in square metres?",
   "options": [
+   "12.5",
    "100",
-   "25",
    "50",
-   "12.5"
+   "25"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The best rectangle is a square of side 5, so the area is 25.",
   "topic_tag": "optimisation"
  },
@@ -2822,12 +2822,12 @@
   "difficulty": "medium",
   "question": "Two positive numbers add up to 14. What is the largest product they can have?",
   "options": [
-   "49",
-   "196",
    "24.5",
-   "98"
+   "49",
+   "98",
+   "196"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The product x(14 - x) peaks at x = 7 and equals 49.",
   "topic_tag": "optimisation"
  },
@@ -2839,8 +2839,8 @@
   "question": "What is the minimum value of f(x) = x + 4/x for x > 0?",
   "options": [
    "4",
-   "5",
    "8",
+   "5",
    "2"
   ],
   "answer_index": 0,
@@ -2854,12 +2854,12 @@
   "difficulty": "medium",
   "question": "An open box with a square base holds 32 cubic metres. Which base side minimises the material used?",
   "options": [
-   "2.52",
-   "5.04",
+   "3.175",
    "4",
-   "3.175"
+   "2.52",
+   "5.04"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The surface x^2 + 128/x is least where x^3 = 64, so the side is 4 metres.",
   "topic_tag": "box"
  },
@@ -2870,12 +2870,12 @@
   "difficulty": "hard",
   "question": "A box with a square base and no lid is to hold 4 cubic metres. What base side uses the least material?",
   "options": [
-   "2",
+   "1.26",
    "2.52",
-   "1.587",
-   "1.26"
+   "2",
+   "1.587"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Minimising x^2 + 16/x needs x^3 = 8, so the base side is 2 metres.",
   "topic_tag": "box"
  },
@@ -2886,10 +2886,10 @@
   "difficulty": "hard",
   "question": "Which y-coordinate on the curve y = x^2 is closest to the point (0, 1)?",
   "options": [
-   "0.7071",
+   "1",
    "0",
    "0.5",
-   "1"
+   "0.7071"
   ],
   "answer_index": 2,
   "explanation": "The squared distance x^2 + (x^2 - 1)^2 is least at x^2 = 0.5, so y = 0.5.",
@@ -2902,12 +2902,12 @@
   "difficulty": "hard",
   "question": "One step of Newton's method for f(x) = x^2 - 2 starting at x = 1 lands at which value?",
   "options": [
-   "2",
-   "1.25",
    "1.5",
-   "1.414"
+   "2",
+   "1.414",
+   "1.25"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The step subtracts f/f', that is (1 - 2)/2 = -0.5, from 1 to give 1.5.",
   "topic_tag": "newton"
  },
@@ -2919,11 +2919,11 @@
   "question": "Rolle's theorem is applied to f(x) = x^2 - 4 on [-2, 2]. What is the promised point c?",
   "options": [
    "-2",
-   "1",
+   "0",
    "2",
-   "0"
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The derivative 2x vanishes only at 0, which is the point between the equal endpoints.",
   "topic_tag": "rolle"
  },
@@ -2934,12 +2934,12 @@
   "difficulty": "hard",
   "question": "For f(x) = x^3 - 3x, what does the second derivative test say about x = 1?",
   "options": [
-   "an inflection point",
-   "a local minimum",
    "a local maximum",
-   "no extremum"
+   "an inflection point",
+   "no extremum",
+   "a local minimum"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Here f'(1) = 0 and f''(1) = 6 > 0, which marks a local minimum.",
   "topic_tag": "second derivative test"
  },
@@ -2951,8 +2951,8 @@
   "question": "How many inflection points does f(x) = x^4 - 6x^2 have?",
   "options": [
    "1",
-   "4",
    "0",
+   "4",
    "2"
   ],
   "answer_index": 3,
@@ -2982,12 +2982,12 @@
   "difficulty": "hard",
   "question": "A closed cylinder has volume 16 pi cubic metres. Which radius minimises the metal used?",
   "options": [
-   "2",
    "1.26",
-   "2.52",
-   "4"
+   "4",
+   "2",
+   "2.52"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The surface 2 pi r^2 + 32 pi/r is least where r^3 = 8, so the radius is 2 metres.",
   "topic_tag": "cylinder"
  },
@@ -2999,8 +2999,8 @@
   "question": "How many critical points does f(x) = x^3 - 3x^2 + 3x - 1 have?",
   "options": [
    "2",
-   "0",
    "3",
+   "0",
    "1"
   ],
   "answer_index": 3,
@@ -3014,12 +3014,12 @@
   "difficulty": "hard",
   "question": "A function has f' > 0 on (0, 2) and f' < 0 on (2, 5). What happens at x = 2?",
   "options": [
-   "an inflection point",
    "a local minimum",
    "a local maximum",
-   "the function is undefined"
+   "the function is undefined",
+   "an inflection point"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The function rises up to 2 and falls after it, so x = 2 carries a local maximum.",
   "topic_tag": "sign change"
  },
@@ -3030,12 +3030,12 @@
   "difficulty": "easy",
   "question": "What is the minimum value of f(x) = x^2 - 6x + 5?",
   "options": [
-   "-9",
    "5",
-   "-4",
-   "4"
+   "4",
+   "-9",
+   "-4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Here c - b^2/(4a) = 5 - 36/4 = -4.",
   "topic_tag": "extreme value"
  },
@@ -3046,12 +3046,12 @@
   "difficulty": "easy",
   "question": "On which interval is f(x) = x^2 - 8x increasing?",
   "options": [
+   "x > 4",
    "x < 4",
-   "0 < x < 8",
    "x > 8",
-   "x > 4"
+   "0 < x < 8"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The derivative 2x - 8 is positive for x above 4.",
   "topic_tag": "monotone"
  },
@@ -3078,12 +3078,12 @@
   "difficulty": "easy",
   "question": "For f(x) = x^2 on [0, 10], what is the point c promised by the mean value theorem?",
   "options": [
-   "5",
    "10",
-   "50",
-   "2.5"
+   "2.5",
+   "5",
+   "50"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The mean slope is 10, so 2c = 10 and c = 5.",
   "topic_tag": "mvt"
  },
@@ -3094,12 +3094,12 @@
   "difficulty": "medium",
   "question": "How many critical points does f(x) = x^3 + 5x have?",
   "options": [
-   "5",
-   "1",
+   "0",
    "2",
-   "0"
+   "5",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Here 3x^2 + 5 has no real root, so the curve has no critical point at all.",
   "topic_tag": "critical points"
  },
@@ -3110,12 +3110,12 @@
   "difficulty": "medium",
   "question": "On which set is f(x) = x^3 - 6x^2 increasing?",
   "options": [
-   "x > 2",
-   "x < 4",
    "0 < x < 4",
-   "x < 0 or x > 4"
+   "x < 0 or x > 4",
+   "x < 4",
+   "x > 2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The derivative 3x(x - 4) is positive outside the roots 0 and 4.",
   "topic_tag": "monotone"
  },
@@ -3126,12 +3126,12 @@
   "difficulty": "medium",
   "question": "For which a does f(x) = x^3 + ax^2 have an inflection point at x = 3?",
   "options": [
+   "-6",
    "9",
    "-18",
-   "-9",
-   "-6"
+   "-9"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Setting 18 + 2a = 0 gives a = -9.",
   "topic_tag": "parameter"
  },
@@ -3142,12 +3142,12 @@
   "difficulty": "medium",
   "question": "A rectangle has perimeter 40 metres. What is the largest possible area in square metres?",
   "options": [
-   "100",
    "400",
+   "50",
    "200",
-   "50"
+   "100"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A square of side 10 gives the largest area, 100.",
   "topic_tag": "optimisation"
  },
@@ -3158,12 +3158,12 @@
   "difficulty": "medium",
   "question": "Two positive numbers add up to 30. What is the largest product they can have?",
   "options": [
-   "225",
    "450",
    "112.5",
+   "225",
    "900"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The best split is 15 and 15, giving 225.",
   "topic_tag": "optimisation"
  },
@@ -3174,12 +3174,12 @@
   "difficulty": "medium",
   "question": "What is the minimum value of f(x) = x + 9/x for x > 0?",
   "options": [
-   "10",
-   "3",
+   "6",
    "9",
-   "6"
+   "10",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The derivative vanishes at x = 3, where the value is 3 + 3 = 6.",
   "topic_tag": "optimisation"
  },
@@ -3190,12 +3190,12 @@
   "difficulty": "medium",
   "question": "An open box with a square base holds 108 cubic metres. Which base side minimises the material used?",
   "options": [
-   "6",
-   "7.56",
    "4.762",
+   "7.56",
+   "6",
    "3.78"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The condition x^3 = 2(108) gives x = 6 metres.",
   "topic_tag": "box"
  },
@@ -3206,12 +3206,12 @@
   "difficulty": "easy",
   "question": "A ladder 5 m long leans on a wall. Its foot slides away at 2 m/s. How fast is the top moving when the foot is 3 m out?",
   "options": [
-   "-2",
    "-2.667",
    "-1.5",
-   "2.667"
+   "2.667",
+   "-2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "With x^2 + y^2 = 25 the height is 4, so dy/dt = -(3/4)(2) = -1.5 m/s.",
   "topic_tag": "ladder"
  },
@@ -3222,12 +3222,12 @@
   "difficulty": "easy",
   "question": "The radius of a circle grows at 0.1 cm/s. At what rate is the area growing when r = 5 cm? Use pi = 3.14?",
   "options": [
-   "7.85",
-   "3.14",
    "6.28",
-   "1.57"
+   "1.57",
+   "3.14",
+   "7.85"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The area rate is 2 pi r times dr/dt, that is 2(3.14)(5)(0.1) = 3.14 cm^2/s.",
   "topic_tag": "circle"
  },
@@ -3238,10 +3238,10 @@
   "difficulty": "easy",
   "question": "The edge of a cube grows at 0.5 cm/s. How fast is the volume growing when the edge is 2 cm?",
   "options": [
-   "3",
-   "6",
    "4",
-   "2"
+   "6",
+   "2",
+   "3"
   ],
   "answer_index": 1,
   "explanation": "The volume rate is 3s^2 times ds/dt, that is 3(4)(0.5) = 6 cm^3/s.",
@@ -3254,12 +3254,12 @@
   "difficulty": "easy",
   "question": "The side of a square grows at 0.1 cm/s. How fast is the area growing when the side is 4 cm?",
   "options": [
-   "1.6",
-   "0.16",
    "0.8",
-   "0.4"
+   "0.16",
+   "0.4",
+   "1.6"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The area rate is 2s times ds/dt, that is 2(4)(0.1) = 0.8 cm^2/s.",
   "topic_tag": "square"
  },
@@ -3270,12 +3270,12 @@
   "difficulty": "easy",
   "question": "The radius of a sphere grows at 0.01 cm/s. How fast is its surface area growing at r = 10 cm? Use pi = 3.14?",
   "options": [
-   "6.28",
    "2.512",
+   "1.256",
    "12.56",
-   "1.256"
+   "6.28"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The surface rate is 8 pi r times dr/dt, that is 8(3.14)(10)(0.01) = 2.512 cm^2/s.",
   "topic_tag": "sphere"
  },
@@ -3286,12 +3286,12 @@
   "difficulty": "easy",
   "question": "Using the tangent to y = x^2 at x = 3, estimate the value at x = 3.1?",
   "options": [
-   "9.2",
    "9.3",
-   "8.4",
-   "9.6"
+   "9.2",
+   "9.6",
+   "8.4"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The tangent is 9 + 6(x - 3), which gives 9 + 0.6 = 9.6 at x = 3.1.",
   "topic_tag": "linearisation"
  },
@@ -3318,10 +3318,10 @@
   "difficulty": "easy",
   "question": "Use the linearisation of sqrt(x) at x = 9 to approximate sqrt(8.9)?",
   "options": [
-   "2.967",
+   "3.017",
    "2.983",
-   "2.9",
-   "3.017"
+   "2.967",
+   "2.9"
   ],
   "answer_index": 1,
   "explanation": "The change is -0.1/(2 times 3) = -0.0167, so the estimate is 2.983.",
@@ -3334,12 +3334,12 @@
   "difficulty": "easy",
   "question": "Approximate sqrt(36.6) using the tangent line to sqrt(x) at x = 36?",
   "options": [
-   "6.6",
-   "6.1",
+   "6.05",
    "5.95",
-   "6.05"
+   "6.1",
+   "6.6"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The change is 0.6/(2 times 6) = 0.05, giving 6.05.",
   "topic_tag": "differential"
  },
@@ -3366,12 +3366,12 @@
   "difficulty": "easy",
   "question": "If y = x^2 and x grows at 3 units per second, how fast does y grow when x = 2?",
   "options": [
-   "6",
+   "12",
    "4",
    "9",
-   "12"
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The rate is 2x times dx/dt, that is 2(2)(3) = 12 units per second.",
   "topic_tag": "chain rule rates"
  },
@@ -3382,12 +3382,12 @@
   "difficulty": "easy",
   "question": "If y = 3x and x grows at 2 units per second, how fast does y grow?",
   "options": [
-   "3",
-   "2",
    "6",
-   "1.5"
+   "1.5",
+   "3",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A linear relation has the constant rate 3 times 2 = 6 units per second.",
   "topic_tag": "chain rule rates"
  },
@@ -3399,11 +3399,11 @@
   "question": "If A = s^2 and the side shrinks at 0.1 cm/s, how fast is the area changing when s = 3 cm?",
   "options": [
    "0.6",
-   "-0.6",
    "-0.9",
-   "-0.3"
+   "-0.3",
+   "-0.6"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The rate is 2s times ds/dt, that is 2(3)(-0.1) = -0.6 cm^2/s.",
   "topic_tag": "chain rule rates"
  },
@@ -3414,12 +3414,12 @@
   "difficulty": "easy",
   "question": "If V = s^3 and the edge grows at 0.02 cm/s, how fast is the volume changing when s = 10 cm?",
   "options": [
-   "0.6",
-   "20",
    "2",
-   "6"
+   "6",
+   "0.6",
+   "20"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The rate is 3s^2 times ds/dt, that is 3(100)(0.02) = 6 cm^3/s.",
   "topic_tag": "chain rule rates"
  },
@@ -3446,12 +3446,12 @@
   "difficulty": "medium",
   "question": "A ladder of length 10 m has its base pulled away at 3 m/s. At the moment the base is 8 m out, what is the speed of the top?",
   "options": [
-   "-3",
    "4",
    "-2.25",
-   "-4"
+   "-4",
+   "-3"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The height there is 6, so the top falls at (8/6)(3) = 4 m/s.",
   "topic_tag": "ladder"
  },
@@ -3462,12 +3462,12 @@
   "difficulty": "medium",
   "question": "A circular puddle spreads so its radius gains 0.25 cm/s. How fast is the enclosed area growing when the radius reaches 6 cm? Use pi = 3.14?",
   "options": [
-   "18.84",
-   "4.71",
    "9.42",
+   "4.71",
+   "18.84",
    "28.26"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The rate is 2(3.14)(6)(0.25) = 9.42 cm^2/s.",
   "topic_tag": "circle"
  },
@@ -3479,11 +3479,11 @@
   "question": "A ripple radius increases by 0.05 cm/s. At the moment the radius is 8 cm, how fast is the area inside the ripple increasing? Use pi = 3.14?",
   "options": [
    "5.024",
-   "10.05",
    "2.512",
-   "1.256"
+   "1.256",
+   "10.05"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Here 2(3.14)(8)(0.05) = 2.512 cm^2/s.",
   "topic_tag": "circle"
  },
@@ -3494,12 +3494,12 @@
   "difficulty": "medium",
   "question": "A metal cube expands as it is heated, its edge gaining 0.25 cm/s. At an edge of 4 cm, how fast is the volume increasing?",
   "options": [
-   "12",
-   "3",
    "4",
-   "16"
+   "12",
+   "16",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The rate is 3(16)(0.25) = 12 cm^3/s.",
   "topic_tag": "cube"
  },
@@ -3510,12 +3510,12 @@
   "difficulty": "medium",
   "question": "A cube edge lengthens by 0.5 cm/s. When the edge measures 6 cm, at what rate is the volume expanding?",
   "options": [
-   "18",
    "9",
    "108",
-   "54"
+   "54",
+   "18"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Here 3(36)(0.5) = 54 cm^3/s.",
   "topic_tag": "cube"
  },
@@ -3529,7 +3529,7 @@
    "1",
    "0.25",
    "0.75",
-   "2"
+   "0.5"
   ],
   "answer_index": 0,
   "explanation": "The volume is pi h^3/12, so the rate is (pi h^2/4) dh/dt; with h = 2 that gives dh/dt = 1 cm/s.",
@@ -3542,12 +3542,12 @@
   "difficulty": "medium",
   "question": "Water enters an inverted cone at 15.7 cm^3/s. Its radius is always half its depth. At a depth of 5 cm, how fast is the level climbing? Use pi = 3.14?",
   "options": [
-   "0.8",
    "0.6",
    "0.2",
-   "2"
+   "0.4",
+   "0.8"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "With h = 5 the factor is 3.14 times 25/4 = 19.6, so dh/dt = 15.7/19.6 = 0.8 cm/s.",
   "topic_tag": "cone"
  },
@@ -3559,11 +3559,11 @@
   "question": "A lamp is 6 m high. A 2 m tall person walks away at 1.5 m/s. How fast does the tip of the shadow move?",
   "options": [
    "1.5",
-   "4.5",
-   "0.75",
-   "2.25"
+   "2",
+   "2.25",
+   "0.75"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Similar triangles give the tip speed 1.5 times 6/(6 - 2) = 2.25 m/s.",
   "topic_tag": "shadow"
  },
@@ -3574,12 +3574,12 @@
   "difficulty": "medium",
   "question": "A street lamp stands 8 m tall. A child 4 m tall walks away from it at 1 m/s. How fast does the far end of the shadow travel?",
   "options": [
-   "2",
+   "3",
    "12",
    "1",
-   "3"
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The factor is 8/(8 - 4) = 2, so the tip moves at 2 m/s.",
   "topic_tag": "shadow"
  },
@@ -3590,12 +3590,12 @@
   "difficulty": "medium",
   "question": "What does the differential of sqrt(x) at x = 4 predict for sqrt(3.8)?",
   "options": [
+   "0.975",
    "1.95",
-   "1.8",
-   "2.05",
-   "1.9"
+   "1.9",
+   "1.8"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The change is -0.2/(2 times 2) = -0.05, so the estimate is 1.95.",
   "topic_tag": "differential"
  },
@@ -3606,12 +3606,12 @@
   "difficulty": "medium",
   "question": "A cube's edge grows at 0.05 m/s. At what rate is its total surface area growing when the edge is 2 m?",
   "options": [
+   "0.6",
    "2.2",
-   "1.2",
    "2.4",
-   "0.6"
+   "1.2"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The surface is 6s^2, so the rate is 12s times ds/dt = 12(2)(0.05) = 1.2 m^2/s.",
   "topic_tag": "surface"
  },
@@ -3623,9 +3623,9 @@
   "question": "A car is 3 km north of a junction moving north at 2 km/h while a truck is 4 km east moving east at 1 km/h. How fast is the gap growing?",
   "options": [
    "2",
-   "3",
    "0.4",
-   "2.2"
+   "2.2",
+   "3"
   ],
   "answer_index": 0,
   "explanation": "The gap rate is (x x' + y y')/D = (4 + 6)/5 = 2 km/h.",
@@ -3639,11 +3639,11 @@
   "question": "The sides of a rectangle are 3 cm and 4 cm and both grow at 1 cm/s. How fast is the area growing?",
   "options": [
    "5",
+   "3",
    "1",
-   "7",
-   "12"
+   "7"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The area rate is (3)(1) + (4)(1) = 7 cm^2/s.",
   "topic_tag": "product rate"
  },
@@ -3654,7 +3654,7 @@
   "difficulty": "medium",
   "question": "A rectangle is 5 m by 6 m. The length grows at 2 m/s and the width at 1 m/s. How fast is the area growing?",
   "options": [
-   "22",
+   "5",
    "17",
    "12",
    "8"
@@ -3670,12 +3670,12 @@
   "difficulty": "medium",
   "question": "If y = 1/x and x grows at 2 units per second, how fast is y changing when x = 2?",
   "options": [
-   "-0.5",
    "-1",
    "0.5",
+   "-0.5",
    "-2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The rate is -dx/dt divided by x^2, that is -2/4 = -0.5 units per second.",
   "topic_tag": "chain rule rates"
  },
@@ -3686,9 +3686,9 @@
   "difficulty": "hard",
   "question": "A 15 m ladder leans against a vertical wall and its bottom slides outward at 2 m/s. How fast does the top slide down when the bottom is 9 m from the wall?",
   "options": [
-   "-2",
-   "-1.5",
    "1.5",
+   "-1.5",
+   "-2",
    "-2.667"
   ],
   "answer_index": 1,
@@ -3702,12 +3702,12 @@
   "difficulty": "hard",
   "question": "An inverted cone fills at 7.065 cm^3/s with radius equal to half the depth. What is the rate of rise of the water level when the depth is 3 cm? Use pi = 3.14?",
   "options": [
+   "0.5",
+   "0.75",
    "0.25",
-   "1",
-   "1.5",
-   "0.75"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The factor is 3.14 times 9/4 = 7.065, so the depth rises at 1 cm/s.",
   "topic_tag": "cone"
  },
@@ -3719,11 +3719,11 @@
   "question": "Two vehicles left the same junction: one is 5 km north moving on at 4 km/h, the other 12 km east moving on at 2 km/h. How fast is the distance between them changing?",
   "options": [
    "6",
-   "0.3077",
+   "3.385",
    "4.462",
-   "3.385"
+   "0.3077"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The gap rate is (12 times 2 + 5 times 4)/13 = 44/13 = 3.385 km/h.",
   "topic_tag": "moving apart"
  },
@@ -3734,12 +3734,12 @@
   "difficulty": "hard",
   "question": "The edge of a cube is measured with a 1 percent error. What is the approximate error in the volume?",
   "options": [
-   "1",
    "3",
    "0.3333",
-   "2"
+   "2",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The volume depends on the cube of the edge, so the relative error triples: 3 percent.",
   "topic_tag": "error"
  },
@@ -3751,9 +3751,9 @@
   "question": "The radius of a sphere is measured with a 2 percent error. What is the approximate error in its volume?",
   "options": [
    "4",
-   "2",
+   "3",
    "6",
-   "8"
+   "2"
   ],
   "answer_index": 2,
   "explanation": "The volume grows like the cube of the radius, so the relative error is three times 2 = 6 percent.",
@@ -3766,12 +3766,12 @@
   "difficulty": "hard",
   "question": "If y = x^3 and x grows at 0.01 units per second, how fast is y changing when x = 2?",
   "options": [
-   "1.2",
-   "0.04",
    "0.08",
-   "0.12"
+   "0.04",
+   "0.12",
+   "0.01"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The rate is 3x^2 times dx/dt, that is 3(4)(0.01) = 0.12 units per second.",
   "topic_tag": "chain rule rates"
  },
@@ -3782,12 +3782,12 @@
   "difficulty": "hard",
   "question": "The volume of a cube grows at 24 cm^3/s. How fast is the edge growing when the edge is 2 cm?",
   "options": [
+   "2",
    "6",
    "4",
-   "2",
    "12"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The edge rate is (dV/dt)/(3s^2) = 24/12 = 2 cm/s.",
   "topic_tag": "inverse rate"
  },
@@ -3798,12 +3798,12 @@
   "difficulty": "hard",
   "question": "Water drains from a cylinder of radius 2 m so the depth falls at 0.5 m/min. At what rate does the volume fall? Use pi = 3.14?",
   "options": [
-   "6.28",
    "3.14",
+   "6.28",
    "2",
-   "12.56"
+   "0.5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The volume rate is pi r^2 times dh/dt, that is 3.14(4)(0.5) = 6.28 m^3/min.",
   "topic_tag": "cylinder"
  },
@@ -3814,12 +3814,12 @@
   "difficulty": "hard",
   "question": "A balloon's radius grows at 0.5 cm/s. How fast is its surface area growing when the radius is 4 cm? Use pi = 3.14?",
   "options": [
-   "50.24",
-   "100.5",
+   "12.56",
+   "4",
    "25.12",
-   "12.56"
+   "50.24"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The surface rate is 8 pi r times dr/dt, that is 8(3.14)(4)(0.5) = 50.24 cm^2/s.",
   "topic_tag": "sphere"
  },
@@ -3830,12 +3830,12 @@
   "difficulty": "hard",
   "question": "The area of a circle grows at 6.28 cm^2/s. How fast is the radius growing when r = 1 cm? Use pi = 3.14?",
   "options": [
-   "1",
-   "2",
    "0.5",
+   "2",
+   "1",
    "6.28"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The radius rate is (dA/dt)/(2 pi r), that is 6.28/6.28 = 1 cm/s.",
   "topic_tag": "inverse rate"
  },
@@ -3846,12 +3846,12 @@
   "difficulty": "easy",
   "question": "A ladder 10 m long leans on a wall. Its foot slides away at 1 m/s. How fast is the top moving when the foot is 6 m out?",
   "options": [
-   "-1.333",
-   "0.75",
    "-0.75",
-   "-1"
+   "-1.333",
+   "-1",
+   "0.75"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The height there is 8, so the top falls at (6/8)(1) = 0.75 m/s.",
   "topic_tag": "ladder"
  },
@@ -3862,12 +3862,12 @@
   "difficulty": "easy",
   "question": "The radius of a circle grows at 0.2 cm/s. At what rate is the area growing when r = 10 cm? Use pi = 3.14?",
   "options": [
-   "6.28",
-   "25.12",
    "62.8",
-   "12.56"
+   "12.56",
+   "25.12",
+   "6.28"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Here 2(3.14)(10)(0.2) = 12.56 cm^2/s.",
   "topic_tag": "circle"
  },
@@ -3878,12 +3878,12 @@
   "difficulty": "easy",
   "question": "The edge of a cube grows at 2 cm/s. How fast is the volume growing when the edge is 3 cm?",
   "options": [
-   "27",
    "54",
-   "64",
-   "18"
+   "27",
+   "18",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Here 3(9)(2) = 54 cm^3/s.",
   "topic_tag": "cube"
  },
@@ -3895,9 +3895,9 @@
   "question": "Using the tangent to y = x^2 at x = 5, estimate the value at x = 4.8?",
   "options": [
    "23",
+   "27",
    "46",
-   "11.5",
-   "27"
+   "11.5"
   ],
   "answer_index": 0,
   "explanation": "The tangent is 25 + 10(x - 5), which gives 25 - 2 = 23 at x = 4.8.",
@@ -3910,12 +3910,12 @@
   "difficulty": "easy",
   "question": "Estimate sqrt(25.2) with the differential of sqrt(x) at x = 25?",
   "options": [
-   "5.02",
-   "4.98",
    "5.2",
+   "4.98",
+   "5.02",
    "5.04"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The change is 0.2/(2 times 5) = 0.02, giving 5.02.",
   "topic_tag": "differential"
  },
@@ -3927,11 +3927,11 @@
   "question": "The side of a square is measured with a 3 percent error. What is the approximate error in the area?",
   "options": [
    "1.5",
-   "9",
+   "6",
    "3",
-   "6"
+   "0.6"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Doubling the relative error of the side gives 6 percent for the area.",
   "topic_tag": "error"
  },
@@ -3942,12 +3942,12 @@
   "difficulty": "medium",
   "question": "Water pours into a cone at 6.28 cm^3/s, and the radius always equals half the depth. How fast is the depth rising when it is 4 cm? Use pi = 3.14?",
   "options": [
-   "1",
-   "0.5",
    "0.125",
-   "0.375"
+   "0.375",
+   "0.5",
+   "0.25"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Here (3.14 times 16/4) dh/dt = 6.28, so dh/dt = 0.5 cm/s.",
   "topic_tag": "cone"
  },
@@ -3958,12 +3958,12 @@
   "difficulty": "medium",
   "question": "A lamp is 10 m high. A 2 m tall person walks away at 1.5 m/s. How fast does the tip of the shadow move?",
   "options": [
+   "1.5",
+   "0.9375",
    "1.875",
-   "7.5",
-   "0.375",
-   "1.5"
+   "0.375"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The tip speed is 1.5 times 10/8 = 1.875 m/s.",
   "topic_tag": "shadow"
  },
@@ -3974,12 +3974,12 @@
   "difficulty": "medium",
   "question": "A cube's edge grows at 0.1 m/s. At what rate is its total surface area growing when the edge is 3 m?",
   "options": [
-   "1.8",
-   "7.2",
    "3.6",
-   "2.7"
+   "0.1",
+   "2.7",
+   "1.8"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Here 12(3)(0.1) = 3.6 m^2/s.",
   "topic_tag": "surface"
  },
@@ -3990,12 +3990,12 @@
   "difficulty": "medium",
   "question": "A car is 6 km north of a junction moving north at 1 km/h while a truck is 8 km east moving east at 3 km/h. How fast is the gap growing?",
   "options": [
-   "4",
+   "3",
    "0",
-   "2.6",
-   "3"
+   "1",
+   "2.6"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Here (8 times 3 + 6 times 1)/10 = 30/10 = 3 km/h.",
   "topic_tag": "moving apart"
  },
@@ -4007,11 +4007,11 @@
   "question": "What is the antiderivative of 3x^2?",
   "options": [
    "6x + C",
+   "x^3 + C",
    "3x^3 + C",
-   "x^2 + C",
-   "x^3 + C"
+   "x^2 + C"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The power rule raises the exponent by one and divides: 3x^3/3 = x^3.",
   "topic_tag": "power rule"
  },
@@ -4023,11 +4023,11 @@
   "question": "What is the integral of 5 with respect to x?",
   "options": [
    "5 + C",
+   "x + C",
    "2.5x^2 + C",
-   "5x + C",
-   "x + C"
+   "5x + C"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A constant integrates to that constant times x.",
   "topic_tag": "constants"
  },
@@ -4038,12 +4038,12 @@
   "difficulty": "easy",
   "question": "What is the integral of x with respect to x?",
   "options": [
-   "1 + C",
-   "2x + C",
    "x^2 + C",
-   "x^2/2 + C"
+   "x^2/2 + C",
+   "1 + C",
+   "2x + C"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Raising the exponent to 2 and dividing by 2 gives x^2/2.",
   "topic_tag": "power rule"
  },
@@ -4055,11 +4055,11 @@
   "question": "What is the integral of 1/x for x > 0?",
   "options": [
    "-1/x^2 + C",
+   "ln(x^2) + C",
    "x + C",
-   "ln(x) + C",
-   "ln(x^2) + C"
+   "ln(x) + C"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The antiderivative of 1/x is the natural logarithm of x.",
   "topic_tag": "logarithm"
  },
@@ -4070,12 +4070,12 @@
   "difficulty": "easy",
   "question": "What is the integral of e^x?",
   "options": [
-   "e^x + C",
    "x e^x + C",
-   "e^(x + 1) + C",
-   "e^x/x + C"
+   "e^x/x + C",
+   "e^x + C",
+   "e^(x + 1) + C"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The exponential is its own antiderivative, plus a constant.",
   "topic_tag": "exponential"
  },
@@ -4087,9 +4087,9 @@
   "question": "What is the integral of cos(x)?",
   "options": [
    "sin(x) + C",
+   "cos(x) + C",
    "-cos(x) + C",
-   "-sin(x) + C",
-   "cos(x) + C"
+   "-sin(x) + C"
   ],
   "answer_index": 0,
   "explanation": "The derivative of sin(x) is cos(x), so the antiderivative is sin(x).",
@@ -4102,12 +4102,12 @@
   "difficulty": "easy",
   "question": "What is the integral of sin(x)?",
   "options": [
-   "-sin(x) + C",
-   "sin(x) + C",
    "cos(x) + C",
-   "-cos(x) + C"
+   "-cos(x) + C",
+   "sin(x) + C",
+   "-sin(x) + C"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The derivative of -cos(x) is sin(x), so that is the antiderivative.",
   "topic_tag": "sine"
  },
@@ -4118,12 +4118,12 @@
   "difficulty": "easy",
   "question": "If F'(x) = x^3 and F(0) = 0, what is F(2)?",
   "options": [
-   "4",
    "8",
-   "2",
-   "16"
+   "4",
+   "16",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The antiderivative is x^4/4, which is 16/4 = 4 at x = 2.",
   "topic_tag": "initial value"
  },
@@ -4134,12 +4134,12 @@
   "difficulty": "easy",
   "question": "A function has derivative x^2 and starts at 0. What is its value at x = 3?",
   "options": [
-   "9",
    "81",
    "4.5",
+   "9",
    "27"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The antiderivative is x^3/3, which is 27/3 = 9 at x = 3.",
   "topic_tag": "initial value"
  },
@@ -4150,12 +4150,12 @@
   "difficulty": "easy",
   "question": "If F'(x) = 6x and F(0) = 5, what is F(2)?",
   "options": [
-   "24",
    "17",
-   "5",
-   "12"
+   "12",
+   "6",
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The antiderivative is 3x^2 + 5, which is 12 + 5 = 17 at x = 2.",
   "topic_tag": "initial value"
  },
@@ -4166,10 +4166,10 @@
   "difficulty": "easy",
   "question": "If F'(x) = 2x + 1 and F(0) = 3, what is F(2)?",
   "options": [
-   "6",
-   "13",
+   "8",
+   "2",
    "9",
-   "8"
+   "6"
   ],
   "answer_index": 2,
   "explanation": "The antiderivative is x^2 + x + 3, which is 4 + 2 + 3 = 9 at x = 2.",
@@ -4183,11 +4183,11 @@
   "question": "If F'(x) = 3x - 2 and F(0) = 5, what is F(2)?",
   "options": [
    "9",
-   "7",
    "2",
+   "7",
    "13"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The antiderivative is 1.5x^2 - 2x + 5, which is 6 - 4 + 5 = 7 at x = 2.",
   "topic_tag": "initial value"
  },
@@ -4198,12 +4198,12 @@
   "difficulty": "easy",
   "question": "What is the integral of 6x with respect to x?",
   "options": [
-   "6x^2 + C",
-   "3x^2 + C",
+   "3x + C",
    "x^2 + C",
-   "3x + C"
+   "6x^2 + C",
+   "3x^2 + C"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Raising the power gives 6x^2/2 = 3x^2.",
   "topic_tag": "power rule"
  },
@@ -4247,11 +4247,11 @@
   "question": "What is the integral of 2x + 3 with respect to x?",
   "options": [
    "2x^2 + 3x + C",
-   "2 + C",
+   "x^2 + 3x + C",
    "x^2 + 3 + C",
-   "x^2 + 3x + C"
+   "2 + C"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each term integrates on its own: x^2 plus 3x.",
   "topic_tag": "sum rule"
  },
@@ -4262,12 +4262,12 @@
   "difficulty": "easy",
   "question": "An antiderivative of 2x takes the value 5 at x = 0. What is its constant term?",
   "options": [
-   "0",
-   "5",
    "2",
-   "2.5"
+   "2.5",
+   "5",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The antiderivative is x^2 + C, and the value at 0 is C, so C = 5.",
   "topic_tag": "constant of integration"
  },
@@ -4280,8 +4280,8 @@
   "options": [
    "24x^2 + C",
    "2x^4 + C",
-   "8x^4 + C",
-   "4x^4 + C"
+   "4x^4 + C",
+   "8x^4 + C"
   ],
   "answer_index": 1,
   "explanation": "Dividing 8x^4 by 4 gives 2x^4.",
@@ -4294,12 +4294,12 @@
   "difficulty": "medium",
   "question": "What is the integral of (2x + 1)^2 with respect to x?",
   "options": [
-   "(2x + 1)^3/6 + C",
-   "(2x + 1)^3/3 + C",
    "2(2x + 1)^3 + C",
-   "(2x + 1)^2/2 + C"
+   "(2x + 1)^2/2 + C",
+   "(2x + 1)^3/6 + C",
+   "(2x + 1)^3/3 + C"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "With u = 2x + 1 the integral is u^3 divided by 3 and by the inner slope 2.",
   "topic_tag": "substitution"
  },
@@ -4326,12 +4326,12 @@
   "difficulty": "medium",
   "question": "If F'(x) = (2x + 1)^2 and F(0) = 0, what is F(1)?",
   "options": [
-   "27",
    "13",
-   "4.333",
-   "8.667"
+   "27",
+   "8.667",
+   "4.333"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The antiderivative is (2x + 1)^3/6, so F(1) is (27 - 1)/6 = 4.333.",
   "topic_tag": "initial value"
  },
@@ -4342,12 +4342,12 @@
   "difficulty": "medium",
   "question": "Which substitution turns the integral of x sqrt(x^2 + 4) into a standard form?",
   "options": [
-   "u = x^2 + 4",
-   "u = 1 + sin(x)",
    "u = x^2 + 9",
-   "u = x^4"
+   "u = x^4",
+   "u = x^2 + 4",
+   "u = 1 + sin(x)"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The derivative of the inner expression 2x appears beside the root, so u = x^2 + 4 works.",
   "topic_tag": "substitution"
  },
@@ -4358,12 +4358,12 @@
   "difficulty": "medium",
   "question": "Which substitution suits the integral of x^3 e^(x^4)?",
   "options": [
-   "u = x^2 + 4",
    "u = x^4",
+   "u = x^2 + 4",
    "u = e^x",
    "u = 1 + sin(x)"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The factor x^3 is one quarter of the derivative of x^4, so u = x^4 is the choice.",
   "topic_tag": "substitution"
  },
@@ -4374,10 +4374,10 @@
   "difficulty": "medium",
   "question": "Which substitution suits the integral of cos(x)/(1 + sin x)?",
   "options": [
-   "u = tan(x)",
+   "u = cos(x)",
    "u = 1 + sin(x)",
    "u = x^2 + 4",
-   "u = cos(x)"
+   "u = tan(x)"
   ],
   "answer_index": 1,
   "explanation": "The numerator is exactly the derivative of the denominator, so take the denominator as u.",
@@ -4390,12 +4390,12 @@
   "difficulty": "medium",
   "question": "Which substitution suits the integral of x/(x^2 + 9)?",
   "options": [
-   "u = x^2 + 4",
-   "u = x^2 + 9",
+   "u = 1 + sin(x)",
    "u = x^4",
-   "u = 1 + sin(x)"
+   "u = x^2 + 4",
+   "u = x^2 + 9"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The derivative of x^2 + 9 is 2x, which matches the numerator up to a factor.",
   "topic_tag": "substitution"
  },
@@ -4406,12 +4406,12 @@
   "difficulty": "medium",
   "question": "What is the integral of x e^(x^2)?",
   "options": [
-   "e^(x^2)/2 + C",
-   "e^(x^2) + C",
+   "2 e^(x^2) + C",
    "x^2 e^(x^2)/2 + C",
-   "2 e^(x^2) + C"
+   "e^(x^2)/2 + C",
+   "e^(x^2) + C"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "With u = x^2 the integral becomes half the integral of e^u, that is e^(x^2)/2.",
   "topic_tag": "exponential integral"
  },
@@ -4423,11 +4423,11 @@
   "question": "What is the integral of x e^(3x^2)?",
   "options": [
    "3 e^(3x^2) + C",
-   "e^(3x^2) + C",
    "e^(3x^2)/6 + C",
+   "e^(3x^2) + C",
    "e^(3x^2)/3 + C"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The inner slope is 6x, so the result is divided by 6.",
   "topic_tag": "exponential integral"
  },
@@ -4438,12 +4438,12 @@
   "difficulty": "medium",
   "question": "What is the integral of 1/(2x + 1)?",
   "options": [
-   "ln(2x + 1)/2 + C",
-   "ln(2x + 1) + C",
    "2 ln(2x + 1) + C",
-   "1/(2x + 1)^2 + C"
+   "ln(2x + 1) + C",
+   "1/(2x + 1)^2 + C",
+   "ln(2x + 1)/2 + C"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The antiderivative of 1/u is ln(u), and the inner slope 2 divides the result.",
   "topic_tag": "logarithmic integral"
  },
@@ -4454,12 +4454,12 @@
   "difficulty": "medium",
   "question": "A curve has slope 2x + 1 and passes through the point (1, 0). What is its height at x = 3?",
   "options": [
-   "4",
    "16",
-   "12",
-   "10"
+   "10",
+   "4",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The antiderivative is x^2 + x + C; matching F(1) = 0 gives C = -2, so F(3) = 12 - 2 = 10.",
   "topic_tag": "initial value"
  },
@@ -4470,12 +4470,12 @@
   "difficulty": "medium",
   "question": "If F'(x) = x - 1 and F(0) = 2, what is F(2)?",
   "options": [
-   "2",
    "4",
+   "3",
    "0",
-   "3"
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The antiderivative is x^2/2 - x + 2, which is 2 - 2 + 2 = 2 at x = 2.",
   "topic_tag": "initial value"
  },
@@ -4486,12 +4486,12 @@
   "difficulty": "medium",
   "question": "What is the integral of 3x^2 + 2x with respect to x?",
   "options": [
-   "6x + 2 + C",
    "x^3 + 2x + C",
    "x^3 + x^2 + C",
+   "6x + 2 + C",
    "3x^3 + 2x^2 + C"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The two terms integrate to x^3 and x^2 respectively.",
   "topic_tag": "sum rule"
  },
@@ -4502,12 +4502,12 @@
   "difficulty": "medium",
   "question": "What is the integral of (x + 1)^3 with respect to x?",
   "options": [
-   "(x + 1)^4/4 + C",
-   "4(x + 1)^4 + C",
    "(x + 1)^3/3 + C",
-   "(x + 1)^4 + C"
+   "4(x + 1)^4 + C",
+   "(x + 1)^4 + C",
+   "(x + 1)^4/4 + C"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The inner slope is 1, so the fourth power is divided by 4.",
   "topic_tag": "power substitution"
  },
@@ -4518,12 +4518,12 @@
   "difficulty": "medium",
   "question": "What is the integral of 2x cos(x^2)?",
   "options": [
-   "cos(x^2) + C",
    "sin(x^2) + C",
-   "-sin(x^2) + C",
-   "2 sin(x^2) + C"
+   "2 sin(x^2) + C",
+   "cos(x^2) + C",
+   "-sin(x^2) + C"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The integrand is the derivative of sin(x^2), so the answer is sin(x^2).",
   "topic_tag": "sine integral"
  },
@@ -4534,12 +4534,12 @@
   "difficulty": "medium",
   "question": "What is the integral of 4x/(x^2 + 2)?",
   "options": [
-   "ln(x^2 + 2)/2 + C",
    "2 ln(x^2 + 2) + C",
    "2/(x^2 + 2) + C",
-   "4 ln(x^2 + 2) + C"
+   "4 ln(x^2 + 2) + C",
+   "ln(x^2 + 2)/2 + C"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The numerator is twice the derivative of the denominator, so the logarithm is multiplied by 2.",
   "topic_tag": "rational integral"
  },
@@ -4550,12 +4550,12 @@
   "difficulty": "medium",
   "question": "The gradient of a curve is 4x + 3 and the curve meets the y-axis at 1. What is its value at x = 2?",
   "options": [
-   "23",
+   "4",
    "12",
-   "14",
-   "15"
+   "15",
+   "14"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The antiderivative is 2x^2 + 3x + 1, which is 8 + 6 + 1 = 15 at x = 2.",
   "topic_tag": "initial value"
  },
@@ -4566,12 +4566,12 @@
   "difficulty": "hard",
   "question": "What is the integral of x ln(x) for x > 0?",
   "options": [
+   "x^2(2ln(x) - 1)/4 + C",
    "x^2 ln(x)/2 + C",
    "ln(x)^2/2 + C",
-   "x^2(ln(x) - 1)/2 + C",
-   "x^2(2ln(x) - 1)/4 + C"
+   "x^2(ln(x) - 1)/2 + C"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "By parts with u = ln(x) the result is x^2 ln(x)/2 minus x^2/4.",
   "topic_tag": "by parts"
  },
@@ -4583,11 +4583,11 @@
   "question": "What is the integral of ln(x)?",
   "options": [
    "ln(x)^2/2 + C",
-   "x ln(x) - x + C",
    "x/ln(x) + C",
-   "x ln(x) + C"
+   "x ln(x) + C",
+   "x ln(x) - x + C"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Taking u = ln(x) and dv = dx leaves x ln(x) minus the integral of 1.",
   "topic_tag": "by parts"
  },
@@ -4598,12 +4598,12 @@
   "difficulty": "hard",
   "question": "What is the integral of x e^(2x)?",
   "options": [
-   "x e^(2x)/2 + C",
-   "e^(2x)(2x - 1)/4 + C",
    "2 e^(2x)(x - 1) + C",
-   "e^(2x)(x - 1)/2 + C"
+   "e^(2x)(x - 1)/2 + C",
+   "e^(2x)(2x - 1)/4 + C",
+   "x e^(2x)/2 + C"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "By parts the answer is e^(2x)(2x - 1)/4.",
   "topic_tag": "by parts"
  },
@@ -4614,12 +4614,12 @@
   "difficulty": "hard",
   "question": "What is the integral of 1/((x + 1)(x + 2))?",
   "options": [
-   "ln(x + 1) - ln(x + 2) + C",
-   "ln(x^2 + 3x + 2) + C",
    "1/((x + 1)(x + 2)) + C",
-   "ln(x + 2) - ln(x + 1) + C"
+   "ln(x + 2) - ln(x + 1) + C",
+   "ln(x + 1) - ln(x + 2) + C",
+   "ln(x^2 + 3x + 2) + C"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The split is 1/(x + 1) minus 1/(x + 2), which integrates to the difference of the logarithms.",
   "topic_tag": "partial fractions"
  },
@@ -4631,9 +4631,9 @@
   "question": "What is the integral of x sqrt(x^2 + 1)?",
   "options": [
    "(x^2 + 1)^(3/2)/3 + C",
-   "x^2(x^2 + 1)/2 + C",
+   "2(x^2 + 1)^(3/2)/3 + C",
    "(x^2 + 1)^(1/2)/2 + C",
-   "2(x^2 + 1)^(3/2)/3 + C"
+   "x^2(x^2 + 1)/2 + C"
   ],
   "answer_index": 0,
   "explanation": "With u = x^2 + 1 the integral is half of u^(1/2), which gives u^(3/2)/3.",
@@ -4646,12 +4646,12 @@
   "difficulty": "hard",
   "question": "What is the integral of e^x sin(x)?",
   "options": [
-   "e^x(sin x + cos x)/2 + C",
-   "e^x times cos x + C",
    "e^x(sin x - cos x)/2 + C",
-   "minus e^x times cos x + C"
+   "e^x times cos x + C",
+   "minus e^x times cos x + C",
+   "e^x(sin x + cos x)/2 + C"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Two integrations by parts return the original integral, giving e^x(sin(x) - cos(x))/2.",
   "topic_tag": "by parts"
  },
@@ -4662,12 +4662,12 @@
   "difficulty": "hard",
   "question": "With x = 3 sin(t), what does the integral of sqrt(9 - x^2) dx become?",
   "options": [
-   "9 times the integral of cos(t)^2 dt",
    "the integral of 9 - 9 sin(t) dt",
    "3 times the integral of cos(t) dt",
-   "9 times the integral of sin(t)^2 dt"
+   "9 times the integral of sin(t)^2 dt",
+   "9 times the integral of cos(t)^2 dt"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The root becomes 3 cos(t) and dx becomes 3 cos(t) dt, so the product is 9 cos(t)^2 dt.",
   "topic_tag": "trig substitution"
  },
@@ -4678,12 +4678,12 @@
   "difficulty": "hard",
   "question": "What is the integral of x^2 e^(x^3)?",
   "options": [
-   "3 e^(x^3) + C",
    "e^(x^3) + C",
-   "x^3 e^(x^3)/3 + C",
-   "e^(x^3)/3 + C"
+   "3 e^(x^3) + C",
+   "e^(x^3)/3 + C",
+   "x^3 e^(x^3)/3 + C"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The derivative of x^3 is 3x^2, so the result is one third of e^(x^3).",
   "topic_tag": "substitution"
  },
@@ -4694,12 +4694,12 @@
   "difficulty": "hard",
   "question": "What is the integral of tan(x) for the usual domain?",
   "options": [
-   "sec(x)^2 + C",
-   "ln(sin(x)) + C",
+   "ln(cos(x)) + C",
    "-ln(cos(x)) + C",
-   "ln(cos(x)) + C"
+   "ln(sin(x)) + C",
+   "sec(x)^2 + C"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Writing tan as sin over cos makes the numerator the derivative of the denominator, so the answer is minus ln(cos(x)).",
   "topic_tag": "trigonometric"
  },
@@ -4710,12 +4710,12 @@
   "difficulty": "easy",
   "question": "What is the antiderivative of 4x^3?",
   "options": [
-   "12x^2 + C",
    "4x^4 + C",
+   "x^4 + C",
    "x^3 + C",
-   "x^4 + C"
+   "12x^2 + C"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Here 4x^4/4 = x^4, plus the arbitrary constant.",
   "topic_tag": "power rule"
  },
@@ -4726,12 +4726,12 @@
   "difficulty": "easy",
   "question": "If F'(x) = x^4 and F(0) = 0, what is F(1)?",
   "options": [
-   "0.25",
+   "0.2",
    "5",
    "1",
-   "0.2"
+   "0.25"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The antiderivative is x^5/5, which equals 0.2 at x = 1.",
   "topic_tag": "initial value"
  },
@@ -4742,12 +4742,12 @@
   "difficulty": "medium",
   "question": "If F'(x) = 6x + 1 and F(0) = 0, what is F(2)?",
   "options": [
-   "15",
-   "13",
    "14",
-   "26"
+   "26",
+   "13",
+   "15"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The antiderivative is 3x^2 + x, which is 12 + 2 = 14 at x = 2.",
   "topic_tag": "initial value"
  },
@@ -4758,12 +4758,12 @@
   "difficulty": "medium",
   "question": "What is the integral of (3x + 2)^2 with respect to x?",
   "options": [
-   "3(3x + 2)^3 + C",
-   "(3x + 2)^3/9 + C",
+   "(3x + 2)^3 + C",
    "(3x + 2)^3/3 + C",
-   "(3x + 2)^3 + C"
+   "3(3x + 2)^3 + C",
+   "(3x + 2)^3/9 + C"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The inner slope is 3, so the cube is divided by 3 times 3 = 9.",
   "topic_tag": "substitution"
  },
@@ -4774,12 +4774,12 @@
   "difficulty": "medium",
   "question": "What is the integral of 1/(3x + 1)?",
   "options": [
-   "ln(3x)/3 + C",
-   "3 ln(3x + 1) + C",
    "ln(3x + 1)/3 + C",
-   "ln(3x + 1) + C"
+   "ln(3x + 1) + C",
+   "3 ln(3x + 1) + C",
+   "ln(3x)/3 + C"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Here the inner slope is 3, so the logarithm is divided by 3.",
   "topic_tag": "logarithmic integral"
  },
@@ -4790,12 +4790,12 @@
   "difficulty": "hard",
   "question": "What is the integral of 1/((x + 2)(x + 3))?",
   "options": [
+   "ln(x+2) - ln(x+3) + C",
    "ln(x+3) - ln(x+2) + C",
-   "1/(x + 2) + C",
    "ln(x^2 + 5x + 6) + C",
-   "ln(x+2) - ln(x+3) + C"
+   "1/(x + 2) + C"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The partial fractions are 1/(x + 2) minus 1/(x + 3).",
   "topic_tag": "partial fractions"
  },
@@ -4806,12 +4806,12 @@
   "difficulty": "easy",
   "question": "What is the value of the integral of 3x^2 + 2x + 1 from 0 to 1?",
   "options": [
+   "3",
    "2",
    "5",
-   "3",
    "4"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The antiderivative is x^3 + x^2 + x, which gives 1 + 1 + 1 = 3 at x = 1.",
   "topic_tag": "polynomial"
  },
@@ -4824,10 +4824,10 @@
   "options": [
    "20",
    "6",
-   "27",
-   "13"
+   "13",
+   "27"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The antiderivative 3x^2 + 4x gives 20 at 2 and 7 at 1, so the value is 13.",
   "topic_tag": "polynomial"
  },
@@ -4854,12 +4854,12 @@
   "difficulty": "easy",
   "question": "How much area lies under y = 4x + 1 between 0 and 3?",
   "options": [
-   "31",
    "12",
-   "21",
-   "42"
+   "42",
+   "31",
+   "21"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The antiderivative 2x^2 + x gives 18 + 3 = 21 at x = 3.",
   "topic_tag": "linear"
  },
@@ -4871,9 +4871,9 @@
   "question": "What is the integral of 1/x from 1 to 2?",
   "options": [
    "0.6931",
-   "1.693",
+   "1",
    "0.5",
-   "1"
+   "1.693"
   ],
   "answer_index": 0,
   "explanation": "The antiderivative ln(x) gives ln(2) - ln(1) = 0.6931.",
@@ -4886,12 +4886,12 @@
   "difficulty": "easy",
   "question": "Evaluate the integral of 1/x over the interval from 1 to 3?",
   "options": [
-   "1.099",
    "2",
+   "2.099",
    "0.3333",
-   "2.099"
+   "1.099"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The value is ln(3) - ln(1) = 1.099.",
   "topic_tag": "logarithm"
  },
@@ -4903,8 +4903,8 @@
   "question": "What is the integral of e^x from 0 to 1?",
   "options": [
    "11.72",
-   "2.718",
    "1",
+   "2.718",
    "1.718"
   ],
   "answer_index": 3,
@@ -4918,12 +4918,12 @@
   "difficulty": "easy",
   "question": "How much does e^x accumulate between 0 and 2?",
   "options": [
+   "6.389",
    "7.389",
-   "6.489",
    "16.39",
-   "6.389"
+   "6.489"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The value is e^2 - 1 = 7.389 - 1 = 6.389.",
   "topic_tag": "exponential"
  },
@@ -4934,12 +4934,12 @@
   "difficulty": "easy",
   "question": "What is the integral of the constant 4 from 1 to 3?",
   "options": [
-   "4",
+   "8",
    "12",
-   "16",
-   "8"
+   "4",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A constant integrates to 4 times the length 2, which is 8.",
   "topic_tag": "constant"
  },
@@ -4950,12 +4950,12 @@
   "difficulty": "easy",
   "question": "Evaluate the integral of 7 over the interval from 1 to 2?",
   "options": [
-   "7",
-   "14",
    "21",
-   "8"
+   "8",
+   "14",
+   "7"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The length is 1, so the value is 7 times 1 = 7.",
   "topic_tag": "constant"
  },
@@ -4966,12 +4966,12 @@
   "difficulty": "easy",
   "question": "What is the integral of x^3 from -2 to 2?",
   "options": [
+   "1",
    "0",
-   "16",
    "8",
-   "1"
+   "16"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "An odd power is symmetric about the origin, so the signed areas cancel and the value is 0.",
   "topic_tag": "odd function"
  },
@@ -4998,12 +4998,12 @@
   "difficulty": "easy",
   "question": "What is the average value of f(x) = x^2 on the interval from 0 to 3?",
   "options": [
+   "4.5",
    "1",
-   "3",
    "9",
-   "4.5"
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The integral is 9 and the length is 3, so the average is 3.",
   "topic_tag": "average value"
  },
@@ -5014,12 +5014,12 @@
   "difficulty": "easy",
   "question": "What is the integral of |x| from -3 to 3?",
   "options": [
-   "3",
-   "6",
    "9",
-   "4.5"
+   "4.5",
+   "6",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The graph is two triangles of base 3 and height 3, so the total area is 9.",
   "topic_tag": "absolute value"
  },
@@ -5031,11 +5031,11 @@
   "question": "If the integral of f from 0 to 3 equals 6, what is the integral of 4f over the same interval?",
   "options": [
    "1.5",
-   "6",
    "24",
+   "6",
    "10"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "A constant factor comes out, so the value is 4 times 6 = 24.",
   "topic_tag": "linearity"
  },
@@ -5046,9 +5046,9 @@
   "difficulty": "easy",
   "question": "If the integral of g from 0 to 2 is 3 and from 2 to 5 is 4, what is its integral from 0 to 5?",
   "options": [
-   "12",
-   "1",
    "0",
+   "2",
+   "1",
    "7"
   ],
   "answer_index": 3,
@@ -5062,12 +5062,12 @@
   "difficulty": "easy",
   "question": "What is the value of the integral of 2x + 1 from 0 to 4?",
   "options": [
-   "16",
-   "24",
+   "2",
    "20",
-   "9"
+   "9",
+   "16"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The antiderivative x^2 + x gives 16 + 4 = 20 at x = 4.",
   "topic_tag": "linear"
  },
@@ -5078,12 +5078,12 @@
   "difficulty": "medium",
   "question": "How much area lies under y = 2x^2 + 3 between 0 and 2?",
   "options": [
+   "21.33",
    "8",
    "11.33",
-   "21.33",
    "12.33"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The antiderivative is 2x^3/3 + 3x, which gives 5.333 + 6 = 11.33 at x = 2.",
   "topic_tag": "polynomial"
  },
@@ -5094,12 +5094,12 @@
   "difficulty": "medium",
   "question": "What is the integral of 3x^2 - 2x + 1 from 1 to 3?",
   "options": [
-   "20",
-   "40",
    "10",
-   "30"
+   "30",
+   "40",
+   "20"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The antiderivative x^3 - x^2 + x gives 21 at 3 and 1 at 1, so the value is 20.",
   "topic_tag": "polynomial"
  },
@@ -5110,12 +5110,12 @@
   "difficulty": "medium",
   "question": "Evaluate the integral of x^2 + 2x + 3 over the interval from 0 to 2?",
   "options": [
-   "13.67",
-   "12.67",
+   "8",
    "22.67",
-   "8"
+   "13.67",
+   "12.67"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The antiderivative x^3/3 + x^2 + 3x gives 2.667 + 4 + 6 = 12.67 at x = 2.",
   "topic_tag": "polynomial"
  },
@@ -5126,12 +5126,12 @@
   "difficulty": "medium",
   "question": "What is the integral of (2x + 1)^2 from 0 to 1?",
   "options": [
-   "8.667",
    "4.333",
-   "4.5",
-   "4"
+   "4",
+   "8.667",
+   "4.5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The antiderivative is (2x + 1)^3/6, so the value is (27 - 1)/6 = 4.333.",
   "topic_tag": "substitution"
  },
@@ -5159,11 +5159,11 @@
   "question": "Evaluate the integral of (x + 1)^3 on the interval 0 to 2?",
   "options": [
    "40",
-   "10",
    "26",
-   "20"
+   "20",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The antiderivative is (x + 1)^4/4, so the value is (81 - 1)/4 = 20.",
   "topic_tag": "substitution"
  },
@@ -5174,12 +5174,12 @@
   "difficulty": "medium",
   "question": "What is the integral of 1/(2x + 1) from 0 to 1?",
   "options": [
-   "1.549",
-   "0.5493",
+   "0",
    "1.099",
-   "0"
+   "1.549",
+   "0.5493"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The antiderivative is ln(2x + 1)/2, which gives ln(3)/2 = 0.5493.",
   "topic_tag": "logarithm"
  },
@@ -5190,12 +5190,12 @@
   "difficulty": "medium",
   "question": "Evaluate the integral of 1/(3x + 1) over the interval from 0 to 1?",
   "options": [
-   "0.4621",
-   "1.386",
    "0",
-   "1.462"
+   "1.462",
+   "1.386",
+   "0.4621"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The value is ln(4)/3 = 1.386/3 = 0.4621.",
   "topic_tag": "logarithm"
  },
@@ -5206,12 +5206,12 @@
   "difficulty": "medium",
   "question": "What area lies under y = 1/x between 1 and 5?",
   "options": [
+   "1.609",
    "2.609",
    "4",
-   "1.609",
    "0.2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The value is ln(5) - ln(1) = 1.609.",
   "topic_tag": "logarithm"
  },
@@ -5222,12 +5222,12 @@
   "difficulty": "medium",
   "question": "What is the integral of e^(2x) from 0 to 1?",
   "options": [
-   "12.78",
    "3.695",
-   "6.389",
-   "3.195"
+   "3.195",
+   "12.78",
+   "6.389"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The antiderivative is e^(2x)/2, which gives (7.389 - 1)/2 = 3.195.",
   "topic_tag": "exponential"
  },
@@ -5254,12 +5254,12 @@
   "difficulty": "medium",
   "question": "What is the area between y = x and y = x^2 on the interval from 0 to 1?",
   "options": [
-   "0",
+   "0.1667",
    "0.8333",
    "0.3333",
-   "0.1667"
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The difference integrates to 1/2 - 1/3 = 1/6 = 0.1667.",
   "topic_tag": "between curves"
  },
@@ -5271,11 +5271,11 @@
   "question": "What is the area enclosed by y = x^2 and the line y = 3x?",
   "options": [
    "5.5",
-   "13.5",
    "9",
-   "4.5"
+   "4.5",
+   "13.5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The curves meet at 0 and 3, and the integral of 3x - x^2 gives 27/6 = 4.5.",
   "topic_tag": "between curves"
  },
@@ -5286,12 +5286,12 @@
   "difficulty": "medium",
   "question": "What is the area enclosed by y = x^2 and y = 2x - x^2?",
   "options": [
-   "0.6667",
+   "0.16665",
+   "0.25",
    "0.3333",
-   "0.1667",
-   "0.25"
+   "0.1667"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The curves meet at 0 and 1, and the integral of 2x - 2x^2 is 1 - 2/3 = 0.3333.",
   "topic_tag": "between curves"
  },
@@ -5302,12 +5302,12 @@
   "difficulty": "medium",
   "question": "What is the average value of 1/(x + 1) on the interval from 0 to 2?",
   "options": [
-   "0.5493",
-   "0.3466",
    "0.3333",
-   "1.099"
+   "0.3466",
+   "0.27465",
+   "0.5493"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The integral ln(3) is divided by the length 2, giving 0.5493.",
   "topic_tag": "average value"
  },
@@ -5318,12 +5318,12 @@
   "difficulty": "medium",
   "question": "What is the integral of sin^2(x) from 0 to pi?",
   "options": [
-   "0.7854",
    "1.571",
+   "0.7855",
    "0",
-   "3.142"
+   "0.7854"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Since sin^2 is (1 - cos 2x)/2, the half period contributes pi/2 = 1.571.",
   "topic_tag": "trigonometric"
  },
@@ -5334,12 +5334,12 @@
   "difficulty": "hard",
   "question": "What is the integral of x e^(x^2) from 0 to 1?",
   "options": [
-   "0.8591",
-   "1.859",
    "1.718",
-   "0.5"
+   "0.8591",
+   "0.5",
+   "1.859"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "With u = x^2 the value is (e - 1)/2 = 0.8591.",
   "topic_tag": "substitution"
  },
@@ -5351,9 +5351,9 @@
   "question": "Evaluate the integral of x^2 ln(x) on the interval 1 to 2?",
   "options": [
    "1.071",
-   "6.695",
+   "2.232",
    "0.1111",
-   "2.232"
+   "6.695"
   ],
   "answer_index": 0,
   "explanation": "The antiderivative is x^3(3ln x - 1)/9, which gives 0.959 plus 1/9 = 1.071.",
@@ -5367,11 +5367,11 @@
   "question": "Split 1/((x + 1)(x + 2)) into partial fractions and integrate from 0 to 1. What value comes out?",
   "options": [
    "1.288",
-   "0.2877",
    "0.6931",
+   "0.2877",
    "0"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The difference of logarithms gives ln(2) - ln(3) + ln(2) = 0.2877.",
   "topic_tag": "partial fractions"
  },
@@ -5382,12 +5382,12 @@
   "difficulty": "hard",
   "question": "How much does 2/((x + 1)(x + 3)) accumulate from 0 to 1?",
   "options": [
-   "0.1823",
-   "0.6931",
    "0.4055",
+   "0.1823",
+   "0.20275",
    "0"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The split is 1/(x + 1) minus 1/(x + 3), which gives ln(1.5) = 0.4055.",
   "topic_tag": "partial fractions"
  },
@@ -5398,12 +5398,12 @@
   "difficulty": "hard",
   "question": "The curve y = sqrt(x) between 0 and 4 is rotated about the x-axis. What is the volume? Use pi = 3.14?",
   "options": [
+   "4",
    "16.75",
-   "6.28",
-   "50.24",
-   "25.12"
+   "25.12",
+   "6.28"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The disc method gives 3.14 times the integral of x, that is 3.14 times 8 = 25.12.",
   "topic_tag": "volume"
  },
@@ -5430,9 +5430,9 @@
   "difficulty": "hard",
   "question": "Evaluate the integral of x^2/sqrt(9 - x^2) on the interval 0 to 3, with pi = 3.14?",
   "options": [
-   "14.13",
    "2.355",
    "28.26",
+   "14.13",
    "7.065"
   ],
   "answer_index": 3,
@@ -5446,12 +5446,12 @@
   "difficulty": "hard",
   "question": "What is the integral of e^x sin(x) from 0 to pi?",
   "options": [
-   "1.417",
-   "13.07",
    "12.07",
-   "11.07"
+   "6.035",
+   "11.07",
+   "1.417"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The antiderivative e^x(sin x - cos x)/2 gives 11.57 plus 0.5, that is 12.07.",
   "topic_tag": "by parts"
  },
@@ -5462,12 +5462,12 @@
   "difficulty": "hard",
   "question": "What is the integral of x sqrt(x^2 + 1) from 0 to 1?",
   "options": [
-   "1.828",
-   "0.9428",
+   "1.219",
    "0.6095",
-   "1.219"
+   "1.828",
+   "0.9428"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The antiderivative is (x^2 + 1)^(3/2)/3, which gives (2.828 - 1)/3 = 0.6095.",
   "topic_tag": "substitution"
  },
@@ -5478,10 +5478,10 @@
   "difficulty": "easy",
   "question": "What is the area under y = x^2 between 0 and 3?",
   "options": [
-   "4.5",
+   "81",
    "27",
    "9",
-   "81"
+   "4.5"
   ],
   "answer_index": 2,
   "explanation": "Here x^3/3 at x = 3 gives 27/3 = 9.",
@@ -5494,12 +5494,12 @@
   "difficulty": "medium",
   "question": "Evaluate the integral of 1/x over the interval from 1 to 10?",
   "options": [
-   "9",
-   "0.1",
+   "3.303",
    "2.303",
-   "3.303"
+   "0.1",
+   "9"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The value is ln(10) - ln(1) = 2.303.",
   "topic_tag": "logarithm"
  },
@@ -5510,12 +5510,12 @@
   "difficulty": "easy",
   "question": "What is the area of the triangle bounded by y = 4x, the x-axis and x = 3?",
   "options": [
-   "36",
-   "18",
+   "12",
    "6",
-   "12"
+   "4",
+   "18"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The base is 3 and the height 12, so the area is 18.",
   "topic_tag": "triangle"
  },
@@ -5526,9 +5526,9 @@
   "difficulty": "easy",
   "question": "What is the average value of f(x) = x^2 on the interval from 0 to 6?",
   "options": [
+   "36",
    "18",
    "2",
-   "36",
    "12"
   ],
   "answer_index": 3,
@@ -5542,12 +5542,12 @@
   "difficulty": "medium",
   "question": "What is the integral of 1/(4x + 1) from 0 to 1?",
   "options": [
-   "0.4024",
-   "0",
+   "1.609",
    "1.402",
-   "1.609"
+   "0.4024",
+   "0"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The antiderivative is ln(4x + 1)/4, so the value is ln(5)/4 = 0.4024.",
   "topic_tag": "logarithm"
  },
@@ -5574,12 +5574,12 @@
   "difficulty": "medium",
   "question": "What is the area enclosed by y = x^2 and the line y = 6x?",
   "options": [
+   "72",
    "36",
    "108",
-   "72",
    "18"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The meeting points are 0 and 6, so the area is 216/6 = 36.",
   "topic_tag": "between curves"
  },
@@ -5590,12 +5590,12 @@
   "difficulty": "hard",
   "question": "What is the area enclosed by y = x^3 and y = 2x - x^3?",
   "options": [
-   "0.25",
-   "0.1",
    "0.2",
-   "0.5"
+   "0.1",
+   "0.5",
+   "0.25"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The curves meet at 0 and 1, and the integral of 2x - 2x^3 gives 1 - 0.5 = 0.5.",
   "topic_tag": "between curves"
  },
@@ -5606,12 +5606,12 @@
   "difficulty": "easy",
   "question": "What is the integral of 2x cos(x^2) from 0 to 1?",
   "options": [
+   "0.8415",
+   "0.42075",
    "0.4597",
-   "0.5403",
-   "1.841",
-   "0.8415"
+   "0.5403"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The integrand is the derivative of sin(x^2), so the value is sin(1) = 0.8415.",
   "topic_tag": "substitution"
  },
@@ -5622,7 +5622,7 @@
   "difficulty": "easy",
   "question": "What is the integral of 4x cos(2x^2) from 0 to 1?",
   "options": [
-   "1.416",
+   "0.45465",
    "0.9093",
    "0.4546",
    "0.4161"
@@ -5640,8 +5640,8 @@
   "options": [
    "0.4055",
    "0.8109",
-   "1.622",
-   "1.099"
+   "1.099",
+   "1.622"
   ],
   "answer_index": 1,
   "explanation": "The antiderivative is 2ln(x^2 + 2), so the value is 2(ln3 - ln2) = 0.8109.",
@@ -5654,12 +5654,12 @@
   "difficulty": "easy",
   "question": "What is the integral of 2x e^(x^2) from 0 to 1?",
   "options": [
-   "1.818",
-   "11.72",
    "1.718",
+   "11.72",
+   "1.818",
    "2.718"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The integrand is the derivative of e^(x^2), so the value is e - 1 = 1.718.",
   "topic_tag": "exponential"
  },
@@ -5670,12 +5670,12 @@
   "difficulty": "easy",
   "question": "What is the integral of 8x/sqrt(x^2 + 4) from 0 to 1?",
   "options": [
-   "2.236",
+   "1.889",
    "3.236",
    "0.4721",
-   "1.889"
+   "2.236"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The integrand is the derivative of 8sqrt(x^2 + 4), so the value is 8(sqrt5 - 2) = 1.889.",
   "topic_tag": "substitution"
  },
@@ -5686,12 +5686,12 @@
   "difficulty": "easy",
   "question": "What is the integral of 3x^2 + 2x from 0 to 1?",
   "options": [
-   "1",
-   "5",
+   "3",
    "2",
-   "3"
+   "1",
+   "5"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The antiderivative x^3 + x^2 gives 1 + 1 = 2 at x = 1.",
   "topic_tag": "polynomial"
  },
@@ -5702,12 +5702,12 @@
   "difficulty": "easy",
   "question": "Which method handles the integral of x ln(x) most directly?",
   "options": [
-   "long division",
    "partial fractions",
-   "integration by parts",
-   "trig substitution"
+   "long division",
+   "trig substitution",
+   "integration by parts"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The product of a polynomial and a logarithm calls for parts, differentiating the logarithm.",
   "topic_tag": "method choice"
  },
@@ -5718,12 +5718,12 @@
   "difficulty": "easy",
   "question": "Which method handles the integral of 1/((x + 1)(x + 2)) most directly?",
   "options": [
-   "integration by parts",
-   "substitution u = x + 1",
    "partial fractions",
-   "trigonometric substitution"
+   "integration by parts",
+   "trigonometric substitution",
+   "substitution u = x + 1"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A product of distinct linear factors in the denominator splits into partial fractions.",
   "topic_tag": "method choice"
  },
@@ -5735,11 +5735,11 @@
   "question": "Which method handles the integral of sqrt(9 - x^2) most directly?",
   "options": [
    "partial fractions",
+   "trig substitution",
    "long division",
-   "integration by parts",
-   "trig substitution"
+   "integration by parts"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The root of a difference of squares suggests x = 3 sin(t).",
   "topic_tag": "method choice"
  },
@@ -5750,12 +5750,12 @@
   "difficulty": "easy",
   "question": "Which method handles the integral of x e^(x^2) most directly?",
   "options": [
-   "integration by parts",
-   "trig sub",
    "substitution u = x^2",
-   "partial fractions"
+   "integration by parts",
+   "partial fractions",
+   "trig sub"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The factor x is half the derivative of x^2, so a substitution removes the exponent.",
   "topic_tag": "method choice"
  },
@@ -5766,12 +5766,12 @@
   "difficulty": "easy",
   "question": "What is the integral of (2x + 1)^3 from 0 to 1?",
   "options": [
-   "8",
-   "16",
    "40",
-   "10"
+   "16",
+   "10",
+   "8"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The antiderivative is (2x + 1)^4/8, so the value is (81 - 1)/8 = 10.",
   "topic_tag": "substitution"
  },
@@ -5782,10 +5782,10 @@
   "difficulty": "easy",
   "question": "What is the integral of x/(x^2 + 7) from 0 to 1?",
   "options": [
-   "0.1335",
+   "0.07143",
    "0.06677",
    "1.04",
-   "0.07143"
+   "0.1335"
   ],
   "answer_index": 1,
   "explanation": "The integrand is half the derivative of ln(x^2 + 7), so the value is (ln8 - ln7)/2 = 0.06677.",
@@ -5798,12 +5798,12 @@
   "difficulty": "easy",
   "question": "Evaluate the integral of 4x e^(x^2) on the interval from 0 to 2?",
   "options": [
-   "214.4",
    "53.6",
-   "218.4",
-   "107.2"
+   "107.2",
+   "214.4",
+   "218.4"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The integrand is twice the derivative of e^(x^2), so the value is 2(e^4 - 1) = 107.2.",
   "topic_tag": "exponential"
  },
@@ -5814,8 +5814,8 @@
   "difficulty": "easy",
   "question": "What is the integral of cos(x)/(1 + sin x) from 0 to 1?",
   "options": [
-   "1.841",
    "0.451",
+   "1.841",
    "0.6106",
    "0.8415"
   ],
@@ -5830,12 +5830,12 @@
   "difficulty": "easy",
   "question": "Find the area under y = 1/(x + 1) from x = 0 to x = 2?",
   "options": [
+   "1",
    "1.099",
    "0.5",
-   "2.099",
    "0.6931"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The value is ln(3) - ln(1) = 1.099.",
   "topic_tag": "logarithm"
  },
@@ -5846,9 +5846,9 @@
   "difficulty": "easy",
   "question": "Compute the area under y = 1/(x + 2) between x = 0 and x = 3?",
   "options": [
+   "1.099",
    "1.609",
    "0.3",
-   "1.099",
    "0.9163"
   ],
   "answer_index": 3,
@@ -5862,12 +5862,12 @@
   "difficulty": "easy",
   "question": "What is the integral of 1/(x + 4) from 0 to 4?",
   "options": [
-   "0.6931",
    "1.386",
-   "0.125",
-   "2.079"
+   "0.34655",
+   "0.6931",
+   "0.125"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The value is ln(8) - ln(4) = ln(2) = 0.6931.",
   "topic_tag": "logarithm"
  },
@@ -5894,12 +5894,12 @@
   "difficulty": "medium",
   "question": "Find the value of the integral of x ln(x) between 1 and e?",
   "options": [
-   "3.097",
    "1.847",
-   "5.792",
-   "2.097"
+   "2.097",
+   "3.097",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The antiderivative x^2(2ln x - 1)/4 gives 1.847 plus 0.25 = 2.097.",
   "topic_tag": "logarithmic parts"
  },
@@ -5910,12 +5910,12 @@
   "difficulty": "medium",
   "question": "Evaluate the integral of x ln(x) on the interval 1 to e^2?",
   "options": [
-   "82.4",
+   "41.2",
    "68.5",
-   "13.65",
-   "41.2"
+   "1",
+   "13.65"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The antiderivative gives 54.6 times 0.75 plus 0.25, that is 41.2.",
   "topic_tag": "logarithmic parts"
  },
@@ -5927,11 +5927,11 @@
   "question": "What is the integral of e^x sin(x) from 0 to pi/2?",
   "options": [
    "0.5",
+   "2.405",
    "2.905",
-   "1.905",
-   "2.405"
+   "1.905"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The antiderivative e^x(sin x - cos x)/2 gives 2.405 plus 0.5 = 2.905.",
   "topic_tag": "cyclic parts"
  },
@@ -5942,12 +5942,12 @@
   "difficulty": "medium",
   "question": "What is the integral of e^x cos(x) from 0 to pi/2?",
   "options": [
-   "1.905",
    "0.5",
-   "2.405",
-   "2.905"
+   "1.905",
+   "0.9525",
+   "2.405"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The antiderivative e^x(sin x + cos x)/2 gives 2.405 minus 0.5 = 1.905.",
   "topic_tag": "cyclic parts"
  },
@@ -5958,12 +5958,12 @@
   "difficulty": "medium",
   "question": "What is the integral of x e^(2x) from 0 to 1?",
   "options": [
-   "4.195",
-   "3.695",
+   "2.097",
+   "2",
    "1.847",
-   "2.097"
+   "3.695"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The antiderivative e^(2x)(2x - 1)/4 gives 1.847 plus 0.25 = 2.097.",
   "topic_tag": "by parts"
  },
@@ -5974,12 +5974,12 @@
   "difficulty": "medium",
   "question": "What is the integral of x e^x from 0 to 2?",
   "options": [
-   "8.389",
-   "14.78",
+   "9.389",
+   "2",
    "7.389",
-   "9.389"
+   "8.389"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The antiderivative e^x(x - 1) gives 7.389 plus 1 = 8.389.",
   "topic_tag": "by parts"
  },
@@ -5990,12 +5990,12 @@
   "difficulty": "medium",
   "question": "What is the integral of 3/((x + 1)(x + 4)) from 0 to 1?",
   "options": [
-   "1.386",
-   "0.9163",
    "0.47",
+   "0.9163",
+   "1.386",
    "0.7"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The split is 1/(x + 1) minus 1/(x + 4), which gives 1.386 - 0.916 = 0.47.",
   "topic_tag": "partial fractions"
  },
@@ -6006,12 +6006,12 @@
   "difficulty": "medium",
   "question": "Using the arctangent antiderivative, what is the integral of 1/(x^2 + 1) from 0 to 1?",
   "options": [
-   "0.7854",
-   "1.571",
+   "0.3927",
    "1.107",
+   "0.7854",
    "0.5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The antiderivative is arctan(x), which gives pi/4 = 0.7854.",
   "topic_tag": "inverse tangent"
  },
@@ -6022,9 +6022,9 @@
   "difficulty": "medium",
   "question": "What is the integral of 1/(x^2 + 4) from 0 to 2?",
   "options": [
-   "0.25",
+   "0.19635",
    "0.7854",
-   "1.107",
+   "0.25",
    "0.3927"
   ],
   "answer_index": 3,
@@ -6038,12 +6038,12 @@
   "difficulty": "medium",
   "question": "What is the area under y = x sqrt(x^2 + 3) from 0 to 1?",
   "options": [
-   "2.667",
    "0.9346",
-   "1.869",
-   "2.804"
+   "2.667",
+   "2.804",
+   "1.869"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The antiderivative is (x^2 + 3)^(3/2)/3, which gives (8 - 5.196)/3 = 0.9346.",
   "topic_tag": "substitution"
  },
@@ -6054,12 +6054,12 @@
   "difficulty": "medium",
   "question": "Compute the area under y = x sqrt(x^2 + 2) between 0 and 1?",
   "options": [
-   "2.368",
    "1.578",
-   "0.7892",
-   "1.732"
+   "1.732",
+   "2.368",
+   "0.7892"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The value is (5.196 - 2.828)/3 = 0.7892.",
   "topic_tag": "substitution"
  },
@@ -6070,12 +6070,12 @@
   "difficulty": "medium",
   "question": "How much does sin^2(x) accumulate between 0 and 2 pi?",
   "options": [
-   "1.571",
-   "0",
    "3.142",
-   "6.283"
+   "2",
+   "1.571",
+   "0"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each interval of length pi contributes pi/2, so two of them give pi = 3.142.",
   "topic_tag": "trigonometric"
  },
@@ -6086,12 +6086,12 @@
   "difficulty": "medium",
   "question": "How much area lies under y = sin^2(x) between 0 and 3 pi?",
   "options": [
-   "2.356",
+   "0",
+   "2",
    "4.712",
-   "9.425",
-   "0"
+   "2.356"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Three half periods give 3 pi/2 = 4.712.",
   "topic_tag": "trigonometric"
  },
@@ -6102,12 +6102,12 @@
   "difficulty": "medium",
   "question": "What is the integral of sqrt(4 - x^2) from 0 to 2? Use pi = 3.14?",
   "options": [
-   "3.14",
+   "12.56",
    "6.28",
    "4.14",
-   "12.56"
+   "3.14"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The region is a quarter disc of radius 2, so its area is 3.14 times 4/4 = 3.14.",
   "topic_tag": "geometry"
  },
@@ -6118,10 +6118,10 @@
   "difficulty": "medium",
   "question": "What is the integral of tan(x) from 0 to pi/4?",
   "options": [
-   "0.6931",
+   "1",
    "0.3466",
    "0.7071",
-   "1"
+   "0.6931"
   ],
   "answer_index": 1,
   "explanation": "The antiderivative is -ln(cos x), which gives 0.3466 at pi/4.",
@@ -6135,11 +6135,11 @@
   "question": "What is the integral of ln(x) from 1 to 2?",
   "options": [
    "0.5",
-   "1.386",
+   "0.3863",
    "0.6931",
-   "0.3863"
+   "1.386"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The antiderivative x ln(x) - x gives 1.386 - 2 plus 1, that is 0.3863.",
   "topic_tag": "logarithm parts"
  },
@@ -6152,10 +6152,10 @@
   "options": [
    "0.5",
    "1.718",
-   "0.7183",
-   "2.718"
+   "0.35915",
+   "0.7183"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Two integrations by parts give e^x(x^2 - 2x + 2), which is e - 2 = 0.7183 at x = 1.",
   "topic_tag": "by parts"
  },
@@ -6166,12 +6166,12 @@
   "difficulty": "hard",
   "question": "What is the integral of x^3 e^(x^2) from 0 to 1?",
   "options": [
+   "0.5",
    "1.5",
    "0",
-   "0.5",
-   "1.718"
+   "0.25"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "With u = x^2 the integral becomes half of the integral of u e^u, which gives 0.5.",
   "topic_tag": "substitution"
  },
@@ -6182,12 +6182,12 @@
   "difficulty": "hard",
   "question": "Find the value of the integral of (ln x)^2 between 1 and e?",
   "options": [
+   "0.35915",
+   "0.3863",
    "0.7183",
-   "1.718",
-   "2.718",
-   "0.3863"
+   "1.718"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The antiderivative x((ln x)^2 - 2ln x + 2) gives e - 2 = 0.7183.",
   "topic_tag": "by parts"
  },
@@ -6199,9 +6199,9 @@
   "question": "After dividing x^2 by x + 1, what is the integral from 0 to 1?",
   "options": [
    "0.193",
-   "0.6931",
    "0.5",
-   "1.193"
+   "1.193",
+   "0.6931"
   ],
   "answer_index": 0,
   "explanation": "Dividing first gives x - 1 + 1/(x + 1), whose integral is 0.5 - 1 + 0.693 = 0.193.",
@@ -6214,12 +6214,12 @@
   "difficulty": "hard",
   "question": "What is the integral of 1/(x^2 + 2x + 2) from 0 to 1?",
   "options": [
-   "0.215",
+   "0.4636",
+   "0.161",
    "0.322",
-   "0.7854",
-   "0.4636"
+   "0.215"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The denominator is (x + 1)^2 + 1, so the value is arctan(2) - arctan(1) = 0.322.",
   "topic_tag": "completing the square"
  },
@@ -6230,12 +6230,12 @@
   "difficulty": "hard",
   "question": "What is the integral of x cos(x) from 0 to pi/2?",
   "options": [
-   "1",
-   "0.5708",
+   "0.2854",
    "0.4292",
-   "1.571"
+   "1",
+   "0.5708"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The antiderivative x sin(x) + cos(x) gives 1.571 minus 1, that is 0.5708.",
   "topic_tag": "by parts"
  },
@@ -6246,12 +6246,12 @@
   "difficulty": "hard",
   "question": "What is the integral of 1/(1 + 4x^2) from 0 to 0.5?",
   "options": [
-   "0.3927",
-   "0.7854",
    "0.5",
+   "0.19635",
+   "0.3927",
    "0.1963"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "With u = 2x the value is half of arctan(1), that is 0.3927.",
   "topic_tag": "inverse tangent"
  },
@@ -6262,12 +6262,12 @@
   "difficulty": "hard",
   "question": "With u = ln(x), what is the integral of ln(x)/x from 1 to e?",
   "options": [
-   "1",
    "0.5",
    "0.7183",
-   "1.718"
+   "1.718",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "With u = ln(x) the integral is the integral of u du, which gives 1/2.",
   "topic_tag": "substitution"
  },
@@ -6278,12 +6278,12 @@
   "difficulty": "hard",
   "question": "What is the integral of sec^2(x) from 0 to pi/4?",
   "options": [
+   "0.5",
    "0.7854",
-   "0.7071",
-   "1.414",
-   "1"
+   "1",
+   "0.7071"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The antiderivative is tan(x), which equals 1 at pi/4.",
   "topic_tag": "trigonometric"
  },
@@ -6294,7 +6294,7 @@
   "difficulty": "easy",
   "question": "What is the integral of 6x cos(3x^2) from 0 to 1?",
   "options": [
-   "1.99",
+   "0.07055",
    "0.99",
    "0.1411",
    "0.04704"
@@ -6310,12 +6310,12 @@
   "difficulty": "easy",
   "question": "What is the integral of 6x/(x^2 + 3) from 0 to 1?",
   "options": [
-   "0.863",
-   "2.588",
    "0.2877",
-   "1.386"
+   "0.4315",
+   "1.386",
+   "0.863"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The antiderivative is 3ln(x^2 + 3), so the value is 3(ln4 - ln3) = 3(0.2877) = 0.863.",
   "topic_tag": "logarithmic"
  },
@@ -6326,12 +6326,12 @@
   "difficulty": "easy",
   "question": "What is the integral of 2x e^(x^2) from 0 to 2?",
   "options": [
-   "107.2",
-   "53.6",
+   "63.6",
    "26.8",
-   "63.6"
+   "53.6",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The value is e^4 - 1 = 54.6 - 1 = 53.6.",
   "topic_tag": "exponential"
  },
@@ -6342,12 +6342,12 @@
   "difficulty": "medium",
   "question": "What is the integral of 6x/sqrt(x^2 + 9) from 0 to 1?",
   "options": [
-   "3.162",
    "0.9737",
+   "1.947",
    "0.3246",
-   "1.947"
+   "0.48685"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The antiderivative is 6sqrt(x^2 + 9), so the value is 6(3.162 - 3) = 0.9737.",
   "topic_tag": "substitution"
  },
@@ -6358,12 +6358,12 @@
   "difficulty": "hard",
   "question": "What is the integral of x/(x^2 + 4) from 0 to 2?",
   "options": [
-   "0.3466",
-   "0.1733",
    "0.5",
-   "0.6931"
+   "0.3466",
+   "0.03466",
+   "0.1733"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The value is half of ln(8) - ln(4), that is 0.5 ln(2) = 0.3466.",
   "topic_tag": "logarithmic"
  },
@@ -6374,12 +6374,12 @@
   "difficulty": "medium",
   "question": "What is the integral of x^2 ln(x) from 1 to 4?",
   "options": [
-   "22.57",
    "2.232",
-   "0.1111",
-   "6.695"
+   "22.57",
+   "6.695",
+   "0.1111"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The value is 64(3ln4 - 1)/9 plus 1/9, that is 22.46 + 0.111 = 22.57.",
   "topic_tag": "by parts"
  },
@@ -6390,12 +6390,12 @@
   "difficulty": "medium",
   "question": "What is the integral of sqrt(9 - x^2) from 0 to 3? Use pi = 3.14?",
   "options": [
-   "7.065",
-   "28.26",
+   "2",
+   "14.13",
    "4.71",
-   "14.13"
+   "7.065"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A quarter disc of radius 3 has area 3.14 times 9/4 = 7.065.",
   "topic_tag": "geometry"
  },
@@ -6406,12 +6406,12 @@
   "difficulty": "easy",
   "question": "What is the limit of the sequence (6n + 5)/(3n + 1) as n grows without bound?",
   "options": [
+   "2",
    "0.5",
    "3",
-   "5",
-   "2"
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Dividing top and bottom by n leaves 6/3 = 2, since the constants vanish.",
   "topic_tag": "sequence limit"
  },
@@ -6423,11 +6423,11 @@
   "question": "As n grows without bound, what value does (8n - 3)/(2n + 7) approach?",
   "options": [
    "0.25",
-   "0",
    "4",
+   "0",
    "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The ratio of the leading coefficients is 8/2 = 4.",
   "topic_tag": "sequence limit"
  },
@@ -6438,12 +6438,12 @@
   "difficulty": "easy",
   "question": "What is the limit of the sequence 5/n^2 as n grows without bound?",
   "options": [
-   "0.5",
-   "1",
    "5",
-   "0"
+   "1",
+   "0",
+   "0.5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The denominator grows without bound, so the fraction shrinks to 0.",
   "topic_tag": "sequence limit"
  },
@@ -6454,12 +6454,12 @@
   "difficulty": "easy",
   "question": "What is the sum of the infinite geometric series with first term 8 and ratio 0.5?",
   "options": [
-   "17",
    "4",
-   "5.333",
-   "16"
+   "16",
+   "8",
+   "5.333"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The sum is a/(1 - r) = 8/0.5 = 16.",
   "topic_tag": "geometric series"
  },
@@ -6470,12 +6470,12 @@
   "difficulty": "easy",
   "question": "A geometric series starts at 16 with each term a quarter of the one before it. What is its total?",
   "options": [
-   "64",
    "12",
-   "12.8",
-   "21.33"
+   "16",
+   "21.33",
+   "12.8"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The sum is 16/(1 - 0.25) = 16/0.75 = 21.33.",
   "topic_tag": "geometric series"
  },
@@ -6487,11 +6487,11 @@
   "question": "What is the sum of the infinite geometric series with first term 9 and ratio one third?",
   "options": [
    "6",
-   "6.75",
-   "27",
-   "13.5"
+   "9",
+   "13.5",
+   "6.75"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The sum is 9 divided by two thirds, which is 13.5.",
   "topic_tag": "geometric series"
  },
@@ -6504,8 +6504,8 @@
   "options": [
    "35",
    "39",
-   "43",
-   "12"
+   "12",
+   "3"
   ],
   "answer_index": 1,
   "explanation": "The tenth term is 3 + 9 times 4 = 39.",
@@ -6518,7 +6518,7 @@
   "difficulty": "easy",
   "question": "For the arithmetic sequence with first term 5 and common difference 2, what is the tenth term?",
   "options": [
-   "46",
+   "5",
    "23",
    "11.5",
    "10"
@@ -6534,12 +6534,12 @@
   "difficulty": "easy",
   "question": "What is the sum of the first 5 positive integers?",
   "options": [
-   "25",
+   "15",
    "10",
-   "30",
-   "15"
+   "5",
+   "25"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Pairing the ends gives 5 times 6 divided by 2, which is 15.",
   "topic_tag": "sum"
  },
@@ -6582,12 +6582,12 @@
   "difficulty": "easy",
   "question": "What is the verdict for the series of 1/n?",
   "options": [
-   "terms fail to shrink",
-   "it converges",
    "it diverges",
+   "it converges",
+   "terms fail to shrink",
    "it oscillates"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The harmonic series sits exactly at p = 1, where the p-series diverges.",
   "topic_tag": "p series"
  },
@@ -6601,7 +6601,7 @@
    "0.1667",
    "0.3333",
    "0.5",
-   "2"
+   "0.25"
   ],
   "answer_index": 2,
   "explanation": "The coefficient of x^k is 1/k!, so the coefficient of x^2 is 1/2 = 0.5.",
@@ -6614,12 +6614,12 @@
   "difficulty": "easy",
   "question": "In the expansion of e^x about zero, what coefficient stands in front of x^5?",
   "options": [
+   "0.0041665",
    "0.1667",
-   "0.008333",
    "0.001389",
-   "120"
+   "0.008333"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The coefficient is 1/5! = 1/120 = 0.008333.",
   "topic_tag": "maclaurin"
  },
@@ -6630,7 +6630,7 @@
   "difficulty": "easy",
   "question": "What is the sum of 1/(k(k + 1)) for k from 1 to 5?",
   "options": [
-   "1.833",
+   "0.41665",
    "0.8333",
    "0.7143",
    "0.1667"
@@ -6646,12 +6646,12 @@
   "difficulty": "easy",
   "question": "What is the sum of 1/2^n for n from 1 to infinity?",
   "options": [
+   "1",
    "0.5",
-   "11",
-   "2",
-   "1"
+   "0.1",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The first term is 1/2 and the ratio is 1/2, so the sum is 1.",
   "topic_tag": "geometric series"
  },
@@ -6662,10 +6662,10 @@
   "difficulty": "easy",
   "question": "What is the limit of n/2^n as n grows without bound?",
   "options": [
+   "1",
    "0.5",
-   "2",
    "0",
-   "1"
+   "2"
   ],
   "answer_index": 2,
   "explanation": "The exponential in the denominator outgrows the numerator, so the ratio tends to 0.",
@@ -6678,12 +6678,12 @@
   "difficulty": "medium",
   "question": "What is the sum of the infinite geometric series with first term 12 and ratio -0.5?",
   "options": [
-   "24",
    "18",
+   "8",
    "0",
-   "8"
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The sum is 12 divided by 1.5, which is 8.",
   "topic_tag": "geometric series"
  },
@@ -6697,7 +6697,7 @@
    "0",
    "4.5",
    "8",
-   "9"
+   "1"
   ],
   "answer_index": 1,
   "explanation": "Here 6 divided by 4/3 gives 4.5.",
@@ -6710,12 +6710,12 @@
   "difficulty": "medium",
   "question": "What does the alternating series test say about the terms (-1)^n/n?",
   "options": [
-   "it converges slowly",
-   "it diverges",
    "it converges",
-   "no verdict"
+   "it converges slowly",
+   "no verdict",
+   "it diverges"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The terms shrink to 0 and alternate in sign, so the series converges.",
   "topic_tag": "alternating"
  },
@@ -6727,9 +6727,9 @@
   "question": "What is the verdict for the alternating terms (-1)^n/n^2?",
   "options": [
    "it converges",
-   "it converges slowly",
+   "it diverges",
    "no verdict",
-   "it diverges"
+   "it converges slowly"
   ],
   "answer_index": 0,
   "explanation": "Shrinking terms with alternating signs satisfy the test, so the series converges.",
@@ -6743,8 +6743,8 @@
   "question": "What does the ratio test say about the series with terms 2^n/n!?",
   "options": [
    "it converges slowly",
-   "no verdict",
    "it diverges",
+   "no verdict",
    "it converges"
   ],
   "answer_index": 3,
@@ -6758,12 +6758,12 @@
   "difficulty": "medium",
   "question": "Apply the ratio test to the terms 3^n/n!. What is the verdict?",
   "options": [
-   "it converges slowly",
    "it converges",
+   "no verdict",
    "it diverges",
-   "no verdict"
+   "it converges slowly"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The ratio tends to 3/n, hence to 0, so the series converges.",
   "topic_tag": "ratio test"
  },
@@ -6774,12 +6774,12 @@
   "difficulty": "medium",
   "question": "Sum 1/(k(k + 1)) from k = 1 up to k = 12. What total comes out?",
   "options": [
-   "0.9231",
    "0.8571",
-   "1.923",
+   "0.9231",
+   "0.46155",
    "0.0769"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The remainder is 1/13, so the sum is 12/13 = 0.9231.",
   "topic_tag": "telescoping"
  },
@@ -6792,8 +6792,8 @@
   "options": [
    "2",
    "1",
-   "0.5",
-   "4"
+   "0.2",
+   "0.5"
   ],
   "answer_index": 0,
   "explanation": "The ratio of successive coefficients is 1/2, so the radius is its reciprocal 2.",
@@ -6806,9 +6806,9 @@
   "difficulty": "medium",
   "question": "For the power series whose terms are x^n/4^n, what is the radius of convergence?",
   "options": [
-   "0.25",
    "1",
-   "16",
+   "0.25",
+   "2",
    "4"
   ],
   "answer_index": 3,
@@ -6822,12 +6822,12 @@
   "difficulty": "medium",
   "question": "What is the sum of 1/(n^2 + 3n + 2) over n from 1 to infinity?",
   "options": [
-   "1.5",
-   "0.5",
+   "0",
    "1",
-   "0"
+   "0.5",
+   "0.25"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The denominator factors as (n + 1)(n + 2), and the telescoping total is 1/2.",
   "topic_tag": "telescoping"
  },
@@ -6838,12 +6838,12 @@
   "difficulty": "medium",
   "question": "The terms 1/(n^2 + 5n + 4) are added over all n from 1 upward. What is the sum?",
   "options": [
-   "0.3611",
+   "0.25",
    "0",
-   "0.7222",
-   "0.25"
+   "0.18055",
+   "0.3611"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The factors are (n + 1)(n + 4), giving a third of 13/12 = 0.3611.",
   "topic_tag": "telescoping"
  },
@@ -6854,12 +6854,12 @@
   "difficulty": "medium",
   "question": "What is the coefficient of x^3 in the Maclaurin series of x^2 e^x?",
   "options": [
+   "0.1667",
    "1",
-   "0.008333",
    "0.5",
-   "0.1667"
+   "0.008333"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Multiplying by x^2 shifts the index, so the coefficient of x^3 is 1/1! = 1.",
   "topic_tag": "maclaurin"
  },
@@ -6870,12 +6870,12 @@
   "difficulty": "medium",
   "question": "Which test settles the series with terms 1/n^2 most directly?",
   "options": [
+   "the alternating test",
    "the ratio test",
    "the root test",
-   "the p-test",
-   "the alternating test"
+   "the p-test"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The general term is a pure power of n, which is exactly what the p-test covers.",
   "topic_tag": "test choice"
  },
@@ -6888,10 +6888,10 @@
   "options": [
    "the alternating test",
    "the root test",
-   "the ratio test",
-   "the p-test"
+   "the p-test",
+   "the ratio test"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A factorial over a power is handled by comparing consecutive terms.",
   "topic_tag": "test choice"
  },
@@ -6904,7 +6904,7 @@
   "options": [
    "0.5",
    "1",
-   "2.718",
+   "0.1",
    "0"
   ],
   "answer_index": 1,
@@ -6918,12 +6918,12 @@
   "difficulty": "hard",
   "question": "What is the sum of 1/(n(n + 2)) over n from 1 to infinity?",
   "options": [
+   "0.5",
    "0.75",
-   "1.5",
    "1",
-   "0.5"
+   "0.375"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Each term is half the difference of two reciprocals, and the total is half of 1.5 = 0.75.",
   "topic_tag": "telescoping"
  },
@@ -6934,12 +6934,12 @@
   "difficulty": "hard",
   "question": "What does the integral test say about the series with terms 1/(n ln n)?",
   "options": [
-   "it diverges",
    "it converges slowly",
-   "it converges",
-   "the test fails"
+   "the test fails",
+   "it diverges",
+   "it converges"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The integral of 1/(x ln x) is ln(ln x), which grows without bound, so the series diverges.",
   "topic_tag": "integral test"
  },
@@ -6950,8 +6950,8 @@
   "difficulty": "hard",
   "question": "In the Maclaurin series of cos(x), what is the coefficient of x^2?",
   "options": [
-   "0.1667",
    "-0.1667",
+   "0.1667",
    "0.5",
    "-0.5"
   ],
@@ -6969,7 +6969,7 @@
    "0",
    "0.1667",
    "0.5",
-   "1"
+   "0.25"
   ],
   "answer_index": 2,
   "explanation": "Writing -x^2 as u, the x^4 term comes from u^2/2, so the coefficient is 0.5.",
@@ -6982,12 +6982,12 @@
   "difficulty": "hard",
   "question": "What is the sum of 1/((2n - 1)(2n + 1)) over n from 1 to infinity?",
   "options": [
-   "1",
    "0.5",
-   "0.25",
-   "2"
+   "1",
+   "0.05",
+   "0.25"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Each term is half the difference of neighbouring odd reciprocals, and the total is 0.5.",
   "topic_tag": "telescoping"
  },
@@ -6998,12 +6998,12 @@
   "difficulty": "hard",
   "question": "What does the ratio test say about the series with terms 1/n!?",
   "options": [
-   "it diverges",
-   "it converges slowly",
    "it converges",
-   "no verdict"
+   "it converges slowly",
+   "no verdict",
+   "it diverges"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The ratio is 1/(n + 1), which tends to 0, so the series converges.",
   "topic_tag": "ratio test"
  },
@@ -7014,12 +7014,12 @@
   "difficulty": "hard",
   "question": "What is the limit of (1 + 1/n)^n as n grows without bound?",
   "options": [
-   "1",
-   "2.718",
    "2",
-   "3.142"
+   "1",
+   "1.359",
+   "2.718"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "This is the standard limit that defines e, about 2.718.",
   "topic_tag": "sequence limit"
  },
@@ -7030,12 +7030,12 @@
   "difficulty": "hard",
   "question": "The terms n/2^n are summed from n = 1 upward. What is the total?",
   "options": [
-   "0.5",
    "2",
    "1",
-   "4"
+   "0.2",
+   "0.5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "For a geometric-type sum the total is r/(1 - r)^2 with r = 1/2, which gives 2.",
   "topic_tag": "series sum"
  },
@@ -7046,12 +7046,12 @@
   "difficulty": "hard",
   "question": "What happens to the harmonic series, the sum of 1/n?",
   "options": [
-   "it converges to 1",
-   "it oscillates",
+   "it converges to 2",
    "it diverges",
-   "it converges to 2"
+   "it converges to 1",
+   "it oscillates"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The terms shrink too slowly; the partial sums grow without bound.",
   "topic_tag": "p series"
  },
@@ -7063,8 +7063,8 @@
   "question": "What is the limit of the sequence 7/n^3 as n grows without bound?",
   "options": [
    "0",
-   "7",
    "1",
+   "7",
    "0.5"
   ],
   "answer_index": 0,
@@ -7079,11 +7079,11 @@
   "question": "What is the sum of the infinite geometric series with first term 4 and ratio 0.5?",
   "options": [
    "2.667",
+   "2",
    "8",
-   "9",
-   "2"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Here 4 divided by 0.5 gives 8.",
   "topic_tag": "geometric series"
  },
@@ -7094,10 +7094,10 @@
   "difficulty": "easy",
   "question": "In the Maclaurin series of e^x, what is the coefficient of x^3?",
   "options": [
-   "6",
+   "0.25",
    "0.1667",
-   "0.5",
-   "0.25"
+   "6",
+   "0.5"
   ],
   "answer_index": 1,
   "explanation": "Here 1/3! = 1/6 = 0.1667.",
@@ -7110,12 +7110,12 @@
   "difficulty": "medium",
   "question": "What is the sum of 1/(k(k + 1)) for k from 1 to 9?",
   "options": [
+   "0.45",
+   "0.1",
    "0.9",
-   "1.9",
-   "0.8182",
-   "0.1"
+   "0.8182"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The telescoping leaves 1 - 1/10 = 0.9.",
   "topic_tag": "telescoping"
  },
@@ -7126,12 +7126,12 @@
   "difficulty": "medium",
   "question": "What is the limit of n/5^n as n grows without bound?",
   "options": [
-   "0",
    "5",
    "0.2",
+   "0",
    "1"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Exponential growth in the denominator wins, so the limit is 0.",
   "topic_tag": "sequence limit"
  },
@@ -7142,12 +7142,12 @@
   "difficulty": "medium",
   "question": "What is the sum of the infinite geometric series with first term 8 and ratio -0.25?",
   "options": [
-   "10.67",
-   "10",
+   "0.25",
+   "6.4",
    "0",
-   "6.4"
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The sum is 8 divided by 1.25, which is 6.4.",
   "topic_tag": "geometric series"
  },
@@ -7160,8 +7160,8 @@
   "options": [
    "3",
    "1",
-   "0.3333",
-   "9"
+   "1.5",
+   "0.3333"
   ],
   "answer_index": 0,
   "explanation": "The radius is the reciprocal of 1/3, which is 3.",
@@ -7174,12 +7174,12 @@
   "difficulty": "medium",
   "question": "What is the sum of 1/(n^2 + 4n + 3) over n from 1 to infinity?",
   "options": [
-   "0.4167",
-   "0.3333",
    "0",
-   "0.8333"
+   "0.4167",
+   "0.20835",
+   "0.3333"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The factors are (n + 1)(n + 3), and the total is half of 5/6 = 0.4167.",
   "topic_tag": "telescoping"
  },
@@ -7207,11 +7207,11 @@
   "question": "For f(x, y) = 2x^2 y + 3xy^2 + 1, what is the partial derivative with respect to x at (1, 2)?",
   "options": [
    "14",
+   "20",
    "16",
-   "10",
-   "20"
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Treating y as a constant gives 4xy + 3y^2, which is 8 + 12 = 20 at (1, 2).",
   "topic_tag": "partial x"
  },
@@ -7222,12 +7222,12 @@
   "difficulty": "easy",
   "question": "What is f_x(2, 1) for f(x, y) = 3x^2 y - xy^2 + 2?",
   "options": [
-   "8",
    "11",
-   "10",
-   "12"
+   "2",
+   "8",
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The x-derivative is 6xy - y^2, which is 12 - 1 = 11 at (2, 1).",
   "topic_tag": "partial x"
  },
@@ -7238,10 +7238,10 @@
   "difficulty": "easy",
   "question": "For f(x, y) = x^2 y + 4xy^2 + 5, what is the partial derivative with respect to x at (2, 3)?",
   "options": [
-   "16",
-   "84",
+   "52",
+   "2",
    "48",
-   "52"
+   "16"
   ],
   "answer_index": 2,
   "explanation": "Here f_x = 2xy + 4y^2, which is 12 + 36 = 48 at (2, 3).",
@@ -7254,12 +7254,12 @@
   "difficulty": "easy",
   "question": "What is f_x(3, 1) for f(x, y) = 2x^2 y + 2xy^2?",
   "options": [
-   "15",
    "14",
+   "30",
    "24",
-   "30"
+   "15"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The derivative 4xy + 2y^2 gives 12 + 2 = 14 at (3, 1).",
   "topic_tag": "partial x"
  },
@@ -7270,12 +7270,12 @@
   "difficulty": "easy",
   "question": "If z = 2x + y, what is the total differential dz where dx = 1 and dy = 1?",
   "options": [
-   "2",
-   "1",
+   "3",
    "4",
-   "3"
+   "2",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The total differential is 2dx + dy, which is 2 + 1 = 3.",
   "topic_tag": "differential"
  },
@@ -7286,12 +7286,12 @@
   "difficulty": "easy",
   "question": "If z = 3x + 2y, what is dz where dx = 1 and dy = 1?",
   "options": [
-   "8",
-   "6",
    "1",
-   "5"
+   "5",
+   "6",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Here 3dx + 2dy gives 3 + 2 = 5.",
   "topic_tag": "differential"
  },
@@ -7304,10 +7304,10 @@
   "options": [
    "3",
    "0",
-   "4",
-   "9"
+   "1",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The differential is dx + 3dy, which is 1 + 3 = 4.",
   "topic_tag": "differential"
  },
@@ -7334,12 +7334,12 @@
   "difficulty": "easy",
   "question": "If f(x, y) = 2x^2 + 3xy + y^2, what is f_x at (1, 1)?",
   "options": [
-   "7",
+   "2",
    "8",
-   "10",
-   "5"
+   "5",
+   "7"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The x-derivative 4x + 3y gives 4 + 3 = 7.",
   "topic_tag": "polynomial partial"
  },
@@ -7351,9 +7351,9 @@
   "question": "If f(x, y) = x^2 + 4xy + 2y^2, what is f_x at (1, 1)?",
   "options": [
    "6",
+   "5",
    "7",
-   "10",
-   "5"
+   "2"
   ],
   "answer_index": 0,
   "explanation": "The derivative 2x + 4y gives 2 + 4 = 6.",
@@ -7366,12 +7366,12 @@
   "difficulty": "easy",
   "question": "If f(x, y) = 3x^2 - 2xy + y^2, what is f_x at (1, 1)?",
   "options": [
-   "4",
    "0",
    "2",
-   "1"
+   "1",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The derivative 6x - 2y gives 6 - 2 = 4.",
   "topic_tag": "polynomial partial"
  },
@@ -7383,9 +7383,9 @@
   "question": "If f(x, y) = x^2 + xy + 5y^2, what is f_x at (1, 1)?",
   "options": [
    "2",
-   "4",
+   "1",
    "3",
-   "6"
+   "4"
   ],
   "answer_index": 2,
   "explanation": "The derivative 2x + y gives 2 + 1 = 3.",
@@ -7398,12 +7398,12 @@
   "difficulty": "easy",
   "question": "For f(x, y) = e^(x + 2y), what is f_y at (0, 0)?",
   "options": [
-   "4",
-   "0",
    "2",
-   "1"
+   "1",
+   "0",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The y-derivative is 2e^(x + 2y), and the exponential equals 1 at the origin.",
   "topic_tag": "partial y"
  },
@@ -7430,12 +7430,12 @@
   "difficulty": "easy",
   "question": "Where is the critical point of f(x, y) = x^2 + y^2 + 8x + 2y located in x?",
   "options": [
-   "-1",
    "-4",
+   "-1",
    "4",
    "-8"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Setting 2x + 8 = 0 gives x = -4.",
   "topic_tag": "critical point"
  },
@@ -7446,10 +7446,10 @@
   "difficulty": "easy",
   "question": "For f(x, y) = 2x + 3y, what is the directional derivative along the unit direction (0.6, 0.8)?",
   "options": [
-   "5",
    "2.4",
+   "3.4",
    "3.6",
-   "3.4"
+   "2"
   ],
   "answer_index": 2,
   "explanation": "The dot product of the gradient (2, 3) with the direction is 1.2 + 2.4 = 3.6.",
@@ -7463,8 +7463,8 @@
   "question": "For f(x, y) = x + 4y, what is the directional derivative along (0.6, 0.8)?",
   "options": [
    "3.8",
-   "5",
    "3.2",
+   "0.6",
    "4"
   ],
   "answer_index": 0,
@@ -7478,9 +7478,9 @@
   "difficulty": "easy",
   "question": "For f(x, y) = 3x + y, what is the directional derivative along (0.6, 0.8)?",
   "options": [
-   "3",
-   "4",
    "1",
+   "0.6",
+   "3",
    "2.6"
   ],
   "answer_index": 3,
@@ -7494,12 +7494,12 @@
   "difficulty": "medium",
   "question": "For f(x, y) = x^2 y + 2xy^2, what is the mixed partial f_xy at (1, 1)?",
   "options": [
+   "2",
    "0",
-   "3",
-   "7",
-   "6"
+   "6",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Here f_x = 2xy + 2y^2, so f_xy = 2x + 4y = 6 at (1, 1).",
   "topic_tag": "mixed partial"
  },
@@ -7511,11 +7511,11 @@
   "question": "For f(x, y) = 2x^2 y + xy^2, what is f_xy at (2, 3)?",
   "options": [
    "16",
+   "3",
    "14",
-   "2",
-   "17"
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The mixed partial is 4x + 2y, which is 8 + 6 = 14 at (2, 3).",
   "topic_tag": "mixed partial"
  },
@@ -7543,11 +7543,11 @@
   "question": "With x = 2t, y = t and z = x^2 + 3y^2, what is dz/dt at t = 1?",
   "options": [
    "2",
-   "14",
    "10",
-   "7"
+   "7",
+   "14"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Here 2x times 2 plus 6y gives 8 + 6 = 14.",
   "topic_tag": "chain rule"
  },
@@ -7558,12 +7558,12 @@
   "difficulty": "medium",
   "question": "With x = 2t, y = t and z = 3x^2 + 2y^2, what is dz/dt at t = 1?",
   "options": [
-   "28",
    "16",
+   "20",
    "14",
-   "20"
+   "28"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The rate is 6x times 2 plus 4y, that is 24 + 4 = 28.",
   "topic_tag": "chain rule"
  },
@@ -7574,12 +7574,12 @@
   "difficulty": "medium",
   "question": "If z = 2x + 3y with x = t^2 and y = t, what is dz/dt at t = 1?",
   "options": [
-   "7",
-   "10",
    "5",
-   "6"
+   "6",
+   "7",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The derivative is 2 times 2t plus 3, which is 4 + 3 = 7 at t = 1.",
   "topic_tag": "chain rule"
  },
@@ -7590,7 +7590,7 @@
   "difficulty": "medium",
   "question": "If z = 4x + y with x = t^2 and y = t, what is dz/dt at t = 1?",
   "options": [
-   "10",
+   "2",
    "9",
    "5",
    "4"
@@ -7606,12 +7606,12 @@
   "difficulty": "medium",
   "question": "What is the value at (1, 1) of the tangent plane to z = 2x^2 + y^2?",
   "options": [
-   "4",
    "3",
-   "6",
-   "0"
+   "4",
+   "0",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The tangent plane touches the surface there, so its value is 2 + 1 = 3.",
   "topic_tag": "tangent plane"
  },
@@ -7622,12 +7622,12 @@
   "difficulty": "medium",
   "question": "What is the value at (1, 1) of the tangent plane to z = x^2 + 3y^2?",
   "options": [
+   "1",
+   "2",
    "5",
-   "8",
-   "4",
-   "2"
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The touching point gives 1 + 3 = 4.",
   "topic_tag": "tangent plane"
  },
@@ -7641,7 +7641,7 @@
    "0",
    "6",
    "7",
-   "12"
+   "1"
   ],
   "answer_index": 1,
   "explanation": "The value is 4 + 2 = 6.",
@@ -7654,12 +7654,12 @@
   "difficulty": "medium",
   "question": "What is the double integral of 2x + 3y over the rectangle 0 <= x <= 1, 0 <= y <= 2?",
   "options": [
-   "10",
-   "16",
+   "2",
    "8",
+   "10",
    "7"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The x-part contributes 2 and the y-part contributes 6, so the total is 8.",
   "topic_tag": "double integral"
  },
@@ -7671,9 +7671,9 @@
   "question": "What is the double integral of x + 2y over the rectangle 0 <= x <= 2, 0 <= y <= 1?",
   "options": [
    "4",
-   "8",
+   "5",
    "6",
-   "5"
+   "8"
   ],
   "answer_index": 0,
   "explanation": "The two parts each contribute 2, giving 4.",
@@ -7686,12 +7686,12 @@
   "difficulty": "medium",
   "question": "What is the double integral of 4x + y over the unit square?",
   "options": [
-   "5",
    "2.5",
    "12.5",
-   "3.5"
+   "3.5",
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The x-part gives 2 and the y-part gives 0.5, so the total is 2.5.",
   "topic_tag": "double integral"
  },
@@ -7702,12 +7702,12 @@
   "difficulty": "medium",
   "question": "What is the double integral of 4xy over the unit square?",
   "options": [
-   "4",
+   "0.1",
+   "2",
    "0.5",
-   "1",
-   "2"
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Each single integral equals 1/2, so the product is 1.",
   "topic_tag": "double integral"
  },
@@ -7718,8 +7718,8 @@
   "difficulty": "medium",
   "question": "What is the largest value of the product xy subject to x + y = 10?",
   "options": [
+   "2.5",
    "10",
-   "50",
    "12.5",
    "25"
   ],
@@ -7734,12 +7734,12 @@
   "difficulty": "medium",
   "question": "What is the largest value of xy subject to x + y = 12?",
   "options": [
-   "12",
-   "72",
+   "35",
+   "36",
    "18",
-   "36"
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The best split is 6 and 6, giving 36.",
   "topic_tag": "constrained"
  },
@@ -7750,12 +7750,12 @@
   "difficulty": "medium",
   "question": "For f(x, y) = x^2 + 2y^2, what is the value of f_xx f_yy - (f_xy)^2?",
   "options": [
-   "8",
    "2",
    "7",
+   "8",
    "4"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Here f_xx = 2, f_yy = 4 and f_xy = 0, so the product is 8.",
   "topic_tag": "discriminant"
  },
@@ -7766,12 +7766,12 @@
   "difficulty": "hard",
   "question": "For f(x, y) = x^2 + y^2 + xy, what is the value of f_xx f_yy - (f_xy)^2?",
   "options": [
-   "4",
+   "2",
+   "3",
    "0",
-   "5",
-   "3"
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Here f_xx = f_yy = 2 and f_xy = 1, so the discriminant is 4 - 1 = 3.",
   "topic_tag": "discriminant"
  },
@@ -7783,9 +7783,9 @@
   "question": "What type of critical point does f(x, y) = x^2 + y^2 have at the origin?",
   "options": [
    "a local minimum",
-   "a saddle point",
+   "a local maximum",
    "the test fails",
-   "a local maximum"
+   "a saddle point"
   ],
   "answer_index": 0,
   "explanation": "Both squares grow away from the origin in every direction, so the value there is smallest.",
@@ -7798,10 +7798,10 @@
   "difficulty": "hard",
   "question": "Classify the critical point of f(x, y) = -x^2 - y^2 at the origin?",
   "options": [
-   "a saddle point",
    "the test fails",
+   "a local minimum",
    "a local maximum",
-   "a local minimum"
+   "a saddle point"
   ],
   "answer_index": 2,
   "explanation": "Both terms fall away from the origin, so the value there is largest.",
@@ -7814,12 +7814,12 @@
   "difficulty": "hard",
   "question": "What type of critical point does f(x, y) = x^2 - y^2 have at the origin?",
   "options": [
-   "a saddle point",
    "the test fails",
-   "a local minimum",
-   "a local maximum"
+   "a local maximum",
+   "a saddle point",
+   "a local minimum"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The function rises along the x-axis and falls along the y-axis, which is a saddle.",
   "topic_tag": "classification"
  },
@@ -7831,9 +7831,9 @@
   "question": "The surface x^2 + y^2 + z^2 = 9 passes through (1, 2, 2). What is the partial derivative z_x there?",
   "options": [
    "-0.5",
+   "-1",
    "-2",
-   "0.5",
-   "-1"
+   "0.5"
   ],
   "answer_index": 0,
   "explanation": "Differentiating implicitly gives 2x + 2z z_x = 0, so z_x = -x/z = -1/2.",
@@ -7847,11 +7847,11 @@
   "question": "The surface x^2 + y^2 + z^2 = 49 passes through (2, 3, 6). What is z_x there?",
   "options": [
    "-3",
-   "-1",
+   "-0.3333",
    "0.3333",
-   "-0.3333"
+   "-1"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Here z_x = -x/z = -2/6 = -0.3333.",
   "topic_tag": "implicit"
  },
@@ -7862,12 +7862,12 @@
   "difficulty": "hard",
   "question": "For f(x, y) = e^(x + 2y), what is f_xy at the origin?",
   "options": [
-   "0",
    "4",
-   "2",
-   "1"
+   "0",
+   "1",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The first x-derivative is e^(x + 2y), and its y-derivative is 2e^(x + 2y), which is 2 at the origin.",
   "topic_tag": "mixed partial"
  },
@@ -7879,11 +7879,11 @@
   "question": "For f(x, y) = x^2 y^3, what is f_xy at (1, 1)?",
   "options": [
    "3",
-   "2",
    "6",
+   "2",
    "1"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Here f_x = 2xy^3 and f_xy = 6xy^2, which is 6 at (1, 1).",
   "topic_tag": "mixed partial"
  },
@@ -7910,12 +7910,12 @@
   "difficulty": "easy",
   "question": "For f(x, y) = x^2 + y^2 + 2x + 10y, what is the x-coordinate of the critical point?",
   "options": [
-   "1",
-   "-2",
    "-1",
-   "-5"
+   "-5",
+   "1",
+   "-2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Setting 2x + 2 = 0 gives x = -1.",
   "topic_tag": "critical point"
  },
@@ -7926,12 +7926,12 @@
   "difficulty": "medium",
   "question": "For f(x, y) = 3x^2 y + xy^2, what is f_xy at (1, 2)?",
   "options": [
-   "14",
-   "7",
+   "10",
+   "3",
    "2",
-   "10"
+   "7"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The mixed partial 6x + 2y gives 6 + 4 = 10.",
   "topic_tag": "mixed partial"
  },
@@ -7942,12 +7942,12 @@
   "difficulty": "medium",
   "question": "What is the double integral of 8xy over the unit square?",
   "options": [
-   "2",
    "4",
    "8",
+   "2",
    "1"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Here 8 times 1/4 gives 2.",
   "topic_tag": "double integral"
  },
@@ -7958,12 +7958,12 @@
   "difficulty": "medium",
   "question": "What is the largest value of xy subject to x + y = 20?",
   "options": [
-   "200",
-   "100",
+   "10",
    "20",
-   "50"
+   "50",
+   "100"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Equal parts give 10 times 10 = 100.",
   "topic_tag": "constrained"
  },
@@ -7974,12 +7974,12 @@
   "difficulty": "hard",
   "question": "For f(x, y) = x^2 + 3y^2, what is the value of f_xx f_yy - (f_xy)^2?",
   "options": [
-   "6",
    "11",
    "3",
-   "12"
+   "12",
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The second derivatives give 2 times 6 = 12.",
   "topic_tag": "discriminant"
  },
@@ -7991,11 +7991,11 @@
   "question": "The surface x^2 + y^2 + z^2 = 169 passes through (3, 4, 12). What is z_x there?",
   "options": [
    "-1",
+   "0.25",
    "-0.25",
-   "-4",
-   "0.25"
+   "-4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The ratio -x/z gives -3/12 = -0.25.",
   "topic_tag": "implicit"
  }

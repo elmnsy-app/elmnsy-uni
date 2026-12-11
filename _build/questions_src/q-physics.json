@@ -6,12 +6,12 @@
   "difficulty": "easy",
   "question": "A car covers 100 m in 20 s. What is its average speed?",
   "options": [
-   "5",
+   "10",
    "2000",
    "0.2",
-   "10"
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Average speed is distance divided by time: 100/20 m/s.",
   "topic_tag": "average speed"
  },
@@ -22,12 +22,12 @@
   "difficulty": "easy",
   "question": "What is the average speed of an object that travels 240 m in 12 s?",
   "options": [
-   "20",
+   "40",
    "2880",
    "0.05",
-   "40"
+   "20"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Average speed is distance divided by time: 240/12 m/s.",
   "topic_tag": "average speed"
  },
@@ -38,12 +38,12 @@
   "difficulty": "easy",
   "question": "A car covers 150 m in 25 s. What is its average speed?",
   "options": [
-   "3750",
    "6",
+   "0.1667",
    "12",
-   "0.1667"
+   "3750"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Average speed is distance divided by time: 150/25 m/s.",
   "topic_tag": "average speed"
  },
@@ -70,12 +70,12 @@
   "difficulty": "easy",
   "question": "A car speeds up from 0 m/s to 20 m/s in 4 s. What is its acceleration?",
   "options": [
-   "80",
    "5",
-   "15",
-   "6"
+   "6",
+   "80",
+   "15"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Acceleration is the change in velocity over time: (20 - 0)/4 m/s^2.",
   "topic_tag": "acceleration"
  },
@@ -102,12 +102,12 @@
   "difficulty": "easy",
   "question": "A car speeds up from 12 m/s to 36 m/s in 6 s. What is its acceleration?",
   "options": [
-   "6",
-   "8",
    "144",
-   "4"
+   "8",
+   "4",
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Acceleration is the change in velocity over time: (36 - 12)/6 m/s^2.",
   "topic_tag": "acceleration"
  },
@@ -118,12 +118,12 @@
   "difficulty": "easy",
   "question": "A car speeds up from 20 m/s to 50 m/s in 5 s. What is its acceleration?",
   "options": [
-   "6",
    "10",
-   "150",
-   "14"
+   "14",
+   "6",
+   "150"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Acceleration is the change in velocity over time: (50 - 20)/5 m/s^2.",
   "topic_tag": "acceleration"
  },
@@ -135,11 +135,11 @@
   "question": "An object starts at 5 m/s and accelerates at 2 m/s^2 for 4 s. What is its final velocity?",
   "options": [
    "-3",
-   "13",
    "8",
-   "22"
+   "22",
+   "13"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Use v = u + at = 5 + (2)(4).",
   "topic_tag": "equations of motion"
  },
@@ -150,12 +150,12 @@
   "difficulty": "easy",
   "question": "With initial velocity 0 m/s and acceleration 3 m/s^2, what is the velocity after 5 s?",
   "options": [
-   "15",
-   "-15",
    "16",
-   "3"
+   "15",
+   "3",
+   "-15"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Use v = u + at = 0 + (3)(5).",
   "topic_tag": "equations of motion"
  },
@@ -166,12 +166,12 @@
   "difficulty": "easy",
   "question": "An object starts at 10 m/s and accelerates at -2 m/s^2 for 3 s. What is its final velocity?",
   "options": [
+   "28",
    "4",
-   "16",
    "-6",
-   "28"
+   "16"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Use v = u + at = 10 + (-2)(3).",
   "topic_tag": "equations of motion"
  },
@@ -198,12 +198,12 @@
   "difficulty": "easy",
   "question": "A speed of 72 km/h equals how many metres per second?",
   "options": [
-   "20",
    "2",
-   "43.2",
-   "259.2"
+   "20",
+   "259.2",
+   "43.2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Divide by 3.6 to change km/h into m/s.",
   "topic_tag": "unit conversion"
  },
@@ -214,12 +214,12 @@
   "difficulty": "easy",
   "question": "A speed of 36 km/h equals how many metres per second?",
   "options": [
-   "10",
    "129.6",
-   "21.6",
-   "1"
+   "10",
+   "1",
+   "21.6"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Divide by 3.6 to change km/h into m/s.",
   "topic_tag": "unit conversion"
  },
@@ -231,11 +231,11 @@
   "question": "A speed of 90 km/h equals how many metres per second?",
   "options": [
    "54",
-   "2.5",
    "324",
-   "25"
+   "25",
+   "2.5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Divide by 3.6 to change km/h into m/s.",
   "topic_tag": "unit conversion"
  },
@@ -248,8 +248,8 @@
   "options": [
    "30",
    "64.8",
-   "388.8",
-   "3"
+   "3",
+   "388.8"
   ],
   "answer_index": 0,
   "explanation": "Divide by 3.6 to change km/h into m/s.",
@@ -262,9 +262,9 @@
   "difficulty": "easy",
   "question": "Two perpendicular displacements of 3 m and 4 m are added. What is the magnitude of the resultant?",
   "options": [
-   "12",
-   "7",
    "1",
+   "7",
+   "12",
    "5"
   ],
   "answer_index": 3,
@@ -278,12 +278,12 @@
   "difficulty": "easy",
   "question": "Two perpendicular displacements of 6 m and 8 m are added. What is the magnitude of the resultant?",
   "options": [
-   "2",
    "48",
    "10",
-   "14"
+   "14",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Perpendicular vectors add by Pythagoras: sqrt(6^2 + 8^2) = 10.",
   "topic_tag": "vector addition"
  },
@@ -294,12 +294,12 @@
   "difficulty": "easy",
   "question": "Two perpendicular displacements of 5 m and 12 m are added. What is the magnitude of the resultant?",
   "options": [
-   "13",
    "7",
-   "17",
-   "60"
+   "60",
+   "13",
+   "17"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Perpendicular vectors add by Pythagoras: sqrt(5^2 + 12^2) = 13.",
   "topic_tag": "vector addition"
  },
@@ -312,10 +312,10 @@
   "options": [
    "108",
    "3",
-   "15",
-   "21"
+   "21",
+   "15"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Perpendicular vectors add by Pythagoras: sqrt(9^2 + 12^2) = 15.",
   "topic_tag": "vector addition"
  },
@@ -326,10 +326,10 @@
   "difficulty": "medium",
   "question": "An object starts at 0 m/s with acceleration 2 m/s^2. How far does it travel in 5 s?",
   "options": [
-   "-25",
    "26",
+   "50",
    "25",
-   "50"
+   "-25"
   ],
   "answer_index": 2,
   "explanation": "Use s = ut + at^2/2 = 0(5) + (2)(5)^2/2.",
@@ -358,10 +358,10 @@
   "difficulty": "medium",
   "question": "An object starts at 5 m/s with acceleration 4 m/s^2. How far does it travel in 3 s?",
   "options": [
-   "-3",
+   "51",
    "33",
-   "18",
-   "51"
+   "-3",
+   "18"
   ],
   "answer_index": 1,
   "explanation": "Use s = ut + at^2/2 = 5(3) + (4)(3)^2/2.",
@@ -375,11 +375,11 @@
   "question": "What distance does an object cover in 2 s if it starts at 2 m/s and accelerates at 6 m/s^2?",
   "options": [
    "28",
+   "16",
    "12",
-   "-8",
-   "16"
+   "-8"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Use s = ut + at^2/2 = 2(2) + (6)(2)^2/2.",
   "topic_tag": "equations of motion"
  },
@@ -390,8 +390,8 @@
   "difficulty": "medium",
   "question": "An object with initial speed 0 m/s accelerates at 2 m/s^2 over 100 m. What is its final speed?",
   "options": [
-   "14.14",
    "200",
+   "14.14",
    "20",
    "21"
   ],
@@ -406,12 +406,12 @@
   "difficulty": "medium",
   "question": "An object with initial speed 10 m/s accelerates at 3 m/s^2 over 50 m. What is its final speed?",
   "options": [
-   "17.32",
-   "15.81",
+   "20",
    "160",
-   "20"
+   "17.32",
+   "15.81"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "From v^2 = u^2 + 2as, take the square root of 10^2 + 2(3)(50).",
   "topic_tag": "equations of motion"
  },
@@ -438,12 +438,12 @@
   "difficulty": "medium",
   "question": "An object with initial speed 20 m/s accelerates at 2 m/s^2 over 100 m. What is its final speed?",
   "options": [
-   "20",
    "24.49",
+   "28.28",
    "220",
-   "28.28"
+   "20"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "From v^2 = u^2 + 2as, take the square root of 20^2 + 2(2)(100).",
   "topic_tag": "equations of motion"
  },
@@ -454,12 +454,12 @@
   "difficulty": "medium",
   "question": "Two displacements of 10 m each act at 60 degrees to each other. What is the magnitude of their resultant?",
   "options": [
-   "17.32",
-   "20",
    "34.64",
+   "20",
+   "17.32",
    "10"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The law of cosines gives sqrt(10^2 + 10^2 + 2(10)^2cos60) = 10sqrt(3).",
   "topic_tag": "vector addition"
  },
@@ -471,11 +471,11 @@
   "question": "Two displacements of 20 m each act at 60 degrees to each other. What is the magnitude of their resultant?",
   "options": [
    "20",
+   "40",
    "69.28",
-   "34.64",
-   "40"
+   "34.64"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The law of cosines gives sqrt(20^2 + 20^2 + 2(20)^2cos60) = 20sqrt(3).",
   "topic_tag": "vector addition"
  },
@@ -502,8 +502,8 @@
   "difficulty": "medium",
   "question": "A force of 50 N acts at 37 degrees above the horizontal. What is its horizontal component?",
   "options": [
-   "62.5",
    "30",
+   "62.5",
    "40",
    "50"
   ],
@@ -518,12 +518,12 @@
   "difficulty": "medium",
   "question": "A force of 100 N acts at 53 degrees above the horizontal. What is its horizontal component?",
   "options": [
+   "100",
    "166.7",
    "60",
-   "100",
    "80"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The horizontal component is F cos(theta) = 100 times 0.6.",
   "topic_tag": "vector components"
  },
@@ -536,10 +536,10 @@
   "options": [
    "160",
    "69.28",
-   "40",
-   "80"
+   "80",
+   "40"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The horizontal component is F cos(theta) = 80 times 0.5.",
   "topic_tag": "vector components"
  },
@@ -551,11 +551,11 @@
   "question": "A force of 60 N acts at 30 degrees above the horizontal. What is its horizontal component?",
   "options": [
    "60",
+   "30",
    "51.96",
-   "69.28",
-   "30"
+   "69.28"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The horizontal component is F cos(theta) = 60 times 0.866.",
   "topic_tag": "vector components"
  },
@@ -566,12 +566,12 @@
   "difficulty": "medium",
   "question": "A cyclist covers 100 m at 10 m/s and then 100 m at 20 m/s. What is the average speed for the whole trip?",
   "options": [
+   "15",
    "6.667",
    "14.33",
-   "13.33",
-   "15"
+   "13.33"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Total distance over total time, not the average of the two speeds.",
   "topic_tag": "average speed"
  },
@@ -614,12 +614,12 @@
   "difficulty": "medium",
   "question": "Two cars approach each other on the same road at 12 m/s and 8 m/s. What is their relative speed?",
   "options": [
-   "10",
-   "96",
+   "4",
    "20",
-   "4"
+   "10",
+   "96"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Moving towards each other the speeds add: 12 + 8.",
   "topic_tag": "relative velocity"
  },
@@ -662,12 +662,12 @@
   "difficulty": "hard",
   "question": "A car moving at 30 m/s brakes with friction coefficient 0.5. How far does it travel before stopping? Take g = 10 m/s^2?",
   "options": [
+   "90",
    "3",
-   "22.5",
    "180",
-   "90"
+   "22.5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The deceleration is mu*g, and the stopping distance is v^2/(2 mu g).",
   "topic_tag": "friction and motion"
  },
@@ -678,12 +678,12 @@
   "difficulty": "hard",
   "question": "A car moving at 10 m/s brakes with friction coefficient 0.2. How far does it travel before stopping? Take g = 10 m/s^2?",
   "options": [
-   "2.5",
    "50",
-   "1",
-   "25"
+   "25",
+   "2.5",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The deceleration is mu*g, and the stopping distance is v^2/(2 mu g).",
   "topic_tag": "friction and motion"
  },
@@ -711,11 +711,11 @@
   "question": "A police car is 150 m behind a truck and closes at 30 m/s while the truck moves at 20 m/s. How long until it catches up?",
   "options": [
    "7.5",
-   "15",
+   "5",
    "3",
-   "5"
+   "15"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The gap closes at the relative speed 30 - 20, so the time is 150 divided by that difference.",
   "topic_tag": "relative velocity"
  },
@@ -726,12 +726,12 @@
   "difficulty": "hard",
   "question": "A police car is 60 m behind a truck and closes at 18 m/s while the truck moves at 12 m/s. How long until it catches up?",
   "options": [
-   "10",
-   "3.333",
    "5",
-   "2"
+   "2",
+   "3.333",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The gap closes at the relative speed 18 - 12, so the time is 60 divided by that difference.",
   "topic_tag": "relative velocity"
  },
@@ -743,11 +743,11 @@
   "question": "An object moves at 10 m/s for 4 s and then at 20 m/s for 6 s in the same direction. What is its average velocity?",
   "options": [
    "15",
-   "6.667",
+   "16",
    "150",
-   "16"
+   "6.667"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Add the two displacements and divide by the total time 4 + 6.",
   "topic_tag": "average speed"
  },
@@ -758,12 +758,12 @@
   "difficulty": "hard",
   "question": "An object moves at 15 m/s for 2 s and then at 5 m/s for 8 s in the same direction. What is its average velocity?",
   "options": [
-   "4.375",
    "7",
    "100",
+   "4.375",
    "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Add the two displacements and divide by the total time 2 + 8.",
   "topic_tag": "average speed"
  },
@@ -776,8 +776,8 @@
   "options": [
    "120",
    "12",
-   "4.8",
-   "13"
+   "13",
+   "4.8"
   ],
   "answer_index": 1,
   "explanation": "Add the two displacements and divide by the total time 5 + 5.",
@@ -791,11 +791,11 @@
   "question": "A stone is released from rest. How far does it fall during the 3th second? Take g = 10 m/s^2?",
   "options": [
    "50",
-   "35",
    "45",
-   "25"
+   "25",
+   "35"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The distance in the nth second is g(2n - 1)/2 = 5 times the odd number for that second.",
   "topic_tag": "equations of motion"
  },
@@ -806,12 +806,12 @@
   "difficulty": "easy",
   "question": "A ball is launched at 50 m/s at 37 degrees above the horizontal. How long is it in the air? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "6",
    "10",
+   "4",
    "3",
-   "4"
+   "6"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The time of flight is 2u sin(theta)/g = 2(30.0)/10.",
   "topic_tag": "time of flight"
  },
@@ -822,10 +822,10 @@
   "difficulty": "easy",
   "question": "A ball is launched at 25 m/s at 53 degrees above the horizontal. How long is it in the air? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "2",
+   "1.5",
    "5",
    "4",
-   "1.5"
+   "2"
   ],
   "answer_index": 2,
   "explanation": "The time of flight is 2u sin(theta)/g = 2(20.0)/10.",
@@ -838,12 +838,12 @@
   "difficulty": "easy",
   "question": "A ball is launched at 40 m/s at 30 degrees above the horizontal. How long is it in the air? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "3.464",
-   "2",
+   "8",
    "4",
-   "8"
+   "3.464",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The time of flight is 2u sin(theta)/g = 2(20.0)/10.",
   "topic_tag": "time of flight"
  },
@@ -854,12 +854,12 @@
   "difficulty": "easy",
   "question": "A ball is launched at 100 m/s at 30 degrees above the horizontal. How long is it in the air? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "10",
-   "5",
+   "8.66",
    "20",
-   "8.66"
+   "5",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The time of flight is 2u sin(theta)/g = 2(50.0)/10.",
   "topic_tag": "time of flight"
  },
@@ -870,12 +870,12 @@
   "difficulty": "easy",
   "question": "A projectile leaves the ground at 50 m/s at 37 degrees. What maximum height does it reach? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "45",
    "125",
-   "180",
-   "90"
+   "45",
+   "90",
+   "180"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The maximum height is (u sin theta)^2/(2g) = 30.0^2/20.",
   "topic_tag": "projectile height"
  },
@@ -886,12 +886,12 @@
   "difficulty": "easy",
   "question": "A projectile leaves the ground at 25 m/s at 53 degrees. What maximum height does it reach? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "20",
-   "80",
+   "31.25",
    "40",
-   "31.25"
+   "80",
+   "20"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The maximum height is (u sin theta)^2/(2g) = 20.0^2/20.",
   "topic_tag": "projectile height"
  },
@@ -902,12 +902,12 @@
   "difficulty": "easy",
   "question": "A projectile leaves the ground at 60 m/s at 37 degrees. What maximum height does it reach? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "64.8",
+   "180",
    "129.6",
-   "259.2",
-   "180"
+   "64.8",
+   "259.2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The maximum height is (u sin theta)^2/(2g) = 36.0^2/20.",
   "topic_tag": "projectile height"
  },
@@ -918,10 +918,10 @@
   "difficulty": "easy",
   "question": "A projectile leaves the ground at 40 m/s at 30 degrees. What maximum height does it reach? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "80",
+   "40",
    "20",
    "21",
-   "40"
+   "80"
   ],
   "answer_index": 1,
   "explanation": "The maximum height is (u sin theta)^2/(2g) = 20.0^2/20.",
@@ -934,12 +934,12 @@
   "difficulty": "easy",
   "question": "A projectile is fired at 50 m/s at 37 degrees to the horizontal on level ground. What is its range? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "120",
    "240",
-   "150",
-   "250"
+   "120",
+   "250",
+   "150"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Range is u^2 sin(2 theta)/g, with sin(2 theta) = 0.96 here.",
   "topic_tag": "projectile range"
  },
@@ -950,9 +950,9 @@
   "difficulty": "easy",
   "question": "A projectile is fired at 25 m/s at 53 degrees to the horizontal on level ground. What is its range? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "30",
-   "60",
    "62.5",
+   "60",
+   "30",
    "50"
   ],
   "answer_index": 1,
@@ -966,12 +966,12 @@
   "difficulty": "easy",
   "question": "A projectile is fired at 40 m/s at 30 degrees to the horizontal on level ground. What is its range? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "80",
    "160",
-   "138.6",
-   "69.28"
+   "80",
+   "69.28",
+   "138.6"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Range is u^2 sin(2 theta)/g, with sin(2 theta) = 0.866 here.",
   "topic_tag": "projectile range"
  },
@@ -982,12 +982,12 @@
   "difficulty": "easy",
   "question": "A ball is kicked at 50 m/s at 37 degrees to the horizontal. What is its horizontal velocity component? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
+   "62.5",
    "50",
    "40",
-   "62.5",
    "30"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The horizontal component stays u cos(theta) = 50 times 0.8.",
   "topic_tag": "vector components"
  },
@@ -998,10 +998,10 @@
   "difficulty": "easy",
   "question": "A ball is kicked at 100 m/s at 60 degrees to the horizontal. What is its horizontal velocity component? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "200",
+   "86.6",
    "50",
-   "100",
-   "86.6"
+   "200",
+   "100"
   ],
   "answer_index": 1,
   "explanation": "The horizontal component stays u cos(theta) = 100 times 0.5.",
@@ -1014,12 +1014,12 @@
   "difficulty": "easy",
   "question": "A ball is kicked at 80 m/s at 53 degrees to the horizontal. What is its horizontal velocity component? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "133.3",
-   "48",
    "64",
-   "80"
+   "80",
+   "48",
+   "133.3"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The horizontal component stays u cos(theta) = 80 times 0.6.",
   "topic_tag": "vector components"
  },
@@ -1030,12 +1030,12 @@
   "difficulty": "easy",
   "question": "What is the vertical velocity component of a projectile launched at 50 m/s and 37 degrees? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "40",
-   "83.33",
    "30",
-   "50"
+   "50",
+   "83.33",
+   "40"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The vertical component is u sin(theta) = 50 times 0.6.",
   "topic_tag": "vector components"
  },
@@ -1046,12 +1046,12 @@
   "difficulty": "easy",
   "question": "What is the vertical velocity component of a projectile launched at 100 m/s and 60 degrees? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "86.6",
+   "50",
    "100",
-   "115.5",
-   "50"
+   "86.6",
+   "115.5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The vertical component is u sin(theta) = 100 times 0.866.",
   "topic_tag": "vector components"
  },
@@ -1062,12 +1062,12 @@
   "difficulty": "easy",
   "question": "What is the vertical velocity component of a projectile launched at 80 m/s and 53 degrees? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "64",
    "80",
+   "64",
    "100",
    "48"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The vertical component is u sin(theta) = 80 times 0.8.",
   "topic_tag": "vector components"
  },
@@ -1080,8 +1080,8 @@
   "options": [
    "3",
    "6",
-   "5",
-   "4"
+   "4",
+   "5"
   ],
   "answer_index": 0,
   "explanation": "The vertical velocity u sin(theta) falls to zero in u sin(theta)/g seconds.",
@@ -1094,12 +1094,12 @@
   "difficulty": "easy",
   "question": "How long does a projectile take to reach the top of its path if launched at 100 m/s and 30 degrees? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "6",
-   "8.66",
+   "10",
    "5",
-   "10"
+   "8.66",
+   "6"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The vertical velocity u sin(theta) falls to zero in u sin(theta)/g seconds.",
   "topic_tag": "time of flight"
  },
@@ -1110,9 +1110,9 @@
   "difficulty": "easy",
   "question": "How long does a projectile take to reach the top of its path if launched at 80 m/s and 53 degrees? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
+   "8",
    "12.8",
    "4.8",
-   "8",
    "6.4"
   ],
   "answer_index": 3,
@@ -1126,12 +1126,12 @@
   "difficulty": "medium",
   "question": "A projectile is launched at 50 m/s at 37 degrees. How far horizontally has it travelled after 2 s? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "160",
-   "100",
+   "80",
    "60",
-   "80"
+   "160",
+   "100"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Horizontal motion is uniform, so x = (u cos theta)t = (40.0)(2).",
   "topic_tag": "projectile range"
  },
@@ -1142,12 +1142,12 @@
   "difficulty": "medium",
   "question": "A projectile is launched at 40 m/s at 30 degrees. How far horizontally has it travelled after 3 s? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "120",
-   "60",
+   "103.9",
    "311.8",
-   "103.9"
+   "60",
+   "120"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Horizontal motion is uniform, so x = (u cos theta)t = (34.64)(3).",
   "topic_tag": "projectile range"
  },
@@ -1159,11 +1159,11 @@
   "question": "A projectile is launched at 100 m/s at 60 degrees. How far horizontally has it travelled after 1 s? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
    "100",
-   "86.6",
    "50",
+   "86.6",
    "51"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Horizontal motion is uniform, so x = (u cos theta)t = (50.0)(1).",
   "topic_tag": "projectile range"
  },
@@ -1175,11 +1175,11 @@
   "question": "A ball is thrown at 50 m/s at 37 degrees. What is its speed after 3 s? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
    "72.11",
-   "41",
+   "40",
    "0",
-   "40"
+   "41"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Combine the constant horizontal component with the vertical one reduced by gt.",
   "topic_tag": "projectile velocity"
  },
@@ -1190,9 +1190,9 @@
   "difficulty": "medium",
   "question": "A ball is thrown at 40 m/s at 30 degrees. What is its speed after 2 s? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "35.64",
    "0",
    "52.91",
+   "35.64",
    "34.64"
   ],
   "answer_index": 3,
@@ -1222,12 +1222,12 @@
   "difficulty": "medium",
   "question": "A stone is thrown horizontally from a cliff 20 m high. How long does it take to reach the ground? Take g = 10 m/s^2?",
   "options": [
-   "1.414",
-   "4",
    "2",
-   "1"
+   "1.414",
+   "1",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Vertical motion starts from rest, so h = gt^2/2 gives t = sqrt(2h/g).",
   "topic_tag": "horizontal launch"
  },
@@ -1254,12 +1254,12 @@
   "difficulty": "medium",
   "question": "A stone is thrown horizontally from a cliff 5 m high. How long does it take to reach the ground? Take g = 10 m/s^2?",
   "options": [
-   "2",
-   "0.7071",
    "0.5",
-   "1"
+   "0.7071",
+   "1",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Vertical motion starts from rest, so h = gt^2/2 gives t = sqrt(2h/g).",
   "topic_tag": "horizontal launch"
  },
@@ -1270,12 +1270,12 @@
   "difficulty": "medium",
   "question": "A stone is thrown horizontally from a cliff 80 m high. How long does it take to reach the ground? Take g = 10 m/s^2?",
   "options": [
-   "2.828",
    "4",
    "2",
-   "8"
+   "8",
+   "2.828"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Vertical motion starts from rest, so h = gt^2/2 gives t = sqrt(2h/g).",
   "topic_tag": "horizontal launch"
  },
@@ -1286,12 +1286,12 @@
   "difficulty": "medium",
   "question": "A ball rolls off a table 20 m high at 10 m/s. How far from the table does it land? Take g = 10 m/s^2?",
   "options": [
-   "21",
    "20",
    "40",
-   "14.14"
+   "14.14",
+   "21"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The flight time is sqrt(2(20)/10) and the horizontal distance is 10 times that.",
   "topic_tag": "horizontal launch"
  },
@@ -1302,12 +1302,12 @@
   "difficulty": "medium",
   "question": "A ball rolls off a table 45 m high at 20 m/s. How far from the table does it land? Take g = 10 m/s^2?",
   "options": [
+   "42.43",
    "180",
    "60",
-   "120",
-   "42.43"
+   "120"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The flight time is sqrt(2(45)/10) and the horizontal distance is 20 times that.",
   "topic_tag": "horizontal launch"
  },
@@ -1318,12 +1318,12 @@
   "difficulty": "medium",
   "question": "A ball rolls off a table 5 m high at 15 m/s. How far from the table does it land? Take g = 10 m/s^2?",
   "options": [
-   "10.61",
    "30",
+   "15",
    "16",
-   "15"
+   "10.61"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The flight time is sqrt(2(5)/10) and the horizontal distance is 15 times that.",
   "topic_tag": "horizontal launch"
  },
@@ -1334,12 +1334,12 @@
   "difficulty": "medium",
   "question": "A projectile is launched with equal horizontal and vertical velocity components. What is its launch angle?",
   "options": [
-   "45 degrees",
-   "90 degrees",
    "60 degrees",
-   "30 degrees"
+   "30 degrees",
+   "90 degrees",
+   "45 degrees"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Equal components mean tan(theta) = 1, so the angle is 45 degrees.",
   "topic_tag": "launch angle"
  },
@@ -1350,10 +1350,10 @@
   "difficulty": "medium",
   "question": "For a fixed launch speed on level ground, which angle gives the greatest range?",
   "options": [
-   "30 degrees",
-   "45 degrees",
    "60 degrees",
-   "90 degrees"
+   "45 degrees",
+   "90 degrees",
+   "30 degrees"
   ],
   "answer_index": 1,
   "explanation": "Range is largest when sin(2 theta) = 1, that is at 45 degrees.",
@@ -1366,12 +1366,12 @@
   "difficulty": "medium",
   "question": "A ball leaves a table 20 m high moving horizontally at 10 m/s. What is its vertical velocity when it lands? Take g = 10 m/s^2?",
   "options": [
-   "20",
    "21",
+   "14.14",
    "10",
-   "14.14"
+   "20"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The vertical speed grows as gt with t = sqrt(2(20)/10), giving 20.0 m/s.",
   "topic_tag": "horizontal launch"
  },
@@ -1383,11 +1383,11 @@
   "question": "A ball leaves a table 45 m high moving horizontally at 20 m/s. What is its vertical velocity when it lands? Take g = 10 m/s^2?",
   "options": [
    "21.21",
-   "15",
    "20",
-   "30"
+   "30",
+   "15"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The vertical speed grows as gt with t = sqrt(2(45)/10), giving 30.0 m/s.",
   "topic_tag": "horizontal launch"
  },
@@ -1398,12 +1398,12 @@
   "difficulty": "medium",
   "question": "A ball leaves a table 5 m high moving horizontally at 15 m/s. What is its vertical velocity when it lands? Take g = 10 m/s^2?",
   "options": [
-   "10",
+   "7.071",
    "15",
-   "5",
-   "7.071"
+   "10",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The vertical speed grows as gt with t = sqrt(2(5)/10), giving 10.0 m/s.",
   "topic_tag": "horizontal launch"
  },
@@ -1414,12 +1414,12 @@
   "difficulty": "medium",
   "question": "A projectile leaves the ground with a vertical velocity component of 20 m/s. How long is it in the air? Take g = 10 m/s^2?",
   "options": [
-   "1",
    "40",
-   "4",
-   "2"
+   "2",
+   "1",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "It rises for 20/10 s and falls for the same time, so the total is twice that.",
   "topic_tag": "time of flight"
  },
@@ -1446,12 +1446,12 @@
   "difficulty": "hard",
   "question": "A projectile is launched at 50 m/s and 37 degrees. What is its velocity at the highest point? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "30",
    "50",
-   "40",
-   "0"
+   "30",
+   "0",
+   "40"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Only the vertical component vanishes at the top, so the velocity is u cos(theta) = 40.0 m/s horizontally.",
   "topic_tag": "projectile velocity"
  },
@@ -1462,12 +1462,12 @@
   "difficulty": "hard",
   "question": "A projectile is launched at 100 m/s and 60 degrees. What is its velocity at the highest point? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "0",
+   "50",
    "86.6",
    "100",
-   "50"
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Only the vertical component vanishes at the top, so the velocity is u cos(theta) = 50.0 m/s horizontally.",
   "topic_tag": "projectile velocity"
  },
@@ -1495,11 +1495,11 @@
   "question": "A projectile is fired at 50 m/s at 37 degrees. What is the height of the projectile when it has travelled 120 m horizontally? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
    "90",
+   "45",
    "72",
-   "22.5",
-   "45"
+   "22.5"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The time to cover 120 m is x/(u cos theta); insert it into y = (u sin theta)t - gt^2/2.",
   "topic_tag": "projectile height"
  },
@@ -1527,8 +1527,8 @@
   "question": "A projectile is fired at 100 m/s at 60 degrees. What is the height of the projectile when it has travelled 100 m horizontally? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
    "153.2",
-   "86.6",
    "306.4",
+   "86.6",
    "76.6"
   ],
   "answer_index": 0,
@@ -1542,10 +1542,10 @@
   "difficulty": "hard",
   "question": "Two launch angles 30 degrees and 60 degrees give the same range for the same speed. What must 30 + 60 equal?",
   "options": [
-   "60 degrees",
+   "45 degrees",
    "180 degrees",
    "90 degrees",
-   "45 degrees"
+   "60 degrees"
   ],
   "answer_index": 2,
   "explanation": "Complementary angles share the same sin(2 theta), so they add to 90 degrees.",
@@ -1558,12 +1558,12 @@
   "difficulty": "hard",
   "question": "Two launch angles 40 degrees and 50 degrees give the same range for the same speed. What must 40 + 50 equal?",
   "options": [
-   "180 degrees",
-   "60 degrees",
    "45 degrees",
-   "90 degrees"
+   "90 degrees",
+   "60 degrees",
+   "180 degrees"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Complementary angles share the same sin(2 theta), so they add to 90 degrees.",
   "topic_tag": "launch angle"
  },
@@ -1574,12 +1574,12 @@
   "difficulty": "hard",
   "question": "Two launch angles 20 degrees and 70 degrees give the same range for the same speed. What must 20 + 70 equal?",
   "options": [
-   "180 degrees",
-   "90 degrees",
+   "60 degrees",
    "45 degrees",
-   "60 degrees"
+   "90 degrees",
+   "180 degrees"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Complementary angles share the same sin(2 theta), so they add to 90 degrees.",
   "topic_tag": "launch angle"
  },
@@ -1591,11 +1591,11 @@
   "question": "A projectile is launched at 50 m/s at 37 degrees. What is the ratio of its maximum height to its range? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
    "0.7536",
-   "0.3768",
    "5.308",
-   "0.1884"
+   "0.1884",
+   "0.3768"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Dividing u^2 sin^2/(2g) by u^2 sin(2 theta)/g leaves tan(theta)/4.",
   "topic_tag": "projectile height"
  },
@@ -1606,10 +1606,10 @@
   "difficulty": "easy",
   "question": "A net force of 20 N acts on a mass of 4 kg. What is the acceleration?",
   "options": [
-   "0.2",
+   "2.5",
    "80",
    "5",
-   "2.5"
+   "0.2"
   ],
   "answer_index": 2,
   "explanation": "Newton's second law gives a = F/m = 20/4.",
@@ -1622,12 +1622,12 @@
   "difficulty": "easy",
   "question": "A net force of 30 N acts on a mass of 5 kg. What is the acceleration?",
   "options": [
-   "3",
-   "150",
+   "6",
    "0.1667",
-   "6"
+   "150",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Newton's second law gives a = F/m = 30/5.",
   "topic_tag": "newton second law"
  },
@@ -1670,9 +1670,9 @@
   "difficulty": "easy",
   "question": "What is the weight of a 5 kg body? Take g = 10 m/s^2?",
   "options": [
-   "0.5",
    "5",
    "100",
+   "0.5",
    "50"
   ],
   "answer_index": 3,
@@ -1686,12 +1686,12 @@
   "difficulty": "easy",
   "question": "What is the weight of an 8 kg body? Take g = 10 m/s^2?",
   "options": [
+   "8",
    "80",
    "160",
-   "0.8",
-   "8"
+   "0.8"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Weight is mg = 8 times 10 newtons.",
   "topic_tag": "weight"
  },
@@ -1702,12 +1702,12 @@
   "difficulty": "easy",
   "question": "What is the weight of a 12 kg body? Take g = 10 m/s^2?",
   "options": [
-   "120",
    "1.2",
    "12",
-   "240"
+   "240",
+   "120"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Weight is mg = 12 times 10 newtons.",
   "topic_tag": "weight"
  },
@@ -1718,12 +1718,12 @@
   "difficulty": "easy",
   "question": "What is the weight of a 20 kg body? Take g = 10 m/s^2?",
   "options": [
-   "200",
    "2",
+   "20",
    "400",
-   "20"
+   "200"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Weight is mg = 20 times 10 newtons.",
   "topic_tag": "weight"
  },
@@ -1734,12 +1734,12 @@
   "difficulty": "easy",
   "question": "A block of mass 10 kg rests on a horizontal floor with friction coefficient 0.3. What is the maximum static friction force? Take g = 10 m/s^2?",
   "options": [
-   "3",
-   "100",
    "30",
+   "100",
+   "3",
    "15"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The normal force is mg, so the friction limit is mu mg = 0.3(10)(10).",
   "topic_tag": "friction"
  },
@@ -1766,12 +1766,12 @@
   "difficulty": "easy",
   "question": "A block of mass 4 kg rests on a horizontal floor with friction coefficient 0.5. What is the maximum static friction force? Take g = 10 m/s^2?",
   "options": [
-   "40",
+   "10",
    "2",
-   "20",
-   "10"
+   "40",
+   "20"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The normal force is mg, so the friction limit is mu mg = 0.5(4)(10).",
   "topic_tag": "friction"
  },
@@ -1783,9 +1783,9 @@
   "question": "A block of mass 50 kg rests on a horizontal floor with friction coefficient 0.2. What is the maximum static friction force? Take g = 10 m/s^2?",
   "options": [
    "100",
-   "500",
+   "50",
    "10",
-   "50"
+   "500"
   ],
   "answer_index": 0,
   "explanation": "The normal force is mg, so the friction limit is mu mg = 0.2(50)(10).",
@@ -1798,12 +1798,12 @@
   "difficulty": "easy",
   "question": "Two horizontal forces of 50 N and 30 N act on a body in opposite directions. What is the net force?",
   "options": [
-   "20",
-   "80",
    "-20",
-   "1500"
+   "1500",
+   "20",
+   "80"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Opposite forces subtract, leaving 50 - 30 newtons.",
   "topic_tag": "net force"
  },
@@ -1830,12 +1830,12 @@
   "difficulty": "easy",
   "question": "Two horizontal forces of 25 N and 10 N act on a body in opposite directions. What is the net force?",
   "options": [
-   "15",
    "35",
-   "250",
-   "-15"
+   "15",
+   "-15",
+   "250"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Opposite forces subtract, leaving 25 - 10 newtons.",
   "topic_tag": "net force"
  },
@@ -1846,12 +1846,12 @@
   "difficulty": "easy",
   "question": "Two horizontal forces of 100 N and 40 N act on a body in opposite directions. What is the net force?",
   "options": [
-   "-60",
    "140",
-   "4000",
-   "60"
+   "-60",
+   "60",
+   "4000"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Opposite forces subtract, leaving 100 - 40 newtons.",
   "topic_tag": "net force"
  },
@@ -1863,11 +1863,11 @@
   "question": "A force of 24 N gives a body an acceleration of 6 m/s^2. What is its mass?",
   "options": [
    "0.25",
-   "144",
+   "4",
    "2",
-   "4"
+   "144"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Rearrange F = ma to get m = F/a = 24/6.",
   "topic_tag": "newton second law"
  },
@@ -1879,9 +1879,9 @@
   "question": "A force of 36 N gives a body an acceleration of 4 m/s^2. What is its mass?",
   "options": [
    "4.5",
-   "0.1111",
+   "144",
    "9",
-   "144"
+   "0.1111"
   ],
   "answer_index": 2,
   "explanation": "Rearrange F = ma to get m = F/a = 36/4.",
@@ -1894,12 +1894,12 @@
   "difficulty": "easy",
   "question": "A force of 15 N gives a body an acceleration of 5 m/s^2. What is its mass?",
   "options": [
+   "3",
    "1.5",
-   "0.3333",
    "75",
-   "3"
+   "0.3333"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Rearrange F = ma to get m = F/a = 15/5.",
   "topic_tag": "newton second law"
  },
@@ -1910,12 +1910,12 @@
   "difficulty": "easy",
   "question": "A force of 48 N gives a body an acceleration of 8 m/s^2. What is its mass?",
   "options": [
-   "3",
    "0.1667",
    "384",
-   "6"
+   "6",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Rearrange F = ma to get m = F/a = 48/8.",
   "topic_tag": "newton second law"
  },
@@ -1927,9 +1927,9 @@
   "question": "Two masses 6 kg and 4 kg hang from a light pulley. What is the acceleration of the system? Take g = 10 m/s^2?",
   "options": [
    "2",
-   "0.8333",
    "50",
-   "1"
+   "1",
+   "0.8333"
   ],
   "answer_index": 0,
   "explanation": "For an Atwood machine a = (m1 - m2)g/(m1 + m2).",
@@ -1942,12 +1942,12 @@
   "difficulty": "medium",
   "question": "Two masses 8 kg and 2 kg hang from a light pulley. What is the acceleration of the system? Take g = 10 m/s^2?",
   "options": [
-   "6",
    "16.67",
+   "6",
    "3.75",
    "3"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "For an Atwood machine a = (m1 - m2)g/(m1 + m2).",
   "topic_tag": "pulley systems"
  },
@@ -1958,12 +1958,12 @@
   "difficulty": "medium",
   "question": "Two masses 10 kg and 5 kg hang from a light pulley. What is the acceleration of the system? Take g = 10 m/s^2?",
   "options": [
-   "1.667",
    "30",
    "3.333",
+   "1.667",
    "1"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "For an Atwood machine a = (m1 - m2)g/(m1 + m2).",
   "topic_tag": "pulley systems"
  },
@@ -1974,8 +1974,8 @@
   "difficulty": "medium",
   "question": "Two masses 9 kg and 3 kg hang from a light pulley. What is the acceleration of the system? Take g = 10 m/s^2?",
   "options": [
-   "2.222",
    "20",
+   "2.222",
    "5",
    "2.5"
   ],
@@ -1990,9 +1990,9 @@
   "difficulty": "medium",
   "question": "A block slides down a 37 degree incline with friction coefficient 0.5. What is its acceleration? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
+   "4",
    "6",
    "10",
-   "4",
    "2"
   ],
   "answer_index": 3,
@@ -2006,12 +2006,12 @@
   "difficulty": "medium",
   "question": "A block slides down a 30 degree incline with friction coefficient 0.2. What is its acceleration? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "6.732",
    "3.268",
-   "1.732",
-   "5"
+   "6.732",
+   "5",
+   "1.732"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Along the plane: a = g(sin theta - mu cos theta) = 10(0.5 - 0.2(0.866)).",
   "topic_tag": "incline with friction"
  },
@@ -2022,12 +2022,12 @@
   "difficulty": "medium",
   "question": "A block slides down a 53 degree incline with friction coefficient 0.5. What is its acceleration? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "5",
-   "8",
    "3",
+   "8",
+   "5",
    "11"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Along the plane: a = g(sin theta - mu cos theta) = 10(0.8 - 0.5(0.6)).",
   "topic_tag": "incline with friction"
  },
@@ -2040,8 +2040,8 @@
   "options": [
    "400",
    "600",
-   "100",
-   "500"
+   "500",
+   "100"
   ],
   "answer_index": 1,
   "explanation": "The normal force is m(g + a) = 50(10 + 2).",
@@ -2054,12 +2054,12 @@
   "difficulty": "medium",
   "question": "A person of mass 60 kg stands in a lift accelerating upward at 1 m/s^2. What does the floor read? Take g = 10 m/s^2?",
   "options": [
-   "60",
    "600",
    "660",
-   "540"
+   "540",
+   "60"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The normal force is m(g + a) = 60(10 + 1).",
   "topic_tag": "apparent weight"
  },
@@ -2071,11 +2071,11 @@
   "question": "A person of mass 40 kg stands in a lift accelerating upward at 3 m/s^2. What does the floor read? Take g = 10 m/s^2?",
   "options": [
    "400",
-   "520",
    "280",
+   "520",
    "120"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The normal force is m(g + a) = 40(10 + 3).",
   "topic_tag": "apparent weight"
  },
@@ -2086,9 +2086,9 @@
   "difficulty": "medium",
   "question": "A horizontal force of 50 N pushes a 10 kg block against friction of coefficient 0.2. What is its acceleration? Take g = 10 m/s^2?",
   "options": [
-   "7",
-   "3",
    "5",
+   "3",
+   "7",
    "2"
   ],
   "answer_index": 1,
@@ -2102,12 +2102,12 @@
   "difficulty": "medium",
   "question": "A horizontal force of 80 N pushes a 20 kg block against friction of coefficient 0.1. What is its acceleration? Take g = 10 m/s^2?",
   "options": [
-   "3",
-   "5",
+   "1",
    "4",
-   "1"
+   "3",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The net force is 80 minus mu mg, divided by the mass 20.",
   "topic_tag": "friction and motion"
  },
@@ -2118,12 +2118,12 @@
   "difficulty": "medium",
   "question": "A horizontal force of 30 N pushes a 5 kg block against friction of coefficient 0.4. What is its acceleration? Take g = 10 m/s^2?",
   "options": [
-   "2",
-   "4",
    "10",
-   "6"
+   "4",
+   "6",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The net force is 30 minus mu mg, divided by the mass 5.",
   "topic_tag": "friction and motion"
  },
@@ -2134,12 +2134,12 @@
   "difficulty": "medium",
   "question": "A 10 kg block rests on a 37 degree incline. What is the normal force from the surface? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
+   "80",
    "100",
    "125",
-   "80",
    "60"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "On an incline the normal force is mg cos(theta) = 10(10)(0.8).",
   "topic_tag": "normal force"
  },
@@ -2150,12 +2150,12 @@
   "difficulty": "medium",
   "question": "A 20 kg block rests on a 30 degree incline. What is the normal force from the surface? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "230.9",
-   "173.2",
+   "200",
    "100",
-   "200"
+   "230.9",
+   "173.2"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "On an incline the normal force is mg cos(theta) = 20(10)(0.866).",
   "topic_tag": "normal force"
  },
@@ -2166,10 +2166,10 @@
   "difficulty": "medium",
   "question": "A 5 kg block rests on a 53 degree incline. What is the normal force from the surface? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "40",
+   "83.33",
    "30",
-   "50",
-   "83.33"
+   "40",
+   "50"
   ],
   "answer_index": 1,
   "explanation": "On an incline the normal force is mg cos(theta) = 5(10)(0.6).",
@@ -2184,8 +2184,8 @@
   "options": [
    "12",
    "20",
-   "30",
-   "8"
+   "8",
+   "30"
   ],
   "answer_index": 0,
   "explanation": "Both blocks share the acceleration F/(m1 + m2), so the contact force on the second is m2 times that.",
@@ -2200,8 +2200,8 @@
   "options": [
    "75",
    "30",
-   "20",
-   "50"
+   "50",
+   "20"
   ],
   "answer_index": 1,
   "explanation": "Both blocks share the acceleration F/(m1 + m2), so the contact force on the second is m2 times that.",
@@ -2214,12 +2214,12 @@
   "difficulty": "medium",
   "question": "A force of 24 N pushes two blocks of 1 kg and 3 kg that touch each other on a smooth floor. What force does the first block exert on the second?",
   "options": [
+   "6",
    "72",
-   "18",
    "24",
-   "6"
+   "18"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Both blocks share the acceleration F/(m1 + m2), so the contact force on the second is m2 times that.",
   "topic_tag": "connected bodies"
  },
@@ -2231,11 +2231,11 @@
   "question": "Masses of 2 kg on a smooth table and 3 kg hanging are joined by a string over a pulley. What is the acceleration? Take g = 10 m/s^2?",
   "options": [
    "4",
-   "6",
+   "15",
    "25",
-   "15"
+   "6"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Only the hanging weight drives the system, so a = m2 g/(m1 + m2).",
   "topic_tag": "pulley systems"
  },
@@ -2246,12 +2246,12 @@
   "difficulty": "hard",
   "question": "A mass 4 kg hangs over a pulley and drags a mass 2 kg along a rough horizontal table with friction coefficient 0.5. What is the acceleration? Take g = 10 m/s^2?",
   "options": [
-   "8.333",
-   "15",
    "5",
+   "15",
+   "8.333",
    "6.667"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Net driving force is m1 g minus the friction mu m2 g, shared over the total mass.",
   "topic_tag": "pulley systems"
  },
@@ -2263,11 +2263,11 @@
   "question": "A mass 6 kg hangs over a pulley and drags a mass 3 kg along a rough horizontal table with friction coefficient 0.2. What is the acceleration? Take g = 10 m/s^2?",
   "options": [
    "6.667",
+   "18",
    "6",
-   "7.333",
-   "18"
+   "7.333"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Net driving force is m1 g minus the friction mu m2 g, shared over the total mass.",
   "topic_tag": "pulley systems"
  },
@@ -2278,12 +2278,12 @@
   "difficulty": "hard",
   "question": "A mass 5 kg hangs over a pulley and drags a mass 1 kg along a rough horizontal table with friction coefficient 0.5. What is the acceleration? Take g = 10 m/s^2?",
   "options": [
+   "9.167",
    "7.5",
-   "8.333",
    "11.25",
-   "9.167"
+   "8.333"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Net driving force is m1 g minus the friction mu m2 g, shared over the total mass.",
   "topic_tag": "pulley systems"
  },
@@ -2294,12 +2294,12 @@
   "difficulty": "hard",
   "question": "A block just starts to slide on an incline whose friction coefficient is 0.5. What is the critical angle? Take g = 10 m/s^2?",
   "options": [
-   "45",
-   "14.04",
+   "26.57",
    "63.43",
-   "26.57"
+   "45",
+   "14.04"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Sliding starts when tan(theta) equals mu, so theta = arctan(0.5).",
   "topic_tag": "incline with friction"
  },
@@ -2310,12 +2310,12 @@
   "difficulty": "hard",
   "question": "A block just starts to slide on an incline whose friction coefficient is 0.577. What is the critical angle? Take g = 10 m/s^2?",
   "options": [
-   "49.09",
-   "16.09",
    "29.98",
-   "60.02"
+   "49.09",
+   "60.02",
+   "16.09"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Sliding starts when tan(theta) equals mu, so theta = arctan(0.577).",
   "topic_tag": "incline with friction"
  },
@@ -2328,8 +2328,8 @@
   "options": [
    "63.43",
    "45",
-   "46",
-   "26.57"
+   "26.57",
+   "46"
   ],
   "answer_index": 1,
   "explanation": "Sliding starts when tan(theta) equals mu, so theta = arctan(1.0).",
@@ -2343,11 +2343,11 @@
   "question": "A 3 kg block on a 37 degree incline with friction 0.5 is connected to a hanging 2 kg mass. What is the acceleration? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
    "2.8",
+   "-2",
    "0.4",
-   "7.6",
-   "-2"
+   "7.6"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The hanging weight pulls one way, the component along the plane and friction oppose it; divide by the total mass.",
   "topic_tag": "connected bodies"
  },
@@ -2358,12 +2358,12 @@
   "difficulty": "hard",
   "question": "A 4 kg block on a 37 degree incline with friction 0.25 is connected to a hanging 1 kg mass. What is the acceleration? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "6.8",
    "-4.4",
    "-2.8",
+   "6.8",
    "-1.2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The hanging weight pulls one way, the component along the plane and friction oppose it; divide by the total mass.",
   "topic_tag": "connected bodies"
  },
@@ -2374,12 +2374,12 @@
   "difficulty": "hard",
   "question": "A 5 kg block is pulled up a 37 degree incline at constant speed by a force parallel to the plane, with friction 0.5. What is that force? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "30",
    "20",
+   "50",
    "10",
-   "50"
+   "30"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "At constant speed the pull balances both the weight component and friction: mg(sin + mu cos).",
   "topic_tag": "incline with friction"
  },
@@ -2392,8 +2392,8 @@
   "options": [
    "60",
    "76",
-   "44",
-   "16"
+   "16",
+   "44"
   ],
   "answer_index": 1,
   "explanation": "At constant speed the pull balances both the weight component and friction: mg(sin + mu cos).",
@@ -2406,12 +2406,12 @@
   "difficulty": "easy",
   "question": "A constant force of 50 N moves a body 4 m in its own direction. How much work does it do?",
   "options": [
-   "54",
    "200",
    "12.5",
-   "100"
+   "100",
+   "54"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Work is force times displacement along the force: 50 times 4 joules.",
   "topic_tag": "work"
  },
@@ -2422,12 +2422,12 @@
   "difficulty": "easy",
   "question": "What work is done by a 20 N force acting through 15 m along its line of action?",
   "options": [
-   "300",
+   "35",
    "1.333",
    "150",
-   "35"
+   "300"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Work is force times displacement along the force: 20 times 15 joules.",
   "topic_tag": "work"
  },
@@ -2438,12 +2438,12 @@
   "difficulty": "easy",
   "question": "A constant force of 80 N moves a body 2 m in its own direction. How much work does it do?",
   "options": [
-   "82",
-   "80",
    "160",
-   "40"
+   "82",
+   "40",
+   "80"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Work is force times displacement along the force: 80 times 2 joules.",
   "topic_tag": "work"
  },
@@ -2454,12 +2454,12 @@
   "difficulty": "easy",
   "question": "What work is done by a 40 N force acting through 5 m along its line of action?",
   "options": [
-   "200",
    "45",
+   "8",
    "100",
-   "8"
+   "200"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Work is force times displacement along the force: 40 times 5 joules.",
   "topic_tag": "work"
  },
@@ -2470,12 +2470,12 @@
   "difficulty": "easy",
   "question": "What is the kinetic energy of a 2 kg body moving at 10 m/s?",
   "options": [
-   "100",
-   "200",
+   "20",
    "10",
-   "20"
+   "100",
+   "200"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Kinetic energy is mv^2/2 = 2(10)^2/2.",
   "topic_tag": "kinetic energy"
  },
@@ -2502,9 +2502,9 @@
   "difficulty": "easy",
   "question": "How much gravitational potential energy does a 2 kg body gain when raised 5 m? Take g = 10 m/s^2?",
   "options": [
-   "10",
-   "100",
    "4",
+   "100",
+   "10",
    "50"
   ],
   "answer_index": 1,
@@ -2518,12 +2518,12 @@
   "difficulty": "easy",
   "question": "How much gravitational potential energy does a 10 kg body gain when raised 3 m? Take g = 10 m/s^2?",
   "options": [
-   "30",
-   "300",
    "33.33",
-   "150"
+   "150",
+   "300",
+   "30"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The gain is mgh = 10(10)(3) joules.",
   "topic_tag": "potential energy"
  },
@@ -2534,12 +2534,12 @@
   "difficulty": "easy",
   "question": "How much gravitational potential energy does a 4 kg body gain when raised 10 m? Take g = 10 m/s^2?",
   "options": [
-   "400",
-   "4",
    "200",
-   "40"
+   "4",
+   "40",
+   "400"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The gain is mgh = 4(10)(10) joules.",
   "topic_tag": "potential energy"
  },
@@ -2550,12 +2550,12 @@
   "difficulty": "easy",
   "question": "A machine does 600 J of work in 4 s. What is its average power output?",
   "options": [
+   "300",
    "0.006667",
    "150",
-   "2400",
-   "300"
+   "2400"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Power is work over time: 600/4 watts.",
   "topic_tag": "power"
  },
@@ -2566,12 +2566,12 @@
   "difficulty": "easy",
   "question": "A machine does 300 J of work in 5 s. What is its average power output?",
   "options": [
-   "60",
    "120",
    "1500",
-   "0.01667"
+   "0.01667",
+   "60"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Power is work over time: 300/5 watts.",
   "topic_tag": "power"
  },
@@ -2598,12 +2598,12 @@
   "difficulty": "easy",
   "question": "A machine does 150 J of work in 3 s. What is its average power output?",
   "options": [
-   "50",
-   "450",
+   "0.02",
    "100",
-   "0.02"
+   "50",
+   "450"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Power is work over time: 150/3 watts.",
   "topic_tag": "power"
  },
@@ -2614,12 +2614,12 @@
   "difficulty": "easy",
   "question": "A force of 100 N acts at 60 degrees to a displacement of 4 m. How much work does it do?",
   "options": [
+   "200",
    "346.4",
    "400",
-   "200",
    "100"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Only the component along the displacement works: F d cos60 = 100(4)(0.5).",
   "topic_tag": "work"
  },
@@ -2630,12 +2630,12 @@
   "difficulty": "easy",
   "question": "A force of 60 N acts at 60 degrees to a displacement of 5 m. How much work does it do?",
   "options": [
-   "259.8",
-   "75",
    "150",
-   "300"
+   "300",
+   "259.8",
+   "75"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Only the component along the displacement works: F d cos60 = 60(5)(0.5).",
   "topic_tag": "work"
  },
@@ -2647,11 +2647,11 @@
   "question": "A force of 200 N acts at 60 degrees to a displacement of 2 m. How much work does it do?",
   "options": [
    "100",
-   "400",
+   "200",
    "346.4",
-   "200"
+   "400"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Only the component along the displacement works: F d cos60 = 200(2)(0.5).",
   "topic_tag": "work"
  },
@@ -2662,12 +2662,12 @@
   "difficulty": "easy",
   "question": "A 2 kg body has 100 J of kinetic energy. What is its speed?",
   "options": [
-   "50",
+   "100",
    "7.071",
-   "10",
-   "100"
+   "50",
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "From mv^2/2 = 100, the speed is sqrt(2(100)/2).",
   "topic_tag": "kinetic energy"
  },
@@ -2678,12 +2678,12 @@
   "difficulty": "easy",
   "question": "A 4 kg body has 50 J of kinetic energy. What is its speed?",
   "options": [
-   "3.536",
    "12.5",
-   "25",
-   "5"
+   "5",
+   "3.536",
+   "25"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "From mv^2/2 = 50, the speed is sqrt(2(50)/4).",
   "topic_tag": "kinetic energy"
  },
@@ -2695,11 +2695,11 @@
   "question": "A 1 kg body has 200 J of kinetic energy. What is its speed?",
   "options": [
    "400",
-   "20",
    "14.14",
+   "20",
    "200"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "From mv^2/2 = 200, the speed is sqrt(2(200)/1).",
   "topic_tag": "kinetic energy"
  },
@@ -2710,12 +2710,12 @@
   "difficulty": "easy",
   "question": "A 2 kg body has 25 J of kinetic energy. What is its speed?",
   "options": [
-   "3.536",
-   "25",
+   "5",
    "12.5",
-   "5"
+   "3.536",
+   "25"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "From mv^2/2 = 25, the speed is sqrt(2(25)/2).",
   "topic_tag": "kinetic energy"
  },
@@ -2726,12 +2726,12 @@
   "difficulty": "medium",
   "question": "A net force of 10 N acts on a 2 kg body initially at rest over 5 m. What is its final speed?",
   "options": [
-   "50",
-   "5",
    "7.071",
-   "14.14"
+   "5",
+   "14.14",
+   "50"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The work 10(5) becomes kinetic energy, so v = sqrt(2Fd/m).",
   "topic_tag": "work-energy theorem"
  },
@@ -2742,9 +2742,9 @@
   "difficulty": "medium",
   "question": "A net force of 20 N acts on a 4 kg body initially at rest over 4 m. What is its final speed?",
   "options": [
-   "4.472",
    "25.3",
    "40",
+   "4.472",
    "6.325"
   ],
   "answer_index": 3,
@@ -2758,12 +2758,12 @@
   "difficulty": "medium",
   "question": "A net force of 8 N acts on a 2 kg body initially at rest over 9 m. What is its final speed?",
   "options": [
-   "6",
    "72",
    "16.97",
-   "8.485"
+   "8.485",
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The work 8(9) becomes kinetic energy, so v = sqrt(2Fd/m).",
   "topic_tag": "work-energy theorem"
  },
@@ -2774,12 +2774,12 @@
   "difficulty": "medium",
   "question": "A car moves at a steady 5 m/s against a total resistance of 200 N. What power does the engine deliver?",
   "options": [
+   "5000",
    "1000",
    "40",
-   "5000",
    "500"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "At steady speed the engine force equals the resistance, so P = Fv = 200(5).",
   "topic_tag": "power"
  },
@@ -2790,12 +2790,12 @@
   "difficulty": "medium",
   "question": "A car moves at a steady 2 m/s against a total resistance of 400 N. What power does the engine deliver?",
   "options": [
-   "800",
-   "1600",
+   "200",
    "400",
-   "200"
+   "1600",
+   "800"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "At steady speed the engine force equals the resistance, so P = Fv = 400(2).",
   "topic_tag": "power"
  },
@@ -2807,11 +2807,11 @@
   "question": "A car moves at a steady 4 m/s against a total resistance of 150 N. What power does the engine deliver?",
   "options": [
    "2400",
-   "300",
    "600",
+   "300",
    "37.5"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "At steady speed the engine force equals the resistance, so P = Fv = 150(4).",
   "topic_tag": "power"
  },
@@ -2823,11 +2823,11 @@
   "question": "A car moves at a steady 3 m/s against a total resistance of 300 N. What power does the engine deliver?",
   "options": [
    "450",
-   "100",
    "900",
-   "2700"
+   "2700",
+   "100"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "At steady speed the engine force equals the resistance, so P = Fv = 300(3).",
   "topic_tag": "power"
  },
@@ -2839,9 +2839,9 @@
   "question": "A body slides from rest down a smooth incline of height 5 m. What is its speed at the bottom? Take g = 10 m/s^2?",
   "options": [
    "10",
+   "100",
    "22.36",
-   "7.071",
-   "100"
+   "7.071"
   ],
   "answer_index": 0,
   "explanation": "All the potential energy becomes kinetic: v = sqrt(2g(5)) = sqrt(20 times 5).",
@@ -2854,12 +2854,12 @@
   "difficulty": "medium",
   "question": "A body slides from rest down a smooth incline of height 20 m. What is its speed at the bottom? Take g = 10 m/s^2?",
   "options": [
-   "20",
-   "400",
    "14.14",
-   "44.72"
+   "44.72",
+   "20",
+   "400"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "All the potential energy becomes kinetic: v = sqrt(2g(20)) = sqrt(20 times 20).",
   "topic_tag": "energy conservation"
  },
@@ -2871,9 +2871,9 @@
   "question": "A body slides from rest down a smooth incline of height 1.8 m. What is its speed at the bottom? Take g = 10 m/s^2?",
   "options": [
    "6",
-   "36",
    "13.42",
-   "4.243"
+   "4.243",
+   "36"
   ],
   "answer_index": 0,
   "explanation": "All the potential energy becomes kinetic: v = sqrt(2g(1.8)) = sqrt(20 times 1.8).",
@@ -2886,12 +2886,12 @@
   "difficulty": "medium",
   "question": "A body slides from rest down a smooth incline of height 45 m. What is its speed at the bottom? Take g = 10 m/s^2?",
   "options": [
-   "67.08",
-   "21.21",
    "900",
-   "30"
+   "30",
+   "21.21",
+   "67.08"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "All the potential energy becomes kinetic: v = sqrt(2g(45)) = sqrt(20 times 45).",
   "topic_tag": "energy conservation"
  },
@@ -2903,11 +2903,11 @@
   "question": "A spring of stiffness 200 N/m is compressed by 0.1 m. How much energy is stored?",
   "options": [
    "2",
-   "10",
    "20",
-   "1"
+   "1",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Elastic energy is kx^2/2 = 200(0.1)^2/2 joules.",
   "topic_tag": "elastic energy"
  },
@@ -2918,12 +2918,12 @@
   "difficulty": "medium",
   "question": "A spring of stiffness 400 N/m is compressed by 0.2 m. How much energy is stored?",
   "options": [
-   "80",
-   "8",
    "40",
-   "16"
+   "16",
+   "80",
+   "8"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Elastic energy is kx^2/2 = 400(0.2)^2/2 joules.",
   "topic_tag": "elastic energy"
  },
@@ -2934,12 +2934,12 @@
   "difficulty": "medium",
   "question": "A spring of stiffness 500 N/m is compressed by 0.2 m. How much energy is stored?",
   "options": [
-   "100",
-   "10",
+   "50",
    "20",
-   "50"
+   "100",
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Elastic energy is kx^2/2 = 500(0.2)^2/2 joules.",
   "topic_tag": "elastic energy"
  },
@@ -2950,12 +2950,12 @@
   "difficulty": "medium",
   "question": "A spring of stiffness 100 N/m is compressed by 0.4 m. How much energy is stored?",
   "options": [
-   "16",
-   "20",
+   "40",
    "8",
-   "40"
+   "20",
+   "16"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Elastic energy is kx^2/2 = 100(0.4)^2/2 joules.",
   "topic_tag": "elastic energy"
  },
@@ -2966,10 +2966,10 @@
   "difficulty": "medium",
   "question": "A 10 kg block slides 5 m over a floor with friction coefficient 0.2. How much work does friction do? Take g = 10 m/s^2?",
   "options": [
-   "50",
+   "10",
    "100",
    "500",
-   "10"
+   "50"
   ],
   "answer_index": 1,
   "explanation": "Friction is mu mg, so its work is mu mg d = 0.2(10)(10)(5).",
@@ -2982,12 +2982,12 @@
   "difficulty": "medium",
   "question": "A 4 kg block slides 3 m over a floor with friction coefficient 0.5. How much work does friction do? Take g = 10 m/s^2?",
   "options": [
-   "30",
    "60",
    "6",
-   "120"
+   "120",
+   "30"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Friction is mu mg, so its work is mu mg d = 0.5(4)(10)(3).",
   "topic_tag": "work against friction"
  },
@@ -2999,8 +2999,8 @@
   "question": "A 20 kg block slides 10 m over a floor with friction coefficient 0.1. How much work does friction do? Take g = 10 m/s^2?",
   "options": [
    "2000",
-   "20",
    "100",
+   "20",
    "200"
   ],
   "answer_index": 3,
@@ -3030,12 +3030,12 @@
   "difficulty": "medium",
   "question": "A motor lifts a 50 kg load at a constant 1 m/s. What power does it deliver? Take g = 10 m/s^2?",
   "options": [
-   "250",
-   "500",
    "501",
-   "50"
+   "50",
+   "500",
+   "250"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The lifting force equals mg, so the power is mgv = 50(10)(1).",
   "topic_tag": "power"
  },
@@ -3046,12 +3046,12 @@
   "difficulty": "hard",
   "question": "A 2 kg block slides down a 37 degree incline of height 3 m with friction 0.5. How much energy is lost to friction? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
-   "20",
    "40",
-   "60",
-   "30"
+   "20",
+   "30",
+   "60"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The path length is h/sin37, so friction removes mu mg cos37 times that, that is 1.333 mu mgh.",
   "topic_tag": "work against friction"
  },
@@ -3078,12 +3078,12 @@
   "difficulty": "hard",
   "question": "A 10 kg block slides down a 37 degree incline of height 2 m with friction 0.5. How much energy is lost to friction? Take g = 10 m/s^2, sin 37 = 0.6 and cos 37 = 0.8?",
   "options": [
+   "133.3",
    "100",
    "66.66",
-   "200",
-   "133.3"
+   "200"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The path length is h/sin37, so friction removes mu mg cos37 times that, that is 1.333 mu mgh.",
   "topic_tag": "work against friction"
  },
@@ -3094,12 +3094,12 @@
   "difficulty": "hard",
   "question": "A force grows uniformly from zero to 20 N over a displacement of 4 m. How much work is done?",
   "options": [
-   "20",
-   "80",
    "160",
-   "40"
+   "40",
+   "20",
+   "80"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The force-displacement graph is a triangle, so the work is 20(4)/2.",
   "topic_tag": "work"
  },
@@ -3110,12 +3110,12 @@
   "difficulty": "hard",
   "question": "A force grows uniformly from zero to 50 N over a displacement of 6 m. How much work is done?",
   "options": [
+   "150",
    "75",
    "600",
-   "150",
    "300"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The force-displacement graph is a triangle, so the work is 50(6)/2.",
   "topic_tag": "work"
  },
@@ -3126,12 +3126,12 @@
   "difficulty": "hard",
   "question": "A force grows uniformly from zero to 10 N over a displacement of 8 m. How much work is done?",
   "options": [
-   "160",
    "40",
    "80",
+   "160",
    "20"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The force-displacement graph is a triangle, so the work is 10(8)/2.",
   "topic_tag": "work"
  },
@@ -3143,11 +3143,11 @@
   "question": "A 2 kg body accelerates uniformly at 3 m/s^2 from rest. What power is delivered at t = 2 s?",
   "options": [
    "72",
+   "36",
    "18",
-   "12",
-   "36"
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The force is ma and the speed at time t is at, so P = m a^2 t.",
   "topic_tag": "power"
  },
@@ -3158,12 +3158,12 @@
   "difficulty": "hard",
   "question": "A 5 kg body accelerates uniformly at 2 m/s^2 from rest. What power is delivered at t = 4 s?",
   "options": [
-   "320",
+   "80",
    "81",
-   "40",
-   "80"
+   "320",
+   "40"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The force is ma and the speed at time t is at, so P = m a^2 t.",
   "topic_tag": "power"
  },
@@ -3174,12 +3174,12 @@
   "difficulty": "hard",
   "question": "A 4 kg body accelerates uniformly at 5 m/s^2 from rest. What power is delivered at t = 1 s?",
   "options": [
+   "20",
    "50",
-   "100",
    "101",
-   "20"
+   "100"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The force is ma and the speed at time t is at, so P = m a^2 t.",
   "topic_tag": "power"
  },
@@ -3190,12 +3190,12 @@
   "difficulty": "hard",
   "question": "A spring of stiffness 400 N/m is compressed 0.1 m and releases a 1 kg block on a smooth floor. What is the block's speed?",
   "options": [
+   "3",
    "2",
    "6.325",
-   "3",
    "2.828"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Setting kx^2/2 equal to mv^2/2 gives v = x sqrt(k/m).",
   "topic_tag": "elastic energy"
  },
@@ -3222,12 +3222,12 @@
   "difficulty": "easy",
   "question": "What is the momentum of a 5 kg body moving at 4 m/s?",
   "options": [
+   "20",
    "80",
    "10",
-   "20",
    "1.25"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Momentum is mass times velocity: 5(4) kg m/s.",
   "topic_tag": "momentum"
  },
@@ -3238,12 +3238,12 @@
   "difficulty": "easy",
   "question": "What is the momentum of a 0.5 kg body moving at 100 m/s?",
   "options": [
+   "50",
    "25",
-   "0.005",
    "5000",
-   "50"
+   "0.005"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Momentum is mass times velocity: 0.5(100) kg m/s.",
   "topic_tag": "momentum"
  },
@@ -3254,10 +3254,10 @@
   "difficulty": "easy",
   "question": "What is the momentum of a 3 kg body moving at 6 m/s?",
   "options": [
-   "9",
-   "18",
    "108",
-   "0.5"
+   "18",
+   "0.5",
+   "9"
   ],
   "answer_index": 1,
   "explanation": "Momentum is mass times velocity: 3(6) kg m/s.",
@@ -3270,12 +3270,12 @@
   "difficulty": "easy",
   "question": "A force of 50 N acts for 0.2 s. What impulse does it deliver?",
   "options": [
-   "5",
    "2",
    "10",
+   "5",
    "250"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Impulse is force times time: 50(0.2) N s.",
   "topic_tag": "impulse"
  },
@@ -3288,10 +3288,10 @@
   "options": [
    "4.8",
    "75",
-   "12",
-   "6"
+   "6",
+   "12"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Impulse is force times time: 30(0.4) N s.",
   "topic_tag": "impulse"
  },
@@ -3302,12 +3302,12 @@
   "difficulty": "easy",
   "question": "A force of 80 N acts for 0.05 s. What impulse does it deliver?",
   "options": [
-   "1600",
    "4",
+   "1600",
    "0.2",
    "2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Impulse is force times time: 80(0.05) N s.",
   "topic_tag": "impulse"
  },
@@ -3318,12 +3318,12 @@
   "difficulty": "easy",
   "question": "A force of 20 N acts for 1.5 s. What impulse does it deliver?",
   "options": [
-   "13.33",
-   "15",
+   "30",
    "45",
-   "30"
+   "15",
+   "13.33"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Impulse is force times time: 20(1.5) N s.",
   "topic_tag": "impulse"
  },
@@ -3334,12 +3334,12 @@
   "difficulty": "easy",
   "question": "A 2 kg ball changes speed from 4 m/s to 10 m/s. What is the change in its momentum?",
   "options": [
-   "6",
    "13",
+   "12",
    "28",
-   "12"
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The change is m(v - u) = 2(10 - 4).",
   "topic_tag": "momentum"
  },
@@ -3350,10 +3350,10 @@
   "difficulty": "easy",
   "question": "A 5 kg ball changes speed from 5 m/s to 20 m/s. What is the change in its momentum?",
   "options": [
-   "37.5",
+   "15",
    "75",
    "125",
-   "15"
+   "37.5"
   ],
   "answer_index": 1,
   "explanation": "The change is m(v - u) = 5(20 - 5).",
@@ -3367,11 +3367,11 @@
   "question": "A 0.2 kg ball changes speed from 0 m/s to 50 m/s. What is the change in its momentum?",
   "options": [
    "11",
-   "10",
    "5",
+   "10",
    "50"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The change is m(v - u) = 0.2(50 - 0).",
   "topic_tag": "momentum"
  },
@@ -3382,12 +3382,12 @@
   "difficulty": "easy",
   "question": "A 4 kg rifle fires a 0.02 kg bullet at 300 m/s. What is the recoil speed of the rifle?",
   "options": [
-   "60000",
-   "6",
    "1.5",
+   "6",
+   "60000",
    "75"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Total momentum stays zero, so the rifle moves back at mv/M.",
   "topic_tag": "recoil"
  },
@@ -3414,12 +3414,12 @@
   "difficulty": "easy",
   "question": "A 2 kg rifle fires a 0.05 kg bullet at 200 m/s. What is the recoil speed of the rifle?",
   "options": [
-   "10",
    "100",
    "8000",
-   "5"
+   "5",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Total momentum stays zero, so the rifle moves back at mv/M.",
   "topic_tag": "recoil"
  },
@@ -3446,12 +3446,12 @@
   "difficulty": "easy",
   "question": "Two bodies of 3 kg at 5 m/s and 2 kg at 2 m/s move in the same direction. What is the total momentum?",
   "options": [
-   "19",
    "35",
+   "19",
    "11",
    "16"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Add the two momenta: 3(5) + 2(2).",
   "topic_tag": "momentum"
  },
@@ -3462,12 +3462,12 @@
   "difficulty": "easy",
   "question": "Two bodies of 1 kg at 8 m/s and 5 kg at 1 m/s move in the same direction. What is the total momentum?",
   "options": [
-   "41",
-   "3",
    "54",
-   "13"
+   "3",
+   "13",
+   "41"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Add the two momenta: 1(8) + 5(1).",
   "topic_tag": "momentum"
  },
@@ -3494,12 +3494,12 @@
   "difficulty": "easy",
   "question": "An 8 kg body has 50 J of kinetic energy. What is the magnitude of its momentum?",
   "options": [
-   "800",
    "28.28",
-   "3.536",
-   "20"
+   "800",
+   "20",
+   "3.536"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "From KE = p^2/(2m) the momentum is sqrt(2(8)(50)).",
   "topic_tag": "momentum"
  },
@@ -3510,10 +3510,10 @@
   "difficulty": "easy",
   "question": "A 0.5 kg body has 25 J of kinetic energy. What is the magnitude of its momentum?",
   "options": [
-   "3.536",
    "25",
+   "10",
    "5",
-   "10"
+   "3.536"
   ],
   "answer_index": 2,
   "explanation": "From KE = p^2/(2m) the momentum is sqrt(2(0.5)(25)).",
@@ -3543,11 +3543,11 @@
   "question": "A 4 kg body at 5 m/s strikes a 2 kg body at -5 m/s and they stick together. What is their common velocity?",
   "options": [
    "2.667",
-   "1.667",
    "0",
-   "5"
+   "5",
+   "1.667"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Momentum is conserved in the collision: (4(5) + 2(-5))/6.",
   "topic_tag": "inelastic collisions"
  },
@@ -3558,12 +3558,12 @@
   "difficulty": "medium",
   "question": "A 1 kg body at 20 m/s strikes a 4 kg body at 0 m/s and they stick together. What is their common velocity?",
   "options": [
-   "4",
+   "10",
    "-6.667",
-   "5",
-   "10"
+   "4",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Momentum is conserved in the collision: (1(20) + 4(0))/5.",
   "topic_tag": "inelastic collisions"
  },
@@ -3575,11 +3575,11 @@
   "question": "A 3 kg body at 6 m/s strikes a 1 kg body at 2 m/s and they stick together. What is their common velocity?",
   "options": [
    "10",
-   "6",
+   "5",
    "4",
-   "5"
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Momentum is conserved in the collision: (3(6) + 1(2))/4.",
   "topic_tag": "inelastic collisions"
  },
@@ -3590,12 +3590,12 @@
   "difficulty": "medium",
   "question": "A body of 2 kg moving at 6 m/s explodes into two parts, one of 3 kg. What is the speed of the other part?",
   "options": [
-   "4",
-   "6",
    "-12",
-   "9"
+   "6",
+   "9",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The original momentum 2(6) is carried by the 3 kg fragment, so its speed is that momentum divided by 3.",
   "topic_tag": "explosions"
  },
@@ -3607,11 +3607,11 @@
   "question": "A body of 5 kg moving at 4 m/s explodes into two parts, one of 2 kg. What is the speed of the other part?",
   "options": [
    "4",
+   "6.667",
    "1.6",
-   "10",
-   "6.667"
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The original momentum 5(4) is carried by the 2 kg fragment, so its speed is that momentum divided by 2.",
   "topic_tag": "explosions"
  },
@@ -3622,12 +3622,12 @@
   "difficulty": "medium",
   "question": "A body of 4 kg moving at 10 m/s explodes into two parts, one of 5 kg. What is the speed of the other part?",
   "options": [
-   "-40",
    "10",
+   "8",
    "12.5",
-   "8"
+   "-40"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The original momentum 4(10) is carried by the 5 kg fragment, so its speed is that momentum divided by 5.",
   "topic_tag": "explosions"
  },
@@ -3638,10 +3638,10 @@
   "difficulty": "medium",
   "question": "A body's momentum changes by 10 kg m/s in 0.5 s. What average force acts on it?",
   "options": [
-   "5",
    "0.05",
+   "10",
    "20",
-   "10"
+   "5"
   ],
   "answer_index": 2,
   "explanation": "Average force is the momentum change over the time: 10/0.5.",
@@ -3654,12 +3654,12 @@
   "difficulty": "medium",
   "question": "A body's momentum changes by 24 kg m/s in 0.2 s. What average force acts on it?",
   "options": [
-   "4.8",
-   "120",
    "0.008333",
-   "60"
+   "60",
+   "120",
+   "4.8"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Average force is the momentum change over the time: 24/0.2.",
   "topic_tag": "impulse"
  },
@@ -3670,12 +3670,12 @@
   "difficulty": "medium",
   "question": "A body's momentum changes by 6 kg m/s in 3 s. What average force acts on it?",
   "options": [
-   "0.5",
-   "18",
    "2",
-   "1"
+   "18",
+   "1",
+   "0.5"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Average force is the momentum change over the time: 6/3.",
   "topic_tag": "impulse"
  },
@@ -3686,10 +3686,10 @@
   "difficulty": "medium",
   "question": "A body's momentum changes by 15 kg m/s in 0.1 s. What average force acts on it?",
   "options": [
-   "0.006667",
-   "150",
    "75",
-   "1.5"
+   "150",
+   "1.5",
+   "0.006667"
   ],
   "answer_index": 1,
   "explanation": "Average force is the momentum change over the time: 15/0.1.",
@@ -3718,12 +3718,12 @@
   "difficulty": "medium",
   "question": "A bullet of 0.01 kg embeds in a 2.99 kg block and the block rises 0.45 m. What was the bullet's speed? Take g = 10 m/s^2?",
   "options": [
-   "0.01",
    "900",
-   "897",
-   "3"
+   "3",
+   "0.01",
+   "897"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The block leaves at sqrt(2g(0.45)) and momentum conservation gives the bullet speed (m + M)V/m.",
   "topic_tag": "ballistic pendulum"
  },
@@ -3736,10 +3736,10 @@
   "options": [
    "39",
    "1",
-   "0.025",
-   "40"
+   "40",
+   "0.025"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The block leaves at sqrt(2g(0.05)) and momentum conservation gives the bullet speed (m + M)V/m.",
   "topic_tag": "ballistic pendulum"
  },
@@ -3750,12 +3750,12 @@
   "difficulty": "medium",
   "question": "A 2 kg ball moving at 6 m/s hits an identical ball at 0 m/s in a perfectly elastic head-on collision. What is the first ball's velocity after impact?",
   "options": [
-   "0",
    "3",
    "-6",
-   "6"
+   "6",
+   "0"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Equal masses exchange velocities in a perfectly elastic head-on collision, so the first ball takes 0 m/s.",
   "topic_tag": "elastic collisions"
  },
@@ -3766,12 +3766,12 @@
   "difficulty": "medium",
   "question": "A 3 kg ball moving at 4 m/s hits an identical ball at -2 m/s in a perfectly elastic head-on collision. What is the first ball's velocity after impact?",
   "options": [
+   "-2",
    "4",
-   "-4",
    "1",
-   "-2"
+   "-4"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Equal masses exchange velocities in a perfectly elastic head-on collision, so the first ball takes -2 m/s.",
   "topic_tag": "elastic collisions"
  },
@@ -3784,8 +3784,8 @@
   "options": [
    "5.5",
    "3",
-   "8",
-   "-8"
+   "-8",
+   "8"
   ],
   "answer_index": 1,
   "explanation": "Equal masses exchange velocities in a perfectly elastic head-on collision, so the first ball takes 3 m/s.",
@@ -3798,12 +3798,12 @@
   "difficulty": "medium",
   "question": "A 1 kg body hits a stationary 3 kg body and they stick together. What fraction of the initial kinetic energy is lost?",
   "options": [
-   "0.75",
    "0.5625",
+   "0.75",
    "0.25",
    "0.5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The lost fraction is m2/(m1 + m2) = 0.75.",
   "topic_tag": "inelastic collisions"
  },
@@ -3815,9 +3815,9 @@
   "question": "A 2 kg body hits a stationary 2 kg body and they stick together. What fraction of the initial kinetic energy is lost?",
   "options": [
    "0.5",
-   "10.5",
    "1.5",
-   "0.25"
+   "0.25",
+   "10.5"
   ],
   "answer_index": 0,
   "explanation": "The lost fraction is m2/(m1 + m2) = 0.5.",
@@ -3830,12 +3830,12 @@
   "difficulty": "medium",
   "question": "A ball of mass 0.2 kg strikes a wall at 5 m/s and rebounds with the same speed. What is the magnitude of its momentum change?",
   "options": [
-   "2",
-   "1",
+   "0",
    "4",
-   "0"
+   "1",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The velocity reverses, so the change is m(v) - m(-v) = 2(0.2)(5).",
   "topic_tag": "momentum"
  },
@@ -3846,12 +3846,12 @@
   "difficulty": "hard",
   "question": "A 3 kg body at 8 m/s makes a perfectly elastic head-on collision with a stationary 1 kg body. What is the first body's velocity after impact?",
   "options": [
-   "4",
-   "12",
    "-2",
-   "-4"
+   "12",
+   "-4",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "For a stationary target v1' = (m1 - m2)v1/(m1 + m2).",
   "topic_tag": "elastic collisions"
  },
@@ -3862,12 +3862,12 @@
   "difficulty": "hard",
   "question": "A 2 kg body at 10 m/s makes a perfectly elastic head-on collision with a stationary 6 kg body. What is the first body's velocity after impact?",
   "options": [
-   "5",
-   "2.5",
    "-5",
-   "-4"
+   "5",
+   "-4",
+   "2.5"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "For a stationary target v1' = (m1 - m2)v1/(m1 + m2).",
   "topic_tag": "elastic collisions"
  },
@@ -3878,12 +3878,12 @@
   "difficulty": "hard",
   "question": "A 5 kg body at 6 m/s makes a perfectly elastic head-on collision with a stationary 5 kg body. What is the first body's velocity after impact?",
   "options": [
-   "0",
    "10",
-   "1",
-   "6"
+   "0",
+   "6",
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "For a stationary target v1' = (m1 - m2)v1/(m1 + m2).",
   "topic_tag": "elastic collisions"
  },
@@ -3895,8 +3895,8 @@
   "question": "A 3 kg body moving at 8 m/s collides elastically head-on with a stationary 1 kg body. What is the target's velocity after impact?",
   "options": [
    "12",
-   "6",
    "13",
+   "6",
    "4"
   ],
   "answer_index": 0,
@@ -3910,12 +3910,12 @@
   "difficulty": "hard",
   "question": "A 2 kg body moving at 10 m/s collides elastically head-on with a stationary 6 kg body. What is the target's velocity after impact?",
   "options": [
-   "5",
-   "2.5",
    "-5",
+   "2.5",
+   "5",
    "15"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The target leaves at v2' = 2 m1 v1/(m1 + m2).",
   "topic_tag": "elastic collisions"
  },
@@ -3926,12 +3926,12 @@
   "difficulty": "hard",
   "question": "A 1 kg body moving at 5 m/s collides elastically head-on with a stationary 4 kg body. What is the target's velocity after impact?",
   "options": [
-   "1",
    "-3",
-   "2",
-   "8"
+   "8",
+   "1",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The target leaves at v2' = 2 m1 v1/(m1 + m2).",
   "topic_tag": "elastic collisions"
  },
@@ -3942,12 +3942,12 @@
   "difficulty": "hard",
   "question": "A 0.02 kg bullet at 400 m/s embeds in a stationary 3 kg block. How much kinetic energy is lost?",
   "options": [
-   "240000",
+   "1589",
    "1600",
    "10.6",
-   "1589"
+   "240000"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The fraction lost is M/(m + M) of the initial energy mv^2/2.",
   "topic_tag": "inelastic collisions"
  },
@@ -3958,12 +3958,12 @@
   "difficulty": "hard",
   "question": "A 0.01 kg bullet at 600 m/s embeds in a stationary 2 kg block. How much kinetic energy is lost?",
   "options": [
-   "1791",
-   "360000",
+   "8.955",
    "1800",
-   "8.955"
+   "1791",
+   "360000"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The fraction lost is M/(m + M) of the initial energy mv^2/2.",
   "topic_tag": "inelastic collisions"
  },
@@ -3974,12 +3974,12 @@
   "difficulty": "hard",
   "question": "A 0.05 kg bullet at 300 m/s embeds in a stationary 5 kg block. How much kinetic energy is lost?",
   "options": [
-   "2250",
    "22.28",
-   "2228",
-   "225000"
+   "225000",
+   "2250",
+   "2228"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The fraction lost is M/(m + M) of the initial energy mv^2/2.",
   "topic_tag": "inelastic collisions"
  },
@@ -4006,12 +4006,12 @@
   "difficulty": "easy",
   "question": "A body moves in a circle of radius 5 m at a constant speed of 10 m/s. What is its centripetal acceleration?",
   "options": [
-   "50",
-   "20",
    "500",
-   "2"
+   "50",
+   "2",
+   "20"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Centripetal acceleration is v^2/r = (10)^2/5.",
   "topic_tag": "centripetal acceleration"
  },
@@ -4022,12 +4022,12 @@
   "difficulty": "easy",
   "question": "A body moves in a circle of radius 2 m at a constant speed of 6 m/s. What is its centripetal acceleration?",
   "options": [
-   "3",
-   "12",
    "72",
-   "18"
+   "18",
+   "3",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Centripetal acceleration is v^2/r = (6)^2/2.",
   "topic_tag": "centripetal acceleration"
  },
@@ -4038,12 +4038,12 @@
   "difficulty": "easy",
   "question": "A body moves in a circle of radius 3 m at a constant speed of 12 m/s. What is its centripetal acceleration?",
   "options": [
-   "48",
    "4",
+   "36",
    "432",
-   "36"
+   "48"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Centripetal acceleration is v^2/r = (12)^2/3.",
   "topic_tag": "centripetal acceleration"
  },
@@ -4054,12 +4054,12 @@
   "difficulty": "easy",
   "question": "A body moves in a circle of radius 1 m at a constant speed of 4 m/s. What is its centripetal acceleration?",
   "options": [
-   "16",
+   "26",
    "4",
    "17",
-   "26"
+   "16"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Centripetal acceleration is v^2/r = (4)^2/1.",
   "topic_tag": "centripetal acceleration"
  },
@@ -4070,12 +4070,12 @@
   "difficulty": "easy",
   "question": "A 2 kg body moves in a circle of radius 5 m at 10 m/s. What centripetal force acts on it?",
   "options": [
-   "20",
-   "4",
+   "100",
    "40",
-   "100"
+   "20",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The force is mv^2/r = 2(10)^2/5.",
   "topic_tag": "centripetal force"
  },
@@ -4088,10 +4088,10 @@
   "options": [
    "3",
    "9",
-   "18",
-   "12"
+   "12",
+   "18"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The force is mv^2/r = 1(6)^2/2.",
   "topic_tag": "centripetal force"
  },
@@ -4102,12 +4102,12 @@
   "difficulty": "easy",
   "question": "A 3 kg body moves in a circle of radius 2 m at 4 m/s. What centripetal force acts on it?",
   "options": [
-   "24",
-   "6",
    "12",
-   "25"
+   "25",
+   "6",
+   "24"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The force is mv^2/r = 3(4)^2/2.",
   "topic_tag": "centripetal force"
  },
@@ -4118,12 +4118,12 @@
   "difficulty": "easy",
   "question": "A 4 kg body moves in a circle of radius 8 m at 10 m/s. What centripetal force acts on it?",
   "options": [
-   "25",
-   "5",
+   "50",
    "320",
-   "50"
+   "5",
+   "25"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The force is mv^2/r = 4(10)^2/8.",
   "topic_tag": "centripetal force"
  },
@@ -4134,12 +4134,12 @@
   "difficulty": "easy",
   "question": "A body rotates at a frequency of 2 Hz. What is its period?",
   "options": [
-   "4",
    "0.25",
    "0.5",
+   "4",
    "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The period is the reciprocal of the frequency: 1/2.",
   "topic_tag": "period"
  },
@@ -4151,9 +4151,9 @@
   "question": "A body rotates at a frequency of 0.25 Hz. What is its period?",
   "options": [
    "4",
-   "0.5",
+   "2",
    "0.25",
-   "2"
+   "0.5"
   ],
   "answer_index": 0,
   "explanation": "The period is the reciprocal of the frequency: 1/0.25.",
@@ -4166,12 +4166,12 @@
   "difficulty": "easy",
   "question": "A body rotates at a frequency of 5 Hz. What is its period?",
   "options": [
+   "0.2",
    "5",
-   "0.1",
    "10",
-   "0.2"
+   "0.1"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The period is the reciprocal of the frequency: 1/5.",
   "topic_tag": "period"
  },
@@ -4182,10 +4182,10 @@
   "difficulty": "easy",
   "question": "A body rotates at a frequency of 0.5 Hz. What is its period?",
   "options": [
-   "1",
    "3",
+   "0.5",
    "2",
-   "0.5"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "The period is the reciprocal of the frequency: 1/0.5.",
@@ -4198,12 +4198,12 @@
   "difficulty": "easy",
   "question": "A body moves in a circle of radius 2 m and completes one turn in 4 s. What is its speed? Use pi = 3.14?",
   "options": [
-   "3.14",
    "50.24",
    "6.28",
+   "3.14",
    "1.57"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The path length per turn is 2(3.14)r, covered in 4 s.",
   "topic_tag": "circular speed"
  },
@@ -4214,12 +4214,12 @@
   "difficulty": "easy",
   "question": "A body moves in a circle of radius 5 m and completes one turn in 2 s. What is its speed? Use pi = 3.14?",
   "options": [
-   "7.85",
-   "15.7",
+   "31.4",
    "62.8",
-   "31.4"
+   "7.85",
+   "15.7"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The path length per turn is 2(3.14)r, covered in 2 s.",
   "topic_tag": "circular speed"
  },
@@ -4246,12 +4246,12 @@
   "difficulty": "easy",
   "question": "A point moves on a circle of radius 2 m with angular speed 3 rad/s. What is its linear speed?",
   "options": [
-   "3",
-   "1.5",
    "6",
+   "1.5",
+   "3",
    "12"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Linear speed is angular speed times radius: 3(2).",
   "topic_tag": "angular speed"
  },
@@ -4263,8 +4263,8 @@
   "question": "A point moves on a circle of radius 0.5 m with angular speed 4 rad/s. What is its linear speed?",
   "options": [
    "3",
-   "1",
    "8",
+   "1",
    "2"
   ],
   "answer_index": 3,
@@ -4295,9 +4295,9 @@
   "question": "A car of mass 1000 kg rounds a flat curve of radius 20 m at 10 m/s. What minimum coefficient of friction keeps it on the road? Take g = 10 m/s^2?",
   "options": [
    "0.5",
-   "0.05",
+   "5",
    "1",
-   "5"
+   "0.05"
   ],
   "answer_index": 0,
   "explanation": "Friction supplies mv^2/r, so the minimum coefficient is v^2/(rg).",
@@ -4310,12 +4310,12 @@
   "difficulty": "easy",
   "question": "A car of mass 1000 kg rounds a flat curve of radius 18 m at 6 m/s. What minimum coefficient of friction keeps it on the road? Take g = 10 m/s^2?",
   "options": [
+   "0.4",
    "0.2",
-   "0.03333",
    "2",
-   "0.4"
+   "0.03333"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Friction supplies mv^2/r, so the minimum coefficient is v^2/(rg).",
   "topic_tag": "friction on a curve"
  },
@@ -4326,12 +4326,12 @@
   "difficulty": "medium",
   "question": "A body moves in a circle of radius 4 m with centripetal acceleration 1 m/s^2. What is its period? Use pi = 3.14?",
   "options": [
-   "6.28",
+   "2",
    "3.14",
-   "12.56",
-   "2"
+   "6.28",
+   "12.56"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "From a = 4(pi)^2 r/T^2, T = 2(3.14)sqrt(r/a).",
   "topic_tag": "period"
  },
@@ -4342,12 +4342,12 @@
   "difficulty": "medium",
   "question": "A body moves in a circle of radius 9 m with centripetal acceleration 1 m/s^2. What is its period? Use pi = 3.14?",
   "options": [
+   "18.84",
    "2.093",
-   "9.42",
    "3",
-   "18.84"
+   "9.42"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "From a = 4(pi)^2 r/T^2, T = 2(3.14)sqrt(r/a).",
   "topic_tag": "period"
  },
@@ -4358,12 +4358,12 @@
   "difficulty": "medium",
   "question": "A stone on a string of length 0.5 m is whirled in a horizontal circle at 1 rev/s. What is its centripetal acceleration? Use pi = 3.14?",
   "options": [
-   "3.14",
    "4.93",
-   "20.72",
-   "19.72"
+   "19.72",
+   "3.14",
+   "20.72"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The acceleration is (2 pi f)^2 r = 39.4 f^2 r.",
   "topic_tag": "centripetal acceleration"
  },
@@ -4374,12 +4374,12 @@
   "difficulty": "medium",
   "question": "A stone on a string of length 1 m is whirled in a horizontal circle at 2 rev/s. What is its centripetal acceleration? Use pi = 3.14?",
   "options": [
-   "39.44",
    "78.88",
-   "25.12",
-   "157.8"
+   "39.44",
+   "157.8",
+   "25.12"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The acceleration is (2 pi f)^2 r = 39.4 f^2 r.",
   "topic_tag": "centripetal acceleration"
  },
@@ -4391,11 +4391,11 @@
   "question": "A stone on a string of length 0.25 m is whirled in a horizontal circle at 2 rev/s. What is its centripetal acceleration? Use pi = 3.14?",
   "options": [
    "9.86",
-   "39.44",
    "19.72",
-   "6.28"
+   "6.28",
+   "39.44"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The acceleration is (2 pi f)^2 r = 39.4 f^2 r.",
   "topic_tag": "centripetal acceleration"
  },
@@ -4422,12 +4422,12 @@
   "difficulty": "medium",
   "question": "At a height of 6400 km above the surface, what is g? Use g = 10 m/s^2 at the surface and Earth radius 6400 km?",
   "options": [
-   "5",
-   "20",
    "2.5",
-   "3.5"
+   "5",
+   "3.5",
+   "20"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "g falls as 1/r^2 from the centre, so g' = g(R/(R+h))^2.",
   "topic_tag": "gravitational field"
  },
@@ -4455,9 +4455,9 @@
   "question": "A wheel of radius 0.5 m turns at 4 rad/s. What is the acceleration of a point on its rim?",
   "options": [
    "8",
-   "2",
    "4",
-   "32"
+   "32",
+   "2"
   ],
   "answer_index": 0,
   "explanation": "A rim point has centripetal acceleration omega^2 r = (4)^2(0.5).",
@@ -4470,12 +4470,12 @@
   "difficulty": "medium",
   "question": "A wheel of radius 2 m turns at 3 rad/s. What is the acceleration of a point on its rim?",
   "options": [
-   "18",
-   "4.5",
    "6",
+   "4.5",
+   "18",
    "9"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A rim point has centripetal acceleration omega^2 r = (3)^2(2).",
   "topic_tag": "centripetal acceleration"
  },
@@ -4488,8 +4488,8 @@
   "options": [
    "26",
    "25",
-   "5",
-   "12.5"
+   "12.5",
+   "5"
   ],
   "answer_index": 1,
   "explanation": "A rim point has centripetal acceleration omega^2 r = (5)^2(1).",
@@ -4518,12 +4518,12 @@
   "difficulty": "medium",
   "question": "A car of mass 800 kg rounds a curve of radius 30 m at 15 m/s. What centripetal force acts on it?",
   "options": [
-   "5400000",
    "6000",
    "400",
+   "5400000",
    "3000"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The force is mv^2/r = 800(15)^2/30 newtons.",
   "topic_tag": "centripetal force"
  },
@@ -4536,8 +4536,8 @@
   "options": [
    "3000",
    "1500",
-   "4800000",
-   "300"
+   "300",
+   "4800000"
   ],
   "answer_index": 0,
   "explanation": "The force is mv^2/r = 1200(10)^2/40 newtons.",
@@ -4550,12 +4550,12 @@
   "difficulty": "medium",
   "question": "A body makes 10 complete revolutions in 5 s. What is its frequency?",
   "options": [
-   "12.56",
    "0.5",
-   "2",
-   "50"
+   "12.56",
+   "50",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Frequency is turns per second: 10/5 Hz.",
   "topic_tag": "frequency"
  },
@@ -4566,12 +4566,12 @@
   "difficulty": "medium",
   "question": "A body makes 30 complete revolutions in 6 s. What is its frequency?",
   "options": [
-   "31.4",
+   "0.2",
    "180",
-   "5",
-   "0.2"
+   "31.4",
+   "5"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Frequency is turns per second: 30/6 Hz.",
   "topic_tag": "frequency"
  },
@@ -4584,8 +4584,8 @@
   "options": [
    "0.8",
    "1.25",
-   "20",
-   "7.85"
+   "7.85",
+   "20"
   ],
   "answer_index": 1,
   "explanation": "Frequency is turns per second: 5/4 Hz.",
@@ -4598,12 +4598,12 @@
   "difficulty": "medium",
   "question": "A string breaks at a tension of 100 N. What is the greatest speed it can give a 1 kg body on a circle of radius 1 m?",
   "options": [
-   "14.14",
    "10",
-   "11",
-   "100"
+   "100",
+   "14.14",
+   "11"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Setting T = mv^2/r gives v = sqrt(Tr/m).",
   "topic_tag": "centripetal force"
  },
@@ -4630,12 +4630,12 @@
   "difficulty": "medium",
   "question": "A string breaks at a tension of 50 N. What is the greatest speed it can give a 0.5 kg body on a circle of radius 1 m?",
   "options": [
-   "11",
-   "100",
    "14.14",
-   "10"
+   "11",
+   "10",
+   "100"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Setting T = mv^2/r gives v = sqrt(Tr/m).",
   "topic_tag": "centripetal force"
  },
@@ -4646,12 +4646,12 @@
   "difficulty": "hard",
   "question": "Masses m and 4m are 3 m apart. At what distance from the smaller mass is the net gravitational field zero?",
   "options": [
-   "0.6",
+   "1",
    "0.75",
-   "2",
-   "1"
+   "0.6",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The fields cancel where m/x^2 = 4m/(d-x)^2, so x = d/3.",
   "topic_tag": "gravitation"
  },
@@ -4662,12 +4662,12 @@
   "difficulty": "hard",
   "question": "Masses m and 4m are 6 m apart. At what distance from the smaller mass is the net gravitational field zero?",
   "options": [
+   "4",
    "1.2",
    "2",
-   "1.5",
-   "4"
+   "1.5"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The fields cancel where m/x^2 = 4m/(d-x)^2, so x = d/3.",
   "topic_tag": "gravitation"
  },
@@ -4680,8 +4680,8 @@
   "options": [
    "3",
    "1.8",
-   "2.25",
-   "6"
+   "6",
+   "2.25"
   ],
   "answer_index": 0,
   "explanation": "The fields cancel where m/x^2 = 4m/(d-x)^2, so x = d/3.",
@@ -4695,11 +4695,11 @@
   "question": "A car rounds a curve banked so that tan(theta) = 0.5 with no friction. At what speed can it take the curve if the radius is 20 m? Take g = 10 m/s^2?",
   "options": [
    "7.071",
-   "100",
    "10",
-   "20"
+   "20",
+   "100"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "No friction means v^2 = rg tan(theta) = 20(10)(0.5).",
   "topic_tag": "banked curve"
  },
@@ -4710,8 +4710,8 @@
   "difficulty": "hard",
   "question": "A car rounds a curve banked so that tan(theta) = 0.25 with no friction. At what speed can it take the curve if the radius is 20 m? Take g = 10 m/s^2?",
   "options": [
-   "5",
    "28.28",
+   "5",
    "50",
    "7.071"
   ],
@@ -4727,9 +4727,9 @@
   "question": "A car rounds a curve banked so that tan(theta) = 0.75 with no friction. At what speed can it take the curve if the radius is 20 m? Take g = 10 m/s^2?",
   "options": [
    "8.66",
-   "150",
+   "16.33",
    "12.25",
-   "16.33"
+   "150"
   ],
   "answer_index": 2,
   "explanation": "No friction means v^2 = rg tan(theta) = 20(10)(0.75).",
@@ -4758,12 +4758,12 @@
   "difficulty": "hard",
   "question": "What is the minimum speed at the top of a vertical circle of radius 1 m for the body to stay on the path? Take g = 10 m/s^2?",
   "options": [
-   "4.472",
    "3.162",
-   "10",
-   "2.236"
+   "4.472",
+   "2.236",
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "At the top gravity alone provides mv^2/r, so v = sqrt(gr).",
   "topic_tag": "vertical circle"
  },
@@ -4774,12 +4774,12 @@
   "difficulty": "hard",
   "question": "What is the minimum speed at the top of a vertical circle of radius 2.5 m for the body to stay on the path? Take g = 10 m/s^2?",
   "options": [
-   "5",
    "25",
+   "5",
    "3.536",
    "7.071"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "At the top gravity alone provides mv^2/r, so v = sqrt(gr).",
   "topic_tag": "vertical circle"
  },
@@ -4790,12 +4790,12 @@
   "difficulty": "hard",
   "question": "A satellite orbits with period 2 hours at radius r. What is its period at radius 4r?",
   "options": [
-   "4",
+   "16",
    "32",
    "8",
-   "16"
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Kepler's third law gives T proportional to r^1.5, and 4^1.5 = 8.",
   "topic_tag": "satellite motion"
  },
@@ -4806,12 +4806,12 @@
   "difficulty": "easy",
   "question": "A wave has frequency 50 Hz and wavelength 2 m. What is its speed?",
   "options": [
-   "100",
+   "0.04",
    "25",
-   "50",
-   "0.04"
+   "100",
+   "50"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Wave speed is frequency times wavelength: 50(2).",
   "topic_tag": "wave speed"
  },
@@ -4838,12 +4838,12 @@
   "difficulty": "easy",
   "question": "A wave has frequency 10 Hz and wavelength 3 m. What is its speed?",
   "options": [
+   "0.3",
    "30",
    "15",
-   "0.3",
    "3.333"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Wave speed is frequency times wavelength: 10(3).",
   "topic_tag": "wave speed"
  },
@@ -4854,12 +4854,12 @@
   "difficulty": "easy",
   "question": "A wave has frequency 100 Hz and wavelength 1 m. What is its speed?",
   "options": [
-   "0.01",
-   "101",
+   "100",
    "50",
-   "100"
+   "101",
+   "0.01"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Wave speed is frequency times wavelength: 100(1).",
   "topic_tag": "wave speed"
  },
@@ -4870,12 +4870,12 @@
   "difficulty": "easy",
   "question": "A wave has period 0.5 s. What is its frequency?",
   "options": [
-   "2",
-   "1",
+   "3",
    "0.5",
-   "3"
+   "1",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Frequency is the reciprocal of the period: 1/0.5 Hz.",
   "topic_tag": "frequency"
  },
@@ -4886,12 +4886,12 @@
   "difficulty": "easy",
   "question": "A wave has period 4 s. What is its frequency?",
   "options": [
+   "0.125",
    "8",
    "0.25",
-   "4",
-   "0.125"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Frequency is the reciprocal of the period: 1/4 Hz.",
   "topic_tag": "frequency"
  },
@@ -4903,9 +4903,9 @@
   "question": "A wave has period 0.02 s. What is its frequency?",
   "options": [
    "50",
-   "0.02",
    "0.04",
-   "25"
+   "25",
+   "0.02"
   ],
   "answer_index": 0,
   "explanation": "Frequency is the reciprocal of the period: 1/0.02 Hz.",
@@ -4918,12 +4918,12 @@
   "difficulty": "easy",
   "question": "A spring of constant 200 N/m is stretched by 0.05 m. What force does it exert?",
   "options": [
-   "10",
+   "0.5",
    "4000",
    "5",
-   "0.5"
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Hooke's law gives F = kx = 200(0.05).",
   "topic_tag": "hooke law"
  },
@@ -4935,8 +4935,8 @@
   "question": "A spring of constant 100 N/m is stretched by 0.2 m. What force does it exert?",
   "options": [
    "4",
-   "500",
    "10",
+   "500",
    "20"
   ],
   "answer_index": 3,
@@ -4950,12 +4950,12 @@
   "difficulty": "easy",
   "question": "A spring of constant 50 N/m is stretched by 0.3 m. What force does it exert?",
   "options": [
-   "15",
-   "166.7",
    "7.5",
-   "4.5"
+   "15",
+   "4.5",
+   "166.7"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Hooke's law gives F = kx = 50(0.3).",
   "topic_tag": "hooke law"
  },
@@ -4966,12 +4966,12 @@
   "difficulty": "easy",
   "question": "A wave travels at 340 m/s with frequency 170 Hz. What is its wavelength?",
   "options": [
+   "4",
    "57800",
    "2",
-   "4",
    "0.5"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Wavelength is speed over frequency: 340/170.",
   "topic_tag": "wavelength"
  },
@@ -4983,11 +4983,11 @@
   "question": "A wave travels at 340 m/s with frequency 340 Hz. What is its wavelength?",
   "options": [
    "2",
+   "115600",
    "1",
-   "11",
-   "115600"
+   "11"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Wavelength is speed over frequency: 340/340.",
   "topic_tag": "wavelength"
  },
@@ -4998,12 +4998,12 @@
   "difficulty": "easy",
   "question": "A wave travels at 1500 m/s with frequency 500 Hz. What is its wavelength?",
   "options": [
-   "3",
    "0.3333",
+   "750000",
    "6",
-   "750000"
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Wavelength is speed over frequency: 1500/500.",
   "topic_tag": "wavelength"
  },
@@ -5014,10 +5014,10 @@
   "difficulty": "easy",
   "question": "A mass of 1 kg hangs on a spring of constant 100 N/m. What is the period of its oscillation? Use pi = 3.14?",
   "options": [
-   "0.314",
    "62.8",
+   "0.1",
    "0.628",
-   "0.1"
+   "0.314"
   ],
   "answer_index": 2,
   "explanation": "The period is 2(pi)sqrt(m/k) = 6.28 sqrt(1/100).",
@@ -5030,12 +5030,12 @@
   "difficulty": "easy",
   "question": "A mass of 4 kg hangs on a spring of constant 100 N/m. What is the period of its oscillation? Use pi = 3.14?",
   "options": [
-   "0.628",
-   "31.4",
+   "1.256",
    "0.2",
-   "1.256"
+   "31.4",
+   "0.628"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The period is 2(pi)sqrt(m/k) = 6.28 sqrt(4/100).",
   "topic_tag": "spring oscillation"
  },
@@ -5046,9 +5046,9 @@
   "difficulty": "easy",
   "question": "A mass of 0.25 kg hangs on a spring of constant 25 N/m. What is the period of its oscillation? Use pi = 3.14?",
   "options": [
-   "0.1",
-   "0.314",
    "62.8",
+   "0.314",
+   "0.1",
    "0.628"
   ],
   "answer_index": 3,
@@ -5062,12 +5062,12 @@
   "difficulty": "easy",
   "question": "What is the period of a simple pendulum of length 2.5 m? Use pi = 3.14 and g = 10 m/s^2?",
   "options": [
-   "12.56",
+   "3.14",
    "0.5",
    "1.57",
-   "3.14"
+   "12.56"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The period is 2(pi)sqrt(L/g) = 6.28 sqrt(2.5/10).",
   "topic_tag": "pendulum"
  },
@@ -5078,12 +5078,12 @@
   "difficulty": "easy",
   "question": "What is the period of a simple pendulum of length 0.1 m? Use pi = 3.14 and g = 10 m/s^2?",
   "options": [
-   "0.314",
    "62.8",
-   "0.1",
-   "0.628"
+   "0.314",
+   "0.628",
+   "0.1"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The period is 2(pi)sqrt(L/g) = 6.28 sqrt(0.1/10).",
   "topic_tag": "pendulum"
  },
@@ -5094,12 +5094,12 @@
   "difficulty": "easy",
   "question": "What is the period of a simple pendulum of length 10 m? Use pi = 3.14 and g = 10 m/s^2?",
   "options": [
-   "6.28",
-   "3.14",
    "7.28",
-   "1"
+   "6.28",
+   "1",
+   "3.14"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The period is 2(pi)sqrt(L/g) = 6.28 sqrt(10/10).",
   "topic_tag": "pendulum"
  },
@@ -5142,12 +5142,12 @@
   "difficulty": "medium",
   "question": "A body oscillates with amplitude 0.02 m at frequency 5 Hz. What is its maximum speed? Use pi = 3.14?",
   "options": [
-   "0.314",
+   "3.14",
    "1.256",
-   "0.628",
-   "3.14"
+   "0.314",
+   "0.628"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The maximum speed is omega A = 2(pi)fA = 6.28(5)(0.02).",
   "topic_tag": "simple harmonic motion"
  },
@@ -5159,11 +5159,11 @@
   "question": "A body oscillates with amplitude 0.5 m at frequency 1 Hz. What is its maximum speed? Use pi = 3.14?",
   "options": [
    "4.14",
-   "1.57",
    "6.28",
-   "3.14"
+   "3.14",
+   "1.57"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The maximum speed is omega A = 2(pi)fA = 6.28(1)(0.5).",
   "topic_tag": "simple harmonic motion"
  },
@@ -5174,12 +5174,12 @@
   "difficulty": "medium",
   "question": "A body oscillates with amplitude 0.1 m at frequency 2 Hz. What is its maximum acceleration? Use pi = 3.14?",
   "options": [
-   "1.256",
-   "15.78",
    "7.888",
-   "16.78"
+   "1.256",
+   "16.78",
+   "15.78"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The maximum acceleration is omega^2 A = 39.4 f^2 A.",
   "topic_tag": "simple harmonic motion"
  },
@@ -5190,10 +5190,10 @@
   "difficulty": "medium",
   "question": "A body oscillates with amplitude 0.02 m at frequency 5 Hz. What is its maximum acceleration? Use pi = 3.14?",
   "options": [
-   "9.86",
+   "0.628",
    "19.72",
-   "3.944",
-   "0.628"
+   "9.86",
+   "3.944"
   ],
   "answer_index": 1,
   "explanation": "The maximum acceleration is omega^2 A = 39.4 f^2 A.",
@@ -5206,12 +5206,12 @@
   "difficulty": "medium",
   "question": "A body oscillates with amplitude 0.05 m at frequency 4 Hz. What is its maximum acceleration? Use pi = 3.14?",
   "options": [
-   "15.78",
    "31.55",
-   "1.256",
-   "7.888"
+   "15.78",
+   "7.888",
+   "1.256"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The maximum acceleration is omega^2 A = 39.4 f^2 A.",
   "topic_tag": "simple harmonic motion"
  },
@@ -5224,8 +5224,8 @@
   "options": [
    "100",
    "10000",
-   "0.01",
-   "1"
+   "1",
+   "0.01"
   ],
   "answer_index": 0,
   "explanation": "The speed is sqrt(T/mu) = sqrt(100/0.01).",
@@ -5238,12 +5238,12 @@
   "difficulty": "medium",
   "question": "A string of linear density 0.04 kg/m is under a tension of 400 N. What is the speed of a wave on it?",
   "options": [
-   "10000",
+   "4",
    "0.01",
-   "100",
-   "4"
+   "10000",
+   "100"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The speed is sqrt(T/mu) = sqrt(400/0.04).",
   "topic_tag": "wave speed"
  },
@@ -5254,9 +5254,9 @@
   "difficulty": "medium",
   "question": "A string of linear density 0.01 kg/m is under a tension of 900 N. What is the speed of a wave on it?",
   "options": [
-   "3",
-   "300",
    "90000",
+   "300",
+   "3",
    "0.003333"
   ],
   "answer_index": 1,
@@ -5270,12 +5270,12 @@
   "difficulty": "medium",
   "question": "A mass of 2 kg stretches a spring by 0.1 m when hung on it. What is the spring constant? Use g = 10 m/s^2?",
   "options": [
-   "2",
-   "100",
+   "200",
    "20",
-   "200"
+   "100",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "At rest kx = mg, so k = 2(10)/0.1.",
   "topic_tag": "hooke law"
  },
@@ -5286,8 +5286,8 @@
   "difficulty": "medium",
   "question": "A mass of 0.5 kg stretches a spring by 0.05 m when hung on it. What is the spring constant? Use g = 10 m/s^2?",
   "options": [
-   "0.25",
    "50",
+   "0.25",
    "10",
    "100"
   ],
@@ -5302,12 +5302,12 @@
   "difficulty": "medium",
   "question": "A mass of 4 kg stretches a spring by 0.2 m when hung on it. What is the spring constant? Use g = 10 m/s^2?",
   "options": [
-   "20",
    "100",
    "200",
+   "20",
    "8"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "At rest kx = mg, so k = 4(10)/0.2.",
   "topic_tag": "hooke law"
  },
@@ -5318,12 +5318,12 @@
   "difficulty": "medium",
   "question": "A spring of constant 200 N/m oscillates with amplitude 0.1 m. What is the total energy of the motion?",
   "options": [
-   "10",
-   "4",
    "1",
-   "2"
+   "10",
+   "2",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The energy is half the constant times the amplitude squared.",
   "topic_tag": "simple harmonic motion"
  },
@@ -5334,12 +5334,12 @@
   "difficulty": "medium",
   "question": "A spring of constant 100 N/m oscillates with amplitude 0.2 m. What is the total energy of the motion?",
   "options": [
-   "4",
-   "2",
    "8",
-   "10"
+   "10",
+   "4",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The energy is half the constant times the amplitude squared.",
   "topic_tag": "simple harmonic motion"
  },
@@ -5350,12 +5350,12 @@
   "difficulty": "medium",
   "question": "A spring of constant 50 N/m oscillates with amplitude 0.4 m. What is the total energy of the motion?",
   "options": [
-   "8",
    "10",
-   "4",
-   "16"
+   "8",
+   "16",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The energy is half the constant times the amplitude squared.",
   "topic_tag": "simple harmonic motion"
  },
@@ -5366,12 +5366,12 @@
   "difficulty": "medium",
   "question": "A wave of wavelength 2 m travels at 340 m/s. What is its period?",
   "options": [
-   "170",
-   "680",
+   "0.01176",
    "0.005882",
-   "0.01176"
+   "170",
+   "680"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The period is wavelength over speed: 2/340.",
   "topic_tag": "period"
  },
@@ -5398,12 +5398,12 @@
   "difficulty": "medium",
   "question": "A wave of wavelength 0.5 m travels at 1500 m/s. What is its period?",
   "options": [
+   "3000",
    "0.0003333",
-   "750",
    "0.0006667",
-   "3000"
+   "750"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The period is wavelength over speed: 0.5/1500.",
   "topic_tag": "period"
  },
@@ -5414,12 +5414,12 @@
   "difficulty": "medium",
   "question": "A pendulum has period 2 s on Earth. What is its period on the Moon, where g is one sixth of its value on Earth?",
   "options": [
-   "12",
-   "72",
    "4.899",
-   "0.8165"
+   "12",
+   "0.8165",
+   "72"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The period goes as 1/sqrt(g), so it grows by sqrt(6) = 2.45.",
   "topic_tag": "pendulum"
  },
@@ -5431,11 +5431,11 @@
   "question": "A pendulum has period 3 s on Earth. What is its period on the Moon, where g is one sixth of its value on Earth?",
   "options": [
    "108",
-   "1.225",
    "7.348",
+   "1.225",
    "18"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The period goes as 1/sqrt(g), so it grows by sqrt(6) = 2.45.",
   "topic_tag": "pendulum"
  },
@@ -5446,12 +5446,12 @@
   "difficulty": "hard",
   "question": "Two tuning forks of frequencies 300 Hz and 304 Hz sound together. What beat frequency is heard?",
   "options": [
-   "604",
-   "4",
+   "302",
    "8",
-   "302"
+   "604",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The beat frequency is the difference of the two frequencies.",
   "topic_tag": "beats"
  },
@@ -5462,12 +5462,12 @@
   "difficulty": "hard",
   "question": "Two tuning forks of frequencies 250 Hz and 256 Hz sound together. What beat frequency is heard?",
   "options": [
-   "12",
+   "6",
    "506",
-   "253",
-   "6"
+   "12",
+   "253"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The beat frequency is the difference of the two frequencies.",
   "topic_tag": "beats"
  },
@@ -5478,10 +5478,10 @@
   "difficulty": "hard",
   "question": "Two tuning forks of frequencies 440 Hz and 442 Hz sound together. What beat frequency is heard?",
   "options": [
-   "441",
+   "882",
    "2",
    "4",
-   "882"
+   "441"
   ],
   "answer_index": 1,
   "explanation": "The beat frequency is the difference of the two frequencies.",
@@ -5494,12 +5494,12 @@
   "difficulty": "hard",
   "question": "A pipe closed at one end has length 0.5 m. What is the wavelength of its fundamental note?",
   "options": [
-   "2",
-   "0.25",
    "1",
-   "0.5"
+   "2",
+   "0.5",
+   "0.25"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A closed pipe holds a quarter wave, so the wavelength is 4L.",
   "topic_tag": "resonance"
  },
@@ -5511,9 +5511,9 @@
   "question": "A pipe closed at one end has length 0.25 m. What is the wavelength of its fundamental note?",
   "options": [
    "0.5",
-   "0.25",
+   "0.125",
    "1",
-   "0.125"
+   "0.25"
   ],
   "answer_index": 2,
   "explanation": "A closed pipe holds a quarter wave, so the wavelength is 4L.",
@@ -5526,12 +5526,12 @@
   "difficulty": "hard",
   "question": "A pipe closed at one end has length 0.75 m. What is the wavelength of its fundamental note?",
   "options": [
-   "1.5",
-   "0.75",
    "3",
-   "0.375"
+   "1.5",
+   "0.375",
+   "0.75"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A closed pipe holds a quarter wave, so the wavelength is 4L.",
   "topic_tag": "resonance"
  },
@@ -5543,8 +5543,8 @@
   "question": "An open pipe has length 0.5 m. What is the wavelength of its fundamental note?",
   "options": [
    "2",
-   "0.5",
    "0.75",
+   "0.5",
    "1"
   ],
   "answer_index": 3,
@@ -5574,12 +5574,12 @@
   "difficulty": "hard",
   "question": "An open pipe has length 0.3 m. What is the wavelength of its fundamental note?",
   "options": [
-   "0.3",
    "0.6",
-   "1.2",
-   "0.45"
+   "0.45",
+   "0.3",
+   "1.2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "An open pipe holds a half wave, so the wavelength is 2L.",
   "topic_tag": "resonance"
  },
@@ -5591,8 +5591,8 @@
   "question": "A source emits 500 Hz and an observer moves toward it at 34 m/s. What frequency does the observer hear? Take the speed of sound as 340 m/s?",
   "options": [
    "534",
-   "454.5",
    "450",
+   "454.5",
    "550"
   ],
   "answer_index": 3,
@@ -5607,9 +5607,9 @@
   "question": "What is the thermodynamic temperature of 27 degrees Celsius?",
   "options": [
    "300",
-   "80.6",
    "-246",
-   "127"
+   "127",
+   "80.6"
   ],
   "answer_index": 0,
   "explanation": "Kelvin is the Celsius value plus 273: 27 + 273.",
@@ -5623,11 +5623,11 @@
   "question": "What is the thermodynamic temperature of 100 degrees Celsius?",
   "options": [
    "212",
-   "-173",
+   "373",
    "200",
-   "373"
+   "-173"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Kelvin is the Celsius value plus 273: 100 + 273.",
   "topic_tag": "temperature scales"
  },
@@ -5639,11 +5639,11 @@
   "question": "What is the thermodynamic temperature of -73 degrees Celsius?",
   "options": [
    "27",
-   "-99.4",
+   "200",
    "-346",
-   "200"
+   "-99.4"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Kelvin is the Celsius value plus 273: -73 + 273.",
   "topic_tag": "temperature scales"
  },
@@ -5654,12 +5654,12 @@
   "difficulty": "easy",
   "question": "What is the thermodynamic temperature of 227 degrees Celsius?",
   "options": [
-   "500",
    "-46",
+   "327",
    "440.6",
-   "327"
+   "500"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Kelvin is the Celsius value plus 273: 227 + 273.",
   "topic_tag": "temperature scales"
  },
@@ -5687,9 +5687,9 @@
   "question": "How much heat raises the temperature of 1 kg of a substance of specific heat 900 J/(kg K) by 20 K?",
   "options": [
    "18000",
-   "18001",
    "45",
-   "9000"
+   "9000",
+   "18001"
   ],
   "answer_index": 0,
   "explanation": "Heat is mc(dT) = 1(900)(20) joules.",
@@ -5702,12 +5702,12 @@
   "difficulty": "easy",
   "question": "How much heat raises the temperature of 0.5 kg of a substance of specific heat 4200 J/(kg K) by 4 K?",
   "options": [
-   "8400",
-   "525",
    "16800",
-   "4200"
+   "4200",
+   "8400",
+   "525"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Heat is mc(dT) = 0.5(4200)(4) joules.",
   "topic_tag": "specific heat"
  },
@@ -5718,12 +5718,12 @@
   "difficulty": "easy",
   "question": "How much heat raises the temperature of 3 kg of a substance of specific heat 400 J/(kg K) by 50 K?",
   "options": [
-   "60000",
-   "24",
+   "30000",
    "20000",
-   "30000"
+   "24",
+   "60000"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Heat is mc(dT) = 3(400)(50) joules.",
   "topic_tag": "specific heat"
  },
@@ -5734,12 +5734,12 @@
   "difficulty": "easy",
   "question": "8400 J of heat raises 2 kg of a substance by 10 K. What is its specific heat capacity?",
   "options": [
+   "1680",
    "0.002381",
    "420",
-   "4200",
-   "1680"
+   "4200"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "From Q = mc(dT), c = 8400/((2)(10)).",
   "topic_tag": "specific heat"
  },
@@ -5752,10 +5752,10 @@
   "options": [
    "0.002222",
    "451",
-   "450",
-   "9000"
+   "9000",
+   "450"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "From Q = mc(dT), c = 9000/((1)(20)).",
   "topic_tag": "specific heat"
  },
@@ -5766,10 +5766,10 @@
   "difficulty": "easy",
   "question": "6300 J of heat raises 0.5 kg of a substance by 3 K. What is its specific heat capacity?",
   "options": [
+   "12600",
    "1050",
-   "0.0002381",
    "4200",
-   "12600"
+   "0.0002381"
   ],
   "answer_index": 2,
   "explanation": "From Q = mc(dT), c = 6300/((0.5)(3)).",
@@ -5782,12 +5782,12 @@
   "difficulty": "easy",
   "question": "How much heat melts 0.5 kg of a substance whose latent heat of fusion is 334 kJ/kg? Give the answer in kJ?",
   "options": [
-   "668",
    "167",
+   "83.5",
    "167000",
-   "83.5"
+   "668"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The heat needed is mL = 0.5(334) kilojoules.",
   "topic_tag": "latent heat"
  },
@@ -5798,9 +5798,9 @@
   "difficulty": "easy",
   "question": "How much heat melts 2 kg of a substance whose latent heat of fusion is 2260 kJ/kg? Give the answer in kJ?",
   "options": [
-   "1130",
-   "2260",
    "4520000",
+   "2260",
+   "1130",
    "4520"
   ],
   "answer_index": 3,
@@ -5814,12 +5814,12 @@
   "difficulty": "easy",
   "question": "How much heat melts 0.25 kg of a substance whose latent heat of fusion is 334 kJ/kg? Give the answer in kJ?",
   "options": [
-   "41.75",
-   "83.5",
    "83500",
-   "1336"
+   "41.75",
+   "1336",
+   "83.5"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The heat needed is mL = 0.25(334) kilojoules.",
   "topic_tag": "latent heat"
  },
@@ -5848,10 +5848,10 @@
   "options": [
    "300",
    "160",
-   "50",
-   "250"
+   "250",
+   "50"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "At constant volume P/T is fixed, so P2 = 200(500)/400.",
   "topic_tag": "gas laws"
  },
@@ -5862,12 +5862,12 @@
   "difficulty": "easy",
   "question": "A fixed mass of gas at constant volume has pressure 150 kPa at 300 K. What is its pressure at 400 K?",
   "options": [
-   "50",
+   "200",
    "250",
    "112.5",
-   "200"
+   "50"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "At constant volume P/T is fixed, so P2 = 150(400)/300.",
   "topic_tag": "gas laws"
  },
@@ -5878,12 +5878,12 @@
   "difficulty": "easy",
   "question": "A heat engine takes 500 J from the hot reservoir and rejects 300 J to the cold one. What is its efficiency?",
   "options": [
-   "-0.6667",
    "0.6",
    "0.4",
+   "-0.6667",
    "0.25"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Efficiency is 1 - Q2/Q1 = 1 - 300/500.",
   "topic_tag": "heat engines"
  },
@@ -5894,10 +5894,10 @@
   "difficulty": "easy",
   "question": "A heat engine takes 800 J from the hot reservoir and rejects 200 J to the cold one. What is its efficiency?",
   "options": [
-   "0.25",
+   "-3",
    "0.75",
-   "0.6",
-   "-3"
+   "0.25",
+   "0.6"
   ],
   "answer_index": 1,
   "explanation": "Efficiency is 1 - Q2/Q1 = 1 - 200/800.",
@@ -5926,12 +5926,12 @@
   "difficulty": "medium",
   "question": "2 kg of water at 80 C is mixed with 2 kg of water at 20 C. What is the final temperature?",
   "options": [
-   "51",
    "50",
    "60",
+   "51",
    "30"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "No heat is lost, so the mean weighted by mass gives the final temperature.",
   "topic_tag": "calorimetry"
  },
@@ -5942,12 +5942,12 @@
   "difficulty": "medium",
   "question": "3 kg of water at 90 C is mixed with 1 kg of water at 10 C. What is the final temperature?",
   "options": [
-   "70",
    "50",
    "65",
-   "30"
+   "30",
+   "70"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "No heat is lost, so the mean weighted by mass gives the final temperature.",
   "topic_tag": "calorimetry"
  },
@@ -5959,11 +5959,11 @@
   "question": "1 kg of water at 60 C is mixed with 2 kg of water at 30 C. What is the final temperature?",
   "options": [
    "50",
-   "40",
+   "0",
    "45",
-   "0"
+   "40"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "No heat is lost, so the mean weighted by mass gives the final temperature.",
   "topic_tag": "calorimetry"
  },
@@ -5974,12 +5974,12 @@
   "difficulty": "medium",
   "question": "A Carnot engine works between 600 K and 300 K. What is its maximum efficiency?",
   "options": [
+   "1.5",
    "0.3333",
    "0.5",
-   "-1",
-   "1.5"
+   "-1"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The Carnot efficiency is 1 - Tc/Th = 1 - 300/600.",
   "topic_tag": "heat engines"
  },
@@ -5990,10 +5990,10 @@
   "difficulty": "medium",
   "question": "A Carnot engine works between 500 K and 200 K. What is its maximum efficiency?",
   "options": [
-   "-1.5",
-   "0.6",
    "0.4286",
-   "0.4"
+   "0.6",
+   "0.4",
+   "-1.5"
   ],
   "answer_index": 1,
   "explanation": "The Carnot efficiency is 1 - Tc/Th = 1 - 200/500.",
@@ -6006,10 +6006,10 @@
   "difficulty": "medium",
   "question": "A Carnot engine works between 1000 K and 250 K. What is its maximum efficiency?",
   "options": [
-   "-3",
    "0.6",
+   "0.25",
    "0.75",
-   "0.25"
+   "-3"
   ],
   "answer_index": 2,
   "explanation": "The Carnot efficiency is 1 - Tc/Th = 1 - 250/1000.",
@@ -6022,12 +6022,12 @@
   "difficulty": "medium",
   "question": "A gas absorbs 500 J of heat and does 200 J of work. What is the change in its internal energy?",
   "options": [
-   "300",
-   "-300",
+   "100000",
    "700",
-   "100000"
+   "-300",
+   "300"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The first law gives (dU) = Q - W = 500 - 200 joules.",
   "topic_tag": "first law"
  },
@@ -6038,12 +6038,12 @@
   "difficulty": "medium",
   "question": "A gas absorbs 300 J of heat and does 450 J of work. What is the change in its internal energy?",
   "options": [
-   "750",
-   "-150",
+   "150",
    "135000",
-   "150"
+   "750",
+   "-150"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The first law gives (dU) = Q - W = 300 - 450 joules.",
   "topic_tag": "first law"
  },
@@ -6054,12 +6054,12 @@
   "difficulty": "medium",
   "question": "A gas absorbs 800 J of heat and does 0 J of work. What is the change in its internal energy?",
   "options": [
+   "800",
    "0",
    "-800",
-   "800",
    "801"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The first law gives (dU) = Q - W = 800 - 0 joules.",
   "topic_tag": "first law"
  },
@@ -6070,10 +6070,10 @@
   "difficulty": "medium",
   "question": "A gas expands at a constant pressure of 100000 Pa by 0.002 m^3. How much work does it do?",
   "options": [
+   "100",
    "0.4",
-   "50000000",
    "200",
-   "100"
+   "50000000"
   ],
   "answer_index": 2,
   "explanation": "At constant pressure the work is P(dV) = 100000(0.002) joules.",
@@ -6086,12 +6086,12 @@
   "difficulty": "medium",
   "question": "A gas expands at a constant pressure of 200000 Pa by 0.005 m^3. How much work does it do?",
   "options": [
-   "500",
-   "1000",
    "5",
-   "40000000"
+   "500",
+   "40000000",
+   "1000"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "At constant pressure the work is P(dV) = 200000(0.005) joules.",
   "topic_tag": "work by a gas"
  },
@@ -6102,12 +6102,12 @@
   "difficulty": "medium",
   "question": "A gas expands at a constant pressure of 50000 Pa by 0.01 m^3. How much work does it do?",
   "options": [
-   "250",
-   "5000000",
+   "5",
    "500",
-   "5"
+   "250",
+   "5000000"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "At constant pressure the work is P(dV) = 50000(0.01) joules.",
   "topic_tag": "work by a gas"
  },
@@ -6150,9 +6150,9 @@
   "difficulty": "medium",
   "question": "How many moles are there in 9 g of a substance of molar mass 18 g/mol?",
   "options": [
-   "162",
    "1",
    "2",
+   "162",
    "0.5"
   ],
   "answer_index": 3,
@@ -6167,11 +6167,11 @@
   "question": "How much heat melts 1 kg of ice at 0 C and then warms the water to 20 C? Take L = 334 kJ/kg and c = 4.2 kJ/(kg K)?",
   "options": [
    "28056",
-   "250",
+   "418",
    "84",
-   "418"
+   "250"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "First melt with mL, then warm with mc(dT), and add the two.",
   "topic_tag": "latent heat"
  },
@@ -6183,11 +6183,11 @@
   "question": "How much heat melts 0.5 kg of ice at 0 C and then warms the water to 40 C? Take L = 334 kJ/kg and c = 4.2 kJ/(kg K)?",
   "options": [
    "28056",
-   "84",
    "251",
+   "84",
    "83"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "First melt with mL, then warm with mc(dT), and add the two.",
   "topic_tag": "latent heat"
  },
@@ -6198,9 +6198,9 @@
   "difficulty": "medium",
   "question": "How much heat melts 2 kg of ice at 0 C and then warms the water to 10 C? Take L = 334 kJ/kg and c = 4.2 kJ/(kg K)?",
   "options": [
-   "28056",
    "584",
    "84",
+   "28056",
    "752"
   ],
   "answer_index": 3,
@@ -6214,12 +6214,12 @@
   "difficulty": "medium",
   "question": "A rod 10 m long with linear expansivity 1e-05 per K is heated by 100 K. How much does it lengthen?",
   "options": [
-   "0.01",
    "1e-6",
    "0.001",
+   "0.01",
    "0.02"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The change in length is L(alpha)(dT) = 10(1e-05)(100) metres.",
   "topic_tag": "thermal expansion"
  },
@@ -6230,12 +6230,12 @@
   "difficulty": "medium",
   "question": "A rod 2 m long with linear expansivity 2e-05 per K is heated by 50 K. How much does it lengthen?",
   "options": [
+   "0.0002",
+   "0.002",
    "8e-7",
-   "0.004",
-   "0.001",
-   "0.002"
+   "0.001"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The change in length is L(alpha)(dT) = 2(2e-05)(50) metres.",
   "topic_tag": "thermal expansion"
  },
@@ -6246,12 +6246,12 @@
   "difficulty": "hard",
   "question": "A rod of conductivity 400 W/(m K) and length 1 m has cross-section 0.01 m^2 and a temperature difference of 100 K across its ends. What is the heat current?",
   "options": [
-   "400",
+   "100",
    "200",
-   "0.04",
-   "4000000"
+   "400",
+   "0.04"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The rate is kA(dT)/L watts.",
   "topic_tag": "conduction"
  },
@@ -6263,9 +6263,9 @@
   "question": "A rod of conductivity 200 W/(m K) and length 0.5 m has cross-section 0.02 m^2 and a temperature difference of 50 K across its ends. What is the heat current?",
   "options": [
    "400",
-   "0.04",
    "200",
-   "1000000"
+   "0.04",
+   "50"
   ],
   "answer_index": 0,
   "explanation": "The rate is kA(dT)/L watts.",
@@ -6278,7 +6278,7 @@
   "difficulty": "hard",
   "question": "A rod of conductivity 50 W/(m K) and length 0.5 m has cross-section 0.1 m^2 and a temperature difference of 20 K across its ends. What is the heat current?",
   "options": [
-   "20000",
+   "50",
    "0.125",
    "200",
    "100"
@@ -6294,12 +6294,12 @@
   "difficulty": "hard",
   "question": "A refrigerator removes 300 J from the cold space using 100 J of work. What is its coefficient of performance?",
   "options": [
-   "0.75",
-   "0.3333",
    "3",
-   "4"
+   "1.5",
+   "0.75",
+   "0.3333"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The coefficient of performance is Qc/W = 300/100.",
   "topic_tag": "refrigerators"
  },
@@ -6311,11 +6311,11 @@
   "question": "A refrigerator removes 400 J from the cold space using 200 J of work. What is its coefficient of performance?",
   "options": [
    "0.5",
-   "2",
+   "1",
    "0.6667",
-   "3"
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The coefficient of performance is Qc/W = 400/200.",
   "topic_tag": "refrigerators"
  },
@@ -6326,12 +6326,12 @@
   "difficulty": "hard",
   "question": "A refrigerator removes 600 J from the cold space using 150 J of work. What is its coefficient of performance?",
   "options": [
-   "4",
-   "5",
    "0.25",
-   "0.8"
+   "4",
+   "0.8",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The coefficient of performance is Qc/W = 600/150.",
   "topic_tag": "refrigerators"
  },
@@ -6342,12 +6342,12 @@
   "difficulty": "hard",
   "question": "A gas at constant pressure occupies 2 m^3 at 300 K. What volume does it occupy at 450 K?",
   "options": [
+   "2",
    "3",
-   "1",
    "1.333",
-   "152"
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "At constant pressure V/T is fixed, so V2 = 2(450)/300.",
   "topic_tag": "gas laws"
  },
@@ -6358,12 +6358,12 @@
   "difficulty": "hard",
   "question": "A gas at constant pressure occupies 5 m^3 at 400 K. What volume does it occupy at 200 K?",
   "options": [
-   "10",
    "2.5",
-   "-195",
-   "-2.5"
+   "-2.5",
+   "1.25",
+   "-195"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "At constant pressure V/T is fixed, so V2 = 5(200)/400.",
   "topic_tag": "gas laws"
  },
@@ -6374,12 +6374,12 @@
   "difficulty": "hard",
   "question": "A gas at constant pressure occupies 1 m^3 at 250 K. What volume does it occupy at 500 K?",
   "options": [
-   "251",
-   "0.5",
+   "0.2",
+   "2",
    "1",
-   "2"
+   "0.5"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "At constant pressure V/T is fixed, so V2 = 1(500)/250.",
   "topic_tag": "gas laws"
  },
@@ -6390,12 +6390,12 @@
   "difficulty": "hard",
   "question": "2000 J of heat flows into a reservoir at 400 K. What is the entropy change of the reservoir?",
   "options": [
-   "800000",
-   "2.5",
    "0.2",
-   "5"
+   "0.5",
+   "5",
+   "2.5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "At constant temperature the change is Q/T = 2000/400 J/K.",
   "topic_tag": "entropy"
  },
@@ -6406,12 +6406,12 @@
   "difficulty": "easy",
   "question": "Two point charges of 2 microcoulomb and 2 microcoulomb are 0.2 m apart in air. What is the force between them? Take k = 9 x 10^9?",
   "options": [
+   "0.2",
+   "0.00144",
    "0.9",
-   "0.18",
-   "9e5",
-   "0.00144"
+   "0.18"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Coulomb's law gives kq1q2/r^2 with the charges in coulombs.",
   "topic_tag": "coulomb law"
  },
@@ -6422,12 +6422,12 @@
   "difficulty": "easy",
   "question": "Two point charges of 4 microcoulomb and 4 microcoulomb are 0.2 m apart in air. What is the force between them? Take k = 9 x 10^9?",
   "options": [
-   "3.6",
    "0.00576",
-   "0.72",
-   "3.6e6"
+   "3.6",
+   "0.2",
+   "0.72"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Coulomb's law gives kq1q2/r^2 with the charges in coulombs.",
   "topic_tag": "coulomb law"
  },
@@ -6438,12 +6438,12 @@
   "difficulty": "easy",
   "question": "Two point charges of 2 microcoulomb and 3 microcoulomb are 0.1 m apart in air. What is the force between them? Take k = 9 x 10^9?",
   "options": [
-   "5.4e6",
-   "0.54",
+   "2",
    "0.00054",
-   "5.4"
+   "5.4",
+   "0.54"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Coulomb's law gives kq1q2/r^2 with the charges in coulombs.",
   "topic_tag": "coulomb law"
  },
@@ -6454,12 +6454,12 @@
   "difficulty": "easy",
   "question": "Two point charges of 1 microcoulomb and 2 microcoulomb are 0.2 m apart in air. What is the force between them? Take k = 9 x 10^9?",
   "options": [
+   "0.2",
    "0.09",
-   "4.5e5",
-   "0.00072",
-   "0.45"
+   "0.45",
+   "0.00072"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Coulomb's law gives kq1q2/r^2 with the charges in coulombs.",
   "topic_tag": "coulomb law"
  },
@@ -6471,11 +6471,11 @@
   "question": "A charge of 2 microcoulomb experiences a force of 0.02 N. What is the electric field strength there?",
   "options": [
    "4e-8",
+   "10000",
    "10",
-   "0.0001",
-   "10000"
+   "0.0001"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The field is force per charge: 0.02/(2 x 10^-6).",
   "topic_tag": "electric field"
  },
@@ -6486,12 +6486,12 @@
   "difficulty": "easy",
   "question": "A charge of 3 microcoulomb experiences a force of 0.06 N. What is the electric field strength there?",
   "options": [
-   "1.8e-7",
-   "5e-5",
    "20",
-   "20000"
+   "20000",
+   "5e-5",
+   "1.8e-7"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The field is force per charge: 0.06/(3 x 10^-6).",
   "topic_tag": "electric field"
  },
@@ -6502,12 +6502,12 @@
   "difficulty": "easy",
   "question": "A charge of 1 microcoulomb experiences a force of 0.01 N. What is the electric field strength there?",
   "options": [
-   "1e-8",
    "10000",
+   "1e-8",
    "10",
    "0.0001"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The field is force per charge: 0.01/(1 x 10^-6).",
   "topic_tag": "electric field"
  },
@@ -6518,12 +6518,12 @@
   "difficulty": "easy",
   "question": "What is the electric field strength 0.3 m from a point charge of 1 microcoulomb? Take k = 9 x 10^9?",
   "options": [
-   "100000",
-   "810",
    "30000",
-   "50000"
+   "50000",
+   "100000",
+   "810"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A point charge gives E = kq/r^2 = (9 x 10^9)(1 x 10^-6)/0.3^2.",
   "topic_tag": "electric field"
  },
@@ -6534,12 +6534,12 @@
   "difficulty": "easy",
   "question": "What is the electric field strength 0.2 m from a point charge of 2 microcoulomb? Take k = 9 x 10^9?",
   "options": [
-   "4.5e5",
-   "720",
    "90000",
-   "2.25e5"
+   "4.5e5",
+   "2.25e5",
+   "720"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A point charge gives E = kq/r^2 = (9 x 10^9)(2 x 10^-6)/0.2^2.",
   "topic_tag": "electric field"
  },
@@ -6550,12 +6550,12 @@
   "difficulty": "easy",
   "question": "What is the electric field strength 0.6 m from a point charge of 4 microcoulomb? Take k = 9 x 10^9?",
   "options": [
-   "60000",
    "50000",
-   "12960",
-   "100000"
+   "60000",
+   "100000",
+   "12960"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A point charge gives E = kq/r^2 = (9 x 10^9)(4 x 10^-6)/0.6^2.",
   "topic_tag": "electric field"
  },
@@ -6566,12 +6566,12 @@
   "difficulty": "easy",
   "question": "What is the potential 0.3 m from a point charge of 1 microcoulomb? Take k = 9 x 10^9?",
   "options": [
-   "100000",
+   "30000",
+   "3000",
    "15000",
-   "2700",
-   "30000"
+   "2700"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The potential of a point charge is kq/r, a scalar.",
   "topic_tag": "potential"
  },
@@ -6582,12 +6582,12 @@
   "difficulty": "easy",
   "question": "What is the potential 0.4 m from a point charge of 2 microcoulomb? Take k = 9 x 10^9?",
   "options": [
-   "45000",
    "7200",
-   "1.125e5",
+   "4500",
+   "45000",
    "22500"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The potential of a point charge is kq/r, a scalar.",
   "topic_tag": "potential"
  },
@@ -6599,11 +6599,11 @@
   "question": "What is the potential 0.5 m from a point charge of 5 microcoulomb? Take k = 9 x 10^9?",
   "options": [
    "45000",
+   "22500",
    "90000",
-   "180000",
-   "22500"
+   "9000"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The potential of a point charge is kq/r, a scalar.",
   "topic_tag": "potential"
  },
@@ -6614,8 +6614,8 @@
   "difficulty": "easy",
   "question": "A steady current of 2 A flows for 5 s. How much charge passes a point?",
   "options": [
-   "5",
    "0.4",
+   "5",
    "2.5",
    "10"
   ],
@@ -6631,8 +6631,8 @@
   "question": "A steady current of 0.5 A flows for 20 s. How much charge passes a point?",
   "options": [
    "10",
+   "0.5",
    "0.025",
-   "40",
    "5"
   ],
   "answer_index": 0,
@@ -6646,12 +6646,12 @@
   "difficulty": "easy",
   "question": "A steady current of 3 A flows for 4 s. How much charge passes a point?",
   "options": [
+   "6",
    "12",
-   "0.75",
    "1.333",
-   "6"
+   "0.75"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Charge is current times time: 3(4) coulombs.",
   "topic_tag": "charge"
  },
@@ -6662,12 +6662,12 @@
   "difficulty": "easy",
   "question": "A capacitor of 2 microfarad is charged to 100 V. What charge does it store?",
   "options": [
-   "0.2",
    "2e-8",
    "0.0002",
-   "0.0001"
+   "0.0001",
+   "0.00002"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The charge is CV = (2 x 10^-6)(100) coulombs.",
   "topic_tag": "capacitance"
  },
@@ -6678,10 +6678,10 @@
   "difficulty": "easy",
   "question": "A capacitor of 5 microfarad is charged to 200 V. What charge does it store?",
   "options": [
-   "0.0005",
-   "1",
+   "2.5e-8",
+   "0.0001",
    "0.001",
-   "2.5e-8"
+   "0.0005"
   ],
   "answer_index": 2,
   "explanation": "The charge is CV = (5 x 10^-6)(200) coulombs.",
@@ -6694,9 +6694,9 @@
   "difficulty": "easy",
   "question": "A capacitor of 1 microfarad is charged to 50 V. What charge does it store?",
   "options": [
-   "0.05",
    "2e-8",
    "2.5e-5",
+   "0.000005",
    "5e-5"
   ],
   "answer_index": 3,
@@ -6710,12 +6710,12 @@
   "difficulty": "easy",
   "question": "How much energy does a 2 microfarad capacitor store when charged to 100 V?",
   "options": [
-   "0.01",
    "0.02",
+   "0.0001",
    "0.04",
-   "0.0001"
+   "0.01"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The stored energy is CV^2/2.",
   "topic_tag": "capacitance"
  },
@@ -6726,10 +6726,10 @@
   "difficulty": "medium",
   "question": "Two charges of 2 and 2 microcoulomb are 0.2 m apart. What is their electric potential energy? Take k = 9 x 10^9?",
   "options": [
-   "0.9",
+   "0.0072",
    "0.09",
    "0.18",
-   "0.0072"
+   "0.018"
   ],
   "answer_index": 2,
   "explanation": "The potential energy is kq1q2/r = (9 x 10^9)(2)(2) x 10^-12/0.2.",
@@ -6742,12 +6742,12 @@
   "difficulty": "medium",
   "question": "Two charges of 3 and 3 microcoulomb are 0.3 m apart. What is their electric potential energy? Take k = 9 x 10^9?",
   "options": [
-   "0.27",
-   "0.135",
    "0.0243",
-   "0.9"
+   "0.027",
+   "0.27",
+   "0.135"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The potential energy is kq1q2/r = (9 x 10^9)(3)(3) x 10^-12/0.3.",
   "topic_tag": "potential energy"
  },
@@ -6758,12 +6758,12 @@
   "difficulty": "medium",
   "question": "Two charges of 1 and 4 microcoulomb are 0.2 m apart. What is their electric potential energy? Take k = 9 x 10^9?",
   "options": [
+   "0.0072",
    "0.09",
-   "0.9",
-   "0.18",
-   "0.0072"
+   "0.018",
+   "0.18"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The potential energy is kq1q2/r = (9 x 10^9)(1)(4) x 10^-12/0.2.",
   "topic_tag": "potential energy"
  },
@@ -6774,12 +6774,12 @@
   "difficulty": "medium",
   "question": "How much work moves a charge of 2 microcoulomb through a potential difference of 500 V?",
   "options": [
-   "4e-9",
+   "0.0005",
+   "0.0001",
    "0.001",
-   "1000",
-   "0.0005"
+   "4e-9"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The work is qV = (2 x 10^-6)(500) joules.",
   "topic_tag": "electric potential"
  },
@@ -6790,12 +6790,12 @@
   "difficulty": "medium",
   "question": "How much work moves a charge of 3 microcoulomb through a potential difference of 200 V?",
   "options": [
-   "1.5e-8",
-   "0.0006",
    "0.0003",
-   "600"
+   "0.00006",
+   "1.5e-8",
+   "0.0006"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The work is qV = (3 x 10^-6)(200) joules.",
   "topic_tag": "electric potential"
  },
@@ -6806,12 +6806,12 @@
   "difficulty": "medium",
   "question": "How much work moves a charge of 5 microcoulomb through a potential difference of 100 V?",
   "options": [
-   "500",
-   "0.0005",
+   "0.00005",
    "5e-8",
+   "0.0005",
    "0.00025"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The work is qV = (5 x 10^-6)(100) joules.",
   "topic_tag": "electric potential"
  },
@@ -6840,8 +6840,8 @@
   "options": [
    "8",
    "1.5",
-   "12",
-   "4"
+   "4",
+   "12"
   ],
   "answer_index": 1,
   "explanation": "In series the reciprocals add, so C = C1C2/(C1+C2).",
@@ -6854,8 +6854,8 @@
   "difficulty": "medium",
   "question": "A 4 microfarad and a 12 microfarad capacitor are joined in series. What is the combined capacitance?",
   "options": [
-   "48",
    "8",
+   "48",
    "16",
    "3"
   ],
@@ -6870,12 +6870,12 @@
   "difficulty": "medium",
   "question": "A 2 microfarad and a 3 microfarad capacitor are joined in parallel. What is the combined capacitance?",
   "options": [
-   "5",
    "1",
    "1.2",
+   "5",
    "2.5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "In parallel the capacitances simply add.",
   "topic_tag": "capacitance"
  },
@@ -6886,10 +6886,10 @@
   "difficulty": "medium",
   "question": "A 4 microfarad and a 6 microfarad capacitor are joined in parallel. What is the combined capacitance?",
   "options": [
-   "2.4",
-   "10",
    "5",
-   "2"
+   "10",
+   "2",
+   "2.4"
   ],
   "answer_index": 1,
   "explanation": "In parallel the capacitances simply add.",
@@ -6903,11 +6903,11 @@
   "question": "A 1.5 microfarad and a 2.5 microfarad capacitor are joined in parallel. What is the combined capacitance?",
   "options": [
    "2",
+   "4",
    "1",
-   "0.9375",
-   "4"
+   "0.9375"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "In parallel the capacitances simply add.",
   "topic_tag": "capacitance"
  },
@@ -6919,9 +6919,9 @@
   "question": "Two parallel plates 0.02 m apart have a potential difference of 400 V. What is the field between them?",
   "options": [
    "20000",
-   "40000",
+   "5e-5",
    "8",
-   "5e-5"
+   "400"
   ],
   "answer_index": 0,
   "explanation": "A uniform field is V/d = 400/0.02 volts per metre.",
@@ -6934,7 +6934,7 @@
   "difficulty": "medium",
   "question": "Two parallel plates 0.02 m apart have a potential difference of 100 V. What is the field between them?",
   "options": [
-   "10000",
+   "100",
    "5000",
    "2",
    "0.0002"
@@ -6950,9 +6950,9 @@
   "difficulty": "medium",
   "question": "Two parallel plates 0.03 m apart have a potential difference of 60 V. What is the field between them?",
   "options": [
-   "4000",
-   "2000",
    "0.0005",
+   "2000",
+   "60",
    "1.8"
   ],
   "answer_index": 1,
@@ -6966,10 +6966,10 @@
   "difficulty": "medium",
   "question": "How many electrons carry a charge of 3.2e-19 coulomb? Take the electronic charge as 1.6 x 10^-19 C?",
   "options": [
+   "5.12e-38",
    "0.5",
-   "1",
    "2",
-   "5.12e-38"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "Divide the total charge by the charge on one electron.",
@@ -6982,12 +6982,12 @@
   "difficulty": "medium",
   "question": "How many electrons carry a charge of 1.6e-18 coulomb? Take the electronic charge as 1.6 x 10^-19 C?",
   "options": [
+   "10",
    "0.1",
-   "5",
    "2.56e-37",
-   "10"
+   "5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Divide the total charge by the charge on one electron.",
   "topic_tag": "charge"
  },
@@ -6999,11 +6999,11 @@
   "question": "How many electrons carry a charge of 4.8e-19 coulomb? Take the electronic charge as 1.6 x 10^-19 C?",
   "options": [
    "0.3333",
-   "7.68e-38",
    "3",
+   "7.68e-38",
    "1.5"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Divide the total charge by the charge on one electron.",
   "topic_tag": "charge"
  },
@@ -7014,12 +7014,12 @@
   "difficulty": "medium",
   "question": "Two equal charges repel each other with a force F. If the distance between them is multiplied by 3, by what factor does the force become?",
   "options": [
-   "9",
-   "0.6667",
+   "0.3333",
    "0.1111",
-   "0.3333"
+   "0.6667",
+   "9"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The force goes as 1/r^2, so the new force is F/3^2.",
   "topic_tag": "coulomb law"
  },
@@ -7046,7 +7046,7 @@
   "difficulty": "hard",
   "question": "Charges of +1 and -1 microcoulomb are 0.1 m from a point midway between them. What is the field strength at that midpoint? Take k = 9 x 10^9?",
   "options": [
-   "3.6e6",
+   "1799999",
    "9e5",
    "1.8e6",
    "180000"
@@ -7062,12 +7062,12 @@
   "difficulty": "hard",
   "question": "Charges of +2 and -2 microcoulomb are 0.2 m from a point midway between them. What is the field strength at that midpoint? Take k = 9 x 10^9?",
   "options": [
-   "1.8e6",
+   "180000",
+   "90000",
    "4.5e5",
-   "9e5",
-   "180000"
+   "9e5"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Both fields point the same way, so they add: 2kq/a^2.",
   "topic_tag": "electric field"
  },
@@ -7078,12 +7078,12 @@
   "difficulty": "hard",
   "question": "Charges of +4 and -4 microcoulomb are 0.3 m from a point midway between them. What is the field strength at that midpoint? Take k = 9 x 10^9?",
   "options": [
-   "400000",
    "800000",
    "240000",
-   "1600000"
+   "400000",
+   "80000"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Both fields point the same way, so they add: 2kq/a^2.",
   "topic_tag": "electric field"
  },
@@ -7094,12 +7094,12 @@
   "difficulty": "hard",
   "question": "A charge of 2 microcoulomb moves 0.02 m along a uniform field of 5000 V/m. How much work is done on it?",
   "options": [
-   "0.0001",
-   "0.5",
    "0.0002",
-   "200"
+   "0.5",
+   "200",
+   "0.0001"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The work is qEd = (2 x 10^-6)(5000)(0.02) joules.",
   "topic_tag": "electric field"
  },
@@ -7126,12 +7126,12 @@
   "difficulty": "hard",
   "question": "A charge of 3 microcoulomb moves 0.1 m along a uniform field of 1000 V/m. How much work is done on it?",
   "options": [
-   "0.00015",
+   "300",
    "0.03",
-   "0.0003",
-   "300"
+   "0.00015",
+   "0.0003"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The work is qEd = (3 x 10^-6)(1000)(0.1) joules.",
   "topic_tag": "electric field"
  },
@@ -7142,12 +7142,12 @@
   "difficulty": "hard",
   "question": "An oil drop of mass 1.6e-15 kg is held at rest in a field of 100000 V/m. What is its charge? Take g = 10 m/s^2?",
   "options": [
-   "1.6e-11",
    "62500000000",
-   "1.6e-19",
-   "3.2e-19"
+   "1.6e-11",
+   "3.2e-19",
+   "1.6e-19"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Balancing weight and electric force gives q = mg/E.",
   "topic_tag": "millikan experiment"
  },
@@ -7159,11 +7159,11 @@
   "question": "An oil drop of mass 3.2e-15 kg is held at rest in a field of 100000 V/m. What is its charge? Take g = 10 m/s^2?",
   "options": [
    "3.2e-11",
-   "6.4e-19",
+   "3.2e-19",
    "31250000000",
-   "3.2e-19"
+   "6.4e-19"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Balancing weight and electric force gives q = mg/E.",
   "topic_tag": "millikan experiment"
  },
@@ -7176,10 +7176,10 @@
   "options": [
    "1.6e-18",
    "12500000000",
-   "8e-19",
-   "8e-11"
+   "8e-11",
+   "8e-19"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Balancing weight and electric force gives q = mg/E.",
   "topic_tag": "millikan experiment"
  },
@@ -7190,12 +7190,12 @@
   "difficulty": "hard",
   "question": "A conducting sphere carries a charge of 4 microcoulomb. What is the field 0.6 m from its centre? Take k = 9 x 10^9?",
   "options": [
-   "60000",
    "100000",
    "0",
+   "60000",
    "50000"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Outside the sphere the field is that of a point charge at its centre.",
   "topic_tag": "electric field"
  },
@@ -7222,12 +7222,12 @@
   "difficulty": "easy",
   "question": "A current of 0.5 A flows through a resistor of 20 ohm. What is the potential difference across it?",
   "options": [
-   "5",
+   "10",
+   "0.5",
    "0.025",
-   "40",
-   "10"
+   "5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Ohm's law gives V = IR = 0.5(20) volts.",
   "topic_tag": "ohms law"
  },
@@ -7239,11 +7239,11 @@
   "question": "A current of 3 A flows through a resistor of 4 ohm. What is the potential difference across it?",
   "options": [
    "1.333",
-   "0.75",
    "12",
+   "0.75",
    "6"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Ohm's law gives V = IR = 3(4) volts.",
   "topic_tag": "ohms law"
  },
@@ -7255,9 +7255,9 @@
   "question": "A current of 4 A flows through a resistor of 10 ohm. What is the potential difference across it?",
   "options": [
    "40",
+   "2.5",
    "20",
-   "0.4",
-   "2.5"
+   "0.4"
   ],
   "answer_index": 0,
   "explanation": "Ohm's law gives V = IR = 4(10) volts.",
@@ -7271,11 +7271,11 @@
   "question": "A device carries 2 A at 12 V. At what rate does it use electrical energy?",
   "options": [
    "6",
-   "12",
    "0.1667",
-   "24"
+   "24",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Power is VI = 12(2) watts.",
   "topic_tag": "electrical power"
  },
@@ -7286,12 +7286,12 @@
   "difficulty": "easy",
   "question": "A device carries 3 A at 6 V. At what rate does it use electrical energy?",
   "options": [
-   "9",
-   "0.5",
    "2",
-   "18"
+   "0.5",
+   "18",
+   "9"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Power is VI = 6(3) watts.",
   "topic_tag": "electrical power"
  },
@@ -7303,11 +7303,11 @@
   "question": "A device carries 0.5 A at 220 V. At what rate does it use electrical energy?",
   "options": [
    "55",
+   "11",
    "0.002273",
-   "110",
-   "440"
+   "110"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Power is VI = 220(0.5) watts.",
   "topic_tag": "electrical power"
  },
@@ -7318,12 +7318,12 @@
   "difficulty": "easy",
   "question": "What power is dissipated in a 5 ohm resistor carrying 2 A?",
   "options": [
+   "5",
    "20",
    "0.8",
-   "21",
    "10"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Power is I^2R = (2)^2(5) watts.",
   "topic_tag": "electrical power"
  },
@@ -7335,8 +7335,8 @@
   "question": "What power is dissipated in a 2 ohm resistor carrying 3 A?",
   "options": [
    "18",
-   "6",
    "9",
+   "6",
    "4.5"
   ],
   "answer_index": 0,
@@ -7350,12 +7350,12 @@
   "difficulty": "easy",
   "question": "What power is dissipated in a 40 ohm resistor carrying 0.5 A?",
   "options": [
-   "10",
+   "0.5",
    "0.00625",
-   "5",
-   "20"
+   "10",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Power is I^2R = (0.5)^2(40) watts.",
   "topic_tag": "electrical power"
  },
@@ -7366,12 +7366,12 @@
   "difficulty": "easy",
   "question": "Resistors of 2 ohm and 3 ohm are connected in series. What is the total resistance?",
   "options": [
-   "2.5",
-   "1.2",
    "1",
-   "5"
+   "5",
+   "1.2",
+   "2.5"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "In series resistances add: 2 + 3 ohm.",
   "topic_tag": "series circuits"
  },
@@ -7382,12 +7382,12 @@
   "difficulty": "easy",
   "question": "Resistors of 4 ohm and 6 ohm are connected in series. What is the total resistance?",
   "options": [
-   "2.4",
-   "5",
    "10",
-   "2"
+   "2",
+   "5",
+   "2.4"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "In series resistances add: 4 + 6 ohm.",
   "topic_tag": "series circuits"
  },
@@ -7398,12 +7398,12 @@
   "difficulty": "easy",
   "question": "Resistors of 10 ohm and 20 ohm are connected in series. What is the total resistance?",
   "options": [
+   "15",
    "10",
    "30",
-   "6.667",
-   "15"
+   "6.667"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "In series resistances add: 10 + 20 ohm.",
   "topic_tag": "series circuits"
  },
@@ -7414,12 +7414,12 @@
   "difficulty": "easy",
   "question": "Resistors of 2 ohm and 2 ohm are connected in parallel. What is the total resistance?",
   "options": [
-   "0",
-   "2",
    "1",
-   "4"
+   "4",
+   "0",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "In parallel the reciprocals add, so R = R1R2/(R1+R2).",
   "topic_tag": "parallel circuits"
  },
@@ -7430,12 +7430,12 @@
   "difficulty": "easy",
   "question": "Resistors of 2 ohm and 6 ohm are connected in parallel. What is the total resistance?",
   "options": [
-   "4",
-   "1.5",
    "8",
-   "2.5"
+   "2.5",
+   "1.5",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "In parallel the reciprocals add, so R = R1R2/(R1+R2).",
   "topic_tag": "parallel circuits"
  },
@@ -7447,11 +7447,11 @@
   "question": "Resistors of 4 ohm and 4 ohm are connected in parallel. What is the total resistance?",
   "options": [
    "4",
-   "0",
    "2",
-   "8"
+   "8",
+   "0"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "In parallel the reciprocals add, so R = R1R2/(R1+R2).",
   "topic_tag": "parallel circuits"
  },
@@ -7463,11 +7463,11 @@
   "question": "A device of power 100 W runs for 5 hours. How much energy does it use in kWh?",
   "options": [
    "0.02",
+   "5",
    "500",
-   "0.5",
-   "5"
+   "0.5"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Energy in kWh is the power in kW times the time in hours.",
   "topic_tag": "electrical energy"
  },
@@ -7479,11 +7479,11 @@
   "question": "A device of power 2000 W runs for 3 hours. How much energy does it use in kWh?",
   "options": [
    "60",
+   "6000",
    "0.6667",
-   "6",
-   "6000"
+   "6"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Energy in kWh is the power in kW times the time in hours.",
   "topic_tag": "electrical energy"
  },
@@ -7494,12 +7494,12 @@
   "difficulty": "easy",
   "question": "A device of power 1500 W runs for 2 hours. How much energy does it use in kWh?",
   "options": [
-   "0.75",
-   "3000",
+   "3",
    "30",
-   "3"
+   "3000",
+   "0.75"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Energy in kWh is the power in kW times the time in hours.",
   "topic_tag": "electrical energy"
  },
@@ -7512,7 +7512,7 @@
   "options": [
    "0.5",
    "0.25",
-   "2",
+   "0.1",
    "1"
   ],
   "answer_index": 3,
@@ -7526,7 +7526,7 @@
   "difficulty": "medium",
   "question": "A cell of emf 12 V and internal resistance 1 ohm supplies 2 A. What is its terminal voltage?",
   "options": [
-   "14",
+   "1",
    "10",
    "6",
    "2"
@@ -7542,12 +7542,12 @@
   "difficulty": "medium",
   "question": "A cell of emf 6 V and internal resistance 0.5 ohm supplies 4 A. What is its terminal voltage?",
   "options": [
+   "1.5",
    "4",
-   "2",
-   "8",
-   "1.5"
+   "0.5",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The terminal voltage is E - Ir = 6 - (4)(0.5).",
   "topic_tag": "cells and emf"
  },
@@ -7558,12 +7558,12 @@
   "difficulty": "medium",
   "question": "A cell of emf 9 V and internal resistance 2 ohm supplies 1 A. What is its terminal voltage?",
   "options": [
-   "2",
-   "11",
    "7",
-   "9"
+   "9",
+   "11",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The terminal voltage is E - Ir = 9 - (1)(2).",
   "topic_tag": "cells and emf"
  },
@@ -7590,12 +7590,12 @@
   "difficulty": "medium",
   "question": "A potential difference of 10 V is applied across 3 ohm and 7 ohm in series. What is the voltage across the 3 ohm resistor?",
   "options": [
-   "5",
-   "21",
+   "7",
    "3",
-   "7"
+   "21",
+   "5"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The current is V/(R1+R2), so the drop across R1 is VR1/(R1+R2).",
   "topic_tag": "potential divider"
  },
@@ -7606,9 +7606,9 @@
   "difficulty": "medium",
   "question": "A potential difference of 24 V is applied across 6 ohm and 6 ohm in series. What is the voltage across the 6 ohm resistor?",
   "options": [
-   "72",
-   "12",
    "22",
+   "12",
+   "72",
    "13"
   ],
   "answer_index": 1,
@@ -7622,12 +7622,12 @@
   "difficulty": "medium",
   "question": "Resistors are connected in parallel across 12 V and one of them is 3 ohm. What current flows through that resistor?",
   "options": [
-   "4",
    "2",
-   "0.25",
-   "36"
+   "3",
+   "4",
+   "0.25"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Each parallel branch has the full voltage, so the current is V/R.",
   "topic_tag": "parallel circuits"
  },
@@ -7638,12 +7638,12 @@
   "difficulty": "medium",
   "question": "Resistors are connected in parallel across 6 V and one of them is 2 ohm. What current flows through that resistor?",
   "options": [
-   "12",
    "3",
    "0.3333",
+   "2",
    "1.5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Each parallel branch has the full voltage, so the current is V/R.",
   "topic_tag": "parallel circuits"
  },
@@ -7656,8 +7656,8 @@
   "options": [
    "4",
    "2",
-   "0.25",
-   "100"
+   "0.4",
+   "0.25"
   ],
   "answer_index": 0,
   "explanation": "Each parallel branch has the full voltage, so the current is V/R.",
@@ -7670,12 +7670,12 @@
   "difficulty": "medium",
   "question": "A 3 ohm and a 6 ohm resistor are in parallel, and that pair is in series with a 2 ohm resistor. What is the total resistance?",
   "options": [
+   "3",
    "2.727",
    "4",
-   "11",
    "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The parallel pair gives R2R3/(R2+R3), then add R1 in series.",
   "topic_tag": "combination circuits"
  },
@@ -7687,11 +7687,11 @@
   "question": "A 2 ohm and a 2 ohm resistor are in parallel, and that pair is in series with a 1 ohm resistor. What is the total resistance?",
   "options": [
    "1.2",
-   "2",
-   "5",
-   "1"
+   "0.2",
+   "1",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The parallel pair gives R2R3/(R2+R3), then add R1 in series.",
   "topic_tag": "combination circuits"
  },
@@ -7702,12 +7702,12 @@
   "difficulty": "medium",
   "question": "A 4 ohm and a 4 ohm resistor are in parallel, and that pair is in series with a 5 ohm resistor. What is the total resistance?",
   "options": [
+   "7",
    "2",
-   "2.769",
-   "13",
-   "7"
+   "4",
+   "2.769"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The parallel pair gives R2R3/(R2+R3), then add R1 in series.",
   "topic_tag": "combination circuits"
  },
@@ -7718,12 +7718,12 @@
   "difficulty": "medium",
   "question": "A wire of length 1 m carrying 2 A lies at an angle whose sine is 0.5 to a field of 0.5 T. What force acts on it?",
   "options": [
-   "2",
-   "0.5",
+   "0.05",
+   "1",
    "0.25",
-   "1"
+   "0.5"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Only the perpendicular component counts: F = BIL sin(theta).",
   "topic_tag": "magnetic force"
  },
@@ -7734,12 +7734,12 @@
   "difficulty": "medium",
   "question": "A wire of length 2 m carrying 5 A lies at an angle whose sine is 0.6 to a field of 0.4 T. What force acts on it?",
   "options": [
-   "4",
    "1.2",
-   "6.667",
-   "2.4"
+   "2.4",
+   "2",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Only the perpendicular component counts: F = BIL sin(theta).",
   "topic_tag": "magnetic force"
  },
@@ -7750,12 +7750,12 @@
   "difficulty": "medium",
   "question": "A wire of length 1 m carrying 10 A lies at an angle whose sine is 0.8 to a field of 0.2 T. What force acts on it?",
   "options": [
-   "2",
+   "1",
    "0.8",
-   "1.6",
-   "2.5"
+   "2",
+   "1.6"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Only the perpendicular component counts: F = BIL sin(theta).",
   "topic_tag": "magnetic force"
  },
@@ -7766,12 +7766,12 @@
   "difficulty": "medium",
   "question": "A current of 2 A flows through a 5 ohm resistor for 10 s. How much energy is dissipated?",
   "options": [
-   "201",
-   "200",
    "2",
+   "5",
+   "200",
    "100"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The energy is I^2Rt = (2)^2(5)(10) joules.",
   "topic_tag": "electrical energy"
  },
@@ -7782,12 +7782,12 @@
   "difficulty": "medium",
   "question": "A current of 3 A flows through a 2 ohm resistor for 5 s. How much energy is dissipated?",
   "options": [
-   "90",
-   "45",
    "3.6",
-   "30"
+   "30",
+   "45",
+   "90"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The energy is I^2Rt = (3)^2(2)(5) joules.",
   "topic_tag": "electrical energy"
  },
@@ -7798,12 +7798,12 @@
   "difficulty": "medium",
   "question": "A current of 0.5 A flows through a 20 ohm resistor for 60 s. How much energy is dissipated?",
   "options": [
-   "0.08333",
-   "600",
    "300",
-   "150"
+   "20",
+   "150",
+   "0.08333"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The energy is I^2Rt = (0.5)^2(20)(60) joules.",
   "topic_tag": "electrical energy"
  },
@@ -7814,12 +7814,12 @@
   "difficulty": "medium",
   "question": "A wire of resistivity 1e-06 ohm m, length 2 m and cross-section 1e-06 m^2 carries a current. What is its resistance?",
   "options": [
+   "5e-13",
    "2e-12",
    "2",
-   "4",
-   "5e-13"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Resistance is (rho)L/A, so longer and thinner means more resistance.",
   "topic_tag": "resistivity"
  },
@@ -7830,12 +7830,12 @@
   "difficulty": "medium",
   "question": "A wire of resistivity 2e-06 ohm m, length 4 m and cross-section 2e-06 m^2 carries a current. What is its resistance?",
   "options": [
-   "8",
-   "1e-12",
+   "1.6e-11",
    "4",
-   "1.6e-11"
+   "1e-12",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Resistance is (rho)L/A, so longer and thinner means more resistance.",
   "topic_tag": "resistivity"
  },
@@ -7846,12 +7846,12 @@
   "difficulty": "hard",
   "question": "In a balanced Wheatstone bridge 2 ohm and 4 ohm form one side and 6 ohm is the third arm. What is the fourth resistance?",
   "options": [
+   "2",
    "1.333",
-   "12",
-   "13",
-   "3"
+   "3",
+   "12"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Balance needs R1/R2 = R3/R4, so R4 = R2R3/R1.",
   "topic_tag": "wheatstone bridge"
  },
@@ -7862,12 +7862,12 @@
   "difficulty": "hard",
   "question": "In a balanced Wheatstone bridge 3 ohm and 6 ohm form one side and 9 ohm is the third arm. What is the fourth resistance?",
   "options": [
-   "2",
-   "19",
+   "18",
+   "3",
    "4.5",
-   "18"
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Balance needs R1/R2 = R3/R4, so R4 = R2R3/R1.",
   "topic_tag": "wheatstone bridge"
  },
@@ -7878,12 +7878,12 @@
   "difficulty": "hard",
   "question": "In a balanced Wheatstone bridge 1 ohm and 5 ohm form one side and 4 ohm is the third arm. What is the fourth resistance?",
   "options": [
-   "0.8",
-   "1.25",
    "20",
+   "1.25",
+   "0.8",
    "10"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Balance needs R1/R2 = R3/R4, so R4 = R2R3/R1.",
   "topic_tag": "wheatstone bridge"
  },
@@ -7894,12 +7894,12 @@
   "difficulty": "hard",
   "question": "A cell gives a terminal voltage of 10 V while supplying 2 A through an internal resistance of 1 ohm. What is its emf?",
   "options": [
+   "10",
    "12",
-   "2",
    "8",
-   "20"
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The emf is the terminal voltage plus the internal drop: E = V + Ir.",
   "topic_tag": "cells and emf"
  },
@@ -7926,12 +7926,12 @@
   "difficulty": "hard",
   "question": "A cell gives a terminal voltage of 8 V while supplying 3 A through an internal resistance of 0.5 ohm. What is its emf?",
   "options": [
-   "48",
-   "6.5",
+   "8",
    "1.5",
-   "9.5"
+   "9.5",
+   "6.5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The emf is the terminal voltage plus the internal drop: E = V + Ir.",
   "topic_tag": "cells and emf"
  },
@@ -7942,12 +7942,12 @@
   "difficulty": "hard",
   "question": "A cell of emf 12 V and internal resistance 1 ohm is connected to a 2 ohm resistor. What power is delivered to the resistor?",
   "options": [
-   "16",
-   "72",
    "48",
-   "32"
+   "32",
+   "16",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The current is E/(R+r), so the power in R is E^2R/(R+r)^2.",
   "topic_tag": "cells and emf"
  },
@@ -7958,12 +7958,12 @@
   "difficulty": "hard",
   "question": "A cell of emf 6 V and internal resistance 2 ohm is connected to a 4 ohm resistor. What power is delivered to the resistor?",
   "options": [
-   "4",
    "2",
-   "9",
-   "6"
+   "4",
+   "6",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The current is E/(R+r), so the power in R is E^2R/(R+r)^2.",
   "topic_tag": "cells and emf"
  },
@@ -7975,9 +7975,9 @@
   "question": "A cell of emf 10 V and internal resistance 2 ohm is connected to a 3 ohm resistor. What power is delivered to the resistor?",
   "options": [
    "12",
-   "6",
-   "33.33",
-   "20"
+   "10",
+   "20",
+   "6"
   ],
   "answer_index": 0,
   "explanation": "The current is E/(R+r), so the power in R is E^2R/(R+r)^2.",
@@ -7990,12 +7990,12 @@
   "difficulty": "hard",
   "question": "A loop of area 0.2 m^2 lies perpendicular to a field of 0.5 T. What flux passes through it?",
   "options": [
-   "0.1",
    "0.05",
-   "2.5",
+   "0.1",
+   "0.01",
    "0.02"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Perpendicular flux is BA = (0.5)(0.2) webers.",
   "topic_tag": "magnetic flux"
  }
