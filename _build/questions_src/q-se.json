@@ -262,7 +262,7 @@
   "difficulty": "easy",
   "question": "What is a plan driven process?",
   "options": [
-   "The plan is never written down",
+   "The plan is not written down",
    "The plan is written at the end",
    "The plan is fixed up front",
    "The plan is written by the client"
@@ -536,8 +536,8 @@
   "options": [
    "Analysis, coding, testing and so on",
    "Inception, elaboration and so on",
-   "Plan, do and check only",
-   "Alpha, beta and gamma only"
+   "Plan, do and check",
+   "Alpha, beta and gamma"
   ],
   "answer_index": 1,
   "explanation": "The unified process runs inception, elaboration, construction and transition.",
@@ -711,8 +711,8 @@
   "question": "What does a hybrid process mix?",
   "options": [
    "Plan driven and agile parts",
-   "Two agile parts only",
-   "Two plan driven parts only at all",
+   "Two agile parts",
+   "Two plan driven parts",
    "No process parts at all"
   ],
   "answer_index": 0,
@@ -1238,7 +1238,7 @@
   "difficulty": "medium",
   "question": "What is an ambiguous requirement?",
   "options": [
-   "One with only one reading",
+   "One with a single reading",
    "One with more than one reading",
    "One with no reading at all",
    "One with a hidden price tag attached"
@@ -1462,10 +1462,10 @@
   "difficulty": "hard",
   "question": "What does a completeness check on an SRS find?",
   "options": [
-   "The needs that were never listed",
-   "The tests never written",
-   "The prices never quoted",
-   "The staff never hired"
+   "The needs that went unlisted",
+   "The tests left unwritten",
+   "The prices left unquoted",
+   "The staff left unhired"
   ],
   "answer_index": 0,
   "explanation": "It compares the document against the scope to expose the missing items.",
@@ -2215,9 +2215,9 @@
   "question": "What is a design review for?",
   "options": [
    "Finding the flaws before the code",
-   "Finding the flaws only after the code",
+   "Finding the flaws after code",
    "Pricing the work before code",
-   "Staffing the work after the code"
+   "Staffing the work after code"
   ],
   "answer_index": 0,
   "explanation": "A reading by other engineers catches the structural problems while they are cheap.",
@@ -2806,10 +2806,10 @@
   "difficulty": "medium",
   "question": "What does an include relationship mean in a use case?",
   "options": [
-   "The included case never",
-   "The included case sometimes runs",
-   "The included case always runs",
-   "The included case runs in reverse"
+   "The included case does not run",
+   "The included case can run",
+   "The included case runs every time",
+   "The included case runs in reverse now"
   ],
   "answer_index": 2,
   "explanation": "The base case always performs the included behaviour as one of its steps.",
@@ -3575,7 +3575,7 @@
   "question": "What is a cross functional team?",
   "options": [
    "A team with no clear owner at all",
-   "A team that has only one skill at all",
+   "A team that has a single skill",
    "A team with no shared goal",
    "A team with all the skills it needs"
   ],
@@ -3849,7 +3849,7 @@
    "Anyone may change any part",
    "One person changes every part",
    "Nobody changes any part at all",
-   "Only the lead changes a part"
+   "The lead is the one who changes a part"
   ],
   "answer_index": 0,
   "explanation": "The whole team is responsible for the code, which spreads the knowledge around.",
@@ -4422,9 +4422,9 @@
   "difficulty": "medium",
   "question": "What is a flaky test?",
   "options": [
-   "One that always passes at all",
+   "One that passes every time",
    "One that passes and fails in that order",
-   "One that never passes at all",
+   "One that does not pass at all",
    "One that passes and fails at random"
   ],
   "answer_index": 3,
@@ -4585,7 +4585,7 @@
    "Testing at the developer's own site",
    "Testing at the customer's site",
    "Testing with no users at all",
-   "Testing with one user only"
+   "Testing with a single user"
   ],
   "answer_index": 1,
   "explanation": "A wider group of real users meets the product before the general release.",
@@ -5990,10 +5990,10 @@
   "difficulty": "medium",
   "question": "What does Brooks's law say about adding people?",
   "options": [
-   "It always makes a late project early",
+   "It makes a late project early",
    "It can make a late project later",
-   "It never changes a project",
-   "It always halves a late project"
+   "It does not change a project",
+   "It halves a late project"
   ],
   "answer_index": 1,
   "explanation": "The new people need teaching, and the talking between them grows fast.",
@@ -6390,10 +6390,10 @@
   "difficulty": "hard",
   "question": "Why does a fixed date with a fixed scope fail?",
   "options": [
-   "Only the quality can be given up",
-   "Only the server can be given up then",
-   "Only the staff can be given up",
-   "Only the server can be given up"
+   "The quality is what can be given up",
+   "The server can be given up then",
+   "The staff can be given up",
+   "The server can be given up"
   ],
   "answer_index": 0,
   "explanation": "Something must move, and the only thing left to move is the workmanship.",
@@ -6502,7 +6502,7 @@
   "difficulty": "easy",
   "question": "What is a baseline in configuration management?",
   "options": [
-   "A loose version that is only drafted",
+   "A loose version that is still drafted",
    "A fixed version that is approved",
    "A hidden version that is lost",
    "A cheap version that is bought"
@@ -6711,9 +6711,9 @@
   "question": "What is an old system that still matters called?",
   "options": [
    "A new system still matters",
-   "An old system that never mattered at all",
+   "An old system that did not matter at all",
    "An old system that still matters",
-   "A new system that never mattered here"
+   "A new system that did not matter here"
   ],
   "answer_index": 2,
   "explanation": "It is expensive to change and risky to replace, yet the business depends on it.",
@@ -7094,10 +7094,10 @@
   "difficulty": "hard",
   "question": "What makes a legacy replacement risky?",
   "options": [
-   "The old rules live only in the code",
-   "The old rules live only in the docs here",
-   "The old rules live only in the tests here",
-   "The old rules live only in the prices here"
+   "The old rules are found in the code",
+   "The old rules sit in the docs",
+   "The old rules sit in the tests",
+   "The old rules sit in the prices"
   ],
   "answer_index": 0,
   "explanation": "Nobody can state the behaviour, so the new system quietly drops the odd cases.",
@@ -7510,9 +7510,9 @@
   "difficulty": "easy",
   "question": "What is the principle of least privilege?",
   "options": [
-   "Only the rights the vendor sells",
+   "The rights the vendor sells",
    "All the rights the user wants now",
-   "Only the rights the task needs",
+   "The rights the task needs",
    "All rights the server holds"
   ],
   "answer_index": 2,
@@ -7575,7 +7575,7 @@
   "question": "What does N version programming do?",
   "options": [
    "Prices the same job several times over now",
-   "Builds the same job one single time only",
+   "Builds the same job a single time",
    "Tests the same job several times over now",
    "Builds the same job several times over"
   ],
@@ -7783,8 +7783,8 @@
   "question": "What does data protection law require of a system?",
   "options": [
    "All the data that is found is kept",
-   "Only the data that is needed is kept",
-   "Only the price that is needed is still kept",
+   "The data that is needed is kept",
+   "The price that is needed is still kept",
    "All the price that is found is kept"
   ],
   "answer_index": 1,
@@ -7846,10 +7846,10 @@
   "difficulty": "hard",
   "question": "Why does availability hide a slow service?",
   "options": [
-   "The check only asks if it answers",
+   "The check asks if it answers",
    "The check asks if it is cheap at all",
-   "The check only asks if tested",
-   "The check only asks if it is priced"
+   "The check asks if tested",
+   "The check asks if it is priced"
   ],
   "answer_index": 0,
   "explanation": "A reply that takes a minute still counts as up, while the users are hurting.",

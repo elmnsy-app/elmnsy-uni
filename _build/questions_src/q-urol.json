@@ -856,7 +856,7 @@
   "options": [
    "Infection liquefies tissue and forms a cavity",
    "Bacteria in the urine without symptoms",
-   "Treatment is not always needed, which is why the finding is interpreted with the clinical state",
+   "Treatment is not usually needed, which is why the finding is interpreted with the clinical state",
    "Organisms colonise the bladder without provoking inflammation"
   ],
   "answer_index": 0,
@@ -872,7 +872,7 @@
   "options": [
    "The infection is common in the bladder, which is why the features are local rather than systemic",
    "The device is the source, which is why removal is part of management",
-   "The underlying factor must be relieved, which is why treatment alone may fail",
+   "The underlying factor must be relieved, which is why treatment by itself may fail",
    "Treatment is not always needed, which is why the finding is interpreted with the clinical state"
   ],
   "answer_index": 3,
@@ -951,8 +951,8 @@
   "question": "Which of the following statements about the importance of Catheter-associated infection is correct?",
   "options": [
    "The infection is common in the bladder, which is why the features are local rather than systemic",
-   "The underlying factor must be relieved, which is why treatment alone may fail",
-   "Treatment is not always needed, which is why the finding is interpreted with the clinical state",
+   "The underlying factor must be relieved, which is why treatment by itself may fail",
+   "Treatment is not usually needed, which is why the finding is interpreted with the clinical state",
    "The device is the source, which is why removal is part of management"
   ],
   "answer_index": 3,
@@ -1016,7 +1016,7 @@
   "options": [
    "Infection occurring with a factor that raises the risk of failure",
    "Pus cells in the urine without growth on culture",
-   "The underlying factor must be relieved, which is why treatment alone may fail",
+   "The underlying factor must be relieved, which is why treatment by itself may fail",
    "Obstruction, stones or a catheter allow organisms to persist"
   ],
   "answer_index": 1,
@@ -1033,7 +1033,7 @@
    "The device is the source, which is why removal is part of management",
    "The infection is common in the bladder, which is why the features are local rather than systemic",
    "The underlying factor must be relieved, which is why treatment alone may fail",
-   "Treatment is not always needed, which is why the finding is interpreted with the clinical state"
+   "Treatment is not usually needed, which is why the finding is interpreted with the clinical state"
   ],
   "answer_index": 2,
   "explanation": "The underlying factor must be relieved, which is why treatment alone may fail. Complicated urinary infection is defined as infection occurring with a factor that raises the risk of failure.",
@@ -1110,10 +1110,10 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Lower urinary tract infection is correct?",
   "options": [
-   "The underlying factor must be relieved, which is why treatment alone may fail",
+   "The underlying factor must be relieved, which is why treatment by itself may fail",
    "The infection is common in the bladder, which is why the features are local rather than systemic",
    "The device is the source, which is why removal is part of management",
-   "Treatment is not always needed, which is why the finding is interpreted with the clinical state"
+   "Treatment is not usually needed, which is why the finding is interpreted with the clinical state"
   ],
   "answer_index": 1,
   "explanation": "The infection is common in the bladder, which is why the features are local rather than systemic. Lower urinary tract infection is defined as infection of the bladder and urethra.",
@@ -1176,7 +1176,7 @@
   "options": [
    "Repeated episodes of urinary infection",
    "The catheter provides a surface and a route for organisms to enter",
-   "The pattern suggests a host factor, which is why the cause is sought rather than repeated treatment alone",
+   "The pattern suggests a host factor, which is why the cause is sought rather than repeated treatment by itself",
    "Persistence in the bladder or reintroduction from the bowel maintains the cycle"
   ],
   "answer_index": 1,
@@ -1191,8 +1191,8 @@
   "question": "Which statement best explains the significance of Recurrent urinary infection?",
   "options": [
    "The pattern suggests a host factor, which is why the cause is sought rather than repeated treatment alone",
-   "Treatment is not always needed, which is why the finding is interpreted with the clinical state",
-   "The underlying factor must be relieved, which is why treatment alone may fail",
+   "Treatment is not usually needed, which is why the finding is interpreted with the clinical state",
+   "The underlying factor must be relieved, which is why treatment by itself may fail",
    "The device is the source, which is why removal is part of management"
   ],
   "answer_index": 0,
@@ -1271,8 +1271,8 @@
   "question": "Which of the following statements about the importance of Renal abscess is correct?",
   "options": [
    "The device is the source, which is why removal is part of management",
-   "Treatment is not always needed, which is why the finding is interpreted with the clinical state",
-   "The underlying factor must be relieved, which is why treatment alone may fail",
+   "Treatment is not usually needed, which is why the finding is interpreted with the clinical state",
+   "The underlying factor must be relieved, which is why treatment by itself may fail",
    "The collection must be drained, which is why imaging is used when fever persists"
   ],
   "answer_index": 3,
@@ -1351,8 +1351,8 @@
   "question": "Which statement best explains the significance of Sterile pyuria?",
   "options": [
    "The finding points to a specific cause, which is why it prompts further enquiry",
-   "The underlying factor must be relieved, which is why treatment alone may fail",
-   "Treatment is not always needed, which is why the finding is interpreted with the clinical state",
+   "The underlying factor must be relieved, which is why treatment by itself may fail",
+   "Treatment is not usually needed, which is why the finding is interpreted with the clinical state",
    "The device is the source, which is why removal is part of management"
   ],
   "answer_index": 0,
@@ -1430,10 +1430,10 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Upper urinary tract infection is correct?",
   "options": [
-   "Treatment is not always needed, which is why the finding is interpreted with the clinical state",
+   "Treatment is not usually needed, which is why the finding is interpreted with the clinical state",
    "The device is the source, which is why removal is part of management",
    "The kidney is involved, which is why fever and flank pain accompany the urinary features",
-   "The underlying factor must be relieved, which is why treatment alone may fail"
+   "The underlying factor must be relieved, which is why treatment by itself may fail"
   ],
   "answer_index": 2,
   "explanation": "The kidney is involved, which is why fever and flank pain accompany the urinary features. Upper urinary tract infection is defined as infection involving the kidney and its collecting system.",
@@ -1510,8 +1510,8 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Urinary infection in pregnancy?",
   "options": [
-   "Treatment is not always needed, which is why the finding is interpreted with the clinical state",
-   "The underlying factor must be relieved, which is why treatment alone may fail",
+   "Treatment is not usually needed, which is why the finding is interpreted with the clinical state",
+   "The underlying factor must be relieved, which is why treatment by itself may fail",
    "The device is the source, which is why removal is part of management",
    "The risk extends to the pregnancy, which is why the condition is treated more actively"
   ],
@@ -1590,10 +1590,10 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Urine culture is correct?",
   "options": [
-   "The underlying factor must be relieved, which is why treatment alone may fail",
+   "The underlying factor must be relieved, which is why treatment by itself may fail",
    "The sample must be taken before treatment, which is why timing matters",
    "The device is the source, which is why removal is part of management",
-   "Treatment is not always needed, which is why the finding is interpreted with the clinical state"
+   "Treatment is not usually needed, which is why the finding is interpreted with the clinical state"
   ],
   "answer_index": 1,
   "explanation": "The sample must be taken before treatment, which is why timing matters. Urine culture is defined as laboratory growth of organisms from a urine sample.",
@@ -2471,7 +2471,7 @@
   "question": "Which statement best explains the significance of Absorption during bladder surgery?",
   "options": [
    "The dilution disturbs the body's salt balance, which is why the operation is time-limited",
-   "The examination samples only the posterior part, which is why a normal feel does not exclude disease",
+   "The examination samples mainly the posterior part, which is why a normal feel does not exclude disease",
    "The bladder thickens in response, which is why obstruction changes the muscle as well as the flow",
    "The enlargement is benign, which is why the effect on flow rather than the size guides care"
   ],
@@ -2551,7 +2551,7 @@
   "question": "Which of the following statements about the importance of Benign prostatic enlargement is correct?",
   "options": [
    "The enlargement is benign, which is why the effect on flow rather than the size guides care",
-   "The examination samples only the posterior part, which is why a normal feel does not exclude disease",
+   "The examination samples mainly the posterior part, which is why a normal feel does not exclude disease",
    "The bladder thickens in response, which is why obstruction changes the muscle as well as the flow",
    "The dilution disturbs the body's salt balance, which is why the operation is time-limited"
   ],
@@ -2633,7 +2633,7 @@
    "The bladder thickens in response, which is why obstruction changes the muscle as well as the flow",
    "The dilution disturbs the body's salt balance, which is why the operation is time-limited",
    "The enlargement is benign, which is why the effect on flow rather than the size guides care",
-   "The examination samples only the posterior part, which is why a normal feel does not exclude disease"
+   "The examination samples mainly the posterior part, which is why a normal feel does not exclude disease"
   ],
   "answer_index": 0,
   "explanation": "The bladder thickens in response, which is why obstruction changes the muscle as well as the flow. Bladder outlet obstruction is defined as resistance to flow at the bladder neck or urethra.",
@@ -2695,7 +2695,7 @@
   "question": "Which statement about Digital rectal examination is NOT correct?",
   "options": [
    "The gland is felt for size, consistency and nodules",
-   "The examination samples only the posterior part, which is why a normal feel does not exclude disease",
+   "The examination samples mainly the posterior part, which is why a normal feel does not exclude disease",
    "Examination of the prostate through the back passage",
    "An instrument passed along the urethra cuts tissue to widen the channel"
   ],
@@ -3976,7 +3976,7 @@
   "options": [
    "Benefit and harm are finely balanced, which is why the policy differs between services",
    "Preservation trades clearance against function, which is why it is chosen by risk",
-   "A raised marker leads to biopsy and to detection of disease that may never cause harm",
+   "A raised marker leads to biopsy and to detection of disease that may rarely cause harm",
    "The argument about testing whole populations for prostate cancer"
   ],
   "answer_index": 1,

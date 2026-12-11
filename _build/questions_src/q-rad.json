@@ -855,7 +855,7 @@
   "question": "Which of the following statements about Deterministic effect is INCORRECT?",
   "options": [
    "Enough cells are damaged at once to produce tissue injury",
-   "Harm that occurs only above a threshold exposure",
+   "Harm that occurs mainly above a threshold exposure",
    "Measurement of radiation received by staff",
    "The severity rises with the exposure, which is why the threshold is avoided entirely"
   ],
@@ -888,7 +888,7 @@
   "options": [
    "The principle that an exposure must bring a benefit that outweighs its risk",
    "Upper bounds on exposure for occupational and public groups",
-   "Harm that occurs only above a threshold exposure",
+   "Harm that occurs mainly above a threshold exposure",
    "A garment worn to absorb scattered radiation"
   ],
   "answer_index": 1,
@@ -969,7 +969,7 @@
    "The principle that an exposure must bring a benefit that outweighs its risk",
    "Upper bounds on exposure for occupational and public groups",
    "A garment worn to absorb scattered radiation",
-   "Harm that occurs only above a threshold exposure"
+   "Harm that occurs mainly above a threshold exposure"
   ],
   "answer_index": 0,
   "explanation": "Justification of exposure is defined as the principle that an exposure must bring a benefit that outweighs its risk.",
@@ -1046,7 +1046,7 @@
   "difficulty": "easy",
   "question": "Which of the following best describes Lead apron?",
   "options": [
-   "Harm that occurs only above a threshold exposure",
+   "Harm that occurs mainly above a threshold exposure",
    "Upper bounds on exposure for occupational and public groups",
    "The principle that an exposure must bring a benefit that outweighs its risk",
    "A garment worn to absorb scattered radiation"
@@ -1126,7 +1126,7 @@
   "difficulty": "easy",
   "question": "Which statement correctly defines Occupational dosimetry?",
   "options": [
-   "Harm that occurs only above a threshold exposure",
+   "Harm that occurs mainly above a threshold exposure",
    "The principle that an exposure must bring a benefit that outweighs its risk",
    "Upper bounds on exposure for occupational and public groups",
    "Measurement of radiation received by staff"
@@ -1206,7 +1206,7 @@
   "difficulty": "easy",
   "question": "Which of the following is the best description of Optimisation of protection?",
   "options": [
-   "Harm that occurs only above a threshold exposure",
+   "Harm that occurs mainly above a threshold exposure",
    "The principle that an exposure must bring a benefit that outweighs its risk",
    "Keeping exposure as low as reasonably achievable for the required image",
    "Upper bounds on exposure for occupational and public groups"
@@ -1287,7 +1287,7 @@
   "question": "Which of the following best describes Pregnancy and radiation?",
   "options": [
    "The considerations when a person who may be pregnant is exposed",
-   "Harm that occurs only above a threshold exposure",
+   "Harm that occurs mainly above a threshold exposure",
    "The principle that an exposure must bring a benefit that outweighs its risk",
    "Upper bounds on exposure for occupational and public groups"
   ],
@@ -1366,7 +1366,7 @@
   "difficulty": "easy",
   "question": "Which statement correctly defines Radiation protection of children?",
   "options": [
-   "Harm that occurs only above a threshold exposure",
+   "Harm that occurs mainly above a threshold exposure",
    "The principle that an exposure must bring a benefit that outweighs its risk",
    "Adjustment of exposure for a smaller body",
    "Upper bounds on exposure for occupational and public groups"
@@ -1448,7 +1448,7 @@
   "options": [
    "Upper bounds on exposure for occupational and public groups",
    "Placement of absorbent material over sensitive organs",
-   "Harm that occurs only above a threshold exposure",
+   "Harm that occurs mainly above a threshold exposure",
    "The principle that an exposure must bring a benefit that outweighs its risk"
   ],
   "answer_index": 1,
@@ -1527,7 +1527,7 @@
   "question": "Which of the following best describes Stochastic effect?",
   "options": [
    "Upper bounds on exposure for occupational and public groups",
-   "Harm that occurs only above a threshold exposure",
+   "Harm that occurs mainly above a threshold exposure",
    "The principle that an exposure must bring a benefit that outweighs its risk",
    "Harm whose probability rises with exposure but whose severity does not"
   ],
@@ -2934,7 +2934,7 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Magnetic field safety is INCORRECT?",
   "options": [
-   "The field is always on, which is why screening happens before entering the room",
+   "The field is usually on, which is why screening happens before entering the room",
    "Precautions against injury from the strong magnetic field",
    "Tissues that lose coherence slowly give more signal and appear bright",
    "Ferromagnetic objects are drawn into the magnet and implants may heat or move"
@@ -7256,7 +7256,7 @@
   "options": [
    "Growth plates and unossified cartilage differ in density from mature bone",
    "The apparent attenuation of bone on a scan",
-   "Plain imaging shows loss only when advanced, which is why measurement uses a dedicated technique",
+   "Plain imaging shows loss mainly when advanced, which is why measurement uses a dedicated technique",
    "Loss of mineral reduces attenuation so the bone looks less dense"
   ],
   "answer_index": 0,
@@ -7352,7 +7352,7 @@
   "options": [
    "The narrowing is the earliest sign of degeneration, which is why it is looked for first",
    "Two views are needed because one hides displacement, which is why a second projection is routine",
-   "Plain imaging shows loss only when advanced, which is why measurement uses a dedicated technique",
+   "Plain imaging shows loss mainly when advanced, which is why measurement uses a dedicated technique",
    "The scan shows the whole length, which is why the site of the tear is identified"
   ],
   "answer_index": 1,
@@ -7430,7 +7430,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Joint space narrowing?",
   "options": [
-   "Plain imaging shows loss only when advanced, which is why measurement uses a dedicated technique",
+   "Plain imaging shows loss mainly when advanced, which is why measurement uses a dedicated technique",
    "The scan shows the whole length, which is why the site of the tear is identified",
    "The narrowing is the earliest sign of degeneration, which is why it is looked for first",
    "Two views are needed because one hides displacement, which is why a second projection is routine"
@@ -7513,7 +7513,7 @@
    "Two views are needed because one hides displacement, which is why a second projection is routine",
    "The narrowing is the earliest sign of degeneration, which is why it is looked for first",
    "The scan shows the whole length, which is why the site of the tear is identified",
-   "Plain imaging shows loss only when advanced, which is why measurement uses a dedicated technique"
+   "Plain imaging shows loss mainly when advanced, which is why measurement uses a dedicated technique"
   ],
   "answer_index": 2,
   "explanation": "The scan shows the whole length, which is why the site of the tear is identified. Ligament injury on magnetic resonance is defined as damage to a ligament shown by scanning.",
@@ -7591,7 +7591,7 @@
   "question": "Which statement best explains the significance of Meniscal tear on magnetic resonance?",
   "options": [
    "The narrowing is the earliest sign of degeneration, which is why it is looked for first",
-   "Plain imaging shows loss only when advanced, which is why measurement uses a dedicated technique",
+   "Plain imaging shows loss mainly when advanced, which is why measurement uses a dedicated technique",
    "Two views are needed because one hides displacement, which is why a second projection is routine",
    "The pattern of the tear decides whether it can be repaired, which is why its shape is described"
   ],
@@ -7672,7 +7672,7 @@
   "options": [
    "The narrowing is the earliest sign of degeneration, which is why it is looked for first",
    "The outgrowth marks established degeneration, which is why it is described with the narrowing",
-   "Plain imaging shows loss only when advanced, which is why measurement uses a dedicated technique",
+   "Plain imaging shows loss mainly when advanced, which is why measurement uses a dedicated technique",
    "Two views are needed because one hides displacement, which is why a second projection is routine"
   ],
   "answer_index": 1,
@@ -7753,7 +7753,7 @@
    "The growth plate can mimic a fracture, which is why its normal position is known",
    "The narrowing is the earliest sign of degeneration, which is why it is looked for first",
    "Two views are needed because one hides displacement, which is why a second projection is routine",
-   "Plain imaging shows loss only when advanced, which is why measurement uses a dedicated technique"
+   "Plain imaging shows loss mainly when advanced, which is why measurement uses a dedicated technique"
   ],
   "answer_index": 0,
   "explanation": "The growth plate can mimic a fracture, which is why its normal position is known. Paediatric bone appearance is defined as features of the growing skeleton on imaging.",
@@ -7831,7 +7831,7 @@
   "question": "Which of the following statements about the importance of Periosteal reaction is correct?",
   "options": [
    "The pattern suggests the cause, which is why its appearance is described",
-   "Plain imaging shows loss only when advanced, which is why measurement uses a dedicated technique",
+   "Plain imaging shows loss mainly when advanced, which is why measurement uses a dedicated technique",
    "The narrowing is the earliest sign of degeneration, which is why it is looked for first",
    "Two views are needed because one hides displacement, which is why a second projection is routine"
   ],
@@ -7910,7 +7910,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Radiation-free imaging in children?",
   "options": [
-   "Plain imaging shows loss only when advanced, which is why measurement uses a dedicated technique",
+   "Plain imaging shows loss mainly when advanced, which is why measurement uses a dedicated technique",
    "The narrowing is the earliest sign of degeneration, which is why it is looked for first",
    "The choice avoids exposure that matters more in a growing body, which is why it is preferred when suitable",
    "Two views are needed because one hides displacement, which is why a second projection is routine"
@@ -7992,7 +7992,7 @@
   "options": [
    "The joint is not yet ossified, which is why sound is used rather than radiation",
    "Two views are needed because one hides displacement, which is why a second projection is routine",
-   "Plain imaging shows loss only when advanced, which is why measurement uses a dedicated technique",
+   "Plain imaging shows loss mainly when advanced, which is why measurement uses a dedicated technique",
    "The narrowing is the earliest sign of degeneration, which is why it is looked for first"
   ],
   "answer_index": 0,

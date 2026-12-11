@@ -535,7 +535,7 @@
   "question": "What does throughput measure on a link?",
   "options": [
    "Signal frequency",
-   "Header sizes only",
+   "Header sizes",
    "Data actually delivered",
    "Cable length limits now"
   ],
@@ -921,7 +921,7 @@
    "A carrier property",
    "The frame order",
    "The length of the cable run",
-   "The port number"
+   "The port numbering scheme"
   ],
   "answer_index": 0,
   "explanation": "Modulation varies a carrier's amplitude, frequency or phase to carry data.",
@@ -1174,7 +1174,7 @@
   "difficulty": "medium",
   "question": "What does the Shannon limit include?",
   "options": [
-   "The port number",
+   "The port number of the flow",
    "The frame checksum",
    "Noise on the channel",
    "The routing metric of a route"
@@ -1574,9 +1574,9 @@
   "difficulty": "hard",
   "question": "What does a low-pass channel do?",
   "options": [
-   "Passes low frequencies only",
+   "Passes the low frequencies",
    "Blocks all frequencies",
-   "Passes high frequencies only",
+   "Passes the high frequencies",
    "Passes all frequencies"
   ],
   "answer_index": 0,
@@ -1975,7 +1975,7 @@
   "question": "What is selective repeat?",
   "options": [
    "Resending every frame",
-   "Resending only the bad",
+   "Resending the bad ones",
    "Resending every window",
    "Resending the whole file"
   ],
@@ -2551,9 +2551,9 @@
   "question": "What is a unicast frame?",
   "options": [
    "One to all the hosts",
-   "One to a group only",
+   "One to a group",
    "One to a single host",
-   "One to a router only"
+   "One to a router"
   ],
   "answer_index": 2,
   "explanation": "A unicast frame carries a destination address of one specific host.",
@@ -2568,7 +2568,7 @@
   "options": [
    "Send at half speed",
    "Send without a header on the frame",
-   "Send only one way",
+   "Send in one way",
    "Send and receive together"
   ],
   "answer_index": 3,
@@ -2614,7 +2614,7 @@
   "difficulty": "easy",
   "question": "What is a trunk port?",
   "options": [
-   "One carrying only frames",
+   "One carrying the frames",
    "One carrying one VLAN",
    "One carrying no VLANs",
    "One carrying many VLANs"
@@ -2854,7 +2854,7 @@
   "difficulty": "medium",
   "question": "What does an access port carry?",
   "options": [
-   "Only broadcast frames",
+   "Broadcast frames",
    "Many VLANs, tagged",
    "One VLAN, untagged",
    "No VLAN at all"
@@ -3543,9 +3543,9 @@
   "question": "What does VLSM allow?",
   "options": [
    "No masks at all",
-   "Masks only for hosts",
+   "Masks for hosts",
    "Masks of different lengths",
-   "Only one mask for the whole net"
+   "One mask for the whole net"
   ],
   "answer_index": 2,
   "explanation": "Variable length masks let each subnet be sized to the hosts it needs.",
@@ -3798,7 +3798,7 @@
   "difficulty": "medium",
   "question": "How many addresses does a /27 block hold?",
   "options": [
-   "Sixty-four only",
+   "Sixty-two hosts",
    "Sixty-four",
    "Sixteen",
    "Thirty-two"
@@ -3864,7 +3864,7 @@
   "options": [
    "The oldest route wins",
    "The most specific route wins",
-   "The shortest route always wins",
+   "The shortest route wins",
    "The newest route wins"
   ],
   "answer_index": 1,
@@ -4040,7 +4040,7 @@
   "options": [
    "Its keys with the peer",
    "Its frames with the switch next door",
-   "Its whole table with only one peer",
+   "Its whole table with one peer",
    "Link states with the whole area"
   ],
   "answer_index": 3,
@@ -4070,10 +4070,10 @@
   "difficulty": "easy",
   "question": "What metric does RIP use?",
   "options": [
-   "Bandwidth only",
+   "Bandwidth",
    "Hop count",
-   "Delay only",
-   "Packet loss only"
+   "Delay",
+   "Packet loss"
   ],
   "answer_index": 1,
   "explanation": "RIP counts hops, and a hop count of sixteen means the network is unreachable.",
@@ -4409,7 +4409,7 @@
    "Traffic to the broadcast",
    "Traffic across the world",
    "Traffic to the loopback",
-   "Traffic on one link only"
+   "Traffic on one link"
   ],
   "answer_index": 3,
   "explanation": "A link local address is valid only on the link it is configured on.",
@@ -4487,8 +4487,8 @@
   "question": "What does RIP v2 add to v1?",
   "options": [
    "Nothing at all",
-   "Only a new timer for the update",
-   "Only a new port",
+   "A new timer for the update",
+   "A new port",
    "Subnet masks and multicast"
   ],
   "answer_index": 3,
@@ -4727,8 +4727,8 @@
   "question": "How does IPv6 handle fragmentation?",
   "options": [
    "Every router may fragment",
-   "Only the last hop may fragment",
-   "Only the source may fragment",
+   "The last hop may fragment",
+   "The source may fragment",
    "No host may fragment"
   ],
   "answer_index": 2,
@@ -4935,8 +4935,8 @@
   "question": "What is a socket pair?",
   "options": [
    "Address and port, both ends",
-   "Port only, one end",
-   "Address only, at one single end",
+   "The port, at one end",
+   "The address, at one single end",
    "Frame and route"
   ],
   "answer_index": 0,
@@ -4966,7 +4966,7 @@
   "difficulty": "easy",
   "question": "Which port does DNS use by default?",
   "options": [
-   "Eighty",
+   "Port eighty",
    "One hundred",
    "Fifty-three",
    "Twenty-three"
@@ -5032,8 +5032,8 @@
   "options": [
    "Four hundred forty-three",
    "Twenty-one",
-   "One hundred and ten only",
-   "Eighty"
+   "One hundred and ten",
+   "The port eighty"
   ],
   "answer_index": 0,
   "explanation": "HTTPS uses TCP port 443 unless the URL says otherwise.",
@@ -5078,8 +5078,8 @@
   "difficulty": "easy",
   "question": "What does a UDP checksum cover?",
   "options": [
-   "The header only",
-   "The ports only",
+   "The header",
+   "The ports",
    "Header and payload",
    "The payload by itself"
   ],
@@ -5145,7 +5145,7 @@
    "Routing and metric",
    "Flow control and speed",
    "Addressing and ports",
-   "Error correction only here"
+   "Error correction here"
   ],
   "answer_index": 1,
   "explanation": "The window lets several segments be in flight while protecting the receiver.",
@@ -5176,8 +5176,8 @@
   "options": [
    "A window of one byte",
    "A growing window at first",
-   "A shrinking window always",
-   "A fixed window always"
+   "A shrinking window",
+   "A fixed window"
   ],
   "answer_index": 1,
   "explanation": "The congestion window starts small and grows with each acknowledgement.",
@@ -5254,8 +5254,8 @@
   "difficulty": "medium",
   "question": "What is a half-open connection?",
   "options": [
-   "One side closed only",
-   "One side never opened",
+   "One side closed",
+   "One side not opened",
    "No side has closed",
    "Both sides closed"
   ],
@@ -5560,8 +5560,8 @@
   "options": [
    "More headers on the wire",
    "Fewer headers on the wire",
-   "Smaller window always",
-   "Faster delivery always"
+   "A smaller window",
+   "Faster delivery"
   ],
   "answer_index": 0,
   "explanation": "Smaller segments mean more segments, and so more header overhead.",
@@ -5766,7 +5766,7 @@
   "difficulty": "easy",
   "question": "Which port does DNS use?",
   "options": [
-   "Eighty",
+   "Port eighty",
    "Four hundred forty-three",
    "Fifty-three",
    "Twenty-five"
@@ -5801,7 +5801,7 @@
    "Fifty-three",
    "Eighty",
    "Twenty-five",
-   "One hundred and ten only"
+   "One hundred and ten"
   ],
   "answer_index": 2,
   "explanation": "SMTP listens on TCP port 25 for mail relay between servers.",
@@ -6006,10 +6006,10 @@
   "difficulty": "medium",
   "question": "What does a recursive query ask?",
   "options": [
-   "Only the local cache",
+   "The local cache",
    "The full answer at once",
-   "Only the root hints",
-   "Only the next server name"
+   "The root hints",
+   "The next server name"
   ],
   "answer_index": 1,
   "explanation": "A recursive resolver does all the work and returns the final answer.",
@@ -6121,7 +6121,7 @@
    "The resource is missing",
    "The request is being refused",
    "The resource moved for good",
-   "The resource moved for now only"
+   "The resource moved for now"
   ],
   "answer_index": 2,
   "explanation": "301 says the resource now lives at another URL, permanently.",
@@ -6327,9 +6327,9 @@
   "question": "What is a same origin rule?",
   "options": [
    "Scripts read every site",
-   "Scripts read only their own port",
-   "Scripts read only their own site",
-   "Scripts read only their own frame"
+   "Scripts read their own port",
+   "Scripts read their own site",
+   "Scripts read their own frame"
   ],
   "answer_index": 2,
   "explanation": "The browser lets a script read a response only from its own origin.",
@@ -6409,7 +6409,7 @@
    "A digital certificate",
    "A public and a private key",
    "One shared secret key",
-   "A one-way hash only"
+   "A one-way hash"
   ],
   "answer_index": 2,
   "explanation": "Both sides use the same secret key to encrypt and to decrypt the data.",
@@ -6535,7 +6535,7 @@
   "question": "What is a private key meant to be?",
   "options": [
    "Published in a directory",
-   "Known to its owner only",
+   "Known to its owner",
    "Shared with every peer",
    "Stored on the server"
   ],
@@ -6966,9 +6966,9 @@
   "difficulty": "medium",
   "question": "What does IPsec transport mode protect?",
   "options": [
-   "The payload only",
-   "The header only",
-   "The ports only",
+   "The payload",
+   "The header",
+   "The ports",
    "The whole packet"
   ],
   "answer_index": 0,
@@ -7304,7 +7304,7 @@
   "options": [
    "AES",
    "MD5",
-   "RC4 only",
+   "RC4",
    "DES"
   ],
   "answer_index": 0,
@@ -7414,10 +7414,10 @@
   "difficulty": "easy",
   "question": "What does a MAC filter do?",
   "options": [
-   "Allows listed keys only",
-   "Allows listed addresses only",
-   "Allows listed route entries only",
-   "Allows listed ports only"
+   "Allows the listed keys",
+   "Allows the listed addresses",
+   "Allows the listed route entries",
+   "Allows the listed ports"
   ],
   "answer_index": 1,
   "explanation": "The access point accepts only the client addresses on the allowed list.",
@@ -7561,7 +7561,7 @@
    "Several antennas at once",
    "No antenna at all",
    "A single cable run inside the cell",
-   "One antenna only"
+   "One antenna"
   ],
   "answer_index": 0,
   "explanation": "Multiple antennas send and receive several streams in the same band.",
@@ -7590,10 +7590,10 @@
   "difficulty": "medium",
   "question": "What does a high jitter hurt?",
   "options": [
-   "File downloads only, nothing else",
-   "Route updates only",
+   "File downloads, nothing else",
+   "Route updates",
    "Voice and video calls",
-   "Name lookups only"
+   "Name lookups"
   ],
   "answer_index": 2,
   "explanation": "Jitter makes the playout of real time streams uneven and hard to follow.",
@@ -7673,7 +7673,7 @@
    "Slower data rates",
    "Fewer channels are there in the cell",
    "Less interference there",
-   "Longer range always"
+   "A longer range"
   ],
   "answer_index": 2,
   "explanation": "More channels and less crowding make 5 GHz more reliable at short range.",
@@ -7878,7 +7878,7 @@
   "difficulty": "medium",
   "question": "What does an SNMP trap report?",
   "options": [
-   "A counter once a day for the link only",
+   "A counter once a day for the link",
    "A route once a week",
    "A key once an hour",
    "An event as it happens"

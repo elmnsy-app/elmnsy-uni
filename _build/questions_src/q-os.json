@@ -134,7 +134,7 @@
   "difficulty": "easy",
   "question": "A driver fault brings down the whole system on one design and only restarts the driver on another. Which design gives the second behaviour?",
   "options": [
-   "a virtual machine monitor",
+   "a virtual machine monitor with one guest",
    "a monolithic kernel with loadable modules",
    "a microkernel with drivers in user mode",
    "a layered kernel with drivers at the bottom"
@@ -215,7 +215,7 @@
   "question": "What is the main goal of time sharing?",
   "options": [
    "eliminating context switch overhead",
-   "allowing only one user at a time",
+   "allowing one user at a time",
    "maximising throughput of batch jobs",
    "giving each user a quick response"
   ],
@@ -263,7 +263,7 @@
   "question": "A process tries to write to an address outside its own address space. What does the memory management unit do?",
   "options": [
    "returns zero to the process",
-   "switches to kernel mode",
+   "switches it to kernel mode",
    "silently ignores the write",
    "raises a protection fault"
   ],
@@ -281,7 +281,7 @@
    "a full virtual machine of its own",
    "a shared kernel with the host now",
    "one address space for all guests",
-   "only a set of library calls"
+   "a set of library calls"
   ],
   "answer_index": 0,
   "explanation": "A guest kernel believes it runs on real hardware, so the monitor must emulate privileged operation.",
@@ -505,7 +505,7 @@
    "B survives a file system bug",
    "A needs a hypervisor to run",
    "B removes the need for calls",
-   "A always gives faster access"
+   "A gives faster access"
   ],
   "answer_index": 0,
   "explanation": "A user server can crash and restart while the kernel keeps running.",
@@ -551,7 +551,7 @@
   "question": "What does a context switch save and restore?",
   "options": [
    "the disk partition table",
-   "only the program counter",
+   "the program counter",
    "the saved registers",
    "the file cache contents"
   ],
@@ -966,7 +966,7 @@
   "difficulty": "easy",
   "question": "A process is in the ready queue. What is it waiting for?",
   "options": [
-   "a lock held",
+   "a lock held by another",
    "its parent to call wait",
    "a disk block to arrive",
    "a free CPU to run on"
@@ -983,7 +983,7 @@
   "question": "What does the wait system call return to the parent?",
   "options": [
    "the size of the child's memory",
-   "the identifier of a child",
+   "the identifier of a new child",
    "the number of signals it caught",
    "the exit status of a child"
   ],
@@ -1001,7 +1001,7 @@
    "a zombie",
    "a daemon",
    "orphan",
-   "ghost"
+   "a ghost"
   ],
   "answer_index": 2,
   "explanation": "The kernel re-parents it, usually to the init process.",
@@ -1095,7 +1095,7 @@
   "question": "Which of these is stored per thread rather than per process?",
   "options": [
    "the list of open files",
-   "the page table",
+   "the page table base",
    "the stack pointer",
    "the working directory"
   ],
@@ -1415,7 +1415,7 @@
   "question": "A child process writes to a variable it inherited from the parent. Why does the parent not see the change?",
   "options": [
    "the kernel protects the variable",
-   "the parent's copy is read only",
+   "the parent's copy cannot be written",
    "the address space is copied at fork",
    "the child wrote to a register"
   ],
@@ -1543,8 +1543,8 @@
   "question": "A parent forks a child that then forks a grandchild. The parent calls wait twice. Which processes does it collect?",
   "options": [
    "neither of the two processes",
-   "only its own child process",
-   "only the grandchild process",
+   "its own child process",
+   "the grandchild process",
    "both the child and grandchild"
   ],
   "answer_index": 1,
@@ -1622,7 +1622,7 @@
   "difficulty": "easy",
   "question": "A scheduler switches from one process to another. Which part of the kernel saves and restores the register state?",
   "options": [
-   "reclaimer",
+   "the page reclaimer",
    "the dispatcher",
    "the linker and loader",
    "the program loader"
@@ -1831,7 +1831,7 @@
   "question": "Which queue does a process enter when its time quantum expires but it still needs the CPU?",
   "options": [
    "the ready queue",
-   "device queue",
+   "the device queue",
    "the terminated list",
    "the blocked queue"
   ],
@@ -1894,7 +1894,7 @@
   "difficulty": "easy",
   "question": "In a multilevel queue scheduler, what separates the queues?",
   "options": [
-   "each queue gets a core",
+   "each queue maps to one core",
    "each queue is one time slice",
    "each queue has a policy",
    "each queue holds one process"
@@ -2423,7 +2423,7 @@
   "question": "What does mutual exclusion guarantee about a critical section?",
   "options": [
    "one thread is inside it at a time",
-   "it never blocks the calling thread",
+   "it does not block the calling thread",
    "it can be entered by any thread",
    "it runs faster than other code"
   ],
@@ -2760,7 +2760,7 @@
   "options": [
    "interleaved updates were lost",
    "the counter overflowed its range",
-   "the counter was read only",
+   "the counter was read, nothing else",
    "the threads shared one stack"
   ],
   "answer_index": 0,
@@ -2952,7 +2952,7 @@
   "options": [
    "nothing, it enters right away",
    "all six readers must leave",
-   "only one reader must leave",
+   "one reader must leave",
    "the writer waits for one reader"
   ],
   "answer_index": 1,
@@ -3527,7 +3527,7 @@
   "question": "A system has 5 processes and one resource type with 11 units. Each process needs at most 3 units. Can the system deadlock?",
   "options": [
    "yes, since 5 processes need 15 units",
-   "no, one process can always finish",
+   "no, one process can finish",
    "yes, since no process can finish",
    "no, since the resource is preemptable"
   ],
@@ -3638,7 +3638,7 @@
   "difficulty": "medium",
   "question": "A resource allocation graph has a cycle but every resource has two instances. Does a cycle prove a deadlock?",
   "options": [
-   "yes, a cycle is always a deadlock",
+   "yes, a cycle is a deadlock",
    "yes, if there are three processes",
    "no, because cycles cannot occur",
    "no, the second instance may serve"
@@ -3719,7 +3719,7 @@
   "question": "Two processes hold one unit each of a two unit resource and both request one more. What is the state?",
   "options": [
    "safe, since two units exist",
-   "starved only, not deadlocked",
+   "starved, not deadlocked",
    "livelocked, not deadlocked",
    "deadlocked, no unit is free"
   ],
@@ -3830,7 +3830,7 @@
   "difficulty": "medium",
   "question": "Which statement about safe states is correct?",
   "options": [
-   "safe states never deadlock",
+   "safe states do not deadlock",
    "unsafe states are deadlocked",
    "safe states may deadlock",
    "deadlock free states are safe"
@@ -3944,7 +3944,7 @@
   "options": [
    "no, since the graph has 6 nodes",
    "yes, the cycle alone is enough",
-   "only if the fourth one also waits",
+   "if the fourth one also waits",
    "no, the cycle is not closed"
   ],
   "answer_index": 1,
@@ -4038,8 +4038,8 @@
   "difficulty": "easy",
   "question": "What is a page fault?",
   "options": [
-   "a division by zero somewhere in the code",
-   "a write into a read only page",
+   "a division by zero in the code",
+   "a write into a page that cannot be written",
    "a reference to a page not in memory",
    "a crash inside the page table"
   ],
@@ -4153,7 +4153,7 @@
    "segmentation",
    "paging with a TLB",
    "paging with frames",
-   "swapping"
+   "swapping to disk"
   ],
   "answer_index": 0,
   "explanation": "Segments are variable length, so they avoid internal fragmentation but create external.",
@@ -4182,7 +4182,7 @@
   "difficulty": "easy",
   "question": "What does the dirty bit tell the kernel?",
   "options": [
-   "the page is read only in memory",
+   "the page cannot be written in memory",
    "the page is present in the TLB now",
    "the page was written since loading",
    "the page belongs to kernel space"
@@ -4246,7 +4246,7 @@
   "difficulty": "easy",
   "question": "Which table does the kernel keep to know which process owns each frame?",
   "options": [
-   "the TLB entries of the core itself",
+   "the TLB entries of the core",
    "the interrupt vector table",
    "the frame table of the kernel",
    "the per-process page table"
@@ -4280,7 +4280,7 @@
   "options": [
    "a bus error on the write",
    "a protection fault",
-   "a page fault",
+   "a missing page fault",
    "a TLB miss on the write"
   ],
   "answer_index": 1,
@@ -4297,7 +4297,7 @@
    "a page table for the whole process",
    "a TLB that covers all the pages",
    "one block big enough for the process",
-   "one frame for each page, placed anywhere"
+   "one frame per page, placed anywhere"
   ],
   "answer_index": 2,
   "explanation": "Contiguity is what creates external fragmentation.",
@@ -4806,7 +4806,7 @@
   "difficulty": "easy",
   "question": "What does demand paging load when a process starts?",
   "options": [
-   "a few pages at a time only",
+   "a few pages at a time",
    "the pages it touches first",
    "its code and stack pages",
    "its whole address space"
@@ -4839,7 +4839,7 @@
   "question": "Which replacement policy evicts the page that has gone unused for the longest time?",
   "options": [
    "least recently used",
-   "first in first out queue",
+   "first in first out",
    "most recently used",
    "random replacement"
   ],
@@ -4854,7 +4854,7 @@
   "difficulty": "easy",
   "question": "Which replacement policy evicts the page that entered memory first?",
   "options": [
-   "optimal",
+   "optimal replacement",
    "first in first out",
    "least recently used",
    "the working set policy"
@@ -4872,7 +4872,7 @@
   "options": [
    "the swap disk is completely full",
    "the system pages instead of working",
-   "the TLB is disabled by the kernel now",
+   "the TLB is disabled by the kernel",
    "the page table got corrupted"
   ],
   "answer_index": 1,
@@ -4886,7 +4886,7 @@
   "difficulty": "easy",
   "question": "What does the working set of a process describe?",
   "options": [
-   "the pages it has never yet touched",
+   "the pages it has not yet touched",
    "the frames reserved for the process",
    "the pages used in a recent window",
    "all the pages the process owns"
@@ -4920,7 +4920,7 @@
   "options": [
    "copying the saved register set",
    "copying pages neither process writes",
-   "copying the open file descriptors too",
+   "copying the open file descriptors",
    "copying the page table entries"
   ],
   "answer_index": 1,
@@ -4999,7 +4999,7 @@
   "question": "Which allocation policy lets a process take frames from any other process when it faults?",
   "options": [
    "global replacement",
-   "static allocation policy",
+   "static allocation",
    "equal allocation",
    "local replacement"
   ],
@@ -5031,7 +5031,7 @@
   "question": "Which workload suffers most from a page size that is too large?",
   "options": [
    "one that uses a single small array now",
-   "one that never touches memory",
+   "one that does not touch memory",
    "one touching few bytes in many regions",
    "one that scans a single large array"
   ],
@@ -5078,7 +5078,7 @@
   "difficulty": "easy",
   "question": "Which policy does a stack algorithm such as LRU guarantee about frame count?",
   "options": [
-   "more frames never cause more faults",
+   "more frames do not cause more faults",
    "more frames lead to more faults",
    "the fault count stays constant",
    "the fault count depends on the clock"
@@ -5113,7 +5113,7 @@
    "the page table entry for that page",
    "the interrupt vector of the CPU",
    "the boot sector of that disk",
-   "the stack of the running process now"
+   "the stack of the running process"
   ],
   "answer_index": 0,
   "explanation": "The entry gains the frame number and a set valid bit.",
@@ -5271,9 +5271,9 @@
   "question": "A process touches 5 pages in a repeating loop and has only 3 frames. What does it experience?",
   "options": [
    "a fault on nearly every reference",
-   "faults only at the start up",
+   "faults at the start up",
    "no change in the fault rate",
-   "no faults after the first pass at all"
+   "no faults after the first pass"
   ],
   "answer_index": 0,
   "explanation": "The loop is longer than the frames, so pages are evicted before they are needed again.",
@@ -5334,7 +5334,7 @@
   "difficulty": "medium",
   "question": "A system has 64 frames and 8 processes whose working sets are 10 pages each. What is the outcome?",
   "options": [
-   "only one process can run at once",
+   "one process can run at once",
    "each process gets its 10 frames",
    "all processes run smoothly here",
    "the frames cannot hold all the sets"
@@ -5609,7 +5609,7 @@
    "the directory entry",
    "the inode of the file",
    "the file descriptor",
-   "the superblock table on disk"
+   "the superblock table"
   ],
   "answer_index": 1,
   "explanation": "Names live in directories, and each name points at an inode.",
@@ -5737,7 +5737,7 @@
    "the inode table of the system",
    "the per process descriptor table",
    "the frame table of the kernel",
-   "the system wide open file table now"
+   "the system wide open file table"
   ],
   "answer_index": 1,
   "explanation": "Each process holds its own array of descriptors pointing into the system table.",
@@ -5785,7 +5785,7 @@
    "a file descriptor",
    "a block number",
    "a path name",
-   "an inode number on disk"
+   "an inode number"
   ],
   "answer_index": 0,
   "explanation": "The descriptor indexes the process's open file table.",
@@ -5832,7 +5832,7 @@
   "options": [
    "one bit per block on disk",
    "a table of inodes for the disk",
-   "a directory copy",
+   "a copy of each directory",
    "a chain of free blocks"
   ],
   "answer_index": 3,
@@ -5849,7 +5849,7 @@
    "it has no effect on the waste",
    "it removes all fragmentation",
    "it wastes more in the last block",
-   "it reduces the inode count too much"
+   "it reduces the inode count too"
   ],
   "answer_index": 2,
   "explanation": "A partly filled larger block wastes more bytes.",
@@ -5913,7 +5913,7 @@
    "how many entries point at it",
    "how many processes have it open",
    "how many times it has been read",
-   "how many blocks it uses"
+   "how many blocks the file uses"
   ],
   "answer_index": 0,
   "explanation": "The count of names is separate from the count of open descriptors.",
@@ -6390,7 +6390,7 @@
   "difficulty": "hard",
   "question": "A file system loses its superblock but every inode and data block is intact. What is the practical consequence?",
   "options": [
-   "only the root directory would be lost",
+   "the root directory would be lost",
    "the files can be read normally at once",
    "the data is lost with the superblock",
    "the layout must be rediscovered to mount"
@@ -6424,7 +6424,7 @@
   "options": [
    "round robin by turns",
    "the SCAN sweep policy",
-   "first come first served order",
+   "first come first served",
    "shortest seek time first"
   ],
   "answer_index": 3,
@@ -6486,7 +6486,7 @@
   "difficulty": "easy",
   "question": "What does a device driver do?",
   "options": [
-   "it schedules the processes running on the CPU",
+   "it schedules the processes on the CPU",
    "it manages the file names on disk",
    "it turns requests into device commands",
    "it allocates the frames in memory"
@@ -6504,7 +6504,7 @@
   "options": [
    "skip the device driver entirely",
    "move data without copying each byte",
-   "interrupt the CPU for every single byte",
+   "interrupt the CPU for every byte",
    "bypass the page table completely"
   ],
   "answer_index": 1,
@@ -6569,7 +6569,7 @@
    "a vertical stack of sectors",
    "the disk's controller cache",
    "a circle of sectors at one radius",
-   "a file's allocation unit on the disk"
+   "a file's allocation unit on disk"
   ],
   "answer_index": 2,
   "explanation": "The head seeks to a track and waits for the right sector to rotate by.",
@@ -6585,7 +6585,7 @@
    "the transfer rate drops off",
    "a far request waits for ever",
    "the disk cache fills up",
-   "the head moves much too far away"
+   "the head moves much too far"
   ],
   "answer_index": 1,
   "explanation": "Always choosing the nearest starves requests at the other end.",
@@ -6646,7 +6646,7 @@
   "difficulty": "easy",
   "question": "What is wear levelling for on a solid state disk?",
   "options": [
-   "aligning the read and the write head",
+   "aligning the read and write head",
    "reducing the number of sectors",
    "spreading writes across the blocks",
    "increasing the size of the cache"
@@ -6679,9 +6679,9 @@
   "question": "What does C-SCAN change about SCAN?",
   "options": [
    "it returns to the start without serving",
-   "it serves the requests in their arrival order",
+   "it serves requests in arrival order",
    "it uses a much larger block size",
-   "it only moves upward on the disk"
+   "it moves upward on the disk"
   ],
   "answer_index": 0,
   "explanation": "The one way sweep gives more uniform waiting times.",
@@ -6902,7 +6902,7 @@
   "difficulty": "medium",
   "question": "Which RAID level needs a read modify write cycle for every small write, and why?",
   "options": [
-   "RAID 1, because both of the copies are written",
+   "RAID 1, because both copies are written",
    "RAID 10, because it mirrors each write",
    "RAID 0, because the blocks are striped",
    "RAID 5, because parity must be recomputed"
@@ -6921,7 +6921,7 @@
    "transfer time of the sectors",
    "seek time and rotational latency",
    "interrupt latency on the bus",
-   "controller latency inside the disk"
+   "controller latency of the disk"
   ],
   "answer_index": 1,
   "explanation": "There is no head to move and nothing to rotate.",
@@ -6969,7 +6969,7 @@
    "interrupt coalescing",
    "block striping",
    "disk mirroring",
-   "printer spooling system"
+   "printer spooling"
   ],
   "answer_index": 0,
   "explanation": "Fewer interrupts for the same work.",
@@ -7145,7 +7145,7 @@
    "it waits until the head reverses",
    "it is served straight away",
    "it is dropped from the queue",
-   "it is served on the way back up again"
+   "it is served on the way up"
   ],
   "answer_index": 0,
   "explanation": "SCAN serves a track only when the sweep reaches it in the current direction.",
@@ -7208,7 +7208,7 @@
   "options": [
    "the run queue",
    "the page table",
-   "the inode table on disk",
+   "the inode table",
    "the access matrix"
   ],
   "answer_index": 3,
@@ -7239,7 +7239,7 @@
   "question": "What is a capability?",
   "options": [
    "a token that grants access to one object",
-   "a list of users attached to each object type",
+   "a list of users attached to an object",
    "a hash of the user's own password",
    "a copy of the file's data blocks"
   ],
@@ -7270,7 +7270,7 @@
   "difficulty": "easy",
   "question": "What does the setuid bit on an executable do?",
   "options": [
-   "the file becomes read only for others",
+   "the file cannot be written by others",
    "the process runs as the file's owner",
    "the file is hidden from other users",
    "the process runs as root every time"
@@ -7320,7 +7320,7 @@
   "options": [
    "allocating frames in memory",
    "predicting where code and data sit",
-   "reading files from the disk very fast",
+   "reading files from the disk fast",
    "scheduling the threads on cores"
   ],
   "answer_index": 1,
@@ -7383,7 +7383,7 @@
   "question": "What is a virtual machine?",
   "options": [
    "a guest that thinks it owns hardware",
-   "a process running with extra privileges",
+   "a process with extra privileges",
    "a partition on the host's disk",
    "a container sharing one kernel"
   ],
@@ -7398,7 +7398,7 @@
   "difficulty": "easy",
   "question": "What is the main difference between a container and a virtual machine?",
   "options": [
-   "a container cannot run any processes",
+   "a container needs a hypervisor",
    "a container shares the host kernel",
    "a container has its own kernel",
    "a container cannot run processes"
@@ -7415,7 +7415,7 @@
   "question": "What does a buffer overflow let an attacker do?",
   "options": [
    "read the disk faster than usual",
-   "skip the whole process scheduler entirely",
+   "skip the process scheduler entirely",
    "overwrite memory past the buffer's end",
    "change the file system type on disk"
   ],
@@ -7433,7 +7433,7 @@
    "a stolen file reveals no passwords",
    "the hashes are much shorter",
    "hashing makes the login faster",
-   "the salt encrypts the whole file on disk"
+   "the salt encrypts the whole file"
   ],
   "answer_index": 0,
   "explanation": "Hashing is one way, and the salt stops precomputed tables.",
@@ -7464,7 +7464,7 @@
   "options": [
    "a deadlock on the file lock",
    "a time of check to time of use race",
-   "a livelock inside the file system code",
+   "a livelock inside the file system",
    "a page fault on the file data"
   ],
   "answer_index": 1,
@@ -7480,7 +7480,7 @@
   "options": [
    "security events and who caused them",
    "the run queues of the scheduler",
-   "the page table entries for each process",
+   "the page table entries per process",
    "the free block list of the disk"
   ],
   "answer_index": 0,
@@ -7510,7 +7510,7 @@
   "difficulty": "easy",
   "question": "Which instruction may a user process not execute?",
   "options": [
-   "a jump inside its own code block area",
+   "a jump inside its own code block",
    "an addition of two registers",
    "a load from the process's stack",
    "one that changes the page table base"
@@ -7591,7 +7591,7 @@
   "question": "A system checks permissions on every open, not on every read. What does a revoked permission fail to stop?",
   "options": [
    "a directory listing of it",
-   "a new login attempt by a valid user",
+   "a new login attempt by a user",
    "a process that has the file open",
    "a fresh open of the same file"
   ],
@@ -7641,7 +7641,7 @@
    "the guest has no kernel of its own",
    "the guest runs in ring 0 directly",
    "the guest uses a hypervisor interface",
-   "the host kernel is removed entirely too"
+   "the host kernel is removed entirely"
   ],
   "answer_index": 2,
   "explanation": "A tailored interface avoids emulating every device detail.",
@@ -7703,7 +7703,7 @@
   "question": "Which defence stops an overflow from executing injected code even when it succeeds?",
   "options": [
    "a bigger buffer",
-   "a much longer password",
+   "a longer password",
    "an audit log",
    "a no execute stack"
   ],
@@ -7750,7 +7750,7 @@
   "difficulty": "medium",
   "question": "Which of these is a covert channel?",
   "options": [
-   "a page fault on a page that is shared twice",
+   "a page fault on a page that is shared",
    "a file that holds a weak password",
    "a process signalling by its disk timing",
    "an audit record of the audit events"

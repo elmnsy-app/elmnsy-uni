@@ -56,7 +56,7 @@
   "options": [
    "The polymer is hydrolysed or digested over time so no removal is needed",
    "Destruction or inhibition of organisms on living tissue",
-   "Its strength falls before it disappears, which is why it is chosen where support is needed only briefly",
+   "Its strength falls before it disappears, which is why it is chosen where support is needed mainly briefly",
    "A suture material that loses its strength and is broken down by the body"
   ],
   "answer_index": 1,
@@ -152,7 +152,7 @@
   "options": [
    "It works by exclusion rather than by killing, so a single break in technique defeats the whole system",
    "Apposition rather than contraction produces the scar, which is why the result is a thin line",
-   "Its strength falls before it disappears, which is why it is chosen where support is needed only briefly",
+   "Its strength falls before it disappears, which is why it is chosen where support is needed mainly briefly",
    "It applies to living surfaces, whereas the same idea applied to instruments is sterilisation or disinfection"
   ],
   "answer_index": 3,
@@ -232,7 +232,7 @@
   "options": [
    "It works by exclusion rather than by killing, so a single break in technique defeats the whole system",
    "Apposition rather than contraction produces the scar, which is why the result is a thin line",
-   "Its strength falls before it disappears, which is why it is chosen where support is needed only briefly",
+   "Its strength falls before it disappears, which is why it is chosen where support is needed mainly briefly",
    "It applies to living surfaces, whereas the same idea applied to instruments is sterilisation or disinfection"
   ],
   "answer_index": 0,
@@ -313,7 +313,7 @@
    "It applies to living surfaces, whereas the same idea applied to instruments is sterilisation or disinfection",
    "Apposition rather than contraction produces the scar, which is why the result is a thin line",
    "It works by exclusion rather than by killing, so a single break in technique defeats the whole system",
-   "Its strength falls before it disappears, which is why it is chosen where support is needed only briefly"
+   "Its strength falls before it disappears, which is why it is chosen where support is needed mainly briefly"
   ],
   "answer_index": 1,
   "explanation": "Apposition rather than contraction produces the scar, which is why the result is a thin line. Healing by primary intention is defined as union of a clean wound with apposed edges and minimal scarring.",
@@ -393,7 +393,7 @@
    "It works by exclusion rather than by killing, so a single break in technique defeats the whole system",
    "The larger gap means more tissue is formed and more contraction occurs, which is why the scar is broader and may distort",
    "It applies to living surfaces, whereas the same idea applied to instruments is sterilisation or disinfection",
-   "Its strength falls before it disappears, which is why it is chosen where support is needed only briefly"
+   "Its strength falls before it disappears, which is why it is chosen where support is needed mainly briefly"
   ],
   "answer_index": 1,
   "explanation": "The larger gap means more tissue is formed and more contraction occurs, which is why the scar is broader and may distort. Healing by secondary intention is defined as healing of a wound left open with granulation and contraction.",
@@ -473,7 +473,7 @@
    "It works by exclusion rather than by killing, so a single break in technique defeats the whole system",
    "It applies to living surfaces, whereas the same idea applied to instruments is sterilisation or disinfection",
    "It stays within the wound while a keloid extends beyond it, which is how the two are told apart",
-   "Its strength falls before it disappears, which is why it is chosen where support is needed only briefly"
+   "Its strength falls before it disappears, which is why it is chosen where support is needed mainly briefly"
   ],
   "answer_index": 2,
   "explanation": "It stays within the wound while a keloid extends beyond it, which is how the two are told apart. Hypertrophic scar is defined as a raised scar confined within the boundaries of the original wound.",
@@ -550,7 +550,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Non-absorbable suture?",
   "options": [
-   "Its strength falls before it disappears, which is why it is chosen where support is needed only briefly",
+   "Its strength falls before it disappears, which is why it is chosen where support is needed mainly briefly",
    "It works by exclusion rather than by killing, so a single break in technique defeats the whole system",
    "Its permanence suits structures that must hold for years, such as fascia or a vessel",
    "It applies to living surfaces, whereas the same idea applied to instruments is sterilisation or disinfection"
@@ -632,7 +632,7 @@
   "options": [
    "It also provides a route for organisms to enter, which is why it is removed as soon as its purpose is served",
    "It applies to living surfaces, whereas the same idea applied to instruments is sterilisation or disinfection",
-   "Its strength falls before it disappears, which is why it is chosen where support is needed only briefly",
+   "Its strength falls before it disappears, which is why it is chosen where support is needed mainly briefly",
    "It works by exclusion rather than by killing, so a single break in technique defeats the whole system"
   ],
   "answer_index": 0,
@@ -710,7 +710,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Surgical site infection?",
   "options": [
-   "Its strength falls before it disappears, which is why it is chosen where support is needed only briefly",
+   "Its strength falls before it disappears, which is why it is chosen where support is needed mainly briefly",
    "It may appear after discharge, which is why surveillance has to follow the wound beyond the ward",
    "It works by exclusion rather than by killing, so a single break in technique defeats the whole system",
    "It applies to living surfaces, whereas the same idea applied to instruments is sterilisation or disinfection"
@@ -793,7 +793,7 @@
    "It works by exclusion rather than by killing, so a single break in technique defeats the whole system",
    "It occurs when the wound is weakest rather than when it is newest, which is why it appears days after an apparently sound closure",
    "It applies to living surfaces, whereas the same idea applied to instruments is sterilisation or disinfection",
-   "Its strength falls before it disappears, which is why it is chosen where support is needed only briefly"
+   "Its strength falls before it disappears, which is why it is chosen where support is needed mainly briefly"
   ],
   "answer_index": 1,
   "explanation": "It occurs when the wound is weakest rather than when it is newest, which is why it appears days after an apparently sound closure. Wound dehiscence is defined as separation of the layers of a closed wound.",
@@ -1174,7 +1174,7 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Crystalloid solution is INCORRECT?",
   "options": [
-   "The small molecules distribute through the extracellular space, so only part of the volume stays in the vessels",
+   "The small molecules distribute through the extracellular space, so mainly part of the volume stays in the vessels",
    "A solution of salts that crosses capillary membranes freely",
    "Circulatory failure from widespread vasodilatation with maldistributed flow",
    "Most of the infused volume leaves the circulation, which is why large volumes are needed to expand it"
@@ -1976,7 +1976,7 @@
   "options": [
    "Stabilisation of a fractured limb before transfer or further assessment",
    "It accepts an imperfect result now to avoid a fatal metabolic collapse, which is why the second operation is planned in advance",
-   "Only the immediately life-saving steps are performed while the person is physiologically unstable",
+   "mainly the immediately life-saving steps are performed while the person is physiologically unstable",
    "A staged approach that stops bleeding and contamination first and defers definitive repair"
   ],
   "answer_index": 0,
@@ -2457,7 +2457,7 @@
    "A collection of pus within breast tissue",
    "Infection through a duct or a break in the skin provokes suppuration that walls itself off",
    "Three independent methods are used so that agreement raises confidence and disagreement prompts further study",
-   "The pus is under pressure, which is why antibiotics alone do not resolve it and the collection must be drained"
+   "The pus is under pressure, which is why antibiotics by itself do not resolve it and the collection must be drained"
   ],
   "answer_index": 2,
   "explanation": "The false statement describes Triple assessment. Breast abscess is defined as a collection of pus within breast tissue.",
@@ -2551,7 +2551,7 @@
   "question": "Which of the following statements about the importance of Fibroadenoma is correct?",
   "options": [
    "The fibrous reaction fixes the tumour, which is why the mass feels hard and irregular rather than mobile",
-   "The pus is under pressure, which is why antibiotics alone do not resolve it and the collection must be drained",
+   "The pus is under pressure, which is why antibiotics by itself do not resolve it and the collection must be drained",
    "Its mobility and smooth outline reflect a benign growth pattern, which is why examination is reassuring before any test",
    "The tissue is glandular rather than fatty, which is why it feels firm and disc-like rather than soft"
   ],
@@ -2630,7 +2630,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Gynaecomastia?",
   "options": [
-   "The pus is under pressure, which is why antibiotics alone do not resolve it and the collection must be drained",
+   "The pus is under pressure, which is why antibiotics by itself do not resolve it and the collection must be drained",
    "The tissue is glandular rather than fatty, which is why it feels firm and disc-like rather than soft",
    "Its mobility and smooth outline reflect a benign growth pattern, which is why examination is reassuring before any test",
    "The fibrous reaction fixes the tumour, which is why the mass feels hard and irregular rather than mobile"
@@ -2710,7 +2710,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Invasive ductal carcinoma is correct?",
   "options": [
-   "The pus is under pressure, which is why antibiotics alone do not resolve it and the collection must be drained",
+   "The pus is under pressure, which is why antibiotics by itself do not resolve it and the collection must be drained",
    "Its mobility and smooth outline reflect a benign growth pattern, which is why examination is reassuring before any test",
    "The fibrous reaction fixes the tumour, which is why the mass feels hard and irregular rather than mobile",
    "The tissue is glandular rather than fatty, which is why it feels firm and disc-like rather than soft"
@@ -2791,7 +2791,7 @@
   "question": "Which statement best explains the significance of Invasive lobular carcinoma?",
   "options": [
    "Its mobility and smooth outline reflect a benign growth pattern, which is why examination is reassuring before any test",
-   "The pus is under pressure, which is why antibiotics alone do not resolve it and the collection must be drained",
+   "The pus is under pressure, which is why antibiotics by itself do not resolve it and the collection must be drained",
    "The tissue is glandular rather than fatty, which is why it feels firm and disc-like rather than soft",
    "The absence of a discrete lump makes it harder to detect, which is why it can present with thickening rather than a mass"
   ],
@@ -2872,7 +2872,7 @@
   "options": [
    "The tissue is glandular rather than fatty, which is why it feels firm and disc-like rather than soft",
    "Its mobility and smooth outline reflect a benign growth pattern, which is why examination is reassuring before any test",
-   "The pus is under pressure, which is why antibiotics alone do not resolve it and the collection must be drained",
+   "The pus is under pressure, which is why antibiotics by itself do not resolve it and the collection must be drained",
    "The skin change is the visible part of an underlying ductal cancer, which is why it is not treated as a skin condition"
   ],
   "answer_index": 3,
@@ -2935,7 +2935,7 @@
   "question": "Which of the following statements about Periductal mastitis is INCORRECT?",
   "options": [
    "Eczematous change of the nipple caused by malignant cells in the epidermis",
-   "The discharge and recurrence reflect a duct problem rather than an infection alone, which is why it tends to come back",
+   "The discharge and recurrence reflect a duct problem rather than an infection by itself, which is why it tends to come back",
    "Inflammation around dilated ducts beneath the areola",
    "Duct dilatation with leakage of contents provokes a chronic inflammatory reaction and later fistula formation"
   ],
@@ -2953,7 +2953,7 @@
    "The discharge and recurrence reflect a duct problem rather than an infection alone, which is why it tends to come back",
    "Its mobility and smooth outline reflect a benign growth pattern, which is why examination is reassuring before any test",
    "The tissue is glandular rather than fatty, which is why it feels firm and disc-like rather than soft",
-   "The pus is under pressure, which is why antibiotics alone do not resolve it and the collection must be drained"
+   "The pus is under pressure, which is why antibiotics by itself do not resolve it and the collection must be drained"
   ],
   "answer_index": 0,
   "explanation": "The discharge and recurrence reflect a duct problem rather than an infection alone, which is why it tends to come back. Periductal mastitis is defined as inflammation around dilated ducts beneath the areola.",
@@ -3033,7 +3033,7 @@
    "It can recur locally if incompletely removed, which is why the margin rather than the size guides excision",
    "Its mobility and smooth outline reflect a benign growth pattern, which is why examination is reassuring before any test",
    "The tissue is glandular rather than fatty, which is why it feels firm and disc-like rather than soft",
-   "The pus is under pressure, which is why antibiotics alone do not resolve it and the collection must be drained"
+   "The pus is under pressure, which is why antibiotics by itself do not resolve it and the collection must be drained"
   ],
   "answer_index": 0,
   "explanation": "It can recur locally if incompletely removed, which is why the margin rather than the size guides excision. Phyllodes tumour is defined as a fibroepithelial breast tumour with a leaf-like architecture.",
@@ -3110,7 +3110,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Sentinel node biopsy?",
   "options": [
-   "The pus is under pressure, which is why antibiotics alone do not resolve it and the collection must be drained",
+   "The pus is under pressure, which is why antibiotics by itself do not resolve it and the collection must be drained",
    "Its mobility and smooth outline reflect a benign growth pattern, which is why examination is reassuring before any test",
    "A negative result spares the remaining nodes, which is why the technique reduced the harm of routine nodal clearance",
    "The tissue is glandular rather than fatty, which is why it feels firm and disc-like rather than soft"
@@ -3176,7 +3176,7 @@
   "options": [
    "Combined clinical examination, imaging and tissue sampling of a breast lump",
    "Removal of the first draining lymph node to assess whether tumour has spread",
-   "No single element is reliable alone, which is why all three are required before a lump is declared benign",
+   "No single element is reliable by itself, which is why all three are required before a lump is declared benign",
    "Three independent methods are used so that agreement raises confidence and disagreement prompts further study"
   ],
   "answer_index": 1,
@@ -3193,7 +3193,7 @@
    "No single element is reliable alone, which is why all three are required before a lump is declared benign",
    "Its mobility and smooth outline reflect a benign growth pattern, which is why examination is reassuring before any test",
    "The tissue is glandular rather than fatty, which is why it feels firm and disc-like rather than soft",
-   "The pus is under pressure, which is why antibiotics alone do not resolve it and the collection must be drained"
+   "The pus is under pressure, which is why antibiotics by itself do not resolve it and the collection must be drained"
   ],
   "answer_index": 0,
   "explanation": "No single element is reliable alone, which is why all three are required before a lump is declared benign. Triple assessment is defined as combined clinical examination, imaging and tissue sampling of a breast lump.",
@@ -3271,7 +3271,7 @@
   "question": "Which statement best explains the significance of Acute appendicitis?",
   "options": [
    "The spasm maintains the tear, which is why the cycle of pain and poor healing persists without relief of tone",
-   "The right and left sides differ in presentation because of luminal calibre and stool consistency, not because of tumour biology alone",
+   "The right and left sides differ in presentation because of luminal calibre and stool consistency, not because of tumour biology by itself",
    "The danger is strangulation and fluid loss rather than the block itself, which is why the state of the blood supply decides urgency",
    "The sequence from obstruction to gangrene explains why pain begins central and later localises to the right lower abdomen"
   ],
@@ -3353,7 +3353,7 @@
    "The danger is strangulation and fluid loss rather than the block itself, which is why the state of the blood supply decides urgency",
    "The sequence from obstruction to gangrene explains why pain begins central and later localises to the right lower abdomen",
    "The spasm maintains the tear, which is why the cycle of pain and poor healing persists without relief of tone",
-   "The right and left sides differ in presentation because of luminal calibre and stool consistency, not because of tumour biology alone"
+   "The right and left sides differ in presentation because of luminal calibre and stool consistency, not because of tumour biology by itself"
   ],
   "answer_index": 2,
   "explanation": "The spasm maintains the tear, which is why the cycle of pain and poor healing persists without relief of tone. Anal fissure is defined as a longitudinal tear of the anal mucosa.",
@@ -3433,7 +3433,7 @@
    "The sequence from obstruction to gangrene explains why pain begins central and later localises to the right lower abdomen",
    "The danger is strangulation and fluid loss rather than the block itself, which is why the state of the blood supply decides urgency",
    "The spasm maintains the tear, which is why the cycle of pain and poor healing persists without relief of tone",
-   "The right and left sides differ in presentation because of luminal calibre and stool consistency, not because of tumour biology alone"
+   "The right and left sides differ in presentation because of luminal calibre and stool consistency, not because of tumour biology by itself"
   ],
   "answer_index": 1,
   "explanation": "The danger is strangulation and fluid loss rather than the block itself, which is why the state of the blood supply decides urgency. Bowel obstruction is defined as mechanical or functional failure of intestinal contents to pass.",
@@ -3494,7 +3494,7 @@
   "difficulty": "medium",
   "question": "Which statement about Colorectal cancer is NOT correct?",
   "options": [
-   "The right and left sides differ in presentation because of luminal calibre and stool consistency, not because of tumour biology alone",
+   "The right and left sides differ in presentation because of luminal calibre and stool consistency, not because of tumour biology by itself",
    "They are normal structures that become symptomatic, which is why treatment aims at symptoms rather than at removal of the anatomy",
    "A clone of mucosal cells acquires mutations allowing invasion through the bowel wall and spread to nodes and liver",
    "Malignant tumour of the colon or rectum"
@@ -3655,7 +3655,7 @@
   "question": "Which statement about Intussusception is NOT correct?",
   "options": [
    "Raised pressure in the venous plexus enlarges the cushions, which may bleed or prolapse",
-   "The drawn-in mesentery is what compromises blood supply, so the risk is ischaemia rather than obstruction alone",
+   "The drawn-in mesentery is what compromises blood supply, so the risk is ischaemia rather than obstruction by itself",
    "Telescoping of one bowel segment into the next",
    "A leading point is drawn forward by peristalsis, dragging its mesentery and narrowing the lumen"
   ],
@@ -4455,7 +4455,7 @@
   "question": "Which statement about Chronic pancreatitis is NOT correct?",
   "options": [
    "Organisms reach the liver through the portal circulation, bile ducts or directly, and multiply within the parenchyma",
-   "The loss is functional before it is structural, which is why malabsorption and diabetes can appear while the gland looks only slightly abnormal",
+   "The loss is functional before it is structural, which is why malabsorption and diabetes can appear while the gland looks mainly slightly abnormal",
    "Repeated inflammation replaces glandular tissue with fibrous scar, reducing enzyme and hormone production",
    "Progressive fibrotic destruction of pancreatic tissue with loss of function"
   ],
@@ -5655,7 +5655,7 @@
   "question": "Which of the following statements about Acute limb ischaemia is INCORRECT?",
   "options": [
    "The limb is threatened rather than merely symptomatic, which is why the time to restore flow governs salvage",
-   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for only hours",
+   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for mainly hours",
    "Dilated tortuous superficial veins from incompetent valves",
    "Sudden loss of arterial supply to a limb"
   ],
@@ -5719,7 +5719,7 @@
   "question": "Which of the following mechanisms underlies Arterial ulcer?",
   "options": [
    "Inflammation of the vessel wall with thrombosis occludes distal arteries and veins",
-   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for only hours",
+   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for mainly hours",
    "Reduced blood flow cannot support tissue repair, so minor trauma fails to heal",
    "The plaque narrows the lumen and can rupture, sending emboli to the cerebral circulation"
   ],
@@ -5801,7 +5801,7 @@
    "Reduced blood flow cannot support tissue repair, so minor trauma fails to heal",
    "The plaque narrows the lumen and can rupture, sending emboli to the cerebral circulation",
    "Inflammation of the vessel wall with thrombosis occludes distal arteries and veins",
-   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for only hours"
+   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for mainly hours"
   ],
   "answer_index": 2,
   "explanation": "Inflammation of the vessel wall with thrombosis occludes distal arteries and veins. This mechanism underlies Buerger disease.",
@@ -5879,7 +5879,7 @@
   "question": "Which mechanism is central to Carotid stenosis?",
   "options": [
    "Reduced blood flow cannot support tissue repair, so minor trauma fails to heal",
-   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for only hours",
+   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for mainly hours",
    "Inflammation of the vessel wall with thrombosis occludes distal arteries and veins",
    "The plaque narrows the lumen and can rupture, sending emboli to the cerebral circulation"
   ],
@@ -5959,7 +5959,7 @@
   "question": "Which of the following mechanisms underlies Chronic limb ischaemia?",
   "options": [
    "Reduced blood flow cannot support tissue repair, so minor trauma fails to heal",
-   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for only hours",
+   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for mainly hours",
    "Inflammation of the vessel wall with thrombosis occludes distal arteries and veins",
    "Progressive atherosclerotic narrowing fails to meet the metabolic demand of exercising muscle"
   ],
@@ -6041,7 +6041,7 @@
    "Stasis, endothelial injury and hypercoagulability allow clot to form in a valve pocket",
    "Inflammation of the vessel wall with thrombosis occludes distal arteries and veins",
    "Reduced blood flow cannot support tissue repair, so minor trauma fails to heal",
-   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for only hours"
+   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for mainly hours"
   ],
   "answer_index": 0,
   "explanation": "Stasis, endothelial injury and hypercoagulability allow clot to form in a valve pocket. This mechanism underlies Deep vein thrombosis.",
@@ -6119,7 +6119,7 @@
   "question": "Which mechanism is central to Lymphoedema?",
   "options": [
    "Lymph cannot be removed from the tissue so protein-rich fluid accumulates and later provokes fibrosis",
-   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for only hours",
+   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for mainly hours",
    "Inflammation of the vessel wall with thrombosis occludes distal arteries and veins",
    "Reduced blood flow cannot support tissue repair, so minor trauma fails to heal"
   ],
@@ -6135,7 +6135,7 @@
   "question": "Which of the following statements about Lymphoedema is INCORRECT?",
   "options": [
    "Swelling from impaired lymphatic drainage",
-   "The protein content makes the swelling firm and non-pitting, which separates it from fluid held by pressure alone",
+   "The protein content makes the swelling firm and non-pitting, which separates it from fluid held by pressure by itself",
    "Sudden loss of arterial supply to a limb",
    "Lymph cannot be removed from the tissue so protein-rich fluid accumulates and later provokes fibrosis"
   ],
@@ -6200,7 +6200,7 @@
   "options": [
    "The weakened wall gives way and blood escapes under arterial pressure",
    "Reduced blood flow cannot support tissue repair, so minor trauma fails to heal",
-   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for only hours",
+   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for mainly hours",
    "Inflammation of the vessel wall with thrombosis occludes distal arteries and veins"
   ],
   "answer_index": 0,
@@ -6278,7 +6278,7 @@
   "difficulty": "medium",
   "question": "Which of the following mechanisms best accounts for Varicose veins?",
   "options": [
-   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for only hours",
+   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for mainly hours",
    "Reduced blood flow cannot support tissue repair, so minor trauma fails to heal",
    "Faulty valves allow blood to flow backwards, so superficial veins become distended under hydrostatic pressure",
    "Inflammation of the vessel wall with thrombosis occludes distal arteries and veins"
@@ -6294,7 +6294,7 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Varicose veins is INCORRECT?",
   "options": [
-   "The problem is reversed flow rather than weak walls alone, which is why treatment targets the leaking junction",
+   "The problem is reversed flow rather than weak walls by itself, which is why treatment targets the leaking junction",
    "Raised venous pressure causes capillary leakage of protein and pigment, and the skin becomes fibrosed and fragile",
    "Faulty valves allow blood to flow backwards, so superficial veins become distended under hydrostatic pressure",
    "Dilated tortuous superficial veins from incompetent valves"
@@ -6359,7 +6359,7 @@
   "question": "Which mechanism is central to Venous ulcer?",
   "options": [
    "Raised venous pressure causes capillary leakage of protein and pigment, and the skin becomes fibrosed and fragile",
-   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for only hours",
+   "An embolus or in-situ thrombosis abruptly stops flow, and tissue tolerates this for mainly hours",
    "Inflammation of the vessel wall with thrombosis occludes distal arteries and veins",
    "Reduced blood flow cannot support tissue repair, so minor trauma fails to heal"
   ],

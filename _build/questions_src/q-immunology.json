@@ -6,7 +6,7 @@
   "difficulty": "easy",
   "question": "Innate immunity is best described as defence that is:",
   "options": [
-   "acquired only after a natural infection",
+   "acquired after a natural infection",
    "present from birth, not antigen specific",
    "dependent on the antibody producing cells",
    "retained for life as immunological memory"
@@ -406,7 +406,7 @@
   "difficulty": "medium",
   "question": "NOD like receptors differ from toll like receptors because they:",
   "options": [
-   "are expressed only on the cell surface",
+   "are expressed on the cell surface",
    "sense microbial products in cytoplasm",
    "bind antibody coated microorganisms",
    "recognise self antigens of the host"
@@ -521,7 +521,7 @@
    "major histocompatibility class one",
    "interleukin-2 and interleukin-4",
    "antibody Fc and complement C3b",
-   "toll like receptor nine only"
+   "toll like receptor nine"
   ],
   "answer_index": 2,
   "explanation": "Fc receptors and complement receptor one bind the opsonins that coat the microbe.",
@@ -569,7 +569,7 @@
    "actively release antibody against the antigen",
    "repair tissue and dampen inflammation",
    "promote inflammation, kill microbes",
-   "act only after the adaptive response"
+   "act after the adaptive response"
   ],
   "answer_index": 2,
   "explanation": "M1 macrophages are pro-inflammatory and microbicidal; M2 cells promote repair.",
@@ -966,9 +966,9 @@
   "difficulty": "easy",
   "question": "Antigen presenting cells include:",
   "options": [
-   "only mastocytes",
+   "mastocytes",
    "fibroblasts",
-   "neutrophils only",
+   "neutrophils",
    "dendritic cells"
   ],
   "answer_index": 3,
@@ -1352,7 +1352,7 @@
   "options": [
    "secrete the complement proteins",
    "need no antigen contact",
-   "produce only IgM antibody",
+   "produce IgM antibody",
    "are present in higher numbers"
   ],
   "answer_index": 3,
@@ -1703,8 +1703,8 @@
   "question": "Double positive thymocytes express:",
   "options": [
    "CD4 and CD8",
-   "CD4 only",
-   "CD8 only",
+   "CD4",
+   "CD8",
    "neither marker"
   ],
   "answer_index": 0,
@@ -1784,7 +1784,7 @@
   "options": [
    "follicles",
    "the paracortex",
-   "the medulla only",
+   "the medulla",
    "the capsule"
   ],
   "answer_index": 0,
@@ -2007,7 +2007,7 @@
   "question": "The pre B cell receptor consists of:",
   "options": [
    "alpha and beta TCR chain pairs",
-   "two light chains only here",
+   "two light chains here",
    "mu heavy and surrogate light",
    "CD4 and CD8 coreceptors"
   ],
@@ -2056,7 +2056,7 @@
   "options": [
    "produce natural antibody",
    "rearrange no receptor at all",
-   "secrete only IgG class",
+   "secrete the IgG class",
    "need the T cell help"
   ],
   "answer_index": 0,
@@ -2073,7 +2073,7 @@
    "self antigens in the thymus",
    "peptide antigens on MHC",
    "blood borne polysaccharides",
-   "complement coated viruses only"
+   "complement coated viruses"
   ],
   "answer_index": 2,
   "explanation": "Marginal zone B cells give a fast T independent response to encapsulated bacteria.",
@@ -2231,7 +2231,7 @@
   "question": "Effector memory T cells home to:",
   "options": [
    "the thymus gland",
-   "the lymph nodes only",
+   "the lymph nodes",
    "peripheral tissue",
    "marrow tissue"
   ],
@@ -2264,8 +2264,8 @@
   "options": [
    "no surface receptor at all here",
    "intermediate self reactivity",
-   "weak MHC binding only there",
-   "membrane immunoglobulin only"
+   "weak MHC binding there",
+   "membrane immunoglobulin"
   ],
   "answer_index": 1,
   "explanation": "Intermediate affinity for self peptide plus cytokines drives FoxP3 expression.",
@@ -2328,7 +2328,7 @@
   "options": [
    "have switched their receptor",
    "have been deleted entirely",
-   "exist but never meet antigen",
+   "exist but do not meet antigen",
    "have become regulatory cells"
   ],
   "answer_index": 2,
@@ -2406,10 +2406,10 @@
   "difficulty": "easy",
   "question": "An immunoglobulin molecule is built from:",
   "options": [
-   "two heavy chains only",
+   "two heavy chains",
    "one heavy and one light chain",
    "two heavy and two light chains",
-   "four light chains only"
+   "four light chains"
   ],
   "answer_index": 2,
   "explanation": "Two identical heavy chains and two identical light chains form the unit.",
@@ -2440,7 +2440,7 @@
   "options": [
    "two Fab and one Fc",
    "one Fab and two Fc",
-   "two F(ab)2 only",
+   "two F(ab)2",
    "four separate Fab fragments"
   ],
   "answer_index": 0,
@@ -2457,7 +2457,7 @@
    "one F(ab)2 and fragments",
    "two Fab and one Fc piece",
    "four separate Fab fragments",
-   "one Fc fragment only"
+   "one Fc fragment"
   ],
   "answer_index": 0,
   "explanation": "Pepsin cuts below the hinge and leaves the two arms joined.",
@@ -2520,7 +2520,7 @@
   "options": [
    "a pentamer with J chain",
    "a dimer with J chain",
-   "a monomer only in blood",
+   "a monomer in the blood",
    "a tetramer of light chains"
   ],
   "answer_index": 1,
@@ -2552,7 +2552,7 @@
   "options": [
    "mast cell Fc receptors",
    "erythrocyte membranes",
-   "complement C1q only",
+   "complement C1q",
    "hepatocyte receptors"
   ],
   "answer_index": 0,
@@ -2614,9 +2614,9 @@
   "difficulty": "easy",
   "question": "Heavy and light chains are held by:",
   "options": [
-   "hydrogen bonds only",
+   "hydrogen bonds",
    "disulphide bonds",
-   "ionic bridges only",
+   "ionic bridges",
    "van der Waals forces"
   ],
   "answer_index": 1,
@@ -2694,10 +2694,10 @@
   "difficulty": "easy",
   "question": "Isotypic variation is found:",
   "options": [
-   "in one individual only here",
+   "in one individual here",
    "in every member of a species",
-   "in one clone only",
-   "in one plasma cell only"
+   "in one clone",
+   "in one plasma cell"
   ],
   "answer_index": 1,
   "explanation": "Isotypes are the class differences shared by a whole species.",
@@ -2726,9 +2726,9 @@
   "difficulty": "medium",
   "question": "Heavy chain variable regions are assembled from:",
   "options": [
-   "constant segments only",
-   "V and J segments only",
-   "D and J segments only",
+   "constant segments",
+   "V and J segments",
+   "D and J segments",
    "V, D and J segments"
   ],
   "answer_index": 3,
@@ -2775,7 +2775,7 @@
   "question": "Switch recombination depends on:",
   "options": [
    "terminal deoxynucleotidyl transferase",
-   "RAG recombinase only",
+   "RAG recombinase",
    "activation induced cytidine deaminase",
    "CR2"
   ],
@@ -2839,7 +2839,7 @@
   "question": "Opsonisation by IgG works through:",
   "options": [
    "Fc gamma receptors",
-   "CR1 only",
+   "CR1",
    "the whole TCR complex",
    "the granules of tissue mastocytes"
   ],
@@ -2918,9 +2918,9 @@
   "difficulty": "medium",
   "question": "An ELISA detects antigen by:",
   "options": [
-   "a fluorescent dye label only",
+   "a fluorescent dye label",
    "an enzyme linked antibody",
-   "a radioisotope only",
+   "a radioisotope",
    "agar precipitation"
   ],
   "answer_index": 1,
@@ -2969,7 +2969,7 @@
    "charge alone",
    "size plus antibody binding",
    "colour alone",
-   "enzymatic activity only"
+   "enzymatic activity"
   ],
   "answer_index": 1,
   "explanation": "Proteins are separated by size and then probed with antibody.",
@@ -3064,8 +3064,8 @@
   "options": [
    "low temperature",
    "high temperature",
-   "neutral pH only",
-   "high salt only"
+   "neutral pH",
+   "high salt"
   ],
   "answer_index": 0,
   "explanation": "Cryoglobulins come out of solution when the serum is cooled.",
@@ -3081,7 +3081,7 @@
    "gut in the newborn",
    "the kidney filter",
    "the liver sinusoid",
-   "blood brain barrier only"
+   "blood brain barrier"
   ],
   "answer_index": 0,
   "explanation": "FcRn carries maternal IgG across the neonatal gut epithelium.",
@@ -3158,7 +3158,7 @@
   "difficulty": "hard",
   "question": "Bispecific antibodies are designed to:",
   "options": [
-   "carry two light chains only",
+   "carry two light chains",
    "bind two identical epitopes",
    "bind two different antigens",
    "lack an entire Fc region"
@@ -3177,7 +3177,7 @@
    "one clone and one band",
    "many clones and many bands",
    "no antibody at all",
-   "only IgA in the serum"
+   "IgA in the serum"
   ],
   "answer_index": 0,
   "explanation": "A single clone gives a narrow band on electrophoresis.",
@@ -3463,7 +3463,7 @@
   "question": "Complement contributes to:",
   "options": [
    "T cell selection in the thymus gland",
-   "antibody synthesis only here",
+   "antibody synthesis here",
    "lysis, opsonisation, inflammation",
    "maturation of mastocytes in tissue"
   ],
@@ -3671,7 +3671,7 @@
   "question": "C3 deficiency predisposes mainly to:",
   "options": [
    "pyogenic bacterial infections",
-   "neisserial infections only here",
+   "neisserial infections here",
    "viral infections",
    "parasitic infections"
   ],
@@ -3945,7 +3945,7 @@
    "the C3 level in serum",
    "classical pathway activity",
    "the C4 level in serum",
-   "the C1q level in the serum only"
+   "the C1q level in the serum"
   ],
   "answer_index": 1,
   "explanation": "CH50 is the dilution of serum that lyses half of the sensitised red cells.",
@@ -3993,7 +3993,7 @@
    "C3 and C4 levels rise",
    "C3 and C4 levels fall",
    "CH50 rises",
-   "C1q disappears only"
+   "C1q disappears"
   ],
   "answer_index": 1,
   "explanation": "Activation uses up C3 and C4, so serum levels drop.",
@@ -4087,7 +4087,7 @@
   "question": "MHC class two has which chains?",
   "options": [
    "one chain plus microglobulin",
-   "two light chains only",
+   "two light chains",
    "four identical alpha chains",
    "alpha and beta chains"
   ],
@@ -4214,8 +4214,8 @@
   "difficulty": "easy",
   "question": "MHC genes are expressed:",
   "options": [
-   "from the maternal copy only",
-   "from the paternal copy only",
+   "from the maternal copy",
+   "from the paternal copy",
    "codominantly from both",
    "at random from one copy"
   ],
@@ -4230,7 +4230,7 @@
   "difficulty": "easy",
   "question": "MHC restriction means T cells see antigen only:",
   "options": [
-   "with a foreign MHC only",
+   "with a foreign MHC",
    "without any MHC at all",
    "bound to antibody molecules",
    "with a self MHC molecule"
@@ -4264,7 +4264,7 @@
   "options": [
    "thirteen to twenty five residues",
    "three to five residues",
-   "one residue only",
+   "one residue",
    "over one hundred residues"
   ],
   "answer_index": 0,
@@ -4487,7 +4487,7 @@
   "question": "Allorecognition means T cells respond to:",
   "options": [
    "bacterial cell walls",
-   "self peptide only",
+   "self peptide",
    "complement split fragments",
    "foreign MHC molecules"
   ],
@@ -4536,8 +4536,8 @@
   "options": [
    "HLA B27 alone here",
    "HLA DQ2 and DQ8",
-   "HLA DR4 only",
-   "HLA A2 only"
+   "HLA DR4",
+   "HLA A2"
   ],
   "answer_index": 1,
   "explanation": "DQ2 and DQ8 present gliadin peptides to T cells.",
@@ -4568,8 +4568,8 @@
   "options": [
    "resting B cell clones",
    "infected tumour cells",
-   "platelet precursors only",
-   "plasma cells only"
+   "platelet precursors",
+   "plasma cells"
   ],
   "answer_index": 1,
   "explanation": "Loss of class one hides the cell from CD8 T cells but alerts natural killer cells.",
@@ -4598,9 +4598,9 @@
   "difficulty": "medium",
   "question": "MHC molecules are coexpressed with:",
   "options": [
-   "only the maternal allele",
+   "the maternal allele",
    "both parental alleles",
-   "only the paternal allele",
+   "the paternal allele",
    "one random allele"
   ],
   "answer_index": 1,
@@ -4680,7 +4680,7 @@
   "options": [
    "it presents bacterial peptide bits",
    "it binds the CD8 strongly",
-   "it is expressed on B cells only",
+   "it is expressed on B cells",
    "it inhibits natural killer cells"
   ],
   "answer_index": 3,
@@ -4937,7 +4937,7 @@
    "macrophages",
    "activated endothelial cells",
    "activated platelets",
-   "B cells only"
+   "B cells"
   ],
   "answer_index": 0,
   "explanation": "Activated macrophages are the main source of tumour necrosis factor.",
@@ -4966,7 +4966,7 @@
   "difficulty": "easy",
   "question": "Interleukin-1 acts on the hypothalamus to cause:",
   "options": [
-   "sleep loss only",
+   "sleep loss",
    "fever",
    "antibody switching",
    "liver enlargement"
@@ -5030,7 +5030,7 @@
   "difficulty": "easy",
   "question": "Interleukin-5 acts mainly on:",
   "options": [
-   "basophils",
+   "basophil granulocytes",
    "erythrocytes",
    "monocytes",
    "eosinophils"
@@ -5110,9 +5110,9 @@
   "difficulty": "easy",
   "question": "Cytokine action is redundant because:",
   "options": [
-   "cytokines always act alone",
+   "cytokines act alone",
    "one cytokine has many effects",
-   "cytokines never overlap at all",
+   "cytokines do not overlap",
    "cytokines share one effect"
   ],
   "answer_index": 3,
@@ -5193,7 +5193,7 @@
    "chronic lymphocytic leukaemia",
    "iron deficiency anaemia",
    "cytokine release syndrome",
-   "systemic mastocytosis only"
+   "systemic mastocytosis"
   ],
   "answer_index": 2,
   "explanation": "Tocilizumab controls cytokine release after cell therapies.",
@@ -5305,7 +5305,7 @@
    "eosinophil cells",
    "neutrophils",
    "resting B cells",
-   "basophils"
+   "basophil lineage cells"
   ],
   "answer_index": 1,
   "explanation": "CXCL8, also called interleukin-8, is a neutrophil chemoattractant.",
@@ -5383,7 +5383,7 @@
   "question": "Interferon gamma increases expression of:",
   "options": [
    "transferrin receptors",
-   "complement C3 only",
+   "complement C3",
    "MHC class one and two",
    "Fc epsilon receptor chains"
   ],
@@ -5414,7 +5414,7 @@
   "difficulty": "medium",
   "question": "Cytokine storm is best described as:",
   "options": [
-   "cytokine deficiency only",
+   "cytokine deficiency",
    "loss of all cytokines",
    "uncontrolled cytokine release",
    "mild local inflammation here"
@@ -5462,7 +5462,7 @@
   "difficulty": "hard",
   "question": "A cytokine receptor shared by several cytokines explains:",
   "options": [
-   "receptor shedding only here",
+   "receptor shedding here",
    "pleiotropy of a single cytokine",
    "cytokine degradation",
    "redundancy of cytokine action"
@@ -5625,7 +5625,7 @@
    "IgM and complement",
    "IgG and complement",
    "IgE and mast cells",
-   "T cells only"
+   "T cells"
   ],
   "answer_index": 2,
   "explanation": "IgE bound to mast cells triggers the immediate reaction.",
@@ -5974,8 +5974,8 @@
   "difficulty": "medium",
   "question": "Late phase allergic reactions are driven by:",
   "options": [
-   "IgE alone only",
-   "basophils only",
+   "IgE alone",
+   "basophils",
    "eosinophils, T cells",
    "red blood cells"
   ],
@@ -6072,7 +6072,7 @@
   "options": [
    "IgG or IgM antibody",
    "IgE antibody",
-   "IgA antibody only there",
+   "IgA antibody there",
    "IgD antibody"
   ],
   "answer_index": 0,
@@ -6423,7 +6423,7 @@
   "question": "Autoimmune disease requires:",
   "options": [
    "a high IgE level",
-   "only the presence of autoantibody",
+   "the presence of autoantibody",
    "self reactive damage to tissue",
    "a low complement level"
   ],
@@ -6438,7 +6438,7 @@
   "difficulty": "easy",
   "question": "Central tolerance fails when self reactive cells:",
   "options": [
-   "never meet antigen",
+   "not meet antigen",
    "escape thymic deletion",
    "lose their receptor",
    "become plasma cells"
@@ -6470,7 +6470,7 @@
   "difficulty": "easy",
   "question": "Regulatory T cell failure leads to:",
   "options": [
-   "severe allergy only",
+   "severe allergy",
    "autoimmune disease",
    "complement deficiency",
    "phagocyte failure"
@@ -6488,7 +6488,7 @@
   "options": [
    "the haemoglobin genes",
    "the HLA region",
-   "the insulin gene only",
+   "the insulin gene",
    "the albumin gene"
   ],
   "answer_index": 1,
@@ -6503,7 +6503,7 @@
   "question": "Autoimmune disease is usually:",
   "options": [
    "polygenic with triggers",
-   "caused by one gene only",
+   "caused by one gene",
    "purely infectious",
    "purely dietary"
   ],
@@ -6518,9 +6518,9 @@
   "difficulty": "easy",
   "question": "Autoimmune disease is more common in:",
   "options": [
-   "the elderly only",
+   "the elderly",
    "men",
-   "children only",
+   "children",
    "women"
   ],
   "answer_index": 3,
@@ -6566,9 +6566,9 @@
   "difficulty": "easy",
   "question": "Organ specific autoimmunity damages:",
   "options": [
-   "only the skin",
+   "the skin",
    "all tissues equally",
-   "only the blood",
+   "the blood",
    "one tissue"
   ],
   "answer_index": 3,
@@ -6582,10 +6582,10 @@
   "difficulty": "easy",
   "question": "Systemic autoimmunity damages:",
   "options": [
-   "one organ only",
+   "one organ",
    "many organs",
-   "the skin only",
-   "the kidney only"
+   "the skin",
+   "the kidney"
   ],
   "answer_index": 1,
   "explanation": "Systemic disease affects many organs through immune complexes or antibody.",
@@ -6647,7 +6647,7 @@
   "question": "Rheumatoid arthritis affects mainly:",
   "options": [
    "the kidney",
-   "the spine only",
+   "the spine",
    "small joints",
    "the thyroid"
   ],
@@ -6696,7 +6696,7 @@
   "options": [
    "stimulation of the thyroid",
    "destruction of the gland",
-   "iodine deficiency only",
+   "iodine deficiency",
    "pituitary failure"
   ],
   "answer_index": 1,
@@ -6710,9 +6710,9 @@
   "difficulty": "easy",
   "question": "Graves disease is caused by:",
   "options": [
-   "iodine excess only",
+   "iodine excess",
    "a blocking antibody",
-   "T cell killing only",
+   "T cell killing",
    "stimulating antibody"
   ],
   "answer_index": 3,
@@ -6777,7 +6777,7 @@
    "an IgE driven reaction",
    "a TH17 driven synovitis",
    "a granulomatous reaction",
-   "a complement only process itself"
+   "a complement process by itself"
   ],
   "answer_index": 1,
   "explanation": "Interleukin-17 and tumour necrosis factor drive the synovitis.",
@@ -6790,8 +6790,8 @@
   "difficulty": "medium",
   "question": "Anti tumour necrosis factor therapy in rheumatoid arthritis reduces:",
   "options": [
-   "complement levels only",
-   "antibody production only",
+   "complement levels",
+   "antibody production",
    "inflammation and damage",
    "marrow cellularity"
   ],
@@ -6888,8 +6888,8 @@
   "options": [
    "improves with repeated use",
    "worsens with repeated use",
-   "appears only at night",
-   "affects only the legs"
+   "appears at night",
+   "affects the legs"
   ],
   "answer_index": 1,
   "explanation": "Fatigable weakness is the hallmark of the disease.",
@@ -6903,9 +6903,9 @@
   "question": "Thymic abnormalities in myasthenia gravis include:",
   "options": [
    "no thymic change",
-   "thymic atrophy only",
+   "thymic atrophy",
    "thymic hyperplasia",
-   "thymic cysts only"
+   "thymic cysts"
   ],
   "answer_index": 2,
   "explanation": "Most patients have thymic hyperplasia and some have a thymoma.",
@@ -6951,9 +6951,9 @@
   "question": "Coeliac disease damages the:",
   "options": [
    "intestinal villi",
-   "gastric mucosa only",
-   "colon only",
-   "oesophagus only"
+   "gastric mucosa",
+   "colon",
+   "oesophagus"
   ],
   "answer_index": 0,
   "explanation": "Villous atrophy with crypt hyperplasia is the classic lesion.",
@@ -7174,7 +7174,7 @@
   "difficulty": "hard",
   "question": "Cytokine blockade can unmask:",
   "options": [
-   "mastocytosis",
+   "mast cell hyperplasia",
    "reactivation of hepatitis B",
    "opportunistic fungal sepsis",
    "latent tuberculosis"
@@ -7240,8 +7240,8 @@
   "options": [
    "acquired",
    "inherited",
-   "congenital only",
-   "genetic only"
+   "congenital",
+   "genetic"
   ],
   "answer_index": 0,
   "explanation": "Secondary defects follow infection, drugs, malignancy or malnutrition.",
@@ -7287,7 +7287,7 @@
   "question": "Common variable immunodeficiency presents with:",
   "options": [
    "isolated skin abscesses",
-   "recurrent viral infections only",
+   "recurrent viral infections",
    "immediate anaphylaxis",
    "recurrent bacterial infections"
   ],
@@ -7303,9 +7303,9 @@
   "question": "Severe combined immunodeficiency affects:",
   "options": [
    "T cells, often B cells",
-   "only the complement",
-   "only phagocytes",
-   "only basophils"
+   "the complement",
+   "phagocytes",
+   "basophils"
   ],
   "answer_index": 0,
   "explanation": "Combined defects of T and B cells are fatal without treatment.",
@@ -7353,7 +7353,7 @@
    "immediate anaphylaxis",
    "delayed cord separation",
    "loss of complement",
-   "mastocytosis only"
+   "mastocytosis"
   ],
   "answer_index": 1,
   "explanation": "Leukocytes cannot leave the vessels to reach infected tissue.",
@@ -7447,7 +7447,7 @@
   "question": "Pneumocystis pneumonia in HIV indicates:",
   "options": [
    "late stage disease",
-   "mild infection only",
+   "mild infection",
    "a normal immune system",
    "allergic disease"
   ],
@@ -7542,7 +7542,7 @@
   "difficulty": "medium",
   "question": "Treatment of agammaglobulinaemia is:",
   "options": [
-   "daily antibiotics only",
+   "daily antibiotics",
    "antibody replacement",
    "interferon injections",
    "a short steroid course"
@@ -7559,7 +7559,7 @@
   "question": "Patients with common variable immunodeficiency are prone to:",
   "options": [
    "immediate allergy",
-   "isolated allergy only",
+   "isolated allergy",
    "mastocytosis",
    "autoimmunity too"
   ],
@@ -7574,9 +7574,9 @@
   "difficulty": "medium",
   "question": "Severe combined immunodeficiency presents with:",
   "options": [
-   "only joint pain",
+   "joint pain",
    "mild recurrent colds",
-   "only skin rashes",
+   "skin rashes",
    "failure to thrive"
   ],
   "answer_index": 3,
@@ -7622,9 +7622,9 @@
   "difficulty": "medium",
   "question": "Ataxia telangiectasia causes:",
   "options": [
-   "only joint disease",
-   "only skin infection",
-   "only complement loss",
+   "joint disease",
+   "skin infection",
+   "complement loss",
    "ataxia, telangiectasia and immunodeficiency"
   ],
   "answer_index": 3,
@@ -7640,8 +7640,8 @@
   "options": [
    "catalase positive organisms",
    "catalase negative organisms",
-   "viruses only",
-   "fungi only"
+   "viruses",
+   "fungi"
   ],
   "answer_index": 0,
   "explanation": "Catalase positive organisms survive without the respiratory burst.",
@@ -7670,10 +7670,10 @@
   "difficulty": "medium",
   "question": "C3 deficiency causes infection with:",
   "options": [
-   "viruses only",
-   "neisserial species only",
+   "viruses",
+   "neisserial species",
    "encapsulated bacteria",
-   "fungi only"
+   "fungi"
   ],
   "answer_index": 2,
   "explanation": "Loss of opsonisation favours encapsulated organisms.",
@@ -7703,8 +7703,8 @@
   "question": "Cancer chemotherapy causes:",
   "options": [
    "neutropenia, sepsis",
-   "complement loss only",
-   "a viral illness only",
+   "complement loss",
+   "a viral illness",
    "isolated IgA loss"
   ],
   "answer_index": 0,
@@ -7719,9 +7719,9 @@
   "question": "Splenectomy predisposes to infection with:",
   "options": [
    "catalase positive organisms",
-   "neisserial species only",
+   "neisserial species",
    "encapsulated bacteria",
-   "fungal species only"
+   "fungal species"
   ],
   "answer_index": 2,
   "explanation": "Loss of splenic clearance and opsonin production is the reason.",
@@ -7767,7 +7767,7 @@
   "question": "Immunodeficiency is investigated first by:",
   "options": [
    "immunoglobulin levels and blood counts",
-   "liver enzymes only",
+   "liver enzymes",
    "skin prick tests",
    "sweat chloride test"
   ],
@@ -7798,10 +7798,10 @@
   "difficulty": "medium",
   "question": "Tumour antigens include:",
   "options": [
-   "only bacterial proteins",
-   "only normal self proteins",
+   "bacterial proteins",
+   "normal self proteins",
    "mutated self proteins",
-   "only pollen proteins"
+   "pollen proteins"
   ],
   "answer_index": 2,
   "explanation": "Tumours express viral and mutated peptides recognised by T cells.",
@@ -7942,8 +7942,8 @@
   "difficulty": "hard",
   "question": "CAR T cells are engineered to:",
   "options": [
-   "kill all B cells only",
-   "secrete immunoglobulin only",
+   "kill all B cells",
+   "secrete immunoglobulin",
    "block MHC molecules",
    "recognise a surface antigen"
   ],

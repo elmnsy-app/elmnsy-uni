@@ -38,8 +38,8 @@
   "difficulty": "easy",
   "question": "What does Theta notation describe?",
   "options": [
-   "A loose lower bound only",
-   "A loose upper bound only",
+   "A loose lower bound",
+   "A loose upper bound",
    "A count of the memory cells",
    "A tight bound on growth"
   ],
@@ -56,8 +56,8 @@
   "options": [
    "n to the three halves",
    "n squared",
-   "n",
-   "n log n"
+   "linear in n",
+   "order n log n"
   ],
   "answer_index": 1,
   "explanation": "n squared eventually overtakes every smaller polynomial or log factor.",
@@ -70,10 +70,10 @@
   "difficulty": "easy",
   "question": "Which function grows slowest?",
   "options": [
-   "n",
+   "n itself",
    "Sqrt n",
    "Log n",
-   "n log n"
+   "linearithmic"
   ],
   "answer_index": 2,
   "explanation": "A logarithm grows more slowly than any positive power of n.",
@@ -118,12 +118,12 @@
   "difficulty": "easy",
   "question": "What does the master theorem solve?",
   "options": [
-   "Divide and conquer recurrences",
+   "Hashing collisions",
    "Graph traversals",
    "Sorting comparisons between the keys",
-   "Hashing collisions"
+   "Divide and conquer recurrences"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "It gives the growth of recurrences of the form T(n) = a T(n/b) + f(n).",
   "topic_tag": "recurrence"
  },
@@ -135,8 +135,8 @@
   "question": "What is T(n) = 2 T(n/2) + n?",
   "options": [
    "n log squared n",
-   "n",
-   "n squared",
+   "linear in n",
+   "n^2",
    "n log n"
   ],
   "answer_index": 3,
@@ -216,8 +216,8 @@
   "options": [
    "Extra memory the algorithm needs",
    "Time the algorithm takes",
-   "The depth of the call stack only",
-   "The size of the input only"
+   "The depth of the call stack",
+   "The size of the input"
   ],
   "answer_index": 0,
   "explanation": "Space complexity counts the memory beyond the input the algorithm itself needs.",
@@ -246,12 +246,12 @@
   "difficulty": "easy",
   "question": "What is T(n) = T(n-1) + 1?",
   "options": [
-   "n log n",
    "n",
-   "n squared",
-   "Log n"
+   "n log n steps",
+   "n times n",
+   "logarithmic in n"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One unit of work per level over n levels gives a linear total.",
   "topic_tag": "recurrence"
  },
@@ -262,10 +262,10 @@
   "difficulty": "easy",
   "question": "Why do constants drop out of Big-O?",
   "options": [
-   "Growth is always linear",
+   "Growth is linear",
    "Growth matters at scale",
    "Constants are unknown",
-   "Constants are always one"
+   "Constants are one"
   ],
   "answer_index": 1,
   "explanation": "For large n the growth rate decides, so fixed factors are ignored.",
@@ -295,9 +295,9 @@
   "question": "Which of these is exponential?",
   "options": [
    "n to the tenth",
-   "n log n",
+   "n log n work",
    "2 to the n",
-   "n squared"
+   "quadratic in n"
   ],
   "answer_index": 2,
   "explanation": "A constant raised to the input size grows faster than any polynomial.",
@@ -342,12 +342,12 @@
   "difficulty": "medium",
   "question": "What is T(n) = 2 T(n/2) + 1?",
   "options": [
-   "Log n",
-   "n log n",
-   "n squared",
-   "n"
+   "order log n",
+   "n",
+   "n to the power two",
+   "n log n total"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The leaves of the recursion dominate, and there are n of them, so the total is linear.",
   "topic_tag": "recurrence"
  },
@@ -406,10 +406,10 @@
   "difficulty": "medium",
   "question": "What does a tight bound mean?",
   "options": [
-   "Only an upper bound is known",
-   "The bound holds for small inputs only",
+   "An upper bound is known",
+   "The bound holds for small inputs",
    "The same function bounds both sides",
-   "Only a lower bound is known"
+   "A lower bound is known"
   ],
   "answer_index": 2,
   "explanation": "A tight bound is a matching upper and lower bound on the growth.",
@@ -441,7 +441,7 @@
    "The cost at each level",
    "The memory at each call",
    "The number of the loops",
-   "The depth of the array only"
+   "The depth of the array"
   ],
   "answer_index": 0,
   "explanation": "Summing the work across all levels of the tree gives the total cost.",
@@ -486,9 +486,9 @@
   "difficulty": "medium",
   "question": "What does the input size mean for a graph algorithm?",
   "options": [
-   "The weights of the edges only",
-   "Vertices only",
-   "Edges only",
+   "The weights of the edges",
+   "The vertices",
+   "The edges",
    "Vertices plus edges"
   ],
   "answer_index": 3,
@@ -567,7 +567,7 @@
   "question": "What is the amortised cost of a stack pop?",
   "options": [
    "Its cost grows as n squared",
-   "Its cost never grows with n",
+   "Its cost stays fixed as n grows",
    "Its cost grows with the log of n",
    "Its cost grows in a straight line"
   ],
@@ -583,8 +583,8 @@
   "question": "What does T(n) = 3 T(n/2) + n give?",
   "options": [
    "n squared on the largest inputs",
-   "Log n",
-   "n log n",
+   "log n steps",
+   "linearithmic growth",
    "n to the log base 2 of 3"
   ],
   "answer_index": 3,
@@ -745,7 +745,7 @@
    "A bound in expectation",
    "No bound at all",
    "A bound on every input",
-   "A bound on the memory only"
+   "A bound on the memory"
   ],
   "answer_index": 0,
   "explanation": "Randomisation gives expected bounds, and high probability bounds with repetition.",
@@ -806,12 +806,12 @@
   "difficulty": "easy",
   "question": "What does a sorting algorithm do?",
   "options": [
-   "Copies the items in place",
-   "Counts the items exactly",
    "Orders the items by a key",
+   "Counts the items exactly",
+   "Copies the items in place",
    "Groups the items by size"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Sorting arranges the records so their keys follow the required order.",
   "topic_tag": "sorting"
  },
@@ -840,8 +840,8 @@
   "options": [
    "Equal keys keep their order",
    "Equal keys swap places",
-   "Keys are always numbers by the rule",
-   "Keys are always unique"
+   "Keys are numbers by the rule",
+   "Keys are unique"
   ],
   "answer_index": 0,
   "explanation": "A stable sort leaves items with equal keys in the order they arrived.",
@@ -950,7 +950,7 @@
   "difficulty": "easy",
   "question": "What is an in-place sort?",
   "options": [
-   "One running in constant time always",
+   "One running in constant time",
    "One keeping the input order",
    "One needing a second array",
    "One using constant extra space"
@@ -998,12 +998,12 @@
   "difficulty": "easy",
   "question": "What is the lower bound for comparison sorting?",
   "options": [
-   "Log n",
-   "n",
-   "n squared",
-   "n log n"
+   "log n alone",
+   "order n",
+   "n log n",
+   "n squared alone"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "About n log n comparisons are needed in the worst case by any comparison sort.",
   "topic_tag": "sorting"
  },
@@ -1110,12 +1110,12 @@
   "difficulty": "easy",
   "question": "What is the worst case of merge sort?",
   "options": [
-   "n log n",
-   "Log n",
-   "n",
-   "n squared"
+   "n squared worst case",
+   "logarithmic growth",
+   "linear growth",
+   "n log n"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Merge sort always splits evenly, so its worst case stays at n log n.",
   "topic_tag": "sorting"
  },
@@ -1126,7 +1126,7 @@
   "difficulty": "medium",
   "question": "Why is quick sort quadratic on sorted input?",
   "options": [
-   "The pivot is always extreme",
+   "The pivot is extreme",
    "The keys are all equal to each other",
    "The merge step fails",
    "The heap is unbalanced"
@@ -1142,9 +1142,9 @@
   "difficulty": "medium",
   "question": "How is the pivot chosen in a good quick sort?",
   "options": [
-   "Largest value always as the pivot",
-   "First value always",
-   "Last value always",
+   "Largest value as the pivot",
+   "The first value",
+   "The last value",
    "Median of three values"
   ],
   "answer_index": 3,
@@ -1192,7 +1192,7 @@
   "options": [
    "Swaps move equal items past",
    "The array is scanned twice",
-   "The heap is always balanced",
+   "The heap is balanced",
    "The keys are compared twice"
   ],
   "answer_index": 0,
@@ -1319,9 +1319,9 @@
   "question": "Why does quick sort beat merge sort on arrays?",
   "options": [
    "Smaller worst case",
-   "Smaller extra space only",
+   "Smaller extra space",
    "Better cache locality",
-   "Fewer comparisons always"
+   "Fewer comparisons"
   ],
   "answer_index": 2,
   "explanation": "Its sequential scans and in-place swaps use the cache better than a merge buffer.",
@@ -1385,7 +1385,7 @@
    "That keys are distinct",
    "That keys are positive integers",
    "That keys are integers",
-   "Only that keys can be compared"
+   "That keys can be compared"
   ],
   "answer_index": 3,
   "explanation": "The model allows only comparisons, which is what sets the n log n bound.",
@@ -1415,7 +1415,7 @@
   "question": "What does dual pivot quick sort improve?",
   "options": [
    "Fewer cache misses",
-   "Fewer comparisons only",
+   "Fewer comparisons",
    "A smaller key range",
    "A better worst case"
   ],
@@ -1478,10 +1478,10 @@
   "difficulty": "hard",
   "question": "Why does quicksort's average stay n log n?",
   "options": [
-   "The pivot is always median",
+   "The pivot is the median",
    "Balanced splits happen often",
-   "The recursion is always shallow",
-   "The array is always random"
+   "The recursion is shallow",
+   "The array is random"
   ],
   "answer_index": 1,
   "explanation": "The expected split is balanced enough that the recursion depth stays logarithmic.",
@@ -1512,8 +1512,8 @@
   "options": [
    "Logarithmic in the range of keys",
    "Linear in n and the range",
-   "Quadratic in n only",
-   "n log n in n only"
+   "Quadratic in n",
+   "n log n in n"
   ],
   "answer_index": 1,
   "explanation": "With keys in a small range, sorting can be linear in both n and the range.",
@@ -1561,7 +1561,7 @@
    "Linear time in all cases",
    "n log n even when sorted",
    "Constant time in all cases",
-   "n log n only at random"
+   "n log n at random"
   ],
   "answer_index": 1,
   "explanation": "It is adaptive and still keeps the n log n worst case on ordered inputs.",
@@ -1639,7 +1639,7 @@
   "question": "What does quickselect find?",
   "options": [
    "The sorted order itself",
-   "The largest item only",
+   "The largest item",
    "The k th smallest item",
    "The count of the items"
   ],
@@ -2214,10 +2214,10 @@
   "difficulty": "hard",
   "question": "Why does universal hashing help?",
   "options": [
-   "Every input is always bad",
+   "Every input is bad",
    "No input can collide",
    "Every input can collide",
-   "No input is always bad"
+   "No input is bad in every case"
   ],
   "answer_index": 3,
   "explanation": "A family of hash functions chosen at random leaves no fixed set of keys that always clash.",
@@ -2742,10 +2742,10 @@
   "difficulty": "medium",
   "question": "What is the cost of the FFT?",
   "options": [
-   "n squared",
+   "quadratic in the input",
    "n log n time",
    "n log squared n",
-   "n"
+   "n plain"
   ],
   "answer_index": 1,
   "explanation": "Splitting into even and odd terms gives two half size transforms and a linear combine.",
@@ -2760,7 +2760,7 @@
   "options": [
    "All pairs are checked at once here",
    "The points are hashed first",
-   "Only nearby points are checked",
+   "Nearby points are checked",
    "The points are counted first"
   ],
   "answer_index": 2,
@@ -2870,8 +2870,8 @@
   "difficulty": "medium",
   "question": "What does a quick sort on one side cost?",
   "options": [
-   "The cost of the pivot only",
-   "The cost of that side only",
+   "The cost of the pivot",
+   "The cost of that side",
    "The cost of both sides",
    "The cost of the whole array"
   ],
@@ -2919,9 +2919,9 @@
   "question": "What does the recurrence T(n) = T(n-1) + n give?",
   "options": [
    "n squared",
-   "Log n",
+   "log n",
    "n log n time",
-   "n"
+   "n alone"
   ],
   "answer_index": 0,
   "explanation": "Each call adds a linear amount of work and the size falls by one each time.",
@@ -3048,7 +3048,7 @@
   "options": [
    "Some problems need the cost",
    "No problem needs the cost",
-   "The cost is always linear",
+   "The cost is linear",
    "All problems need the same cost"
   ],
   "answer_index": 0,
@@ -3224,7 +3224,7 @@
   "options": [
    "When the problem has no structure at all",
    "When the problem has matroid structure",
-   "When the problem has one solution only",
+   "When the problem has one solution",
    "When the problem has many local optima"
   ],
   "answer_index": 1,
@@ -3318,9 +3318,9 @@
   "difficulty": "easy",
   "question": "Why does greedy fail on the 0/1 knapsack?",
   "options": [
-   "The values are always equal",
+   "The values are equal",
    "A heavy item can block better items",
-   "The weights are always equal",
+   "The weights are equal",
    "The items cannot be sorted before the choice"
   ],
   "answer_index": 1,
@@ -3607,9 +3607,9 @@
   "question": "What does a matroid guarantee?",
   "options": [
    "The greedy choice is random",
-   "The input is always sorted",
+   "The input is sorted",
    "The greedy choice is optimal",
-   "The output is always unique in every case"
+   "The output is unique in every case"
   ],
   "answer_index": 2,
   "explanation": "Independence systems that are matroids make the greedy method provably optimal.",
@@ -3817,7 +3817,7 @@
    "A global optimum starts with it",
    "Every optimum ends with it",
    "No optimum can start with it",
-   "A local optimum starts with it always"
+   "A local optimum starts with it"
   ],
   "answer_index": 0,
   "explanation": "Some global optimum can be built beginning with the choice the greedy rule makes.",
@@ -3831,7 +3831,7 @@
   "question": "What does Huffman do when two counts tie?",
   "options": [
    "Either merge gives an optimal code",
-   "Only one merge is ever valid for the code",
+   "One merge is valid for the code",
    "The merge must be delayed",
    "The merge must be rejected"
   ],
@@ -4198,10 +4198,10 @@
   "difficulty": "easy",
   "question": "What is the difference from greedy?",
   "options": [
-   "DP always hashes the input",
+   "DP hashes the input",
    "DP may revisit the choices",
-   "DP never revisits the choices",
-   "DP always sorts the input"
+   "DP does not revisit the choices",
+   "DP sorts the input"
   ],
   "answer_index": 1,
   "explanation": "DP keeps the alternatives open, while greedy commits to the local best and moves on.",
@@ -4246,9 +4246,9 @@
   "difficulty": "easy",
   "question": "What does a state in DP need to hold?",
   "options": [
-   "Enough to describe the recursion only",
+   "Enough to describe the recursion",
    "Enough to describe the whole input",
-   "Enough to describe the output only",
+   "Enough to describe the output",
    "Enough to describe the subproblem"
   ],
   "answer_index": 3,
@@ -4774,10 +4774,10 @@
   "difficulty": "medium",
   "question": "What does a DP do when two states tie?",
   "options": [
-   "Only the first answer is valid for the table",
+   "The first answer is valid for the table",
    "The tie must be rejected",
    "Either answer keeps the optimum",
-   "Only the last answer is valid"
+   "The last answer is valid"
   ],
   "answer_index": 2,
   "explanation": "When two options give the same value either one can be kept without losing optimality.",
@@ -4790,10 +4790,10 @@
   "difficulty": "medium",
   "question": "What does the DP for the coin change need to handle?",
   "options": [
-   "Only the smallest coin value",
-   "Only the target amount itself",
+   "The smallest coin value",
+   "The target amount itself",
    "Every amount up to the target",
-   "Only the largest coin value"
+   "The largest coin value"
   ],
   "answer_index": 2,
   "explanation": "The table must hold a cell for every amount, so the subproblems can be reused.",
@@ -4872,8 +4872,8 @@
   "options": [
    "Positive edge weights",
    "Negative edge weights",
-   "Undirected edges only",
-   "Weighted vertices only"
+   "Undirected edges",
+   "Weighted vertices"
   ],
   "answer_index": 1,
   "explanation": "It relaxes every edge repeatedly, so a negative weight does not break it.",
@@ -4903,8 +4903,8 @@
   "question": "What is a strongly connected component?",
   "options": [
    "A part where no vertex reaches another",
-   "A part where only one vertex reaches the rest",
-   "A part where only edges leave the part",
+   "A part where one vertex reaches the rest",
+   "A part where edges leave the part",
    "A part where all vertices reach each other"
   ],
   "answer_index": 3,
@@ -4983,8 +4983,8 @@
   "question": "What does an adjacency matrix cost in memory?",
   "options": [
    "The log of the vertex count",
-   "The count of the vertices only",
-   "The count of the edges only",
+   "The count of the vertices",
+   "The count of the edges",
    "The square of the vertex count"
   ],
   "answer_index": 3,
@@ -5062,7 +5062,7 @@
   "difficulty": "easy",
   "question": "What is a cycle in a graph?",
   "options": [
-   "A path that never returns to its start",
+   "A path that does not return to its start",
    "A path that returns to its start",
    "A vertex with no edges",
    "An edge with no weight"
@@ -5078,7 +5078,7 @@
   "difficulty": "easy",
   "question": "What does an undirected edge mean?",
   "options": [
-   "It can be crossed once only",
+   "It can be crossed once",
    "It cannot be crossed at all",
    "It can be crossed both ways",
    "It can be crossed one way"
@@ -5288,7 +5288,7 @@
   "options": [
    "Two colours with no clash",
    "One colour for every vertex",
-   "A colour for every edge only",
+   "A colour for every edge",
    "Three colours with no clash"
   ],
   "answer_index": 0,
@@ -5334,10 +5334,10 @@
   "difficulty": "medium",
   "question": "What does a self loop do in a shortest path?",
   "options": [
-   "It always helps a negative weight",
-   "It always helps a positive weight",
-   "It never helps a positive weight",
-   "It always helps a zero weight"
+   "It helps a negative weight",
+   "It helps a positive weight",
+   "It does not help a positive weight",
+   "It helps a zero weight"
   ],
   "answer_index": 2,
   "explanation": "A positive self loop only adds cost, so it cannot lie on a shortest path.",
@@ -5368,7 +5368,7 @@
   "options": [
    "An adjacency matrix",
    "An adjacency list",
-   "An edge list only",
+   "An edge list",
    "A hash of the edges"
   ],
   "answer_index": 0,
@@ -5478,10 +5478,10 @@
   "difficulty": "hard",
   "question": "What does an admissible heuristic guarantee?",
   "options": [
-   "It always doubles the cost",
-   "It never overestimates the cost",
-   "It never underestimates the cost",
-   "It always equals the cost"
+   "It doubles the cost",
+   "It does not overestimate the cost",
+   "It does not underestimate the cost",
+   "It equals the cost"
   ],
   "answer_index": 1,
   "explanation": "An estimate below the true cost keeps the search from skipping the best path.",
@@ -5913,7 +5913,7 @@
    "A tree outwards from one vertex",
    "A tree inwards to one vertex",
    "A tree along one single path",
-   "A tree around one single cycle only"
+   "A tree around one single cycle"
   ],
   "answer_index": 0,
   "explanation": "The frontier of the tree expands by the cheapest edge that reaches a new vertex.",
@@ -6105,7 +6105,7 @@
    "It is the lightest across its cut",
    "It is the heaviest across its cut",
    "It is the last edge across its cut",
-   "It is the only edge across its cut"
+   "It is the single edge across its cut"
   ],
   "answer_index": 0,
   "explanation": "Taking the two ends of that edge as a cut makes it the lightest crossing edge.",
@@ -6182,8 +6182,8 @@
   "difficulty": "medium",
   "question": "What does a unique lightest edge force?",
   "options": [
-   "It appears in one path only",
-   "It appears in one cycle only",
+   "It appears in one path",
+   "It appears in one cycle",
    "It appears in every minimum tree",
    "It appears in no minimum tree at all"
   ],
@@ -6678,8 +6678,8 @@
   "difficulty": "easy",
   "question": "What is a d ary heap?",
   "options": [
-   "A heap with d roots only",
-   "A heap with d levels only",
+   "A heap with d roots",
+   "A heap with d levels",
    "A heap with d keys stored per node",
    "A heap with d children per node"
   ],
@@ -6710,10 +6710,10 @@
   "difficulty": "easy",
   "question": "What does a leaf node have?",
   "options": [
-   "One child only",
+   "One child",
    "No children at all",
-   "Two children only",
-   "Three children only"
+   "Two children",
+   "Three children"
   ],
   "answer_index": 1,
   "explanation": "A leaf sits at the end of a branch, so nothing hangs below it.",
@@ -6806,7 +6806,7 @@
   "difficulty": "medium",
   "question": "What is the cost of turning an array into a heap?",
   "options": [
-   "Constant in the size",
+   "Constant whatever the size",
    "Logarithmic in the size",
    "Quadratic in the size",
    "Linear in the size"
@@ -6840,8 +6840,8 @@
   "options": [
    "Chains of multiple child nodes",
    "Chains of single child nodes",
-   "Chains of leaf nodes only",
-   "Chains of root nodes only"
+   "Chains of leaf nodes",
+   "Chains of root nodes"
   ],
   "answer_index": 1,
   "explanation": "A radix tree merges the runs of one child nodes into a single edge label.",
@@ -6918,10 +6918,10 @@
   "difficulty": "medium",
   "question": "What does a Fibonacci heap improve?",
   "options": [
-   "The memory cost only",
-   "The insert cost only",
+   "The memory cost",
+   "The insert cost",
    "The decrease key cost",
-   "The memory cost of the heap only"
+   "The memory cost of the heap"
   ],
   "answer_index": 2,
   "explanation": "A decrease key is done in constant amortised time, which speeds up graph algorithms.",
@@ -6982,10 +6982,10 @@
   "difficulty": "medium",
   "question": "What does a tree rotation do to the height?",
   "options": [
-   "It always doubles it",
-   "It always keeps it the same",
+   "It doubles it",
+   "It keeps it the same",
    "It may change it by one",
-   "It always halves it"
+   "It halves it"
   ],
   "answer_index": 2,
   "explanation": "A rotation moves one subtree up and another down, changing heights by at most one.",
@@ -7081,7 +7081,7 @@
    "One dimension per level",
    "All dimensions per level",
    "No dimension at all",
-   "A random dimension only"
+   "A random dimension"
   ],
   "answer_index": 0,
   "explanation": "Alternating the splitting dimension keeps the points spread across the space.",
@@ -7143,9 +7143,9 @@
   "question": "What does a B plus tree keep in the leaves?",
   "options": [
    "All the keys and the data",
-   "Only the internal keys",
-   "Only the keys held in the internal nodes",
-   "Only the sibling keys"
+   "The internal keys",
+   "The keys held in the internal nodes",
+   "The sibling keys"
   ],
   "answer_index": 0,
   "explanation": "The internal nodes guide the search while the leaves hold every key in order.",
@@ -7369,7 +7369,7 @@
    "The hardest kind inside NP",
    "The easiest kind inside NP",
    "A problem outside NP",
-   "A problem inside P only"
+   "A problem inside P"
   ],
   "answer_index": 0,
   "explanation": "Every problem in NP reduces to it, so a fast solution would solve them all.",
@@ -7830,7 +7830,7 @@
   "difficulty": "hard",
   "question": "What does the Cook-Levin theorem show?",
   "options": [
-   "Satisfiability is in P only",
+   "Satisfiability is in P",
    "Satisfiability is NP complete",
    "Satisfiability is outside NP",
    "Satisfiability is a sorting problem"
@@ -7961,7 +7961,7 @@
    "A ratio for one fixed input",
    "A ratio for every fixed epsilon",
    "A ratio for one fixed output",
-   "A ratio for one fixed output only"
+   "A ratio for one fixed output case"
   ],
   "answer_index": 1,
   "explanation": "For any chosen tolerance a polynomial algorithm gives an answer within that ratio.",

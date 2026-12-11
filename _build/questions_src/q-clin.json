@@ -198,9 +198,9 @@
   "difficulty": "easy",
   "question": "Double blind means that:",
   "options": [
-   "only the patient is unaware",
+   "the patient is unaware",
    "nobody knows the allocation",
-   "only the assessor is unaware",
+   "the assessor is unaware",
    "everyone knows the allocation"
   ],
   "answer_index": 1,
@@ -423,9 +423,9 @@
   "question": "Intention to treat analysis keeps:",
   "options": [
    "groups as randomised",
-   "only the completers",
-   "only the responders",
-   "the highest doses only"
+   "the completers",
+   "the responders",
+   "the highest doses"
   ],
   "answer_index": 0,
   "explanation": "It analyses everyone as randomised, preserving the comparison.",
@@ -455,7 +455,7 @@
   "question": "A surrogate endpoint is used because it is:",
   "options": [
    "free of any bias",
-   "always more accurate",
+   "more accurate",
    "faster to measure",
    "approved without evidence"
   ],
@@ -598,7 +598,7 @@
   "difficulty": "medium",
   "question": "Interchangeability of a biosimilar usually needs:",
   "options": [
-   "a larger pack size only",
+   "a larger pack size",
    "a new patent filing",
    "patient switching studies",
    "a different route of use"
@@ -615,7 +615,7 @@
   "question": "Market exclusivity differs from a patent because it:",
   "options": [
    "applies to all similar drugs",
-   "lasts twenty years always",
+   "lasts twenty years",
    "covers the chemical formula",
    "is granted by the regulator"
   ],
@@ -649,7 +649,7 @@
    "use too high a dose",
    "use few healthy people",
    "last too many years",
-   "include only the elderly"
+   "include the elderly"
   ],
   "answer_index": 1,
   "explanation": "Small samples of healthy people cannot show clinical benefit.",
@@ -680,7 +680,7 @@
   "options": [
    "is clearly better than placebo",
    "is not worse than comparator",
-   "has fewer side effects only",
+   "has fewer side effects",
    "costs less than the comparator"
   ],
   "answer_index": 1,
@@ -712,7 +712,7 @@
   "options": [
    "have identical pharmacokinetics",
    "handle drugs unlike adults",
-   "never respond to treatment",
+   "not respond to treatment",
    "cannot take any medicine"
   ],
   "answer_index": 1,
@@ -727,7 +727,7 @@
   "question": "Therapeutic misconception is the belief that:",
   "options": [
    "consent can be given by anyone",
-   "the trial drug is always free",
+   "the trial drug is free of charge",
    "placebo is an active drug",
    "the trial guarantees benefit"
   ],
@@ -840,7 +840,7 @@
   "options": [
    "one version of a gene",
    "one type of protein",
-   "one drug receptor only",
+   "one drug receptor",
    "one metabolic pathway"
   ],
   "answer_index": 0,
@@ -966,9 +966,9 @@
   "difficulty": "easy",
   "question": "Clopidogrel requires activation by:",
   "options": [
-   "CYP2E1 only",
-   "CYP3A4 only",
-   "CYP1A2 only",
+   "CYP2E1",
+   "CYP3A4",
+   "CYP1A2",
    "CYP2C19"
   ],
   "answer_index": 3,
@@ -1080,7 +1080,7 @@
   "options": [
    "a predictive test",
    "a toxicity marker",
-   "a dose marker only",
+   "a dose marker",
    "a packaging standard"
   ],
   "answer_index": 0,
@@ -1113,7 +1113,7 @@
    "is extremely rare",
    "changes the outcome",
    "has no clear effect",
-   "affects only the price"
+   "affects the price of therapy"
   ],
   "answer_index": 1,
   "explanation": "Clinical utility requires a meaningful change in outcome.",
@@ -1256,7 +1256,7 @@
   "options": [
    "too large to dissolve",
    "substrates of the pump",
-   "given by injection only",
+   "given by injection",
    "fully renally cleared"
   ],
   "answer_index": 1,
@@ -1286,10 +1286,10 @@
   "difficulty": "medium",
   "question": "Allele frequencies differ between populations, which matters because:",
   "options": [
-   "dose never changes",
+   "the dose does not change",
    "risk is identical everywhere",
    "risk varies by ancestry",
-   "testing is never useful"
+   "testing is of no use"
   ],
   "answer_index": 2,
   "explanation": "Ancestry affects the prior probability of carrying a variant.",
@@ -1417,7 +1417,7 @@
    "enzyme inhibition",
    "laboratory reporting delay",
    "the tablet shape",
-   "the patient's age only"
+   "the patient's age"
   ],
   "answer_index": 0,
   "explanation": "Comedications and disease change expressed enzyme activity.",
@@ -1478,7 +1478,7 @@
   "difficulty": "hard",
   "question": "A genotype result showing two non functional alleles is most informative when the drug is:",
   "options": [
-   "given topically only",
+   "given topically",
    "cleared by another route",
    "not metabolised at all",
    "activated by that enzyme"
@@ -1497,7 +1497,7 @@
    "inherited and stable",
    "somatic and acquired ones",
    "present in every cell",
-   "never clinically useful"
+   "not clinically useful"
   ],
   "answer_index": 1,
   "explanation": "Somatic mutations arise in the tumour and guide targeted therapy.",
@@ -1510,7 +1510,7 @@
   "difficulty": "hard",
   "question": "A patient with two decreased function alleles for an enzyme that activates a prodrug should:",
   "options": [
-   "take it with food only",
+   "take it with food",
    "double the standard dose",
    "split the dose in half",
    "use an alternative agent"
@@ -1529,7 +1529,7 @@
    "common in the population",
    "extremely rare globally",
    "of unknown significance",
-   "only of research interest"
+   "of research interest"
   ],
   "answer_index": 0,
   "explanation": "Common actionable variants make pre emptive testing worthwhile.",
@@ -1558,8 +1558,8 @@
   "difficulty": "hard",
   "question": "Using genotype to set a starting dose is acceptable when the evidence shows:",
   "options": [
-   "only animal data support",
-   "a link to drug cost only",
+   "animal data support",
+   "a link to drug cost",
    "no difference in outcome",
    "a clear exposure link"
   ],
@@ -1592,7 +1592,7 @@
   "options": [
    "small case reports",
    "prospective studies",
-   "animal pharmacology only",
+   "animal pharmacology",
    "expert opinion alone"
   ],
   "answer_index": 1,
@@ -1606,10 +1606,10 @@
   "difficulty": "easy",
   "question": "An adverse drug reaction is a harmful response to a drug taken:",
   "options": [
-   "only by injection",
-   "only after a large overdose",
+   "by injection",
+   "after a large overdose",
    "at normal therapeutic doses",
-   "only in children"
+   "in children"
   ],
   "answer_index": 2,
   "explanation": "An adverse drug reaction occurs at doses used for treatment.",
@@ -1622,9 +1622,9 @@
   "difficulty": "easy",
   "question": "An adverse event differs from an adverse reaction because it:",
   "options": [
-   "is always dose related",
+   "is dose related",
    "may not be drug related",
-   "is always serious",
+   "is serious in nature",
    "must be reported to police"
   ],
   "answer_index": 1,
@@ -1673,7 +1673,7 @@
    "related to long term use",
    "predictable and dose related",
    "idiosyncratic and rare",
-   "seen only on stopping"
+   "seen on stopping the drug"
   ],
   "answer_index": 2,
   "explanation": "Type B reactions are bizarre, unrelated to dose and often immune.",
@@ -1686,10 +1686,10 @@
   "difficulty": "easy",
   "question": "A type E reaction happens:",
   "options": [
-   "in the first dose only",
+   "in the first dose",
    "after long term use",
    "on stopping the drug",
-   "only in overdose"
+   "in overdose"
   ],
   "answer_index": 2,
   "explanation": "Type E reactions follow withdrawal of treatment.",
@@ -1720,7 +1720,7 @@
   "options": [
    "chemical synthesis",
    "post-marketing years",
-   "animal studies only",
+   "animal studies",
    "clinical trials"
   ],
   "answer_index": 3,
@@ -1750,9 +1750,9 @@
   "difficulty": "easy",
   "question": "Anticoagulant bleeding with warfarin is an example of a:",
   "options": [
-   "type F reaction",
+   "reaction of type F",
    "type B reaction",
-   "type E reaction",
+   "reaction of type E",
    "type A reaction"
   ],
   "answer_index": 3,
@@ -1768,7 +1768,7 @@
   "options": [
    "type A reaction",
    "type B reaction",
-   "type C reaction",
+   "reaction of type C",
    "type F reaction"
   ],
   "answer_index": 1,
@@ -1958,7 +1958,7 @@
   "difficulty": "medium",
   "question": "A patient with severe hepatic disease is at risk because of:",
   "options": [
-   "lower plasma proteins only",
+   "lower plasma proteins",
    "faster renal excretion",
    "higher gastric emptying",
    "reduced first pass effect"
@@ -1975,7 +1975,7 @@
   "question": "A type A reaction can usually be managed by:",
   "options": [
    "antivenom therapy",
-   "permanent withdrawal always",
+   "permanent withdrawal",
    "desensitisation",
    "dose reduction"
   ],
@@ -2022,7 +2022,7 @@
   "difficulty": "medium",
   "question": "Drug induced liver injury with a raised transaminase pattern needs:",
   "options": [
-   "dietary restriction only",
+   "dietary restriction",
    "a higher dose",
    "a second hepatotoxin",
    "prompt drug review"
@@ -2182,10 +2182,10 @@
   "difficulty": "medium",
   "question": "A fixed drug eruption typically recurs:",
   "options": [
-   "in the mouth only",
-   "on the palms only",
+   "in the mouth",
+   "on the palms",
    "at the same site",
-   "on the scalp only"
+   "on the scalp"
   ],
   "answer_index": 2,
   "explanation": "Re-exposure produces the lesion in the same location.",
@@ -2216,7 +2216,7 @@
   "options": [
    "banned from sale",
    "closely monitored",
-   "only for hospital use",
+   "for hospital use",
    "free of any risk"
   ],
   "answer_index": 1,
@@ -2230,8 +2230,8 @@
   "difficulty": "medium",
   "question": "The best report of a suspected reaction includes:",
   "options": [
-   "only the outcome",
-   "only the name of the suspected drug",
+   "the outcome",
+   "the name of the suspected drug",
    "the drug, the event and the timing",
    "the cost of the course"
   ],
@@ -2264,7 +2264,7 @@
   "options": [
    "no tests at all",
    "baseline plus repeat tests",
-   "tests only if symptoms",
+   "tests when symptoms appear",
    "tests after one year"
   ],
   "answer_index": 1,
@@ -2281,7 +2281,7 @@
    "receive a higher dose",
    "avoid the whole drug class",
    "receive it with an antihistamine",
-   "receive it by injection only"
+   "receive it by injection"
   ],
   "answer_index": 1,
   "explanation": "Class avoidance prevents a repeat of the same reaction.",
@@ -2326,8 +2326,8 @@
   "difficulty": "hard",
   "question": "Two drugs started together and one reaction seen means causality is:",
   "options": [
-   "always absent",
-   "always certain",
+   "absent",
+   "certain",
    "hard to attribute",
    "decided by price"
   ],
@@ -2358,9 +2358,9 @@
   "difficulty": "hard",
   "question": "A signal that is confounded by indication means the event is:",
   "options": [
-   "always dose related",
+   "dose related",
    "caused by the excipient",
-   "always immune mediated",
+   "immune mediated",
    "due to the disease itself"
   ],
   "answer_index": 3,
@@ -2374,9 +2374,9 @@
   "difficulty": "hard",
   "question": "Medication error differs from an adverse reaction because an error is:",
   "options": [
-   "always dose related",
-   "always unpredictable",
-   "always immune mediated",
+   "dose related",
+   "unpredictable",
+   "immune mediated",
    "a preventable process failure"
   ],
   "answer_index": 3,
@@ -2680,7 +2680,7 @@
   "options": [
    "inhibitor",
    "inducer",
-   "substrate only",
+   "substrate",
    "receptor blocker"
   ],
   "answer_index": 1,
@@ -2726,7 +2726,7 @@
   "difficulty": "medium",
   "question": "Omeprazole reduces clopidogrel activation by inhibiting:",
   "options": [
-   "CYP1A2 only",
+   "CYP1A2",
    "CYP3A4",
    "CYP2D6",
    "CYP2C19"
@@ -2760,7 +2760,7 @@
   "options": [
    "displacing albumin",
    "inducing CYP3A4",
-   "blocking P-gp only",
+   "blocking P-gp",
    "inhibiting CYP3A4"
   ],
   "answer_index": 3,
@@ -3030,9 +3030,9 @@
   "difficulty": "medium",
   "question": "Protein binding displacement matters most when the drug is:",
   "options": [
-   "given once only",
+   "given once",
    "poorly bound with a wide index",
-   "given topically only",
+   "given topically",
    "highly bound, narrow index"
   ],
   "answer_index": 3,
@@ -3207,9 +3207,9 @@
   "question": "Paediatric doses are usually based on:",
   "options": [
    "weight or surface area",
-   "the adult dose only",
+   "the adult dose",
    "age in years alone",
-   "the child's height only"
+   "the child's height"
   ],
   "answer_index": 0,
   "explanation": "Weight and surface area scale exposure more reliably than age.",
@@ -3238,7 +3238,7 @@
   "difficulty": "easy",
   "question": "Body water is higher in neonates, so water soluble drugs have:",
   "options": [
-   "faster renal loss only",
+   "faster renal loss",
    "a smaller volume of distribution",
    "no shift in distribution",
    "a larger volume of distribution"
@@ -3319,8 +3319,8 @@
   "question": "Most drugs cross the placenta mainly by:",
   "options": [
    "simple diffusion",
-   "active transport only",
-   "pinocytosis only",
+   "active transport",
+   "pinocytosis",
    "no route at all"
   ],
   "answer_index": 0,
@@ -3334,9 +3334,9 @@
   "difficulty": "easy",
   "question": "The greatest teratogenic risk is usually in:",
   "options": [
-   "the last week only",
+   "the last week",
    "the first trimester",
-   "labour only",
+   "labour",
    "the postnatal period"
   ],
   "answer_index": 1,
@@ -3415,8 +3415,8 @@
   "question": "Severe liver disease mainly affects drugs that undergo:",
   "options": [
    "first pass metabolism",
-   "renal excretion only",
-   "passive diffusion only",
+   "renal excretion",
+   "passive diffusion",
    "no metabolism"
   ],
   "answer_index": 0,
@@ -3462,8 +3462,8 @@
   "difficulty": "easy",
   "question": "The maintenance dose in obesity is often based on:",
   "options": [
-   "body surface only",
-   "total body weight only",
+   "body surface",
+   "total body weight",
    "lean body weight",
    "the drug's colour"
   ],
@@ -3542,7 +3542,7 @@
   "difficulty": "medium",
   "question": "Surface area dosing is preferred in children because it:",
   "options": [
-   "works only for liquids",
+   "works for liquid formulations",
    "avoids all calculations",
    "removes the need to weigh",
    "scales better across ages"
@@ -3833,7 +3833,7 @@
    "no review at all",
    "more frequent review",
    "a fixed annual review",
-   "a brand change only"
+   "a brand change"
   ],
   "answer_index": 1,
   "explanation": "Changing clearance means the dose may need re titration.",
@@ -3897,7 +3897,7 @@
    "right after the session",
    "during the dialysis session",
    "before the dialysis session",
-   "never at all"
+   "not at all"
   ],
   "answer_index": 2,
   "explanation": "Pre dialysis sampling reflects the level being maintained.",
@@ -3910,10 +3910,10 @@
   "difficulty": "hard",
   "question": "In cirrhosis, ascites increases the volume of distribution for:",
   "options": [
-   "lipid soluble drugs only",
+   "lipid soluble drugs",
    "water soluble drugs",
-   "inhaled drugs only",
-   "topical drugs only"
+   "inhaled drugs",
+   "topical drugs"
   ],
   "answer_index": 1,
   "explanation": "Ascitic fluid adds a water compartment for hydrophilic drugs.",
@@ -3958,9 +3958,9 @@
   "difficulty": "hard",
   "question": "Individualising a dose without any measurement relies on:",
   "options": [
-   "the carton size only",
-   "the drug price only",
-   "the trade name only",
+   "the carton size",
+   "the drug price",
+   "the trade name",
    "response and risk"
   ],
   "answer_index": 3,
@@ -4006,7 +4006,7 @@
   "difficulty": "easy",
   "question": "Therapeutic drug monitoring means measuring:",
   "options": [
-   "the patient's weight only",
+   "the patient's weight",
    "the drug's retail price",
    "the tablet's hardness",
    "levels to guide dosing"
@@ -4072,7 +4072,7 @@
   "options": [
    "five half lives",
    "one single dose",
-   "ten half lives always",
+   "ten half lives",
    "one full year"
   ],
   "answer_index": 0,
@@ -4166,7 +4166,7 @@
   "difficulty": "easy",
   "question": "Aminoglycoside monitoring usually needs:",
   "options": [
-   "only a urine sample",
+   "a urine sample",
    "a single random level",
    "no levels measured at all",
    "peak and trough"
@@ -4182,9 +4182,9 @@
   "difficulty": "easy",
   "question": "Tacrolimus monitoring helps prevent:",
   "options": [
-   "bone loss only",
-   "the risk of infection only",
-   "bleeding only",
+   "bone loss",
+   "the risk of infection",
+   "bleeding",
    "rejection and toxicity"
   ],
   "answer_index": 3,
@@ -4200,7 +4200,7 @@
   "options": [
    "lack of metabolism",
    "wide safety margin",
-   "narrow range only",
+   "narrow range",
    "slow absorption"
   ],
   "answer_index": 2,
@@ -4280,7 +4280,7 @@
   "options": [
    "adds to the response",
    "is completely inactive",
-   "is never formed in humans",
+   "is not formed in humans",
    "has no assay available"
   ],
   "answer_index": 0,
@@ -4296,7 +4296,7 @@
   "options": [
    "is made years later",
    "waits for the result",
-   "never needs a result",
+   "not needs a result",
    "depends on the brand"
   ],
   "answer_index": 1,
@@ -4311,7 +4311,7 @@
   "question": "A level inside the range in a toxic patient suggests:",
   "options": [
    "a timing problem",
-   "a laboratory error always",
+   "a laboratory error",
    "no drug was ever given",
    "the dose is too low"
   ],
@@ -4327,9 +4327,9 @@
   "question": "In hypoalbuminaemia the phenytoin level to interpret is the:",
   "options": [
    "urine level",
-   "total level only",
+   "total level",
    "the free level",
-   "salivary level only"
+   "salivary level"
   ],
   "answer_index": 2,
   "explanation": "Low albumin lowers the total level but not the free fraction.",
@@ -4358,7 +4358,7 @@
   "difficulty": "medium",
   "question": "Modern vancomycin monitoring prefers:",
   "options": [
-   "a urine level only",
+   "a urine level",
    "a single peak level",
    "the exposure curve",
    "the tablet count"
@@ -4393,7 +4393,7 @@
    "during a meal",
    "one hour after the dose",
    "twelve hours post dose",
-   "after exercise only"
+   "after exercise"
   ],
   "answer_index": 2,
   "explanation": "Standard timing makes levels comparable between visits.",
@@ -4409,7 +4409,7 @@
    "hard to interpret",
    "most reliable",
    "the target level",
-   "always frankly toxic"
+   "frankly toxic"
   ],
   "answer_index": 0,
   "explanation": "Concentrations are still rising, so the result misleads.",
@@ -4486,7 +4486,7 @@
   "difficulty": "medium",
   "question": "A level taken after dialysis reflects:",
   "options": [
-   "the loading dose only",
+   "the loading dose",
    "the pre dialysis peak",
    "the average of the week",
    "post dialysis levels"
@@ -4518,7 +4518,7 @@
   "difficulty": "medium",
   "question": "Measuring only the parent drug can mislead when the metabolite is:",
   "options": [
-   "never formed",
+   "not formed",
    "completely inert",
    "pharmacologically active",
    "very short lived in blood"
@@ -4553,7 +4553,7 @@
    "patient takes no drugs",
    "drug has no assay",
    "distribution changes",
-   "dose is always wrong"
+   "the dose is often wrong"
   ],
   "answer_index": 2,
   "explanation": "Fluid shifts and altered binding change concentrations.",
@@ -4694,8 +4694,8 @@
   "difficulty": "hard",
   "question": "A level in range does not exclude toxicity because:",
   "options": [
-   "levels never matter",
-   "assays are always wrong",
+   "levels may not reflect tissue",
+   "assays are often inaccurate",
    "tissue effects vary",
    "the drug is inactive"
   ],
@@ -4712,7 +4712,7 @@
   "options": [
    "abnormal binding",
    "a normal albumin level",
-   "a single daily dose only",
+   "a single daily dose",
    "a wide index drug"
   ],
   "answer_index": 0,
@@ -4790,8 +4790,8 @@
   "difficulty": "hard",
   "question": "In acute overdose the level is interpreted with:",
   "options": [
-   "the carton size only",
-   "the trade name only",
+   "the carton size",
+   "the trade name",
    "the elapsed time",
    "the pharmacy address"
   ],
@@ -4872,7 +4872,7 @@
   "options": [
    "the brand's potency",
    "unabsorbed poison",
-   "the pack size",
+   "the carton volume",
    "the pharmacy route"
   ],
   "answer_index": 1,
@@ -4998,7 +4998,7 @@
   "difficulty": "easy",
   "question": "Induced vomiting after poisoning is:",
   "options": [
-   "always the first step",
+   "the first step",
    "not recommended now",
    "preferred to charcoal",
    "safe in all patients"
@@ -5048,7 +5048,7 @@
   "options": [
    "large and highly bound",
    "small and unbound",
-   "lipid soluble drugs only",
+   "lipid soluble drugs",
    "insoluble in water"
   ],
   "answer_index": 1,
@@ -5112,7 +5112,7 @@
   "options": [
    "damage the liver",
    "cause renal failure",
-   "raise blood pressure only",
+   "raise blood pressure",
    "trigger a seizure"
   ],
   "answer_index": 3,
@@ -5142,7 +5142,7 @@
   "difficulty": "medium",
   "question": "An unknown ingestion in a drowsy patient should be managed by:",
   "options": [
-   "supportive care only",
+   "supportive care",
    "immediate dialysis",
    "forced diuresis",
    "a fixed antidote"
@@ -5193,7 +5193,7 @@
    "a week later",
    "after liver failure starts",
    "early after the overdose",
-   "only with charcoal"
+   "with charcoal"
   ],
   "answer_index": 2,
   "explanation": "Early treatment prevents injury rather than reversing it.",
@@ -5271,7 +5271,7 @@
   "question": "Sodium bicarbonate is given in tricyclic overdose to:",
   "options": [
    "bind it in the gut",
-   "raise the urine pH only",
+   "raise the urine pH",
    "chelate the drug",
    "narrow the QRS complex"
   ],
@@ -5304,8 +5304,8 @@
   "options": [
    "the thyroid gland",
    "nerves and blood",
-   "the pancreas only",
-   "the skin only"
+   "the pancreas",
+   "the skin"
   ],
   "answer_index": 1,
   "explanation": "Neuropathy and anaemia are classic features.",
@@ -5446,8 +5446,8 @@
   "difficulty": "hard",
   "question": "A patient with a normal level after overdose may still be at risk because:",
   "options": [
-   "the level never matters",
-   "the assay is always wrong",
+   "the level may be misleading",
+   "the assay may be unreliable",
    "the drug is inactive",
    "absorption continues"
   ],
@@ -5512,7 +5512,7 @@
   "options": [
    "the patient is vomiting",
    "sustained release tablets",
-   "charcoal is contraindicated only",
+   "charcoal is contraindicated",
    "the poison is a gas"
   ],
   "answer_index": 1,
@@ -5591,9 +5591,9 @@
   "question": "A poisoned patient who is improving still needs observation because:",
   "options": [
    "effects appear later",
-   "the poison is always gone",
-   "the antidote never fails",
-   "the level never rises at all"
+   "the poison may still be present",
+   "the antidote may fail",
+   "the level may not reflect risk"
   ],
   "answer_index": 0,
   "explanation": "Some poisons cause injury hours after the first signs.",
@@ -5609,7 +5609,7 @@
    "in whole populations",
    "in single patients",
    "in laboratory animals",
-   "in cell cultures only"
+   "in cell cultures"
   ],
   "answer_index": 0,
   "explanation": "It applies epidemiological methods to medicine use in populations.",
@@ -5640,7 +5640,7 @@
   "options": [
    "new cases over time",
    "all cases present",
-   "exposed people only",
+   "exposed people",
    "adherent patients"
   ],
   "answer_index": 1,
@@ -5736,7 +5736,7 @@
   "options": [
    "laboratory assays",
    "randomised trials",
-   "cohort studies only",
+   "cohort studies",
    "case control work"
   ],
   "answer_index": 3,
@@ -5767,7 +5767,7 @@
   "question": "Selection bias means the groups differ:",
   "options": [
    "in the batch number",
-   "only by chance",
+   "by chance",
    "in the tablet shape",
    "systematically"
   ],
@@ -5782,10 +5782,10 @@
   "difficulty": "easy",
   "question": "Recall bias means patients remember exposure:",
   "options": [
-   "only after treatment",
+   "after treatment",
    "perfectly in all cases",
    "differently by outcome",
-   "only in trials"
+   "in trials"
   ],
   "answer_index": 2,
   "explanation": "Cases may recall past exposures better than controls.",
@@ -5800,7 +5800,7 @@
   "options": [
    "as prescribed",
    "whenever symptoms occur",
-   "only when reminded",
+   "when reminded",
    "at a lower dose"
   ],
   "answer_index": 0,
@@ -5928,7 +5928,7 @@
   "options": [
    "behave more healthily",
    "take lower doses",
-   "report fewer symptoms only",
+   "report fewer symptoms",
    "visit the pharmacy less"
   ],
   "answer_index": 0,
@@ -5942,7 +5942,7 @@
   "difficulty": "medium",
   "question": "Confounding by indication means the drug is given because of:",
   "options": [
-   "the patient's age only",
+   "the patient's age",
    "the disease studied",
    "the brand's price",
    "the pack design"
@@ -5958,9 +5958,9 @@
   "difficulty": "medium",
   "question": "Immortal time bias happens when follow up is counted:",
   "options": [
-   "only in trials",
+   "in trials",
    "after the outcome occurs",
-   "only in controls",
+   "in controls",
    "before exposure starts"
   ],
   "answer_index": 3,
@@ -6039,7 +6039,7 @@
   "question": "A safety signal requires:",
   "options": [
    "a price review",
-   "immediate withdrawal always",
+   "immediate withdrawal",
    "no further study",
    "confirmation before action"
   ],
@@ -6120,7 +6120,7 @@
   "options": [
    "simple forgetfulness and a busy daily routine",
    "beliefs and concerns about the drug",
-   "cost only",
+   "cost",
    "the carton weight"
   ],
   "answer_index": 1,
@@ -6168,7 +6168,7 @@
   "options": [
    "based on the price",
    "identical for everyone",
-   "given only at the start",
+   "given at the start of therapy",
    "matched to the routine"
   ],
   "answer_index": 3,
@@ -6216,8 +6216,8 @@
   "options": [
    "early in treatment",
    "a year afterwards",
-   "only in trials",
-   "never in practice"
+   "in trials",
+   "not in practice"
   ],
   "answer_index": 0,
   "explanation": "Many patients stop treatment within the first months.",
@@ -6263,8 +6263,8 @@
   "question": "Randomisation controls confounding because it balances:",
   "options": [
    "the retail price",
-   "only the factors already known",
-   "only measured factors",
+   "the factors already known",
+   "measured factors",
    "known and unknown factors"
   ],
   "answer_index": 3,
@@ -6279,9 +6279,9 @@
   "question": "Residual confounding remains because adjustment covers:",
   "options": [
    "all possible factors",
-   "only measured factors",
-   "the outcome only",
-   "the exposure only"
+   "measured factors",
+   "the outcome",
+   "the exposure"
   ],
   "answer_index": 1,
   "explanation": "Unmeasured or imprecise variables keep some distortion.",
@@ -6326,8 +6326,8 @@
   "difficulty": "hard",
   "question": "Intention to treat analysis preserves:",
   "options": [
-   "only the responders",
-   "only the completers",
+   "the responders",
+   "the completers",
    "the randomisation",
    "the highest doses"
   ],
@@ -6390,9 +6390,9 @@
   "difficulty": "hard",
   "question": "Communicating both absolute and relative risk matters because relative figures:",
   "options": [
-   "apply only to trials",
-   "are always wrong",
-   "are never useful",
+   "apply to trial settings",
+   "are misleading",
+   "are of little use",
    "may exaggerate"
   ],
   "answer_index": 3,
@@ -6408,7 +6408,7 @@
   "options": [
    "by pure chemical synthesis",
    "in a living system",
-   "from plant extracts only",
+   "from plant extracts",
    "by simple crystallisation"
   ],
   "answer_index": 1,
@@ -6438,9 +6438,9 @@
   "difficulty": "easy",
   "question": "A chimeric antibody contains:",
   "options": [
-   "only murine protein",
+   "murine protein",
    "mouse plus human",
-   "only human protein",
+   "human protein",
    "no protein at all"
   ],
   "answer_index": 1,
@@ -6457,7 +6457,7 @@
    "mostly human protein",
    "mostly murine protein",
    "no constant region",
-   "only light chains"
+   "light chains"
   ],
   "answer_index": 0,
   "explanation": "Only the binding loops remain non human in a humanised antibody.",
@@ -6615,7 +6615,7 @@
   "question": "Biologics usually need to be stored:",
   "options": [
    "in a cold chain",
-   "at room temperature always",
+   "at room temperature",
    "in direct sunlight",
    "in a warm cupboard"
   ],
@@ -6646,10 +6646,10 @@
   "difficulty": "easy",
   "question": "Biosimilar approval requires evidence of:",
   "options": [
-   "a new indication only",
-   "a lower price only",
+   "a new indication",
+   "a lower price",
    "comparability data",
-   "a new route only"
+   "a new route"
   ],
   "answer_index": 2,
   "explanation": "Comparability must be shown before approval.",
@@ -6662,10 +6662,10 @@
   "difficulty": "easy",
   "question": "Extrapolation of indications for a biosimilar means:",
   "options": [
-   "using it in animals only",
+   "using it in animals",
    "using a higher dose",
    "borrowing data",
-   "using it off licence only"
+   "using it off licence"
   ],
   "answer_index": 2,
   "explanation": "Approved indications may extend beyond those directly studied.",
@@ -6726,7 +6726,7 @@
   "difficulty": "medium",
   "question": "Antibody dependent cellular cytotoxicity requires the antibody to:",
   "options": [
-   "bind albumin only",
+   "bind albumin",
    "enter the cell nucleus",
    "block the renal tubule",
    "engage Fc receptors"
@@ -6759,9 +6759,9 @@
   "question": "A neutralising anti drug antibody:",
   "options": [
    "has no clinical effect",
-   "only binds the Fc tail",
+   "binds the Fc tail",
    "blocks the binding site",
-   "improves drug clearance only"
+   "improves drug clearance"
   ],
   "answer_index": 2,
   "explanation": "Neutralising antibodies stop the drug reaching its target.",
@@ -6790,7 +6790,7 @@
   "difficulty": "medium",
   "question": "An infusion reaction hours after the first dose suggests:",
   "options": [
-   "a dosing error only",
+   "a dosing error",
    "a bacterial contamination",
    "an immune reaction",
    "a packaging fault"
@@ -6806,7 +6806,7 @@
   "difficulty": "medium",
   "question": "Interchangeability of a biosimilar usually requires:",
   "options": [
-   "a cheaper price only",
+   "a cheaper price",
    "switching studies",
    "a new brand name",
    "a new indication"
@@ -6822,7 +6822,7 @@
   "difficulty": "medium",
   "question": "Pharmacovigilance of biologics needs:",
   "options": [
-   "only the drug class",
+   "the drug class",
    "no product identification",
    "batch level traceability",
    "the date of birth"
@@ -6998,7 +6998,7 @@
   "difficulty": "medium",
   "question": "Therapeutic proteins given by mouth are usually ineffective because they:",
   "options": [
-   "act only in the lung",
+   "act in the lung tissue",
    "are too small",
    "bind to water",
    "digested in the gut"
@@ -7111,7 +7111,7 @@
   "question": "Progressive breathlessness on a checkpoint inhibitor suggests:",
   "options": [
    "a viral cold",
-   "a pulmonary embolus only",
+   "a pulmonary embolus",
    "iron deficiency",
    "immune pneumonitis"
   ],
@@ -7144,8 +7144,8 @@
   "options": [
    "at any random time",
    "with a trough level",
-   "only after one year",
-   "only during infusion"
+   "after one year",
+   "during infusion"
   ],
   "answer_index": 1,
   "explanation": "Paired results separate immunity from under dosing.",
@@ -7257,7 +7257,7 @@
    "no patient name",
    "legal recording",
    "no dose stated",
-   "a verbal order only"
+   "a verbal order"
   ],
   "answer_index": 1,
   "explanation": "Controlled drugs carry extra record keeping duties.",
@@ -7431,9 +7431,9 @@
   "question": "A trailing zero after a decimal point should be:",
   "options": [
    "written in red",
-   "always written",
+   "written",
    "written twice",
-   "never written"
+   "not written"
   ],
   "answer_index": 3,
   "explanation": "A trailing zero can be misread as ten times the dose.",
@@ -7446,8 +7446,8 @@
   "difficulty": "easy",
   "question": "A leading zero before a decimal point should be:",
   "options": [
-   "always written",
-   "never written",
+   "written",
+   "not written",
    "written twice",
    "written in brackets"
   ],
@@ -7462,10 +7462,10 @@
   "difficulty": "easy",
   "question": "Look alike sound alike names are dangerous because they:",
   "options": [
-   "are always stronger",
-   "are always cheaper",
+   "are more potent",
+   "are cheaper in price",
    "are easily confused",
-   "are never prescribed"
+   "are not prescribed often"
   ],
   "answer_index": 2,
   "explanation": "Similar names cause wrong drug selection.",
@@ -7526,10 +7526,10 @@
   "difficulty": "medium",
   "question": "A prescription written for a child should state:",
   "options": [
-   "only the adult dose",
+   "the adult dose",
    "age and weight",
-   "only the brand",
-   "only the pack size"
+   "the brand",
+   "the pack size"
   ],
   "answer_index": 1,
   "explanation": "Age and weight guide safe paediatric dosing.",
@@ -7558,8 +7558,8 @@
   "difficulty": "medium",
   "question": "Two patients with similar names in one queue call for:",
   "options": [
-   "using the bed number only",
-   "using the first name only",
+   "using the bed number",
+   "using the first name",
    "asking the queue",
    "a second identifier"
   ],
@@ -7593,7 +7593,7 @@
    "ten times out",
    "slightly different",
    "identical in effect",
-   "always harmless"
+   "harmless"
   ],
   "answer_index": 0,
   "explanation": "A misplaced point changes the dose by a factor of ten.",
@@ -7689,7 +7689,7 @@
    "in sunlight",
    "in a warm room",
    "within a cold chain",
-   "in a freezer always"
+   "in a freezer"
   ],
   "answer_index": 2,
   "explanation": "Temperature control preserves potency.",
@@ -7750,10 +7750,10 @@
   "difficulty": "medium",
   "question": "Asking about other medicines includes:",
   "options": [
-   "only hospital drugs",
-   "only prescribed drugs",
+   "hospital drugs",
+   "prescribed drugs",
    "OTC and herbal items",
-   "only injections"
+   "injections"
   ],
   "answer_index": 2,
   "explanation": "Unrecorded products cause hidden interactions.",
@@ -7767,9 +7767,9 @@
   "question": "An incident report should be made when:",
   "options": [
    "an error or near miss",
-   "only harm results",
-   "only a doctor notices",
-   "only a patient complains"
+   "harm results",
+   "a doctor notices",
+   "a patient complains"
   ],
   "answer_index": 0,
   "explanation": "Near misses reveal system weaknesses before harm.",
@@ -7878,10 +7878,10 @@
   "difficulty": "hard",
   "question": "A pharmacist's final check must include the:",
   "options": [
-   "label's font size only",
+   "label's font size",
    "dose and indication",
-   "box's colour only",
-   "price only"
+   "box's colour",
+   "price"
   ],
   "answer_index": 1,
   "explanation": "The check confirms the whole order fits this patient.",
@@ -7895,7 +7895,7 @@
   "question": "Counselling a patient with low health literacy needs:",
   "options": [
    "medical terms throughout",
-   "long written instructions only",
+   "long written instructions",
    "short clear steps",
    "no explanation at all"
   ],
@@ -7942,9 +7942,9 @@
   "difficulty": "hard",
   "question": "A controlled drug register must record:",
   "options": [
-   "only the patient's address",
-   "only the price",
-   "only the prescriber",
+   "the patient's address",
+   "the price",
+   "the prescriber",
    "supply and balance"
   ],
   "answer_index": 3,
