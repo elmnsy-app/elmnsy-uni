@@ -73,7 +73,7 @@
    "Acts as a solvent in formulation",
    "Adds a permanent charge to the molecule",
    "Replaces a group with a similar one",
-   "Removes the activity of the drug"
+   "quinazoline ring of the drug"
   ],
   "answer_index": 2,
   "explanation": "Replacement is used to improve properties.",
@@ -120,7 +120,7 @@
   "options": [
    "Changing the dose form without altering the drug",
    "Changing the container that holds the product",
-   "Changing the name by which the drug is known",
+   "quinazoline ring by which the drug is known",
    "Changing part of a molecule to alter properties"
   ],
   "answer_index": 3,
@@ -185,7 +185,7 @@
    "The synthetic yield of a reaction",
    "The likelihood of oral activity",
    "The shelf life of the product",
-   "The melting point of the solid"
+   "The powder density of the solid"
   ],
   "answer_index": 1,
   "explanation": "They consider simple molecular properties.",
@@ -279,7 +279,7 @@
   "question": "The chemical name of a drug:",
   "options": [
    "Names the structure exactly and fully",
-   "Is the brand name used in the market",
+   "Is thiourea group used in the market",
    "Is shorter than the generic drug name",
    "Is the name used inside the pharmacy"
   ],
@@ -310,8 +310,8 @@
   "difficulty": "easy",
   "question": "A structural formula shows:",
   "options": [
-   "The molecular mass of the compound",
-   "The melting point of the solid form",
+   "The hygroscopicity of the compound",
+   "The particle shape of the solid form",
    "The drug name printed in the drug text",
    "The bond arrangement in the molecule"
   ],
@@ -326,7 +326,7 @@
   "difficulty": "medium",
   "question": "Lead optimization in drug design aims to:",
   "options": [
-   "Increase the molecular weight of it",
+   "Increase the dissolves slowly of it",
    "Improve the properties of the lead",
    "Find the first active compound in a series",
    "Remove the key functional groups"
@@ -377,7 +377,7 @@
    "A series of related analogues",
    "No biological data of any kind",
    "One single compound in the study",
-   "The melting point of the solid"
+   "The particle shape of the solid"
   ],
   "answer_index": 0,
   "explanation": "Variation across analogues is needed.",
@@ -473,7 +473,7 @@
    "The brand name of the drug",
    "Suitability as an oral drug",
    "The length of the synthesis",
-   "The crystal habit of the solid"
+   "The sieve fraction of the solid"
   ],
   "answer_index": 1,
   "explanation": "It summarizes favourable physicochemical features.",
@@ -647,7 +647,7 @@
   "question": "A bioisostere can maintain activity while altering properties because it:",
   "options": [
    "Adds a large charged group to the drug",
-   "Removes the pharmacophore from the drug",
+   "Removes the sulfonate group from the drug",
    "Is chemically identical to that group",
    "Has a similar size but a different fate"
   ],
@@ -726,8 +726,8 @@
   "difficulty": "hard",
   "question": "Scaffold hopping can improve a series because a new core may:",
   "options": [
-   "Remove the pharmacophore from the series",
-   "Change the molecular mass of the drug to zero",
+   "Remove the sulfonate group from the series",
+   "Change the bears a charge of the drug to zero",
    "Reduce the activity of the whole series",
    "Offer better properties with the same groups"
   ],
@@ -791,9 +791,9 @@
   "question": "Molecular simplification in lead optimization is used to:",
   "options": [
    "Add as many groups as possible",
-   "Increase the molecular weight",
+   "Increase the imidazoline ring",
    "Remove the unneeded groups",
-   "Remove the pharmacophore"
+   "Remove the sulfonate group"
   ],
   "answer_index": 2,
   "explanation": "Simpler molecules are easier to synthesize and often better behaved.",
@@ -806,7 +806,7 @@
   "difficulty": "easy",
   "question": "The partition coefficient of a compound describes its:",
   "options": [
-   "Its molecular mass when it is in solution",
+   "Its angle of repose when it is in solution",
    "Its distribution between lipid and water",
    "Its melting behaviour when it is heated",
    "Its crystal shape in the solid state form"
@@ -838,9 +838,9 @@
   "difficulty": "easy",
   "question": "pKa of a drug refers to the:",
   "options": [
-   "Its melting point under very high pressure",
-   "Its molecular mass in the vapour state",
-   "Its crystal form in the solid state",
+   "Its water content under very high pressure",
+   "Its water content in the vapour state",
+   "Its bulk volume in the solid state",
    "The strength of its acidic or basic group"
   ],
   "answer_index": 3,
@@ -855,9 +855,9 @@
   "question": "Ionization of a drug molecule affects its:",
   "options": [
    "Solubility and membrane crossing",
-   "The crystal form of the solid form",
-   "The molecular mass in solution",
-   "Melting point of the solid"
+   "The bulk volume of the solid form",
+   "The water content in solution",
+   "water content of the solid"
   ],
   "answer_index": 0,
   "explanation": "Charged forms dissolve in water but cross lipids poorly.",
@@ -886,8 +886,8 @@
   "difficulty": "easy",
   "question": "The Henderson Hasselbalch relationship links pH, pKa and:",
   "options": [
-   "The melting point of the solid drug",
-   "The molecular mass of the drug molecule",
+   "The water content of the solid drug",
+   "The hygroscopicity of the drug molecule",
    "The partition coefficient of the drug",
    "The ratio of ionized to un ionized drug"
   ],
@@ -903,7 +903,7 @@
   "question": "Hydrogen bonding between a drug and water generally:",
   "options": [
    "Increases the solubility in water",
-   "Has no effect on the solubility",
+   "gains a group on the solubility",
    "Decreases the solubility in water",
    "Removes the drug from the solution"
   ],
@@ -919,9 +919,9 @@
   "question": "Polarity of a molecule influences its:",
   "options": [
    "Solubility and membrane permeability",
-   "The melting point of the solid forms",
-   "The crystal form of the solid state",
-   "The molecular mass of the molecule"
+   "The boiling range of the solid forms",
+   "The bulk volume of the solid state",
+   "The hygroscopicity of the molecule"
   ],
   "answer_index": 0,
   "explanation": "Polar groups favour water, nonpolar regions favour lipids.",
@@ -934,7 +934,7 @@
   "difficulty": "easy",
   "question": "Aqueous solubility of a drug is important because the drug must:",
   "options": [
-   "Stay in its original crystal form",
+   "Stay in its original indole nucleus",
    "Remain solid while inside the gut",
    "Dissolve before it can be absorbed",
    "Be insoluble in the body fluids"
@@ -998,8 +998,8 @@
   "difficulty": "easy",
   "question": "Plasma protein binding of a drug affects:",
   "options": [
-   "The melting point of the drug",
-   "The crystal form of the solid",
+   "The boiling range of the drug",
+   "The hygroscopicity of the solid",
    "The osmolality of the plasma",
    "The fraction of drug free to act"
   ],
@@ -1014,7 +1014,7 @@
   "difficulty": "easy",
   "question": "Lipophilic drugs cross lipid membranes more readily because they:",
   "options": [
-   "Does not dissolve in water at any pH",
+   "contains nitrogen in water at any pH",
    "Dissolve readily in the lipid bilayer",
    "Are strongly repelled by the lipids",
    "Are charged at any body pH value"
@@ -1047,9 +1047,9 @@
   "question": "The charge state of a drug at physiological pH depends on its:",
   "options": [
    "The pKa and the pH of the medium",
-   "The crystal habit of the solid",
-   "The molecular mass of the drug",
-   "The crystal form of the solid state"
+   "The crystal shape of the solid",
+   "The powder density of the drug",
+   "The hygroscopicity of the solid state"
   ],
   "answer_index": 0,
   "explanation": "The two values determine ionization.",
@@ -1206,10 +1206,10 @@
   "difficulty": "medium",
   "question": "Different polymorphs of a drug may differ in:",
   "options": [
-   "Number of chiral centres",
-   "Elemental composition",
+   "Number of the ring atoms",
+   "thermal conductivity",
    "Dissolution behaviour",
-   "Their molecular formula"
+   "Their elemental analysis"
   ],
   "answer_index": 2,
   "explanation": "Crystal packing alters physical behaviour.",
@@ -1271,7 +1271,7 @@
   "question": "Crystal packing affects a drug's properties because it determines:",
   "options": [
    "The molecular formula of the solid form",
-   "The crystal habit of the solid form",
+   "The hygroscopicity of the solid form",
    "The number of functional groups present",
    "How tightly the molecules are packed"
   ],
@@ -1352,7 +1352,7 @@
   "options": [
    "Alter solubility and absorption of the drug",
    "Change the elemental composition of the drug",
-   "Increase the molecular mass to infinity",
+   "Increase the hygroscopicity to infinity",
    "Remove the functional groups of the drug"
   ],
   "answer_index": 0,
@@ -1399,8 +1399,8 @@
   "question": "Photostability of a drug is related to its:",
   "options": [
    "The crystal habit of the solid form",
-   "The melting point of the drug",
-   "The molecular mass of the drug",
+   "The crystal shape of the drug",
+   "The particle shape of the drug",
    "The presence of chromophores"
   ],
   "answer_index": 3,
@@ -1545,7 +1545,7 @@
    "The crystal form changes with pH",
    "The salt form changes with it",
    "The groups titrate separately",
-   "The molecular mass changes with it"
+   "The hygroscopicity changes with it"
   ],
   "answer_index": 2,
   "explanation": "Protonation of each group depends on pH.",
@@ -1558,8 +1558,8 @@
   "difficulty": "hard",
   "question": "The stability of a metal chelate increases with:",
   "options": [
-   "The melting point of the solid",
-   "The molecular mass of the ligand",
+   "The boiling range of the solid",
+   "The hygroscopicity of the ligand",
    "The lipophilicity of the ligand",
    "More donor atoms in the ligand"
   ],
@@ -1862,7 +1862,7 @@
   "difficulty": "easy",
   "question": "A toxic metabolite is a metabolite that:",
   "options": [
-   "Does not react with the body cells",
+   "bears a charge with the body cells",
    "Is harmless to the body",
    "Is the same as the active drug",
    "Causes harmful effects"
@@ -2265,7 +2265,7 @@
    "Is excreted rapidly in the urine",
    "Is inactive inside the body cells",
    "Binds covalently to cellular macromolecules",
-   "Does not react chemically"
+   "bears a charge chemically"
   ],
   "answer_index": 2,
   "explanation": "Covalent modification damages cells.",
@@ -2409,7 +2409,7 @@
    "Changes in chemical structure alter activity",
    "The crystal size changes when the powder is ground",
    "The solubility changes with the solvent that is used",
-   "The melting point changes with the temperature"
+   "The particle size changes with the temperature"
   ],
   "answer_index": 0,
   "explanation": "The aim is to identify features that matter for activity.",
@@ -2424,7 +2424,7 @@
   "options": [
    "The functional group that is present on the ring",
    "A repeating unit such as a methylene group",
-   "The elemental composition of the whole molecule",
+   "The porosity of the powder of the whole molecule",
    "The size of the ring that is present in the molecule"
   ],
   "answer_index": 1,
@@ -2438,7 +2438,7 @@
   "difficulty": "easy",
   "question": "Removing one methylene group from an alkyl chain in a series generally:",
   "options": [
-   "Has no effect on the lipophilicity",
+   "adds a charge on the lipophilicity",
    "Raises the lipophilicity of the drug",
    "Decreases the lipophilicity of the drug",
    "Removes the biological activity"
@@ -2456,7 +2456,7 @@
   "options": [
    "Prevents the drug from binding to the target site",
    "Increases the water solubility of the drug in plasma",
-   "Adds a formal positive charge onto the molecule",
+   "loses a group positive charge onto the molecule",
    "Increases lipophilicity and can alter binding"
   ],
   "answer_index": 3,
@@ -2486,7 +2486,7 @@
   "difficulty": "easy",
   "question": "A hydroxyl group in a drug molecule usually:",
   "options": [
-   "Adds a formal positive charge to the drug",
+   "gains a group positive charge to the drug",
    "Adds hydrogen bonding and increases polarity",
    "Forms a covalent bond with the receptor",
    "Raises the lipophilicity of the compound"
@@ -2535,9 +2535,9 @@
   "question": "Ring size in a series can affect activity because it changes:",
   "options": [
    "The spatial arrangement of substituents",
-   "The elemental composition of the ring",
+   "The porosity of the powder of the ring",
    "The number of protons in the molecule",
-   "The crystal form of the solid compound in use"
+   "The surface area of the solid compound in use"
   ],
   "answer_index": 0,
   "explanation": "Geometry of the ring affects fit.",
@@ -2550,10 +2550,10 @@
   "difficulty": "easy",
   "question": "The position of a substituent on an aromatic ring matters because:",
   "options": [
-   "The molecular mass of the drug matters for the activity",
+   "The hygroscopicity of the drug matters for the activity",
    "Position changes steric and electronic effects",
    "Position has no effect on the activity of the drug",
-   "The crystal form of the drug changes with the position"
+   "The surface area of the drug changes with the position"
   ],
   "answer_index": 1,
   "explanation": "Ortho, meta and para positions differ in effect.",
@@ -2567,7 +2567,7 @@
   "question": "Isomers of a drug may differ in activity because they have different:",
   "options": [
    "The numbers of electrons in the atom",
-   "The elemental composition of the drug",
+   "The porosity of the powder of the drug",
    "Three dimensional arrangements of atoms",
    "The numbers of protons in the molecule"
   ],
@@ -2582,9 +2582,9 @@
   "difficulty": "easy",
   "question": "Conformational flexibility of a molecule affects its:",
   "options": [
-   "The crystal form of the solid drug in use",
-   "The molecular mass of the compound in solution",
-   "Its elemental composition and molecular mass",
+   "The surface area of the solid drug in use",
+   "The hygroscopicity of the compound in solution",
+   "Its thermal conductivity and molecular mass",
    "Ability to adopt the shape needed for binding"
   ],
   "answer_index": 3,
@@ -2599,9 +2599,9 @@
   "question": "An electronic effect of a substituent refers to its influence on:",
   "options": [
    "Electron distribution in the molecule",
-   "The crystal form of the solid drug",
-   "The molecular mass of the drug",
-   "The crystal habit of the solid form"
+   "The true density of the solid drug",
+   "The hygroscopicity of the drug",
+   "The flow property of the solid form"
   ],
   "answer_index": 0,
   "explanation": "Electron withdrawing or donating groups shift electron density.",
@@ -2646,9 +2646,9 @@
   "difficulty": "easy",
   "question": "Hydrogen bonding between a drug and its target usually:",
   "options": [
-   "Removes the drug from the body quickly",
+   "Keeps the drug in the body much longer",
    "Prevents any binding to the target",
-   "Has no effect on the binding of the drug",
+   "adds a charge on the binding of the drug",
    "Contributes to binding specificity"
   ],
   "answer_index": 3,
@@ -2678,7 +2678,7 @@
   "difficulty": "easy",
   "question": "A pharmacophore model in SAR work shows:",
   "options": [
-   "The crystal habit of the crystalline solid form used",
+   "The flow property of the crystalline solid form used",
    "Which structural features are needed for activity",
    "The exact dose that is needed by the patient in the clinic",
    "The crystal structure of the solid compound that is used"
@@ -2760,7 +2760,7 @@
   "options": [
    "Increases acidity by stabilizing the anion",
    "Decreases the acidity of that group strongly",
-   "Has no effect on the acidity of the group",
+   "adds a charge on the acidity of the group",
    "Removes the acidic proton from the group"
   ],
   "answer_index": 0,
@@ -2793,7 +2793,7 @@
    "Changes the molecular formula of the drug",
    "Increases the binding in the cases that were studied",
    "Reduces binding by preventing close approach",
-   "Has no effect on the binding of the ligand"
+   "loses a group on the binding of the ligand"
   ],
   "answer_index": 2,
   "explanation": "Bulk blocks productive contacts.",
@@ -2806,7 +2806,7 @@
   "difficulty": "medium",
   "question": "Isosteric replacement in SAR work is used to:",
   "options": [
-   "Change the molecular mass of the drug to zero",
+   "Change the hygroscopicity of the drug to zero",
    "Remove the activity of the compound",
    "Change the name that is used for the drug product",
    "Explore whether a similar group retains activity"
@@ -2838,10 +2838,10 @@
   "difficulty": "medium",
   "question": "QSAR descriptors commonly include:",
   "options": [
-   "The crystal form and the crystal habit of the compound",
+   "The true density and the particle size of the compound",
    "Lipophilicity, electronic and steric parameters",
    "The dose that is given and the dosage form used",
-   "The melting point and crystal habit of the solid"
+   "The particle size and crystal habit of the solid"
   ],
   "answer_index": 1,
   "explanation": "These parameters quantify structural features.",
@@ -2854,10 +2854,10 @@
   "difficulty": "medium",
   "question": "A Hansch type analysis relates activity to:",
   "options": [
-   "The molecular mass and the elemental composition of the drug",
-   "The crystal habit of the crystalline solid that is used",
+   "The hygroscopicity and the porosity of the powder of the drug",
+   "The crystal habit of the solid that is used",
    "Combined hydrophobic, electronic and steric terms",
-   "The crystal form of the solid compound that is used"
+   "The true density of the solid compound that is used"
   ],
   "answer_index": 2,
   "explanation": "Several parameters are fitted together.",
@@ -2887,7 +2887,7 @@
   "question": "Homologation beyond the optimum chain length usually:",
   "options": [
    "Reduces the activity of the drug",
-   "Has no effect upon the activity",
+   "loses a group upon the activity",
    "Removes the functional group",
    "Raises the activity of the drug"
   ],
@@ -2918,8 +2918,8 @@
   "difficulty": "medium",
   "question": "Structure simplification in SAR work aims to:",
   "options": [
-   "Remove the pharmacophore",
-   "Increase the molecular mass of the drug very greatly",
+   "Remove the sulfonate group",
+   "Increase the hygroscopicity of the drug very greatly",
    "Identify the minimum structure that stays active",
    "Add as many groups as possible to the core ring system"
   ],
@@ -3015,9 +3015,9 @@
   "question": "Electronic effects of substituents can alter drug binding by changing:",
   "options": [
    "Ionization state and hydrogen bonding ability",
-   "The crystal form of the solid compound used",
-   "The crystal form of the solid and of its habit",
-   "The molecular mass of the whole drug molecule"
+   "The particle size of the solid compound used",
+   "The flow property of the solid and of its habit",
+   "The hygroscopicity of the whole drug molecule"
   ],
   "answer_index": 0,
   "explanation": "Charge and bonding depend on electron distribution.",
@@ -3207,7 +3207,7 @@
   "question": "The beta lactam ring is:",
   "options": [
    "A four membered cyclic amide",
-   "A six membered aromatic ring system",
+   "A six membered azepine ketal group",
    "An open chain amino acid structure",
    "A five membered lactone ring system"
   ],
@@ -3225,7 +3225,7 @@
    "A piperazine ring system",
    "A thiazolidine ring",
    "An aromatic benzene ring",
-   "A six membered ring system"
+   "A six membered ketal group"
   ],
   "answer_index": 1,
   "explanation": "The fused system forms the penicillin core.",
@@ -3319,7 +3319,7 @@
   "question": "Aminoglycosides are characterized chemically as:",
   "options": [
    "Large macrocyclic lactone ring systems",
-   "Beta lactam rings joined in a chain",
+   "pyrrolidine rings joined in a chain",
    "Quinolone cores with an acid group",
    "Amino sugars joined by glycosidic bonds"
   ],
@@ -3353,7 +3353,7 @@
    "A benzene ring system",
    "A large lactone ring",
    "A nitro group on a ring",
-   "A beta lactam ring"
+   "A pyrrolidine ring"
   ],
   "answer_index": 1,
   "explanation": "The macrocyclic lactone is characteristic.",
@@ -3382,7 +3382,7 @@
   "difficulty": "easy",
   "question": "Quinolone antibacterials contain:",
   "options": [
-   "A beta lactam ring with a sulfur",
+   "A disulfide bridge with a sulfur",
    "An amino sugar unit of the ring",
    "A large lactone ring with a sugar",
    "A quinolone core with an acid group"
@@ -3399,7 +3399,7 @@
   "question": "Chloramphenicol contains:",
   "options": [
    "A nitro group and a dichloroacetamide group",
-   "A beta lactam ring fused with a thiazolidine",
+   "A disulfide bridge fused with a thiazolidine",
    "A large lactone ring with a sugar unit on it",
    "An amino sugar unit inside the ring system"
   ],
@@ -3430,7 +3430,7 @@
   "difficulty": "easy",
   "question": "Metronidazole contains:",
   "options": [
-   "A beta lactam ring system",
+   "A disulfide bridge system",
    "A lactone ring system",
    "A nitroimidazole ring",
    "A quinolone core unit"
@@ -3463,7 +3463,7 @@
   "question": "Antibacterial agents can be classified chemically as:",
   "options": [
    "Beta lactams, aminoglycosides and macrolides",
-   "The beta lactam group of the antibiotic agents",
+   "The ketal group group of the antibiotic agents",
    "The sulfonamide group of the antibacterial agents",
    "The quinolone group of the antibacterial agents"
   ],
@@ -3512,7 +3512,7 @@
   "options": [
    "Make the drug permanently inactive",
    "Remove the pharmacophore from the drug",
-   "Change the molecular mass of the drug",
+   "Change the shows a change of the drug",
    "Improve absorption or reduce irritation"
   ],
   "answer_index": 3,
@@ -3782,7 +3782,7 @@
   "difficulty": "medium",
   "question": "Salt forms of basic antibiotics are used to improve:",
   "options": [
-   "The molecular mass of the drug",
+   "The sieve fraction of the drug",
    "The lipophilicity of the salts",
    "Aqueous solubility of the drug",
    "The ring strain of the lactam ring"
@@ -3815,7 +3815,7 @@
   "question": "Aminoglycosides carry several amino groups, which makes them:",
   "options": [
    "Strongly basic and able to form salts",
-   "Strongly acidic at any body pH value",
+   "contains sulfur at any body pH value",
    "Neutral at any body pH value",
    "Highly lipophilic in the body fluids"
   ],
@@ -3896,7 +3896,7 @@
   "options": [
    "Is large and poorly soluble and cannot cross",
    "Dissociates instantly in the gut fluid phase",
-   "Is more lipophilic than the free drug molecule",
+   "Is more polar than the free drug molecule",
    "Is actively absorbed from the gut wall surface"
   ],
   "answer_index": 0,
@@ -4135,8 +4135,8 @@
   "question": "Indomethacin contains an:",
   "options": [
    "An indole ring with an acetic acid side chain",
-   "A beta lactam ring fused to a thiazolidine",
-   "A six membered sugar ring with a nitrogen",
+   "A oxazolidine ring fused to a thiazolidine",
+   "A five membered sugar ring with a nitrogen",
    "A nitroimidazole ring with a methyl group"
   ],
   "answer_index": 0,
@@ -4214,7 +4214,7 @@
   "difficulty": "easy",
   "question": "Morphine has a:",
   "options": [
-   "A beta lactam ring with sulfur",
+   "A oxazolidine ring with sulfur",
    "Phenanthrene type fused ring system",
    "A sugar chain in the drug",
    "A salicylate structure in the ring"
@@ -4231,9 +4231,9 @@
   "question": "Morphine contains a phenolic hydroxyl group and a:",
   "options": [
    "Carboxyl group",
-   "Sulfate group",
+   "Sulfone group",
    "Tertiary amine",
-   "Nitro group"
+   "thiol group"
   ],
   "answer_index": 2,
   "explanation": "Both groups are important for its properties.",
@@ -4294,7 +4294,7 @@
   "difficulty": "easy",
   "question": "The opioid analgesics are chemically characterized by:",
   "options": [
-   "A beta lactam ring with a thiazolidine",
+   "A pyrrolidine ring with a thiazolidine",
    "A sulfonamide group attached to a ring",
    "A basic nitrogen in a fused ring system",
    "A salicylate ester in the ring system"
@@ -4311,7 +4311,7 @@
   "question": "An ester prodrug of an analgesic is used to:",
   "options": [
    "Change the target of the drug",
-   "Change the molecular mass of the drug",
+   "Change the bears a charge of the drug",
    "Remove the activity of the drug",
    "Mask a polar group and release the drug"
   ],
@@ -4342,9 +4342,9 @@
   "difficulty": "medium",
   "question": "Aspirin is susceptible to hydrolysis on storage because it contains:",
   "options": [
-   "A nitro group on the aromatic ring",
+   "A ketal group on the azepine ring",
    "A tertiary amine group in the whole molecule",
-   "A beta lactam ring in the molecule",
+   "A pyrrolidine ring in the molecule",
    "An ester bond that reacts with moisture"
   ],
   "answer_index": 3,
@@ -4505,7 +4505,7 @@
    "Is a nitro group on the aromatic ring",
    "Contributes to binding and to the acidity",
    "Acts as a beta lactam ring system in it",
-   "Is a sugar unit in the drug molecule itself"
+   "Is a furan ring in the drug molecule itself"
   ],
   "answer_index": 1,
   "explanation": "The group is part of the pharmacophore.",
@@ -4518,7 +4518,7 @@
   "difficulty": "medium",
   "question": "The tertiary amine of morphine makes the molecule:",
   "options": [
-   "Strongly acidic at any body pH",
+   "contains sulfur at any body pH",
    "Neutral in the body fluid",
    "Basic and able to form salts",
    "Unstable in the body fluids"
@@ -4535,7 +4535,7 @@
   "question": "The phenolic hydroxyl of morphine is important because it:",
   "options": [
    "Has no role in the binding site",
-   "Forms the ring system of the drug core",
+   "Forms the forms a salt of the drug core",
    "Is the acidic group in the molecule",
    "Contributes to binding at the receptor"
   ],
@@ -4777,7 +4777,7 @@
    "The ring system of the drug molecule itself",
    "The number of carbon atoms",
    "Local irritation at the site",
-   "The molecular mass of the drug molecule"
+   "The powder density of the drug molecule"
   ],
   "answer_index": 2,
   "explanation": "The acidic group is temporarily hidden.",
@@ -4793,7 +4793,7 @@
    "The rings are the same in the series",
    "The cores present the acidic group differently",
    "The acid groups are chemically different",
-   "The molecular masses are identical"
+   "The hygroscopicityes are identical"
   ],
   "answer_index": 1,
   "explanation": "The core shapes the interaction with the target.",
@@ -4807,9 +4807,9 @@
   "question": "Beta blockers share a common structural feature known as:",
   "options": [
    "The aryloxypropanolamine group",
-   "The coumarin ring system of the molecule",
-   "The dihydropyridine ring",
-   "The nitrate ester group"
+   "The xanthene ring system of the molecule",
+   "The hydroxamate group",
+   "The benzothiophene ring"
   ],
   "answer_index": 0,
   "explanation": "This chain with an aromatic group is characteristic.",
@@ -4824,8 +4824,8 @@
   "options": [
    "A coumarin system",
    "An oxypropanolamine side chain",
-   "A lactone ring on the side chain",
-   "A nitrate ester group on the side"
+   "A azepine ring on the side chain",
+   "A benzothiophene ring on the side"
   ],
   "answer_index": 1,
   "explanation": "The naphthyl group raises lipophilicity.",
@@ -4872,8 +4872,8 @@
   "options": [
    "A nitrogen atom in a six membered ring",
    "A sulfur atom in a five membered ring",
-   "A nitrate ester group in the ring",
-   "A coumarin ring of the drug"
+   "A benzothiophene ring in the ring",
+   "A chromone ring of the drug"
   ],
   "answer_index": 0,
   "explanation": "The ring is partly saturated.",
@@ -4902,10 +4902,10 @@
   "difficulty": "easy",
   "question": "Diltiazem contains a:",
   "options": [
-   "A dihydropyridine ring system",
+   "A imidazoline ring system",
    "A lactone ring system of the drug",
    "Benzothiazepine ring system",
-   "A coumarin ring system of it"
+   "A pyrazine ring system of it"
   ],
   "answer_index": 2,
   "explanation": "The fused ring system is characteristic.",
@@ -4935,9 +4935,9 @@
   "question": "Enalapril is chemically a:",
   "options": [
    "A prodrug ester hydrolysed to the acid",
-   "A dihydropyridine ring in the drug",
-   "A nitrate ester of glycerol in the drug",
-   "A coumarin ring system in the drug"
+   "A imidazoline ring in the drug",
+   "A triazole ring of glycerol in the drug",
+   "A pyrazine ring system in the drug"
   ],
   "answer_index": 0,
   "explanation": "Hydrolysis releases the active diacid.",
@@ -4950,10 +4950,10 @@
   "difficulty": "easy",
   "question": "Statins contain a structural unit that resembles:",
   "options": [
-   "A coumarin ring system of the drug core",
+   "A pyrazine ring system of the drug core",
    "A group that resembles the natural substrate",
    "A thiazide ring system of the drug",
-   "A nitrate ester group of the glycerol type"
+   "A thioxanthene ring of the glycerol type"
   ],
   "answer_index": 1,
   "explanation": "The resemblance underlies their action.",
@@ -4966,7 +4966,7 @@
   "difficulty": "easy",
   "question": "The active form of a statin contains:",
   "options": [
-   "A nitrate ester unit",
+   "A triazole ring unit",
    "A coumarin ring",
    "A hydroxy acid group",
    "A free sulfhydryl unit"
@@ -5014,9 +5014,9 @@
   "difficulty": "easy",
   "question": "Thiazide diuretics contain a:",
   "options": [
-   "A dihydropyridine ring",
+   "A oxazolidine ring",
    "Sulfonamide group",
-   "A nitrate ester group unit",
+   "A trifluoromethyl group unit",
    "A coumarin ring structure"
   ],
   "answer_index": 1,
@@ -5031,9 +5031,9 @@
   "question": "Furosemide contains a:",
   "options": [
    "A dihydropyridine ring with a nitrogen atom",
-   "A beta lactam ring with a thiazolidine ring",
+   "A imidazoline ring with a thiazolidine ring",
    "A sulfonamide and an anthranilic acid structure",
-   "A nitrate ester group of the glycerol type in it"
+   "A trifluoromethyl group of the glycerol type in it"
   ],
   "answer_index": 2,
   "explanation": "The sulfonamide is essential to its chemistry.",
@@ -5047,7 +5047,7 @@
   "question": "Spironolactone is chemically a:",
   "options": [
    "A dihydropyridine ring unit",
-   "A nitrate ester group of it",
+   "A trifluoromethyl group of it",
    "A thiazide ring unit of the drug",
    "Steroid with a lactone ring"
   ],
@@ -5065,7 +5065,7 @@
    "Iodine atoms in the molecule",
    "A pyridine ring system",
    "A free sulfhydryl group",
-   "A nitrate ester group in it"
+   "A carboxamide group in it"
   ],
   "answer_index": 0,
   "explanation": "The high iodine content affects its properties.",
@@ -5080,7 +5080,7 @@
   "options": [
    "A beta blocker drug",
    "Steroid glycoside",
-   "A nitrate ester",
+   "A triazole ring",
    "A statin drug molecule"
   ],
   "answer_index": 1,
@@ -5094,7 +5094,7 @@
   "difficulty": "easy",
   "question": "Warfarin contains a:",
   "options": [
-   "A nitrate ester unit in it",
+   "A xanthene ring unit in it",
    "A thiazide ring system",
    "Coumarin ring system",
    "A dihydropyridine core"
@@ -5110,8 +5110,8 @@
   "difficulty": "easy",
   "question": "Heparin is chemically a:",
   "options": [
-   "A steroid nucleus with a lactone",
-   "A nitrate ester of the glycerol",
+   "A piperazine ring with a lactone",
+   "A xanthene ring of the glycerol",
    "A small organic acid molecule",
    "A highly sulfated polysaccharide"
   ],
@@ -5129,7 +5129,7 @@
    "Acts as a metal chelator in the body fluids",
    "Provides the nitrate ester group of the drug",
    "Presents the binding groups in the right place",
-   "Forms the ring system of the drug molecule"
+   "Forms the bulk volume of the drug molecule"
   ],
   "answer_index": 2,
   "explanation": "The common chain is the pharmacophore.",
@@ -5144,7 +5144,7 @@
   "options": [
    "A sulfhydryl group",
    "A free hydroxyl group",
-   "A nitrate ester group on it",
+   "A carboxamide group on it",
    "Naphthalene ring"
   ],
   "answer_index": 3,
@@ -5176,7 +5176,7 @@
   "options": [
    "Has a free sulfhydryl group in it",
    "Can be oxidized to a pyridine ring",
-   "Is aromatic in the ring system",
+   "Is aromatic in the purine ring",
    "Contains a nitrate ester group in the ring"
   ],
   "answer_index": 1,
@@ -5206,9 +5206,9 @@
   "difficulty": "medium",
   "question": "ACE inhibitors bind zinc through a group such as:",
   "options": [
-   "A nitrate ester group in the drug",
+   "A carboxamide group in the drug",
    "A coumarin ring system in it",
-   "A sugar unit on the side chain",
+   "A furan ring on the side chain",
    "A sulfhydryl or carboxyl group"
   ],
   "answer_index": 3,
@@ -5223,7 +5223,7 @@
   "question": "Enalapril requires hydrolysis in the body because it is:",
   "options": [
    "An ester prodrug of the active diacid",
-   "A nitrate ester of the glycerol type",
+   "A chromone ring of the glycerol type",
    "A dihydropyridine ring of the core",
    "A steroid nucleus with a lactone ring"
   ],
@@ -5238,9 +5238,9 @@
   "difficulty": "medium",
   "question": "Statin lactones are prodrugs because the lactone:",
   "options": [
-   "Contains iodine atoms in the ring",
+   "contains sulfur atoms in the ring",
    "Is hydrolysed to the active hydroxy acid",
-   "Is a nitrate ester of the glycerol type",
+   "Is a chromone ring of the glycerol type",
    "Is already the active form of the drug"
   ],
   "answer_index": 1,
@@ -5270,8 +5270,8 @@
   "difficulty": "medium",
   "question": "Thiazide diuretics are weakly acidic because they contain:",
   "options": [
-   "A nitrate ester group on the ring",
-   "A sugar unit on the drug",
+   "A hydroxamate group on the ring",
+   "A furan ring on the drug",
    "A tertiary amine group",
    "A sulfonamide group"
   ],
@@ -5305,7 +5305,7 @@
    "Contains iodine atoms in the molecule",
    "Is part of the steroid structure",
    "Is a sulfonamide group in it",
-   "Is a nitrate ester group in the molecule"
+   "Is a hydroxamate group in the molecule"
   ],
   "answer_index": 1,
   "explanation": "The lactone is attached to the steroid nucleus.",
@@ -5448,7 +5448,7 @@
   "options": [
    "Has no functional groups in the ring",
    "Presents groups differently",
-   "Is a ring system in the drug molecule",
+   "Is a purine ring in the drug molecule",
    "Is achiral at its own binding site in the enzyme"
   ],
   "answer_index": 1,
@@ -5480,7 +5480,7 @@
   "options": [
    "Contains the pharmacophore in it",
    "Is the active zinc binding group",
-   "Is a nitrate ester of the glycerol",
+   "Is a azepine ring of the glycerol",
    "Prevents binding until it is hydrolysed"
   ],
   "answer_index": 3,
@@ -5497,7 +5497,7 @@
    "Must open to the acid to resemble the substrate",
    "Contains iodine atoms in the ring system",
    "Is the active pharmacophore of the drug form",
-   "Is aromatic in the ring system of the drug"
+   "Is aromatic in the purine ring of the drug"
   ],
   "answer_index": 0,
   "explanation": "Ring opening generates the active acid.",
@@ -5529,7 +5529,7 @@
    "A nitrate ester group in the molecule core",
    "A sulfonic acid group on the entire aromatic ring",
    "The enolic hydroxyl in equilibrium with a ketone",
-   "A carboxyl group on the aromatic ring system"
+   "A isoxazole ring on the aromatic ring system"
   ],
   "answer_index": 2,
   "explanation": "Keto enol tautomerism gives the acidic proton.",
@@ -5607,7 +5607,7 @@
   "question": "Benzodiazepines contain a:",
   "options": [
    "A fused benzene and diazepine ring system",
-   "A hydantoin ring with two nitrogens",
+   "A thiophene ring with two nitrogens",
    "A barbituric acid ring with oxygen",
    "A phenothiazine ring system with sulfur"
   ],
@@ -5639,9 +5639,9 @@
   "question": "Phenothiazine antipsychotics contain a ring system with:",
   "options": [
    "Carbon atoms in the ring system",
-   "A nitrate ester group in it",
+   "A benzodiazepine ring in it",
    "Sulfur and nitrogen atoms",
-   "A beta lactam ring in the ring"
+   "A purine ring ring in the ring"
   ],
   "answer_index": 2,
   "explanation": "The tricyclic system contains both heteroatoms.",
@@ -5671,9 +5671,9 @@
   "question": "Tricyclic antidepressants contain:",
   "options": [
    "Three fused rings with a side chain amine",
-   "A beta lactam ring with a thiazolidine",
+   "A purine ring ring with a thiazolidine",
    "A sugar chain with several sugar units",
-   "A nitrate ester of the glycerol type"
+   "A quinone group of the glycerol type"
   ],
   "answer_index": 0,
   "explanation": "The tricyclic core carries a basic side chain.",
@@ -5686,9 +5686,9 @@
   "difficulty": "easy",
   "question": "Fluoxetine is chemically characterized by:",
   "options": [
-   "A catechol group on the aromatic ring",
+   "A indole nucleus on the aromatic ring",
    "A trifluoromethyl ring and a secondary amine",
-   "A hydantoin ring system of two nitrogens",
+   "A imidazole ring system of two nitrogens",
    "A barbituric acid ring with oxygen atoms"
   ],
   "answer_index": 1,
@@ -5702,10 +5702,10 @@
   "difficulty": "easy",
   "question": "Phenelzine contains a:",
   "options": [
-   "A nitrate ester group",
+   "A butyrophenone ring",
    "A hydantoin ring system",
    "Hydrazine group",
-   "A catechol group"
+   "A indole nucleus"
   ],
   "answer_index": 2,
   "explanation": "The hydrazine is the reactive feature.",
@@ -5767,7 +5767,7 @@
   "question": "Carbamazepine contains a:",
   "options": [
    "A barbiturate ring with oxygen",
-   "A catechol group on the benzene ring",
+   "A thiophene ring on the benzene ring",
    "Dibenzazepine ring with an amide group",
    "A hydantoin ring with nitrogens"
   ],
@@ -5782,7 +5782,7 @@
   "difficulty": "easy",
   "question": "Levodopa is chemically:",
   "options": [
-   "A nitrate ester group on the chain",
+   "A phenothiazine ring on the chain",
    "A barbiturate ring with oxygen atoms",
    "A tricyclic amine with a chain",
    "An amino acid with a catechol group"
@@ -5817,7 +5817,7 @@
    "A benzodiazepine drug",
    "Catecholamine",
    "A barbiturate ring",
-   "A nitrate ester"
+   "A quinone group"
   ],
   "answer_index": 1,
   "explanation": "It contains a catechol and an amine side chain.",
@@ -5942,8 +5942,8 @@
   "difficulty": "medium",
   "question": "Barbiturates are weakly acidic because their ring contains:",
   "options": [
-   "A catechol group on the ring",
-   "A nitrate ester group in the molecule",
+   "A thiophene ring on the ring",
+   "A butyrophenone ring in the molecule",
    "A basic amine group in the ring",
    "An imide with two carbonyl groups"
   ],
@@ -5959,8 +5959,8 @@
   "question": "Phenytoin is weakly acidic because its hydantoin ring has:",
   "options": [
    "A nitrogen flanked by carbonyl groups",
-   "A catechol group on the ring itself",
-   "A nitrate ester group in the ring",
+   "A imidazole ring on the ring itself",
+   "A butyrophenone ring in the ring",
    "A basic tertiary amine group in the ring"
   ],
   "answer_index": 0,
@@ -5991,9 +5991,9 @@
   "question": "Carbamazepine can hydrolyse at its amide group to give:",
   "options": [
    "A hydantoin ring system with two nitrogens",
-   "A catechol group on the aromatic ring system",
+   "A imidazole ring on the aromatic ring system",
    "A ring opened product with a carboxylic acid",
-   "A nitrate ester group of the glycerol type"
+   "A dibenzazepine ring of the glycerol type"
   ],
   "answer_index": 2,
   "explanation": "Amide hydrolysis opens the ring.",
@@ -6087,9 +6087,9 @@
   "question": "Butyrophenones contain a ketone group that:",
   "options": [
    "Is a reactive carbonyl group",
-   "Is a nitrate ester group in it",
+   "Is a dibenzazepine ring in it",
    "Is strongly basic in the body",
-   "Is a catechol group on the ring"
+   "Is a isoxazole ring on the ring"
   ],
   "answer_index": 0,
   "explanation": "Ketones can be reduced metabolically.",
@@ -6104,7 +6104,7 @@
   "options": [
    "A catechol group on the ring system",
    "An ester bond between tropic acid and tropine",
-   "A nitrate ester of the glycerol form",
+   "A quinone group of the glycerol form",
    "An amide bond in the drug molecule"
   ],
   "answer_index": 1,
@@ -6136,7 +6136,7 @@
   "options": [
    "The ring strain of the drug",
    "The lipophilicity of the drug",
-   "The molecular mass of the drug",
+   "The indole nucleus of the drug",
    "Aqueous solubility of the drug"
   ],
   "answer_index": 3,
@@ -6183,7 +6183,7 @@
   "question": "Levodopa is used instead of dopamine because levodopa:",
   "options": [
    "Does not be absorbed from the gut wall",
-   "Is a nitrate ester of the glycerol type form",
+   "Is a pyridine ring of the glycerol type form",
    "Crosses into the brain and is converted there",
    "Is already active in the brain on dosing"
   ],
@@ -6233,7 +6233,7 @@
    "A hydantoin ring system with a nitrogen",
    "An imine that is susceptible to hydrolysis",
    "A catechol group on the aromatic nucleus",
-   "A nitrate ester group in the ring system of the drug"
+   "A thioxanthene ring in the ring system of the drug"
   ],
   "answer_index": 1,
   "explanation": "The imine bond can be cleaved.",
@@ -6297,7 +6297,7 @@
    "Uses an amino acid transport system",
    "Has a catechol group on the ring",
    "Is more polar than the dopamine",
-   "Is a nitrate ester of the glycerol type"
+   "Is a pyridine ring of the glycerol type"
   ],
   "answer_index": 0,
   "explanation": "The transport route and polarity differ.",
@@ -6360,7 +6360,7 @@
   "options": [
    "An imide like nitrogen flanked by carbonyls",
    "A tertiary amine group in the ring system",
-   "A nitrate ester group of glycerol type",
+   "A thioxanthene ring of glycerol type",
    "A catechol group on the aromatic nucleus of the drug"
   ],
   "answer_index": 0,
@@ -6375,7 +6375,7 @@
   "question": "Valproic acid's branched structure slows its metabolism because it:",
   "options": [
    "Contains a catechol group on the ring",
-   "Is a strong base in the body fluids",
+   "Is a weak base in the body fluids",
    "Cannot undergo beta oxidation easily",
    "Is highly aromatic in its character"
   ],
@@ -6889,7 +6889,7 @@
    "The pH at which degradation is slowest",
    "The pH at which degradation is fastest",
    "Acidic in the body fluids of the gut",
-   "Neutral in the body fluids of man"
+   "Neutral in the plasma water of man"
   ],
   "answer_index": 0,
   "explanation": "A stability profile against pH shows a minimum rate.",
@@ -6953,7 +6953,7 @@
    "Has a different molecular form",
    "May have little or no activity",
    "Does not be detected by assay",
-   "Is far more active"
+   "Is far less active"
   ],
   "answer_index": 1,
   "explanation": "Activity is lost as the inactive form accumulates.",
@@ -7238,8 +7238,8 @@
   "difficulty": "easy",
   "question": "An alcohol contains:",
   "options": [
-   "A carboxyl group attached to a carbon atom",
-   "An amino group attached to a carbon",
+   "A aldehyde group attached to a carbon atom",
+   "An thiol group attached to a carbon",
    "A hydroxyl group attached to a carbon",
    "A carbonyl group attached to a carbon"
   ],
@@ -7255,8 +7255,8 @@
   "question": "An aldehyde contains:",
   "options": [
    "A carbonyl group with a hydrogen atom",
-   "An amino group on the carbon chain",
-   "A hydroxyl group on the carbon chain",
+   "An thiol group on the carbon chain",
+   "A isoxazole ring on the carbon chain",
    "A carbonyl group between two carbons"
   ],
   "answer_index": 0,
@@ -7271,7 +7271,7 @@
   "question": "A ketone contains:",
   "options": [
    "A carbonyl group between two carbon atoms",
-   "A hydroxyl group on the alkyl chain",
+   "A aldehyde group on the alkyl chain",
    "A terminal carbonyl with a hydrogen",
    "A carboxyl group on the carbon chain"
   ],
@@ -7289,7 +7289,7 @@
    "An amino group attached to the chain",
    "An ester group attached to the chain",
    "A carbonyl group bonded to a hydroxyl",
-   "A nitrile group attached to the chain"
+   "A azepine ring attached to the chain"
   ],
   "answer_index": 2,
   "explanation": "The carboxyl group combines both features.",
@@ -7511,7 +7511,7 @@
   "question": "A chiral molecule is one that:",
   "options": [
    "Is superimposable on its mirror image at any position",
-   "Has no functional groups anywhere in the molecule",
+   "Has no chiral centre anywhere in the molecule",
    "Contains no carbon atoms in the whole of its chain",
    "Cannot be superimposed on its mirror image"
   ],

@@ -6,12 +6,12 @@
   "difficulty": "easy",
   "question": "A sample of mass 20 g occupies 4 cm^3. What is its density in g/cm^3?",
   "options": [
-   "6",
    "1",
+   "5",
    "4",
-   "5"
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Density is mass over volume: 20 g divided by 4 cm^3 = 5 g/cm^3.",
   "topic_tag": "density"
  },
@@ -22,10 +22,10 @@
   "difficulty": "easy",
   "question": "What density, in g/cm^3, does a solid have if 45 g of it fills 5 cm^3?",
   "options": [
-   "8",
+   "90",
    "18",
    "9",
-   "90"
+   "8"
   ],
   "answer_index": 2,
   "explanation": "Density is mass over volume: 45 g divided by 5 cm^3 = 9 g/cm^3.",
@@ -38,12 +38,12 @@
   "difficulty": "easy",
   "question": "12 g of a liquid takes up 3 cm^3. What is its density in g/cm^3?",
   "options": [
-   "36",
    "4",
+   "8",
    "2",
-   "8"
+   "36"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Density is mass over volume: 12 g divided by 3 cm^3 = 4 g/cm^3.",
   "topic_tag": "density"
  },
@@ -54,12 +54,12 @@
   "difficulty": "easy",
   "question": "A block of mass 54 g measures 9 cm^3 in volume. What is its density in g/cm^3?",
   "options": [
-   "18",
-   "12",
+   "6",
    "60",
-   "6"
+   "12",
+   "18"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Density is mass over volume: 54 g divided by 9 cm^3 = 6 g/cm^3.",
   "topic_tag": "density"
  },
@@ -71,8 +71,8 @@
   "question": "What is the mass of 10 cm^3 of a substance of density 2.7 g/cm^3?",
   "options": [
    "81",
-   "54",
    "13.5",
+   "54",
    "27"
   ],
   "answer_index": 3,
@@ -103,11 +103,11 @@
   "question": "A volume of 2 cm^3 is filled with a liquid of density 8.9 g/cm^3. What mass is that?",
   "options": [
    "4.45",
-   "17.8",
    "124.6",
-   "13.35"
+   "13.35",
+   "17.8"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Mass is density times volume: 8.9 g/cm^3 times 2 cm^3 = 17.8 g.",
   "topic_tag": "mass from density"
  },
@@ -119,11 +119,11 @@
   "question": "How many significant figures are there in the measurement 0.00450?",
   "options": [
    "4",
-   "2",
    "3",
+   "2",
    "5"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The leading zeros only locate the decimal point; 4, 5 and the trailing 0 count, so there are 3.",
   "topic_tag": "significant figures"
  },
@@ -134,9 +134,9 @@
   "difficulty": "easy",
   "question": "How many significant figures does the value 12.30 carry?",
   "options": [
-   "5",
-   "6",
    "3",
+   "6",
+   "5",
    "4"
   ],
   "answer_index": 3,
@@ -150,12 +150,12 @@
   "difficulty": "easy",
   "question": "Count the significant figures in 5.607?",
   "options": [
+   "5",
    "3",
    "6",
-   "4",
-   "5"
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The zero sitting between the 6 and the 7 is significant, so 5, 6, 0 and 7 give 4 figures.",
   "topic_tag": "significant figures"
  },
@@ -167,11 +167,11 @@
   "question": "How many of the digits in 0.0025 are significant?",
   "options": [
    "4",
-   "2",
    "1",
+   "2",
    "3"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Only the 2 and the 5 are significant; the three leading zeros are place holders.",
   "topic_tag": "significant figures"
  },
@@ -182,12 +182,12 @@
   "difficulty": "easy",
   "question": "What is 27 degrees Celsius on the Kelvin scale?",
   "options": [
-   "150",
    "127",
-   "300",
-   "600"
+   "600",
+   "150",
+   "300"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Kelvin is Celsius plus 273, so 27 + 273 = 300 K.",
   "topic_tag": "temperature scales"
  },
@@ -198,12 +198,12 @@
   "difficulty": "easy",
   "question": "Convert a temperature of 100 degrees Celsius to kelvin?",
   "options": [
-   "200",
-   "212",
    "3730",
-   "373"
+   "200",
+   "373",
+   "212"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Kelvin is Celsius plus 273, so 100 + 273 = 373 K.",
   "topic_tag": "temperature scales"
  },
@@ -214,12 +214,12 @@
   "difficulty": "easy",
   "question": "A gas sits at -73 degrees Celsius. What is that in kelvin?",
   "options": [
-   "2000",
-   "200",
+   "400",
    "4000",
-   "400"
+   "2000",
+   "200"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Kelvin is Celsius plus 273, so -73 + 273 = 200 K.",
   "topic_tag": "temperature scales"
  },
@@ -230,12 +230,12 @@
   "difficulty": "easy",
   "question": "Express 250 mL in litres?",
   "options": [
-   "1.25",
-   "0.75",
    "1.75",
-   "0.25"
+   "1.25",
+   "0.25",
+   "0.75"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "There are 1000 mL in a litre, so 250 mL divided by 1000 gives 0.25 L.",
   "topic_tag": "unit conversion"
  },
@@ -246,10 +246,10 @@
   "difficulty": "easy",
   "question": "What is 1250 mL as a volume in litres?",
   "options": [
-   "12.5",
-   "1.25",
    "0.625",
-   "3.75"
+   "1.25",
+   "3.75",
+   "12.5"
   ],
   "answer_index": 1,
   "explanation": "There are 1000 mL in a litre, so 1250 mL divided by 1000 gives 1.25 L.",
@@ -262,12 +262,12 @@
   "difficulty": "easy",
   "question": "A flask holds 75 mL. How many litres is that?",
   "options": [
-   "0.0375",
-   "0.0075",
    "0.075",
-   "0.225"
+   "0.225",
+   "0.0075",
+   "0.0375"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "There are 1000 mL in a litre, so 75 mL divided by 1000 gives 0.075 L.",
   "topic_tag": "unit conversion"
  },
@@ -279,11 +279,11 @@
   "question": "Express a density of 2.7 g/cm^3 in kg/m^3?",
   "options": [
    "1350",
-   "2700",
+   "5400",
    "8100",
-   "5400"
+   "2700"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "One g/cm^3 equals 1000 kg/m^3, so 2.7 times 1000 = 2700 kg/m^3.",
   "topic_tag": "density"
  },
@@ -294,12 +294,12 @@
   "difficulty": "medium",
   "question": "A material of density 1.0 g/cm^3 is quoted in SI units. What is that in kg/m^3?",
   "options": [
-   "2000",
    "1000",
+   "2000",
    "3000",
    "10000"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One g/cm^3 equals 1000 kg/m^3, so 1 times 1000 = 1000 kg/m^3.",
   "topic_tag": "density"
  },
@@ -310,10 +310,10 @@
   "difficulty": "medium",
   "question": "Convert 8.9 g/cm^3 to kg/m^3?",
   "options": [
-   "17800",
+   "4450",
    "8900",
-   "89000",
-   "4450"
+   "17800",
+   "89000"
   ],
   "answer_index": 1,
   "explanation": "One g/cm^3 equals 1000 kg/m^3, so 8.9 times 1000 = 8900 kg/m^3.",
@@ -326,12 +326,12 @@
   "difficulty": "medium",
   "question": "What is the mass of a cube of side 2 cm made of a material of density 2.7 g/cm^3?",
   "options": [
-   "21.6",
-   "5.4",
    "10.8",
-   "43.2"
+   "43.2",
+   "5.4",
+   "21.6"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The cube holds 2^3 = 8 cm^3, and 2.7 g/cm^3 times that volume gives 21.6 g.",
   "topic_tag": "cube mass"
  },
@@ -343,8 +343,8 @@
   "question": "A cube 3 cm on each edge is cut from stock of density 1.0 g/cm^3. What does it weigh?",
   "options": [
    "27",
-   "3",
    "9",
+   "3",
    "54"
   ],
   "answer_index": 0,
@@ -359,11 +359,11 @@
   "question": "Find the mass of a 5 cm cube of a solid of density 0.8 g/cm^3?",
   "options": [
    "200",
-   "20",
+   "100",
    "4",
-   "100"
+   "20"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The cube holds 5^3 = 125 cm^3, and 0.8 g/cm^3 times that volume gives 100 g.",
   "topic_tag": "cube mass"
  },
@@ -374,9 +374,9 @@
   "difficulty": "medium",
   "question": "How heavy is a 4 cm cube of a substance whose density is 8.9 g/cm^3?",
   "options": [
-   "35.6",
-   "569.6",
    "1139",
+   "569.6",
+   "35.6",
    "142.4"
   ],
   "answer_index": 1,
@@ -407,11 +407,11 @@
   "question": "Find the density of a slab of mass 178 g and size 2 by 2 by 5 cm?",
   "options": [
    "44.5",
+   "178",
    "9.9",
-   "8.9",
-   "178"
+   "8.9"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The volume is 2 x 2 x 5 = 20 cm^3, so 178 g divided by 20 cm^3 gives 8.9 g/cm^3.",
   "topic_tag": "block density"
  },
@@ -422,10 +422,10 @@
   "difficulty": "medium",
   "question": "54 g of material is shaped into a box 3 cm long, 2 cm wide and 3 cm tall. What density does that give?",
   "options": [
-   "30",
-   "3",
    "9",
-   "12"
+   "3",
+   "12",
+   "30"
   ],
   "answer_index": 1,
   "explanation": "The volume is 3 x 2 x 3 = 18 cm^3, so 54 g divided by 18 cm^3 gives 3 g/cm^3.",
@@ -438,12 +438,12 @@
   "difficulty": "medium",
   "question": "Convert 0 degrees Celsius to degrees Fahrenheit?",
   "options": [
+   "64",
    "96",
    "32",
-   "16",
-   "64"
+   "16"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Fahrenheit is 1.8 times Celsius plus 32, so 1.8(0) + 32 = 32 F.",
   "topic_tag": "temperature scales"
  },
@@ -455,11 +455,11 @@
   "question": "What is 100 degrees Celsius in degrees Fahrenheit?",
   "options": [
    "2120",
-   "180",
    "212",
+   "180",
    "200"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Fahrenheit is 1.8 times Celsius plus 32, so 1.8(100) + 32 = 212 F.",
   "topic_tag": "temperature scales"
  },
@@ -470,12 +470,12 @@
   "difficulty": "medium",
   "question": "A thermometer reads 37 degrees Celsius. What does the Fahrenheit scale show?",
   "options": [
-   "98.6",
-   "295.8",
    "197.2",
-   "66.6"
+   "98.6",
+   "66.6",
+   "295.8"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Fahrenheit is 1.8 times Celsius plus 32, so 1.8(37) + 32 = 98.6 F.",
   "topic_tag": "temperature scales"
  },
@@ -487,9 +487,9 @@
   "question": "A measurement gives 9.8 while the accepted value is 10.0. What is the percentage error?",
   "options": [
    "2",
+   "1",
    "6",
-   "4",
-   "1"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "The gap is 0.2, so the error is 0.2 divided by 10, times 100, which gives 2 percent.",
@@ -502,12 +502,12 @@
   "difficulty": "medium",
   "question": "The accepted value of a quantity is 5.0 and a student measures 4.9. What percentage error is that?",
   "options": [
-   "20",
-   "4",
+   "2",
    "1",
-   "2"
+   "20",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The gap is 0.1, so the error is 0.1 divided by 5, times 100, which gives 2 percent.",
   "topic_tag": "percentage error"
  },
@@ -518,12 +518,12 @@
   "difficulty": "medium",
   "question": "A balance reads 1.08 for a sample whose true mass is 1.0. What is the percentage error?",
   "options": [
-   "16",
    "4",
    "8",
-   "80"
+   "80",
+   "16"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The gap is 0.08, so the error is 0.08 divided by 1, times 100, which gives 8 percent.",
   "topic_tag": "percentage error"
  },
@@ -534,12 +534,12 @@
   "difficulty": "hard",
   "question": "A sphere of mass 30 g has radius 2 cm. What is its density in g/cm^3? Use pi = 3.14?",
   "options": [
+   "0.2986",
    "0.8958",
    "0.08958",
-   "0.2986",
    "0.4479"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The sphere holds 4(3.14)r^3/3 = 33.49 cm^3, so 30 g over that volume is 0.8958 g/cm^3.",
   "topic_tag": "sphere density"
  },
@@ -550,10 +550,10 @@
   "difficulty": "hard",
   "question": "A metal ball of mass 100 g measures 3 cm in radius. What density does that imply? Use pi = 3.14?",
   "options": [
+   "0.2212",
    "0.4423",
-   "0.2949",
    "0.8846",
-   "0.2212"
+   "0.2949"
   ],
   "answer_index": 2,
   "explanation": "The sphere holds 4(3.14)r^3/3 = 113 cm^3, so 100 g over that volume is 0.8846 g/cm^3.",
@@ -566,12 +566,12 @@
   "difficulty": "hard",
   "question": "A metal cylinder of mass 100 g has radius 2 cm and height 10 cm. What is its density? Use pi = 3.14?",
   "options": [
+   "0.03981",
    "0.7962",
-   "0.07962",
    "0.3981",
-   "0.03981"
+   "0.07962"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The cylinder holds 3.14 times 2^2 times 10 = 125.6 cm^3, so 100 divided by 125.6 gives 0.7962 g/cm^3.",
   "topic_tag": "cylinder density"
  },
@@ -582,12 +582,12 @@
   "difficulty": "hard",
   "question": "A cylinder 2 cm in radius and 5 cm tall weighs 314 g. Find its density in g/cm^3. Use pi = 3.14?",
   "options": [
-   "25",
-   "10",
    "5",
+   "10",
+   "25",
    "50"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The cylinder holds 3.14 times 2^2 times 5 = 62.8 cm^3, so 314 divided by 62.8 gives 5 g/cm^3.",
   "topic_tag": "cylinder density"
  },
@@ -598,12 +598,12 @@
   "difficulty": "hard",
   "question": "100 mL of a solution of density 1.2 g/mL contains 10 percent solute by mass. What mass of solute is present?",
   "options": [
-   "12",
    "1.2",
-   "120",
-   "10"
+   "10",
+   "12",
+   "120"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The solution weighs 100 mL times 1.2 g/mL = 120 g, and 10 percent of that is 12 g of solute.",
   "topic_tag": "concentration"
  },
@@ -614,12 +614,12 @@
   "difficulty": "hard",
   "question": "A solution of density 1.1 g/mL is 20 percent solute by mass. How much solute sits in 250 mL of it?",
   "options": [
+   "55",
    "550",
-   "5.5",
    "110",
-   "55"
+   "5.5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The solution weighs 250 mL times 1.1 g/mL = 275 g, and 20 percent of that is 55 g of solute.",
   "topic_tag": "concentration"
  },
@@ -630,12 +630,12 @@
   "difficulty": "hard",
   "question": "A speed of 36 km/h equals how many m/s?",
   "options": [
+   "20",
    "30",
    "10",
-   "40",
-   "20"
+   "40"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Divide by 3.6 to turn km/h into m/s, so 36 / 3.6 = 10 m/s.",
   "topic_tag": "unit conversion"
  },
@@ -646,12 +646,12 @@
   "difficulty": "hard",
   "question": "A car covers ground at 72 km/h. What is that speed in m/s?",
   "options": [
-   "40",
    "10",
    "20",
+   "40",
    "1.2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Divide by 3.6 to turn km/h into m/s, so 72 / 3.6 = 20 m/s.",
   "topic_tag": "unit conversion"
  },
@@ -664,8 +664,8 @@
   "options": [
    "40",
    "160",
-   "400",
-   "120"
+   "120",
+   "400"
   ],
   "answer_index": 0,
   "explanation": "Mass is density times volume: 0.8 g/cm^3 times 50 cm^3 = 40 g.",
@@ -678,12 +678,12 @@
   "difficulty": "easy",
   "question": "What is 25 degrees Celsius on the Kelvin scale?",
   "options": [
-   "298",
-   "74.5",
    "29.8",
-   "2980"
+   "2980",
+   "298",
+   "74.5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Kelvin is Celsius plus 273, so 25 + 273 = 298 K.",
   "topic_tag": "temperature scales"
  },
@@ -695,11 +695,11 @@
   "question": "Express 500 mL in litres?",
   "options": [
    "0.05",
-   "0.75",
    "0.25",
-   "0.5"
+   "0.5",
+   "0.75"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "There are 1000 mL in a litre, so 500 mL divided by 1000 gives 0.5 L.",
   "topic_tag": "unit conversion"
  },
@@ -710,9 +710,9 @@
   "difficulty": "medium",
   "question": "Express a density of 11.3 g/cm^3 in kg/m^3?",
   "options": [
-   "1.13e4",
-   "226000",
    "113000",
+   "226000",
+   "1.13e4",
    "11300"
   ],
   "answer_index": 3,
@@ -742,12 +742,12 @@
   "difficulty": "medium",
   "question": "Convert 25 degrees Celsius to degrees Fahrenheit?",
   "options": [
-   "77",
+   "154",
    "125",
    "770",
-   "154"
+   "77"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Fahrenheit is 1.8 times Celsius plus 32, so 1.8(25) + 32 = 77 F.",
   "topic_tag": "temperature scales"
  },
@@ -758,12 +758,12 @@
   "difficulty": "medium",
   "question": "A measurement gives 10.0 while the accepted value is 9.5. What is the percentage error?",
   "options": [
-   "5.263",
    "5.128",
-   "10.53",
-   "2.632"
+   "5.263",
+   "2.632",
+   "10.53"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The gap is 0.5, so the error is 0.5 divided by 9.5, times 100, which gives 5.263 percent.",
   "topic_tag": "percentage error"
  },
@@ -776,10 +776,10 @@
   "options": [
    "0.7962",
    "0.2388",
-   "0.5971",
-   "2.388"
+   "2.388",
+   "0.5971"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The sphere holds 4(3.14)r^3/3 = 4.187 cm^3, so 10 g over that volume is 2.388 g/cm^3.",
   "topic_tag": "sphere density"
  },
@@ -791,11 +791,11 @@
   "question": "A metal cylinder of mass 500 g has radius 3 cm and height 6 cm. What is its density? Use pi = 3.14?",
   "options": [
    "8.846",
+   "17.69",
    "0.2949",
-   "2.949",
-   "17.69"
+   "2.949"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The cylinder holds 3.14 times 3^2 times 6 = 169.6 cm^3, so 500 divided by 169.6 gives 2.949 g/cm^3.",
   "topic_tag": "cylinder density"
  },
@@ -806,8 +806,8 @@
   "difficulty": "easy",
   "question": "An atom has atomic number 17 and mass number 35. How many neutrons does its nucleus contain?",
   "options": [
-   "1.8",
    "180",
+   "1.8",
    "35",
    "18"
   ],
@@ -822,12 +822,12 @@
   "difficulty": "easy",
   "question": "How many neutrons sit in the nucleus of an atom with 11 protons and mass number 23?",
   "options": [
-   "12",
-   "1.2",
    "120",
-   "240"
+   "240",
+   "12",
+   "1.2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Neutrons are the mass number minus the atomic number: 23 - 11 = 12.",
   "topic_tag": "nuclear composition"
  },
@@ -839,11 +839,11 @@
   "question": "The nuclide has 26 protons and 56 nucleons in total. How many of them are neutrons?",
   "options": [
    "56",
-   "30",
+   "82",
    "26",
-   "82"
+   "30"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Neutrons are the mass number minus the atomic number: 56 - 26 = 30.",
   "topic_tag": "nuclear composition"
  },
@@ -855,11 +855,11 @@
   "question": "What is the maximum number of electrons that shell n = 3 can hold?",
   "options": [
    "1.8",
-   "18",
    "180",
+   "18",
    "4.5"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A shell holds 2n^2 electrons, so 2 times 3^2 = 18.",
   "topic_tag": "electron shells"
  },
@@ -870,12 +870,12 @@
   "difficulty": "easy",
   "question": "How many electrons fit into the shell of principal quantum number 4?",
   "options": [
-   "16",
-   "64",
    "96",
-   "32"
+   "16",
+   "32",
+   "64"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A shell holds 2n^2 electrons, so 2 times 4^2 = 32.",
   "topic_tag": "electron shells"
  },
@@ -886,12 +886,12 @@
   "difficulty": "easy",
   "question": "Shell number 5 is filled to capacity. How many electrons does it hold?",
   "options": [
-   "125",
+   "50",
    "10",
-   "25",
-   "50"
+   "125",
+   "25"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A shell holds 2n^2 electrons, so 2 times 5^2 = 50.",
   "topic_tag": "electron shells"
  },
@@ -902,12 +902,12 @@
   "difficulty": "easy",
   "question": "How many orbitals are there in shell n = 2?",
   "options": [
-   "8",
    "4",
-   "5",
-   "2"
+   "2",
+   "8",
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A shell of number n holds n^2 orbitals, so 2^2 = 4.",
   "topic_tag": "orbitals"
  },
@@ -918,12 +918,12 @@
   "difficulty": "easy",
   "question": "Shell 3 contains how many orbitals in total?",
   "options": [
+   "7",
    "3",
    "9",
-   "7",
    "18"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A shell of number n holds n^2 orbitals, so 3^2 = 9.",
   "topic_tag": "orbitals"
  },
@@ -934,12 +934,12 @@
   "difficulty": "easy",
   "question": "Count the orbitals available in the shell with principal number 4?",
   "options": [
+   "16",
    "1.6",
    "32",
-   "160",
-   "16"
+   "160"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A shell of number n holds n^2 orbitals, so 4^2 = 16.",
   "topic_tag": "orbitals"
  },
@@ -951,9 +951,9 @@
   "question": "How many electrons can a subshell with angular momentum quantum number l = 0 hold?",
   "options": [
    "2",
-   "20",
+   "1",
    "3",
-   "1"
+   "20"
   ],
   "answer_index": 0,
   "explanation": "A subshell holds 2(2l+1) electrons, so 2(2(0)+1) = 2.",
@@ -966,9 +966,9 @@
   "difficulty": "easy",
   "question": "A subshell labelled l = 1 is full. How many electrons does it contain?",
   "options": [
-   "12",
    "60",
    "3",
+   "12",
    "6"
   ],
   "answer_index": 3,
@@ -982,12 +982,12 @@
   "difficulty": "easy",
   "question": "What is the electron capacity of the subshell with l = 2?",
   "options": [
-   "10",
-   "2.5",
    "200",
-   "100"
+   "10",
+   "100",
+   "2.5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A subshell holds 2(2l+1) electrons, so 2(2(2)+1) = 10.",
   "topic_tag": "quantum numbers"
  },
@@ -998,12 +998,12 @@
   "difficulty": "medium",
   "question": "An element has isotopes of mass 35 and 37. If the first makes up 0.75 of the atoms, what is the average atomic mass?",
   "options": [
-   "35.5",
    "63.25",
    "3.55",
-   "26.25"
+   "26.25",
+   "35.5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Weight each isotope by its share: 35 times 0.75 plus 37 times 0.25 = 35.5.",
   "topic_tag": "isotopes"
  },
@@ -1046,10 +1046,10 @@
   "difficulty": "medium",
   "question": "An ion with charge +2 has 10 electrons. What is the atomic number of the element?",
   "options": [
-   "10",
+   "1.2",
    "120",
    "12",
-   "1.2"
+   "10"
   ],
   "answer_index": 2,
   "explanation": "A cation of charge +2 has lost 2 of its electrons, so the atomic number is 10 + 2 = 12.",
@@ -1063,11 +1063,11 @@
   "question": "A cation of charge +1 contains 18 electrons. How many protons does its nucleus hold?",
   "options": [
    "190",
-   "1.9",
    "9.5",
-   "19"
+   "19",
+   "1.9"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A cation of charge +1 has lost 1 of its electrons, so the atomic number is 18 + 1 = 19.",
   "topic_tag": "ions"
  },
@@ -1078,12 +1078,12 @@
   "difficulty": "medium",
   "question": "The +3 ion of an element has 26 electrons. What is the element's atomic number?",
   "options": [
-   "32",
-   "26",
    "29",
-   "23"
+   "23",
+   "26",
+   "32"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A cation of charge +3 has lost 3 of its electrons, so the atomic number is 26 + 3 = 29.",
   "topic_tag": "ions"
  },
@@ -1094,12 +1094,12 @@
   "difficulty": "medium",
   "question": "What is the mass of a single atom of an element of molar mass 12 g/mol? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "1.993e-23",
-   "1.993e-24",
    "3.987e-23",
-   "1.993e-22"
+   "1.993e-24",
+   "1.993e-22",
+   "1.993e-23"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A mole holds 6.02e23 atoms, so 12 g/mol divided by 6.02e23 gives 1.993e-23 g for one atom.",
   "topic_tag": "the mole"
  },
@@ -1110,12 +1110,12 @@
   "difficulty": "medium",
   "question": "One atom of an element whose molar mass is 23 g/mol weighs how much? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "7.641e-23",
-   "3.821e-22",
+   "3.821e-24",
    "3.821e-23",
-   "3.821e-24"
+   "3.821e-22",
+   "7.641e-23"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "A mole holds 6.02e23 atoms, so 23 g/mol divided by 6.02e23 gives 3.821e-23 g for one atom.",
   "topic_tag": "the mole"
  },
@@ -1126,12 +1126,12 @@
   "difficulty": "medium",
   "question": "Divide a mole of atoms of molar mass 56 g/mol into single atoms. What does one atom weigh? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "9.302e-23",
-   "9.302e-22",
    "9.302e-24",
-   "4.651e-23"
+   "9.302e-22",
+   "4.651e-23",
+   "9.302e-23"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A mole holds 6.02e23 atoms, so 56 g/mol divided by 6.02e23 gives 9.302e-23 g for one atom.",
   "topic_tag": "the mole"
  },
@@ -1143,9 +1143,9 @@
   "question": "Light of wavelength 600 nm travels at 3.0 x 10^8 m/s. What is its frequency in Hz?",
   "options": [
    "750000000000000",
-   "125000000000000",
+   "250000000000000",
    "500000000000000",
-   "250000000000000"
+   "125000000000000"
   ],
   "answer_index": 2,
   "explanation": "Frequency is the speed of light over the wavelength: 3.0e8 m/s divided by 6e-7 m = 500000000000000 Hz.",
@@ -1158,10 +1158,10 @@
   "difficulty": "medium",
   "question": "A wave of 400 nm moves at the speed of light. What frequency does it carry?",
   "options": [
-   "187500000000000",
+   "375000000000000",
    "562500000000000",
    "750000000000000",
-   "375000000000000"
+   "187500000000000"
   ],
   "answer_index": 2,
   "explanation": "Frequency is the speed of light over the wavelength: 3.0e8 m/s divided by 4e-7 m = 750000000000000 Hz.",
@@ -1174,12 +1174,12 @@
   "difficulty": "medium",
   "question": "Find the frequency of radiation of wavelength 750 nm. Use 3.0 x 10^8 m/s for the speed of light?",
   "options": [
+   "400000000000000",
    "200000000000000",
    "800000000000000",
-   "400000000000000",
    "100000000000000"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Frequency is the speed of light over the wavelength: 3.0e8 m/s divided by 7.5e-7 m = 400000000000000 Hz.",
   "topic_tag": "light and energy"
  },
@@ -1190,12 +1190,12 @@
   "difficulty": "medium",
   "question": "What is the energy of a photon of wavelength 500 nm? Take hc = 1.99 x 10^-25 J m?",
   "options": [
-   "7.96e-19",
    "1.592e-18",
-   "3.98e-19",
-   "1.194e-18"
+   "7.96e-19",
+   "1.194e-18",
+   "3.98e-19"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "hc is 1.99e-25 J m, so dividing it by the wavelength 5e-7 m gives 3.98e-19 J.",
   "topic_tag": "photon energy"
  },
@@ -1206,12 +1206,12 @@
   "difficulty": "medium",
   "question": "A photon carries wavelength 400 nm. How much energy does it hold? Take hc = 1.99 x 10^-25 J m?",
   "options": [
-   "4.975e-19",
    "2.488e-19",
+   "4.975e-20",
    "4.975e-18",
-   "4.975e-20"
+   "4.975e-19"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "hc is 1.99e-25 J m, so dividing it by the wavelength 4e-7 m gives 4.975e-19 J.",
   "topic_tag": "photon energy"
  },
@@ -1222,12 +1222,12 @@
   "difficulty": "medium",
   "question": "Find the photon energy for radiation of 250 nm. Take hc = 1.99 x 10^-25 J m?",
   "options": [
-   "2.388e-18",
    "7.96e-19",
+   "2.388e-18",
    "1.592e-18",
    "3.184e-18"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "hc is 1.99e-25 J m, so dividing it by the wavelength 2.5e-7 m gives 7.96e-19 J.",
   "topic_tag": "photon energy"
  },
@@ -1238,12 +1238,12 @@
   "difficulty": "hard",
   "question": "What is the de Broglie wavelength of a particle of mass 9.11e-31 kg moving at 1000000 m/s? Take h = 6.63 x 10^-34 J s?",
   "options": [
-   "7.278e-10",
    "7.278e-11",
    "1.819e-10",
-   "3.639e-10"
+   "3.639e-10",
+   "7.278e-10"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The momentum is 9.11e-31 kg times 1000000 m/s = 9.11e-25 kg m/s, so h/p gives 7.278e-10 m.",
   "topic_tag": "wave nature"
  },
@@ -1254,12 +1254,12 @@
   "difficulty": "hard",
   "question": "A particle of mass 9.11e-31 kg travels at 2000000 m/s. What wavelength does matter-wave theory assign to it? Take h = 6.63 x 10^-34 J s?",
   "options": [
+   "3.639e-11",
    "1.819e-10",
    "3.639e-10",
-   "3.639e-11",
    "7.278e-10"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The momentum is 9.11e-31 kg times 2000000 m/s = 1.822e-24 kg m/s, so h/p gives 3.639e-10 m.",
   "topic_tag": "wave nature"
  },
@@ -1270,12 +1270,12 @@
   "difficulty": "hard",
   "question": "An electron falls from level n = 2 down to level n = 1 in a hydrogen atom. What energy is released in eV? Use E = 13.6/n^2?",
   "options": [
-   "20.4",
-   "13.6",
+   "12.75",
    "10.2",
-   "12.75"
+   "20.4",
+   "13.6"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The levels hold 3.4 and 13.6 eV, so the energy released is 13.6 - 3.4 = 10.2 eV.",
   "topic_tag": "atomic spectra"
  },
@@ -1286,12 +1286,12 @@
   "difficulty": "hard",
   "question": "A hydrogen electron drops from n = 3 down to n = 2. How much energy leaves as a photon, in eV? Use E = 13.6/n^2?",
   "options": [
-   "0.9445",
    "1.511",
-   "1.889",
-   "0.1889"
+   "0.9445",
+   "0.1889",
+   "1.889"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The levels hold 1.511 and 3.4 eV, so the energy released is 3.4 - 1.511 = 1.889 eV.",
   "topic_tag": "atomic spectra"
  },
@@ -1302,12 +1302,12 @@
   "difficulty": "hard",
   "question": "A photon carries 3.98e-19 J. What energy does one mole of such photons carry, in kJ? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
+   "239.6",
    "479.2",
    "23.96",
-   "119.8",
-   "239.6"
+   "119.8"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "One mole carries 3.98e-19 J times 6.02e23 = 239600 J, which is 239.6 kJ.",
   "topic_tag": "light and energy"
  },
@@ -1318,12 +1318,12 @@
   "difficulty": "hard",
   "question": "Light of photon energy 5e-19 J falls on a sample. How much energy does a mole of these photons deliver, in kJ? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "1204",
    "301",
-   "3010",
-   "30.1"
+   "30.1",
+   "1204",
+   "3010"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One mole carries 5e-19 J times 6.02e23 = 301000 J, which is 301 kJ.",
   "topic_tag": "light and energy"
  },
@@ -1334,12 +1334,12 @@
   "difficulty": "hard",
   "question": "How much energy in eV is needed to remove an electron from level n = 2 of a hydrogen atom? Use E = 13.6/n^2?",
   "options": [
-   "3.4",
    "0.34",
-   "27.2",
-   "6.8"
+   "3.4",
+   "6.8",
+   "27.2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The binding energy of level 2 is 13.6 divided by 2^2 = 3.4 eV.",
   "topic_tag": "atomic spectra"
  },
@@ -1366,12 +1366,12 @@
   "difficulty": "easy",
   "question": "An atom has atomic number 15 and mass number 31. How many neutrons does its nucleus contain?",
   "options": [
-   "31",
    "160",
    "15",
-   "16"
+   "16",
+   "31"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Neutrons are the mass number minus the atomic number: 31 - 15 = 16.",
   "topic_tag": "nuclear composition"
  },
@@ -1382,12 +1382,12 @@
   "difficulty": "easy",
   "question": "How many neutrons sit in the nucleus of an atom with 19 protons and mass number 39?",
   "options": [
+   "200",
    "39",
    "400",
-   "20",
-   "200"
+   "20"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Neutrons are the mass number minus the atomic number: 39 - 19 = 20.",
   "topic_tag": "nuclear composition"
  },
@@ -1398,12 +1398,12 @@
   "difficulty": "easy",
   "question": "What is the maximum number of electrons that shell n = 6 can hold?",
   "options": [
-   "216",
-   "36",
    "72",
-   "144"
+   "144",
+   "216",
+   "36"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A shell holds 2n^2 electrons, so 2 times 6^2 = 72.",
   "topic_tag": "electron shells"
  },
@@ -1414,12 +1414,12 @@
   "difficulty": "easy",
   "question": "How many electrons fit into the shell of principal quantum number 7?",
   "options": [
-   "343",
-   "98",
    "980",
-   "196"
+   "196",
+   "98",
+   "343"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A shell holds 2n^2 electrons, so 2 times 7^2 = 98.",
   "topic_tag": "electron shells"
  },
@@ -1430,12 +1430,12 @@
   "difficulty": "easy",
   "question": "How many orbitals are there in shell n = 5?",
   "options": [
-   "25",
    "250",
-   "100",
-   "2.5"
+   "2.5",
+   "25",
+   "100"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A shell of number n holds n^2 orbitals, so 5^2 = 25.",
   "topic_tag": "orbitals"
  },
@@ -1446,12 +1446,12 @@
   "difficulty": "easy",
   "question": "Shell 6 contains how many orbitals in total?",
   "options": [
-   "36",
    "72",
+   "18",
    "13",
-   "18"
+   "36"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A shell of number n holds n^2 orbitals, so 6^2 = 36.",
   "topic_tag": "orbitals"
  },
@@ -1480,10 +1480,10 @@
   "options": [
    "20",
    "30",
-   "100",
-   "10"
+   "10",
+   "100"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A subshell holds 2(2l+1) electrons, so 2(2(2)+1) = 10.",
   "topic_tag": "quantum numbers"
  },
@@ -1510,12 +1510,12 @@
   "difficulty": "medium",
   "question": "An ion with charge +2 has 18 electrons. What is the atomic number of the element?",
   "options": [
-   "16",
-   "40",
    "200",
-   "20"
+   "20",
+   "16",
+   "40"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A cation of charge +2 has lost 2 of its electrons, so the atomic number is 18 + 2 = 20.",
   "topic_tag": "ions"
  },
@@ -1526,12 +1526,12 @@
   "difficulty": "medium",
   "question": "What is the mass of a single atom of an element of molar mass 35.5 g/mol? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "1.179e-22",
+   "5.897e-23",
    "5.897e-24",
    "5.897e-22",
-   "5.897e-23"
+   "1.179e-22"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A mole holds 6.02e23 atoms, so 35.5 g/mol divided by 6.02e23 gives 5.897e-23 g for one atom.",
   "topic_tag": "the mole"
  },
@@ -1543,11 +1543,11 @@
   "question": "Light of wavelength 500 nm travels at 3.0 x 10^8 m/s. What is its frequency in Hz?",
   "options": [
    "150000000000000",
-   "900000000000000",
    "600000000000000",
-   "300000000000000"
+   "300000000000000",
+   "900000000000000"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Frequency is the speed of light over the wavelength: 3.0e8 m/s divided by 5e-7 m = 600000000000000 Hz.",
   "topic_tag": "light and energy"
  },
@@ -1558,12 +1558,12 @@
   "difficulty": "medium",
   "question": "What is the energy of a photon of wavelength 600 nm? Take hc = 1.99 x 10^-25 J m?",
   "options": [
-   "6.633e-19",
+   "1.658e-19",
    "3.317e-18",
-   "3.317e-19",
-   "1.658e-19"
+   "6.633e-19",
+   "3.317e-19"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "hc is 1.99e-25 J m, so dividing it by the wavelength 6e-7 m gives 3.317e-19 J.",
   "topic_tag": "photon energy"
  },
@@ -1575,11 +1575,11 @@
   "question": "What is the de Broglie wavelength of a particle of mass 1.67e-27 kg moving at 10000 m/s? Take h = 6.63 x 10^-34 J s?",
   "options": [
    "1.985e-11",
-   "3.97e-11",
    "3.97e-12",
+   "3.97e-11",
    "7.94e-11"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The momentum is 1.67e-27 kg times 10000 m/s = 1.67e-23 kg m/s, so h/p gives 3.97e-11 m.",
   "topic_tag": "wave nature"
  },
@@ -1590,12 +1590,12 @@
   "difficulty": "hard",
   "question": "An electron falls from level n = 3 down to level n = 1 in a hydrogen atom. What energy is released in eV? Use E = 13.6/n^2?",
   "options": [
-   "0.6045",
    "15.11",
    "1.511",
-   "12.09"
+   "12.09",
+   "0.6045"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The levels hold 1.511 and 13.6 eV, so the energy released is 13.6 - 1.511 = 12.09 eV.",
   "topic_tag": "atomic spectra"
  },
@@ -1606,12 +1606,12 @@
   "difficulty": "easy",
   "question": "How many moles are there in 36 g of a substance of molar mass 18 g/mol?",
   "options": [
-   "40",
    "4",
-   "20",
-   "2"
+   "40",
+   "2",
+   "20"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Divide the mass by the molar mass: 36 g / 18 g/mol = 2 mol.",
   "topic_tag": "the mole"
  },
@@ -1622,8 +1622,8 @@
   "difficulty": "easy",
   "question": "88 g of a compound of molar mass 44 g/mol is weighed out. How many moles is that?",
   "options": [
-   "40",
    "10",
+   "40",
    "20",
    "2"
   ],
@@ -1638,12 +1638,12 @@
   "difficulty": "easy",
   "question": "Find the amount in moles of 4 g of a material whose molar mass is 2 g/mol?",
   "options": [
-   "8",
-   "20",
+   "4",
    "2",
-   "4"
+   "20",
+   "8"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Divide the mass by the molar mass: 4 g / 2 g/mol = 2 mol.",
   "topic_tag": "the mole"
  },
@@ -1654,12 +1654,12 @@
   "difficulty": "easy",
   "question": "What is the mass of 2 mol of a substance of molar mass 18 g/mol?",
   "options": [
-   "36",
    "72",
    "20",
+   "36",
    "3.6"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Mass is moles times molar mass: 2 mol times 18 g/mol = 36 g.",
   "topic_tag": "moles to mass"
  },
@@ -1687,8 +1687,8 @@
   "question": "A reaction needs 3 mol of a reagent of molar mass 58.5 g/mol. What mass must be weighed?",
   "options": [
    "87.75",
-   "17.55",
    "526.5",
+   "17.55",
    "175.5"
   ],
   "answer_index": 3,
@@ -1702,12 +1702,12 @@
   "difficulty": "easy",
   "question": "How many particles are there in 2 mol of a substance? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "1.204e24",
    "1.204e23",
-   "2.408e24",
-   "1.204e25"
+   "1.204e25",
+   "1.204e24",
+   "2.408e24"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Each mole holds 6.02e23 particles, so 2 times 6.02e23 = 1.204e24.",
   "topic_tag": "avogadro"
  },
@@ -1719,11 +1719,11 @@
   "question": "0.5 mol of a compound is measured out. How many formula units does it hold? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
    "1.505e23",
-   "3.01e22",
+   "3.01e23",
    "1.204e24",
-   "3.01e23"
+   "3.01e22"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each mole holds 6.02e23 particles, so 0.5 times 6.02e23 = 3.01e23.",
   "topic_tag": "avogadro"
  },
@@ -1735,9 +1735,9 @@
   "question": "Count the particles in 0.1 mol. Take Avogadro's number as 6.02 x 10^23?",
   "options": [
    "6.02e22",
-   "1.505e22",
+   "1.204e23",
    "1.806e23",
-   "1.204e23"
+   "1.505e22"
   ],
   "answer_index": 0,
   "explanation": "Each mole holds 6.02e23 particles, so 0.1 times 6.02e23 = 6.02e22.",
@@ -1750,12 +1750,12 @@
   "difficulty": "easy",
   "question": "What is the molar mass of H2O in g/mol?",
   "options": [
-   "18",
    "9",
+   "20",
    "34",
-   "20"
+   "18"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Two hydrogens give 2(1) = 2 and the oxygen gives 16, so 2 + 16 = 18 g/mol.",
   "topic_tag": "molar mass"
  },
@@ -1766,9 +1766,9 @@
   "difficulty": "easy",
   "question": "What is the molar mass of CO2 in g/mol?",
   "options": [
-   "28",
-   "22",
    "60",
+   "22",
+   "28",
    "44"
   ],
   "answer_index": 3,
@@ -1782,12 +1782,12 @@
   "difficulty": "easy",
   "question": "Find the molar mass of NaCl in g/mol?",
   "options": [
-   "58.5",
    "81",
-   "23",
-   "35.5"
+   "35.5",
+   "58.5",
+   "23"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Sodium contributes 23 and chlorine 35.5, so the formula mass is 23 + 35.5 = 58.5 g/mol.",
   "topic_tag": "molar mass"
  },
@@ -1798,12 +1798,12 @@
   "difficulty": "easy",
   "question": "What is the molar mass of C6H12O6 in g/mol?",
   "options": [
-   "360",
    "172",
    "180",
+   "360",
    "90"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Six carbons give 72, twelve hydrogens give 12 and six oxygens give 96, so 72 + 12 + 96 = 180.",
   "topic_tag": "molar mass"
  },
@@ -1816,10 +1816,10 @@
   "options": [
    "66",
    "49",
-   "98",
-   "196"
+   "196",
+   "98"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Two hydrogens give 2, one sulphur gives 32 and four oxygens give 64, so 2 + 32 + 64 = 98.",
   "topic_tag": "molar mass"
  },
@@ -1831,9 +1831,9 @@
   "question": "How many moles of atoms are there in 2 mol of a compound whose formula unit holds 3 atoms?",
   "options": [
    "6",
+   "60",
    "3",
-   "5",
-   "60"
+   "5"
   ],
   "answer_index": 0,
   "explanation": "Each formula unit holds 3 atoms, so 2 mol times 3 = 6 mol of atoms.",
@@ -1848,10 +1848,10 @@
   "options": [
    "0.75",
    "3.5",
-   "0.15",
-   "1.5"
+   "1.5",
+   "0.15"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Each formula unit holds 3 atoms, so 0.5 mol times 3 = 1.5 mol of atoms.",
   "topic_tag": "formula counting"
  },
@@ -1862,12 +1862,12 @@
   "difficulty": "medium",
   "question": "Each formula unit of a compound holds 5 atoms. How many moles of atoms sit in 3 mol of it?",
   "options": [
-   "15",
    "150",
-   "1.5",
-   "7.5"
+   "15",
+   "7.5",
+   "1.5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Each formula unit holds 5 atoms, so 3 mol times 5 = 15 mol of atoms.",
   "topic_tag": "formula counting"
  },
@@ -1878,12 +1878,12 @@
   "difficulty": "medium",
   "question": "How many moles of oxygen atoms are there in 2 mol of a compound whose formula unit carries 2 oxygen atoms?",
   "options": [
-   "1",
    "40",
-   "4",
-   "12"
+   "1",
+   "12",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Each formula unit carries 2 oxygen atoms, so 2 mol times 2 = 4 mol of O.",
   "topic_tag": "element counting"
  },
@@ -1895,9 +1895,9 @@
   "question": "0.5 mol of a substance is taken whose formula unit holds 4 oxygen atoms. How many moles of oxygen atoms is that?",
   "options": [
    "2",
-   "10",
    "40",
-   "20"
+   "20",
+   "10"
   ],
   "answer_index": 0,
   "explanation": "Each formula unit carries 4 oxygen atoms, so 0.5 mol times 4 = 2 mol of O.",
@@ -1942,12 +1942,12 @@
   "difficulty": "medium",
   "question": "180 g of a compound of molar mass 180 g/mol is taken. The element contributes 72 g per mole. What mass of the element is in the sample?",
   "options": [
-   "450",
-   "18",
    "72",
-   "36"
+   "450",
+   "36",
+   "18"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The element is 72 of the 180 g/mol, so 180 g times 72/180 = 72 g.",
   "topic_tag": "percentage composition"
  },
@@ -1958,9 +1958,9 @@
   "difficulty": "medium",
   "question": "An element makes up 32 g of each 98 g mole of a compound. How much of it sits in 98 g of the compound?",
   "options": [
-   "320",
    "3.2",
    "66",
+   "320",
    "32"
   ],
   "answer_index": 3,
@@ -1974,9 +1974,9 @@
   "difficulty": "medium",
   "question": "36 g of a substance contains 2 mol. What is its molar mass?",
   "options": [
-   "72",
    "1.8",
    "36",
+   "72",
    "18"
   ],
   "answer_index": 3,
@@ -1990,12 +1990,12 @@
   "difficulty": "medium",
   "question": "A sample of 22 g is found to be 0.5 mol. What molar mass does that give?",
   "options": [
-   "44",
-   "440",
    "11",
-   "4.4"
+   "4.4",
+   "44",
+   "440"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Molar mass is mass over moles: 22 g divided by 0.5 mol = 44 g/mol.",
   "topic_tag": "molar mass"
  },
@@ -2023,11 +2023,11 @@
   "question": "How many molecules are there in 11 g of a compound of molar mass 44 g/mol? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
    "2.408e24",
-   "1.505e23",
+   "7.525e22",
    "1.505e22",
-   "7.525e22"
+   "1.505e23"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "11 g is 0.25 mol, and 0.25 times 6.02e23 gives 1.505e23 molecules.",
   "topic_tag": "the mole"
  },
@@ -2038,10 +2038,10 @@
   "difficulty": "medium",
   "question": "9 g of a substance of molar mass 18 g/mol is weighed out. How many molecules does that sample hold? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "6.02e23",
+   "1.204e24",
    "3.01e23",
    "3.01e22",
-   "1.204e24"
+   "6.02e23"
   ],
   "answer_index": 1,
   "explanation": "9 g is 0.5 mol, and 0.5 times 6.02e23 gives 3.01e23 molecules.",
@@ -2054,12 +2054,12 @@
   "difficulty": "medium",
   "question": "Count the molecules in 22 g of a compound whose molar mass is 44 g/mol. Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "1.204e24",
+   "3.01e22",
    "1.505e23",
-   "3.01e23",
-   "3.01e22"
+   "1.204e24",
+   "3.01e23"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "22 g is 0.5 mol, and 0.5 times 6.02e23 gives 3.01e23 molecules.",
   "topic_tag": "the mole"
  },
@@ -2070,12 +2070,12 @@
   "difficulty": "hard",
   "question": "A hydrocarbon contains 12 g of carbon and 4 g of hydrogen. What is its empirical formula?",
   "options": [
-   "CH3",
+   "CH4",
    "C2H6",
    "C2H4",
-   "CH4"
+   "CH3"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "12 g of carbon is 1 mol and 4 g of hydrogen is 4 mol, so the ratio is 1 to 4, which gives CH4.",
   "topic_tag": "empirical formula"
  },
@@ -2086,12 +2086,12 @@
   "difficulty": "hard",
   "question": "A 30 g sample of a hydrocarbon is found to hold 24 g of carbon and 6 g of hydrogen. What is its empirical formula?",
   "options": [
-   "CH4",
-   "C3H8",
    "CH3",
-   "C2H6"
+   "C2H6",
+   "CH4",
+   "C3H8"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "24 g of carbon is 2 mol and 6 g of hydrogen is 6 mol, so the ratio 2 to 6 reduces to 1 to 3 per carbon pair, giving C2H6.",
   "topic_tag": "empirical formula"
  },
@@ -2118,12 +2118,12 @@
   "difficulty": "hard",
   "question": "A compound has the empirical formula CH2O and a molar mass of 180 g/mol. What is its molecular formula?",
   "options": [
-   "CH2O",
    "C6H12O6",
-   "C2H4O2",
-   "C3H6O3"
+   "CH2O",
+   "C3H6O3",
+   "C2H4O2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The empirical unit weighs 30 g/mol, and 180 divided by 30 is 6, so the formula is multiplied by 6: C6H12O6.",
   "topic_tag": "molecular formula"
  },
@@ -2135,11 +2135,11 @@
   "question": "A compound has the empirical formula CH and a molar mass of 78 g/mol. What is its molecular formula?",
   "options": [
    "CH",
+   "C4H4",
    "C6H6",
-   "C2H2",
-   "C4H4"
+   "C2H2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The empirical unit weighs 13 g/mol, and 78 divided by 13 is 6, so the formula is C6H6.",
   "topic_tag": "molecular formula"
  },
@@ -2150,12 +2150,12 @@
   "difficulty": "hard",
   "question": "A compound has the empirical formula NO2 and a molar mass of 92 g/mol. What is its molecular formula?",
   "options": [
-   "N2O5",
    "N2O3",
-   "N2O4",
-   "NO"
+   "N2O5",
+   "NO",
+   "N2O4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The empirical unit weighs 46 g/mol, and 92 divided by 46 is 2, so the formula doubles to N2O4.",
   "topic_tag": "molecular formula"
  },
@@ -2166,12 +2166,12 @@
   "difficulty": "hard",
   "question": "A hydrate of molar mass 249.5 g/mol contains 5 water molecules per formula unit. What percentage of its mass is water?",
   "options": [
-   "7.214",
    "36.07",
-   "18.04",
-   "63.93"
+   "63.93",
+   "7.214",
+   "18.04"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The water adds 18 times 5 = 90 g to 249.5 g/mol, so it is 90/249.5 times 100 = 36.07 percent.",
   "topic_tag": "hydrates"
  },
@@ -2182,10 +2182,10 @@
   "difficulty": "hard",
   "question": "Each formula unit of a hydrate of molar mass 286 g/mol carries 7 water molecules. What fraction of the mass is water, in percent?",
   "options": [
+   "22.03",
    "6.294",
-   "55.94",
    "44.06",
-   "22.03"
+   "55.94"
   ],
   "answer_index": 2,
   "explanation": "The water adds 18 times 7 = 126 g to 286 g/mol, so it is 126/286 times 100 = 44.06 percent.",
@@ -2198,12 +2198,12 @@
   "difficulty": "hard",
   "question": "What mass of CO2 contains 6 g of carbon?",
   "options": [
-   "220",
    "22",
-   "2.2",
-   "5.5"
+   "5.5",
+   "220",
+   "2.2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Carbon is 12/44 of carbon dioxide, so 6 g divided by that fraction gives 22 g of CO2.",
   "topic_tag": "percentage composition"
  },
@@ -2215,11 +2215,11 @@
   "question": "How much carbon dioxide must be taken to obtain 3 g of carbon?",
   "options": [
    "33",
-   "1.1",
    "11",
-   "22"
+   "22",
+   "1.1"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Carbon is 12/44 of carbon dioxide, so 3 g divided by that fraction gives 11 g of CO2.",
   "topic_tag": "percentage composition"
  },
@@ -2230,12 +2230,12 @@
   "difficulty": "easy",
   "question": "How many moles are there in 9 g of a substance of molar mass 18 g/mol?",
   "options": [
-   "0.5",
    "0.05",
+   "0.5",
    "1.5",
    "0.25"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Divide the mass by the molar mass: 9 g / 18 g/mol = 0.5 mol.",
   "topic_tag": "the mole"
  },
@@ -2246,12 +2246,12 @@
   "difficulty": "easy",
   "question": "117 g of a compound of molar mass 58.5 g/mol is weighed out. How many moles is that?",
   "options": [
-   "20",
    "2",
+   "20",
    "40",
    "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Divide the mass by the molar mass: 117 g / 58.5 g/mol = 2 mol.",
   "topic_tag": "the mole"
  },
@@ -2278,12 +2278,12 @@
   "difficulty": "easy",
   "question": "How many grams do 1.5 mol of a compound of molar mass 2 g/mol weigh?",
   "options": [
-   "6",
-   "30",
    "3",
-   "9"
+   "6",
+   "9",
+   "30"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Mass is moles times molar mass: 1.5 mol times 2 g/mol = 3 g.",
   "topic_tag": "moles to mass"
  },
@@ -2294,12 +2294,12 @@
   "difficulty": "easy",
   "question": "How many particles are there in 0.25 mol of a substance? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "1.505e24",
    "1.505e23",
+   "1.505e24",
    "1.505e22",
    "2.408e24"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Each mole holds 6.02e23 particles, so 0.25 times 6.02e23 = 1.505e23.",
   "topic_tag": "avogadro"
  },
@@ -2310,12 +2310,12 @@
   "difficulty": "easy",
   "question": "3 mol of a compound is measured out. How many formula units does it hold? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "1.806e24",
+   "1.806e23",
    "1.806e25",
-   "2.007e23",
-   "1.806e23"
+   "1.806e24",
+   "2.007e23"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Each mole holds 6.02e23 particles, so 3 times 6.02e23 = 1.806e24.",
   "topic_tag": "avogadro"
  },
@@ -2326,12 +2326,12 @@
   "difficulty": "medium",
   "question": "How many moles of atoms are there in 4 mol of a compound whose formula unit holds 2 atoms?",
   "options": [
-   "6",
-   "8",
    "80",
-   "2"
+   "6",
+   "2",
+   "8"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Each formula unit holds 2 atoms, so 4 mol times 2 = 8 mol of atoms.",
   "topic_tag": "formula counting"
  },
@@ -2343,9 +2343,9 @@
   "question": "How many moles of oxygen atoms are there in 1.5 mol of a compound whose formula unit carries 3 oxygen atoms?",
   "options": [
    "4.5",
-   "0.5",
+   "2.25",
    "0.45",
-   "2.25"
+   "0.5"
   ],
   "answer_index": 0,
   "explanation": "Each formula unit carries 3 oxygen atoms, so 1.5 mol times 3 = 4.5 mol of O.",
@@ -2358,12 +2358,12 @@
   "difficulty": "medium",
   "question": "What mass of the element is present in 36 g of a compound whose molar mass is 18 g/mol and which holds 2 g of that element per mole?",
   "options": [
+   "4",
    "34",
    "12",
-   "4",
    "40"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The element is 2 of the 18 g/mol, so 36 g times 2/18 = 4 g.",
   "topic_tag": "percentage composition"
  },
@@ -2374,12 +2374,12 @@
   "difficulty": "medium",
   "question": "9 g of a substance contains 0.5 mol. What is its molar mass?",
   "options": [
-   "1.8",
-   "18",
+   "180",
    "4.5",
-   "180"
+   "18",
+   "1.8"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Molar mass is mass over moles: 9 g divided by 0.5 mol = 18 g/mol.",
   "topic_tag": "molar mass"
  },
@@ -2390,12 +2390,12 @@
   "difficulty": "medium",
   "question": "How many molecules are there in 4 g of a compound of molar mass 2 g/mol? Take Avogadro's number as 6.02 x 10^23?",
   "options": [
-   "1.204e23",
    "1.204e24",
+   "2.408e24",
    "1.204e25",
-   "2.408e24"
+   "1.204e23"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "4 g is 2 mol, and 2 times 6.02e23 gives 1.204e24 molecules.",
   "topic_tag": "the mole"
  },
@@ -2406,12 +2406,12 @@
   "difficulty": "easy",
   "question": "How many valence electrons are there in one molecule of H2O?",
   "options": [
-   "6",
+   "8",
    "10",
    "16",
-   "8"
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The two hydrogens give 2 and the oxygen gives 6, so 2 + 6 = 8.",
   "topic_tag": "valence electrons"
  },
@@ -2423,9 +2423,9 @@
   "question": "How many valence electrons does a molecule of CH4 carry?",
   "options": [
    "8",
+   "16",
    "10",
-   "4",
-   "16"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "Carbon gives 4 and the four hydrogens give 4, so the total is 8.",
@@ -2438,10 +2438,10 @@
   "difficulty": "easy",
   "question": "Count the valence electrons in one molecule of CO2?",
   "options": [
-   "18",
+   "8",
    "14",
    "16",
-   "8"
+   "18"
   ],
   "answer_index": 2,
   "explanation": "Carbon gives 4 and each oxygen gives 6, so 4 + 6 + 6 = 16.",
@@ -2454,12 +2454,12 @@
   "difficulty": "easy",
   "question": "How many valence electrons are there in a molecule of HCN?",
   "options": [
-   "12",
+   "8",
    "20",
-   "10",
-   "8"
+   "12",
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Hydrogen gives 1, carbon 4 and nitrogen 5, so 1 + 4 + 5 = 10.",
   "topic_tag": "valence electrons"
  },
@@ -2470,12 +2470,12 @@
   "difficulty": "easy",
   "question": "How many valence electrons does one molecule of NH3 have?",
   "options": [
-   "6",
-   "10",
    "7",
-   "8"
+   "10",
+   "8",
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Nitrogen gives 5 and the three hydrogens give 3, so 5 + 3 = 8.",
   "topic_tag": "valence electrons"
  },
@@ -2488,8 +2488,8 @@
   "options": [
    "2",
    "1",
-   "3",
-   "4"
+   "4",
+   "3"
   ],
   "answer_index": 0,
   "explanation": "Oxygen brings 6 valence electrons, two are shared in bonds, so the remaining 4 electrons form 2 lone pairs.",
@@ -2503,11 +2503,11 @@
   "question": "How many lone pairs sit on the nitrogen atom of NH3?",
   "options": [
    "0",
-   "3",
    "1",
+   "3",
    "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Nitrogen brings 5 valence electrons and shares 3 in bonds, so the remaining pair is 1 lone pair.",
   "topic_tag": "lone pairs"
  },
@@ -2518,12 +2518,12 @@
   "difficulty": "easy",
   "question": "How many lone pairs does the phosphorus atom carry in PCl3?",
   "options": [
-   "0",
-   "3",
    "2",
-   "1"
+   "1",
+   "3",
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Phosphorus brings 5 valence electrons and shares 3, so one pair is left over.",
   "topic_tag": "lone pairs"
  },
@@ -2535,11 +2535,11 @@
   "question": "How many lone pairs are there on the central carbon of CH4?",
   "options": [
    "1",
-   "0",
    "3",
+   "0",
    "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Carbon brings 4 valence electrons and shares all four in bonds, so no pair is left.",
   "topic_tag": "lone pairs"
  },
@@ -2566,9 +2566,9 @@
   "difficulty": "easy",
   "question": "What is the electronegativity difference between two atoms of electronegativity 2.1 and 3.0?",
   "options": [
-   "0.45",
    "0.09",
    "5.1",
+   "0.45",
    "0.9"
   ],
   "answer_index": 3,
@@ -2598,12 +2598,12 @@
   "difficulty": "easy",
   "question": "Find the electronegativity difference for a bond between atoms of 2.5 and 3.5?",
   "options": [
-   "2",
-   "1",
    "10",
-   "6"
+   "6",
+   "2",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Subtract the smaller value from the larger: 3.5 - 2.5 = 1.",
   "topic_tag": "electronegativity"
  },
@@ -2614,12 +2614,12 @@
   "difficulty": "easy",
   "question": "An atom has 5 valence electrons, 0 non-bonding electrons and 4 bonds. What is its formal charge?",
   "options": [
-   "1",
-   "10",
    "9",
-   "2"
+   "2",
+   "1",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Formal charge is valence minus non-bonding minus half the bonding electrons: 5 - 0 - 4 = 1.",
   "topic_tag": "formal charge"
  },
@@ -2630,12 +2630,12 @@
   "difficulty": "easy",
   "question": "Find the formal charge of an atom that brings 6 valence electrons, keeps 4 non-bonding electrons and forms 2 bonds?",
   "options": [
+   "4",
    "0",
-   "-4",
    "1",
-   "4"
+   "-4"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Formal charge is valence minus non-bonding minus half the bonding electrons: 6 - 4 - 2 = 0.",
   "topic_tag": "formal charge"
  },
@@ -2646,12 +2646,12 @@
   "difficulty": "easy",
   "question": "An atom in a structure has 5 valence electrons, 2 non-bonding electrons and 3 bonds. What formal charge does it carry?",
   "options": [
-   "1",
-   "-1",
    "-2",
-   "0"
+   "1",
+   "0",
+   "-1"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Formal charge is valence minus non-bonding minus half the bonding electrons: 5 - 2 - 3 = 0.",
   "topic_tag": "formal charge"
  },
@@ -2662,12 +2662,12 @@
   "difficulty": "medium",
   "question": "How many sigma bonds are there in one molecule of CH4?",
   "options": [
-   "5",
    "6",
-   "3",
-   "4"
+   "4",
+   "5",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each of the four carbon-hydrogen single bonds is one sigma bond, so there are 4.",
   "topic_tag": "sigma bonds"
  },
@@ -2678,12 +2678,12 @@
   "difficulty": "medium",
   "question": "Count the sigma bonds in one molecule of C2H4?",
   "options": [
-   "4",
-   "5",
    "7",
-   "6"
+   "4",
+   "6",
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Four carbon-hydrogen bonds plus the one sigma bond of the carbon-carbon double bond give 5.",
   "topic_tag": "sigma bonds"
  },
@@ -2710,12 +2710,12 @@
   "difficulty": "medium",
   "question": "How many sigma bonds are there in one molecule of NH3?",
   "options": [
+   "3",
    "4",
-   "5",
    "2",
-   "3"
+   "5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each nitrogen-hydrogen single bond is one sigma bond, so there are 3.",
   "topic_tag": "sigma bonds"
  },
@@ -2726,9 +2726,9 @@
   "difficulty": "medium",
   "question": "How many pi bonds are there in one molecule of C2H4?",
   "options": [
-   "3",
    "2",
    "0",
+   "3",
    "1"
   ],
   "answer_index": 3,
@@ -2742,12 +2742,12 @@
   "difficulty": "medium",
   "question": "How many pi bonds does one molecule of C2H2 contain?",
   "options": [
-   "3",
    "2",
-   "1",
-   "4"
+   "4",
+   "3",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A triple bond is one sigma plus two pi bonds, so the molecule holds 2 pi bonds.",
   "topic_tag": "pi bonds"
  },
@@ -2774,12 +2774,12 @@
   "difficulty": "medium",
   "question": "How many pi bonds are there in a molecule of N2?",
   "options": [
+   "3",
    "4",
    "1",
-   "2",
-   "3"
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The nitrogen-nitrogen triple bond carries two pi bonds beside its sigma bond.",
   "topic_tag": "pi bonds"
  },
@@ -2790,12 +2790,12 @@
   "difficulty": "medium",
   "question": "A molecule has 10 bonding and 6 antibonding electrons. What is the bond order?",
   "options": [
-   "16",
    "20",
-   "2",
-   "40"
+   "16",
+   "40",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Bond order is half the difference: (10 - 6)/2 = 2.",
   "topic_tag": "bond order"
  },
@@ -2806,10 +2806,10 @@
   "difficulty": "medium",
   "question": "With 8 electrons in bonding orbitals and 4 in antibonding orbitals, what bond order results?",
   "options": [
-   "4",
-   "2",
    "6",
-   "12"
+   "2",
+   "12",
+   "4"
   ],
   "answer_index": 1,
   "explanation": "Bond order is half the difference: (8 - 4)/2 = 2.",
@@ -2822,9 +2822,9 @@
   "difficulty": "medium",
   "question": "Find the bond order of a species holding 10 bonding and 5 antibonding electrons?",
   "options": [
-   "7.5",
    "0.25",
    "1.25",
+   "7.5",
    "2.5"
   ],
   "answer_index": 3,
@@ -2838,10 +2838,10 @@
   "difficulty": "medium",
   "question": "A central atom has 4 electron domains around it. What is its hybridization?",
   "options": [
-   "sp3d",
+   "sp2",
    "sp",
    "sp3",
-   "sp2"
+   "sp3d"
   ],
   "answer_index": 2,
   "explanation": "Four domains mix one s and three p orbitals, which gives sp3.",
@@ -2855,9 +2855,9 @@
   "question": "A central atom carries 3 electron domains. What hybridization does it use?",
   "options": [
    "sp2",
-   "sp",
    "sp3d",
-   "sp3"
+   "sp3",
+   "sp"
   ],
   "answer_index": 0,
   "explanation": "Three domains mix one s and two p orbitals, which gives sp2.",
@@ -2870,12 +2870,12 @@
   "difficulty": "medium",
   "question": "How is a central atom with 2 electron domains hybridized?",
   "options": [
-   "sp3",
-   "sp",
+   "sp2",
    "sp3d",
-   "sp2"
+   "sp3",
+   "sp"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Two domains mix one s and one p orbital, which gives sp.",
   "topic_tag": "hybridization"
  },
@@ -2918,12 +2918,12 @@
   "difficulty": "medium",
   "question": "How many electrons are shared in the bonds of one NH3 molecule?",
   "options": [
-   "3",
-   "8",
    "4",
-   "6"
+   "6",
+   "8",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Three single bonds each use a pair, so 3 times 2 = 6 bonding electrons.",
   "topic_tag": "bonding electrons"
  },
@@ -2951,8 +2951,8 @@
   "question": "How many bonding electrons does one molecule of CO2 hold?",
   "options": [
    "8",
-   "16",
    "4",
+   "16",
    "6"
   ],
   "answer_index": 0,
@@ -2967,11 +2967,11 @@
   "question": "Two bonded atoms differ in electronegativity by 1.0. What percentage ionic character does the bond have? Use 16(de) + 3.5(de)^2?",
   "options": [
    "9.75",
+   "19.5",
    "4.875",
-   "13.5",
-   "19.5"
+   "13.5"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Substitute the difference: 16(1) + 3.5(1)^2 = 19.5 percent.",
   "topic_tag": "ionic character"
  },
@@ -2982,12 +2982,12 @@
   "difficulty": "hard",
   "question": "A bond joins atoms whose electronegativities differ by 1.5. What ionic character, in percent, does the formula 16(de) + 3.5(de)^2 give?",
   "options": [
-   "31.88",
-   "22.88",
    "7.875",
-   "63.75"
+   "22.88",
+   "63.75",
+   "31.88"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Substitute the difference: 16(1.5) + 3.5(1.5)^2 = 31.88 percent.",
   "topic_tag": "ionic character"
  },
@@ -2998,10 +2998,10 @@
   "difficulty": "hard",
   "question": "What is the bond angle in CH4, in degrees?",
   "options": [
+   "90",
    "120",
-   "180",
    "109.5",
-   "90"
+   "180"
   ],
   "answer_index": 2,
   "explanation": "Four domains spread as far apart as possible in three dimensions, which gives the tetrahedral angle 109.5 degrees.",
@@ -3015,11 +3015,11 @@
   "question": "What is the bond angle in CO2, in degrees?",
   "options": [
    "90",
-   "109.5",
    "180",
+   "109.5",
    "120"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The carbon has two domains with no lone pairs, so the molecule is linear at 180 degrees.",
   "topic_tag": "bond angles"
  },
@@ -3030,12 +3030,12 @@
   "difficulty": "hard",
   "question": "What is the bond angle in NH3, in degrees?",
   "options": [
-   "120",
+   "107",
    "90",
-   "109.5",
-   "107"
+   "120",
+   "109.5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Three bonds plus one lone pair squeeze the tetrahedral angle from 109.5 down to about 107 degrees.",
   "topic_tag": "bond angles"
  },
@@ -3047,11 +3047,11 @@
   "question": "What is the steric number of the central atom in H2O?",
   "options": [
    "2",
-   "4",
+   "5",
    "3",
-   "5"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Oxygen carries two bonded hydrogens and two lone pairs, so 2 + 2 = 4 domains.",
   "topic_tag": "steric number"
  },
@@ -3062,12 +3062,12 @@
   "difficulty": "hard",
   "question": "What is the steric number of the central atom in BF3?",
   "options": [
-   "2",
-   "3",
    "5",
-   "4"
+   "2",
+   "4",
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Boron carries three bonded fluorines and no lone pairs, so the steric number is 3.",
   "topic_tag": "steric number"
  },
@@ -3078,12 +3078,12 @@
   "difficulty": "hard",
   "question": "How many unpaired electrons does O2 have in molecular orbital theory?",
   "options": [
-   "0",
-   "2",
+   "1",
    "4",
-   "1"
+   "2",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The two highest electrons sit singly in the two pi-star orbitals, so O2 has 2 unpaired electrons.",
   "topic_tag": "molecular orbitals"
  },
@@ -3094,12 +3094,12 @@
   "difficulty": "hard",
   "question": "How many unpaired electrons does N2 carry in molecular orbital theory?",
   "options": [
-   "0",
    "3",
    "2",
+   "0",
    "1"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The ten valence electrons of N2 fill the bonding orbitals in pairs, leaving 0 unpaired electrons.",
   "topic_tag": "molecular orbitals"
  },
@@ -3126,12 +3126,12 @@
   "difficulty": "easy",
   "question": "Two bonded atoms have electronegativities 2.0 and 2.4. What difference separates them?",
   "options": [
-   "0.02",
    "0.4",
    "0.04",
+   "0.02",
    "0.08"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Subtract the smaller value from the larger: 2.4 - 2 = 0.4.",
   "topic_tag": "electronegativity"
  },
@@ -3142,12 +3142,12 @@
   "difficulty": "easy",
   "question": "An atom has 6 valence electrons, 2 non-bonding electrons and 3 bonds. What is its formal charge?",
   "options": [
-   "7",
    "2",
    "1",
-   "10"
+   "10",
+   "7"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Formal charge is valence minus non-bonding minus half the bonding electrons: 6 - 2 - 3 = 1.",
   "topic_tag": "formal charge"
  },
@@ -3159,9 +3159,9 @@
   "question": "Find the formal charge of an atom that brings 5 valence electrons, keeps 0 non-bonding electrons and forms 3 bonds?",
   "options": [
    "2",
-   "8",
+   "20",
    "40",
-   "20"
+   "8"
   ],
   "answer_index": 0,
   "explanation": "Formal charge is valence minus non-bonding minus half the bonding electrons: 5 - 0 - 3 = 2.",
@@ -3207,11 +3207,11 @@
   "question": "2 mol of a reactant with coefficient 2 reacts completely. How many moles of product with coefficient 4 form?",
   "options": [
    "40",
-   "4",
    "16",
+   "4",
    "12"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The mole ratio is 4/2, so 2 mol times that ratio gives 4 mol.",
   "topic_tag": "mole ratio"
  },
@@ -3222,12 +3222,12 @@
   "difficulty": "easy",
   "question": "A reactant of coefficient 1 is fed 3 mol and burns completely. How many moles of a product of coefficient 2 come out?",
   "options": [
-   "9",
    "6",
-   "3",
-   "12"
+   "9",
+   "12",
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The mole ratio is 2/1, so 3 mol times that ratio gives 6 mol.",
   "topic_tag": "mole ratio"
  },
@@ -3238,12 +3238,12 @@
   "difficulty": "easy",
   "question": "With 4 mol of a substance of coefficient 1 reacting fully, how many moles of product of coefficient 3 are produced?",
   "options": [
-   "24",
-   "12",
+   "1.2",
    "120",
-   "1.2"
+   "24",
+   "12"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The mole ratio is 3/1, so 4 mol times that ratio gives 12 mol.",
   "topic_tag": "mole ratio"
  },
@@ -3270,12 +3270,12 @@
   "difficulty": "easy",
   "question": "11.2 L of a gas is measured at standard conditions. How many moles is that? Take the molar volume as 22.4 L/mol?",
   "options": [
+   "0.25",
    "0.5",
-   "0.05",
    "0.75",
-   "0.25"
+   "0.05"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "At standard conditions one mole fills 22.4 L, so 11.2 L divided by 22.4 = 0.5 mol.",
   "topic_tag": "molar volume"
  },
@@ -3286,12 +3286,12 @@
   "difficulty": "easy",
   "question": "Find the moles in 5.6 L of gas at STP. Take the molar volume as 22.4 L/mol?",
   "options": [
-   "0.75",
-   "0.25",
+   "1.25",
    "0.125",
-   "1.25"
+   "0.75",
+   "0.25"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "At standard conditions one mole fills 22.4 L, so 5.6 L divided by 22.4 = 0.25 mol.",
   "topic_tag": "molar volume"
  },
@@ -3318,12 +3318,12 @@
   "difficulty": "easy",
   "question": "0.5 mol of gas is collected at STP. What volume does it fill? Take the molar volume as 22.4 L/mol?",
   "options": [
-   "11.2",
-   "22.4",
+   "33.6",
    "1.12",
-   "33.6"
+   "11.2",
+   "22.4"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Multiply the moles by 22.4 L/mol: 0.5 times 22.4 = 11.2 L.",
   "topic_tag": "gas volume"
  },
@@ -3334,12 +3334,12 @@
   "difficulty": "easy",
   "question": "How many litres do 3 mol of gas take up at standard conditions? Take the molar volume as 22.4 L/mol?",
   "options": [
-   "67.2",
    "6.72",
+   "67.2",
    "201.6",
    "134.4"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Multiply the moles by 22.4 L/mol: 3 times 22.4 = 67.2 L.",
   "topic_tag": "gas volume"
  },
@@ -3350,12 +3350,12 @@
   "difficulty": "easy",
   "question": "A reaction produces 2 mol of a product of molar mass 18 g/mol. What mass of product is collected?",
   "options": [
-   "3.6",
    "36",
+   "3.6",
    "360",
    "20"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Multiply the moles by the molar mass: 2 mol times 18 g/mol = 36 g.",
   "topic_tag": "product mass"
  },
@@ -3367,11 +3367,11 @@
   "question": "0.5 mol of a product of molar mass 44 g/mol leaves the reactor. How many grams is that?",
   "options": [
    "5.5",
-   "2.2",
    "220",
-   "22"
+   "22",
+   "2.2"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Multiply the moles by the molar mass: 0.5 mol times 44 g/mol = 22 g.",
   "topic_tag": "product mass"
  },
@@ -3383,11 +3383,11 @@
   "question": "What is the mass of 3 mol of a product whose molar mass is 58.5 g/mol?",
   "options": [
    "17.55",
-   "526.5",
    "87.75",
-   "175.5"
+   "175.5",
+   "526.5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Multiply the moles by the molar mass: 3 mol times 58.5 g/mol = 175.5 g.",
   "topic_tag": "product mass"
  },
@@ -3398,12 +3398,12 @@
   "difficulty": "medium",
   "question": "4 mol of A (coefficient 2) is mixed with 3 mol of B (coefficient 1). Which reactant limits the reaction?",
   "options": [
+   "reactant A",
    "both at once",
    "neither one",
-   "reactant A",
    "reactant B"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A gives 4/2 = 2 runs of the reaction and B gives 3/1 = 3, so A runs out first.",
   "topic_tag": "limiting reactant"
  },
@@ -3415,11 +3415,11 @@
   "question": "A vessel holds 3 mol of A (coefficient 1) and 5 mol of B (coefficient 2). Which of the two runs out first?",
   "options": [
    "both at once",
-   "reactant B",
    "neither one",
-   "reactant A"
+   "reactant A",
+   "reactant B"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A gives 3/1 = 3 runs and B gives 5/2 = 2.5, so B is used up first.",
   "topic_tag": "limiting reactant"
  },
@@ -3430,12 +3430,12 @@
   "difficulty": "medium",
   "question": "Each run of a reaction consumes 2 mol of A and 1 mol of B. Starting from 5 mol of A and 4 mol of B, which reactant is used up first?",
   "options": [
+   "reactant A",
    "both at once",
    "reactant B",
-   "neither one",
-   "reactant A"
+   "neither one"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A gives 5/2 = 2.5 runs while B gives 4/1 = 4, so A is exhausted first.",
   "topic_tag": "limiting reactant"
  },
@@ -3446,12 +3446,12 @@
   "difficulty": "medium",
   "question": "A mixture of 4 mol of A (coefficient 2) and 2 mol of B (coefficient 1) reacts to completion. Which reactant is used up first?",
   "options": [
-   "both at once",
    "reactant A",
    "reactant B",
-   "neither one"
+   "neither one",
+   "both at once"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A gives 4/2 = 2 runs and B gives 2/1 = 2 runs, so the two run out together.",
   "topic_tag": "limiting reactant"
  },
@@ -3463,9 +3463,9 @@
   "question": "4 mol of A (coefficient 2) reacts with 3 mol of B (coefficient 1). How many moles of product with coefficient 1 form?",
   "options": [
    "2",
+   "20",
    "10",
-   "40",
-   "20"
+   "40"
   ],
   "answer_index": 0,
   "explanation": "The quotients are 2 and 3, so the smaller one sets the product: it times 1 gives 2 mol.",
@@ -3479,11 +3479,11 @@
   "question": "A mixture of 6 mol of A (coefficient 3) and 1 mol of B (coefficient 1) reacts fully. How many moles of a product of coefficient 1 are produced?",
   "options": [
    "4",
-   "1",
+   "2",
    "10",
-   "2"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The quotients are 2 and 1, so the smaller one sets the product: it times 1 gives 1 mol.",
   "topic_tag": "product moles"
  },
@@ -3494,12 +3494,12 @@
   "difficulty": "medium",
   "question": "3 mol of A (coefficient 1) meets 4 mol of B (coefficient 2). How many moles of product of coefficient 1 can form?",
   "options": [
-   "20",
-   "40",
    "2",
-   "3"
+   "40",
+   "3",
+   "20"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The quotients are 3 and 2, so the smaller one sets the product: it times 1 gives 2 mol.",
   "topic_tag": "product moles"
  },
@@ -3510,12 +3510,12 @@
   "difficulty": "medium",
   "question": "A reaction gives 18 g of product while the calculation predicts 20 g. What is the percentage yield?",
   "options": [
-   "18",
    "45",
-   "90",
-   "10"
+   "10",
+   "18",
+   "90"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The yield is 18 divided by 20, times 100 = 90 percent.",
   "topic_tag": "percentage yield"
  },
@@ -3526,9 +3526,9 @@
   "difficulty": "medium",
   "question": "The theoretical mass of product is 20 g but only 15 g is collected. What percentage yield is that?",
   "options": [
-   "150",
-   "15",
    "25",
+   "15",
+   "150",
    "75"
   ],
   "answer_index": 3,
@@ -3542,12 +3542,12 @@
   "difficulty": "medium",
   "question": "A synthesis should give 5 g and delivers 4.5 g. What is the percentage yield?",
   "options": [
-   "90",
    "900",
-   "10",
-   "180"
+   "180",
+   "90",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The yield is 4.5 divided by 5, times 100 = 90 percent.",
   "topic_tag": "percentage yield"
  },
@@ -3558,12 +3558,12 @@
   "difficulty": "medium",
   "question": "36 g of a reactant of molar mass 18 reacts completely. What mass of product of molar mass 32 forms if the mole ratio is 1/1?",
   "options": [
-   "64",
    "32",
+   "64",
    "96",
    "16"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "36 g is 2 mol of reactant, the ratio turns that into 2 mol of product, and times 32 g/mol that is 64 g.",
   "topic_tag": "mass to mass"
  },
@@ -3575,9 +3575,9 @@
   "question": "A reaction consumes 98 g of a reactant of molar mass 98 and turns it into a product of molar mass 44 with the ratio 1/1. What mass of product forms?",
   "options": [
    "44",
-   "440",
+   "22",
    "88",
-   "22"
+   "440"
   ],
   "answer_index": 0,
   "explanation": "98 g is 1 mol of reactant, the ratio turns that into 1 mol of product, and times 44 g/mol that is 44 g.",
@@ -3590,12 +3590,12 @@
   "difficulty": "medium",
   "question": "24 g of reactant of molar mass 24 goes to completion. How many grams of product of molar mass 28 appear, given the ratio 1/1?",
   "options": [
-   "56",
-   "28",
    "280",
-   "2.8"
+   "2.8",
+   "28",
+   "56"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "24 g is 1 mol of reactant, the ratio turns that into 1 mol of product, and times 28 g/mol that is 28 g.",
   "topic_tag": "mass to mass"
  },
@@ -3622,8 +3622,8 @@
   "difficulty": "medium",
   "question": "A is fed 3 mol (coefficient 1) and B is fed 8 mol (coefficient 2). How much of the excess reactant survives?",
   "options": [
-   "5",
    "3",
+   "5",
    "20",
    "2"
   ],
@@ -3654,12 +3654,12 @@
   "difficulty": "hard",
   "question": "Two feeds are charged: 12 g of A (molar mass 12, coefficient 1) and 8 g of B (molar mass 16, coefficient 2). How many grams of product of molar mass 28 can the reaction deliver?",
   "options": [
-   "8",
    "7",
-   "6",
-   "28"
+   "8",
+   "28",
+   "6"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A gives 1 and B gives 0.25, so B limits and that quotient times 28 g/mol is 7 g.",
   "topic_tag": "limiting reactant"
  },
@@ -3671,11 +3671,11 @@
   "question": "10 g of a reactant of molar mass 100 should give 44 g/mol of product in a 1:1 ratio, but only 3.96 g forms. What is the percentage yield?",
   "options": [
    "270",
-   "180",
    "90",
+   "180",
    "900"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The route predicts 4.4 g and 3.96 g forms, so 3.96/4.4 times 100 = 90 percent.",
   "topic_tag": "percentage yield"
  },
@@ -3686,12 +3686,12 @@
   "difficulty": "hard",
   "question": "From 25 g of a reactant of molar mass 50 the calculation predicts 22 g of product, and 11 g is obtained. What percentage yield is that?",
   "options": [
-   "25",
    "10",
+   "50",
    "75",
-   "50"
+   "25"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The route predicts 22 g and 11 g forms, so 11/22 times 100 = 50 percent.",
   "topic_tag": "percentage yield"
  },
@@ -3702,12 +3702,12 @@
   "difficulty": "hard",
   "question": "8 g of A (molar mass 16, coefficient 1) is mixed with 6 g of B (molar mass 2, coefficient 2). Which reactant is limiting?",
   "options": [
-   "reactant A",
-   "neither one",
    "reactant B",
-   "both at once"
+   "both at once",
+   "neither one",
+   "reactant A"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A gives 8/16 = 0.5 mol over its coefficient 1, which is 0.5, while B gives 3 mol over 2, which is 1.5, so A limits.",
   "topic_tag": "limiting reactant"
  },
@@ -3718,9 +3718,9 @@
   "difficulty": "hard",
   "question": "2 L of a 0.5 mol/L solution reacts with coefficient 2. How many moles of a product with coefficient 1 form?",
   "options": [
+   "0.25",
    "1.5",
    "0.05",
-   "0.25",
    "0.5"
   ],
   "answer_index": 3,
@@ -3734,10 +3734,10 @@
   "difficulty": "hard",
   "question": "A feed of 0.5 L at 0.4 mol/L takes part in a reaction of coefficient 1. How many moles of product of coefficient 2 result?",
   "options": [
-   "0.08",
    "0.12",
+   "0.04",
    "0.4",
-   "0.04"
+   "0.08"
   ],
   "answer_index": 2,
   "explanation": "The solution holds 0.2 mol of solute, and the ratio 2/1 turns that into 0.4 mol of product.",
@@ -3750,12 +3750,12 @@
   "difficulty": "easy",
   "question": "5 mol of a reactant with coefficient 2 reacts completely. How many moles of product with coefficient 1 form?",
   "options": [
-   "0.25",
    "2.5",
+   "1.25",
    "3.75",
-   "1.25"
+   "0.25"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The mole ratio is 1/2, so 5 mol times that ratio gives 2.5 mol.",
   "topic_tag": "mole ratio"
  },
@@ -3767,11 +3767,11 @@
   "question": "A reactant of coefficient 2 is fed 1.5 mol and burns completely. How many moles of a product of coefficient 3 come out?",
   "options": [
    "6.75",
-   "2.25",
+   "22.5",
    "1.125",
-   "22.5"
+   "2.25"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The mole ratio is 3/2, so 1.5 mol times that ratio gives 2.25 mol.",
   "topic_tag": "mole ratio"
  },
@@ -3783,11 +3783,11 @@
   "question": "What amount of gas, in moles, is 22.4 L at standard temperature and pressure? Take the molar volume as 22.4 L/mol?",
   "options": [
    "20",
-   "1",
    "10",
-   "2"
+   "2",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "At standard conditions one mole fills 22.4 L, so 22.4 L divided by 22.4 = 1 mol.",
   "topic_tag": "molar volume"
  },
@@ -3798,12 +3798,12 @@
   "difficulty": "easy",
   "question": "33.6 L of a gas is measured at standard conditions. How many moles is that? Take the molar volume as 22.4 L/mol?",
   "options": [
-   "2.25",
+   "1.5",
    "0.75",
    "0.15",
-   "1.5"
+   "2.25"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "At standard conditions one mole fills 22.4 L, so 33.6 L divided by 22.4 = 1.5 mol.",
   "topic_tag": "molar volume"
  },
@@ -3814,12 +3814,12 @@
   "difficulty": "easy",
   "question": "What volume does 1.5 mol of a gas occupy at standard temperature and pressure? Take the molar volume as 22.4 L/mol?",
   "options": [
+   "33.6",
    "100.8",
-   "235.2",
    "134.4",
-   "33.6"
+   "235.2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Multiply the moles by 22.4 L/mol: 1.5 times 22.4 = 33.6 L.",
   "topic_tag": "gas volume"
  },
@@ -3830,12 +3830,12 @@
   "difficulty": "easy",
   "question": "0.25 mol of gas is collected at STP. What volume does it fill? Take the molar volume as 22.4 L/mol?",
   "options": [
-   "5.6",
    "0.56",
+   "1.4",
    "2.8",
-   "1.4"
+   "5.6"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Multiply the moles by 22.4 L/mol: 0.25 times 22.4 = 5.6 L.",
   "topic_tag": "gas volume"
  },
@@ -3847,11 +3847,11 @@
   "question": "A reaction produces 0.25 mol of a product of molar mass 32 g/mol. What mass of product is collected?",
   "options": [
    "2",
-   "4",
    "16",
-   "8"
+   "8",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Multiply the moles by the molar mass: 0.25 mol times 32 g/mol = 8 g.",
   "topic_tag": "product mass"
  },
@@ -3862,12 +3862,12 @@
   "difficulty": "easy",
   "question": "1.5 mol of a product of molar mass 98 g/mol leaves the reactor. How many grams is that?",
   "options": [
-   "294",
    "99.5",
-   "147",
-   "14.7"
+   "294",
+   "14.7",
+   "147"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Multiply the moles by the molar mass: 1.5 mol times 98 g/mol = 147 g.",
   "topic_tag": "product mass"
  },
@@ -3878,10 +3878,10 @@
   "difficulty": "medium",
   "question": "2 mol of A (coefficient 2) is mixed with 3 mol of B (coefficient 2). Which reactant limits the reaction?",
   "options": [
+   "both at once",
    "reactant B",
-   "neither one",
    "reactant A",
-   "both at once"
+   "neither one"
   ],
   "answer_index": 2,
   "explanation": "A gives 2/2 = 1 run and B gives 3/2 = 1.5, so A limits the reaction.",
@@ -3894,10 +3894,10 @@
   "difficulty": "medium",
   "question": "Each run of a reaction consumes 1 mol of A and 3 mol of B. Starting from 4 mol of A and 12 mol of B, which reactant is used up first?",
   "options": [
-   "reactant A",
+   "reactant B",
    "neither one",
    "both at once",
-   "reactant B"
+   "reactant A"
   ],
   "answer_index": 2,
   "explanation": "A gives 4/1 = 4 runs and B gives 12/3 = 4 runs, so they are exhausted at the same point.",
@@ -3910,12 +3910,12 @@
   "difficulty": "medium",
   "question": "5 mol of A (coefficient 2) reacts with 3 mol of B (coefficient 1). How many moles of product with coefficient 2 form?",
   "options": [
-   "12",
-   "50",
+   "10",
    "5",
-   "10"
+   "50",
+   "12"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The quotients are 2.5 and 3, so the smaller one sets the product: it times 2 gives 5 mol.",
   "topic_tag": "product moles"
  },
@@ -3958,12 +3958,12 @@
   "difficulty": "hard",
   "question": "4 g of A (molar mass 4, coefficient 2) is mixed with 32 g of B (molar mass 32, coefficient 1). What mass of product of molar mass 44 forms?",
   "options": [
-   "220",
-   "2.2",
    "44",
-   "22"
+   "22",
+   "2.2",
+   "220"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A gives 0.5 and B gives 1, so A limits and that quotient times 44 g/mol is 22 g.",
   "topic_tag": "limiting reactant"
  },
@@ -3975,11 +3975,11 @@
   "question": "16 g of a reactant of molar mass 16 should give 44 g/mol of product in a 1:1 ratio, but only 30.8 g forms. What is the percentage yield?",
   "options": [
    "140",
-   "30",
    "35",
-   "70"
+   "70",
+   "30"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The route predicts 44 g and 30.8 g forms, so 30.8/44 times 100 = 70 percent.",
   "topic_tag": "percentage yield"
  },
@@ -3990,12 +3990,12 @@
   "difficulty": "hard",
   "question": "12 g of A (molar mass 12, coefficient 1) is mixed with 8 g of B (molar mass 16, coefficient 2). Which reactant is limiting?",
   "options": [
-   "reactant A",
    "both at once",
-   "neither one",
-   "reactant B"
+   "reactant B",
+   "reactant A",
+   "neither one"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A gives 1 mol over 1, which is 1, and B gives 0.5 mol over 2, which is 0.25, so B limits the reaction.",
   "topic_tag": "limiting reactant"
  },
@@ -4006,12 +4006,12 @@
   "difficulty": "easy",
   "question": "2 mol of solute is dissolved in 4 L of solution. What is the molarity?",
   "options": [
-   "1.5",
+   "0.5",
    "2.5",
-   "3.5",
-   "0.5"
+   "1.5",
+   "3.5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Molarity is moles over litres: 2 mol divided by 4 L = 0.5 mol/L.",
   "topic_tag": "molarity"
  },
@@ -4022,8 +4022,8 @@
   "difficulty": "easy",
   "question": "A solution holds 0.5 mol of solute in 2 L. What concentration, in mol/L, is that?",
   "options": [
-   "1.25",
    "0.025",
+   "1.25",
    "0.25",
    "0.75"
   ],
@@ -4038,12 +4038,12 @@
   "difficulty": "easy",
   "question": "Find the molarity when 3 mol of solute is made up to 1.5 L?",
   "options": [
-   "20",
+   "4",
    "40",
-   "2",
-   "4"
+   "20",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Molarity is moles over litres: 3 mol divided by 1.5 L = 2 mol/L.",
   "topic_tag": "molarity"
  },
@@ -4070,12 +4070,12 @@
   "difficulty": "easy",
   "question": "A bottle holds 0.25 L of a 2 mol/L solution. How many moles of solute does it contain?",
   "options": [
+   "2.25",
    "0.25",
    "1.5",
-   "0.5",
-   "2.25"
+   "0.5"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Multiply the concentration by the volume: 2 mol/L times 0.25 L = 0.5 mol.",
   "topic_tag": "moles from molarity"
  },
@@ -4086,8 +4086,8 @@
   "difficulty": "easy",
   "question": "Find the moles of solute in 0.5 L of solution of concentration 0.1 mol/L?",
   "options": [
-   "0.075",
    "0.005",
+   "0.075",
    "0.05",
    "0.025"
   ],
@@ -4102,12 +4102,12 @@
   "difficulty": "easy",
   "question": "100 mL of a 2 mol/L solution is diluted to 400 mL. What is the new concentration?",
   "options": [
-   "0.2",
    "0.25",
-   "0.5",
-   "0.05"
+   "0.2",
+   "0.05",
+   "0.5"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The portion holds 0.2 mol, and dividing that by 400 mL gives 0.5 mol/L.",
   "topic_tag": "dilution"
  },
@@ -4118,12 +4118,12 @@
   "difficulty": "easy",
   "question": "A 1 mol/L solution is measured out as 50 mL and made up to 250 mL. What concentration results?",
   "options": [
-   "0.15",
-   "0.05",
+   "0.2",
    "0.02",
-   "0.2"
+   "0.05",
+   "0.15"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The portion holds 0.05 mol, and dividing that by 250 mL gives 0.2 mol/L.",
   "topic_tag": "dilution"
  },
@@ -4134,12 +4134,12 @@
   "difficulty": "easy",
   "question": "Dilute 10 mL of 6 mol/L solution to a total of 60 mL. What is the final molarity?",
   "options": [
-   "2",
+   "1",
    "6",
-   "3",
-   "1"
+   "2",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The portion holds 0.06 mol, and dividing that by 60 mL gives 1 mol/L.",
   "topic_tag": "dilution"
  },
@@ -4150,12 +4150,12 @@
   "difficulty": "easy",
   "question": "5 g of solute is dissolved in a solution of total mass 100 g. What is the percentage concentration by mass?",
   "options": [
+   "10",
    "15",
    "5",
-   "50",
-   "10"
+   "50"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Percentage by mass is 5 g over 100 g, times 100 = 5 percent.",
   "topic_tag": "percentage concentration"
  },
@@ -4166,12 +4166,12 @@
   "difficulty": "easy",
   "question": "A solution of total mass 250 g contains 10 g of solute. What percentage by mass is that?",
   "options": [
-   "8",
    "2",
    "1",
-   "4"
+   "4",
+   "8"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Percentage by mass is 10 g over 250 g, times 100 = 4 percent.",
   "topic_tag": "percentage concentration"
  },
@@ -4182,12 +4182,12 @@
   "difficulty": "easy",
   "question": "Find the mass percentage of a solution holding 2 g of solute in 50 g of solution?",
   "options": [
+   "8",
    "40",
    "2",
-   "4",
-   "8"
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Percentage by mass is 2 g over 50 g, times 100 = 4 percent.",
   "topic_tag": "percentage concentration"
  },
@@ -4198,12 +4198,12 @@
   "difficulty": "medium",
   "question": "What volume of a 2 mol/L solution contains 2 mol of solute?",
   "options": [
+   "2",
    "1",
    "4",
-   "3",
-   "2"
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Volume is moles over concentration: 2 mol divided by 2 mol/L = 1 L.",
   "topic_tag": "molarity"
  },
@@ -4214,8 +4214,8 @@
   "difficulty": "medium",
   "question": "2 mol of solute is needed from a 0.5 mol/L stock. What volume must be measured?",
   "options": [
-   "1",
    "8",
+   "1",
    "40",
    "4"
   ],
@@ -4246,12 +4246,12 @@
   "difficulty": "medium",
   "question": "200 mL of a 1 mol/L solution is mixed with 100 mL of a 2 mol/L solution of the same solute. What is the final concentration?",
   "options": [
-   "5.333",
-   "13.33",
    "2.667",
-   "1.333"
+   "1.333",
+   "5.333",
+   "13.33"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The portions hold 0.2 and 0.2 mol, and their sum over 300 mL gives 1.333 mol/L.",
   "topic_tag": "mixing solutions"
  },
@@ -4278,12 +4278,12 @@
   "difficulty": "medium",
   "question": "Mix 100 mL of 2 mol/L with 400 mL of 0.5 mol/L solution. What is the concentration of the result?",
   "options": [
-   "0.08",
    "0.8",
-   "1.25",
-   "0.4"
+   "0.08",
+   "0.4",
+   "1.25"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The portions hold 0.2 and 0.2 mol, and their sum over 500 mL gives 0.8 mol/L.",
   "topic_tag": "mixing solutions"
  },
@@ -4294,8 +4294,8 @@
   "difficulty": "medium",
   "question": "2 mol of solute is dissolved in 4 kg of solvent. What is the molality?",
   "options": [
-   "1.5",
    "3.5",
+   "1.5",
    "0.5",
    "2.5"
   ],
@@ -4310,12 +4310,12 @@
   "difficulty": "medium",
   "question": "A solution carries 0.5 mol of solute in 2 kg of solvent. What molality does that give?",
   "options": [
-   "0.25",
+   "1.25",
    "0.75",
    "0.025",
-   "1.25"
+   "0.25"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Molality is moles of solute per kilogram of solvent: 0.5/2 = 0.25 mol/kg.",
   "topic_tag": "molality"
  },
@@ -4327,11 +4327,11 @@
   "question": "Find the molality when 3 mol of solute sits in 1.5 kg of solvent?",
   "options": [
    "20",
-   "40",
    "4",
-   "2"
+   "2",
+   "40"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Molality is moles of solute per kilogram of solvent: 3/1.5 = 2 mol/kg.",
   "topic_tag": "molality"
  },
@@ -4342,12 +4342,12 @@
   "difficulty": "medium",
   "question": "A mixture contains 1 mol of one component and 3 mol of another. What is the mole fraction of the first?",
   "options": [
-   "1.75",
-   "0.25",
+   "0.75",
    "1.25",
-   "0.75"
+   "1.75",
+   "0.25"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The mole fraction is 1 over the total 4 = 0.25.",
   "topic_tag": "mole fraction"
  },
@@ -4358,12 +4358,12 @@
   "difficulty": "medium",
   "question": "Two components are mixed, 2 mol of the first and 2 mol of the second. What is the mole fraction of the first?",
   "options": [
-   "2.5",
    "0.25",
-   "0.5",
-   "1.5"
+   "1.5",
+   "2.5",
+   "0.5"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The mole fraction is 2 over the total 4 = 0.5.",
   "topic_tag": "mole fraction"
  },
@@ -4374,12 +4374,12 @@
   "difficulty": "medium",
   "question": "Find the mole fraction of the first component in a mixture of 1 mol and 4 mol?",
   "options": [
+   "0.02",
    "0.2",
    "0.25",
-   "0.02",
    "0.4"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The mole fraction is 1 over the total 5 = 0.2.",
   "topic_tag": "mole fraction"
  },
@@ -4422,12 +4422,12 @@
   "difficulty": "medium",
   "question": "A solution is 5 percent solute by mass, has density 1.05 g/mL and the solute weighs 98 g/mol. What molarity does that give?",
   "options": [
-   "0.2679",
-   "0.05102",
    "0.5357",
-   "0.05357"
+   "0.05102",
+   "0.05357",
+   "0.2679"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "One litre weighs 1050 g and holds 52.5 g of solute, which is 52.5/98 = 0.5357 mol/L.",
   "topic_tag": "molarity from density"
  },
@@ -4454,12 +4454,12 @@
   "difficulty": "hard",
   "question": "A solution is 2 mol/kg in a solvent whose ebullioscopic constant is 0.52 K kg/mol. How much does the boiling point rise?",
   "options": [
+   "0.26",
    "1.04",
-   "0.104",
    "0.52",
-   "0.26"
+   "0.104"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The elevation is the constant times the molality: 0.52 times 2 = 1.04 K.",
   "topic_tag": "colligative properties"
  },
@@ -4470,12 +4470,12 @@
   "difficulty": "hard",
   "question": "An aqueous solution contains 100 ppm of a solute of molar mass 40 g/mol. What is its molarity?",
   "options": [
-   "0.00125",
-   "0.00025",
    "0.00375",
-   "0.0025"
+   "0.00025",
+   "0.0025",
+   "0.00125"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "100 ppm means 0.1 g of solute per litre, and dividing by 40 g/mol gives 0.0025 mol/L.",
   "topic_tag": "ppm"
  },
@@ -4486,9 +4486,9 @@
   "difficulty": "hard",
   "question": "A water sample carries 200 ppm of a substance of molar mass 58.5 g/mol. What molarity is that?",
   "options": [
-   "0.005128",
-   "0.001709",
    "0.006838",
+   "0.001709",
+   "0.005128",
    "0.003419"
   ],
   "answer_index": 3,
@@ -4503,11 +4503,11 @@
   "question": "What mass of solute of molar mass 40 g/mol is needed to make 2 L of a 0.5 mol/L solution?",
   "options": [
    "400",
-   "40",
    "20",
-   "80"
+   "80",
+   "40"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The solution needs 1 mol, and 1 times 40 g/mol = 40 g.",
   "topic_tag": "molarity"
  },
@@ -4518,12 +4518,12 @@
   "difficulty": "hard",
   "question": "How many grams of a solute of molar mass 58.5 g/mol must be weighed to prepare 1 L of 1 mol/L solution?",
   "options": [
-   "58.5",
-   "5.85",
    "29.25",
-   "175.5"
+   "58.5",
+   "175.5",
+   "5.85"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The solution needs 1 mol, and 1 times 58.5 g/mol = 58.5 g.",
   "topic_tag": "molarity"
  },
@@ -4534,12 +4534,12 @@
   "difficulty": "hard",
   "question": "25 mL of a 0.1 mol/L acid is titrated with 25 mL of a 0.1 mol/L base. How many moles of acid were neutralised per mole of base used?",
   "options": [
-   "10",
    "1",
+   "10",
    "20",
    "0.5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The acid supplies 2.5 mmol and the base 2.5 mmol, so the ratio is 1.",
   "topic_tag": "titration"
  },
@@ -4550,12 +4550,12 @@
   "difficulty": "hard",
   "question": "An acid of 0.2 mol/L is delivered as 10 mL and exactly neutralised by 20 mL of 0.1 mol/L base. What ratio of acid moles to base moles does that show?",
   "options": [
-   "4",
-   "2",
    "1",
-   "3"
+   "4",
+   "3",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The acid supplies 2 mmol and the base 2 mmol, so the ratio is 1.",
   "topic_tag": "titration"
  },
@@ -4566,12 +4566,12 @@
   "difficulty": "easy",
   "question": "0.25 mol of solute is dissolved in 0.5 L of solution. What is the molarity?",
   "options": [
-   "0.05",
+   "0.25",
    "0.75",
-   "0.5",
-   "0.25"
+   "0.05",
+   "0.5"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Molarity is moles over litres: 0.25 mol divided by 0.5 L = 0.5 mol/L.",
   "topic_tag": "molarity"
  },
@@ -4582,12 +4582,12 @@
   "difficulty": "easy",
   "question": "A solution holds 4 mol of solute in 2 L. What concentration, in mol/L, is that?",
   "options": [
-   "2",
-   "1",
    "4",
-   "8"
+   "8",
+   "1",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Molarity is moles over litres: 4 mol divided by 2 L = 2 mol/L.",
   "topic_tag": "molarity"
  },
@@ -4615,9 +4615,9 @@
   "question": "A bottle holds 5 L of a 0.2 mol/L solution. How many moles of solute does it contain?",
   "options": [
    "10",
-   "3",
+   "2",
    "1",
-   "2"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "Multiply the concentration by the volume: 0.2 mol/L times 5 L = 1 mol.",
@@ -4630,10 +4630,10 @@
   "difficulty": "easy",
   "question": "20 mL of a 0.5 mol/L solution is diluted to 100 mL. What is the new concentration?",
   "options": [
-   "0.2",
+   "0.01",
    "0.1",
-   "0.5",
-   "0.01"
+   "0.2",
+   "0.5"
   ],
   "answer_index": 1,
   "explanation": "The portion holds 0.01 mol, and dividing that by 100 mL gives 0.1 mol/L.",
@@ -4647,11 +4647,11 @@
   "question": "A 4 mol/L solution is measured out as 25 mL and made up to 100 mL. What concentration results?",
   "options": [
    "10",
-   "1",
+   "4",
    "16",
-   "4"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The portion holds 0.1 mol, and dividing that by 100 mL gives 1 mol/L.",
   "topic_tag": "dilution"
  },
@@ -4662,12 +4662,12 @@
   "difficulty": "easy",
   "question": "25 g of solute is dissolved in a solution of total mass 500 g. What is the percentage concentration by mass?",
   "options": [
-   "1",
-   "50",
    "10",
-   "5"
+   "50",
+   "5",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Percentage by mass is 25 g over 500 g, times 100 = 5 percent.",
   "topic_tag": "percentage concentration"
  },
@@ -4678,10 +4678,10 @@
   "difficulty": "easy",
   "question": "A solution of total mass 300 g contains 12 g of solute. What percentage by mass is that?",
   "options": [
-   "12",
+   "16",
    "4",
    "40",
-   "16"
+   "12"
   ],
   "answer_index": 1,
   "explanation": "Percentage by mass is 12 g over 300 g, times 100 = 4 percent.",
@@ -4694,12 +4694,12 @@
   "difficulty": "medium",
   "question": "What volume of a 0.25 mol/L solution contains 0.5 mol of solute?",
   "options": [
-   "2",
-   "40",
+   "20",
    "10",
-   "20"
+   "40",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Volume is moles over concentration: 0.5 mol divided by 0.25 mol/L = 2 L.",
   "topic_tag": "molarity"
  },
@@ -4710,10 +4710,10 @@
   "difficulty": "medium",
   "question": "50 mL of a 0.2 mol/L solution is mixed with 50 mL of a 1 mol/L solution of the same solute. What is the final concentration?",
   "options": [
-   "0.03",
-   "0.6",
    "0.15",
-   "0.06"
+   "0.6",
+   "0.06",
+   "0.03"
   ],
   "answer_index": 1,
   "explanation": "The portions hold 0.01 and 0.05 mol, and their sum over 100 mL gives 0.6 mol/L.",
@@ -4727,9 +4727,9 @@
   "question": "1 mol of solute is dissolved in 0.5 kg of solvent. What is the molality?",
   "options": [
    "2",
-   "20",
    "10",
-   "40"
+   "40",
+   "20"
   ],
   "answer_index": 0,
   "explanation": "Molality is moles of solute per kilogram of solvent: 1/0.5 = 2 mol/kg.",
@@ -4742,12 +4742,12 @@
   "difficulty": "medium",
   "question": "A mixture contains 3 mol of one component and 2 mol of another. What is the mole fraction of the first?",
   "options": [
-   "0.03",
    "0.6",
    "0.15",
-   "0.06"
+   "0.06",
+   "0.03"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The mole fraction is 3 over the total 5 = 0.6.",
   "topic_tag": "mole fraction"
  },
@@ -4759,8 +4759,8 @@
   "question": "A solution of density 1.2 g/mL contains 37 percent solute by mass, and the solute has molar mass 36.5 g/mol. What is the molarity?",
   "options": [
    "1.216",
-   "1.014",
    "121.6",
+   "1.014",
    "12.16"
   ],
   "answer_index": 3,
@@ -4774,12 +4774,12 @@
   "difficulty": "hard",
   "question": "What is the boiling point elevation of a solution of molality 0.5 mol/kg in a solvent of ebullioscopic constant 1.86 K kg/mol?",
   "options": [
-   "0.465",
+   "0.93",
    "0.093",
-   "3.72",
-   "0.93"
+   "0.465",
+   "3.72"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The elevation is the constant times the molality: 1.86 times 0.5 = 0.93 K.",
   "topic_tag": "colligative properties"
  },
@@ -4790,12 +4790,12 @@
   "difficulty": "hard",
   "question": "20 mL of a 0.1 mol/L acid is titrated with 40 mL of a 0.1 mol/L base. How many moles of acid were neutralised per mole of base used?",
   "options": [
-   "0.5",
-   "2.5",
    "1.5",
+   "2.5",
+   "0.5",
    "0.25"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The acid supplies 2 mmol and the base 4 mmol, so the ratio is 0.5.",
   "topic_tag": "titration"
  },
@@ -4822,12 +4822,12 @@
   "difficulty": "easy",
   "question": "A fixed amount of gas sits at 1 atm in 6 L. It is allowed to expand to 3 L at constant temperature. What pressure results?",
   "options": [
-   "40",
    "2",
    "20",
+   "40",
    "18"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "PV is fixed, so 1 times 6 divided by 3 = 2 atm.",
   "topic_tag": "boyle law"
  },
@@ -4839,11 +4839,11 @@
   "question": "Compress or expand 2 L of gas at 3 atm to 6 L at fixed temperature. What pressure do you reach?",
   "options": [
    "5",
-   "9",
    "1",
+   "9",
    "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "PV is fixed, so 3 times 2 divided by 6 = 1 atm.",
   "topic_tag": "boyle law"
  },
@@ -4854,8 +4854,8 @@
   "difficulty": "easy",
   "question": "A gas occupies 2 L at 300 K at constant pressure. What volume does it occupy at 450 K?",
   "options": [
-   "30",
    "60",
+   "30",
    "3",
    "12"
   ],
@@ -4871,11 +4871,11 @@
   "question": "5 L of gas is warmed or cooled from 400 K to 200 K at fixed pressure. What volume does it take?",
   "options": [
    "5.5",
-   "0.5",
    "2.5",
+   "0.5",
    "7.5"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "V/T is fixed, so 5 times 200 over 400 = 2.5 L.",
   "topic_tag": "charles law"
  },
@@ -4887,11 +4887,11 @@
   "question": "At constant pressure, 1 L of gas at 250 K is brought to 500 K. What is the new volume?",
   "options": [
    "3",
-   "2",
    "20",
+   "2",
    "4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "V/T is fixed, so 1 times 500 over 250 = 2 L.",
   "topic_tag": "charles law"
  },
@@ -4904,8 +4904,8 @@
   "options": [
    "700",
    "200",
-   "100",
-   "400"
+   "400",
+   "100"
   ],
   "answer_index": 1,
   "explanation": "At fixed volume P/T is fixed, so 100 times 600 over 300 = 200 kPa.",
@@ -4918,12 +4918,12 @@
   "difficulty": "easy",
   "question": "Gas sealed in a rigid container sits at 2 kPa and 250 K. It is warmed to 500 K. What pressure appears?",
   "options": [
+   "40",
    "4",
    "8",
-   "40",
    "1"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "At fixed volume P/T is fixed, so 2 times 500 over 250 = 4 kPa.",
   "topic_tag": "gas pressure"
  },
@@ -4934,12 +4934,12 @@
   "difficulty": "easy",
   "question": "At constant volume 150 kPa of gas at 300 K reaches 400 K. What pressure does it now exert?",
   "options": [
+   "200",
    "550",
    "4000",
-   "200",
    "2000"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "At fixed volume P/T is fixed, so 150 times 400 over 300 = 200 kPa.",
   "topic_tag": "gas pressure"
  },
@@ -4950,12 +4950,12 @@
   "difficulty": "easy",
   "question": "What volume does 1 mol of an ideal gas occupy at 273 K and 1 atm? Take R = 0.0821 L atm/(mol K)?",
   "options": [
-   "22.41",
    "44.83",
-   "11.21",
-   "224.1"
+   "224.1",
+   "22.41",
+   "11.21"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "From PV = nRT the volume is 1 times 0.0821 times 273 over 1 = 22.41 L.",
   "topic_tag": "ideal gas"
  },
@@ -4966,12 +4966,12 @@
   "difficulty": "easy",
   "question": "2 mol of ideal gas is held at 273 K under 1 atm. What volume does it fill? Take R = 0.0821 L atm/(mol K)?",
   "options": [
-   "44.83",
    "22.41",
-   "89.65",
-   "448.3"
+   "448.3",
+   "44.83",
+   "89.65"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "From PV = nRT the volume is 2 times 0.0821 times 273 over 1 = 44.83 L.",
   "topic_tag": "ideal gas"
  },
@@ -4982,12 +4982,12 @@
   "difficulty": "easy",
   "question": "Find the volume of 0.5 mol of ideal gas at 273 K and 1 atm. Take R = 0.0821 L atm/(mol K)?",
   "options": [
-   "22.41",
-   "11.21",
    "5.603",
-   "136.5"
+   "22.41",
+   "136.5",
+   "11.21"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "From PV = nRT the volume is 0.5 times 0.0821 times 273 over 1 = 11.21 L.",
   "topic_tag": "ideal gas"
  },
@@ -4998,12 +4998,12 @@
   "difficulty": "medium",
   "question": "What is the density of a gas of molar mass 44 g/mol at 1 atm and 273 K? Take R = 0.0821 L atm/(mol K)?",
   "options": [
-   "3.926",
    "1.963",
+   "3.926",
    "0.1963",
    "0.9816"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Density is PM/RT: 1 times 44 over 0.0821 times 273 = 1.963 g/L.",
   "topic_tag": "gas density"
  },
@@ -5046,12 +5046,12 @@
   "difficulty": "medium",
   "question": "A gas has a density of 1.964 g/L at 1 atm and 273 K. What is its molar mass? Take R = 0.0821 L atm/(mol K)?",
   "options": [
-   "22.01",
+   "44.02",
    "440.2",
    "88.04",
-   "44.02"
+   "22.01"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Rearranging d = PM/RT gives M = 1.964 times 0.0821 times 273 over 1 = 44.02 g/mol.",
   "topic_tag": "molar mass from density"
  },
@@ -5062,12 +5062,12 @@
   "difficulty": "medium",
   "question": "A gas of density 1.25 g/L is measured at 1 atm and 273 K. What molar mass does it have? Take R = 0.0821 L atm/(mol K)?",
   "options": [
+   "28.02",
    "14.01",
-   "56.03",
    "280.2",
-   "28.02"
+   "56.03"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Rearranging d = PM/RT gives M = 1.25 times 0.0821 times 273 over 1 = 28.02 g/mol.",
   "topic_tag": "molar mass from density"
  },
@@ -5078,12 +5078,12 @@
   "difficulty": "medium",
   "question": "Find the molar mass of a gas whose density is 0.714 g/L at 1 atm and 273 K. Take R = 0.0821 L atm/(mol K)?",
   "options": [
-   "24",
-   "1.6",
    "160",
-   "16"
+   "24",
+   "16",
+   "1.6"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Rearranging d = PM/RT gives M = 0.714 times 0.0821 times 273 over 1 = 16 g/mol.",
   "topic_tag": "molar mass from density"
  },
@@ -5094,10 +5094,10 @@
   "difficulty": "medium",
   "question": "A gas mixture has a total pressure of 3 and contains one gas at 1 and another at 0.5. What is the partial pressure of the third gas? All values in the same unit?",
   "options": [
-   "0.75",
+   "1",
    "1.5",
-   "0.15",
-   "2.25"
+   "0.75",
+   "0.15"
   ],
   "answer_index": 1,
   "explanation": "Dalton's law leaves 3 minus 1 minus 0.5 = 1.5.",
@@ -5110,12 +5110,12 @@
   "difficulty": "medium",
   "question": "Two components of a mixture exert 400 and 200 while the total is 760. What does the third component contribute? All values in the same unit?",
   "options": [
-   "1360",
    "360",
-   "1600",
-   "160"
+   "160",
+   "1360",
+   "1600"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Dalton's law leaves 760 minus 400 minus 200 = 160.",
   "topic_tag": "partial pressure"
  },
@@ -5126,8 +5126,8 @@
   "difficulty": "medium",
   "question": "The total pressure is 2 and two components give 0.8 and 0.7. What pressure is left for the third gas? All values in the same unit?",
   "options": [
+   "0.1667",
    "0.05",
-   "0.75",
    "0.25",
    "0.5"
   ],
@@ -5143,11 +5143,11 @@
   "question": "A gas has a mole fraction of 0.2 in a mixture whose total pressure is 5 atm. What is its partial pressure?",
   "options": [
    "2",
-   "1",
    "10",
-   "20"
+   "20",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The partial pressure is the mole fraction times the total: 0.2 times 5 = 1 atm.",
   "topic_tag": "mole fraction pressure"
  },
@@ -5158,12 +5158,12 @@
   "difficulty": "medium",
   "question": "One component makes up a mole fraction 0.4 of a mixture at 2 atm. What partial pressure does it exert?",
   "options": [
-   "0.8",
    "0.08",
+   "0.8",
    "0.16",
    "0.24"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The partial pressure is the mole fraction times the total: 0.4 times 2 = 0.8 atm.",
   "topic_tag": "mole fraction pressure"
  },
@@ -5174,12 +5174,12 @@
   "difficulty": "medium",
   "question": "Find the partial pressure of a gas of mole fraction 0.75 in a mixture at 4 atm?",
   "options": [
-   "6",
    "9",
-   "30",
-   "3"
+   "6",
+   "3",
+   "30"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The partial pressure is the mole fraction times the total: 0.75 times 4 = 3 atm.",
   "topic_tag": "mole fraction pressure"
  },
@@ -5190,12 +5190,12 @@
   "difficulty": "medium",
   "question": "Two gases of molar mass 2 and 32 g/mol effuse through the same hole. By what factor is the lighter gas faster?",
   "options": [
-   "40",
+   "4",
    "12",
    "16",
-   "4"
+   "40"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Graham's law gives the square root of 32/2, and sqrt of that ratio is 4.",
   "topic_tag": "effusion"
  },
@@ -5209,7 +5209,7 @@
    "0.2828",
    "1.414",
    "2.828",
-   "5.657"
+   "2"
   ],
   "answer_index": 2,
   "explanation": "Graham's law gives the square root of 16/2, and sqrt of that ratio is 2.828.",
@@ -5222,12 +5222,12 @@
   "difficulty": "medium",
   "question": "Find the effusion ratio for gases of molar mass 16 and 64 g/mol?",
   "options": [
+   "2",
    "4",
    "20",
-   "2",
    "40"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Graham's law gives the square root of 64/16, and sqrt of that ratio is 2.",
   "topic_tag": "effusion"
  },
@@ -5239,8 +5239,8 @@
   "question": "A gas is collected over water at a total pressure of 760 mmHg when the vapour pressure of water is 25 mmHg. What is the pressure of the dry gas?",
   "options": [
    "735",
-   "785",
    "1470",
+   "785",
    "760"
   ],
   "answer_index": 0,
@@ -5256,10 +5256,10 @@
   "options": [
    "1460",
    "770",
-   "730",
-   "7300"
+   "7300",
+   "730"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Subtract the vapour pressure: 750 - 20 = 730 mmHg.",
   "topic_tag": "gas collection"
  },
@@ -5270,12 +5270,12 @@
   "difficulty": "hard",
   "question": "What is the rms speed of molecules of molar mass 0.032 kg/mol at 300 K? Take R = 8.31 J/(mol K)?",
   "options": [
-   "241.7",
    "483.4",
-   "279.1",
-   "966.9"
+   "241.7",
+   "0.032",
+   "279.1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The rms speed is sqrt(3RT/M) = sqrt(3 times 8.31 times 300 over 0.032) = 483.4 m/s.",
   "topic_tag": "kinetic theory"
  },
@@ -5287,8 +5287,8 @@
   "question": "Find the root mean square speed of a gas of molar mass 0.002 kg/mol held at 300 K. Take R = 8.31 J/(mol K)?",
   "options": [
    "1934",
+   "0.002",
    "966.9",
-   "3868",
    "1116"
   ],
   "answer_index": 0,
@@ -5302,12 +5302,12 @@
   "difficulty": "hard",
   "question": "A mixture holds 8 g of a gas of molar mass 32 and 2 g of a gas of molar mass 2. What is the mole fraction of the first gas?",
   "options": [
-   "0.2",
-   "0.25",
    "0.02",
-   "0.4"
+   "0.2",
+   "0.4",
+   "0.25"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The gases give 0.25 and 1 mol, so the fraction is 0.25 over 0.25 plus 1 = 0.2.",
   "topic_tag": "mole fraction"
  },
@@ -5319,11 +5319,11 @@
   "question": "Two gases are mixed: 44 g of molar mass 44 and 16 g of molar mass 32. What mole fraction does the first one take?",
   "options": [
    "0.1333",
-   "0.6667",
+   "0.1667",
    "0.3333",
-   "0.1667"
+   "0.6667"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The gases give 1 and 0.5 mol, so the fraction is 1 over 1 plus 0.5 = 0.6667.",
   "topic_tag": "mole fraction"
  },
@@ -5334,12 +5334,12 @@
   "difficulty": "easy",
   "question": "A gas at 4 atm occupies 5 L at fixed temperature. What pressure does it exert when the volume becomes 10 L?",
   "options": [
-   "2",
-   "20",
    "8",
+   "20",
+   "2",
    "9"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "PV is fixed, so 4 times 5 divided by 10 = 2 atm.",
   "topic_tag": "boyle law"
  },
@@ -5350,12 +5350,12 @@
   "difficulty": "easy",
   "question": "A fixed amount of gas sits at 1.5 atm in 4 L. It is allowed to expand to 2 L at constant temperature. What pressure results?",
   "options": [
-   "6",
-   "30",
+   "3",
    "12",
-   "3"
+   "6",
+   "30"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "PV is fixed, so 1.5 times 4 divided by 2 = 3 atm.",
   "topic_tag": "boyle law"
  },
@@ -5366,12 +5366,12 @@
   "difficulty": "easy",
   "question": "A gas occupies 3 L at 200 K at constant pressure. What volume does it occupy at 300 K?",
   "options": [
-   "0.45",
    "4.5",
+   "0.45",
    "0.9",
    "2.25"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "V/T is fixed, so 3 times 300 over 200 = 4.5 L.",
   "topic_tag": "charles law"
  },
@@ -5384,10 +5384,10 @@
   "options": [
    "16",
    "80",
-   "8",
-   "24"
+   "24",
+   "8"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "V/T is fixed, so 4 times 600 over 300 = 8 L.",
   "topic_tag": "charles law"
  },
@@ -5398,7 +5398,7 @@
   "difficulty": "easy",
   "question": "A fixed volume of gas at 1 kPa and 200 K is taken to 100 K. What is its new pressure?",
   "options": [
-   "0.75",
+   "0.1667",
    "0.5",
    "0.25",
    "0.05"
@@ -5414,12 +5414,12 @@
   "difficulty": "easy",
   "question": "Gas sealed in a rigid container sits at 2 kPa and 300 K. It is warmed to 450 K. What pressure appears?",
   "options": [
-   "3",
-   "6",
    "9",
-   "4"
+   "6",
+   "4",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "At fixed volume P/T is fixed, so 2 times 450 over 300 = 3 kPa.",
   "topic_tag": "gas pressure"
  },
@@ -5432,10 +5432,10 @@
   "options": [
    "22.41",
    "448.3",
-   "44.83",
-   "89.65"
+   "89.65",
+   "44.83"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "From PV = nRT the volume is 1 times 0.0821 times 546 over 1 = 44.83 L.",
   "topic_tag": "ideal gas"
  },
@@ -5446,10 +5446,10 @@
   "difficulty": "easy",
   "question": "1 mol of ideal gas is held at 273 K under 4 atm. What volume does it fill? Take R = 0.0821 L atm/(mol K)?",
   "options": [
-   "68.25",
+   "0.5603",
    "89.65",
    "5.603",
-   "0.5603"
+   "68.25"
   ],
   "answer_index": 2,
   "explanation": "From PV = nRT the volume is 1 times 0.0821 times 273 over 4 = 5.603 L.",
@@ -5478,12 +5478,12 @@
   "difficulty": "medium",
   "question": "A gas has a density of 2.857 g/L at 2 atm and 273 K. What is its molar mass? Take R = 0.0821 L atm/(mol K)?",
   "options": [
-   "16.01",
-   "320.2",
    "32.02",
-   "64.03"
+   "16.01",
+   "64.03",
+   "320.2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Rearranging d = PM/RT gives M = 2.857 times 0.0821 times 273 over 2 = 32.02 g/mol.",
   "topic_tag": "molar mass from density"
  },
@@ -5494,9 +5494,9 @@
   "difficulty": "medium",
   "question": "A gas mixture has a total pressure of 5 and contains one gas at 2 and another at 1.5. What is the partial pressure of the third gas? All values in the same unit?",
   "options": [
-   "8.5",
-   "0.75",
    "3.5",
+   "0.75",
+   "8.5",
    "1.5"
   ],
   "answer_index": 3,
@@ -5510,12 +5510,12 @@
   "difficulty": "medium",
   "question": "A gas has a mole fraction of 0.1 in a mixture whose total pressure is 10 atm. What is its partial pressure?",
   "options": [
-   "2",
-   "10",
    "20",
-   "1"
+   "2",
+   "1",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The partial pressure is the mole fraction times the total: 0.1 times 10 = 1 atm.",
   "topic_tag": "mole fraction pressure"
  },
@@ -5542,12 +5542,12 @@
   "difficulty": "hard",
   "question": "A gas is collected over water at a total pressure of 780 mmHg when the vapour pressure of water is 30 mmHg. What is the pressure of the dry gas?",
   "options": [
-   "750",
    "1500",
    "7500",
+   "750",
    "2250"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Subtract the vapour pressure: 780 - 30 = 750 mmHg.",
   "topic_tag": "gas collection"
  },
@@ -5558,8 +5558,8 @@
   "difficulty": "hard",
   "question": "What is the rms speed of molecules of molar mass 0.032 kg/mol at 600 K? Take R = 8.31 J/(mol K)?",
   "options": [
-   "1.367e4",
    "394.7",
+   "0.032",
    "341.8",
    "683.7"
   ],
@@ -5590,12 +5590,12 @@
   "difficulty": "hard",
   "question": "Two gases are mixed: 28 g of molar mass 28 and 4 g of molar mass 2. What mole fraction does the first one take?",
   "options": [
-   "0.3333",
+   "0.03333",
    "0.08333",
-   "0.01667",
-   "0.03333"
+   "0.3333",
+   "0.01667"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The gases give 1 and 2 mol, so the fraction is 1 over 1 plus 2 = 0.3333.",
   "topic_tag": "mole fraction"
  },
@@ -5606,8 +5606,8 @@
   "difficulty": "easy",
   "question": "How much heat raises the temperature of 2 kg of water by 10 K? Take c = 4.18 kJ/(kg K)?",
   "options": [
-   "16.18",
    "167.2",
+   "16.18",
    "250.8",
    "83.6"
   ],
@@ -5622,9 +5622,9 @@
   "difficulty": "easy",
   "question": "Water of mass 1 kg is warmed by 50 K. What heat does that take? Take c = 4.18 kJ/(kg K)?",
   "options": [
+   "20.9",
    "2090",
    "418",
-   "20.9",
    "209"
   ],
   "answer_index": 3,
@@ -5638,12 +5638,12 @@
   "difficulty": "easy",
   "question": "Find the heat needed to lift 0.5 kg of water through 20 K. Take c = 4.18 kJ/(kg K)?",
   "options": [
-   "41.8",
+   "0.5",
    "10.45",
-   "24.68",
-   "125.4"
+   "41.8",
+   "24.68"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Heat is mass times specific heat times rise: 0.5 times 4.18 times 20 = 41.8 kJ.",
   "topic_tag": "calorimetry"
  },
@@ -5654,12 +5654,12 @@
   "difficulty": "easy",
   "question": "A calorimeter of heat capacity 400 J/K rises in temperature by 10 K. How much heat did it absorb?",
   "options": [
-   "1000",
    "2000",
-   "8000",
-   "4000"
+   "400",
+   "4000",
+   "1000"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Heat is the heat capacity times the rise: 400 times 10 = 4000 J.",
   "topic_tag": "heat capacity"
  },
@@ -5672,7 +5672,7 @@
   "options": [
    "2500",
    "1250",
-   "10000",
+   "200",
    "5000"
   ],
   "answer_index": 3,
@@ -5686,12 +5686,12 @@
   "difficulty": "easy",
   "question": "Find the heat taken up when a calorimeter of 150 J/K warms by 20 K?",
   "options": [
-   "12000",
-   "6000",
    "3000",
+   "6000",
+   "12000",
    "30000"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Heat is the heat capacity times the rise: 150 times 20 = 3000 J.",
   "topic_tag": "heat capacity"
  },
@@ -5702,12 +5702,12 @@
   "difficulty": "easy",
   "question": "2000 J of heat is released by 2 mol of a substance. What is the enthalpy change per mole in kJ/mol?",
   "options": [
-   "1",
-   "4",
    "10",
-   "2"
+   "2",
+   "1",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "2000 J over 2 mol is 1 kJ/mol of heat, released with a negative sign.",
   "topic_tag": "enthalpy"
  },
@@ -5718,10 +5718,10 @@
   "difficulty": "easy",
   "question": "A sample of 1 mol gives off 4180 J. What enthalpy change per mole, in kJ/mol, does that mean?",
   "options": [
-   "12.54",
-   "4.18",
    "8.36",
-   "0.418"
+   "4.18",
+   "0.418",
+   "12.54"
   ],
   "answer_index": 1,
   "explanation": "4180 J over 1 mol is 4.18 kJ/mol of heat, released with a negative sign.",
@@ -5734,12 +5734,12 @@
   "difficulty": "easy",
   "question": "Find the molar enthalpy change when 0.5 mol releases 600 J?",
   "options": [
-   "0.24",
    "1.2",
-   "0.06",
-   "0.12"
+   "0.24",
+   "0.12",
+   "0.06"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "600 J over 0.5 mol is 1.2 kJ/mol of heat, released with a negative sign.",
   "topic_tag": "enthalpy"
  },
@@ -5751,11 +5751,11 @@
   "question": "A reaction takes place in two steps with enthalpy changes -100 kJ and -200 kJ. What is the enthalpy change of the overall reaction?",
   "options": [
    "-3000",
-   "-100",
    "-1200",
-   "-300"
+   "-300",
+   "-100"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Hess's law adds the steps: -100 plus -200 = -300 kJ.",
   "topic_tag": "hess law"
  },
@@ -5766,12 +5766,12 @@
   "difficulty": "easy",
   "question": "Two steps of -50 kJ and 150 kJ are added to give one route. What enthalpy change does the overall reaction have?",
   "options": [
-   "1000",
-   "2000",
    "200",
-   "100"
+   "100",
+   "1000",
+   "2000"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Hess's law adds the steps: -50 plus 150 = 100 kJ.",
   "topic_tag": "hess law"
  },
@@ -5782,10 +5782,10 @@
   "difficulty": "easy",
   "question": "Find the overall enthalpy change of a route made of a 200 kJ step and a -50 kJ step?",
   "options": [
-   "300",
+   "250",
    "150",
-   "450",
-   "250"
+   "300",
+   "450"
   ],
   "answer_index": 1,
   "explanation": "Hess's law adds the steps: 200 plus -50 = 150 kJ.",
@@ -5798,12 +5798,12 @@
   "difficulty": "easy",
   "question": "A reaction takes place in two steps with enthalpy changes -300 kJ and 100 kJ. What is the enthalpy change of the overall reaction?",
   "options": [
-   "-2000",
-   "-300",
    "-200",
+   "-300",
+   "-2000",
    "-400"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Hess's law adds the steps: -300 plus 100 = -200 kJ.",
   "topic_tag": "hess law"
  },
@@ -5815,11 +5815,11 @@
   "question": "Two steps of -40 kJ and -60 kJ are added to give one route. What enthalpy change does the overall reaction have?",
   "options": [
    "-2000",
+   "-1000",
    "-200",
-   "-100",
-   "-1000"
+   "-100"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Hess's law adds the steps: -40 plus -60 = -100 kJ.",
   "topic_tag": "hess law"
  },
@@ -5830,12 +5830,12 @@
   "difficulty": "medium",
   "question": "A reaction has total enthalpy of formation -393.5 kJ for the products and -110.5 kJ for the reactants. What is the enthalpy change?",
   "options": [
-   "-2830",
    "-28.3",
+   "-283",
    "-1132",
-   "-283"
+   "-2830"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Subtract the reactants from the products: -393.5 minus -110.5 = -283 kJ.",
   "topic_tag": "enthalpy of formation"
  },
@@ -5846,8 +5846,8 @@
   "difficulty": "medium",
   "question": "The products of a reaction form with -241.8 kJ and the reactants with 0.0 kJ. What is the enthalpy change of the reaction?",
   "options": [
-   "-483.6",
    "-24.18",
+   "-483.6",
    "-241.8",
    "-120.9"
   ],
@@ -5862,10 +5862,10 @@
   "difficulty": "medium",
   "question": "Find the enthalpy change when the products total -394.0 kJ and the reactants total 0.0 kJ?",
   "options": [
-   "-788",
+   "-3940",
    "-394",
    "-197",
-   "-3940"
+   "-788"
   ],
   "answer_index": 1,
   "explanation": "Subtract the reactants from the products: -394 minus 0 = -394 kJ.",
@@ -5878,12 +5878,12 @@
   "difficulty": "medium",
   "question": "100 g of solution rises by 6.7 K when 0.05 mol reacts. What is the enthalpy change per mole? Take c = 4.18 J/(g K)?",
   "options": [
-   "-28.01",
-   "-2.801",
+   "-56.01",
    "-5.601",
-   "-56.01"
+   "-28.01",
+   "-2.801"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The solution takes 2801 J, and over 0.05 mol that is -56.01 kJ/mol with a negative sign.",
   "topic_tag": "calorimetry"
  },
@@ -5911,11 +5911,11 @@
   "question": "100 g of water at 80 C is mixed with 100 g of water at 20 C. What is the final temperature?",
   "options": [
    "150",
-   "50",
    "100",
+   "50",
    "500"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "No heat escapes, so the mix settles at the mass-weighted mean of 80 and 20, which is 50 C.",
   "topic_tag": "mixing temperatures"
  },
@@ -5926,12 +5926,12 @@
   "difficulty": "medium",
   "question": "Hot water of 200 g at 90 C meets 100 g of water at 10 C. What temperature does the mixture settle at?",
   "options": [
+   "126.7",
    "63.33",
    "68.33",
-   "126.7",
    "31.67"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "No heat escapes, so the mix settles at the mass-weighted mean of 90 and 10, which is 63.33 C.",
   "topic_tag": "mixing temperatures"
  },
@@ -5942,10 +5942,10 @@
   "difficulty": "medium",
   "question": "Find the final temperature when 50 g at 60 C is poured into 150 g at 20 C?",
   "options": [
-   "40",
+   "300",
    "30",
-   "35",
-   "300"
+   "40",
+   "35"
   ],
   "answer_index": 1,
   "explanation": "No heat escapes, so the mix settles at the mass-weighted mean of 60 and 20, which is 30 C.",
@@ -5958,12 +5958,12 @@
   "difficulty": "medium",
   "question": "A fuel releases 890 kJ per mole and has molar mass 44 g/mol. What is the energy released per gram?",
   "options": [
+   "-40.45",
    "-10.11",
-   "-20.23",
    "-2.023",
-   "-40.45"
+   "-20.23"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Divide the molar enthalpy by the molar mass: -890 over 44 = -20.23 kJ/g.",
   "topic_tag": "fuels"
  },
@@ -5974,12 +5974,12 @@
   "difficulty": "medium",
   "question": "A fuel of molar mass 18 g/mol gives 286 kJ per mole on burning. How much energy does a gram deliver?",
   "options": [
-   "-15.89",
    "-7.944",
+   "-15.89",
    "-31.78",
    "-1.589"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Divide the molar enthalpy by the molar mass: -286 over 18 = -15.89 kJ/g.",
   "topic_tag": "fuels"
  },
@@ -5990,12 +5990,12 @@
   "difficulty": "medium",
   "question": "Find the energy per gram of a fuel that releases 393.5 kJ/mol and weighs 44 g/mol?",
   "options": [
-   "-17.89",
-   "-0.8943",
    "-8.943",
-   "-4.472"
+   "-17.89",
+   "-4.472",
+   "-0.8943"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Divide the molar enthalpy by the molar mass: -393.5 over 44 = -8.943 kJ/g.",
   "topic_tag": "fuels"
  },
@@ -6008,10 +6008,10 @@
   "options": [
    "4.4",
    "132",
-   "44",
-   "440"
+   "440",
+   "44"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "890 kJ needs 1 mol, and 1 times 44 g/mol = 44 g.",
   "topic_tag": "fuel mass"
  },
@@ -6023,11 +6023,11 @@
   "question": "How many grams of a fuel of molar mass 44 g/mol, worth 890 kJ/mol, deliver 1780 kJ?",
   "options": [
    "44",
+   "88",
    "176",
-   "880",
-   "88"
+   "880"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "1780 kJ needs 2 mol, and 2 times 44 g/mol = 88 g.",
   "topic_tag": "fuel mass"
  },
@@ -6038,12 +6038,12 @@
   "difficulty": "medium",
   "question": "Find the mass of fuel needed for 445 kJ when one mole of 44 g releases 890 kJ?",
   "options": [
+   "11",
    "5.5",
    "2.2",
-   "22",
-   "220"
+   "22"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "445 kJ needs 0.5 mol, and 0.5 times 44 g/mol = 22 g.",
   "topic_tag": "fuel mass"
  },
@@ -6054,12 +6054,12 @@
   "difficulty": "hard",
   "question": "A bomb calorimeter of heat capacity 2000 J/K rises by 5 K when 0.1 mol burns. What is the enthalpy of combustion per mole in kJ/mol?",
   "options": [
-   "-2000",
-   "-1000",
    "-100",
-   "-200"
+   "-200",
+   "-2000",
+   "-1000"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The bomb takes 10000 J, so 10000 over 0.1 mol is -100 kJ/mol, released with a negative sign.",
   "topic_tag": "calorimetry"
  },
@@ -6072,8 +6072,8 @@
   "options": [
    "-100",
    "-2000",
-   "-1000",
-   "-200"
+   "-200",
+   "-1000"
   ],
   "answer_index": 0,
   "explanation": "The bomb takes 10000 J, so 10000 over 0.1 mol is -100 kJ/mol, released with a negative sign.",
@@ -6086,9 +6086,9 @@
   "difficulty": "hard",
   "question": "An overall reaction is the sum of three steps with enthalpy changes -100, -200 and -50 kJ. What is the overall enthalpy change?",
   "options": [
-   "-1050",
-   "-350",
    "-700",
+   "-350",
+   "-1050",
    "-3500"
   ],
   "answer_index": 1,
@@ -6102,12 +6102,12 @@
   "difficulty": "hard",
   "question": "A route runs through three steps of -50, 150 and -100 kJ. What enthalpy change does the overall reaction carry?",
   "options": [
-   "0",
-   "0.5",
    "1",
+   "0.5",
+   "0",
    "-0.5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Adding the three steps: -50 plus 150 plus -100 = 0 kJ.",
   "topic_tag": "hess law"
  },
@@ -6120,8 +6120,8 @@
   "options": [
    "0",
    "-1",
-   "1",
-   "0.5"
+   "0.5",
+   "1"
   ],
   "answer_index": 0,
   "explanation": "Adding the three steps: 200 plus -50 plus -150 = 0 kJ.",
@@ -6134,12 +6134,12 @@
   "difficulty": "hard",
   "question": "A fuel could release 890 kJ but delivers 712 kJ of useful heat. What is the efficiency?",
   "options": [
+   "40",
+   "8",
    "80",
-   "20",
-   "125",
-   "40"
+   "20"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Efficiency is 712 over 890, times 100 = 80 percent.",
   "topic_tag": "efficiency"
  },
@@ -6150,12 +6150,12 @@
   "difficulty": "hard",
   "question": "Of 500 kJ available from a fuel, 375 kJ reaches the water. What efficiency, in percent, is that?",
   "options": [
-   "750",
-   "150",
+   "75",
    "7.5",
-   "75"
+   "150",
+   "750"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Efficiency is 375 over 500, times 100 = 75 percent.",
   "topic_tag": "efficiency"
  },
@@ -6182,12 +6182,12 @@
   "difficulty": "hard",
   "question": "One step of -50 kJ is taken 3 times and added to a step of 100 kJ. What is the enthalpy change of the overall reaction?",
   "options": [
+   "-150",
    "-250",
    "-25",
-   "-50",
-   "-150"
+   "-50"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Scale the first step by 3 before adding: 3(-50) plus 100 = -50 kJ.",
   "topic_tag": "hess law"
  },
@@ -6198,12 +6198,12 @@
   "difficulty": "easy",
   "question": "How much heat raises the temperature of 3 kg of water by 5 K? Take c = 4.18 kJ/(kg K)?",
   "options": [
-   "6.27",
    "62.7",
-   "125.4",
-   "12.18"
+   "3",
+   "12.18",
+   "6.27"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Heat is mass times specific heat times rise: 3 times 4.18 times 5 = 62.7 kJ.",
   "topic_tag": "calorimetry"
  },
@@ -6214,12 +6214,12 @@
   "difficulty": "easy",
   "question": "Water of mass 0.25 kg is warmed by 40 K. What heat does that take? Take c = 4.18 kJ/(kg K)?",
   "options": [
-   "44.43",
-   "125.4",
    "10.45",
-   "41.8"
+   "125.4",
+   "41.8",
+   "44.43"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Heat is mass times specific heat times rise: 0.25 times 4.18 times 40 = 41.8 kJ.",
   "topic_tag": "calorimetry"
  },
@@ -6230,12 +6230,12 @@
   "difficulty": "easy",
   "question": "A calorimeter of heat capacity 250 J/K rises in temperature by 40 K. How much heat did it absorb?",
   "options": [
-   "10000",
-   "30000",
+   "20000",
    "40000",
-   "20000"
+   "10000",
+   "30000"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Heat is the heat capacity times the rise: 250 times 40 = 10000 J.",
   "topic_tag": "heat capacity"
  },
@@ -6246,12 +6246,12 @@
   "difficulty": "easy",
   "question": "The calorimeter constant is 1000 J/K and the temperature climbs 5 K. What heat was released into it?",
   "options": [
-   "5000",
-   "15000",
    "50000",
-   "10000"
+   "10000",
+   "15000",
+   "5000"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Heat is the heat capacity times the rise: 1000 times 5 = 5000 J.",
   "topic_tag": "heat capacity"
  },
@@ -6262,10 +6262,10 @@
   "difficulty": "easy",
   "question": "900 J of heat is released by 3 mol of a substance. What is the enthalpy change per mole in kJ/mol?",
   "options": [
-   "0.9",
+   "0.6",
    "0.3",
-   "2.7",
-   "0.6"
+   "0.9",
+   "2.7"
   ],
   "answer_index": 1,
   "explanation": "900 J over 3 mol is 0.3 kJ/mol of heat, released with a negative sign.",
@@ -6278,12 +6278,12 @@
   "difficulty": "easy",
   "question": "A sample of 4 mol gives off 500 J. What enthalpy change per mole, in kJ/mol, does that mean?",
   "options": [
-   "0.125",
-   "0.0125",
    "0.625",
-   "0.375"
+   "0.375",
+   "0.125",
+   "0.0125"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "500 J over 4 mol is 0.125 kJ/mol of heat, released with a negative sign.",
   "topic_tag": "enthalpy"
  },
@@ -6294,12 +6294,12 @@
   "difficulty": "medium",
   "question": "A reaction has total enthalpy of formation -393.5 kJ for the products and -74.8 kJ for the reactants. What is the enthalpy change?",
   "options": [
-   "-393.5",
    "-318.7",
    "-468.3",
+   "-393.5",
    "-637.4"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Subtract the reactants from the products: -393.5 minus -74.8 = -318.7 kJ.",
   "topic_tag": "enthalpy of formation"
  },
@@ -6311,11 +6311,11 @@
   "question": "200 g of solution rises by 13.4 K when 0.1 mol reacts. What is the enthalpy change per mole? Take c = 4.18 J/(g K)?",
   "options": [
    "-224",
-   "-112",
    "-1120",
+   "-112",
    "-11.2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The solution takes 1.12e4 J, and over 0.1 mol that is -112 kJ/mol with a negative sign.",
   "topic_tag": "calorimetry"
  },
@@ -6326,12 +6326,12 @@
   "difficulty": "medium",
   "question": "A reaction in 150 g of solution lifts the temperature 5.6 K while 0.05 mol reacts. What molar enthalpy change does that show? Take c = 4.18 J/(g K)?",
   "options": [
-   "-70.22",
    "-7.022",
+   "-70.22",
    "-35.11",
    "-140.4"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The solution takes 3511 J, and over 0.05 mol that is -70.22 kJ/mol with a negative sign.",
   "topic_tag": "calorimetry"
  },
@@ -6342,12 +6342,12 @@
   "difficulty": "medium",
   "question": "300 g of water at 40 C is mixed with 100 g of water at 20 C. What is the final temperature?",
   "options": [
-   "3.5",
-   "350",
    "35",
-   "30"
+   "30",
+   "20",
+   "3.5"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "No heat escapes, so the mix settles at the mass-weighted mean of 40 and 20, which is 35 C.",
   "topic_tag": "mixing temperatures"
  },
@@ -6360,8 +6360,8 @@
   "options": [
    "-59.48",
    "-29.74",
-   "-2.974",
-   "-14.87"
+   "-14.87",
+   "-2.974"
   ],
   "answer_index": 1,
   "explanation": "Divide the molar enthalpy by the molar mass: -1368 over 46 = -29.74 kJ/g.",
@@ -6376,10 +6376,10 @@
   "options": [
    "440",
    "110",
-   "220",
-   "2200"
+   "2200",
+   "220"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "4450 kJ needs 5 mol, and 5 times 44 g/mol = 220 g.",
   "topic_tag": "fuel mass"
  },
@@ -6390,12 +6390,12 @@
   "difficulty": "hard",
   "question": "A bomb calorimeter of heat capacity 4000 J/K rises by 2.5 K when 0.05 mol burns. What is the enthalpy of combustion per mole in kJ/mol?",
   "options": [
-   "-2000",
    "-400",
-   "-100",
-   "-200"
+   "-200",
+   "-2000",
+   "-100"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The bomb takes 10000 J, so 10000 over 0.05 mol is -200 kJ/mol, released with a negative sign.",
   "topic_tag": "calorimetry"
  },
@@ -6406,12 +6406,12 @@
   "difficulty": "easy",
   "question": "A solution has a hydrogen ion concentration of 0.001 mol/L. What is its pH?",
   "options": [
+   "6",
    "3",
-   "11",
-   "9",
-   "6"
+   "1",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "pH is minus the logarithm of 0.001, which is 3.",
   "topic_tag": "ph"
  },
@@ -6423,9 +6423,9 @@
   "question": "The hydrogen ion concentration of a solution is 1e-05 mol/L. What pH does that give?",
   "options": [
    "5",
-   "10",
-   "50",
-   "9"
+   "9",
+   "1",
+   "4"
   ],
   "answer_index": 0,
   "explanation": "pH is minus the logarithm of 1e-5, which is 5.",
@@ -6438,12 +6438,12 @@
   "difficulty": "easy",
   "question": "Find the pH of a solution in which [H+] is 0.01 mol/L?",
   "options": [
-   "2",
    "40",
-   "20",
-   "12"
+   "12",
+   "2",
+   "20"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "pH is minus the logarithm of 0.01, which is 2.",
   "topic_tag": "ph"
  },
@@ -6454,12 +6454,12 @@
   "difficulty": "easy",
   "question": "A solution has a pH of 2. What is its hydrogen ion concentration in mol/L?",
   "options": [
-   "0.01",
    "0.001",
-   "0.015",
-   "0.005"
+   "0.005",
+   "0.01",
+   "0.0033"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The concentration is ten to the power minus 2 = 0.01 mol/L.",
   "topic_tag": "hydrogen ion concentration"
  },
@@ -6470,12 +6470,12 @@
   "difficulty": "easy",
   "question": "At pH 3, what hydrogen ion concentration does the solution hold?",
   "options": [
+   "0.0001",
+   "0.0005",
    "0.002",
-   "0.001",
-   "0.004",
-   "0.003"
+   "0.001"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The concentration is ten to the power minus 3 = 0.001 mol/L.",
   "topic_tag": "hydrogen ion concentration"
  },
@@ -6486,12 +6486,12 @@
   "difficulty": "easy",
   "question": "Find [H+] in a solution of pH 4?",
   "options": [
+   "0.0002",
    "0.0001",
    "0.0003",
-   "0.00015",
-   "0.0002"
+   "0.00015"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The concentration is ten to the power minus 4 = 0.0001 mol/L.",
   "topic_tag": "hydrogen ion concentration"
  },
@@ -6502,12 +6502,12 @@
   "difficulty": "easy",
   "question": "A solution has a pH of 3. What is its pOH?",
   "options": [
-   "12",
    "11",
-   "22",
-   "17"
+   "12",
+   "3",
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "At 25 C pH plus pOH is 14, so 14 minus 3 = 11.",
   "topic_tag": "poh"
  },
@@ -6518,7 +6518,7 @@
   "difficulty": "easy",
   "question": "At pH 5, what pOH does the solution show at 25 C?",
   "options": [
-   "19",
+   "3",
    "9",
    "8",
    "5"
@@ -6534,12 +6534,12 @@
   "difficulty": "easy",
   "question": "Find the pOH of a solution whose pH is 10?",
   "options": [
-   "4",
-   "24",
-   "10",
-   "5"
+   "2",
+   "3",
+   "5",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "At 25 C pH plus pOH is 14, so 14 minus 10 = 4.",
   "topic_tag": "poh"
  },
@@ -6552,8 +6552,8 @@
   "options": [
    "2",
    "1",
-   "12",
-   "4"
+   "4",
+   "12"
   ],
   "answer_index": 0,
   "explanation": "A strong acid is fully ionised, so pH = -log(0.01) = 2.",
@@ -6566,12 +6566,12 @@
   "difficulty": "easy",
   "question": "A strong monoprotic acid is 0.001 mol/L. What pH does the solution have?",
   "options": [
+   "1",
+   "2",
    "3",
-   "30",
-   "6",
-   "11"
+   "6"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A strong acid is fully ionised, so pH = -log(0.001) = 3.",
   "topic_tag": "strong acids"
  },
@@ -6583,9 +6583,9 @@
   "question": "Find the pH of 0.1 mol/L strong monoprotic acid?",
   "options": [
    "1",
+   "10",
    "20",
-   "13",
-   "10"
+   "13"
   ],
   "answer_index": 0,
   "explanation": "A strong acid is fully ionised, so pH = -log(0.1) = 1.",
@@ -6599,8 +6599,8 @@
   "question": "10 mL of a 0.01 mol/L strong acid is diluted to 100 mL. What is the new pH?",
   "options": [
    "11",
-   "2",
    "30",
+   "2",
    "3"
   ],
   "answer_index": 3,
@@ -6614,12 +6614,12 @@
   "difficulty": "medium",
   "question": "A strong acid of 0.1 mol/L is taken as 10 mL and made up to 1000 mL. What pH results?",
   "options": [
-   "3",
-   "30",
    "11",
-   "12"
+   "1",
+   "2",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Dilution takes the acid to 0.001 mol/L, and minus its logarithm is 3.",
   "topic_tag": "dilution"
  },
@@ -6646,9 +6646,9 @@
   "difficulty": "medium",
   "question": "A weak acid of Ka = 1e-05 has a concentration of 0.1 mol/L. What is the pH?",
   "options": [
+   "2",
    "5",
-   "12",
-   "30",
+   "1",
    "3"
   ],
   "answer_index": 3,
@@ -6665,7 +6665,7 @@
    "0.25",
    "2.5",
    "1.25",
-   "3.75"
+   "1"
   ],
   "answer_index": 1,
   "explanation": "[H+] is the square root of 1e-5 times 1 = 0.003162, so the pH is 2.5.",
@@ -6678,12 +6678,12 @@
   "difficulty": "medium",
   "question": "Find the pH of a 0.01 mol/L solution of a weak acid of Ka = 1e-06?",
   "options": [
-   "5",
    "6",
    "4",
-   "2"
+   "2",
+   "5"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "[H+] is the square root of 1e-6 times 0.01 = 0.0001, so the pH is 4.",
   "topic_tag": "weak acids"
  },
@@ -6695,11 +6695,11 @@
   "question": "A weak acid of Ka = 0.0001 has a concentration of 0.01 mol/L. What is the pH?",
   "options": [
    "30",
+   "4",
    "3",
-   "2",
-   "4"
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "[H+] is the square root of 0.0001 times 0.01 = 0.001, so the pH is 3.",
   "topic_tag": "weak acids"
  },
@@ -6710,12 +6710,12 @@
   "difficulty": "medium",
   "question": "A 0.1 mol/L weak acid solution has a hydrogen ion concentration of 0.001 mol/L. What percentage of the acid is ionised?",
   "options": [
-   "20",
    "1",
    "10",
-   "2"
+   "2",
+   "20"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The ionised part is 0.001 out of 0.1, times 100 = 1 percent.",
   "topic_tag": "ionisation"
  },
@@ -6726,12 +6726,12 @@
   "difficulty": "medium",
   "question": "In a 0.01 mol/L solution the ionised hydrogen reaches 0.0001 mol/L. What percentage of the acid has ionised?",
   "options": [
-   "0.5",
-   "20",
    "1",
-   "10"
+   "10",
+   "0.5",
+   "20"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The ionised part is 0.0001 out of 0.01, times 100 = 1 percent.",
   "topic_tag": "ionisation"
  },
@@ -6742,12 +6742,12 @@
   "difficulty": "medium",
   "question": "Find the percentage ionisation when 1e-05 mol/L of hydrogen ions comes from a 0.1 mol/L acid?",
   "options": [
+   "0.005",
    "0.02",
    "0.01",
-   "0.04",
-   "0.03"
+   "0.001"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The ionised part is 1e-5 out of 0.1, times 100 = 0.01 percent.",
   "topic_tag": "ionisation"
  },
@@ -6774,12 +6774,12 @@
   "difficulty": "medium",
   "question": "A buffer of pKa 4 holds 1.0 mol/L base form against 0.1 mol/L acid form. What pH does it hold?",
   "options": [
-   "14",
-   "5",
+   "1",
    "10",
-   "50"
+   "4",
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The ratio is 10, and pKa plus its logarithm gives 5.",
   "topic_tag": "buffers"
  },
@@ -6790,12 +6790,12 @@
   "difficulty": "medium",
   "question": "Find the pH of a buffer with pKa 7, 0.01 mol/L of base form and 0.1 mol/L of acid form?",
   "options": [
-   "3",
    "8",
-   "7",
-   "6"
+   "3",
+   "6",
+   "7"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The ratio is 0.1, and pKa plus its logarithm gives 6.",
   "topic_tag": "buffers"
  },
@@ -6806,12 +6806,12 @@
   "difficulty": "medium",
   "question": "A solution has a hydrogen ion concentration of 0.001 mol/L. What is its hydroxide ion concentration? Take Kw = 1.0 x 10^-14?",
   "options": [
-   "2.5e-12",
-   "1e-12",
+   "1.5e-11",
    "1e-11",
-   "1.5e-11"
+   "1e-12",
+   "2.5e-12"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The ion product is 1.0e-14, so 1.0e-14 divided by 0.001 gives 1e-11 mol/L.",
   "topic_tag": "water ionisation"
  },
@@ -6823,11 +6823,11 @@
   "question": "With [H+] = 1e-05 mol/L, what hydroxide concentration does the ion product give? Take Kw = 1.0 x 10^-14?",
   "options": [
    "1e-10",
-   "5e-10",
    "1e-9",
+   "5e-10",
    "5e-11"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The ion product is 1.0e-14, so 1.0e-14 divided by 1e-5 gives 1e-9 mol/L.",
   "topic_tag": "water ionisation"
  },
@@ -6838,9 +6838,9 @@
   "difficulty": "medium",
   "question": "Find [OH-] in a solution whose [H+] is 0.01 mol/L. Take Kw = 1.0 x 10^-14?",
   "options": [
-   "2e-12",
    "5e-13",
    "1e-13",
+   "2e-12",
    "1e-12"
   ],
   "answer_index": 3,
@@ -6854,12 +6854,12 @@
   "difficulty": "medium",
   "question": "A solution has a hydrogen ion concentration of 1e-06 mol/L. What is its hydroxide ion concentration? Take Kw = 1.0 x 10^-14?",
   "options": [
-   "1e-8",
    "5e-10",
+   "1e-8",
    "2e-8",
    "1e-9"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The ion product is 1.0e-14, so 1.0e-14 divided by 1e-6 gives 1e-8 mol/L.",
   "topic_tag": "water ionisation"
  },
@@ -6870,12 +6870,12 @@
   "difficulty": "hard",
   "question": "A buffer has pKa = 5 with 0.1 mol/L of the base form and 0.1 mol/L of the acid form. What is the hydrogen ion concentration?",
   "options": [
-   "0.0001",
-   "2e-5",
    "1e-5",
+   "2e-5",
+   "0.0001",
    "2.5e-6"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The buffer sits at pH 5, so [H+] is ten to the power minus that = 1e-5 mol/L.",
   "topic_tag": "buffers"
  },
@@ -6887,11 +6887,11 @@
   "question": "Find [H+] in a buffer of pKa 4 holding 0.2 mol/L base form and 0.1 mol/L acid form?",
   "options": [
    "0.0001",
-   "5e-5",
    "2.5e-5",
+   "5e-5",
    "0.0005"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The buffer sits at pH 4.301, so [H+] is ten to the power minus that = 5e-5 mol/L.",
   "topic_tag": "buffers"
  },
@@ -6902,12 +6902,12 @@
   "difficulty": "hard",
   "question": "A weak base of Kb = 1e-05 has a concentration of 0.1 mol/L. What is the pH of the solution?",
   "options": [
-   "5.5",
+   "1",
    "10",
-   "17",
-   "11"
+   "11",
+   "5.5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "[OH-] is the square root of 1e-5 times 0.1 = 0.001, so pOH is 3 and pH is 11.",
   "topic_tag": "weak bases"
  },
@@ -6918,7 +6918,7 @@
   "difficulty": "hard",
   "question": "A 0.01 mol/L solution of a weak base of Kb = 1e-05 is prepared. What pH does it show?",
   "options": [
-   "17.5",
+   "0.01",
    "10.5",
    "2.625",
    "0.525"
@@ -6934,12 +6934,12 @@
   "difficulty": "hard",
   "question": "A weak acid of concentration 0.1 mol/L has Ka = 1e-05. What is the pOH of the solution?",
   "options": [
+   "11",
+   "0.1",
    "5.5",
-   "1.1",
-   "110",
-   "11"
+   "1.1"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "[H+] is 0.001, so the pH is 3 and the pOH is 14 minus that = 11.",
   "topic_tag": "weak acids"
  },
@@ -6950,12 +6950,12 @@
   "difficulty": "hard",
   "question": "Find the pOH of a 0.01 mol/L solution of a weak acid of Ka = 1e-06?",
   "options": [
-   "18",
+   "10",
    "11",
-   "20",
-   "10"
+   "6",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "[H+] is 0.0001, so the pH is 4 and the pOH is 14 minus that = 10.",
   "topic_tag": "weak acids"
  },
@@ -6967,9 +6967,9 @@
   "question": "A weak acid of concentration 1.0 mol/L has Ka = 0.0001. What is the pOH of the solution?",
   "options": [
    "13",
-   "16",
+   "6",
    "12",
-   "120"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "[H+] is 0.01, so the pH is 2 and the pOH is 14 minus that = 12.",
@@ -6982,10 +6982,10 @@
   "difficulty": "hard",
   "question": "0.01 mol of a strong monoprotic acid is dissolved to make 1.0 L of solution. What is the pH?",
   "options": [
-   "3",
    "12",
+   "20",
    "2",
-   "20"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "The concentration is 0.01 mol over 1 L = 0.01 mol/L, so the pH is 2.",
@@ -7015,8 +7015,8 @@
   "question": "A solution has a hydrogen ion concentration of 0.0001 mol/L. What is its pH?",
   "options": [
    "4",
-   "10",
    "8",
+   "3",
    "2"
   ],
   "answer_index": 0,
@@ -7030,10 +7030,10 @@
   "difficulty": "easy",
   "question": "The hydrogen ion concentration of a solution is 1e-06 mol/L. What pH does that give?",
   "options": [
-   "12",
-   "60",
+   "8",
+   "3",
    "6",
-   "8"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "pH is minus the logarithm of 1e-6, which is 6.",
@@ -7048,10 +7048,10 @@
   "options": [
    "2e-5",
    "2.5e-6",
-   "0.0001",
-   "1e-5"
+   "1e-5",
+   "0.0001"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The concentration is ten to the power minus 5 = 1e-5 mol/L.",
   "topic_tag": "hydrogen ion concentration"
  },
@@ -7062,12 +7062,12 @@
   "difficulty": "easy",
   "question": "At pH 6, what hydrogen ion concentration does the solution hold?",
   "options": [
-   "1.5e-6",
-   "2.5e-6",
+   "2.5e-7",
    "1e-6",
-   "2.5e-7"
+   "1.5e-6",
+   "2.5e-6"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The concentration is ten to the power minus 6 = 1e-6 mol/L.",
   "topic_tag": "hydrogen ion concentration"
  },
@@ -7078,12 +7078,12 @@
   "difficulty": "easy",
   "question": "A solution has a pH of 2. What is its pOH?",
   "options": [
-   "120",
-   "240",
+   "2",
    "12",
-   "1.2"
+   "1.2",
+   "120"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "At 25 C pH plus pOH is 14, so 14 minus 2 = 12.",
   "topic_tag": "poh"
  },
@@ -7094,12 +7094,12 @@
   "difficulty": "easy",
   "question": "At pH 9, what pOH does the solution show at 25 C?",
   "options": [
+   "5",
    "1",
-   "9",
-   "6",
-   "5"
+   "4",
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "At 25 C pH plus pOH is 14, so 14 minus 9 = 5.",
   "topic_tag": "poh"
  },
@@ -7113,7 +7113,7 @@
    "1",
    "2",
    "4",
-   "8"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "A strong acid is fully ionised, so pH = -log(0.0001) = 4.",
@@ -7126,12 +7126,12 @@
   "difficulty": "easy",
   "question": "A strong monoprotic acid is 0.005 mol/L. What pH does the solution have?",
   "options": [
-   "4.602",
+   "1.151",
+   "0.005",
    "0.2301",
-   "2.301",
-   "1.151"
+   "2.301"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A strong acid is fully ionised, so pH = -log(0.005) = 2.301.",
   "topic_tag": "strong acids"
  },
@@ -7142,12 +7142,12 @@
   "difficulty": "medium",
   "question": "10 mL of a 0.1 mol/L strong acid is diluted to 100 mL. What is the new pH?",
   "options": [
-   "12",
-   "3",
+   "2",
    "1",
-   "2"
+   "12",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Dilution takes the acid to 0.01 mol/L, and minus its logarithm is 2.",
   "topic_tag": "dilution"
  },
@@ -7160,8 +7160,8 @@
   "options": [
    "8",
    "4",
-   "2",
-   "40"
+   "3",
+   "2"
   ],
   "answer_index": 1,
   "explanation": "The ionised part is 0.002 out of 0.05, times 100 = 4 percent.",
@@ -7174,7 +7174,7 @@
   "difficulty": "medium",
   "question": "A buffer has pKa = 6, with 1.0 mol/L of the base form and 0.1 mol/L of the acid form. What is its pH?",
   "options": [
-   "16",
+   "1",
    "7",
    "6",
    "5"
@@ -7190,9 +7190,9 @@
   "difficulty": "hard",
   "question": "A buffer has pKa = 6 with 0.5 mol/L of the base form and 0.5 mol/L of the acid form. What is the hydrogen ion concentration?",
   "options": [
-   "1e-5",
    "2e-6",
    "5e-7",
+   "1e-5",
    "1e-6"
   ],
   "answer_index": 3,
@@ -7206,12 +7206,12 @@
   "difficulty": "easy",
   "question": "At equilibrium a reaction A + B = C + D has concentrations 0.1, 0.1, 0.2 and 0.2 mol/L. What is Kc?",
   "options": [
-   "40",
-   "2",
+   "8",
    "4",
-   "8"
+   "3",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Kc is the products over the reactants: (0.2 times 0.2) over (0.1 times 0.1) = 4.",
   "topic_tag": "equilibrium constant"
  },
@@ -7222,7 +7222,7 @@
   "difficulty": "easy",
   "question": "A reaction of the form A + B = C + D settles with 0.2, 0.2, 0.4 and 0.4 mol/L present. What is its Kc?",
   "options": [
-   "40",
+   "3",
    "12",
    "4",
    "2"
@@ -7238,12 +7238,12 @@
   "difficulty": "easy",
   "question": "Find Kc when the equilibrium concentrations of A + B = C + D are 0.5, 0.5, 0.25 and 0.25 mol/L?",
   "options": [
-   "0.025",
    "0.125",
-   "0.375",
-   "0.25"
+   "0.0833",
+   "0.25",
+   "0.025"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Kc is the products over the reactants: (0.25 times 0.25) over (0.5 times 0.5) = 0.25.",
   "topic_tag": "equilibrium constant"
  },
@@ -7254,12 +7254,12 @@
   "difficulty": "easy",
   "question": "A reaction has a reaction quotient Q = 2 and an equilibrium constant K = 10. In which direction does it shift?",
   "options": [
-   "the reaction stops",
-   "toward the reactants",
+   "it does not shift",
    "toward the products",
-   "it does not shift"
+   "toward the reactants",
+   "the reaction stops"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Q of 2 is below K of 10, so the forward reaction runs and more product forms.",
   "topic_tag": "reaction quotient"
  },
@@ -7270,12 +7270,12 @@
   "difficulty": "easy",
   "question": "For a system with Q = 20 while K = 5, which way does the net change go?",
   "options": [
-   "toward the products",
    "it does not shift",
-   "the reaction stops",
-   "toward the reactants"
+   "toward the products",
+   "toward the reactants",
+   "the reaction stops"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Q of 20 is above K of 5, so the reverse reaction runs and reactant forms.",
   "topic_tag": "reaction quotient"
  },
@@ -7286,12 +7286,12 @@
   "difficulty": "easy",
   "question": "A mixture shows Q = 0.5 against K = 2. Which way will it move to reach equilibrium?",
   "options": [
-   "it does not shift",
-   "toward the reactants",
    "toward the products",
-   "the reaction stops"
+   "the reaction stops",
+   "it does not shift",
+   "toward the reactants"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Q of 0.5 sits below K of 2, so the forward reaction is favoured.",
   "topic_tag": "reaction quotient"
  },
@@ -7302,12 +7302,12 @@
   "difficulty": "easy",
   "question": "At some instant Q reads 8 and K equals 3. Which direction does the net reaction take?",
   "options": [
-   "the reaction stops",
    "toward the reactants",
-   "toward the products",
-   "it does not shift"
+   "it does not shift",
+   "the reaction stops",
+   "toward the products"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Q of 8 is above K of 3, so the mixture must run backwards toward the reactants.",
   "topic_tag": "reaction quotient"
  },
@@ -7318,9 +7318,9 @@
   "difficulty": "easy",
   "question": "A system sits with Q = 4 and K = 4. What does the composition do from there?",
   "options": [
-   "the reaction stops",
-   "toward the reactants",
    "toward the products",
+   "toward the reactants",
+   "the reaction stops",
    "it does not shift"
   ],
   "answer_index": 3,
@@ -7335,8 +7335,8 @@
   "question": "A cell has a cathode potential of 0.34 V and an anode potential of -0.76 V. What is the cell potential?",
   "options": [
    "0.34",
-   "2.2",
    "0.55",
+   "0.76",
    "1.1"
   ],
   "answer_index": 3,
@@ -7350,12 +7350,12 @@
   "difficulty": "easy",
   "question": "With a cathode at 0.8 V and an anode at -0.13 V, what cell potential does the cell deliver?",
   "options": [
+   "0.8",
    "0.465",
-   "0.093",
-   "1.395",
-   "0.93"
+   "0.93",
+   "0.093"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The cell potential is the cathode minus the anode: 0.8 minus -0.13 = 0.93 V.",
   "topic_tag": "cell potential"
  },
@@ -7366,12 +7366,12 @@
   "difficulty": "easy",
   "question": "Find the cell potential when the cathode sits at 0.34 V and the anode at 0.0 V?",
   "options": [
+   "0.17",
+   "0.034",
    "0.34",
-   "1.02",
-   "0.68",
-   "0.17"
+   "0.68"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The cell potential is the cathode minus the anode: 0.34 minus 0 = 0.34 V.",
   "topic_tag": "cell potential"
  },
@@ -7382,12 +7382,12 @@
   "difficulty": "easy",
   "question": "A cell has a cathode potential of 0.77 V and an anode potential of 0.34 V. What is the cell potential?",
   "options": [
+   "0.34",
+   "0.43",
    "0.77",
-   "0.215",
-   "1.11",
-   "0.43"
+   "0.215"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The cell potential is the cathode minus the anode: 0.77 minus 0.34 = 0.43 V.",
   "topic_tag": "cell potential"
  },
@@ -7398,12 +7398,12 @@
   "difficulty": "easy",
   "question": "A current of 2 A flows for 60 s. How much charge passes?",
   "options": [
+   "240",
    "120",
-   "1200",
-   "2400",
-   "240"
+   "60",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Charge is current times time: 2 A times 60 s = 120 C.",
   "topic_tag": "electrolysis"
  },
@@ -7414,12 +7414,12 @@
   "difficulty": "easy",
   "question": "A cell carries 0.5 A for 120 s. What charge goes through it?",
   "options": [
-   "30",
-   "15",
    "60",
-   "90"
+   "15",
+   "30",
+   "6"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Charge is current times time: 0.5 A times 120 s = 60 C.",
   "topic_tag": "electrolysis"
  },
@@ -7430,12 +7430,12 @@
   "difficulty": "easy",
   "question": "Find the charge delivered by 3 A over 30 s?",
   "options": [
-   "180",
+   "3",
+   "33",
    "45",
-   "90",
-   "33"
+   "90"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Charge is current times time: 3 A times 30 s = 90 C.",
   "topic_tag": "electrolysis"
  },
@@ -7446,12 +7446,12 @@
   "difficulty": "medium",
   "question": "A reaction A + B = 2C settles at 0.1, 0.1 and 0.2 mol/L for A, B and C. What is Kc?",
   "options": [
-   "4",
-   "8",
    "2",
-   "1"
+   "4",
+   "1",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Kc is the square of 0.2 over 0.1 times 0.1 = 4.",
   "topic_tag": "equilibrium constant"
  },
@@ -7463,11 +7463,11 @@
   "question": "For A + B = 2C the equilibrium concentrations are 0.2, 0.5 and 0.4 mol/L. What Kc does that give?",
   "options": [
    "0.8",
-   "0.16",
    "1.6",
-   "3.2"
+   "0.2",
+   "0.16"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Kc is the square of 0.4 over 0.2 times 0.5 = 1.6.",
   "topic_tag": "equilibrium constant"
  },
@@ -7478,12 +7478,12 @@
   "difficulty": "medium",
   "question": "Find Kc of A + B = 2C when A is 0.5, B is 0.2 and C is 0.3 mol/L at equilibrium?",
   "options": [
+   "0.9",
    "0.45",
-   "1.8",
    "0.09",
-   "0.9"
+   "0.5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Kc is the square of 0.3 over 0.5 times 0.2 = 0.9.",
   "topic_tag": "equilibrium constant"
  },
@@ -7494,10 +7494,10 @@
   "difficulty": "medium",
   "question": "A reaction has Kc = 4. What is the equilibrium constant of the reverse reaction?",
   "options": [
-   "0.75",
+   "0.025",
    "0.25",
-   "1.75",
-   "1.25"
+   "0.75",
+   "0.125"
   ],
   "answer_index": 1,
   "explanation": "Reversing the reaction inverts the constant: 1 divided by 4 = 0.25.",
@@ -7510,12 +7510,12 @@
   "difficulty": "medium",
   "question": "If the forward reaction carries Kc = 2, what constant belongs to the backward reaction?",
   "options": [
+   "0.05",
    "0.25",
    "0.5",
-   "2.5",
    "1.5"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Reversing the reaction inverts the constant: 1 divided by 2 = 0.5.",
   "topic_tag": "reverse reaction"
  },
@@ -7526,7 +7526,7 @@
   "difficulty": "medium",
   "question": "Find the equilibrium constant of the reverse reaction when the forward one is 10?",
   "options": [
-   "0.2",
+   "0.0333",
    "0.1",
    "0.05",
    "0.01"
@@ -7544,10 +7544,10 @@
   "options": [
    "-424.6",
    "-21.23",
-   "-212.3",
-   "-106.2"
+   "-106.2",
+   "-212.3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The change is minus 2 times 96500 times 1.1, divided by 1000 = -212.3 kJ/mol.",
   "topic_tag": "gibbs and cells"
  },
@@ -7558,12 +7558,12 @@
   "difficulty": "medium",
   "question": "With 1 electron moving through a potential of 0.76 V, what Gibbs energy change per mole results? Take F = 96500 C/mol?",
   "options": [
-   "-146.7",
    "-73.34",
+   "-146.7",
    "-7.334",
    "-36.67"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The change is minus 1 times 96500 times 0.76, divided by 1000 = -73.34 kJ/mol.",
   "topic_tag": "gibbs and cells"
  },
@@ -7574,12 +7574,12 @@
   "difficulty": "medium",
   "question": "Find the Gibbs energy change of a cell of 0.34 V that transfers 2 electrons. Take F = 96500 C/mol?",
   "options": [
+   "-131.2",
    "-65.62",
    "-6.562",
-   "-131.2",
    "-32.81"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The change is minus 2 times 96500 times 0.34, divided by 1000 = -65.62 kJ/mol.",
   "topic_tag": "gibbs and cells"
  },
@@ -7590,12 +7590,12 @@
   "difficulty": "medium",
   "question": "A cell has a standard potential of 1.1 V with 2 electrons transferred and a reaction quotient of 0.01. What is its potential? Use E = E0 - (0.0592/z)log(Q)?",
   "options": [
-   "1.159",
-   "1.218",
    "1.041",
-   "0.5796"
+   "0.5796",
+   "1.159",
+   "1.1"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "log(0.01) is -2, and 1.1 minus 0.0592/2 times that gives 1.159 V.",
   "topic_tag": "nernst equation"
  },
@@ -7606,9 +7606,9 @@
   "difficulty": "medium",
   "question": "A cell of standard potential 0.76 V moves 2 electrons with Q = 0.1. What potential does the Nernst equation give?",
   "options": [
-   "0.07896",
-   "0.8192",
    "0.03948",
+   "0.76",
+   "0.07896",
    "0.7896"
   ],
   "answer_index": 3,
@@ -7622,12 +7622,12 @@
   "difficulty": "medium",
   "question": "Find the cell potential for E0 = 0.34 V, 1 electron and Q = 0.001. Use E = E0 - (0.0592/z)log(Q)?",
   "options": [
-   "0.6952",
    "0.5176",
    "0.05176",
-   "0.1624"
+   "0.1624",
+   "0.34"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "log(0.001) is -3, and 0.34 minus 0.0592/1 times that gives 0.5176 V.",
   "topic_tag": "nernst equation"
  },
@@ -7638,12 +7638,12 @@
   "difficulty": "medium",
   "question": "A cell has a standard potential of 0.5 V with 1 electron transferred and a reaction quotient of 10. What is its potential? Use E = E0 - (0.0592/z)log(Q)?",
   "options": [
-   "0.08816",
-   "0.4408",
    "0.04408",
-   "0.02204"
+   "0.02204",
+   "0.4408",
+   "0.08816"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "log(10) is 1, and 0.5 minus 0.0592/1 times that gives 0.4408 V.",
   "topic_tag": "nernst equation"
  },
@@ -7654,12 +7654,12 @@
   "difficulty": "medium",
   "question": "96500 C of charge passes through a cell that needs 1 electron per ion. How many moles of the element are deposited? Take F = 96500 C/mol?",
   "options": [
-   "10",
+   "1",
    "20",
-   "2",
-   "1"
+   "10",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Divide the charge by zF: 96500 over 1 times 96500 = 1 mol.",
   "topic_tag": "electrolysis"
  },
@@ -7670,12 +7670,12 @@
   "difficulty": "medium",
   "question": "96500 C flows through a solution that needs 2 electrons per ion. How many moles of metal plate out? Take F = 96500 C/mol?",
   "options": [
-   "0.5",
    "0.05",
-   "0.75",
+   "0.1667",
+   "0.5",
    "0.25"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Divide the charge by zF: 96500 over 2 times 96500 = 0.5 mol.",
   "topic_tag": "electrolysis"
  },
@@ -7686,12 +7686,12 @@
   "difficulty": "medium",
   "question": "193000 C of charge passes through a cell that needs 2 electrons per ion. How many moles of the element are deposited? Take F = 96500 C/mol?",
   "options": [
-   "2",
-   "10",
    "1",
-   "3"
+   "3",
+   "10",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Divide the charge by zF: 193000 over 2 times 96500 = 1 mol.",
   "topic_tag": "electrolysis"
  },
@@ -7703,11 +7703,11 @@
   "question": "48250 C flows through a solution that needs 1 electron per ion. How many moles of metal plate out? Take F = 96500 C/mol?",
   "options": [
    "0.25",
+   "0.1667",
    "0.5",
-   "0.05",
-   "1.5"
+   "0.05"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Divide the charge by zF: 48250 over 1 times 96500 = 0.5 mol.",
   "topic_tag": "electrolysis"
  },
@@ -7718,12 +7718,12 @@
   "difficulty": "hard",
   "question": "A reaction has a Gibbs energy change of -50 kJ/mol at 298 K. What is its equilibrium constant? Take R = 8.31 J/(mol K)?",
   "options": [
+   "50",
    "5.871e8",
-   "1.174e10",
    "1.174e9",
    "5.871e7"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "K is the exponential of minus dG over RT, so exp(20.19) = 5.871e8.",
   "topic_tag": "gibbs and equilibrium"
  },
@@ -7766,12 +7766,12 @@
   "difficulty": "hard",
   "question": "1 A passes for 3600 s through a bath that needs 1 electron per ion. What mass of metal of molar mass 108 g/mol plates out? Take F = 96500 C/mol?",
   "options": [
+   "4.029",
    "0.8058",
    "0.4029",
-   "4.029",
    "0.2015"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The charge is 3600 C, which is 0.03731 mol over zF, and times 108 g/mol that is 4.029 g.",
   "topic_tag": "electrolysis"
  },
@@ -7782,9 +7782,9 @@
   "difficulty": "hard",
   "question": "A reaction A = 2B starts with 5 mol/L of A and has Kc = 4. What is the equilibrium concentration of B, in mol/L?",
   "options": [
-   "0.3583",
-   "3.583",
    "0.8956",
+   "3.583",
+   "0.3583",
    "1.791"
   ],
   "answer_index": 1,
@@ -7798,12 +7798,12 @@
   "difficulty": "hard",
   "question": "For A = 2B with 10 mol/L of A to begin and Kc = 9, what equilibrium concentration of B results?",
   "options": [
-   "3.75",
    "7.5",
-   "22.5",
-   "0.75"
+   "0.75",
+   "3.75",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "With x mol of A reacted, B is 2x, and 4x^2 over (10 - x) = 9 gives [B] = 7.5 mol/L.",
   "topic_tag": "ice tables"
  },
@@ -7814,12 +7814,12 @@
   "difficulty": "hard",
   "question": "How long, in seconds, must 2 A flow to deposit 3.2 g of a metal of molar mass 64 g/mol needing 2 electrons per ion? Take F = 96500 C/mol?",
   "options": [
-   "2412",
    "4825",
+   "2412",
    "482.5",
-   "9650"
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "3.2 g is 0.05 mol, so the charge is 9650 C, and at 2 A that takes 4825 s.",
   "topic_tag": "electrolysis"
  },
@@ -7830,8 +7830,8 @@
   "difficulty": "easy",
   "question": "At equilibrium a reaction A + B = C + D has concentrations 0.4, 0.5, 0.2 and 0.5 mol/L. What is Kc?",
   "options": [
-   "2.5",
-   "3.5",
+   "0.2",
+   "0.4",
    "1.5",
    "0.5"
   ],
@@ -7846,7 +7846,7 @@
   "difficulty": "easy",
   "question": "A reaction of the form A + B = C + D settles with 0.2, 0.3, 0.6 and 0.4 mol/L present. What is its Kc?",
   "options": [
-   "40",
+   "3",
    "8",
    "4",
    "2"
@@ -7862,12 +7862,12 @@
   "difficulty": "easy",
   "question": "With a cathode at 1.36 V and an anode at -0.44 V, what cell potential does the cell deliver?",
   "options": [
+   "0.44",
    "1.36",
    "1.8",
-   "0.92",
-   "3.6"
+   "0.92"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The cell potential is the cathode minus the anode: 1.36 minus -0.44 = 1.8 V.",
   "topic_tag": "cell potential"
  },
@@ -7878,12 +7878,12 @@
   "difficulty": "easy",
   "question": "A current of 1 A flows for 600 s. How much charge passes?",
   "options": [
+   "1",
    "1200",
-   "600",
    "300",
-   "6000"
+   "600"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Charge is current times time: 1 A times 600 s = 600 C.",
   "topic_tag": "electrolysis"
  },
@@ -7895,9 +7895,9 @@
   "question": "A cell carries 2 A for 45 s. What charge goes through it?",
   "options": [
    "90",
-   "900",
-   "180",
-   "270"
+   "2",
+   "45",
+   "180"
   ],
   "answer_index": 0,
   "explanation": "Charge is current times time: 2 A times 45 s = 90 C.",
@@ -7911,7 +7911,7 @@
   "question": "A reaction A + B = 2C settles at 0.4, 0.25 and 0.5 mol/L for A, B and C. What is Kc?",
   "options": [
    "0.25",
-   "3.75",
+   "2",
    "1.25",
    "2.5"
   ],
@@ -7928,8 +7928,8 @@
   "options": [
    "2",
    "20",
-   "10",
-   "40"
+   "40",
+   "10"
   ],
   "answer_index": 0,
   "explanation": "Reversing the reaction inverts the constant: 1 divided by 0.5 = 2.",
@@ -7942,12 +7942,12 @@
   "difficulty": "medium",
   "question": "A cell transfers 3 electrons with a potential of 1.5 V. What is the Gibbs energy change in kJ/mol? Take F = 96500 C/mol?",
   "options": [
+   "-868.5",
    "-434.2",
-   "-43.42",
    "-217.1",
-   "-868.5"
+   "-43.42"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The change is minus 3 times 96500 times 1.5, divided by 1000 = -434.2 kJ/mol.",
   "topic_tag": "gibbs and cells"
  },
@@ -7959,7 +7959,7 @@
   "question": "A reaction has a Gibbs energy change of -10 kJ/mol at 298 K. What is its equilibrium constant? Take R = 8.31 J/(mol K)?",
   "options": [
    "4.038",
-   "113.4",
+   "10",
    "56.72",
    "5.672"
   ],
@@ -7975,9 +7975,9 @@
   "question": "What mass of metal of molar mass 27 g/mol is deposited when 3 A flows for 10800 s through a solution needing 3 electrons per ion? Take F = 96500 C/mol?",
   "options": [
    "3.022",
+   "3",
    "0.3022",
-   "1.511",
-   "6.044"
+   "1.511"
   ],
   "answer_index": 0,
   "explanation": "The charge is 32400 C, which is 0.1119 mol over zF, and times 27 g/mol that is 3.022 g.",
@@ -7991,9 +7991,9 @@
   "question": "A reaction A = 2B starts with 4 mol/L of A and has Kc = 1. What is the equilibrium concentration of B, in mol/L?",
   "options": [
    "1.766",
-   "5.297",
-   "17.66",
-   "3.531"
+   "3.531",
+   "0.883",
+   "1"
   ],
   "answer_index": 0,
   "explanation": "With x mol of A reacted, B is 2x, and 4x^2 over (4 - x) = 1 gives [B] = 1.766 mol/L.",

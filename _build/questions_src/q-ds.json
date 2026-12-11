@@ -7,11 +7,11 @@
   "question": "An array stores 5 elements and counting starts at 0. What index holds the last element?",
   "options": [
    "5",
+   "6",
    "2",
-   "4",
-   "6"
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The first element takes index 0, so the last takes n minus one.",
   "topic_tag": "array indexing"
  },
@@ -22,12 +22,12 @@
   "difficulty": "easy",
   "question": "For an array of 8 elements, which index is the final one?",
   "options": [
-   "8",
+   "0",
    "6",
-   "7",
-   "0"
+   "8",
+   "7"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The first element takes index 0, so the last takes n minus one.",
   "topic_tag": "array indexing"
  },
@@ -38,12 +38,12 @@
   "difficulty": "easy",
   "question": "A full dynamic array holds 4 elements and one append triggers growth. What capacity does it reach?",
   "options": [
+   "8",
    "16",
    "10",
-   "8",
    "12"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Doubling allocates twice the old capacity.",
   "topic_tag": "dynamic arrays"
  },
@@ -55,8 +55,8 @@
   "question": "When the capacity 8 is exhausted, doubling gives what new capacity?",
   "options": [
    "15",
-   "17",
    "32",
+   "17",
    "16"
   ],
   "answer_index": 3,
@@ -70,12 +70,12 @@
   "difficulty": "easy",
   "question": "A grid is declared with 3 rows and 4 columns. How many cells does it hold?",
   "options": [
-   "11",
-   "10",
    "12",
-   "24"
+   "3",
+   "10",
+   "11"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each row carries one cell per column, so the two counts multiply.",
   "topic_tag": "array layout"
  },
@@ -86,12 +86,12 @@
   "difficulty": "easy",
   "question": "How many elements fit in a 2 by 5 two-dimensional array?",
   "options": [
-   "11",
    "10",
+   "11",
    "12",
    "20"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Each row carries one cell per column, so the two counts multiply.",
   "topic_tag": "array layout"
  },
@@ -102,10 +102,10 @@
   "difficulty": "easy",
   "question": "An array of 10 elements is read at index 3. How many elements are examined?",
   "options": [
-   "0",
+   "4",
    "10",
    "1",
-   "4"
+   "0"
   ],
   "answer_index": 2,
   "explanation": "Address arithmetic jumps straight to the cell, so one read happens.",
@@ -118,9 +118,9 @@
   "difficulty": "easy",
   "question": "Reading position 7 of a 20 element array touches how many cells?",
   "options": [
-   "0",
-   "1",
    "20",
+   "1",
+   "0",
    "11"
   ],
   "answer_index": 1,
@@ -150,10 +150,10 @@
   "difficulty": "easy",
   "question": "Summing 10 array values in one pass costs how many additions?",
   "options": [
+   "8",
    "5",
-   "10",
    "9",
-   "8"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "The first value starts the total and each later value is added once.",
@@ -166,12 +166,12 @@
   "difficulty": "medium",
   "question": "An array of 10 elements receives a new value at index 3. How many elements shift right?",
   "options": [
-   "10",
    "3",
    "7",
-   "0"
+   "0",
+   "6"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Everything from the insertion point onward moves one slot.",
   "topic_tag": "array insertion"
  },
@@ -183,9 +183,9 @@
   "question": "Inserting at position 5 in an array of 12 moves how many existing elements?",
   "options": [
    "14",
-   "0",
+   "12",
    "7",
-   "12"
+   "0"
   ],
   "answer_index": 2,
   "explanation": "Everything from the insertion point onward moves one slot.",
@@ -198,12 +198,12 @@
   "difficulty": "medium",
   "question": "The first element of an array of 4 elements is removed and the rest shift. How many elements move?",
   "options": [
-   "4",
-   "2",
+   "1",
    "0",
-   "3"
+   "3",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Every remaining element moves one slot left.",
   "topic_tag": "array deletion"
  },
@@ -214,12 +214,12 @@
   "difficulty": "medium",
   "question": "Deleting the element at index 0 of a 6 element array shifts how many values?",
   "options": [
+   "5",
    "6",
-   "15",
    "0",
-   "5"
+   "15"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Every remaining element moves one slot left.",
   "topic_tag": "array deletion"
  },
@@ -230,12 +230,12 @@
   "difficulty": "medium",
   "question": "Deleting the element at index 0 of an 11 element array shifts how many values?",
   "options": [
-   "11",
+   "10",
    "12",
    "20",
-   "10"
+   "11"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Every remaining element moves one slot left.",
   "topic_tag": "array deletion"
  },
@@ -246,12 +246,12 @@
   "difficulty": "medium",
   "question": "Elements occupy 4 bytes each and the array starts at offset 0. What is the byte offset of element 3?",
   "options": [
+   "13",
    "16",
    "24",
-   "12",
-   "13"
+   "12"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The offset is the index multiplied by the element size.",
   "topic_tag": "array layout"
  },
@@ -262,9 +262,9 @@
   "difficulty": "medium",
   "question": "With an 8 byte element size, how many bytes precede element 5?",
   "options": [
-   "48",
-   "13",
    "80",
+   "13",
+   "48",
    "40"
   ],
   "answer_index": 3,
@@ -278,12 +278,12 @@
   "difficulty": "medium",
   "question": "With a 4 byte element size, how many bytes precede element 10?",
   "options": [
-   "44",
    "80",
+   "40",
    "14",
-   "40"
+   "44"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The offset is the index multiplied by the element size.",
   "topic_tag": "array layout"
  },
@@ -294,10 +294,10 @@
   "difficulty": "medium",
   "question": "A dynamic array is full at capacity 4 and 1 element are appended one by one with doubling. What capacity does it end with?",
   "options": [
-   "16",
+   "5",
    "8",
    "10",
-   "5"
+   "16"
   ],
   "answer_index": 1,
   "explanation": "The capacity doubles until it can hold the old contents plus the new elements.",
@@ -310,12 +310,12 @@
   "difficulty": "medium",
   "question": "Starting at capacity 8, appending 3 elements with doubling grows the capacity to what value?",
   "options": [
+   "16",
    "11",
-   "32",
    "24",
-   "16"
+   "32"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The capacity doubles until it can hold the old contents plus the new elements.",
   "topic_tag": "dynamic arrays"
  },
@@ -326,12 +326,12 @@
   "difficulty": "medium",
   "question": "A dynamic array is full at capacity 8 and 9 elements are appended one by one with doubling. What capacity does it end with?",
   "options": [
-   "72",
    "32",
+   "17",
    "16",
-   "17"
+   "8"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The capacity doubles until it can hold the old contents plus the new elements.",
   "topic_tag": "dynamic arrays"
  },
@@ -342,10 +342,10 @@
   "difficulty": "medium",
   "question": "An array of 6 four-byte integers is allocated. How many bytes does it need?",
   "options": [
-   "48",
+   "12",
    "10",
    "24",
-   "12"
+   "6"
   ],
   "answer_index": 2,
   "explanation": "The element count multiplies by the size of one element.",
@@ -358,12 +358,12 @@
   "difficulty": "medium",
   "question": "How much memory does a 10 element int array take when an int is 4 bytes?",
   "options": [
-   "20",
    "10",
+   "40",
    "14",
-   "40"
+   "20"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The element count multiplies by the size of one element.",
   "topic_tag": "array layout"
  },
@@ -374,12 +374,12 @@
   "difficulty": "hard",
   "question": "Appending 4 elements one by one to a doubling array that starts at capacity 1 copies how many elements in total?",
   "options": [
-   "3",
-   "16",
+   "4",
    "13",
-   "4"
+   "16",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The copied sizes form the doubling series, whose total stays under twice the count.",
   "topic_tag": "dynamic arrays"
  },
@@ -391,11 +391,11 @@
   "question": "With doubling growth from capacity 1, 6 appends cause how many element copies altogether?",
   "options": [
    "36",
-   "17",
    "7",
+   "17",
    "14"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The copied sizes form the doubling series, whose total stays under twice the count.",
   "topic_tag": "dynamic arrays"
  },
@@ -407,11 +407,11 @@
   "question": "Starting from capacity 1, how many reallocations happen while 8 elements are appended?",
   "options": [
    "8",
-   "13",
    "4",
-   "3"
+   "3",
+   "13"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A new block is taken only at the powers of two along the way.",
   "topic_tag": "dynamic arrays"
  },
@@ -439,11 +439,11 @@
   "question": "An array holds 4 elements at capacity 4 and one append forces growth. How many elements are copied by that single append?",
   "options": [
    "1",
-   "4",
    "14",
+   "4",
    "8"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The whole old block moves into the new one before the new value lands.",
   "topic_tag": "dynamic arrays"
  },
@@ -454,9 +454,9 @@
   "difficulty": "hard",
   "question": "The append that triggers doubling on a full array of 6 elements copies how many values?",
   "options": [
-   "12",
-   "16",
    "1",
+   "16",
+   "12",
    "6"
   ],
   "answer_index": 3,
@@ -470,12 +470,12 @@
   "difficulty": "easy",
   "question": "An array stores 10 elements and counting starts at 0. What index holds the last element?",
   "options": [
+   "11",
    "9",
    "5",
-   "10",
-   "11"
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The first element takes index 0, so the last takes n minus one.",
   "topic_tag": "array indexing"
  },
@@ -487,8 +487,8 @@
   "question": "For an array of 12 elements, which index is the final one?",
   "options": [
    "11",
-   "12",
    "0",
+   "12",
    "10"
   ],
   "answer_index": 0,
@@ -502,12 +502,12 @@
   "difficulty": "easy",
   "question": "A full dynamic array holds 16 elements and one append triggers growth. What capacity does it reach?",
   "options": [
+   "31",
+   "17",
    "32",
-   "64",
-   "16",
-   "17"
+   "16"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Doubling allocates twice the old capacity.",
   "topic_tag": "dynamic arrays"
  },
@@ -518,12 +518,12 @@
   "difficulty": "easy",
   "question": "When the capacity 32 is exhausted, doubling gives what new capacity?",
   "options": [
-   "33",
-   "64",
    "32",
-   "128"
+   "33",
+   "63",
+   "64"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Doubling allocates twice the old capacity.",
   "topic_tag": "dynamic arrays"
  },
@@ -534,12 +534,12 @@
   "difficulty": "easy",
   "question": "A grid is declared with 4 rows and 6 columns. How many cells does it hold?",
   "options": [
-   "10",
-   "24",
+   "4",
    "14",
-   "48"
+   "10",
+   "24"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Each row carries one cell per column, so the two counts multiply.",
   "topic_tag": "array layout"
  },
@@ -550,12 +550,12 @@
   "difficulty": "easy",
   "question": "How many elements fit in a 5 by 3 two-dimensional array?",
   "options": [
-   "30",
-   "13",
    "14",
-   "15"
+   "5",
+   "15",
+   "13"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Each row carries one cell per column, so the two counts multiply.",
   "topic_tag": "array layout"
  },
@@ -566,10 +566,10 @@
   "difficulty": "easy",
   "question": "An array of 50 elements is read at index 49. How many elements are examined?",
   "options": [
-   "3",
-   "1",
    "0",
-   "2"
+   "1",
+   "2",
+   "3"
   ],
   "answer_index": 1,
   "explanation": "Address arithmetic jumps straight to the cell, so one read happens.",
@@ -582,12 +582,12 @@
   "difficulty": "easy",
   "question": "Reading position 0 of a 100 element array touches how many cells?",
   "options": [
-   "2",
-   "1",
    "0",
-   "11"
+   "11",
+   "1",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Address arithmetic jumps straight to the cell, so one read happens.",
   "topic_tag": "array indexing"
  },
@@ -599,9 +599,9 @@
   "question": "A loop adds up every element of an array of 15 numbers. How many additions does it make?",
   "options": [
    "14",
-   "16",
+   "15",
    "28",
-   "15"
+   "16"
   ],
   "answer_index": 0,
   "explanation": "The first value starts the total and each later value is added once.",
@@ -614,12 +614,12 @@
   "difficulty": "easy",
   "question": "Summing 25 array values in one pass costs how many additions?",
   "options": [
-   "48",
    "24",
+   "48",
    "34",
    "12"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The first value starts the total and each later value is added once.",
   "topic_tag": "array traversal"
  },
@@ -630,12 +630,12 @@
   "difficulty": "medium",
   "question": "An array of 20 elements receives a new value at index 1. How many elements shift right?",
   "options": [
-   "19",
+   "1",
    "18",
-   "20",
-   "1"
+   "19",
+   "20"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Everything from the insertion point onward moves one slot.",
   "topic_tag": "array insertion"
  },
@@ -662,12 +662,12 @@
   "difficulty": "medium",
   "question": "The first element of an array of 9 elements is removed and the rest shift. How many elements move?",
   "options": [
-   "16",
-   "10",
    "12",
-   "8"
+   "8",
+   "10",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Every remaining element moves one slot left.",
   "topic_tag": "array deletion"
  },
@@ -679,8 +679,8 @@
   "question": "Elements occupy 2 bytes each and the array starts at offset 0. What is the byte offset of element 7?",
   "options": [
    "14",
-   "15",
    "28",
+   "15",
    "16"
   ],
   "answer_index": 0,
@@ -695,9 +695,9 @@
   "question": "Starting at capacity 16, appending 5 elements with doubling grows the capacity to what value?",
   "options": [
    "32",
-   "21",
+   "80",
    "64",
-   "80"
+   "21"
   ],
   "answer_index": 0,
   "explanation": "The capacity doubles until it can hold the old contents plus the new elements.",
@@ -710,12 +710,12 @@
   "difficulty": "medium",
   "question": "An array of 20 four-byte integers is allocated. How many bytes does it need?",
   "options": [
-   "80",
+   "40",
    "24",
-   "160",
+   "80",
    "20"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The element count multiplies by the size of one element.",
   "topic_tag": "array layout"
  },
@@ -727,11 +727,11 @@
   "question": "How much memory does a 50 element int array take when an int is 4 bytes?",
   "options": [
    "300",
+   "400",
    "200",
-   "100",
-   "400"
+   "100"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The element count multiplies by the size of one element.",
   "topic_tag": "array layout"
  },
@@ -742,10 +742,10 @@
   "difficulty": "hard",
   "question": "Appending 8 elements one by one to a doubling array that starts at capacity 1 copies how many elements in total?",
   "options": [
-   "64",
-   "7",
    "17",
-   "14"
+   "7",
+   "14",
+   "64"
   ],
   "answer_index": 1,
   "explanation": "The copied sizes form the doubling series, whose total stays under twice the count.",
@@ -758,12 +758,12 @@
   "difficulty": "hard",
   "question": "With doubling growth from capacity 1, 12 appends cause how many element copies altogether?",
   "options": [
+   "144",
    "15",
    "12",
-   "30",
-   "144"
+   "30"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The copied sizes form the doubling series, whose total stays under twice the count.",
   "topic_tag": "dynamic arrays"
  },
@@ -775,8 +775,8 @@
   "question": "Starting from capacity 1, how many reallocations happen while 16 elements are appended?",
   "options": [
    "4",
-   "16",
    "5",
+   "16",
    "14"
   ],
   "answer_index": 0,
@@ -806,12 +806,12 @@
   "difficulty": "easy",
   "question": "A singly linked list holds 5 nodes and the last one is visited. How many nodes were traversed?",
   "options": [
-   "10",
    "5",
-   "15",
-   "4"
+   "10",
+   "4",
+   "15"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Every node is visited exactly once on the way to the tail.",
   "topic_tag": "linked list traversal"
  },
@@ -822,12 +822,12 @@
   "difficulty": "easy",
   "question": "Walking from head to tail over 8 nodes visits how many nodes?",
   "options": [
-   "8",
    "12",
    "16",
-   "10"
+   "10",
+   "8"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Every node is visited exactly once on the way to the tail.",
   "topic_tag": "linked list traversal"
  },
@@ -854,12 +854,12 @@
   "difficulty": "easy",
   "question": "Inserting at the front of a list with 5 nodes changes how many pointers?",
   "options": [
-   "1",
-   "0",
    "5",
+   "0",
+   "1",
    "2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Only the new node's next link must be set when the head is the insertion point.",
   "topic_tag": "linked list insertion"
  },
@@ -870,12 +870,12 @@
   "difficulty": "easy",
   "question": "How many next pointers are followed to reach node number 2 in a singly linked list?",
   "options": [
-   "1",
    "11",
    "0",
-   "2"
+   "2",
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Node number one is the head and costs no link, so node number 2 costs 2 minus 1 links.",
   "topic_tag": "linked list traversal"
  },
@@ -902,12 +902,12 @@
   "difficulty": "easy",
   "question": "Each node of a doubly linked list stores how many pointers?",
   "options": [
-   "2",
    "3",
+   "12",
    "1",
-   "12"
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "One link points forward and one points back.",
   "topic_tag": "doubly linked lists"
  },
@@ -918,12 +918,12 @@
   "difficulty": "easy",
   "question": "A doubly linked node keeps how many link fields?",
   "options": [
-   "3",
    "12",
+   "2",
    "1",
-   "2"
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "One link points forward and one points back.",
   "topic_tag": "doubly linked lists"
  },
@@ -934,12 +934,12 @@
   "difficulty": "easy",
   "question": "A new node is added after a node whose address is already known in a list of 4 nodes. How many pointer updates does that take?",
   "options": [
-   "2",
-   "12",
+   "1",
    "4",
-   "1"
+   "12",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The new node takes the old successor and the known node points at the new one.",
   "topic_tag": "linked list insertion"
  },
@@ -950,12 +950,12 @@
   "difficulty": "easy",
   "question": "Inserting directly after a known node in a list of 6 nodes rewrites how many links?",
   "options": [
+   "1",
    "12",
    "2",
-   "6",
-   "1"
+   "6"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The new node takes the old successor and the known node points at the new one.",
   "topic_tag": "linked list insertion"
  },
@@ -966,12 +966,12 @@
   "difficulty": "easy",
   "question": "The head of a singly linked list of 4 nodes is removed. How many pointers must be rewritten?",
   "options": [
-   "1",
+   "2",
    "11",
    "0",
-   "2"
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Moving the head reference forward is the whole operation.",
   "topic_tag": "linked list deletion"
  },
@@ -982,12 +982,12 @@
   "difficulty": "easy",
   "question": "Deleting the first node of a 6 node list updates how many links?",
   "options": [
-   "11",
-   "2",
    "0",
-   "1"
+   "2",
+   "1",
+   "11"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Moving the head reference forward is the whole operation.",
   "topic_tag": "linked list deletion"
  },
@@ -998,12 +998,12 @@
   "difficulty": "medium",
   "question": "A search walks a linked list of 6 nodes for a value that is absent. How many nodes are compared?",
   "options": [
+   "6",
    "12",
-   "5",
    "16",
-   "6"
+   "5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Every node is checked once before the search can report absence.",
   "topic_tag": "linked list search"
  },
@@ -1014,12 +1014,12 @@
   "difficulty": "medium",
   "question": "Looking for a missing value in a 10 node list compares how many nodes?",
   "options": [
-   "20",
+   "12",
    "11",
-   "10",
-   "12"
+   "20",
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Every node is checked once before the search can report absence.",
   "topic_tag": "linked list search"
  },
@@ -1030,12 +1030,12 @@
   "difficulty": "medium",
   "question": "Two sorted linked lists of 3 and 3 nodes are merged. What is the largest number of comparisons the merge makes?",
   "options": [
-   "5",
    "15",
    "10",
-   "0"
+   "0",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The final node is attached without a comparison because the other list is empty by then.",
   "topic_tag": "merge"
  },
@@ -1063,9 +1063,9 @@
   "question": "The node holding value 40 is deleted from a doubly linked list of 6 nodes when its address is known. How many links are rewritten?",
   "options": [
    "2",
-   "1",
    "12",
-   "6"
+   "6",
+   "1"
   ],
   "answer_index": 0,
   "explanation": "The predecessor's forward link and the successor's back link are both updated.",
@@ -1096,8 +1096,8 @@
   "options": [
    "11",
    "1",
-   "2",
-   "0"
+   "0",
+   "2"
   ],
   "answer_index": 1,
   "explanation": "The head is already in hand, so position k needs k minus one hops.",
@@ -1110,12 +1110,12 @@
   "difficulty": "medium",
   "question": "How many hops does a linked list need to reach its element in position 3?",
   "options": [
-   "12",
    "3",
-   "1",
-   "2"
+   "12",
+   "2",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The head is already in hand, so position k needs k minus one hops.",
   "topic_tag": "linked list traversal"
  },
@@ -1126,12 +1126,12 @@
   "difficulty": "medium",
   "question": "A list keeps a tail pointer and a node is appended at the end of 4 nodes. How many pointer updates happen?",
   "options": [
-   "4",
    "2",
    "1",
-   "12"
+   "12",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The old tail points at the new node and the tail reference moves forward.",
   "topic_tag": "linked list insertion"
  },
@@ -1142,12 +1142,12 @@
   "difficulty": "medium",
   "question": "With a tail pointer available, appending to a list of 6 nodes rewrites how many links?",
   "options": [
-   "1",
    "12",
-   "6",
-   "2"
+   "2",
+   "1",
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The old tail points at the new node and the tail reference moves forward.",
   "topic_tag": "linked list insertion"
  },
@@ -1158,12 +1158,12 @@
   "difficulty": "hard",
   "question": "Reversing a singly linked list of 6 nodes rewrites how many next pointers?",
   "options": [
-   "12",
    "16",
+   "6",
    "5",
-   "6"
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each node's next pointer is redirected once, including the new tail.",
   "topic_tag": "linked list reversal"
  },
@@ -1175,11 +1175,11 @@
   "question": "How many links are redirected when a list of 8 nodes is reversed in place?",
   "options": [
    "10",
-   "8",
    "12",
-   "16"
+   "16",
+   "8"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Each node's next pointer is redirected once, including the new tail.",
   "topic_tag": "linked list reversal"
  },
@@ -1190,12 +1190,12 @@
   "difficulty": "hard",
   "question": "The middle of a 6 node list is found with a slow pointer that moves one step and a fast one that moves two. How many slow steps happen?",
   "options": [
-   "6",
-   "13",
+   "3",
    "5",
-   "3"
+   "13",
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The fast pointer covers two nodes for every one the slow pointer covers.",
   "topic_tag": "two pointers"
  },
@@ -1206,12 +1206,12 @@
   "difficulty": "hard",
   "question": "Using the two pointer trick on 10 nodes, how many times does the slow pointer advance before the fast one stops?",
   "options": [
+   "10",
    "5",
    "0",
-   "10",
    "15"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The fast pointer covers two nodes for every one the slow pointer covers.",
   "topic_tag": "two pointers"
  },
@@ -1222,12 +1222,12 @@
   "difficulty": "hard",
   "question": "A cycle check uses a slow and a fast pointer on a list of 6 nodes with no cycle. How many slow steps happen before the fast pointer leaves the list?",
   "options": [
-   "13",
    "3",
    "6",
+   "13",
    "12"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The fast pointer reaches the end after about half as many slow steps.",
   "topic_tag": "cycle detection"
  },
@@ -1238,12 +1238,12 @@
   "difficulty": "hard",
   "question": "Without a cycle, how far does the slow pointer move in a 9 node list during Floyd's check?",
   "options": [
-   "18",
-   "14",
+   "9",
    "4",
-   "9"
+   "14",
+   "18"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The fast pointer reaches the end after about half as many slow steps.",
   "topic_tag": "cycle detection"
  },
@@ -1254,12 +1254,12 @@
   "difficulty": "easy",
   "question": "A singly linked list holds 12 nodes and the last one is visited. How many nodes were traversed?",
   "options": [
+   "13",
    "24",
    "12",
-   "11",
-   "13"
+   "11"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Every node is visited exactly once on the way to the tail.",
   "topic_tag": "linked list traversal"
  },
@@ -1270,12 +1270,12 @@
   "difficulty": "easy",
   "question": "Walking from head to tail over 20 nodes visits how many nodes?",
   "options": [
-   "40",
-   "20",
    "30",
-   "10"
+   "40",
+   "10",
+   "20"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Every node is visited exactly once on the way to the tail.",
   "topic_tag": "linked list traversal"
  },
@@ -1302,12 +1302,12 @@
   "difficulty": "easy",
   "question": "Inserting at the front of a list with 9 nodes changes how many pointers?",
   "options": [
-   "2",
    "0",
    "1",
-   "9"
+   "9",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Only the new node's next link must be set when the head is the insertion point.",
   "topic_tag": "linked list insertion"
  },
@@ -1318,12 +1318,12 @@
   "difficulty": "easy",
   "question": "How many next pointers are followed to reach node number 4 in a singly linked list?",
   "options": [
-   "4",
+   "5",
    "13",
-   "3",
-   "5"
+   "4",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Node number one is the head and costs no link, so node number 4 costs 4 minus 1 links.",
   "topic_tag": "linked list traversal"
  },
@@ -1334,12 +1334,12 @@
   "difficulty": "easy",
   "question": "To arrive at the node in position 5, how many links are traversed from the head?",
   "options": [
-   "5",
-   "4",
    "6",
-   "14"
+   "14",
+   "5",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Node number one is the head and costs no link, so node number 5 costs 5 minus 1 links.",
   "topic_tag": "linked list traversal"
  },
@@ -1350,8 +1350,8 @@
   "difficulty": "easy",
   "question": "A new node is added after a node whose address is already known in a list of 8 nodes. How many pointer updates does that take?",
   "options": [
-   "1",
    "12",
+   "1",
    "2",
    "8"
   ],
@@ -1366,12 +1366,12 @@
   "difficulty": "easy",
   "question": "Inserting directly after a known node in a list of 10 nodes rewrites how many links?",
   "options": [
+   "2",
    "12",
    "1",
-   "2",
    "10"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The new node takes the old successor and the known node points at the new one.",
   "topic_tag": "linked list insertion"
  },
@@ -1382,12 +1382,12 @@
   "difficulty": "medium",
   "question": "A search walks a linked list of 15 nodes for a value that is absent. How many nodes are compared?",
   "options": [
-   "14",
-   "30",
    "15",
-   "16"
+   "16",
+   "14",
+   "30"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Every node is checked once before the search can report absence.",
   "topic_tag": "linked list search"
  },
@@ -1398,9 +1398,9 @@
   "difficulty": "medium",
   "question": "Looking for a missing value in a 30 node list compares how many nodes?",
   "options": [
-   "15",
-   "30",
    "60",
+   "30",
+   "15",
    "40"
   ],
   "answer_index": 1,
@@ -1414,10 +1414,10 @@
   "difficulty": "medium",
   "question": "Two sorted linked lists of 4 and 5 nodes are merged. What is the largest number of comparisons the merge makes?",
   "options": [
+   "20",
    "16",
-   "10",
    "8",
-   "20"
+   "10"
   ],
   "answer_index": 2,
   "explanation": "The final node is attached without a comparison because the other list is empty by then.",
@@ -1430,9 +1430,9 @@
   "difficulty": "medium",
   "question": "Merging sorted lists of 5 and 5 nodes can need up to how many comparisons?",
   "options": [
-   "18",
    "10",
    "25",
+   "18",
    "9"
   ],
   "answer_index": 3,
@@ -1446,12 +1446,12 @@
   "difficulty": "medium",
   "question": "The node holding value 40 is deleted from a doubly linked list of 10 nodes when its address is known. How many links are rewritten?",
   "options": [
-   "1",
-   "10",
    "2",
-   "12"
+   "10",
+   "12",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The predecessor's forward link and the successor's back link are both updated.",
   "topic_tag": "doubly linked lists"
  },
@@ -1462,12 +1462,12 @@
   "difficulty": "medium",
   "question": "Removing a known middle node from a doubly linked list of 20 nodes changes how many pointers?",
   "options": [
+   "12",
    "2",
-   "20",
    "1",
-   "12"
+   "20"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The predecessor's forward link and the successor's back link are both updated.",
   "topic_tag": "doubly linked lists"
  },
@@ -1479,11 +1479,11 @@
   "question": "Reading element number 4 of a linked list takes how many link hops, while an array read takes one?",
   "options": [
    "13",
-   "1",
    "3",
+   "1",
    "4"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The head is already in hand, so position k needs k minus one hops.",
   "topic_tag": "linked list traversal"
  },
@@ -1494,12 +1494,12 @@
   "difficulty": "medium",
   "question": "How many hops does a linked list need to reach its element in position 5?",
   "options": [
-   "1",
-   "5",
    "4",
-   "14"
+   "5",
+   "14",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The head is already in hand, so position k needs k minus one hops.",
   "topic_tag": "linked list traversal"
  },
@@ -1510,12 +1510,12 @@
   "difficulty": "medium",
   "question": "A list keeps a tail pointer and a node is appended at the end of 8 nodes. How many pointer updates happen?",
   "options": [
-   "1",
    "2",
+   "1",
    "8",
    "3"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The old tail points at the new node and the tail reference moves forward.",
   "topic_tag": "linked list insertion"
  },
@@ -1526,12 +1526,12 @@
   "difficulty": "medium",
   "question": "With a tail pointer available, appending to a list of 12 nodes rewrites how many links?",
   "options": [
-   "2",
-   "12",
+   "1",
    "3",
-   "1"
+   "12",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The old tail points at the new node and the tail reference moves forward.",
   "topic_tag": "linked list insertion"
  },
@@ -1542,12 +1542,12 @@
   "difficulty": "hard",
   "question": "Reversing a singly linked list of 10 nodes rewrites how many next pointers?",
   "options": [
-   "20",
-   "11",
    "10",
-   "12"
+   "11",
+   "12",
+   "20"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each node's next pointer is redirected once, including the new tail.",
   "topic_tag": "linked list reversal"
  },
@@ -1558,12 +1558,12 @@
   "difficulty": "hard",
   "question": "How many links are redirected when a list of 14 nodes is reversed in place?",
   "options": [
-   "13",
-   "15",
+   "14",
    "28",
-   "14"
+   "15",
+   "13"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each node's next pointer is redirected once, including the new tail.",
   "topic_tag": "linked list reversal"
  },
@@ -1575,11 +1575,11 @@
   "question": "The middle of a 12 node list is found with a slow pointer that moves one step and a fast one that moves two. How many slow steps happen?",
   "options": [
    "16",
-   "6",
    "11",
+   "6",
    "12"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The fast pointer covers two nodes for every one the slow pointer covers.",
   "topic_tag": "two pointers"
  },
@@ -1590,12 +1590,12 @@
   "difficulty": "hard",
   "question": "Using the two pointer trick on 20 nodes, how many times does the slow pointer advance before the fast one stops?",
   "options": [
-   "19",
    "11",
-   "20",
-   "10"
+   "10",
+   "19",
+   "20"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The fast pointer covers two nodes for every one the slow pointer covers.",
   "topic_tag": "two pointers"
  },
@@ -1606,12 +1606,12 @@
   "difficulty": "easy",
   "question": "A stack receives 5 pushes and then 3 pops succeed. How many items remain?",
   "options": [
-   "2",
    "8",
-   "5",
-   "3"
+   "3",
+   "2",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Each pop removes one item, so the size is pushes minus pops.",
   "topic_tag": "stack operations"
  },
@@ -1623,9 +1623,9 @@
   "question": "After 8 pushes and 2 pops on an empty stack, what is the size?",
   "options": [
    "6",
-   "8",
+   "10",
    "12",
-   "10"
+   "8"
   ],
   "answer_index": 0,
   "explanation": "Each pop removes one item, so the size is pushes minus pops.",
@@ -1639,11 +1639,11 @@
   "question": "Values 3 and then 7 are pushed onto an empty stack. Which value is on top?",
   "options": [
    "17",
-   "7",
    "14",
+   "7",
    "10"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A stack returns the most recent push first.",
   "topic_tag": "stack order"
  },
@@ -1654,10 +1654,10 @@
   "difficulty": "easy",
   "question": "After pushing 5 and then 9, which item sits at the top of the stack?",
   "options": [
-   "14",
+   "5",
    "9",
    "18",
-   "5"
+   "14"
   ],
   "answer_index": 1,
   "explanation": "A stack returns the most recent push first.",
@@ -1670,12 +1670,12 @@
   "difficulty": "easy",
   "question": "Three values 2, 3 and 4 are pushed in that order. What is the top of the stack?",
   "options": [
-   "14",
    "2",
-   "3",
-   "4"
+   "14",
+   "4",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The last value pushed is the first one available.",
   "topic_tag": "stack order"
  },
@@ -1702,12 +1702,12 @@
   "difficulty": "easy",
   "question": "A pop is attempted on an empty stack. What is the outcome?",
   "options": [
-   "an underflow error",
    "zero is returned",
    "the stack just shrinks",
-   "the last value repeats"
+   "the last value repeats",
+   "an underflow error"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "There is no top element to remove, so the operation is rejected.",
   "topic_tag": "stack errors"
  },
@@ -1719,9 +1719,9 @@
   "question": "What happens when pop() runs while the stack holds nothing?",
   "options": [
    "an underflow error",
-   "the stack just shrinks",
    "the last value repeats",
-   "zero is returned"
+   "zero is returned",
+   "the stack just shrinks"
   ],
   "answer_index": 0,
   "explanation": "There is no top element to remove, so the operation is rejected.",
@@ -1734,12 +1734,12 @@
   "difficulty": "easy",
   "question": "A stack holds 3 items. A loop pops everything. How many pops happen?",
   "options": [
-   "3",
    "2",
-   "4",
-   "13"
+   "13",
+   "3",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "One pop removes one item, so the count matches the size.",
   "topic_tag": "stack operations"
  },
@@ -1750,12 +1750,12 @@
   "difficulty": "easy",
   "question": "Draining a stack of 4 items takes how many pop calls?",
   "options": [
-   "4",
-   "5",
    "3",
-   "1"
+   "1",
+   "2",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "One pop removes one item, so the count matches the size.",
   "topic_tag": "stack operations"
  },
@@ -1798,12 +1798,12 @@
   "difficulty": "medium",
   "question": "The postfix expression 3 4 + is evaluated. What value comes out?",
   "options": [
-   "7",
    "12",
-   "17",
-   "14"
+   "14",
+   "7",
+   "17"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Both operands are pushed and the operator replaces them with their sum.",
   "topic_tag": "postfix evaluation"
  },
@@ -1816,10 +1816,10 @@
   "options": [
    "16",
    "10",
-   "12",
-   "8"
+   "8",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Both operands are pushed and the operator replaces them with their sum.",
   "topic_tag": "postfix evaluation"
  },
@@ -1830,12 +1830,12 @@
   "difficulty": "medium",
   "question": "The postfix string 2 3 * 4 + is evaluated. What is the result?",
   "options": [
-   "11",
-   "20",
    "10",
-   "14"
+   "14",
+   "20",
+   "11"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The multiplication consumes the first two values and the addition then uses that product and the last value.",
   "topic_tag": "postfix evaluation"
  },
@@ -1848,8 +1848,8 @@
   "options": [
    "28",
    "14",
-   "24",
-   "18"
+   "18",
+   "24"
   ],
   "answer_index": 1,
   "explanation": "The multiplication consumes the first two values and the addition then uses that product and the last value.",
@@ -1863,8 +1863,8 @@
   "question": "The bracket string ((())) is checked with a stack. What is the maximum depth reached?",
   "options": [
    "6",
-   "13",
    "4",
+   "13",
    "3"
   ],
   "answer_index": 3,
@@ -1878,12 +1878,12 @@
   "difficulty": "medium",
   "question": "While scanning (()()) with a stack, how deep does the stack get?",
   "options": [
-   "12",
+   "2",
    "3",
    "6",
-   "2"
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The depth is the number of open brackets not yet closed at any point.",
   "topic_tag": "bracket matching"
  },
@@ -1910,12 +1910,12 @@
   "difficulty": "medium",
   "question": "Tracking the minimum during 5 pushes compares each new value against the minimum how many times?",
   "options": [
-   "0",
-   "10",
+   "5",
    "15",
-   "5"
+   "0",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each push is compared once with the current minimum.",
   "topic_tag": "min stack"
  },
@@ -1926,12 +1926,12 @@
   "difficulty": "medium",
   "question": "Two stacks share one array of 4 slots and grow toward each other. What is the largest total number of items they can hold?",
   "options": [
-   "3",
+   "4",
    "14",
-   "8",
-   "4"
+   "3",
+   "8"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Every cell belongs to one of the two stacks, so the total is the array size.",
   "topic_tag": "shared array stacks"
  },
@@ -1942,12 +1942,12 @@
   "difficulty": "medium",
   "question": "With a shared array of 6 cells, how many elements can the two stacks hold together?",
   "options": [
-   "16",
    "5",
-   "6",
-   "12"
+   "16",
+   "12",
+   "6"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Every cell belongs to one of the two stacks, so the total is the array size.",
   "topic_tag": "shared array stacks"
  },
@@ -1958,12 +1958,12 @@
   "difficulty": "medium",
   "question": "The postfix expression 9 4 - is evaluated with the larger value pushed first. What value results?",
   "options": [
-   "5",
-   "6",
+   "2",
    "0",
-   "2"
+   "4",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The left operand is pushed first, so the subtraction keeps that order.",
   "topic_tag": "postfix evaluation"
  },
@@ -1977,7 +1977,7 @@
    "0",
    "2",
    "5",
-   "11"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "The left operand is pushed first, so the subtraction keeps that order.",
@@ -1991,11 +1991,11 @@
   "question": "The full postfix expression 5 1 2 + 4 * + 3 - is evaluated with a stack. What is the final value?",
   "options": [
    "16",
-   "28",
    "14",
-   "12"
+   "12",
+   "28"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each operator pops two values, applies itself and pushes the result back.",
   "topic_tag": "postfix evaluation"
  },
@@ -2006,12 +2006,12 @@
   "difficulty": "hard",
   "question": "Evaluating the reverse polish string 2 3 4 * + 5 - leaves what single value on the stack?",
   "options": [
-   "9",
    "10",
+   "11",
    "18",
-   "11"
+   "9"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each operator pops two values, applies itself and pushes the result back.",
   "topic_tag": "postfix evaluation"
  },
@@ -2022,12 +2022,12 @@
   "difficulty": "hard",
   "question": "The full postfix expression 7 2 3 * - 4 + is evaluated with a stack. What is the final value?",
   "options": [
-   "15",
-   "5",
    "7",
-   "10"
+   "10",
+   "5",
+   "15"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Each operator pops two values, applies itself and pushes the result back.",
   "topic_tag": "postfix evaluation"
  },
@@ -2038,12 +2038,12 @@
   "difficulty": "hard",
   "question": "A recursive function makes 3 nested calls before it reaches its base case, and every call keeps one frame. Counting the base case frame, how many frames are live at the deepest point?",
   "options": [
+   "3",
    "2",
    "4",
-   "14",
-   "3"
+   "14"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Each of the 3 levels adds a frame and the base case adds one more.",
   "topic_tag": "call stack"
  },
@@ -2054,9 +2054,9 @@
   "difficulty": "hard",
   "question": "A recursion runs 4 levels deep and each level keeps one frame, plus one frame for the base case. How many frames sit on the call stack in total?",
   "options": [
-   "15",
-   "10",
    "0",
+   "10",
+   "15",
    "5"
   ],
   "answer_index": 3,
@@ -2070,12 +2070,12 @@
   "difficulty": "hard",
   "question": "The postfix pair 3 4 + needs how many operators on the operator stack at the moment the operator is applied?",
   "options": [
-   "0",
    "1",
    "11",
-   "2"
+   "2",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A single binary operator is pushed once and popped when its right operand is complete.",
   "topic_tag": "infix to postfix"
  },
@@ -2086,12 +2086,12 @@
   "difficulty": "hard",
   "question": "While converting the expression behind 8 2 - to postfix, how many operators sit on the stack when the single operator is pushed?",
   "options": [
+   "1",
    "0",
-   "2",
    "11",
-   "1"
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A single binary operator is pushed once and popped when its right operand is complete.",
   "topic_tag": "infix to postfix"
  },
@@ -2103,8 +2103,8 @@
   "question": "A stack receives 10 pushes and then 7 pops succeed. How many items remain?",
   "options": [
    "13",
-   "17",
    "10",
+   "17",
    "3"
   ],
   "answer_index": 3,
@@ -2118,9 +2118,9 @@
   "difficulty": "easy",
   "question": "After 12 pushes and 5 pops on an empty stack, what is the size?",
   "options": [
-   "5",
-   "17",
    "12",
+   "17",
+   "5",
    "7"
   ],
   "answer_index": 3,
@@ -2134,12 +2134,12 @@
   "difficulty": "easy",
   "question": "Values 2 and then 8 are pushed onto an empty stack. Which value is on top?",
   "options": [
-   "12",
-   "10",
+   "8",
    "16",
-   "8"
+   "12",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A stack returns the most recent push first.",
   "topic_tag": "stack order"
  },
@@ -2150,12 +2150,12 @@
   "difficulty": "easy",
   "question": "After pushing 6 and then 11, which item sits at the top of the stack?",
   "options": [
-   "22",
-   "17",
+   "12",
    "11",
-   "12"
+   "17",
+   "22"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "A stack returns the most recent push first.",
   "topic_tag": "stack order"
  },
@@ -2166,10 +2166,10 @@
   "difficulty": "easy",
   "question": "Three values 4, 2 and 9 are pushed in that order. What is the top of the stack?",
   "options": [
-   "18",
    "10",
+   "15",
    "9",
-   "15"
+   "18"
   ],
   "answer_index": 2,
   "explanation": "The last value pushed is the first one available.",
@@ -2182,12 +2182,12 @@
   "difficulty": "easy",
   "question": "Pushing 3 then 3 then 7 leaves which value on top?",
   "options": [
-   "13",
    "3",
    "7",
+   "13",
    "14"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The last value pushed is the first one available.",
   "topic_tag": "stack order"
  },
@@ -2198,12 +2198,12 @@
   "difficulty": "easy",
   "question": "A stack holds 5 items. A loop pops everything. How many pops happen?",
   "options": [
-   "0",
-   "10",
+   "15",
    "5",
-   "15"
+   "10",
+   "0"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "One pop removes one item, so the count matches the size.",
   "topic_tag": "stack operations"
  },
@@ -2214,12 +2214,12 @@
   "difficulty": "easy",
   "question": "Draining a stack of 6 items takes how many pop calls?",
   "options": [
+   "12",
    "7",
    "5",
-   "6",
-   "12"
+   "6"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "One pop removes one item, so the count matches the size.",
   "topic_tag": "stack operations"
  },
@@ -2231,11 +2231,11 @@
   "question": "The postfix expression 8 5 + is evaluated. What value comes out?",
   "options": [
    "26",
+   "13",
    "40",
-   "14",
-   "13"
+   "14"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Both operands are pushed and the operator replaces them with their sum.",
   "topic_tag": "postfix evaluation"
  },
@@ -2246,10 +2246,10 @@
   "difficulty": "medium",
   "question": "Evaluating the reverse polish form 9 1 + gives what result?",
   "options": [
-   "20",
    "12",
+   "11",
    "10",
-   "11"
+   "20"
   ],
   "answer_index": 2,
   "explanation": "Both operands are pushed and the operator replaces them with their sum.",
@@ -2262,12 +2262,12 @@
   "difficulty": "medium",
   "question": "The postfix string 4 2 * 6 + is evaluated. What is the result?",
   "options": [
-   "16",
-   "14",
    "32",
-   "28"
+   "16",
+   "28",
+   "14"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The multiplication consumes the first two values and the addition then uses that product and the last value.",
   "topic_tag": "postfix evaluation"
  },
@@ -2279,11 +2279,11 @@
   "question": "What value does the reverse polish expression 5 4 * 2 + produce?",
   "options": [
    "30",
-   "44",
    "22",
-   "13"
+   "13",
+   "44"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The multiplication consumes the first two values and the addition then uses that product and the last value.",
   "topic_tag": "postfix evaluation"
  },
@@ -2294,12 +2294,12 @@
   "difficulty": "medium",
   "question": "A stack with a minimum tracking helper receives 7 pushes with no pops. How many comparisons with the running minimum happen?",
   "options": [
-   "7",
    "6",
+   "14",
    "17",
-   "14"
+   "7"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each push is compared once with the current minimum.",
   "topic_tag": "min stack"
  },
@@ -2310,12 +2310,12 @@
   "difficulty": "medium",
   "question": "Tracking the minimum during 9 pushes compares each new value against the minimum how many times?",
   "options": [
+   "9",
    "18",
    "10",
-   "9",
    "11"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each push is compared once with the current minimum.",
   "topic_tag": "min stack"
  },
@@ -2327,9 +2327,9 @@
   "question": "Two stacks share one array of 8 slots and grow toward each other. What is the largest total number of items they can hold?",
   "options": [
    "8",
+   "16",
    "12",
-   "10",
-   "16"
+   "10"
   ],
   "answer_index": 0,
   "explanation": "Every cell belongs to one of the two stacks, so the total is the array size.",
@@ -2342,10 +2342,10 @@
   "difficulty": "medium",
   "question": "With a shared array of 10 cells, how many elements can the two stacks hold together?",
   "options": [
-   "20",
    "12",
+   "11",
    "10",
-   "11"
+   "20"
   ],
   "answer_index": 2,
   "explanation": "Every cell belongs to one of the two stacks, so the total is the array size.",
@@ -2374,10 +2374,10 @@
   "difficulty": "hard",
   "question": "A recursive function makes 5 nested calls before it reaches its base case, and every call keeps one frame. Counting the base case frame, how many frames are live at the deepest point?",
   "options": [
-   "5",
+   "10",
    "6",
    "12",
-   "10"
+   "5"
   ],
   "answer_index": 1,
   "explanation": "Each of the 5 levels adds a frame and the base case adds one more.",
@@ -2390,12 +2390,12 @@
   "difficulty": "hard",
   "question": "A recursion runs 6 levels deep and each level keeps one frame, plus one frame for the base case. How many frames sit on the call stack in total?",
   "options": [
-   "12",
-   "7",
+   "14",
    "17",
-   "14"
+   "12",
+   "7"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Each of the 6 levels adds a frame and the base case adds one more.",
   "topic_tag": "call stack"
  },
@@ -2406,12 +2406,12 @@
   "difficulty": "easy",
   "question": "A queue starts empty, receives 5 enqueues and 2 dequeues. How many items remain?",
   "options": [
-   "3",
    "13",
-   "2",
-   "5"
+   "5",
+   "3",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A queue removes one item per dequeue, so the size is the difference.",
   "topic_tag": "queue operations"
  },
@@ -2438,12 +2438,12 @@
   "difficulty": "easy",
   "question": "Values 3 and then 7 are enqueued. Which value leaves the queue first?",
   "options": [
-   "6",
    "7",
    "3",
+   "6",
    "10"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "A queue serves the oldest item first.",
   "topic_tag": "queue order"
  },
@@ -2470,12 +2470,12 @@
   "difficulty": "easy",
   "question": "A circular queue of size 8 has its front at index 4. What is the next index after one dequeue?",
   "options": [
-   "5",
-   "10",
    "15",
-   "0"
+   "10",
+   "0",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The index wraps back to zero after the last slot.",
   "topic_tag": "circular queue"
  },
@@ -2487,9 +2487,9 @@
   "question": "After removing one item from a circular buffer of 8 slots at index 7, where does the front move?",
   "options": [
    "0",
+   "6",
    "1",
-   "7",
-   "6"
+   "7"
   ],
   "answer_index": 0,
   "explanation": "The index wraps back to zero after the last slot.",
@@ -2503,11 +2503,11 @@
   "question": "A double ended queue holds 2 items. How many ends can accept a new item?",
   "options": [
    "4",
+   "2",
    "1",
-   "3",
-   "2"
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A deque supports both the front and the back.",
   "topic_tag": "deque"
  },
@@ -2518,12 +2518,12 @@
   "difficulty": "easy",
   "question": "A deque of 3 items allows insertion at how many ends?",
   "options": [
+   "1",
    "2",
-   "3",
    "12",
-   "1"
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A deque supports both the front and the back.",
   "topic_tag": "deque"
  },
@@ -2535,9 +2535,9 @@
   "question": "A queue of 4 items is drained completely. How many dequeue calls happen?",
   "options": [
    "4",
-   "5",
-   "3",
-   "1"
+   "2",
+   "1",
+   "3"
   ],
   "answer_index": 0,
   "explanation": "Each dequeue removes one item.",
@@ -2550,12 +2550,12 @@
   "difficulty": "easy",
   "question": "Emptying a queue of 5 items takes how many dequeues?",
   "options": [
-   "10",
-   "4",
+   "5",
    "15",
-   "5"
+   "4",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each dequeue removes one item.",
   "topic_tag": "queue operations"
  },
@@ -2566,12 +2566,12 @@
   "difficulty": "medium",
   "question": "A circular queue keeps 4 slots and wastes none. What is the largest number of items it can hold?",
   "options": [
-   "3",
-   "14",
+   "5",
    "4",
-   "5"
+   "3",
+   "14"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "When the item count is tracked separately, all slots can be used.",
   "topic_tag": "circular queue"
  },
@@ -2584,10 +2584,10 @@
   "options": [
    "15",
    "10",
-   "0",
-   "5"
+   "5",
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "When the item count is tracked separately, all slots can be used.",
   "topic_tag": "circular queue"
  },
@@ -2614,12 +2614,12 @@
   "difficulty": "medium",
   "question": "After 4 dequeues from a circular buffer of 8 slots that started at 5, where is the front?",
   "options": [
-   "9",
-   "0",
    "1",
-   "2"
+   "0",
+   "2",
+   "9"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The front advances by one slot per dequeue and wraps at the buffer size.",
   "topic_tag": "circular queue"
  },
@@ -2631,11 +2631,11 @@
   "question": "A binary heap stores 3 items in an array with the root on level 1. How many levels does the heap occupy?",
   "options": [
    "3",
-   "2",
+   "4",
    "1",
-   "4"
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A heap fills level by level, so 3 items need floor(log2 3) plus 1 levels.",
   "topic_tag": "priority queue"
  },
@@ -2646,10 +2646,10 @@
   "difficulty": "medium",
   "question": "Counting the root level as 1, how many levels does a binary heap of 4 items have?",
   "options": [
-   "13",
    "5",
+   "4",
    "3",
-   "4"
+   "13"
   ],
   "answer_index": 2,
   "explanation": "A heap fills level by level, so 4 items need floor(log2 4) plus 1 levels.",
@@ -2662,12 +2662,12 @@
   "difficulty": "medium",
   "question": "A queue is used by a breadth first search over 4 nodes. How many items can wait in it at the same time in the worst case?",
   "options": [
-   "8",
+   "3",
+   "2",
    "4",
-   "1",
-   "2"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Every node is enqueued once, and the whole set can wait at the same time.",
   "topic_tag": "queue applications"
  },
@@ -2678,12 +2678,12 @@
   "difficulty": "medium",
   "question": "During a breadth first search over 6 nodes, the queue can hold up to how many items?",
   "options": [
-   "16",
+   "6",
    "12",
    "1",
-   "6"
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Every node is enqueued once, and the whole set can wait at the same time.",
   "topic_tag": "queue applications"
  },
@@ -2694,12 +2694,12 @@
   "difficulty": "medium",
   "question": "A deque receives 2 items at the front and 4 items at the back. How many items does it hold?",
   "options": [
-   "16",
-   "6",
    "4",
-   "12"
+   "12",
+   "6",
+   "16"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Both ends add to the same count.",
   "topic_tag": "deque"
  },
@@ -2710,12 +2710,12 @@
   "difficulty": "medium",
   "question": "After 3 front insertions and 5 back insertions on an empty deque, what is the size?",
   "options": [
-   "8",
-   "16",
+   "15",
    "10",
-   "15"
+   "16",
+   "8"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Both ends add to the same count.",
   "topic_tag": "deque"
  },
@@ -2726,12 +2726,12 @@
   "difficulty": "hard",
   "question": "A circular buffer of 4 slots receives 6 enqueues without dequeues. How many items are overwritten?",
   "options": [
-   "5",
-   "12",
    "2",
-   "6"
+   "6",
+   "12",
+   "5"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Once the buffer is full each new write replaces the oldest slot.",
   "topic_tag": "circular buffer"
  },
@@ -2742,12 +2742,12 @@
   "difficulty": "hard",
   "question": "Writing 9 items into a ring of 5 slots with no reads overwrites how many older items?",
   "options": [
-   "9",
    "4",
+   "9",
    "8",
    "14"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Once the buffer is full each new write replaces the oldest slot.",
   "topic_tag": "circular buffer"
  },
@@ -2758,12 +2758,12 @@
   "difficulty": "hard",
   "question": "A queue is built from two stacks and 4 items are enqueued. How many stack pushes happen?",
   "options": [
-   "14",
    "8",
    "4",
-   "16"
+   "16",
+   "14"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Enqueue pushes onto the input stack only.",
   "topic_tag": "queue from stacks"
  },
@@ -2774,12 +2774,12 @@
   "difficulty": "hard",
   "question": "Enqueueing 6 items into a two stack queue costs how many pushes?",
   "options": [
-   "16",
    "12",
    "6",
-   "36"
+   "36",
+   "16"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Enqueue pushes onto the input stack only.",
   "topic_tag": "queue from stacks"
  },
@@ -2790,12 +2790,12 @@
   "difficulty": "hard",
   "question": "A two stack queue holds 4 items and the first dequeue happens. How many element moves between the stacks are needed?",
   "options": [
+   "2",
    "1",
    "4",
-   "3",
-   "8"
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "All items move to the output stack once so the oldest reaches the top.",
   "topic_tag": "queue from stacks"
  },
@@ -2807,11 +2807,11 @@
   "question": "The first dequeue from a two stack queue of 6 items transfers how many elements?",
   "options": [
    "12",
-   "6",
    "1",
+   "6",
    "16"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "All items move to the output stack once so the oldest reaches the top.",
   "topic_tag": "queue from stacks"
  },
@@ -2822,12 +2822,12 @@
   "difficulty": "easy",
   "question": "A queue starts empty, receives 10 enqueues and 4 dequeues. How many items remain?",
   "options": [
-   "14",
-   "6",
    "10",
-   "12"
+   "14",
+   "12",
+   "6"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A queue removes one item per dequeue, so the size is the difference.",
   "topic_tag": "queue operations"
  },
@@ -2839,9 +2839,9 @@
   "question": "After 12 enqueues and 5 dequeues on an empty queue, what is the size?",
   "options": [
    "7",
+   "12",
    "5",
-   "17",
-   "12"
+   "17"
   ],
   "answer_index": 0,
   "explanation": "A queue removes one item per dequeue, so the size is the difference.",
@@ -2854,12 +2854,12 @@
   "difficulty": "easy",
   "question": "Values 2 and then 5 are enqueued. Which value leaves the queue first?",
   "options": [
-   "5",
-   "7",
    "2",
-   "4"
+   "7",
+   "4",
+   "5"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A queue serves the oldest item first.",
   "topic_tag": "queue order"
  },
@@ -2871,11 +2871,11 @@
   "question": "After enqueueing 6 then 8, which item comes out on the first dequeue?",
   "options": [
    "16",
-   "12",
    "14",
-   "6"
+   "6",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A queue serves the oldest item first.",
   "topic_tag": "queue order"
  },
@@ -2902,12 +2902,12 @@
   "difficulty": "easy",
   "question": "After removing one item from a circular buffer of 4 slots at index 3, where does the front move?",
   "options": [
+   "0",
    "1",
    "2",
-   "0",
    "3"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The index wraps back to zero after the last slot.",
   "topic_tag": "circular queue"
  },
@@ -2919,8 +2919,8 @@
   "question": "A double ended queue holds 4 items. How many ends can accept a new item?",
   "options": [
    "4",
-   "3",
    "1",
+   "3",
    "2"
   ],
   "answer_index": 3,
@@ -2934,12 +2934,12 @@
   "difficulty": "easy",
   "question": "A deque of 5 items allows insertion at how many ends?",
   "options": [
-   "12",
    "2",
+   "12",
    "1",
    "5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A deque supports both the front and the back.",
   "topic_tag": "deque"
  },
@@ -2950,12 +2950,12 @@
   "difficulty": "easy",
   "question": "A queue of 6 items is drained completely. How many dequeue calls happen?",
   "options": [
-   "12",
+   "5",
    "16",
-   "6",
-   "5"
+   "12",
+   "6"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Each dequeue removes one item.",
   "topic_tag": "queue operations"
  },
@@ -2968,10 +2968,10 @@
   "options": [
    "12",
    "16",
-   "10",
-   "8"
+   "8",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Each dequeue removes one item.",
   "topic_tag": "queue operations"
  },
@@ -2982,12 +2982,12 @@
   "difficulty": "medium",
   "question": "A circular queue keeps 8 slots and wastes none. What is the largest number of items it can hold?",
   "options": [
+   "7",
    "16",
    "8",
-   "10",
-   "7"
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "When the item count is tracked separately, all slots can be used.",
   "topic_tag": "circular queue"
  },
@@ -2998,9 +2998,9 @@
   "difficulty": "medium",
   "question": "With 10 slots used fully, what is the capacity of the circular queue?",
   "options": [
-   "11",
    "12",
    "20",
+   "11",
    "10"
   ],
   "answer_index": 3,
@@ -3014,7 +3014,7 @@
   "difficulty": "medium",
   "question": "The front of a circular queue sits at index 6 and 2 items are dequeued. What is the new front index in a buffer of 10 slots?",
   "options": [
-   "16",
+   "2",
    "8",
    "6",
    "4"
@@ -3030,12 +3030,12 @@
   "difficulty": "medium",
   "question": "After 1 dequeues from a circular buffer of 4 slots that started at 3, where is the front?",
   "options": [
-   "1",
-   "10",
    "0",
-   "-2"
+   "10",
+   "-2",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The front advances by one slot per dequeue and wraps at the buffer size.",
   "topic_tag": "circular queue"
  },
@@ -3048,10 +3048,10 @@
   "options": [
    "4",
    "6",
-   "5",
-   "3"
+   "3",
+   "5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A heap fills level by level, so 5 items need floor(log2 5) plus 1 levels.",
   "topic_tag": "priority queue"
  },
@@ -3062,12 +3062,12 @@
   "difficulty": "medium",
   "question": "Counting the root level as 1, how many levels does a binary heap of 6 items have?",
   "options": [
-   "5",
    "13",
-   "3",
-   "6"
+   "6",
+   "5",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A heap fills level by level, so 6 items need floor(log2 6) plus 1 levels.",
   "topic_tag": "priority queue"
  },
@@ -3079,11 +3079,11 @@
   "question": "A queue is used by a breadth first search over 9 nodes. How many items can wait in it at the same time in the worst case?",
   "options": [
    "11",
+   "9",
    "18",
-   "10",
-   "9"
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Every node is enqueued once, and the whole set can wait at the same time.",
   "topic_tag": "queue applications"
  },
@@ -3094,12 +3094,12 @@
   "difficulty": "medium",
   "question": "During a breadth first search over 12 nodes, the queue can hold up to how many items?",
   "options": [
-   "13",
    "11",
    "24",
-   "12"
+   "12",
+   "13"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Every node is enqueued once, and the whole set can wait at the same time.",
   "topic_tag": "queue applications"
  },
@@ -3110,12 +3110,12 @@
   "difficulty": "medium",
   "question": "A deque receives 4 items at the front and 6 items at the back. How many items does it hold?",
   "options": [
+   "11",
    "10",
-   "24",
    "20",
-   "11"
+   "24"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Both ends add to the same count.",
   "topic_tag": "deque"
  },
@@ -3126,10 +3126,10 @@
   "difficulty": "medium",
   "question": "After 5 front insertions and 9 back insertions on an empty deque, what is the size?",
   "options": [
-   "45",
+   "28",
    "14",
-   "15",
-   "28"
+   "45",
+   "15"
   ],
   "answer_index": 1,
   "explanation": "Both ends add to the same count.",
@@ -3142,10 +3142,10 @@
   "difficulty": "hard",
   "question": "A circular buffer of 6 slots receives 7 enqueues without dequeues. How many items are overwritten?",
   "options": [
+   "7",
    "11",
-   "0",
    "1",
-   "7"
+   "0"
   ],
   "answer_index": 2,
   "explanation": "Once the buffer is full each new write replaces the oldest slot.",
@@ -3159,9 +3159,9 @@
   "question": "Writing 8 items into a ring of 8 slots with no reads overwrites how many older items?",
   "options": [
    "0",
+   "2",
    "1",
-   "10",
-   "2"
+   "10"
   ],
   "answer_index": 0,
   "explanation": "Once the buffer is full each new write replaces the oldest slot.",
@@ -3174,12 +3174,12 @@
   "difficulty": "hard",
   "question": "A queue is built from two stacks and 8 items are enqueued. How many stack pushes happen?",
   "options": [
-   "8",
+   "4",
    "16",
    "7",
-   "4"
+   "8"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Enqueue pushes onto the input stack only.",
   "topic_tag": "queue from stacks"
  },
@@ -3191,11 +3191,11 @@
   "question": "Enqueueing 10 items into a two stack queue costs how many pushes?",
   "options": [
    "20",
+   "11",
    "10",
-   "100",
-   "11"
+   "100"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Enqueue pushes onto the input stack only.",
   "topic_tag": "queue from stacks"
  },
@@ -3238,7 +3238,7 @@
   "difficulty": "easy",
   "question": "A table with 8 buckets holds 4 keys. What is the load factor?",
   "options": [
-   "0.75",
+   "0.05",
    "0.5",
    "0.25",
    "0"
@@ -3287,7 +3287,7 @@
   "question": "A chained table receives 4 keys with equal hash values. How long is the chain?",
   "options": [
    "1",
-   "8",
+   "2",
    "4",
    "3"
   ],
@@ -3302,7 +3302,7 @@
   "difficulty": "easy",
   "question": "A hash table stores 4 distinct keys with no collision. How many buckets are occupied?",
   "options": [
-   "14",
+   "2",
    "3",
    "1",
    "4"
@@ -3366,7 +3366,7 @@
   "difficulty": "medium",
   "question": "A table with 8 buckets holds 4 keys just before it resizes. What is the load factor at that point?",
   "options": [
-   "0.75",
+   "0.05",
    "0",
    "0.5",
    "0.25"
@@ -3449,7 +3449,7 @@
    "32",
    "17",
    "16",
-   "64"
+   "31"
   ],
   "answer_index": 0,
   "explanation": "Doubling keeps the average chain length stable.",
@@ -3654,7 +3654,7 @@
   "difficulty": "easy",
   "question": "A table with 10 buckets holds 5 keys. What is the load factor?",
   "options": [
-   "0.75",
+   "0.05",
    "0",
    "0.5",
    "0.25"
@@ -3847,7 +3847,7 @@
   "question": "A table of 32 buckets doubles when it resizes. What is the new bucket count?",
   "options": [
    "33",
-   "128",
+   "63",
    "32",
    "64"
   ],
@@ -3862,8 +3862,8 @@
   "difficulty": "medium",
   "question": "Doubling a table of 64 buckets gives how many buckets?",
   "options": [
-   "192",
-   "256",
+   "127",
+   "64",
    "138",
    "128"
   ],
@@ -3879,9 +3879,9 @@
   "question": "A key is inserted with linear probing and 8 keys already sit in a row from its home slot. How many slots are examined before the write?",
   "options": [
    "9",
-   "11",
+   "3",
    "10",
-   "18"
+   "8"
   ],
   "answer_index": 0,
   "explanation": "Every occupied slot is checked and the free one after them is the last check.",
@@ -3913,7 +3913,7 @@
    "1",
    "0",
    "0.5",
-   "11"
+   "0.1"
   ],
   "answer_index": 0,
   "explanation": "Every bucket holds exactly one key, which is a load factor of one.",
@@ -4007,11 +4007,11 @@
   "question": "A perfect binary tree has height 1. How many nodes does it hold?",
   "options": [
    "2",
-   "4",
+   "3",
    "13",
-   "3"
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each level doubles the count and the levels are summed.",
   "topic_tag": "tree size"
  },
@@ -4023,11 +4023,11 @@
   "question": "For a full binary tree of height 2, what is the node count?",
   "options": [
    "4",
-   "17",
+   "7",
    "14",
-   "7"
+   "17"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each level doubles the count and the levels are summed.",
   "topic_tag": "tree size"
  },
@@ -4038,12 +4038,12 @@
   "difficulty": "easy",
   "question": "A perfect binary tree of height 1 has how many leaves?",
   "options": [
-   "2",
+   "12",
    "1",
-   "4",
-   "12"
+   "2",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The leaf level holds two nodes for every unit of height.",
   "topic_tag": "tree shape"
  },
@@ -4055,11 +4055,11 @@
   "question": "How many nodes sit on the last level of a perfect tree of height 2?",
   "options": [
    "8",
-   "14",
+   "4",
    "2",
-   "4"
+   "14"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The leaf level holds two nodes for every unit of height.",
   "topic_tag": "tree shape"
  },
@@ -4071,11 +4071,11 @@
   "question": "A binary node can have at most how many children when the tree holds 3 nodes?",
   "options": [
    "3",
+   "1",
    "12",
-   "2",
-   "1"
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Binary means at most two children per node.",
   "topic_tag": "tree shape"
  },
@@ -4086,12 +4086,12 @@
   "difficulty": "easy",
   "question": "In a tree of 5 nodes, what is the largest number of children a single node has?",
   "options": [
-   "2",
-   "5",
+   "1",
    "3",
-   "1"
+   "5",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Binary means at most two children per node.",
   "topic_tag": "tree shape"
  },
@@ -4102,12 +4102,12 @@
   "difficulty": "easy",
   "question": "A tree with 4 nodes is traversed in preorder. Which node is visited first?",
   "options": [
-   "a random leaf node",
    "the root node",
+   "a random leaf node",
    "the rightmost leaf",
    "the leftmost leaf"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Preorder handles the node before its subtrees.",
   "topic_tag": "traversal"
  },
@@ -4118,12 +4118,12 @@
   "difficulty": "easy",
   "question": "What does a preorder walk of a 6 node tree visit before anything else?",
   "options": [
-   "the root node",
-   "the rightmost leaf",
    "a random leaf node",
-   "the leftmost leaf"
+   "the rightmost leaf",
+   "the leftmost leaf",
+   "the root node"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Preorder handles the node before its subtrees.",
   "topic_tag": "traversal"
  },
@@ -4134,12 +4134,12 @@
   "difficulty": "easy",
   "question": "A connected tree holds 4 nodes. How many edges does it have?",
   "options": [
-   "3",
-   "5",
    "4",
-   "13"
+   "2",
+   "1",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Every node except the root is joined to its parent by one edge.",
   "topic_tag": "tree size"
  },
@@ -4150,12 +4150,12 @@
   "difficulty": "easy",
   "question": "For a tree with 7 nodes, what is the edge count?",
   "options": [
+   "5",
    "6",
-   "21",
    "12",
-   "16"
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Every node except the root is joined to its parent by one edge.",
   "topic_tag": "tree size"
  },
@@ -4166,9 +4166,9 @@
   "difficulty": "medium",
   "question": "A perfect binary tree has levels counted from 0. How many nodes sit on level 0?",
   "options": [
+   "11",
    "0",
    "2",
-   "11",
    "1"
   ],
   "answer_index": 3,
@@ -4182,12 +4182,12 @@
   "difficulty": "medium",
   "question": "How many nodes does level 1 of a perfect binary tree hold?",
   "options": [
+   "2",
    "4",
    "1",
-   "2",
    "12"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each level doubles the node count of the one above it.",
   "topic_tag": "tree shape"
  },
@@ -4198,12 +4198,12 @@
   "difficulty": "medium",
   "question": "A complete binary tree holds 7 nodes. How many of them are internal nodes with children?",
   "options": [
-   "6",
-   "13",
    "3",
-   "4"
+   "4",
+   "1",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The nodes after the midpoint of the array are leaves, so the rest are internal.",
   "topic_tag": "tree shape"
  },
@@ -4214,12 +4214,12 @@
   "difficulty": "medium",
   "question": "With 15 nodes in a complete tree, how many are not leaves?",
   "options": [
-   "14",
    "17",
+   "7",
    "8",
-   "7"
+   "14"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The nodes after the midpoint of the array are leaves, so the rest are internal.",
   "topic_tag": "tree shape"
  },
@@ -4246,10 +4246,10 @@
   "difficulty": "medium",
   "question": "In a binary tree of 4 nodes, how many empty child slots are there?",
   "options": [
+   "15",
    "10",
-   "0",
    "5",
-   "15"
+   "0"
   ],
   "answer_index": 2,
   "explanation": "Each node offers two slots and n minus one of them are used.",
@@ -4263,8 +4263,8 @@
   "question": "An inorder walk of a binary tree with 3 nodes prints how many values?",
   "options": [
    "3",
-   "2",
    "13",
+   "2",
    "4"
   ],
   "answer_index": 0,
@@ -4278,12 +4278,12 @@
   "difficulty": "medium",
   "question": "How many nodes does an inorder traversal of a 4 node tree visit?",
   "options": [
+   "5",
    "3",
-   "4",
    "2",
-   "5"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Every node is visited exactly once by any full traversal.",
   "topic_tag": "traversal"
  },
@@ -4294,12 +4294,12 @@
   "difficulty": "medium",
   "question": "A balanced binary tree holds 4 nodes. What is its height in the best case?",
   "options": [
-   "4",
    "2",
    "12",
+   "4",
    "3"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A perfect tree of height h holds about twice as many nodes as the height suggests.",
   "topic_tag": "tree height"
  },
@@ -4310,12 +4310,12 @@
   "difficulty": "medium",
   "question": "With 8 nodes arranged perfectly, how tall is the tree?",
   "options": [
-   "6",
-   "8",
+   "1",
+   "3",
    "4",
-   "3"
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A perfect tree of height h holds about twice as many nodes as the height suggests.",
   "topic_tag": "tree height"
  },
@@ -4326,12 +4326,12 @@
   "difficulty": "hard",
   "question": "A perfect binary tree of height 3 is walked in level order with a queue. How many nodes are enqueued in total?",
   "options": [
-   "30",
-   "15",
    "14",
-   "16"
+   "16",
+   "30",
+   "15"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Every node enters the queue once.",
   "topic_tag": "level order"
  },
@@ -4343,11 +4343,11 @@
   "question": "A level order walk of a perfect tree of height 4 enqueues how many nodes?",
   "options": [
    "41",
-   "62",
-   "16",
-   "31"
+   "31",
+   "4",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Every node enters the queue once.",
   "topic_tag": "level order"
  },
@@ -4358,7 +4358,7 @@
   "difficulty": "hard",
   "question": "A perfect binary tree of height 3 is walked with a recursive traversal that keeps one frame per level. What is the maximum stack depth?",
   "options": [
-   "14",
+   "2",
    "8",
    "4",
    "3"
@@ -4374,12 +4374,12 @@
   "difficulty": "hard",
   "question": "How deep does the recursion go on a perfect tree of height 4?",
   "options": [
-   "10",
    "5",
    "15",
+   "10",
    "16"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One frame per level plus the frame for the base case below the leaves.",
   "topic_tag": "recursion depth"
  },
@@ -4390,12 +4390,12 @@
   "difficulty": "hard",
   "question": "A binary tree with 4 nodes is stored in an array by level order starting at index 1. Which index holds the left child of the node at index 3?",
   "options": [
-   "16",
+   "1",
+   "12",
    "4",
-   "6",
-   "12"
+   "6"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Children of i sit at 2i and 2i plus one, so the left child of 3 is 6.",
   "topic_tag": "tree storage"
  },
@@ -4406,12 +4406,12 @@
   "difficulty": "hard",
   "question": "In a level order array of 6 nodes rooted at 1, what index does the left child of index 3 occupy?",
   "options": [
-   "7",
-   "6",
+   "1",
+   "5",
    "4",
-   "5"
+   "6"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Children of i sit at 2i and 2i plus one, so the left child of 3 is 6.",
   "topic_tag": "tree storage"
  },
@@ -4422,12 +4422,12 @@
   "difficulty": "easy",
   "question": "A perfect binary tree has height 3. How many nodes does it hold?",
   "options": [
-   "16",
-   "14",
+   "3",
    "15",
-   "30"
+   "16",
+   "14"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each level doubles the count and the levels are summed.",
   "topic_tag": "tree size"
  },
@@ -4438,12 +4438,12 @@
   "difficulty": "easy",
   "question": "For a full binary tree of height 4, what is the node count?",
   "options": [
-   "62",
+   "15.5",
    "16",
-   "31",
-   "15.5"
+   "4",
+   "31"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Each level doubles the count and the levels are summed.",
   "topic_tag": "tree size"
  },
@@ -4454,9 +4454,9 @@
   "difficulty": "easy",
   "question": "A perfect binary tree of height 3 has how many leaves?",
   "options": [
-   "12",
-   "16",
    "10",
+   "4",
+   "3",
    "8"
   ],
   "answer_index": 3,
@@ -4472,7 +4472,7 @@
   "options": [
    "16",
    "32",
-   "64",
+   "5",
    "10"
   ],
   "answer_index": 1,
@@ -4518,12 +4518,12 @@
   "difficulty": "easy",
   "question": "A tree with 8 nodes is traversed in preorder. Which node is visited first?",
   "options": [
-   "a random leaf node",
    "the leftmost leaf",
    "the rightmost leaf",
-   "the root node"
+   "the root node",
+   "a random leaf node"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Preorder handles the node before its subtrees.",
   "topic_tag": "traversal"
  },
@@ -4534,12 +4534,12 @@
   "difficulty": "easy",
   "question": "What does a preorder walk of a 10 node tree visit before anything else?",
   "options": [
-   "the root node",
-   "the rightmost leaf",
+   "the leftmost leaf",
    "a random leaf node",
-   "the leftmost leaf"
+   "the root node",
+   "the rightmost leaf"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Preorder handles the node before its subtrees.",
   "topic_tag": "traversal"
  },
@@ -4550,12 +4550,12 @@
   "difficulty": "easy",
   "question": "A connected tree holds 9 nodes. How many edges does it have?",
   "options": [
+   "7",
    "8",
-   "10",
-   "36",
+   "4",
    "9"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Every node except the root is joined to its parent by one edge.",
   "topic_tag": "tree size"
  },
@@ -4568,10 +4568,10 @@
   "options": [
    "13",
    "12",
-   "11",
-   "66"
+   "66",
+   "11"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Every node except the root is joined to its parent by one edge.",
   "topic_tag": "tree size"
  },
@@ -4582,10 +4582,10 @@
   "difficulty": "medium",
   "question": "A perfect binary tree has levels counted from 0. How many nodes sit on level 2?",
   "options": [
-   "2",
+   "8",
    "4",
-   "3",
-   "8"
+   "2",
+   "3"
   ],
   "answer_index": 1,
   "explanation": "Each level doubles the node count of the one above it.",
@@ -4598,12 +4598,12 @@
   "difficulty": "medium",
   "question": "How many nodes does level 3 of a perfect binary tree hold?",
   "options": [
+   "3",
    "8",
-   "12",
-   "10",
-   "16"
+   "4",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Each level doubles the node count of the one above it.",
   "topic_tag": "tree shape"
  },
@@ -4614,12 +4614,12 @@
   "difficulty": "medium",
   "question": "A complete binary tree holds 31 nodes. How many of them are internal nodes with children?",
   "options": [
-   "16",
    "15",
    "14",
-   "30"
+   "16",
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The nodes after the midpoint of the array are leaves, so the rest are internal.",
   "topic_tag": "tree shape"
  },
@@ -4630,12 +4630,12 @@
   "difficulty": "medium",
   "question": "With 63 nodes in a complete tree, how many are not leaves?",
   "options": [
-   "62",
-   "15",
    "15.5",
-   "31"
+   "3.1",
+   "31",
+   "15"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The nodes after the midpoint of the array are leaves, so the rest are internal.",
   "topic_tag": "tree shape"
  },
@@ -4646,10 +4646,10 @@
   "difficulty": "medium",
   "question": "A binary tree holds 5 nodes. How many null child links does it contain?",
   "options": [
+   "3",
    "10",
-   "12",
    "6",
-   "16"
+   "5"
   ],
   "answer_index": 2,
   "explanation": "Each node offers two slots and n minus one of them are used.",
@@ -4664,8 +4664,8 @@
   "options": [
    "12",
    "7",
-   "6",
-   "14"
+   "14",
+   "6"
   ],
   "answer_index": 1,
   "explanation": "Each node offers two slots and n minus one of them are used.",
@@ -4678,12 +4678,12 @@
   "difficulty": "medium",
   "question": "An inorder walk of a binary tree with 5 nodes prints how many values?",
   "options": [
-   "15",
+   "5",
+   "4",
    "0",
-   "10",
-   "5"
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Every node is visited exactly once by any full traversal.",
   "topic_tag": "traversal"
  },
@@ -4694,12 +4694,12 @@
   "difficulty": "medium",
   "question": "How many nodes does an inorder traversal of a 6 node tree visit?",
   "options": [
+   "3",
    "12",
-   "5",
-   "16",
-   "6"
+   "6",
+   "5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Every node is visited exactly once by any full traversal.",
   "topic_tag": "traversal"
  },
@@ -4710,12 +4710,12 @@
   "difficulty": "medium",
   "question": "A balanced binary tree holds 16 nodes. What is its height in the best case?",
   "options": [
-   "14",
-   "4",
+   "2",
+   "3",
    "8",
-   "16"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A perfect tree of height h holds about twice as many nodes as the height suggests.",
   "topic_tag": "tree height"
  },
@@ -4726,12 +4726,12 @@
   "difficulty": "medium",
   "question": "With 32 nodes arranged perfectly, how tall is the tree?",
   "options": [
-   "10",
    "5",
-   "32",
-   "16"
+   "16",
+   "10",
+   "32"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A perfect tree of height h holds about twice as many nodes as the height suggests.",
   "topic_tag": "tree height"
  },
@@ -4742,12 +4742,12 @@
   "difficulty": "hard",
   "question": "A perfect binary tree of height 5 is walked in level order with a queue. How many nodes are enqueued in total?",
   "options": [
-   "63",
    "11",
+   "5",
    "32",
-   "126"
+   "63"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Every node enters the queue once.",
   "topic_tag": "level order"
  },
@@ -4758,12 +4758,12 @@
   "difficulty": "hard",
   "question": "A level order walk of a perfect tree of height 6 enqueues how many nodes?",
   "options": [
-   "254",
    "117",
-   "127",
-   "137"
+   "137",
+   "6",
+   "127"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Every node enters the queue once.",
   "topic_tag": "level order"
  },
@@ -4774,12 +4774,12 @@
   "difficulty": "hard",
   "question": "A perfect binary tree of height 5 is walked with a recursive traversal that keeps one frame per level. What is the maximum stack depth?",
   "options": [
-   "6",
    "12",
-   "32",
-   "5"
+   "6",
+   "5",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "One frame per level plus the frame for the base case below the leaves.",
   "topic_tag": "recursion depth"
  },
@@ -4792,8 +4792,8 @@
   "options": [
    "7",
    "64",
-   "14",
-   "17"
+   "17",
+   "14"
   ],
   "answer_index": 0,
   "explanation": "One frame per level plus the frame for the base case below the leaves.",
@@ -4806,12 +4806,12 @@
   "difficulty": "easy",
   "question": "A balanced binary search tree holds 15 nodes. What is the largest number of comparisons a search needs?",
   "options": [
-   "15",
+   "7",
+   "2",
    "4",
-   "14",
-   "7"
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Each comparison drops one level of the tree.",
   "topic_tag": "search cost"
  },
@@ -4822,12 +4822,12 @@
   "difficulty": "easy",
   "question": "Searching a balanced search tree of 31 nodes costs at most how many comparisons?",
   "options": [
-   "15",
+   "5",
    "31",
    "10",
-   "5"
+   "15"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each comparison drops one level of the tree.",
   "topic_tag": "search cost"
  },
@@ -4838,12 +4838,12 @@
   "difficulty": "easy",
   "question": "A search tree node holds 40 and the searched value is larger. Which subtree is followed?",
   "options": [
-   "both subtrees",
    "the left subtree",
-   "the parent",
-   "the right subtree"
+   "both subtrees",
+   "the right subtree",
+   "the parent"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Larger values live to the right of a node and smaller values to its left.",
   "topic_tag": "search tree order"
  },
@@ -4855,11 +4855,11 @@
   "question": "In a binary search tree, a value smaller than 55 continues into which side?",
   "options": [
    "the right subtree",
+   "the left subtree",
    "the parent",
-   "both subtrees",
-   "the left subtree"
+   "both subtrees"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Larger values live to the right of a node and smaller values to its left.",
   "topic_tag": "search tree order"
  },
@@ -4870,12 +4870,12 @@
   "difficulty": "easy",
   "question": "A binary search tree holds 5 nodes. In what order does a inorder walk print the keys?",
   "options": [
-   "level order",
-   "insertion order",
    "ascending order",
-   "descending order"
+   "descending order",
+   "level order",
+   "insertion order"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "An inorder walk goes left, node, right and gives ascending keys; the reverse walk flips that.",
   "topic_tag": "traversal"
  },
@@ -4886,12 +4886,12 @@
   "difficulty": "easy",
   "question": "A reverse inorder traversal of a search tree with 7 keys produces what ordering?",
   "options": [
-   "ascending order",
-   "insertion order",
    "level order",
-   "descending order"
+   "descending order",
+   "insertion order",
+   "ascending order"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "An inorder walk goes left, node, right and gives ascending keys; the reverse walk flips that.",
   "topic_tag": "traversal"
  },
@@ -4902,12 +4902,12 @@
   "difficulty": "easy",
   "question": "The smallest key of a binary search tree with 4 nodes sits where?",
   "options": [
+   "the rightmost node",
    "the root",
    "the leftmost node",
-   "the rightmost node",
    "a leaf picked at random"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Following left links reaches the smallest key.",
   "topic_tag": "search tree order"
  },
@@ -4918,12 +4918,12 @@
   "difficulty": "easy",
   "question": "Where is the minimum of a 6 node search tree found?",
   "options": [
-   "the leftmost node",
-   "the root",
    "a leaf picked at random",
-   "the rightmost node"
+   "the rightmost node",
+   "the root",
+   "the leftmost node"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Following left links reaches the smallest key.",
   "topic_tag": "search tree order"
  },
@@ -4950,12 +4950,12 @@
   "difficulty": "easy",
   "question": "With unique keys in a search tree of 6 nodes, how many copies of a value exist?",
   "options": [
+   "2",
    "1",
-   "11",
    "0",
-   "2"
+   "11"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Unique keys mean a value appears in one node only.",
   "topic_tag": "search tree order"
  },
@@ -4966,12 +4966,12 @@
   "difficulty": "medium",
   "question": "Keys are inserted into an empty search tree in ascending order. How many comparisons does insert number 5 need?",
   "options": [
-   "5",
    "3",
-   "1",
-   "4"
+   "4",
+   "2",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Every new key is larger, so the walk follows the right spine to the end.",
   "topic_tag": "degenerate tree"
  },
@@ -4982,7 +4982,7 @@
   "difficulty": "medium",
   "question": "Inserting 6 increasing keys makes the final insert cost how many comparisons?",
   "options": [
-   "15",
+   "4",
    "10",
    "5",
    "0"
@@ -4998,12 +4998,12 @@
   "difficulty": "medium",
   "question": "A search tree built from 5 ascending keys forms a chain. What is the worst case search cost?",
   "options": [
-   "O(log n)",
    "O(n log n)",
+   "O(n)",
    "O(1)",
-   "O(n)"
+   "O(log n)"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The chain has one node per level, so the search degrades to a list scan.",
   "topic_tag": "degenerate tree"
  },
@@ -5014,12 +5014,12 @@
   "difficulty": "medium",
   "question": "With 6 keys inserted in order, how expensive does a lookup become?",
   "options": [
-   "O(log n)",
-   "O(n)",
+   "O(1)",
    "O(n log n)",
-   "O(1)"
+   "O(n)",
+   "O(log n)"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The chain has one node per level, so the search degrades to a list scan.",
   "topic_tag": "degenerate tree"
  },
@@ -5030,7 +5030,7 @@
   "difficulty": "medium",
   "question": "A perfectly balanced search tree holds 7 nodes. What is its height?",
   "options": [
-   "7",
+   "1",
    "2",
    "6",
    "3"
@@ -5046,7 +5046,7 @@
   "difficulty": "medium",
   "question": "For 15 nodes in a balanced search tree, how many levels does it have?",
   "options": [
-   "15",
+   "2",
    "7",
    "4",
    "3"
@@ -5063,9 +5063,9 @@
   "question": "A search tree holds 4 keys and a new key is inserted as a leaf. How many links are rewritten?",
   "options": [
    "1",
+   "11",
    "0",
-   "4",
-   "11"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "Only the parent of the new leaf gains a child link.",
@@ -5078,10 +5078,10 @@
   "difficulty": "medium",
   "question": "Adding a key to a 5 node search tree rewrites how many pointers?",
   "options": [
+   "5",
    "3",
-   "2",
    "1",
-   "5"
+   "2"
   ],
   "answer_index": 2,
   "explanation": "Only the parent of the new leaf gains a child link.",
@@ -5094,10 +5094,10 @@
   "difficulty": "medium",
   "question": "A search tree of 3 nodes is searched for a key that is absent. How many nodes can be examined in the worst case?",
   "options": [
-   "6",
-   "3",
    "1",
-   "2"
+   "3",
+   "2",
+   "6"
   ],
   "answer_index": 1,
   "explanation": "A degenerate tree forces a walk through every node.",
@@ -5110,12 +5110,12 @@
   "difficulty": "medium",
   "question": "Looking for a missing key in a 4 node search tree examines at most how many nodes?",
   "options": [
-   "4",
-   "2",
    "1",
-   "14"
+   "2",
+   "4",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A degenerate tree forces a walk through every node.",
   "topic_tag": "search cost"
  },
@@ -5126,12 +5126,12 @@
   "difficulty": "hard",
   "question": "A sorted array of 3 keys is turned into a balanced search tree by repeated halving. What height results?",
   "options": [
-   "1",
    "3",
    "2",
-   "0"
+   "0",
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Repeated halving produces a balanced tree whose height is the logarithm of the size.",
   "topic_tag": "balanced build"
  },
@@ -5142,12 +5142,12 @@
   "difficulty": "hard",
   "question": "Building a search tree from 4 sorted keys by halving gives a tree of what height?",
   "options": [
-   "1",
    "4",
    "2",
+   "1",
    "3"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Repeated halving produces a balanced tree whose height is the logarithm of the size.",
   "topic_tag": "balanced build"
  },
@@ -5158,9 +5158,9 @@
   "difficulty": "hard",
   "question": "A search tree node with two children is deleted by replacing it with its inorder successor. Where does that successor sit?",
   "options": [
-   "the smallest key in the left subtree",
-   "the largest key in the left half",
    "the root node of the whole tree",
+   "the largest key in the left half",
+   "the smallest key in the left subtree",
    "the smallest key in the right subtree"
   ],
   "answer_index": 3,
@@ -5174,10 +5174,10 @@
   "difficulty": "hard",
   "question": "In the two child deletion case, which node replaces the removed key?",
   "options": [
-   "the largest key in the left half",
-   "the smallest key in the right subtree",
    "the root node of the whole tree",
-   "the smallest key in the left subtree"
+   "the smallest key in the right subtree",
+   "the smallest key in the left subtree",
+   "the largest key in the left half"
   ],
   "answer_index": 1,
   "explanation": "The successor is the leftmost node of the right subtree and keeps the order valid.",
@@ -5190,12 +5190,12 @@
   "difficulty": "hard",
   "question": "How many different binary search trees can be built from 3 distinct keys?",
   "options": [
+   "0",
+   "3",
    "5",
-   "10",
-   "15",
-   "0"
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The count follows the Catalan numbers, which grow faster than powers of two.",
   "topic_tag": "tree counting"
  },
@@ -5207,8 +5207,8 @@
   "question": "The number of distinct search tree shapes for 4 keys is what value?",
   "options": [
    "15",
-   "28",
-   "16",
+   "4",
+   "7",
    "14"
   ],
   "answer_index": 3,
@@ -5222,8 +5222,8 @@
   "difficulty": "easy",
   "question": "A balanced binary search tree holds 63 nodes. What is the largest number of comparisons a search needs?",
   "options": [
-   "31",
-   "63",
+   "3",
+   "5",
    "6",
    "12"
   ],
@@ -5238,12 +5238,12 @@
   "difficulty": "easy",
   "question": "Searching a balanced search tree of 127 nodes costs at most how many comparisons?",
   "options": [
-   "63",
    "17",
    "7",
+   "63",
    "14"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each comparison drops one level of the tree.",
   "topic_tag": "search cost"
  },
@@ -5254,12 +5254,12 @@
   "difficulty": "easy",
   "question": "A search tree node holds 70 and the searched value is larger. Which subtree is followed?",
   "options": [
-   "both subtrees",
    "the parent",
    "the left subtree",
-   "the right subtree"
+   "the right subtree",
+   "both subtrees"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Larger values live to the right of a node and smaller values to its left.",
   "topic_tag": "search tree order"
  },
@@ -5270,12 +5270,12 @@
   "difficulty": "easy",
   "question": "In a binary search tree, a value smaller than 90 continues into which side?",
   "options": [
-   "the left subtree",
+   "the parent",
    "the right subtree",
    "both subtrees",
-   "the parent"
+   "the left subtree"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Larger values live to the right of a node and smaller values to its left.",
   "topic_tag": "search tree order"
  },
@@ -5286,12 +5286,12 @@
   "difficulty": "easy",
   "question": "A binary search tree holds 9 nodes. In what order does a inorder walk print the keys?",
   "options": [
-   "insertion order",
-   "ascending order",
    "descending order",
-   "level order"
+   "level order",
+   "ascending order",
+   "insertion order"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "An inorder walk goes left, node, right and gives ascending keys; the reverse walk flips that.",
   "topic_tag": "traversal"
  },
@@ -5302,12 +5302,12 @@
   "difficulty": "easy",
   "question": "A reverse inorder traversal of a search tree with 11 keys produces what ordering?",
   "options": [
-   "ascending order",
+   "insertion order",
    "level order",
-   "descending order",
-   "insertion order"
+   "ascending order",
+   "descending order"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "An inorder walk goes left, node, right and gives ascending keys; the reverse walk flips that.",
   "topic_tag": "traversal"
  },
@@ -5320,10 +5320,10 @@
   "options": [
    "a leaf picked at random",
    "the rightmost node",
-   "the leftmost node",
-   "the root"
+   "the root",
+   "the leftmost node"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Following left links reaches the smallest key.",
   "topic_tag": "search tree order"
  },
@@ -5335,9 +5335,9 @@
   "question": "Where is the minimum of a 10 node search tree found?",
   "options": [
    "the leftmost node",
-   "a leaf picked at random",
    "the root",
-   "the rightmost node"
+   "the rightmost node",
+   "a leaf picked at random"
   ],
   "answer_index": 0,
   "explanation": "Following left links reaches the smallest key.",
@@ -5350,12 +5350,12 @@
   "difficulty": "easy",
   "question": "A binary search tree holds 8 keys and keys must be unique. How many nodes can carry the same value?",
   "options": [
-   "2",
    "1",
-   "11",
-   "0"
+   "0",
+   "2",
+   "11"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Unique keys mean a value appears in one node only.",
   "topic_tag": "search tree order"
  },
@@ -5366,12 +5366,12 @@
   "difficulty": "easy",
   "question": "With unique keys in a search tree of 10 nodes, how many copies of a value exist?",
   "options": [
-   "1",
-   "11",
    "0",
-   "10"
+   "1",
+   "10",
+   "11"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Unique keys mean a value appears in one node only.",
   "topic_tag": "search tree order"
  },
@@ -5382,9 +5382,9 @@
   "difficulty": "medium",
   "question": "Keys are inserted into an empty search tree in ascending order. How many comparisons does insert number 7 need?",
   "options": [
-   "3",
+   "5",
    "7",
-   "12",
+   "3",
    "6"
   ],
   "answer_index": 3,
@@ -5398,12 +5398,12 @@
   "difficulty": "medium",
   "question": "Inserting 8 increasing keys makes the final insert cost how many comparisons?",
   "options": [
-   "17",
    "7",
-   "14",
-   "8"
+   "17",
+   "8",
+   "14"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Every new key is larger, so the walk follows the right spine to the end.",
   "topic_tag": "degenerate tree"
  },
@@ -5414,12 +5414,12 @@
   "difficulty": "medium",
   "question": "A search tree built from 7 ascending keys forms a chain. What is the worst case search cost?",
   "options": [
-   "O(log n)",
    "O(n)",
-   "O(n log n)",
-   "O(1)"
+   "O(log n)",
+   "O(1)",
+   "O(n log n)"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The chain has one node per level, so the search degrades to a list scan.",
   "topic_tag": "degenerate tree"
  },
@@ -5432,10 +5432,10 @@
   "options": [
    "O(log n)",
    "O(1)",
-   "O(n)",
-   "O(n log n)"
+   "O(n log n)",
+   "O(n)"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The chain has one node per level, so the search degrades to a list scan.",
   "topic_tag": "degenerate tree"
  },
@@ -5446,12 +5446,12 @@
   "difficulty": "medium",
   "question": "A perfectly balanced search tree holds 31 nodes. What is its height?",
   "options": [
+   "10",
    "15",
-   "5",
    "31",
-   "10"
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Each level doubles the node count, so the height follows the logarithm.",
   "topic_tag": "tree height"
  },
@@ -5462,12 +5462,12 @@
   "difficulty": "medium",
   "question": "For 63 nodes in a balanced search tree, how many levels does it have?",
   "options": [
-   "12",
-   "63",
+   "3",
    "6",
-   "31"
+   "5",
+   "12"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each level doubles the node count, so the height follows the logarithm.",
   "topic_tag": "tree height"
  },
@@ -5478,9 +5478,9 @@
   "difficulty": "medium",
   "question": "A search tree holds 6 keys and a new key is inserted as a leaf. How many links are rewritten?",
   "options": [
+   "6",
    "0",
    "2",
-   "6",
    "1"
   ],
   "answer_index": 3,
@@ -5494,12 +5494,12 @@
   "difficulty": "medium",
   "question": "Adding a key to a 7 node search tree rewrites how many pointers?",
   "options": [
-   "1",
    "11",
    "0",
-   "7"
+   "7",
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Only the parent of the new leaf gains a child link.",
   "topic_tag": "insertion"
  },
@@ -5510,12 +5510,12 @@
   "difficulty": "medium",
   "question": "A search tree of 5 nodes is searched for a key that is absent. How many nodes can be examined in the worst case?",
   "options": [
+   "4",
+   "10",
    "5",
-   "0",
-   "15",
-   "10"
+   "0"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A degenerate tree forces a walk through every node.",
   "topic_tag": "search cost"
  },
@@ -5526,12 +5526,12 @@
   "difficulty": "medium",
   "question": "Looking for a missing key in a 6 node search tree examines at most how many nodes?",
   "options": [
-   "12",
-   "6",
+   "5",
    "3",
-   "16"
+   "12",
+   "6"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A degenerate tree forces a walk through every node.",
   "topic_tag": "search cost"
  },
@@ -5558,12 +5558,12 @@
   "difficulty": "hard",
   "question": "Building a search tree from 6 sorted keys by halving gives a tree of what height?",
   "options": [
-   "2",
+   "3",
    "12",
    "6",
-   "3"
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Repeated halving produces a balanced tree whose height is the logarithm of the size.",
   "topic_tag": "balanced build"
  },
@@ -5575,11 +5575,11 @@
   "question": "How many different binary search trees can be built from 5 distinct keys?",
   "options": [
    "14",
-   "16",
    "42",
+   "16",
    "32"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The count follows the Catalan numbers, which grow faster than powers of two.",
   "topic_tag": "tree counting"
  },
@@ -5590,12 +5590,12 @@
   "difficulty": "hard",
   "question": "The number of distinct search tree shapes for 6 keys is what value?",
   "options": [
-   "264",
    "132",
+   "6",
    "142",
-   "198"
+   "66"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The count follows the Catalan numbers, which grow faster than powers of two.",
   "topic_tag": "tree counting"
  },
@@ -5606,12 +5606,12 @@
   "difficulty": "easy",
   "question": "A binary heap stores its root at index 1. What is the index of the parent of the node at index 3?",
   "options": [
+   "6",
    "0",
-   "1",
    "11",
-   "6"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Children of i sit at 2i and 2i plus one, so the parent is the integer half.",
   "topic_tag": "heap layout"
  },
@@ -5622,12 +5622,12 @@
   "difficulty": "easy",
   "question": "In an array heap rooted at index 1, where does the parent of node 5 sit?",
   "options": [
-   "10",
-   "2",
    "4",
-   "12"
+   "12",
+   "2",
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Children of i sit at 2i and 2i plus one, so the parent is the integer half.",
   "topic_tag": "heap layout"
  },
@@ -5638,12 +5638,12 @@
   "difficulty": "easy",
   "question": "A heap stores its root at index 1 and node 1 has a left child. At which index does that child sit?",
   "options": [
-   "4",
    "2",
+   "1",
    "3",
-   "1"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The left child of i is at twice i.",
   "topic_tag": "heap layout"
  },
@@ -5654,12 +5654,12 @@
   "difficulty": "easy",
   "question": "For the heap node at index 2, what index holds its left child?",
   "options": [
+   "4",
+   "2",
    "5",
-   "14",
-   "3",
-   "4"
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The left child of i is at twice i.",
   "topic_tag": "heap layout"
  },
@@ -5670,12 +5670,12 @@
   "difficulty": "easy",
   "question": "A min heap holds 5 items. Which value is guaranteed to be at the root?",
   "options": [
-   "the newest item",
-   "the largest item",
    "the smallest leaf",
-   "the smallest item"
+   "the largest item",
+   "the smallest item",
+   "the newest item"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The heap property keeps every parent below or equal to its children.",
   "topic_tag": "heap order"
  },
@@ -5686,9 +5686,9 @@
   "difficulty": "easy",
   "question": "In a min heap of 7 items, what is stored at the top?",
   "options": [
+   "the largest item",
    "the newest item",
    "the smallest leaf",
-   "the largest item",
    "the smallest item"
   ],
   "answer_index": 3,
@@ -5702,12 +5702,12 @@
   "difficulty": "easy",
   "question": "A binary heap holds 4 items. A new item is added at the end. What is the largest number of swaps it can make while it climbs?",
   "options": [
-   "12",
    "4",
+   "2",
    "1",
-   "2"
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The new item sits at index 4 plus 1, which is floor(log2(4 plus 1)) steps above the root.",
   "topic_tag": "heap insert"
  },
@@ -5719,11 +5719,11 @@
   "question": "Inserting into a heap of 6 items lets the new item climb at most how many steps?",
   "options": [
    "1",
+   "2",
    "6",
-   "12",
-   "2"
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The new item sits at index 6 plus 1, which is floor(log2(6 plus 1)) steps above the root.",
   "topic_tag": "heap insert"
  },
@@ -5734,12 +5734,12 @@
   "difficulty": "easy",
   "question": "A heap array holds 4 items. How many of them are leaves?",
   "options": [
-   "3",
+   "2",
    "4",
    "12",
-   "2"
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The second half of the array has no children.",
   "topic_tag": "heap layout"
  },
@@ -5752,8 +5752,8 @@
   "options": [
    "3",
    "4",
-   "7",
-   "6"
+   "6",
+   "2"
   ],
   "answer_index": 1,
   "explanation": "The second half of the array has no children.",
@@ -5767,9 +5767,9 @@
   "question": "A heap of 4 items receives one more item. What is the worst case number of swaps during that insert?",
   "options": [
    "1",
-   "3",
+   "4",
    "2",
-   "4"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "One path from leaf to root is walked at most.",
@@ -5782,12 +5782,12 @@
   "difficulty": "medium",
   "question": "Per insertion into a heap of 8 items, what is the worst case number of swaps?",
   "options": [
-   "13",
-   "3",
    "8",
-   "1"
+   "1",
+   "2",
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "One path from leaf to root is walked at most.",
   "topic_tag": "heap insert"
  },
@@ -5798,10 +5798,10 @@
   "difficulty": "medium",
   "question": "A heap holds 4 items and the minimum is removed. How many swaps can the replacement make at most while it sinks?",
   "options": [
+   "4",
    "3",
-   "1",
    "2",
-   "4"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "The replacement travels one path to a leaf, whose length is logarithmic.",
@@ -5816,8 +5816,8 @@
   "options": [
    "2",
    "6",
-   "5",
-   "12"
+   "12",
+   "5"
   ],
   "answer_index": 0,
   "explanation": "The replacement travels one path to a leaf, whose length is logarithmic.",
@@ -5830,9 +5830,9 @@
   "difficulty": "medium",
   "question": "A heap holds 7 items. What is its height?",
   "options": [
-   "2",
-   "13",
+   "1",
    "7",
+   "2",
    "3"
   ],
   "answer_index": 3,
@@ -5846,10 +5846,10 @@
   "difficulty": "medium",
   "question": "How many levels does a heap of 15 items occupy?",
   "options": [
+   "2",
    "7",
-   "14",
    "4",
-   "15"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "A complete tree packs the levels, so the height follows the logarithm of the size.",
@@ -5863,11 +5863,11 @@
   "question": "A min heap of 4 items has its minimum at the root. At most how many nodes can hold the second smallest value?",
   "options": [
    "3",
+   "2",
    "1",
-   "4",
-   "2"
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The second smallest is one of the two children of the root, so two nodes are candidates.",
   "topic_tag": "heap order"
  },
@@ -5880,8 +5880,8 @@
   "options": [
    "1",
    "2",
-   "12",
-   "6"
+   "6",
+   "12"
   ],
   "answer_index": 1,
   "explanation": "The second smallest is one of the two children of the root, so two nodes are candidates.",
@@ -5894,12 +5894,12 @@
   "difficulty": "medium",
   "question": "A heap of 4 items is sorted by repeatedly removing the minimum. How many removals happen?",
   "options": [
-   "3",
    "5",
-   "4",
-   "14"
+   "2",
+   "3",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "One removal per item empties the heap.",
   "topic_tag": "heap sort"
  },
@@ -5910,10 +5910,10 @@
   "difficulty": "medium",
   "question": "Heap sort on 8 items performs how many removals?",
   "options": [
-   "12",
+   "10",
    "8",
-   "16",
-   "10"
+   "4",
+   "7"
   ],
   "answer_index": 1,
   "explanation": "One removal per item empties the heap.",
@@ -5927,9 +5927,9 @@
   "question": "Building a heap from 7 items by sifting down from the middle runs in what time?",
   "options": [
    "O(n)",
-   "O(log n)",
+   "O(n^2)",
    "O(n log n)",
-   "O(n^2)"
+   "O(log n)"
   ],
   "answer_index": 0,
   "explanation": "Most nodes sit near the bottom and move very little, so the total stays linear.",
@@ -5942,12 +5942,12 @@
   "difficulty": "hard",
   "question": "The bottom up heap construction over 15 items costs what in order of growth?",
   "options": [
-   "O(n)",
+   "O(n^2)",
    "O(n log n)",
-   "O(log n)",
-   "O(n^2)"
+   "O(n)",
+   "O(log n)"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Most nodes sit near the bottom and move very little, so the total stays linear.",
   "topic_tag": "heap construction"
  },
@@ -5958,12 +5958,12 @@
   "difficulty": "hard",
   "question": "A sift down walk starts at the root and the heap has 1 levels below it. How many comparisons between children happen at most?",
   "options": [
-   "2",
-   "11",
+   "0",
    "1",
-   "0"
+   "11",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each level chooses the smaller child once, so the count matches the number of levels.",
   "topic_tag": "heap remove"
  },
@@ -5974,12 +5974,12 @@
   "difficulty": "hard",
   "question": "With 2 levels below the root, the sift down walk compares children how many times at most?",
   "options": [
-   "2",
    "12",
    "4",
-   "3"
+   "3",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each level chooses the smaller child once, so the count matches the number of levels.",
   "topic_tag": "heap remove"
  },
@@ -5990,12 +5990,12 @@
   "difficulty": "hard",
   "question": "Heap sort removes the minimum 4 times from a heap. What is the total time in order of growth?",
   "options": [
-   "O(log n)",
-   "O(n^2)",
    "O(n log n)",
-   "O(n)"
+   "O(n)",
+   "O(log n)",
+   "O(n^2)"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each removal costs a logarithmic walk and there are n of them.",
   "topic_tag": "heap sort"
  },
@@ -6008,10 +6008,10 @@
   "options": [
    "O(n^2)",
    "O(log n)",
-   "O(n log n)",
-   "O(n)"
+   "O(n)",
+   "O(n log n)"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Each removal costs a logarithmic walk and there are n of them.",
   "topic_tag": "heap sort"
  },
@@ -6022,12 +6022,12 @@
   "difficulty": "easy",
   "question": "A binary heap stores its root at index 1. What is the index of the parent of the node at index 7?",
   "options": [
-   "13",
    "3",
    "6",
-   "14"
+   "1",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Children of i sit at 2i and 2i plus one, so the parent is the integer half.",
   "topic_tag": "heap layout"
  },
@@ -6039,8 +6039,8 @@
   "question": "In an array heap rooted at index 1, where does the parent of node 9 sit?",
   "options": [
    "10",
-   "18",
-   "14",
+   "1",
+   "2",
    "4"
   ],
   "answer_index": 3,
@@ -6054,12 +6054,12 @@
   "difficulty": "easy",
   "question": "A heap stores its root at index 1 and node 3 has a left child. At which index does that child sit?",
   "options": [
-   "6",
-   "12",
-   "16",
-   "7"
+   "3",
+   "1",
+   "7",
+   "6"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The left child of i is at twice i.",
   "topic_tag": "heap layout"
  },
@@ -6070,12 +6070,12 @@
   "difficulty": "easy",
   "question": "For the heap node at index 4, what index holds its left child?",
   "options": [
-   "12",
    "8",
+   "7",
    "10",
-   "16"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The left child of i is at twice i.",
   "topic_tag": "heap layout"
  },
@@ -6086,10 +6086,10 @@
   "difficulty": "easy",
   "question": "A min heap holds 9 items. Which value is guaranteed to be at the root?",
   "options": [
-   "the largest item",
+   "the smallest leaf",
    "the newest item",
    "the smallest item",
-   "the smallest leaf"
+   "the largest item"
   ],
   "answer_index": 2,
   "explanation": "The heap property keeps every parent below or equal to its children.",
@@ -6102,12 +6102,12 @@
   "difficulty": "easy",
   "question": "In a min heap of 11 items, what is stored at the top?",
   "options": [
+   "the smallest item",
    "the largest item",
    "the newest item",
-   "the smallest item",
    "the smallest leaf"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The heap property keeps every parent below or equal to its children.",
   "topic_tag": "heap order"
  },
@@ -6118,12 +6118,12 @@
   "difficulty": "easy",
   "question": "A binary heap holds 8 items. A new item is added at the end. What is the largest number of swaps it can make while it climbs?",
   "options": [
-   "1",
-   "8",
    "3",
-   "13"
+   "2",
+   "8",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The new item sits at index 8 plus 1, which is floor(log2(8 plus 1)) steps above the root.",
   "topic_tag": "heap insert"
  },
@@ -6134,12 +6134,12 @@
   "difficulty": "easy",
   "question": "Inserting into a heap of 10 items lets the new item climb at most how many steps?",
   "options": [
+   "10",
    "1",
-   "13",
-   "3",
-   "10"
+   "2",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The new item sits at index 10 plus 1, which is floor(log2(10 plus 1)) steps above the root.",
   "topic_tag": "heap insert"
  },
@@ -6151,11 +6151,11 @@
   "question": "A heap array holds 8 items. How many of them are leaves?",
   "options": [
    "7",
-   "14",
-   "8",
-   "4"
+   "4",
+   "3",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The second half of the array has no children.",
   "topic_tag": "heap layout"
  },
@@ -6166,10 +6166,10 @@
   "difficulty": "easy",
   "question": "In an array of 15 heap items, how many positions are leaves?",
   "options": [
-   "16",
+   "7",
    "14",
    "8",
-   "15"
+   "4"
   ],
   "answer_index": 2,
   "explanation": "The second half of the array has no children.",
@@ -6185,7 +6185,7 @@
    "14",
    "4",
    "1",
-   "16"
+   "2"
   ],
   "answer_index": 1,
   "explanation": "One path from leaf to root is walked at most.",
@@ -6198,12 +6198,12 @@
   "difficulty": "medium",
   "question": "Per insertion into a heap of 32 items, what is the worst case number of swaps?",
   "options": [
-   "5",
-   "16",
    "10",
+   "16",
+   "5",
    "32"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "One path from leaf to root is walked at most.",
   "topic_tag": "heap insert"
  },
@@ -6214,12 +6214,12 @@
   "difficulty": "medium",
   "question": "A heap holds 8 items and the minimum is removed. How many swaps can the replacement make at most while it sinks?",
   "options": [
-   "3",
    "1",
-   "8",
+   "3",
+   "2",
    "7"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The replacement travels one path to a leaf, whose length is logarithmic.",
   "topic_tag": "heap remove"
  },
@@ -6230,12 +6230,12 @@
   "difficulty": "medium",
   "question": "After removing the root of a 10 item heap, the sift down walk makes at most how many swaps?",
   "options": [
+   "2",
    "9",
-   "10",
-   "13",
-   "3"
+   "3",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The replacement travels one path to a leaf, whose length is logarithmic.",
   "topic_tag": "heap remove"
  },
@@ -6248,8 +6248,8 @@
   "options": [
    "5",
    "15",
-   "31",
-   "10"
+   "10",
+   "31"
   ],
   "answer_index": 0,
   "explanation": "A complete tree packs the levels, so the height follows the logarithm of the size.",
@@ -6262,12 +6262,12 @@
   "difficulty": "medium",
   "question": "How many levels does a heap of 63 items occupy?",
   "options": [
+   "3",
    "6",
-   "31",
-   "63",
-   "12"
+   "12",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A complete tree packs the levels, so the height follows the logarithm of the size.",
   "topic_tag": "heap shape"
  },
@@ -6278,12 +6278,12 @@
   "difficulty": "medium",
   "question": "A min heap of 8 items has its minimum at the root. At most how many nodes can hold the second smallest value?",
   "options": [
-   "1",
    "3",
+   "2",
    "8",
-   "2"
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The second smallest is one of the two children of the root, so two nodes are candidates.",
   "topic_tag": "heap order"
  },
@@ -6294,12 +6294,12 @@
   "difficulty": "medium",
   "question": "In a 10 item min heap, how many nodes are candidates for the second smallest key?",
   "options": [
-   "2",
-   "12",
    "10",
-   "1"
+   "1",
+   "2",
+   "12"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The second smallest is one of the two children of the root, so two nodes are candidates.",
   "topic_tag": "heap order"
  },
@@ -6310,12 +6310,12 @@
   "difficulty": "medium",
   "question": "A heap of 16 items is sorted by repeatedly removing the minimum. How many removals happen?",
   "options": [
-   "17",
    "16",
-   "32",
-   "15"
+   "8",
+   "15",
+   "17"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One removal per item empties the heap.",
   "topic_tag": "heap sort"
  },
@@ -6326,12 +6326,12 @@
   "difficulty": "medium",
   "question": "Heap sort on 32 items performs how many removals?",
   "options": [
-   "64",
    "32",
-   "16",
-   "42"
+   "42",
+   "31",
+   "16"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One removal per item empties the heap.",
   "topic_tag": "heap sort"
  },
@@ -6342,12 +6342,12 @@
   "difficulty": "hard",
   "question": "Building a heap from 31 items by sifting down from the middle runs in what time?",
   "options": [
-   "O(n)",
-   "O(n^2)",
    "O(n log n)",
-   "O(log n)"
+   "O(log n)",
+   "O(n)",
+   "O(n^2)"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Most nodes sit near the bottom and move very little, so the total stays linear.",
   "topic_tag": "heap construction"
  },
@@ -6360,8 +6360,8 @@
   "options": [
    "O(n)",
    "O(n^2)",
-   "O(log n)",
-   "O(n log n)"
+   "O(n log n)",
+   "O(log n)"
   ],
   "answer_index": 0,
   "explanation": "Most nodes sit near the bottom and move very little, so the total stays linear.",
@@ -6374,12 +6374,12 @@
   "difficulty": "hard",
   "question": "A sift down walk starts at the root and the heap has 3 levels below it. How many comparisons between children happen at most?",
   "options": [
-   "3",
-   "6",
    "4",
-   "13"
+   "2",
+   "1",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each level chooses the smaller child once, so the count matches the number of levels.",
   "topic_tag": "heap remove"
  },
@@ -6390,7 +6390,7 @@
   "difficulty": "hard",
   "question": "With 4 levels below the root, the sift down walk compares children how many times at most?",
   "options": [
-   "8",
+   "2",
    "5",
    "4",
    "1"
@@ -6406,12 +6406,12 @@
   "difficulty": "easy",
   "question": "A graph with 4 vertices is stored as an adjacency matrix. How many cells does the matrix have?",
   "options": [
-   "16",
-   "12",
    "17",
-   "32"
+   "12",
+   "4",
+   "16"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The matrix holds one cell for every ordered pair of vertices.",
   "topic_tag": "graph representation"
  },
@@ -6423,9 +6423,9 @@
   "question": "How many entries does an adjacency matrix for 5 vertices contain?",
   "options": [
    "25",
+   "5",
    "10",
-   "20",
-   "50"
+   "20"
   ],
   "answer_index": 0,
   "explanation": "The matrix holds one cell for every ordered pair of vertices.",
@@ -6438,12 +6438,12 @@
   "difficulty": "easy",
   "question": "A complete undirected graph has 3 vertices. How many edges does it hold?",
   "options": [
+   "6",
+   "1",
    "3",
-   "2",
-   "13",
-   "6"
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Every pair of vertices is joined once, so the count is the number of pairs.",
   "topic_tag": "graph size"
  },
@@ -6454,12 +6454,12 @@
   "difficulty": "easy",
   "question": "How many edges does the complete graph on 4 vertices have?",
   "options": [
-   "6",
+   "12",
+   "4",
    "3",
-   "16",
-   "12"
+   "6"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Every pair of vertices is joined once, so the count is the number of pairs.",
   "topic_tag": "graph size"
  },
@@ -6471,9 +6471,9 @@
   "question": "A graph has 4 vertices and each has degree 2. What is the sum of all degrees?",
   "options": [
    "8",
+   "4",
    "10",
-   "16",
-   "12"
+   "2"
   ],
   "answer_index": 0,
   "explanation": "The degree sum adds one for every edge end.",
@@ -6486,12 +6486,12 @@
   "difficulty": "easy",
   "question": "With 6 vertices of degree 2 each, how large is the total degree?",
   "options": [
-   "13",
+   "2",
+   "6",
    "12",
-   "36",
-   "24"
+   "13"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The degree sum adds one for every edge end.",
   "topic_tag": "graph degree"
  },
@@ -6502,12 +6502,12 @@
   "difficulty": "easy",
   "question": "A breadth first search runs on a graph of 4 vertices. Which structure holds the frontier?",
   "options": [
-   "an array",
-   "a queue",
+   "a stack",
    "a heap",
-   "a stack"
+   "an array",
+   "a queue"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Breadth first explores in arrival order, which a queue preserves.",
   "topic_tag": "traversal"
  },
@@ -6520,8 +6520,8 @@
   "options": [
    "a queue",
    "a stack",
-   "an array",
-   "a heap"
+   "a heap",
+   "an array"
   ],
   "answer_index": 0,
   "explanation": "Breadth first explores in arrival order, which a queue preserves.",
@@ -6536,8 +6536,8 @@
   "options": [
    "3",
    "4",
-   "5",
-   "13"
+   "1",
+   "2"
   ],
   "answer_index": 0,
   "explanation": "A tree on n vertices always has n minus one edges.",
@@ -6550,12 +6550,12 @@
   "difficulty": "easy",
   "question": "How many edges does any spanning tree of a 6 vertex graph hold?",
   "options": [
+   "6",
    "10",
    "5",
-   "6",
    "15"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A tree on n vertices always has n minus one edges.",
   "topic_tag": "spanning trees"
  },
@@ -6567,11 +6567,11 @@
   "question": "An undirected graph has 4 vertices and 4 edges. How many entries does its adjacency list hold?",
   "options": [
    "10",
-   "12",
-   "16",
-   "8"
+   "4",
+   "8",
+   "7"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Each undirected edge appears once in the list of each endpoint.",
   "topic_tag": "graph representation"
  },
@@ -6582,12 +6582,12 @@
   "difficulty": "medium",
   "question": "How many list entries does the adjacency list of a graph with 5 vertices and 6 edges contain?",
   "options": [
-   "30",
    "12",
-   "24",
-   "11"
+   "5",
+   "11",
+   "6"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Each undirected edge appears once in the list of each endpoint.",
   "topic_tag": "graph representation"
  },
@@ -6599,11 +6599,11 @@
   "question": "A breadth first search visits every vertex of a connected graph of 4 vertices. How many vertices are dequeued?",
   "options": [
    "3",
-   "5",
    "14",
-   "4"
+   "4",
+   "5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Each vertex enters and leaves the queue once.",
   "topic_tag": "traversal"
  },
@@ -6614,8 +6614,8 @@
   "difficulty": "medium",
   "question": "How many dequeue operations happen during a full breadth first walk of 6 vertices?",
   "options": [
-   "16",
-   "12",
+   "3",
+   "2",
    "6",
    "5"
   ],
@@ -6630,12 +6630,12 @@
   "difficulty": "medium",
   "question": "A depth first search on a graph of 4 vertices is written with an explicit stack. How many vertices are pushed in total?",
   "options": [
-   "14",
-   "3",
+   "16",
    "4",
-   "16"
+   "14",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Every vertex is pushed once when it is first discovered.",
   "topic_tag": "traversal"
  },
@@ -6646,12 +6646,12 @@
   "difficulty": "medium",
   "question": "How many push operations does a full depth first walk of 6 vertices need?",
   "options": [
-   "16",
    "12",
    "6",
-   "36"
+   "5",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Every vertex is pushed once when it is first discovered.",
   "topic_tag": "traversal"
  },
@@ -6662,9 +6662,9 @@
   "difficulty": "medium",
   "question": "A graph has 6 vertices and 3 edges and is a forest. How many connected components does it have?",
   "options": [
+   "1",
+   "2",
    "5",
-   "9",
-   "13",
    "3"
   ],
   "answer_index": 3,
@@ -6678,12 +6678,12 @@
   "difficulty": "medium",
   "question": "For a forest of 7 vertices and 4 edges, what is the component count?",
   "options": [
-   "13",
-   "3",
    "4",
-   "11"
+   "1",
+   "2",
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Every component of a forest is a tree, and each tree edge joins one more vertex.",
   "topic_tag": "components"
  },
@@ -6694,12 +6694,12 @@
   "difficulty": "medium",
   "question": "A directed graph with 4 vertices has a topological order. What must be true of the graph?",
   "options": [
-   "every vertex has degree 2",
-   "it is complete",
    "it is connected",
-   "it has no directed cycle"
+   "it is complete",
+   "it has no directed cycle",
+   "every vertex has degree 2"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A cycle makes an order impossible because each member would need to come first.",
   "topic_tag": "topological order"
  },
@@ -6710,12 +6710,12 @@
   "difficulty": "medium",
   "question": "For 5 vertices to have a topological order, the graph must be what?",
   "options": [
-   "it is complete",
+   "it is connected",
    "every vertex has degree 2",
-   "it has no directed cycle",
-   "it is connected"
+   "it is complete",
+   "it has no directed cycle"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A cycle makes an order impossible because each member would need to come first.",
   "topic_tag": "topological order"
  },
@@ -6726,10 +6726,10 @@
   "difficulty": "hard",
   "question": "Dijkstra runs on a graph with 6 vertices and 8 edges using a binary heap. What is its time complexity?",
   "options": [
+   "O(V^2)",
    "O(E)",
-   "O(V E)",
    "O((V + E) log V)",
-   "O(V^2)"
+   "O(V E)"
   ],
   "answer_index": 2,
   "explanation": "Each edge relaxation may update the heap, and heap work is logarithmic.",
@@ -6742,10 +6742,10 @@
   "difficulty": "hard",
   "question": "With 8 vertices and 12 edges, Dijkstra over a heap costs what?",
   "options": [
-   "O(E)",
    "O(V E)",
+   "O(V^2)",
    "O((V + E) log V)",
-   "O(V^2)"
+   "O(E)"
   ],
   "answer_index": 2,
   "explanation": "Each edge relaxation may update the heap, and heap work is logarithmic.",
@@ -6758,10 +6758,10 @@
   "difficulty": "hard",
   "question": "A connected graph has 5 vertices and exactly 5 minus one edges. What can be concluded?",
   "options": [
-   "it is split in two",
+   "it holds a cycle",
    "it is a tree",
    "it is complete",
-   "it holds a cycle"
+   "it is split in two"
   ],
   "answer_index": 1,
   "explanation": "One fewer edge than vertices with no split makes a tree; an edge between every pair makes a complete graph.",
@@ -6774,12 +6774,12 @@
   "difficulty": "hard",
   "question": "A graph on 6 vertices has an edge between every pair of them. What can be concluded?",
   "options": [
-   "it is split in two",
    "it is complete",
-   "it is a tree",
-   "it holds a cycle"
+   "it is split in two",
+   "it holds a cycle",
+   "it is a tree"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One fewer edge than vertices with no split makes a tree; an edge between every pair makes a complete graph.",
   "topic_tag": "graph properties"
  },
@@ -6790,12 +6790,12 @@
   "difficulty": "hard",
   "question": "A breadth first search starts from one source on a graph of 4 vertices with no edges between them. How many vertices does the search reach?",
   "options": [
-   "4",
-   "2",
    "11",
-   "1"
+   "1",
+   "4",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The source is the only reachable vertex, so the search stops after visiting it.",
   "topic_tag": "traversal"
  },
@@ -6806,12 +6806,12 @@
   "difficulty": "hard",
   "question": "With 5 isolated vertices, how many vertices does a breadth first walk from one source visit?",
   "options": [
+   "0",
    "11",
    "1",
-   "5",
-   "0"
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The source is the only reachable vertex, so the search stops after visiting it.",
   "topic_tag": "traversal"
  },
@@ -6822,12 +6822,12 @@
   "difficulty": "easy",
   "question": "A graph with 6 vertices is stored as an adjacency matrix. How many cells does the matrix have?",
   "options": [
-   "30",
-   "12",
    "36",
-   "72"
+   "6",
+   "12",
+   "30"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The matrix holds one cell for every ordered pair of vertices.",
   "topic_tag": "graph representation"
  },
@@ -6838,12 +6838,12 @@
   "difficulty": "easy",
   "question": "How many entries does an adjacency matrix for 8 vertices contain?",
   "options": [
-   "64",
    "16",
-   "128",
-   "56"
+   "8",
+   "56",
+   "64"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The matrix holds one cell for every ordered pair of vertices.",
   "topic_tag": "graph representation"
  },
@@ -6854,12 +6854,12 @@
   "difficulty": "easy",
   "question": "A complete undirected graph has 5 vertices. How many edges does it hold?",
   "options": [
-   "25",
+   "1",
+   "11",
    "10",
-   "20",
-   "11"
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Every pair of vertices is joined once, so the count is the number of pairs.",
   "topic_tag": "graph size"
  },
@@ -6870,12 +6870,12 @@
   "difficulty": "easy",
   "question": "How many edges does the complete graph on 6 vertices have?",
   "options": [
-   "15",
-   "30",
-   "36",
-   "16"
+   "16",
+   "14",
+   "6",
+   "15"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Every pair of vertices is joined once, so the count is the number of pairs.",
   "topic_tag": "graph size"
  },
@@ -6886,12 +6886,12 @@
   "difficulty": "easy",
   "question": "A graph has 8 vertices and each has degree 2. What is the sum of all degrees?",
   "options": [
+   "2",
+   "8",
    "17",
-   "32",
-   "16",
-   "64"
+   "16"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The degree sum adds one for every edge end.",
   "topic_tag": "graph degree"
  },
@@ -6902,12 +6902,12 @@
   "difficulty": "easy",
   "question": "With 10 vertices of degree 2 each, how large is the total degree?",
   "options": [
-   "10",
-   "100",
    "20",
-   "40"
+   "19",
+   "10",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The degree sum adds one for every edge end.",
   "topic_tag": "graph degree"
  },
@@ -6918,12 +6918,12 @@
   "difficulty": "easy",
   "question": "A breadth first search runs on a graph of 8 vertices. Which structure holds the frontier?",
   "options": [
-   "a heap",
-   "a queue",
    "a stack",
-   "an array"
+   "an array",
+   "a heap",
+   "a queue"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Breadth first explores in arrival order, which a queue preserves.",
   "topic_tag": "traversal"
  },
@@ -6934,12 +6934,12 @@
   "difficulty": "easy",
   "question": "During a breadth first walk over 10 vertices, what holds the nodes still to visit?",
   "options": [
-   "an array",
    "a heap",
    "a stack",
-   "a queue"
+   "a queue",
+   "an array"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Breadth first explores in arrival order, which a queue preserves.",
   "topic_tag": "traversal"
  },
@@ -6966,9 +6966,9 @@
   "difficulty": "easy",
   "question": "How many edges does any spanning tree of a 10 vertex graph hold?",
   "options": [
-   "11",
+   "3",
    "10",
-   "45",
+   "8",
    "9"
   ],
   "answer_index": 3,
@@ -6982,12 +6982,12 @@
   "difficulty": "medium",
   "question": "An undirected graph has 6 vertices and 7 edges. How many entries does its adjacency list hold?",
   "options": [
-   "42",
    "13",
-   "28",
-   "14"
+   "14",
+   "6",
+   "7"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each undirected edge appears once in the list of each endpoint.",
   "topic_tag": "graph representation"
  },
@@ -6998,12 +6998,12 @@
   "difficulty": "medium",
   "question": "How many list entries does the adjacency list of a graph with 8 vertices and 9 edges contain?",
   "options": [
+   "8",
    "18",
-   "36",
-   "72",
-   "17"
+   "17",
+   "9"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Each undirected edge appears once in the list of each endpoint.",
   "topic_tag": "graph representation"
  },
@@ -7014,12 +7014,12 @@
   "difficulty": "medium",
   "question": "A breadth first search visits every vertex of a connected graph of 8 vertices. How many vertices are dequeued?",
   "options": [
-   "16",
    "8",
-   "12",
+   "7",
+   "4",
    "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Each vertex enters and leaves the queue once.",
   "topic_tag": "traversal"
  },
@@ -7030,12 +7030,12 @@
   "difficulty": "medium",
   "question": "How many dequeue operations happen during a full breadth first walk of 12 vertices?",
   "options": [
+   "6",
+   "12",
    "11",
-   "13",
-   "24",
-   "12"
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each vertex enters and leaves the queue once.",
   "topic_tag": "traversal"
  },
@@ -7046,12 +7046,12 @@
   "difficulty": "medium",
   "question": "A depth first search on a graph of 8 vertices is written with an explicit stack. How many vertices are pushed in total?",
   "options": [
-   "16",
    "8",
    "10",
-   "64"
+   "4",
+   "7"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Every vertex is pushed once when it is first discovered.",
   "topic_tag": "traversal"
  },
@@ -7062,12 +7062,12 @@
   "difficulty": "medium",
   "question": "How many push operations does a full depth first walk of 10 vertices need?",
   "options": [
-   "100",
-   "10",
    "11",
-   "20"
+   "5",
+   "1",
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Every vertex is pushed once when it is first discovered.",
   "topic_tag": "traversal"
  },
@@ -7078,12 +7078,12 @@
   "difficulty": "medium",
   "question": "A graph has 8 vertices and 5 edges and is a forest. How many connected components does it have?",
   "options": [
-   "3",
-   "7",
    "5",
-   "13"
+   "2",
+   "1",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Every component of a forest is a tree, and each tree edge joins one more vertex.",
   "topic_tag": "components"
  },
@@ -7094,12 +7094,12 @@
   "difficulty": "medium",
   "question": "For a forest of 10 vertices and 6 edges, what is the component count?",
   "options": [
-   "14",
-   "16",
+   "3",
    "4",
-   "6"
+   "6",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Every component of a forest is a tree, and each tree edge joins one more vertex.",
   "topic_tag": "components"
  },
@@ -7110,12 +7110,12 @@
   "difficulty": "medium",
   "question": "A directed graph with 6 vertices has a topological order. What must be true of the graph?",
   "options": [
+   "it has no directed cycle",
    "every vertex has degree 2",
-   "it is connected",
    "it is complete",
-   "it has no directed cycle"
+   "it is connected"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A cycle makes an order impossible because each member would need to come first.",
   "topic_tag": "topological order"
  },
@@ -7126,12 +7126,12 @@
   "difficulty": "medium",
   "question": "For 8 vertices to have a topological order, the graph must be what?",
   "options": [
-   "every vertex has degree 2",
-   "it is complete",
    "it is connected",
-   "it has no directed cycle"
+   "it has no directed cycle",
+   "every vertex has degree 2",
+   "it is complete"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A cycle makes an order impossible because each member would need to come first.",
   "topic_tag": "topological order"
  },
@@ -7142,12 +7142,12 @@
   "difficulty": "hard",
   "question": "Dijkstra runs on a graph with 10 vertices and 15 edges using a binary heap. What is its time complexity?",
   "options": [
-   "O((V + E) log V)",
-   "O(V^2)",
    "O(V E)",
-   "O(E)"
+   "O((V + E) log V)",
+   "O(E)",
+   "O(V^2)"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Each edge relaxation may update the heap, and heap work is logarithmic.",
   "topic_tag": "shortest paths"
  },
@@ -7159,11 +7159,11 @@
   "question": "With 12 vertices and 18 edges, Dijkstra over a heap costs what?",
   "options": [
    "O(V E)",
+   "O(V^2)",
    "O(E)",
-   "O((V + E) log V)",
-   "O(V^2)"
+   "O((V + E) log V)"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Each edge relaxation may update the heap, and heap work is logarithmic.",
   "topic_tag": "shortest paths"
  },
@@ -7174,12 +7174,12 @@
   "difficulty": "hard",
   "question": "A connected graph has 8 vertices and exactly 8 minus one edges. What can be concluded?",
   "options": [
-   "it is a tree",
-   "it is complete",
    "it is split in two",
-   "it holds a cycle"
+   "it holds a cycle",
+   "it is a tree",
+   "it is complete"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "One fewer edge than vertices with no split makes a tree; an edge between every pair makes a complete graph.",
   "topic_tag": "graph properties"
  },
@@ -7190,10 +7190,10 @@
   "difficulty": "hard",
   "question": "A graph on 10 vertices has an edge between every pair of them. What can be concluded?",
   "options": [
-   "it holds a cycle",
+   "it is split in two",
    "it is a tree",
    "it is complete",
-   "it is split in two"
+   "it holds a cycle"
   ],
   "answer_index": 2,
   "explanation": "One fewer edge than vertices with no split makes a tree; an edge between every pair makes a complete graph.",
@@ -7238,9 +7238,9 @@
   "difficulty": "easy",
   "question": "An AVL tree holds 15 nodes. What is the largest number of comparisons a search can need?",
   "options": [
-   "14",
+   "3",
    "7",
-   "15",
+   "2",
    "4"
   ],
   "answer_index": 3,
@@ -7479,9 +7479,9 @@
   "question": "In a B-tree of order 4, what is the largest number of keys in one node?",
   "options": [
    "3",
-   "8",
+   "2",
    "4",
-   "5"
+   "1"
   ],
   "answer_index": 0,
   "explanation": "One child slot more than the key count is what the order allows.",
@@ -7688,8 +7688,8 @@
   "options": [
    "12",
    "6",
-   "63",
-   "31"
+   "3",
+   "5"
   ],
   "answer_index": 1,
   "explanation": "The tree stays balanced, so its height follows the logarithm of the size.",
@@ -7767,8 +7767,8 @@
   "question": "In a B-tree of order 6, what is the maximum child count of a node?",
   "options": [
    "5",
-   "16",
-   "12",
+   "3",
+   "2",
    "6"
   ],
   "answer_index": 3,
@@ -7879,9 +7879,9 @@
   "question": "A B-tree of order 5 is searched. How many keys can a single node hold at most?",
   "options": [
    "5",
-   "14",
+   "2",
    "4",
-   "10"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "One child slot more than the key count is what the order allows.",

@@ -6,12 +6,12 @@
   "difficulty": "easy",
   "question": "What is the decimal value 11 written in binary?",
   "options": [
+   "10110",
    "1100",
    "13",
-   "1011",
-   "10110"
+   "1011"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Repeated division by two leaves the remainders in reverse order.",
   "topic_tag": "binary conversion"
  },
@@ -22,12 +22,12 @@
   "difficulty": "easy",
   "question": "Which bit pattern represents the decimal number 13?",
   "options": [
+   "1110",
    "1101",
    "15",
-   "1110",
    "11010"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Repeated division by two leaves the remainders in reverse order.",
   "topic_tag": "binary conversion"
  },
@@ -39,11 +39,11 @@
   "question": "The hexadecimal value 1A equals which decimal number?",
   "options": [
    "13",
-   "26",
+   "1",
    "20",
-   "52"
+   "26"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Each hex digit carries a weight of sixteen times the digit to its right.",
   "topic_tag": "hex conversion"
  },
@@ -54,12 +54,12 @@
   "difficulty": "easy",
   "question": "What decimal value does the hex digit pair 2F stand for?",
   "options": [
-   "94",
    "47",
    "23.5",
+   "2",
    "35"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Each hex digit carries a weight of sixteen times the digit to its right.",
   "topic_tag": "hex conversion"
  },
@@ -70,12 +70,12 @@
   "difficulty": "easy",
   "question": "The hexadecimal value 3C equals which decimal number?",
   "options": [
-   "60",
    "42",
-   "120",
-   "30"
+   "3",
+   "30",
+   "60"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each hex digit carries a weight of sixteen times the digit to its right.",
   "topic_tag": "hex conversion"
  },
@@ -86,12 +86,12 @@
   "difficulty": "easy",
   "question": "What decimal value does the hex digit pair 5E stand for?",
   "options": [
-   "188",
-   "141",
+   "94",
    "47",
-   "94"
+   "188",
+   "141"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each hex digit carries a weight of sixteen times the digit to its right.",
   "topic_tag": "hex conversion"
  },
@@ -102,12 +102,12 @@
   "difficulty": "easy",
   "question": "How many distinct values can 4 bits represent?",
   "options": [
+   "16",
    "17",
    "15",
-   "16",
    "32"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Every bit doubles the number of patterns.",
   "topic_tag": "bit width"
  },
@@ -118,12 +118,12 @@
   "difficulty": "easy",
   "question": "A field of 8 bits holds how many different patterns?",
   "options": [
-   "128",
    "512",
    "266",
-   "256"
+   "256",
+   "128"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Every bit doubles the number of patterns.",
   "topic_tag": "bit width"
  },
@@ -135,11 +135,11 @@
   "question": "A signed two's complement number uses 4 bits. What is the most negative value it can hold?",
   "options": [
    "-10",
-   "-8",
    "-15",
-   "-16"
+   "-16",
+   "-8"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The sign bit carries the weight of minus two to the power n minus one.",
   "topic_tag": "twos complement"
  },
@@ -152,10 +152,10 @@
   "options": [
    "-64",
    "-255",
-   "-256",
-   "-128"
+   "-128",
+   "-256"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The sign bit carries the weight of minus two to the power n minus one.",
   "topic_tag": "twos complement"
  },
@@ -184,8 +184,8 @@
   "options": [
    "13",
    "3",
-   "2",
-   "4"
+   "4",
+   "2"
   ],
   "answer_index": 1,
   "explanation": "The bit length is the position of the highest set bit.",
@@ -198,12 +198,12 @@
   "difficulty": "medium",
   "question": "What is the sum of the binary numbers 1011 and 110, written in binary?",
   "options": [
-   "10001",
    "10010",
    "20002",
+   "10001",
    "1101"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Binary addition carries into the next column whenever a column sums to two.",
   "topic_tag": "binary arithmetic"
  },
@@ -214,12 +214,12 @@
   "difficulty": "medium",
   "question": "Adding the binary values 1101 and 101 gives which binary result?",
   "options": [
-   "10010",
    "10001",
-   "20020",
-   "1000"
+   "1000",
+   "10010",
+   "1101"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Binary addition carries into the next column whenever a column sums to two.",
   "topic_tag": "binary arithmetic"
  },
@@ -232,8 +232,8 @@
   "options": [
    "11111011",
    "00000101",
-   "10000101",
-   "22222022"
+   "5",
+   "10000101"
   ],
   "answer_index": 0,
   "explanation": "Negating inverts every bit and adds one, which is the same as subtracting from 256.",
@@ -264,10 +264,10 @@
   "options": [
    "111",
    "1000",
-   "00000111",
-   "0111"
+   "0111",
+   "00000111"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Every decimal digit becomes its own four bit group.",
   "topic_tag": "bcd"
  },
@@ -278,12 +278,12 @@
   "difficulty": "medium",
   "question": "Which bit pattern is the binary coded decimal form of 25?",
   "options": [
+   "010 101",
    "0010 0101",
    "0011 0110",
-   "00011001",
-   "010 101"
+   "00011001"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Every decimal digit becomes its own four bit group.",
   "topic_tag": "bcd"
  },
@@ -294,12 +294,12 @@
   "difficulty": "medium",
   "question": "How many hexadecimal digits are needed to write the value 255?",
   "options": [
-   "3",
-   "12",
    "8",
-   "2"
+   "3",
+   "2",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Each hex digit covers four bits, so the digit count is a quarter of the bit length rounded up.",
   "topic_tag": "hex conversion"
  },
@@ -310,12 +310,12 @@
   "difficulty": "medium",
   "question": "What is the shortest hexadecimal form of 511 in digits?",
   "options": [
-   "4",
-   "13",
+   "9",
    "3",
-   "9"
+   "13",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each hex digit covers four bits, so the digit count is a quarter of the bit length rounded up.",
   "topic_tag": "hex conversion"
  },
@@ -326,12 +326,12 @@
   "difficulty": "medium",
   "question": "The hexadecimal values A and 5 are added. What is the decimal sum?",
   "options": [
+   "30",
    "31",
    "50",
-   "15",
-   "30"
+   "15"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Both hex digits are read as decimal values before the addition.",
   "topic_tag": "hex arithmetic"
  },
@@ -342,9 +342,9 @@
   "difficulty": "medium",
   "question": "Adding the hex numbers 3 and 9 gives which decimal value?",
   "options": [
-   "28",
-   "12",
    "24",
+   "12",
+   "28",
    "27"
   ],
   "answer_index": 1,
@@ -358,12 +358,12 @@
   "difficulty": "medium",
   "question": "The hexadecimal values F and 1 are added. What is the decimal sum?",
   "options": [
-   "15",
    "16",
+   "15",
    "14",
-   "32"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Both hex digits are read as decimal values before the addition.",
   "topic_tag": "hex arithmetic"
  },
@@ -374,10 +374,10 @@
   "difficulty": "medium",
   "question": "Adding the hex numbers 7 and C gives which decimal value?",
   "options": [
-   "84",
+   "35",
    "19",
-   "38",
-   "35"
+   "84",
+   "38"
   ],
   "answer_index": 1,
   "explanation": "Both hex digits are read as decimal values before the addition.",
@@ -390,12 +390,12 @@
   "difficulty": "hard",
   "question": "An 8-bit two's complement adder adds two positive values whose sum exceeds the maximum. What appears in the result register?",
   "options": [
+   "a positive value as the result",
    "the maximum positive value",
    "a value of exactly zero",
-   "a negative value",
-   "a positive value as the result"
+   "a negative value"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Overflow flips the sign bit, so the stored pattern reads with the opposite sign.",
   "topic_tag": "overflow"
  },
@@ -406,12 +406,12 @@
   "difficulty": "hard",
   "question": "A 12-bit two's complement adder adds two negative values whose sum falls below the minimum. What appears in the result register?",
   "options": [
-   "a negative value as the result",
-   "a value of exactly zero",
    "a positive value",
+   "a value of exactly zero",
+   "a negative value as the result",
    "the minimum negative value"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Overflow flips the sign bit, so the stored pattern reads with the opposite sign.",
   "topic_tag": "overflow"
  },
@@ -422,10 +422,10 @@
   "difficulty": "hard",
   "question": "A 16-bit two's complement adder adds two positive values whose sum exceeds the maximum. What appears in the result register?",
   "options": [
-   "a value of exactly zero",
    "a positive value as the result",
+   "the maximum positive value",
    "a negative value",
-   "the maximum positive value"
+   "a value of exactly zero"
   ],
   "answer_index": 2,
   "explanation": "Overflow flips the sign bit, so the stored pattern reads with the opposite sign.",
@@ -438,7 +438,7 @@
   "difficulty": "hard",
   "question": "The subtraction 9 minus 4 is done with an eight-bit adder and two's complement. Which value is added to 9?",
   "options": [
-   "504",
+   "9",
    "252",
    "132",
    "126"
@@ -454,10 +454,10 @@
   "difficulty": "hard",
   "question": "To compute 12 minus 5 with an adder, what operand is added to 12?",
   "options": [
-   "133",
    "125.5",
+   "12",
    "251",
-   "502"
+   "133"
   ],
   "answer_index": 2,
   "explanation": "Subtraction adds the two's complement of the subtrahend, which is 256 minus it.",
@@ -471,11 +471,11 @@
   "question": "An 8-bit signed value is sign extended to twice the width. How many copies of the sign bit are added?",
   "options": [
    "12",
+   "8",
    "16",
-   "10",
-   "8"
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The extra width is filled with copies of the sign bit, one per new position.",
   "topic_tag": "sign extension"
  },
@@ -486,12 +486,12 @@
   "difficulty": "hard",
   "question": "Sign extending 16 bits to double the width adds how many new bits?",
   "options": [
-   "17",
    "32",
+   "16",
    "15",
-   "16"
+   "17"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The extra width is filled with copies of the sign bit, one per new position.",
   "topic_tag": "sign extension"
  },
@@ -502,12 +502,12 @@
   "difficulty": "easy",
   "question": "What is the decimal value 21 written in binary?",
   "options": [
-   "10101",
    "10110",
+   "101010",
    "25",
-   "101010"
+   "10101"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Repeated division by two leaves the remainders in reverse order.",
   "topic_tag": "binary conversion"
  },
@@ -518,12 +518,12 @@
   "difficulty": "easy",
   "question": "Which bit pattern represents the decimal number 45?",
   "options": [
+   "101110",
    "1011010",
-   "101101",
    "55",
-   "101110"
+   "101101"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Repeated division by two leaves the remainders in reverse order.",
   "topic_tag": "binary conversion"
  },
@@ -534,12 +534,12 @@
   "difficulty": "easy",
   "question": "How many distinct values can 12 bits represent?",
   "options": [
+   "4106",
    "4096",
    "8192",
-   "4106",
    "2048"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Every bit doubles the number of patterns.",
   "topic_tag": "bit width"
  },
@@ -550,12 +550,12 @@
   "difficulty": "easy",
   "question": "A field of 16 bits holds how many different patterns?",
   "options": [
+   "131072",
    "65536",
    "65546",
-   "32768",
-   "131072"
+   "32768"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Every bit doubles the number of patterns.",
   "topic_tag": "bit width"
  },
@@ -566,10 +566,10 @@
   "difficulty": "easy",
   "question": "A signed two's complement number uses 16 bits. What is the most negative value it can hold?",
   "options": [
-   "-65535",
+   "-65536",
    "-16384",
    "-32768",
-   "-65536"
+   "-65535"
   ],
   "answer_index": 2,
   "explanation": "The sign bit carries the weight of minus two to the power n minus one.",
@@ -584,10 +584,10 @@
   "options": [
    "-1073741824",
    "-4294967295",
-   "-2147483648",
-   "-4294967296"
+   "-4294967296",
+   "-2147483648"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The sign bit carries the weight of minus two to the power n minus one.",
   "topic_tag": "twos complement"
  },
@@ -598,12 +598,12 @@
   "difficulty": "easy",
   "question": "How many bits are needed to write the decimal number 6 in binary?",
   "options": [
+   "13",
    "3",
    "6",
-   "13",
    "4"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The bit length is the position of the highest set bit.",
   "topic_tag": "bit width"
  },
@@ -615,8 +615,8 @@
   "question": "What is the minimum bit width for representing 8 in binary?",
   "options": [
    "8",
-   "5",
    "14",
+   "5",
    "4"
   ],
   "answer_index": 3,
@@ -630,12 +630,12 @@
   "difficulty": "medium",
   "question": "What is the sum of the binary numbers 1010 and 111, written in binary?",
   "options": [
-   "1101",
-   "20002",
+   "10010",
    "10001",
-   "10010"
+   "1101",
+   "20002"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Binary addition carries into the next column whenever a column sums to two.",
   "topic_tag": "binary arithmetic"
  },
@@ -646,12 +646,12 @@
   "difficulty": "medium",
   "question": "Adding the binary values 1111 and 1000 gives which binary result?",
   "options": [
-   "10111",
+   "11000",
    "20222",
-   "111",
-   "11000"
+   "10111",
+   "111"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Binary addition carries into the next column whenever a column sums to two.",
   "topic_tag": "binary arithmetic"
  },
@@ -662,12 +662,12 @@
   "difficulty": "medium",
   "question": "What is the eight-bit two's complement form of minus 19?",
   "options": [
-   "10010011",
+   "19",
+   "00010011",
    "11101101",
-   "22202202",
-   "00010011"
+   "10010011"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Negating inverts every bit and adds one, which is the same as subtracting from 256.",
   "topic_tag": "twos complement"
  },
@@ -694,12 +694,12 @@
   "difficulty": "medium",
   "question": "What is the packed BCD representation of the decimal number 42?",
   "options": [
+   "00101010",
    "100 010",
    "0100 0010",
-   "0101 0011",
-   "00101010"
+   "0101 0011"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Every decimal digit becomes its own four bit group.",
   "topic_tag": "bcd"
  },
@@ -710,12 +710,12 @@
   "difficulty": "medium",
   "question": "Which bit pattern is the binary coded decimal form of 68?",
   "options": [
-   "0110 1000",
+   "01000100",
    "0111 1001",
    "110 1000",
-   "01000100"
+   "0110 1000"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Every decimal digit becomes its own four bit group.",
   "topic_tag": "bcd"
  },
@@ -726,9 +726,9 @@
   "difficulty": "medium",
   "question": "How many hexadecimal digits are needed to write the value 1023?",
   "options": [
-   "4",
    "10",
    "13",
+   "4",
    "3"
   ],
   "answer_index": 3,
@@ -742,12 +742,12 @@
   "difficulty": "medium",
   "question": "What is the shortest hexadecimal form of 2047 in digits?",
   "options": [
-   "13",
    "3",
    "11",
+   "13",
    "4"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Each hex digit covers four bits, so the digit count is a quarter of the bit length rounded up.",
   "topic_tag": "hex conversion"
  },
@@ -758,12 +758,12 @@
   "difficulty": "hard",
   "question": "A 24-bit two's complement adder adds two negative values whose sum falls below the minimum. What appears in the result register?",
   "options": [
+   "a positive value",
    "the minimum negative value",
-   "a negative value as the result",
    "a value of exactly zero",
-   "a positive value"
+   "a negative value as the result"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Overflow flips the sign bit, so the stored pattern reads with the opposite sign.",
   "topic_tag": "overflow"
  },
@@ -774,12 +774,12 @@
   "difficulty": "hard",
   "question": "The subtraction 15 minus 6 is done with an eight-bit adder and two's complement. Which value is added to 15?",
   "options": [
-   "125",
    "134",
-   "500",
-   "250"
+   "250",
+   "125",
+   "15"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Subtraction adds the two's complement of the subtrahend, which is 256 minus it.",
   "topic_tag": "subtraction"
  },
@@ -790,9 +790,9 @@
   "difficulty": "hard",
   "question": "To compute 20 minus 7 with an adder, what operand is added to 20?",
   "options": [
+   "20",
    "124.5",
    "135",
-   "498",
    "249"
   ],
   "answer_index": 3,
@@ -806,12 +806,12 @@
   "difficulty": "easy",
   "question": "A truth table covers 2 input variables. How many rows does it have?",
   "options": [
-   "4",
    "14",
-   "3",
-   "8"
+   "8",
+   "4",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Each variable doubles the number of input combinations.",
   "topic_tag": "truth tables"
  },
@@ -823,11 +823,11 @@
   "question": "With 3 inputs, how many combinations must the truth table list?",
   "options": [
    "10",
-   "8",
    "12",
-   "16"
+   "16",
+   "8"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Each variable doubles the number of input combinations.",
   "topic_tag": "truth tables"
  },
@@ -838,12 +838,12 @@
   "difficulty": "easy",
   "question": "What is the value of the AND of inputs 1 and 1?",
   "options": [
-   "2",
    "1",
    "-1",
+   "2",
    "0"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "AND outputs one only when both inputs are one.",
   "topic_tag": "logic gates"
  },
@@ -854,12 +854,12 @@
   "difficulty": "easy",
   "question": "The two input AND gate receives 1 and 0. What does it output?",
   "options": [
-   "0",
-   "10",
+   "1",
    "-2",
-   "1"
+   "0",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "AND outputs one only when both inputs are one.",
   "topic_tag": "logic gates"
  },
@@ -870,10 +870,10 @@
   "difficulty": "easy",
   "question": "What is the value of the OR of inputs 1 and 1?",
   "options": [
-   "-1",
+   "0",
    "1",
    "2",
-   "0"
+   "-1"
   ],
   "answer_index": 1,
   "explanation": "OR outputs one when at least one input is one.",
@@ -886,12 +886,12 @@
   "difficulty": "easy",
   "question": "An OR gate receives 1 and 0. What appears at its output?",
   "options": [
-   "-1",
-   "2",
+   "1",
    "0",
-   "1"
+   "-1",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "OR outputs one when at least one input is one.",
   "topic_tag": "logic gates"
  },
@@ -902,12 +902,12 @@
   "difficulty": "easy",
   "question": "What is the value of the exclusive OR of inputs 1 and 1?",
   "options": [
-   "-2",
-   "10",
+   "1",
    "0",
-   "1"
+   "10",
+   "-2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "XOR outputs one when the inputs differ.",
   "topic_tag": "logic gates"
  },
@@ -935,11 +935,11 @@
   "question": "An expression is written as a sum of 2 product terms. How many AND gates does its two level form need?",
   "options": [
    "1",
-   "12",
+   "2",
    "4",
-   "2"
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "One product gate builds each term before the final OR.",
   "topic_tag": "logic structure"
  },
@@ -950,12 +950,12 @@
   "difficulty": "easy",
   "question": "A two level sum of products with 3 terms uses how many product gates?",
   "options": [
-   "6",
    "3",
    "2",
+   "6",
    "13"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One product gate builds each term before the final OR.",
   "topic_tag": "logic structure"
  },
@@ -966,12 +966,12 @@
   "difficulty": "medium",
   "question": "The expression NOT of the sum of 1 and 1 is evaluated. What value results?",
   "options": [
-   "0",
-   "1",
    "10",
-   "-2"
+   "-2",
+   "1",
+   "0"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The OR result is inverted at the end.",
   "topic_tag": "logic gates"
  },
@@ -983,11 +983,11 @@
   "question": "Evaluate the NOR of inputs 1 and 0?",
   "options": [
    "-2",
-   "10",
    "0",
+   "10",
    "1"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The OR result is inverted at the end.",
   "topic_tag": "logic gates"
  },
@@ -998,12 +998,12 @@
   "difficulty": "medium",
   "question": "By De Morgan, the expression NOT A OR NOT B is rewritten as a single operation on 1 and 1. What value does it give?",
   "options": [
+   "-2",
    "1",
    "0",
-   "10",
-   "-2"
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Inverting a product is the same as the OR of the inverted inputs.",
   "topic_tag": "boolean identities"
  },
@@ -1014,12 +1014,12 @@
   "difficulty": "medium",
   "question": "Evaluating the inverted product of 1 and 0 gives what result?",
   "options": [
-   "-1",
    "1",
-   "0",
-   "2"
+   "2",
+   "-1",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Inverting a product is the same as the OR of the inverted inputs.",
   "topic_tag": "boolean identities"
  },
@@ -1030,12 +1030,12 @@
   "difficulty": "medium",
   "question": "A function of 2 variables is written in canonical sum of products. How many minterms does it list at most?",
   "options": [
-   "4",
-   "2",
+   "14",
    "3",
-   "14"
+   "4",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Every input combination corresponds to one minterm.",
   "topic_tag": "canonical forms"
  },
@@ -1046,12 +1046,12 @@
   "difficulty": "medium",
   "question": "With 3 variables, what is the largest number of minterms a canonical form can have?",
   "options": [
-   "12",
    "8",
+   "12",
    "16",
    "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Every input combination corresponds to one minterm.",
   "topic_tag": "canonical forms"
  },
@@ -1062,12 +1062,12 @@
   "difficulty": "medium",
   "question": "What is the value of the NAND of inputs 1 and 1?",
   "options": [
+   "-2",
    "10",
    "0",
-   "-2",
    "1"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "NAND inverts the AND result.",
   "topic_tag": "logic gates"
  },
@@ -1078,10 +1078,10 @@
   "difficulty": "medium",
   "question": "A NAND gate receives 1 and 0. What appears at the output?",
   "options": [
+   "-1",
    "0",
-   "2",
    "1",
-   "-1"
+   "2"
   ],
   "answer_index": 2,
   "explanation": "NAND inverts the AND result.",
@@ -1094,12 +1094,12 @@
   "difficulty": "medium",
   "question": "An expression has 3 literals in total. How many literals does its complement have in the worst case?",
   "options": [
-   "3",
-   "6",
    "2",
-   "13"
+   "6",
+   "13",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "De Morgan swaps the operators and inverts each literal without changing the count.",
   "topic_tag": "boolean identities"
  },
@@ -1110,12 +1110,12 @@
   "difficulty": "medium",
   "question": "Complementing an expression of 4 literals yields how many literals at most?",
   "options": [
-   "3",
-   "8",
    "14",
-   "4"
+   "4",
+   "3",
+   "8"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "De Morgan swaps the operators and inverts each literal without changing the count.",
   "topic_tag": "boolean identities"
  },
@@ -1126,12 +1126,12 @@
   "difficulty": "hard",
   "question": "A function of 2 variables is realised with a multiplexer tree instead of gates. How many 2 to 1 multiplexers are needed?",
   "options": [
-   "3",
    "13",
+   "3",
    "2",
    "4"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A tree of two to one selectors has one leaf per input combination and one fewer selector than leaves.",
   "topic_tag": "logic structure"
  },
@@ -1142,12 +1142,12 @@
   "difficulty": "hard",
   "question": "Building a 3 variable function from 2 to 1 multiplexers needs how many of them?",
   "options": [
-   "7",
    "17",
    "14",
-   "8"
+   "8",
+   "7"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A tree of two to one selectors has one leaf per input combination and one fewer selector than leaves.",
   "topic_tag": "logic structure"
  },
@@ -1158,12 +1158,12 @@
   "difficulty": "hard",
   "question": "A function of 2 variables is built only from NAND gates in two levels. What is the maximum number of gates in the first level?",
   "options": [
-   "14",
-   "2",
    "4",
-   "3"
+   "3",
+   "2",
+   "14"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each minterm can take one first level gate, and there are two to the n minterms.",
   "topic_tag": "logic structure"
  },
@@ -1174,12 +1174,12 @@
   "difficulty": "hard",
   "question": "In a two level NAND implementation of a 3 variable function, how many first level gates can appear at most?",
   "options": [
-   "16",
-   "10",
    "12",
-   "8"
+   "8",
+   "16",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each minterm can take one first level gate, and there are two to the n minterms.",
   "topic_tag": "logic structure"
  },
@@ -1190,12 +1190,12 @@
   "difficulty": "hard",
   "question": "A function of 2 variables is fully specified. How many of its minterms must be covered by any sum of products?",
   "options": [
-   "3",
-   "12",
    "2",
-   "4"
+   "3",
+   "4",
+   "12"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Half of the input combinations make an even function true, which is the usual fully specified case.",
   "topic_tag": "canonical forms"
  },
@@ -1206,12 +1206,12 @@
   "difficulty": "hard",
   "question": "With 3 variables, how many minterms must a correct sum of products cover?",
   "options": [
-   "4",
-   "8",
    "3",
-   "14"
+   "8",
+   "14",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Half of the input combinations make an even function true, which is the usual fully specified case.",
   "topic_tag": "canonical forms"
  },
@@ -1222,12 +1222,12 @@
   "difficulty": "easy",
   "question": "A truth table covers 4 input variables. How many rows does it have?",
   "options": [
-   "15",
-   "32",
+   "17",
    "16",
-   "17"
+   "15",
+   "32"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each variable doubles the number of input combinations.",
   "topic_tag": "truth tables"
  },
@@ -1240,8 +1240,8 @@
   "options": [
    "10",
    "32",
-   "64",
-   "25"
+   "25",
+   "5"
   ],
   "answer_index": 1,
   "explanation": "Each variable doubles the number of input combinations.",
@@ -1255,9 +1255,9 @@
   "question": "What is the value of the AND of inputs 0 and 1?",
   "options": [
    "0",
+   "1",
    "10",
-   "-2",
-   "1"
+   "-2"
   ],
   "answer_index": 0,
   "explanation": "AND outputs one only when both inputs are one.",
@@ -1270,12 +1270,12 @@
   "difficulty": "easy",
   "question": "The two input AND gate receives 0 and 0. What does it output?",
   "options": [
-   "-2",
    "10",
-   "1",
-   "0"
+   "0",
+   "-2",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "AND outputs one only when both inputs are one.",
   "topic_tag": "logic gates"
  },
@@ -1286,12 +1286,12 @@
   "difficulty": "easy",
   "question": "What is the value of the OR of inputs 0 and 1?",
   "options": [
-   "2",
-   "0",
    "-1",
-   "1"
+   "2",
+   "1",
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "OR outputs one when at least one input is one.",
   "topic_tag": "logic gates"
  },
@@ -1304,8 +1304,8 @@
   "options": [
    "-2",
    "0",
-   "10",
-   "1"
+   "1",
+   "10"
   ],
   "answer_index": 1,
   "explanation": "OR outputs one when at least one input is one.",
@@ -1318,12 +1318,12 @@
   "difficulty": "easy",
   "question": "What is the value of the exclusive OR of inputs 0 and 1?",
   "options": [
-   "2",
-   "1",
+   "0",
    "-1",
-   "0"
+   "2",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "XOR outputs one when the inputs differ.",
   "topic_tag": "logic gates"
  },
@@ -1366,12 +1366,12 @@
   "difficulty": "easy",
   "question": "A two level sum of products with 5 terms uses how many product gates?",
   "options": [
-   "5",
-   "25",
    "15",
-   "10"
+   "10",
+   "25",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "One product gate builds each term before the final OR.",
   "topic_tag": "logic structure"
  },
@@ -1382,12 +1382,12 @@
   "difficulty": "medium",
   "question": "The expression NOT of the sum of 0 and 1 is evaluated. What value results?",
   "options": [
-   "0",
    "1",
    "-1",
+   "0",
    "-2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The OR result is inverted at the end.",
   "topic_tag": "logic gates"
  },
@@ -1398,9 +1398,9 @@
   "difficulty": "medium",
   "question": "Evaluate the NOR of inputs 0 and 0?",
   "options": [
-   "-1",
-   "1",
    "2",
+   "1",
+   "-1",
    "0"
   ],
   "answer_index": 1,
@@ -1414,12 +1414,12 @@
   "difficulty": "medium",
   "question": "By De Morgan, the expression NOT A OR NOT B is rewritten as a single operation on 0 and 1. What value does it give?",
   "options": [
+   "-1",
    "0",
    "2",
-   "1",
-   "-1"
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Inverting a product is the same as the OR of the inverted inputs.",
   "topic_tag": "boolean identities"
  },
@@ -1430,12 +1430,12 @@
   "difficulty": "medium",
   "question": "Evaluating the inverted product of 0 and 0 gives what result?",
   "options": [
-   "2",
    "0",
-   "1",
-   "-1"
+   "2",
+   "-1",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Inverting a product is the same as the OR of the inverted inputs.",
   "topic_tag": "boolean identities"
  },
@@ -1446,12 +1446,12 @@
   "difficulty": "medium",
   "question": "A function of 4 variables is written in canonical sum of products. How many minterms does it list at most?",
   "options": [
-   "15",
-   "32",
    "17",
-   "16"
+   "16",
+   "15",
+   "32"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Every input combination corresponds to one minterm.",
   "topic_tag": "canonical forms"
  },
@@ -1462,12 +1462,12 @@
   "difficulty": "medium",
   "question": "With 5 variables, what is the largest number of minterms a canonical form can have?",
   "options": [
+   "32",
    "16",
-   "64",
-   "10",
-   "32"
+   "5",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Every input combination corresponds to one minterm.",
   "topic_tag": "canonical forms"
  },
@@ -1479,11 +1479,11 @@
   "question": "What is the value of the NAND of inputs 0 and 1?",
   "options": [
    "0",
-   "-1",
+   "1",
    "2",
-   "1"
+   "-1"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "NAND inverts the AND result.",
   "topic_tag": "logic gates"
  },
@@ -1494,12 +1494,12 @@
   "difficulty": "medium",
   "question": "A NAND gate receives 0 and 0. What appears at the output?",
   "options": [
-   "1",
    "11",
-   "2",
-   "0"
+   "0",
+   "1",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "NAND inverts the AND result.",
   "topic_tag": "logic gates"
  },
@@ -1526,12 +1526,12 @@
   "difficulty": "medium",
   "question": "Complementing an expression of 6 literals yields how many literals at most?",
   "options": [
-   "12",
    "16",
+   "6",
    "5",
-   "6"
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "De Morgan swaps the operators and inverts each literal without changing the count.",
   "topic_tag": "boolean identities"
  },
@@ -1559,11 +1559,11 @@
   "question": "Building a 5 variable function from 2 to 1 multiplexers needs how many of them?",
   "options": [
    "15.5",
-   "10",
-   "62",
-   "31"
+   "5",
+   "31",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A tree of two to one selectors has one leaf per input combination and one fewer selector than leaves.",
   "topic_tag": "logic structure"
  },
@@ -1574,12 +1574,12 @@
   "difficulty": "hard",
   "question": "A function of 4 variables is built only from NAND gates in two levels. What is the maximum number of gates in the first level?",
   "options": [
-   "15",
-   "32",
    "16",
-   "17"
+   "17",
+   "15",
+   "32"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each minterm can take one first level gate, and there are two to the n minterms.",
   "topic_tag": "logic structure"
  },
@@ -1590,12 +1590,12 @@
   "difficulty": "hard",
   "question": "In a two level NAND implementation of a 5 variable function, how many first level gates can appear at most?",
   "options": [
-   "64",
-   "16",
    "10",
-   "32"
+   "5",
+   "32",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Each minterm can take one first level gate, and there are two to the n minterms.",
   "topic_tag": "logic structure"
  },
@@ -1606,12 +1606,12 @@
   "difficulty": "easy",
   "question": "A Karnaugh map is drawn for 2 variables. How many cells does it contain?",
   "options": [
-   "14",
    "4",
    "8",
+   "14",
    "3"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One cell is needed for every input combination.",
   "topic_tag": "k maps"
  },
@@ -1622,12 +1622,12 @@
   "difficulty": "easy",
   "question": "How many squares does a 3 variable K-map have?",
   "options": [
-   "10",
-   "12",
+   "16",
    "8",
-   "16"
+   "10",
+   "12"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "One cell is needed for every input combination.",
   "topic_tag": "k maps"
  },
@@ -1638,12 +1638,12 @@
   "difficulty": "easy",
   "question": "A decoder has 2 select inputs. How many outputs does it drive?",
   "options": [
-   "2",
-   "4",
    "14",
-   "3"
+   "3",
+   "4",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Each select combination activates exactly one output.",
   "topic_tag": "decoders"
  },
@@ -1656,8 +1656,8 @@
   "options": [
    "16",
    "8",
-   "12",
-   "10"
+   "10",
+   "12"
   ],
   "answer_index": 1,
   "explanation": "Each select combination activates exactly one output.",
@@ -1671,11 +1671,11 @@
   "question": "A multiplexer has 2 select inputs. How many data inputs can it choose between?",
   "options": [
    "8",
-   "4",
+   "14",
    "2",
-   "14"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The select code must address every data input.",
   "topic_tag": "multiplexers"
  },
@@ -1686,12 +1686,12 @@
   "difficulty": "easy",
   "question": "With 3 select lines, how many data inputs does the multiplexer accept?",
   "options": [
-   "12",
-   "10",
    "16",
-   "8"
+   "8",
+   "10",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The select code must address every data input.",
   "topic_tag": "multiplexers"
  },
@@ -1702,12 +1702,12 @@
   "difficulty": "easy",
   "question": "A one bit comparator of two 4 bit words is built from bit slices. How many slice comparisons happen?",
   "options": [
-   "4",
    "1",
-   "14",
-   "2"
+   "2",
+   "3",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each bit position needs its own comparison stage.",
   "topic_tag": "comparators"
  },
@@ -1719,9 +1719,9 @@
   "question": "Comparing two 8 bit numbers bit by bit takes how many stages?",
   "options": [
    "16",
-   "1",
+   "10",
    "8",
-   "10"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "Each bit position needs its own comparison stage.",
@@ -1734,12 +1734,12 @@
   "difficulty": "easy",
   "question": "A logic function of 2 variables has 2 product terms in its minimal form. How many AND gates does the two level implementation use?",
   "options": [
+   "12",
    "2",
-   "1",
    "4",
-   "12"
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "One gate builds each product term.",
   "topic_tag": "logic structure"
  },
@@ -1751,11 +1751,11 @@
   "question": "For a minimal form with 3 products, how many first level gates are needed?",
   "options": [
    "6",
+   "2",
    "3",
-   "13",
-   "2"
+   "13"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "One gate builds each product term.",
   "topic_tag": "logic structure"
  },
@@ -1766,12 +1766,12 @@
   "difficulty": "medium",
   "question": "A group on a 2 variable K-map covers four adjacent cells. How many variables does that group eliminate?",
   "options": [
-   "4",
-   "12",
    "2",
-   "1"
+   "1",
+   "4",
+   "12"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each doubling of the group size removes one variable.",
   "topic_tag": "k maps"
  },
@@ -1782,12 +1782,12 @@
   "difficulty": "medium",
   "question": "A four cell group on a 3 variable map removes how many variables from the term?",
   "options": [
-   "2",
-   "1",
    "12",
-   "4"
+   "2",
+   "4",
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Each doubling of the group size removes one variable.",
   "topic_tag": "k maps"
  },
@@ -1798,12 +1798,12 @@
   "difficulty": "medium",
   "question": "A decoder with 2 select inputs is enabled once per cycle. How many outputs are high in that cycle?",
   "options": [
-   "1",
    "4",
+   "11",
    "0",
-   "11"
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Exactly one output matches the select code.",
   "topic_tag": "decoders"
  },
@@ -1830,12 +1830,12 @@
   "difficulty": "medium",
   "question": "A function of 3 variables is implemented with a multiplexer that has 3 minus one select lines. How many data inputs does it need?",
   "options": [
-   "3",
-   "4",
+   "8",
    "14",
-   "8"
+   "4",
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The remaining variable is fed through the data inputs, which halves the input count.",
   "topic_tag": "multiplexers"
  },
@@ -1846,12 +1846,12 @@
   "difficulty": "medium",
   "question": "With 4 minus one select lines, how many data inputs must the multiplexer provide?",
   "options": [
+   "8",
    "12",
    "16",
-   "8",
    "10"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The remaining variable is fed through the data inputs, which halves the input count.",
   "topic_tag": "multiplexers"
  },
@@ -1862,9 +1862,9 @@
   "difficulty": "medium",
   "question": "A minimal sum of products over 2 variables has two terms of two literals each. How many literals does the whole expression contain?",
   "options": [
-   "8",
    "2",
    "14",
+   "8",
    "4"
   ],
   "answer_index": 3,
@@ -1894,12 +1894,12 @@
   "difficulty": "medium",
   "question": "A 3 variable function is realised by a decoder plus OR gates. How many OR gate inputs does the widest gate need at most?",
   "options": [
-   "14",
-   "3",
+   "8",
    "4",
-   "8"
+   "3",
+   "14"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "A gate collects at most half of the decoder outputs in the usual balanced case.",
   "topic_tag": "decoders"
  },
@@ -1910,12 +1910,12 @@
   "difficulty": "medium",
   "question": "In a decoder based implementation of 4 variables, what is the largest number of inputs on an OR gate?",
   "options": [
-   "12",
-   "10",
+   "8",
    "16",
-   "8"
+   "10",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A gate collects at most half of the decoder outputs in the usual balanced case.",
   "topic_tag": "decoders"
  },
@@ -1926,12 +1926,12 @@
   "difficulty": "hard",
   "question": "A 3 variable map has a group of eight cells. How many literals does the resulting product term keep?",
   "options": [
-   "2",
    "3",
-   "1",
-   "0"
+   "2",
+   "0",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Three variables are eliminated by a group of eight, since eight is two cubed.",
   "topic_tag": "k maps"
  },
@@ -1942,12 +1942,12 @@
   "difficulty": "hard",
   "question": "Grouping eight cells on a 4 variable K-map leaves how many literals in the term?",
   "options": [
-   "1",
+   "11",
    "4",
-   "0",
-   "11"
+   "1",
+   "0"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Three variables are eliminated by a group of eight, since eight is two cubed.",
   "topic_tag": "k maps"
  },
@@ -1959,11 +1959,11 @@
   "question": "A 3 variable function has don't care entries that allow larger groups. What does using them change about the final expression?",
   "options": [
    "a different truth table",
-   "the same number of terms",
+   "fewer product terms",
    "more product terms",
-   "fewer product terms"
+   "the same number of terms"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Don't cares may be grouped freely, which usually merges terms and shrinks the expression.",
   "topic_tag": "k maps"
  },
@@ -1974,12 +1974,12 @@
   "difficulty": "hard",
   "question": "Exploiting don't cares on a 4 variable map affects the implementation how?",
   "options": [
+   "the same number of terms",
    "more product terms",
    "fewer product terms",
-   "a different truth table",
-   "the same number of terms"
+   "a different truth table"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Don't cares may be grouped freely, which usually merges terms and shrinks the expression.",
   "topic_tag": "k maps"
  },
@@ -1990,12 +1990,12 @@
   "difficulty": "hard",
   "question": "A combinational circuit over 3 variables has a static one hazard on a transition. What causes it?",
   "options": [
-   "a floating output",
-   "unequal path delays",
    "too many inputs",
-   "a missing clock"
+   "a missing clock",
+   "unequal path delays",
+   "a floating output"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Two paths of different length change the output at slightly different times.",
   "topic_tag": "hazards"
  },
@@ -2007,8 +2007,8 @@
   "question": "What produces a static hazard in a two level circuit over 4 variables?",
   "options": [
    "a missing clock",
-   "too many inputs",
    "a floating output",
+   "too many inputs",
    "unequal path delays"
   ],
   "answer_index": 3,
@@ -2038,10 +2038,10 @@
   "difficulty": "easy",
   "question": "How many squares does a 5 variable K-map have?",
   "options": [
-   "64",
-   "10",
+   "5",
+   "25",
    "32",
-   "25"
+   "10"
   ],
   "answer_index": 2,
   "explanation": "One cell is needed for every input combination.",
@@ -2070,12 +2070,12 @@
   "difficulty": "easy",
   "question": "With 5 select lines, how many outputs does the decoder activate?",
   "options": [
+   "5",
+   "16",
    "32",
-   "10",
-   "64",
-   "16"
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Each select combination activates exactly one output.",
   "topic_tag": "decoders"
  },
@@ -2087,11 +2087,11 @@
   "question": "A multiplexer has 4 select inputs. How many data inputs can it choose between?",
   "options": [
    "17",
-   "15",
    "32",
-   "16"
+   "16",
+   "15"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The select code must address every data input.",
   "topic_tag": "multiplexers"
  },
@@ -2102,12 +2102,12 @@
   "difficulty": "easy",
   "question": "With 5 select lines, how many data inputs does the multiplexer accept?",
   "options": [
-   "10",
-   "32",
    "25",
-   "64"
+   "5",
+   "10",
+   "32"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The select code must address every data input.",
   "topic_tag": "multiplexers"
  },
@@ -2118,12 +2118,12 @@
   "difficulty": "easy",
   "question": "A one bit comparator of two 16 bit words is built from bit slices. How many slice comparisons happen?",
   "options": [
-   "17",
-   "15",
    "16",
+   "15",
+   "17",
    "32"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each bit position needs its own comparison stage.",
   "topic_tag": "comparators"
  },
@@ -2134,12 +2134,12 @@
   "difficulty": "easy",
   "question": "Comparing two 32 bit numbers bit by bit takes how many stages?",
   "options": [
-   "64",
-   "48",
    "16",
-   "32"
+   "32",
+   "64",
+   "48"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each bit position needs its own comparison stage.",
   "topic_tag": "comparators"
  },
@@ -2150,12 +2150,12 @@
   "difficulty": "easy",
   "question": "A logic function of 4 variables has 4 product terms in its minimal form. How many AND gates does the two level implementation use?",
   "options": [
+   "3",
    "4",
    "16",
-   "14",
-   "3"
+   "14"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "One gate builds each product term.",
   "topic_tag": "logic structure"
  },
@@ -2166,12 +2166,12 @@
   "difficulty": "easy",
   "question": "For a minimal form with 5 products, how many first level gates are needed?",
   "options": [
-   "5",
    "25",
    "15",
-   "10"
+   "10",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "One gate builds each product term.",
   "topic_tag": "logic structure"
  },
@@ -2182,12 +2182,12 @@
   "difficulty": "medium",
   "question": "A group on a 4 variable K-map covers four adjacent cells. How many variables does that group eliminate?",
   "options": [
+   "4",
    "12",
    "1",
-   "2",
-   "4"
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Each doubling of the group size removes one variable.",
   "topic_tag": "k maps"
  },
@@ -2214,12 +2214,12 @@
   "difficulty": "medium",
   "question": "A decoder with 4 select inputs is enabled once per cycle. How many outputs are high in that cycle?",
   "options": [
-   "1",
    "0",
+   "11",
    "16",
-   "11"
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Exactly one output matches the select code.",
   "topic_tag": "decoders"
  },
@@ -2230,12 +2230,12 @@
   "difficulty": "medium",
   "question": "When a 5 to many decoder is enabled, how many outputs are asserted?",
   "options": [
-   "1",
-   "11",
    "0",
-   "10"
+   "1",
+   "10",
+   "11"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Exactly one output matches the select code.",
   "topic_tag": "decoders"
  },
@@ -2246,12 +2246,12 @@
   "difficulty": "medium",
   "question": "A function of 5 variables is implemented with a multiplexer that has 5 minus one select lines. How many data inputs does it need?",
   "options": [
-   "15",
    "17",
-   "16",
-   "32"
+   "32",
+   "15",
+   "16"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The remaining variable is fed through the data inputs, which halves the input count.",
   "topic_tag": "multiplexers"
  },
@@ -2262,12 +2262,12 @@
   "difficulty": "medium",
   "question": "With 6 minus one select lines, how many data inputs must the multiplexer provide?",
   "options": [
-   "64",
    "48",
+   "32",
    "16",
-   "32"
+   "64"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The remaining variable is fed through the data inputs, which halves the input count.",
   "topic_tag": "multiplexers"
  },
@@ -2278,12 +2278,12 @@
   "difficulty": "medium",
   "question": "A minimal sum of products over 4 variables has two terms of two literals each. How many literals does the whole expression contain?",
   "options": [
+   "2",
    "4",
-   "14",
    "8",
-   "2"
+   "14"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The literal counts of the terms add up.",
   "topic_tag": "logic structure"
  },
@@ -2294,10 +2294,10 @@
   "difficulty": "medium",
   "question": "Two two literal products over 5 variables give an expression of how many literals?",
   "options": [
-   "14",
    "2",
+   "10",
    "4",
-   "10"
+   "14"
   ],
   "answer_index": 2,
   "explanation": "The literal counts of the terms add up.",
@@ -2310,12 +2310,12 @@
   "difficulty": "medium",
   "question": "A 5 variable function is realised by a decoder plus OR gates. How many OR gate inputs does the widest gate need at most?",
   "options": [
-   "25",
-   "32",
+   "16",
    "17",
-   "16"
+   "32",
+   "25"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A gate collects at most half of the decoder outputs in the usual balanced case.",
   "topic_tag": "decoders"
  },
@@ -2327,11 +2327,11 @@
   "question": "In a decoder based implementation of 6 variables, what is the largest number of inputs on an OR gate?",
   "options": [
    "36",
-   "32",
+   "64",
    "16",
-   "64"
+   "32"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A gate collects at most half of the decoder outputs in the usual balanced case.",
   "topic_tag": "decoders"
  },
@@ -2358,12 +2358,12 @@
   "difficulty": "hard",
   "question": "Grouping eight cells on a 6 variable K-map leaves how many literals in the term?",
   "options": [
+   "3",
    "13",
    "5",
-   "6",
-   "3"
+   "6"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Three variables are eliminated by a group of eight, since eight is two cubed.",
   "topic_tag": "k maps"
  },
@@ -2374,12 +2374,12 @@
   "difficulty": "hard",
   "question": "A 5 variable function has don't care entries that allow larger groups. What does using them change about the final expression?",
   "options": [
-   "the same number of terms",
    "more product terms",
    "a different truth table",
-   "fewer product terms"
+   "fewer product terms",
+   "the same number of terms"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Don't cares may be grouped freely, which usually merges terms and shrinks the expression.",
   "topic_tag": "k maps"
  },
@@ -2391,11 +2391,11 @@
   "question": "Exploiting don't cares on a 6 variable map affects the implementation how?",
   "options": [
    "the same number of terms",
-   "more product terms",
    "fewer product terms",
+   "more product terms",
    "a different truth table"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Don't cares may be grouped freely, which usually merges terms and shrinks the expression.",
   "topic_tag": "k maps"
  },
@@ -2422,12 +2422,12 @@
   "difficulty": "easy",
   "question": "How many output lines does a half adder drive?",
   "options": [
+   "1",
    "3",
    "2",
-   "1",
    "12"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A half adder produces a sum bit and a carry bit.",
   "topic_tag": "half adder"
  },
@@ -2438,12 +2438,12 @@
   "difficulty": "easy",
   "question": "A full adder receives how many input bits when adding 2 bit words?",
   "options": [
-   "4",
-   "3",
    "13",
-   "2"
+   "2",
+   "4",
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Two operand bits plus the carry from the previous column.",
   "topic_tag": "full adder"
  },
@@ -2454,12 +2454,12 @@
   "difficulty": "easy",
   "question": "Each column of a 4-bit addition needs a full adder with how many inputs?",
   "options": [
-   "2",
-   "13",
+   "4",
    "3",
-   "4"
+   "2",
+   "13"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Two operand bits plus the carry from the previous column.",
   "topic_tag": "full adder"
  },
@@ -2470,12 +2470,12 @@
   "difficulty": "easy",
   "question": "A half adder receives 1 and 1. What is its sum output?",
   "options": [
+   "1",
    "10",
    "0",
-   "-2",
-   "1"
+   "-2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The sum output is the exclusive OR of the two bits.",
   "topic_tag": "half adder"
  },
@@ -2487,11 +2487,11 @@
   "question": "With inputs 1 and 0, what does the sum line of a half adder show?",
   "options": [
    "2",
-   "11",
    "1",
-   "0"
+   "0",
+   "11"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The sum output is the exclusive OR of the two bits.",
   "topic_tag": "half adder"
  },
@@ -2502,12 +2502,12 @@
   "difficulty": "easy",
   "question": "A half adder receives 1 and 1. What is its carry output?",
   "options": [
-   "11",
    "0",
-   "1",
-   "2"
+   "11",
+   "2",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A carry appears only when both bits are one.",
   "topic_tag": "half adder"
  },
@@ -2518,12 +2518,12 @@
   "difficulty": "easy",
   "question": "With inputs 1 and 0, what does the carry line of a half adder show?",
   "options": [
-   "10",
    "0",
-   "1",
-   "-2"
+   "-2",
+   "10",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A carry appears only when both bits are one.",
   "topic_tag": "half adder"
  },
@@ -2534,12 +2534,12 @@
   "difficulty": "easy",
   "question": "A ripple carry adder adds two 4 bit words. How many full adders does it contain?",
   "options": [
-   "3",
    "14",
    "4",
-   "8"
+   "8",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "One stage handles one bit column.",
   "topic_tag": "ripple adder"
  },
@@ -2550,10 +2550,10 @@
   "difficulty": "easy",
   "question": "How many adder stages does an 8-bit ripple carry adder have?",
   "options": [
-   "12",
+   "10",
    "8",
-   "16",
-   "10"
+   "12",
+   "16"
   ],
   "answer_index": 1,
   "explanation": "One stage handles one bit column.",
@@ -2567,11 +2567,11 @@
   "question": "How many adder stages does a 32-bit ripple carry adder have?",
   "options": [
    "42",
-   "32",
+   "64",
    "16",
-   "64"
+   "32"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "One stage handles one bit column.",
   "topic_tag": "ripple adder"
  },
@@ -2598,12 +2598,12 @@
   "difficulty": "easy",
   "question": "For 4 bit operands, how wide is the subtraction result including the borrow?",
   "options": [
-   "4",
    "5",
    "3",
-   "14"
+   "14",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The result stays within the same width when borrow is handled by the adder.",
   "topic_tag": "subtractors"
  },
@@ -2615,11 +2615,11 @@
   "question": "A ripple carry adder adds 4 bit words and each stage costs two gate delays. What is the worst case delay in gate delays?",
   "options": [
    "12",
+   "8",
    "16",
-   "10",
-   "8"
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The carry must travel through every stage in turn.",
   "topic_tag": "ripple adder"
  },
@@ -2630,12 +2630,12 @@
   "difficulty": "medium",
   "question": "With two delays per stage, how long does an 8-bit ripple carry addition take?",
   "options": [
-   "16",
    "32",
    "17",
-   "15"
+   "15",
+   "16"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The carry must travel through every stage in turn.",
   "topic_tag": "ripple adder"
  },
@@ -2647,11 +2647,11 @@
   "question": "With two delays per stage, how long does a 32-bit ripple carry addition take?",
   "options": [
    "16",
-   "128",
-   "32",
-   "64"
+   "63",
+   "64",
+   "32"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The carry must travel through every stage in turn.",
   "topic_tag": "ripple adder"
  },
@@ -2662,12 +2662,12 @@
   "difficulty": "medium",
   "question": "Two four bit words 3 and 1 are added. What is the decimal result?",
   "options": [
-   "3",
-   "14",
    "4",
-   "5"
+   "3",
+   "5",
+   "14"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The adder produces the arithmetic sum of the two operands.",
   "topic_tag": "binary arithmetic"
  },
@@ -2678,12 +2678,12 @@
   "difficulty": "medium",
   "question": "Adding the four bit values 5 and 2 gives what decimal sum?",
   "options": [
-   "10",
    "7",
+   "10",
    "17",
    "14"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The adder produces the arithmetic sum of the two operands.",
   "topic_tag": "binary arithmetic"
  },
@@ -2711,9 +2711,9 @@
   "question": "The carry chain of an 8-bit lookahead adder grows how fast?",
   "options": [
    "logarithmic",
-   "linear",
+   "constant",
    "quadratic",
-   "constant"
+   "linear"
   ],
   "answer_index": 0,
   "explanation": "The lookahead tree halves the span at every level.",
@@ -2726,12 +2726,12 @@
   "difficulty": "medium",
   "question": "The carry chain of a 32-bit lookahead adder grows how fast?",
   "options": [
-   "quadratic",
    "logarithmic",
+   "quadratic",
    "constant",
    "linear"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The lookahead tree halves the span at every level.",
   "topic_tag": "lookahead adder"
  },
@@ -2742,7 +2742,7 @@
   "difficulty": "medium",
   "question": "A subtractor is built from an adder for 4 bit words. How many inverters are needed on the subtrahend?",
   "options": [
-   "14",
+   "3",
    "2",
    "1",
    "4"
@@ -2758,12 +2758,12 @@
   "difficulty": "medium",
   "question": "To turn an 8-bit adder into a subtractor, how many inverters feed the second operand?",
   "options": [
-   "16",
    "8",
+   "10",
    "12",
-   "10"
+   "16"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Every bit of the subtrahend is inverted before the carry in of one is applied.",
   "topic_tag": "subtractors"
  },
@@ -2774,12 +2774,12 @@
   "difficulty": "medium",
   "question": "To turn a 32-bit adder into a subtractor, how many inverters feed the second operand?",
   "options": [
-   "64",
    "48",
-   "16",
-   "32"
+   "32",
+   "64",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Every bit of the subtrahend is inverted before the carry in of one is applied.",
   "topic_tag": "subtractors"
  },
@@ -2790,12 +2790,12 @@
   "difficulty": "medium",
   "question": "A comparator tests two 4 bit words for equality. How many bit comparisons must all succeed?",
   "options": [
-   "14",
-   "1",
    "4",
+   "2",
+   "1",
    "3"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Equality requires every bit position to agree.",
   "topic_tag": "comparators"
  },
@@ -2806,12 +2806,12 @@
   "difficulty": "medium",
   "question": "For two 8 bit words to be equal, how many bit pairs must match?",
   "options": [
-   "10",
    "16",
-   "1",
-   "8"
+   "8",
+   "10",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Equality requires every bit position to agree.",
   "topic_tag": "comparators"
  },
@@ -2822,12 +2822,12 @@
   "difficulty": "hard",
   "question": "A carry lookahead adder of 4 bits is built from four bit blocks. How many block carry units are chained at the top level?",
   "options": [
-   "1",
    "4",
    "11",
-   "0"
+   "0",
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "One block unit serves each group of four bits.",
   "topic_tag": "lookahead adder"
  },
@@ -2838,12 +2838,12 @@
   "difficulty": "hard",
   "question": "With 8 bits organised in four bit blocks, how many top level carry units are needed?",
   "options": [
+   "12",
    "2",
    "8",
-   "12",
    "4"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "One block unit serves each group of four bits.",
   "topic_tag": "lookahead adder"
  },
@@ -2854,12 +2854,12 @@
   "difficulty": "hard",
   "question": "A 4-bit adder overflows on a signed addition when the carry into and out of the top bit differ. How many such carry pairs are compared?",
   "options": [
-   "2",
-   "12",
    "4",
-   "1"
+   "1",
+   "12",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Only the carry into the sign position and the carry out of it matter.",
   "topic_tag": "overflow"
  },
@@ -2887,8 +2887,8 @@
   "question": "Overflow detection on a 32-bit signed adder examines how many carry signals?",
   "options": [
    "12",
-   "32",
    "31",
+   "32",
    "2"
   ],
   "answer_index": 3,
@@ -2902,12 +2902,12 @@
   "difficulty": "hard",
   "question": "A 4-bit ripple adder is replaced by a lookahead adder. How does the worst case delay change?",
   "options": [
-   "linear becomes logarithmic",
    "it stays the same",
+   "linear becomes logarithmic",
    "logarithmic becomes linear",
    "it doubles"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Carry propagation no longer waits for every previous stage.",
   "topic_tag": "lookahead adder"
  },
@@ -2918,12 +2918,12 @@
   "difficulty": "hard",
   "question": "Switching an 8-bit adder from ripple to lookahead affects the delay how?",
   "options": [
-   "logarithmic becomes linear",
-   "it doubles",
    "it stays the same",
-   "linear becomes logarithmic"
+   "linear becomes logarithmic",
+   "it doubles",
+   "logarithmic becomes linear"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Carry propagation no longer waits for every previous stage.",
   "topic_tag": "lookahead adder"
  },
@@ -2934,12 +2934,12 @@
   "difficulty": "easy",
   "question": "A full adder receives how many input bits when adding 8 bit words?",
   "options": [
-   "3",
-   "13",
    "4",
-   "2"
+   "2",
+   "3",
+   "13"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Two operand bits plus the carry from the previous column.",
   "topic_tag": "full adder"
  },
@@ -2950,12 +2950,12 @@
   "difficulty": "easy",
   "question": "Each column of a 16-bit addition needs a full adder with how many inputs?",
   "options": [
-   "3",
-   "13",
    "16",
-   "2"
+   "2",
+   "13",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Two operand bits plus the carry from the previous column.",
   "topic_tag": "full adder"
  },
@@ -2966,10 +2966,10 @@
   "difficulty": "easy",
   "question": "A half adder receives 0 and 1. What is its sum output?",
   "options": [
-   "0",
+   "11",
    "2",
    "1",
-   "11"
+   "0"
   ],
   "answer_index": 2,
   "explanation": "The sum output is the exclusive OR of the two bits.",
@@ -2982,12 +2982,12 @@
   "difficulty": "easy",
   "question": "With inputs 0 and 0, what does the sum line of a half adder show?",
   "options": [
-   "-2",
-   "1",
    "10",
-   "0"
+   "0",
+   "1",
+   "-2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The sum output is the exclusive OR of the two bits.",
   "topic_tag": "half adder"
  },
@@ -2999,11 +2999,11 @@
   "question": "A half adder receives 0 and 1. What is its carry output?",
   "options": [
    "10",
-   "0",
    "-2",
-   "1"
+   "1",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A carry appears only when both bits are one.",
   "topic_tag": "half adder"
  },
@@ -3014,12 +3014,12 @@
   "difficulty": "easy",
   "question": "With inputs 0 and 0, what does the carry line of a half adder show?",
   "options": [
-   "1",
-   "-2",
+   "0",
    "10",
-   "0"
+   "-2",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A carry appears only when both bits are one.",
   "topic_tag": "half adder"
  },
@@ -3046,12 +3046,12 @@
   "difficulty": "medium",
   "question": "A ripple carry adder adds 16 bit words and each stage costs two gate delays. What is the worst case delay in gate delays?",
   "options": [
-   "48",
    "32",
    "64",
+   "48",
    "16"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The carry must travel through every stage in turn.",
   "topic_tag": "ripple adder"
  },
@@ -3062,12 +3062,12 @@
   "difficulty": "medium",
   "question": "Two four bit words 6 and 3 are added. What is the decimal result?",
   "options": [
-   "18",
-   "10",
    "9",
+   "10",
+   "18",
    "11"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The adder produces the arithmetic sum of the two operands.",
   "topic_tag": "binary arithmetic"
  },
@@ -3078,12 +3078,12 @@
   "difficulty": "medium",
   "question": "Adding the four bit values 7 and 4 gives what decimal sum?",
   "options": [
-   "11",
-   "28",
    "22",
-   "12"
+   "12",
+   "28",
+   "11"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The adder produces the arithmetic sum of the two operands.",
   "topic_tag": "binary arithmetic"
  },
@@ -3094,12 +3094,12 @@
   "difficulty": "medium",
   "question": "A carry lookahead adder handles 16 bits with a tree of generate and propagate logic. What is its carry delay in order of growth?",
   "options": [
+   "logarithmic",
    "constant",
    "quadratic",
-   "linear",
-   "logarithmic"
+   "linear"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The lookahead tree halves the span at every level.",
   "topic_tag": "lookahead adder"
  },
@@ -3110,12 +3110,12 @@
   "difficulty": "medium",
   "question": "A subtractor is built from an adder for 16 bit words. How many inverters are needed on the subtrahend?",
   "options": [
-   "16",
+   "32",
    "15",
    "17",
-   "32"
+   "16"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Every bit of the subtrahend is inverted before the carry in of one is applied.",
   "topic_tag": "subtractors"
  },
@@ -3127,11 +3127,11 @@
   "question": "A comparator tests two 16 bit words for equality. How many bit comparisons must all succeed?",
   "options": [
    "32",
-   "17",
    "15",
-   "16"
+   "16",
+   "17"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Equality requires every bit position to agree.",
   "topic_tag": "comparators"
  },
@@ -3142,12 +3142,12 @@
   "difficulty": "medium",
   "question": "For two 32 bit words to be equal, how many bit pairs must match?",
   "options": [
-   "42",
-   "64",
+   "32",
    "16",
-   "32"
+   "42",
+   "64"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Equality requires every bit position to agree.",
   "topic_tag": "comparators"
  },
@@ -3158,12 +3158,12 @@
   "difficulty": "hard",
   "question": "A carry lookahead adder of 16 bits is built from four bit blocks. How many block carry units are chained at the top level?",
   "options": [
-   "4",
-   "14",
    "16",
-   "8"
+   "14",
+   "8",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "One block unit serves each group of four bits.",
   "topic_tag": "lookahead adder"
  },
@@ -3174,12 +3174,12 @@
   "difficulty": "hard",
   "question": "With 32 bits organised in four bit blocks, how many top level carry units are needed?",
   "options": [
-   "32",
-   "8",
    "10",
-   "16"
+   "16",
+   "8",
+   "32"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "One block unit serves each group of four bits.",
   "topic_tag": "lookahead adder"
  },
@@ -3190,12 +3190,12 @@
   "difficulty": "hard",
   "question": "A 16-bit adder overflows on a signed addition when the carry into and out of the top bit differ. How many such carry pairs are compared?",
   "options": [
-   "15",
+   "2",
    "16",
-   "12",
-   "2"
+   "15",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Only the carry into the sign position and the carry out of it matter.",
   "topic_tag": "overflow"
  },
@@ -3206,12 +3206,12 @@
   "difficulty": "easy",
   "question": "A D flip-flop stores how many bits when the register holds 2 of them?",
   "options": [
+   "1",
    "11",
    "0",
-   "2",
-   "1"
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "One flip-flop keeps one bit of state.",
   "topic_tag": "flip flops"
  },
@@ -3222,12 +3222,12 @@
   "difficulty": "easy",
   "question": "How many bits does each D flip-flop hold in a register of 4 cells?",
   "options": [
-   "1",
    "2",
+   "1",
    "11",
    "0"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "One flip-flop keeps one bit of state.",
   "topic_tag": "flip flops"
  },
@@ -3238,12 +3238,12 @@
   "difficulty": "easy",
   "question": "A register of 2 flip-flops holds how many distinct states?",
   "options": [
-   "4",
    "8",
    "3",
-   "14"
+   "14",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each flip-flop doubles the number of states.",
   "topic_tag": "state count"
  },
@@ -3256,10 +3256,10 @@
   "options": [
    "16",
    "10",
-   "8",
-   "12"
+   "12",
+   "8"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Each flip-flop doubles the number of states.",
   "topic_tag": "state count"
  },
@@ -3270,12 +3270,12 @@
   "difficulty": "easy",
   "question": "A D flip-flop is clocked with data input 1 while its output was 1. What does it store afterwards?",
   "options": [
-   "11",
+   "1",
    "0",
-   "2",
-   "1"
+   "11",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A D flip-flop copies its data input on the active edge.",
   "topic_tag": "flip flops"
  },
@@ -3287,11 +3287,11 @@
   "question": "After one clock edge with D equal to 1, what value does the flip-flop hold?",
   "options": [
    "-1",
+   "1",
    "11",
-   "2",
-   "1"
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A D flip-flop copies its data input on the active edge.",
   "topic_tag": "flip flops"
  },
@@ -3303,8 +3303,8 @@
   "question": "A T flip-flop receives control input 1 while holding 0. What does it show after the clock edge?",
   "options": [
    "2",
-   "-1",
    "11",
+   "-1",
    "1"
   ],
   "answer_index": 3,
@@ -3318,12 +3318,12 @@
   "difficulty": "easy",
   "question": "With the toggle input at 1 and the stored bit at 1, what value appears after one edge?",
   "options": [
-   "0",
-   "10",
    "-1",
-   "-2"
+   "-2",
+   "10",
+   "0"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A high toggle input inverts the stored bit and a low one leaves it alone.",
   "topic_tag": "flip flops"
  },
@@ -3334,12 +3334,12 @@
   "difficulty": "easy",
   "question": "A latch built from cross coupled gates has 2 stable states when it stores one bit and both inputs are inactive?",
   "options": [
-   "2",
    "4",
+   "2",
    "1",
    "12"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The bit can rest at zero or at one, which is two stable states.",
   "topic_tag": "latches"
  },
@@ -3366,12 +3366,12 @@
   "difficulty": "medium",
   "question": "A counter must have a modulus of 5. How many flip-flops are needed at minimum?",
   "options": [
-   "4",
    "13",
    "2",
-   "3"
+   "3",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The flip-flops must cover at least m states, which is the smallest power of two above m minus one.",
   "topic_tag": "counters"
  },
@@ -3383,9 +3383,9 @@
   "question": "To count through 6 states, what is the smallest flip-flop count?",
   "options": [
    "3",
+   "6",
    "13",
-   "4",
-   "6"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "The flip-flops must cover at least m states, which is the smallest power of two above m minus one.",
@@ -3398,12 +3398,12 @@
   "difficulty": "medium",
   "question": "A binary counter uses 2 flip-flops and runs through every state. What is its modulus?",
   "options": [
-   "4",
    "2",
    "3",
-   "14"
+   "14",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The counter visits every bit pattern once.",
   "topic_tag": "counters"
  },
@@ -3414,12 +3414,12 @@
   "difficulty": "medium",
   "question": "How many states does a full 3 bit counter pass through?",
   "options": [
-   "8",
-   "16",
    "10",
-   "12"
+   "12",
+   "8",
+   "16"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The counter visits every bit pattern once.",
   "topic_tag": "counters"
  },
@@ -3430,12 +3430,12 @@
   "difficulty": "medium",
   "question": "A ripple counter has 3 stages. How many clock pulses does the last stage divide by?",
   "options": [
+   "8",
    "16",
    "3",
-   "8",
    "10"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each stage halves the frequency, so n stages divide by two to the n.",
   "topic_tag": "counters"
  },
@@ -3447,11 +3447,11 @@
   "question": "The output of stage 4 of a ripple counter divides the clock by what factor?",
   "options": [
    "15",
-   "17",
    "16",
-   "32"
+   "32",
+   "17"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each stage halves the frequency, so n stages divide by two to the n.",
   "topic_tag": "counters"
  },
@@ -3462,12 +3462,12 @@
   "difficulty": "medium",
   "question": "A shift register of 3 bits is loaded with a single one and shifted left. After one shift how many ones are present?",
   "options": [
-   "0",
    "2",
-   "11",
-   "1"
+   "0",
+   "1",
+   "11"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A left shift moves the bit without creating another one, unless it is shifted out.",
   "topic_tag": "shift registers"
  },
@@ -3478,12 +3478,12 @@
   "difficulty": "medium",
   "question": "Shifting a register of 4 bits holding one set bit once to the left keeps how many ones?",
   "options": [
-   "2",
-   "0",
+   "1",
    "11",
-   "1"
+   "0",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A left shift moves the bit without creating another one, unless it is shifted out.",
   "topic_tag": "shift registers"
  },
@@ -3495,8 +3495,8 @@
   "question": "A shift register of 3 stages shifts once per clock. How many clocks move a bit from input to output?",
   "options": [
    "3",
-   "2",
    "6",
+   "2",
    "13"
   ],
   "answer_index": 0,
@@ -3510,9 +3510,9 @@
   "difficulty": "medium",
   "question": "How many clock pulses does a bit need to cross 4 shift stages?",
   "options": [
-   "14",
    "8",
    "3",
+   "14",
    "4"
   ],
   "answer_index": 3,
@@ -3542,7 +3542,7 @@
   "difficulty": "hard",
   "question": "After a clock edge, how long does the final stage of a 4 stage ripple counter take to settle in flip-flop delays?",
   "options": [
-   "8",
+   "2",
    "4",
    "3",
    "1"
@@ -3558,12 +3558,12 @@
   "difficulty": "hard",
   "question": "A synchronous counter with 3 stages clocks every flip-flop together. What limits its maximum clock frequency?",
   "options": [
-   "the reset line",
    "the slowest single stage path",
+   "the reset line",
    "the number of stages",
    "the supply voltage level"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "All stages settle in parallel, so only one stage delay matters.",
   "topic_tag": "counters"
  },
@@ -3574,9 +3574,9 @@
   "difficulty": "hard",
   "question": "What sets the top clock rate of a 4 stage synchronous counter?",
   "options": [
-   "the reset line",
-   "the number of stages",
    "the supply voltage level",
+   "the number of stages",
+   "the reset line",
    "the slowest single stage path"
   ],
   "answer_index": 3,
@@ -3591,8 +3591,8 @@
   "question": "A counter of 4 flip-flops is designed for modulus ten and the unused states are skipped. How many states are unused?",
   "options": [
    "6",
-   "15",
    "10",
+   "15",
    "16"
   ],
   "answer_index": 0,
@@ -3606,12 +3606,12 @@
   "difficulty": "hard",
   "question": "With 5 flip-flops and modulus ten, how many states never appear?",
   "options": [
-   "22",
-   "32",
    "31",
-   "10"
+   "32",
+   "10",
+   "22"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The counter uses ten of the available patterns and leaves the rest unused.",
   "topic_tag": "counters"
  },
@@ -3622,12 +3622,12 @@
   "difficulty": "easy",
   "question": "A D flip-flop stores how many bits when the register holds 8 of them?",
   "options": [
-   "0",
-   "2",
+   "11",
    "1",
-   "11"
+   "0",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "One flip-flop keeps one bit of state.",
   "topic_tag": "flip flops"
  },
@@ -3638,12 +3638,12 @@
   "difficulty": "easy",
   "question": "How many bits does each D flip-flop hold in a register of 16 cells?",
   "options": [
-   "11",
+   "1",
    "16",
-   "0",
-   "1"
+   "11",
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "One flip-flop keeps one bit of state.",
   "topic_tag": "flip flops"
  },
@@ -3670,10 +3670,10 @@
   "difficulty": "easy",
   "question": "How many states can 5 flip-flops represent?",
   "options": [
-   "25",
    "10",
+   "5",
    "32",
-   "64"
+   "25"
   ],
   "answer_index": 2,
   "explanation": "Each flip-flop doubles the number of states.",
@@ -3703,11 +3703,11 @@
   "question": "After one clock edge with D equal to 0, what value does the flip-flop hold?",
   "options": [
    "10",
-   "0",
    "-2",
+   "0",
    "-1"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A D flip-flop copies its data input on the active edge.",
   "topic_tag": "flip flops"
  },
@@ -3718,12 +3718,12 @@
   "difficulty": "easy",
   "question": "A T flip-flop receives control input 0 while holding 0. What does it show after the clock edge?",
   "options": [
+   "0",
    "-2",
-   "-1",
    "10",
-   "0"
+   "-1"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A high toggle input inverts the stored bit and a low one leaves it alone.",
   "topic_tag": "flip flops"
  },
@@ -3736,10 +3736,10 @@
   "options": [
    "2",
    "11",
-   "1",
-   "-1"
+   "-1",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A high toggle input inverts the stored bit and a low one leaves it alone.",
   "topic_tag": "flip flops"
  },
@@ -3750,12 +3750,12 @@
   "difficulty": "easy",
   "question": "A latch built from cross coupled gates has 4 stable states when it stores one bit and both inputs are inactive?",
   "options": [
-   "2",
-   "1",
+   "12",
    "4",
-   "12"
+   "2",
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The bit can rest at zero or at one, which is two stable states.",
   "topic_tag": "latches"
  },
@@ -3766,12 +3766,12 @@
   "difficulty": "easy",
   "question": "With 5 cross coupled gates and inactive inputs, how many stable states hold the stored bit?",
   "options": [
-   "4",
    "2",
    "1",
-   "12"
+   "12",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The bit can rest at zero or at one, which is two stable states.",
   "topic_tag": "latches"
  },
@@ -3782,12 +3782,12 @@
   "difficulty": "medium",
   "question": "A counter must have a modulus of 9. How many flip-flops are needed at minimum?",
   "options": [
+   "5",
    "8",
    "4",
-   "14",
-   "5"
+   "14"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The flip-flops must cover at least m states, which is the smallest power of two above m minus one.",
   "topic_tag": "counters"
  },
@@ -3798,12 +3798,12 @@
   "difficulty": "medium",
   "question": "To count through 10 states, what is the smallest flip-flop count?",
   "options": [
+   "14",
    "8",
    "5",
-   "4",
-   "14"
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The flip-flops must cover at least m states, which is the smallest power of two above m minus one.",
   "topic_tag": "counters"
  },
@@ -3814,12 +3814,12 @@
   "difficulty": "medium",
   "question": "A binary counter uses 4 flip-flops and runs through every state. What is its modulus?",
   "options": [
-   "16",
-   "17",
+   "15",
    "32",
-   "15"
+   "16",
+   "17"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The counter visits every bit pattern once.",
   "topic_tag": "counters"
  },
@@ -3830,10 +3830,10 @@
   "difficulty": "medium",
   "question": "How many states does a full 5 bit counter pass through?",
   "options": [
-   "64",
+   "5",
    "32",
-   "10",
-   "16"
+   "16",
+   "10"
   ],
   "answer_index": 1,
   "explanation": "The counter visits every bit pattern once.",
@@ -3849,7 +3849,7 @@
    "10",
    "16",
    "32",
-   "64"
+   "5"
   ],
   "answer_index": 2,
   "explanation": "Each stage halves the frequency, so n stages divide by two to the n.",
@@ -3865,7 +3865,7 @@
    "12",
    "32",
    "64",
-   "128"
+   "6"
   ],
   "answer_index": 2,
   "explanation": "Each stage halves the frequency, so n stages divide by two to the n.",
@@ -3878,12 +3878,12 @@
   "difficulty": "medium",
   "question": "A shift register of 5 bits is loaded with a single one and shifted left. After one shift how many ones are present?",
   "options": [
-   "11",
    "1",
    "2",
+   "11",
    "0"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A left shift moves the bit without creating another one, unless it is shifted out.",
   "topic_tag": "shift registers"
  },
@@ -3894,12 +3894,12 @@
   "difficulty": "medium",
   "question": "Shifting a register of 6 bits holding one set bit once to the left keeps how many ones?",
   "options": [
-   "11",
-   "1",
    "0",
-   "2"
+   "2",
+   "1",
+   "11"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A left shift moves the bit without creating another one, unless it is shifted out.",
   "topic_tag": "shift registers"
  },
@@ -3910,12 +3910,12 @@
   "difficulty": "medium",
   "question": "A shift register of 5 stages shifts once per clock. How many clocks move a bit from input to output?",
   "options": [
-   "5",
-   "0",
    "15",
-   "10"
+   "0",
+   "10",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The bit advances one stage per clock.",
   "topic_tag": "shift registers"
  },
@@ -3926,12 +3926,12 @@
   "difficulty": "medium",
   "question": "How many clock pulses does a bit need to cross 6 shift stages?",
   "options": [
-   "12",
    "5",
-   "6",
-   "16"
+   "16",
+   "12",
+   "6"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The bit advances one stage per clock.",
   "topic_tag": "shift registers"
  },
@@ -3943,11 +3943,11 @@
   "question": "A ripple counter with 5 stages has one flip-flop delay per stage. How many delays pass before the last stage settles after a clock?",
   "options": [
    "10",
-   "5",
    "0",
+   "5",
    "15"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Each stage waits for the one before it, so the delay accumulates linearly.",
   "topic_tag": "counters"
  },
@@ -3958,12 +3958,12 @@
   "difficulty": "hard",
   "question": "After a clock edge, how long does the final stage of a 6 stage ripple counter take to settle in flip-flop delays?",
   "options": [
+   "16",
    "12",
    "6",
-   "1",
-   "16"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Each stage waits for the one before it, so the delay accumulates linearly.",
   "topic_tag": "counters"
  },
@@ -3974,10 +3974,10 @@
   "difficulty": "hard",
   "question": "A synchronous counter with 5 stages clocks every flip-flop together. What limits its maximum clock frequency?",
   "options": [
-   "the number of stages",
+   "the reset line",
    "the slowest single stage path",
-   "the supply voltage level",
-   "the reset line"
+   "the number of stages",
+   "the supply voltage level"
   ],
   "answer_index": 1,
   "explanation": "All stages settle in parallel, so only one stage delay matters.",
@@ -3990,12 +3990,12 @@
   "difficulty": "hard",
   "question": "What sets the top clock rate of a 6 stage synchronous counter?",
   "options": [
-   "the supply voltage level",
    "the slowest single stage path",
+   "the supply voltage level",
    "the number of stages",
    "the reset line"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "All stages settle in parallel, so only one stage delay matters.",
   "topic_tag": "counters"
  },
@@ -4008,10 +4008,10 @@
   "options": [
    "8",
    "14",
-   "16",
-   "4"
+   "4",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The line size divided by the word size gives the word count.",
   "topic_tag": "cache layout"
  },
@@ -4022,9 +4022,9 @@
   "difficulty": "easy",
   "question": "With 32 byte lines, how many four byte words does one line carry?",
   "options": [
-   "32",
    "10",
    "16",
+   "32",
    "8"
   ],
   "answer_index": 3,
@@ -4038,12 +4038,12 @@
   "difficulty": "easy",
   "question": "A cache has 64 lines of 32 bytes each. What is its total size in bytes?",
   "options": [
-   "4096",
    "3072",
    "1024",
-   "2048"
+   "2048",
+   "4096"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The line count multiplies by the line size.",
   "topic_tag": "cache layout"
  },
@@ -4086,12 +4086,12 @@
   "difficulty": "easy",
   "question": "With 32 byte lines, how wide is the block offset field?",
   "options": [
-   "0",
-   "15",
    "5",
-   "10"
+   "15",
+   "10",
+   "0"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The offset field must address every byte of the line, which is the base two logarithm of the line size.",
   "topic_tag": "cache addressing"
  },
@@ -4102,12 +4102,12 @@
   "difficulty": "easy",
   "question": "A program makes 90 percent of its accesses hit the cache and 10 percent miss. Which fraction reaches main memory?",
   "options": [
-   "20",
    "10",
+   "11",
    "90",
-   "11"
+   "20"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Misses are the accesses that must go to the next level.",
   "topic_tag": "cache behaviour"
  },
@@ -4118,12 +4118,12 @@
   "difficulty": "easy",
   "question": "With an 80 percent hit rate and 20 percent misses, what share of accesses goes to memory?",
   "options": [
-   "10",
    "40",
-   "20",
-   "80"
+   "10",
+   "80",
+   "20"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Misses are the accesses that must go to the next level.",
   "topic_tag": "cache behaviour"
  },
@@ -4150,12 +4150,12 @@
   "difficulty": "easy",
   "question": "A set associative cache is 2 way. How many lines share one set?",
   "options": [
+   "4",
    "2",
-   "1",
    "12",
-   "4"
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The way count is the number of lines per set.",
   "topic_tag": "associativity"
  },
@@ -4166,12 +4166,12 @@
   "difficulty": "easy",
   "question": "With 4 way associativity, how many blocks live in a single set?",
   "options": [
-   "14",
    "4",
    "16",
-   "1"
+   "1",
+   "14"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The way count is the number of lines per set.",
   "topic_tag": "associativity"
  },
@@ -4182,12 +4182,12 @@
   "difficulty": "medium",
   "question": "A cache has 64 lines and is 1 way set associative. How many sets does it contain?",
   "options": [
-   "64",
    "96",
    "128",
+   "64",
    "32"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The line count divides by the number of ways.",
   "topic_tag": "cache layout"
  },
@@ -4198,12 +4198,12 @@
   "difficulty": "medium",
   "question": "With 64 lines arranged 2 ways per set, what is the set count?",
   "options": [
-   "64",
    "32",
-   "128",
-   "16"
+   "64",
+   "16",
+   "128"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The line count divides by the number of ways.",
   "topic_tag": "cache layout"
  },
@@ -4215,11 +4215,11 @@
   "question": "An address is 32 bits wide, the offset uses 5 bits and the index uses 6 bits. How many tag bits remain?",
   "options": [
    "11",
-   "27",
    "21",
-   "26"
+   "26",
+   "27"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The tag takes whatever bits the offset and index do not use.",
   "topic_tag": "cache addressing"
  },
@@ -4230,12 +4230,12 @@
   "difficulty": "medium",
   "question": "With 32 address bits split into 4 offset bits and 8 index bits, how wide is the tag?",
   "options": [
-   "20",
    "24",
-   "12",
-   "28"
+   "28",
+   "20",
+   "12"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The tag takes whatever bits the offset and index do not use.",
   "topic_tag": "cache addressing"
  },
@@ -4246,12 +4246,12 @@
   "difficulty": "medium",
   "question": "The cache hit time is 4 cycles, the miss rate is one in twenty and the miss penalty is 100 cycles. What is the average access time in cycles?",
   "options": [
-   "18",
    "9",
+   "18",
    "13",
    "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The penalty is weighted by the miss rate and added to the hit time.",
   "topic_tag": "average access time"
  },
@@ -4262,10 +4262,10 @@
   "difficulty": "medium",
   "question": "With a 5 cycle hit time, a five percent miss rate and an 80 cycle penalty, what average access time results?",
   "options": [
-   "85",
    "14",
+   "18",
    "9",
-   "18"
+   "85"
   ],
   "answer_index": 2,
   "explanation": "The penalty is weighted by the miss rate and added to the hit time.",
@@ -4278,9 +4278,9 @@
   "difficulty": "medium",
   "question": "With a 10 cycle hit time, a five percent miss rate and a 50 cycle penalty, what average access time results?",
   "options": [
-   "6.25",
    "18.75",
-   "22.5",
+   "6.25",
+   "10",
    "12.5"
   ],
   "answer_index": 3,
@@ -4294,12 +4294,12 @@
   "difficulty": "medium",
   "question": "A direct mapped cache has 64 lines. How many index bits does it need?",
   "options": [
-   "6",
    "32",
    "16",
-   "12"
+   "12",
+   "6"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The index must name every line, which is the logarithm of the line count.",
   "topic_tag": "cache addressing"
  },
@@ -4310,12 +4310,12 @@
   "difficulty": "medium",
   "question": "With 128 lines in a direct mapped cache, how wide is the index field?",
   "options": [
-   "17",
    "14",
+   "7",
    "64",
-   "7"
+   "17"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The index must name every line, which is the logarithm of the line count.",
   "topic_tag": "cache addressing"
  },
@@ -4326,12 +4326,12 @@
   "difficulty": "medium",
   "question": "A direct mapped cache of 64 lines is fully searched on a miss. How many lines does a set associative cache of the same size with four ways compare?",
   "options": [
-   "4",
-   "16",
    "64",
-   "14"
+   "14",
+   "16",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Only the lines of the selected set are compared, and that set holds four ways.",
   "topic_tag": "associativity"
  },
@@ -4342,12 +4342,12 @@
   "difficulty": "medium",
   "question": "For 128 lines organised four ways, how many tags does one lookup compare?",
   "options": [
-   "4",
-   "32",
+   "2",
+   "14",
    "1",
-   "14"
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Only the lines of the selected set are compared, and that set holds four ways.",
   "topic_tag": "associativity"
  },
@@ -4358,12 +4358,12 @@
   "difficulty": "hard",
   "question": "A two level cache has a first level hit time of 2 cycles with a 12 cycle miss penalty, and the second level adds 40 cycles with a 200 cycle memory penalty. Treating the first level miss rate as one in ten and the second level miss rate as one in twenty of those misses, what is the average access time in cycles?",
   "options": [
-   "14.2",
-   "4.2",
+   "2",
    "12.6",
+   "4.2",
    "3.2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Each level charges its penalty weighted by the fraction of accesses that reach it.",
   "topic_tag": "average access time"
  },
@@ -4374,12 +4374,12 @@
   "difficulty": "hard",
   "question": "With first level hit time 1, first level penalty 10, second level cost 30 and memory penalty 150, what average access time results from a tenth miss rate and a twentieth second level miss rate?",
   "options": [
-   "1.375",
    "4.125",
    "2.75",
-   "12.75"
+   "1",
+   "1.375"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each level charges its penalty weighted by the fraction of accesses that reach it.",
   "topic_tag": "average access time"
  },
@@ -4390,12 +4390,12 @@
   "difficulty": "hard",
   "question": "A cache has 64 sets and is 4 way. How many lines does it hold?",
   "options": [
-   "512",
    "128",
-   "384",
-   "256"
+   "64",
+   "256",
+   "384"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Each set holds one line per way.",
   "topic_tag": "cache layout"
  },
@@ -4406,10 +4406,10 @@
   "difficulty": "hard",
   "question": "With 128 sets of 8 ways each, what is the line count?",
   "options": [
-   "2048",
    "1536",
+   "1034",
    "1024",
-   "1034"
+   "2048"
   ],
   "answer_index": 2,
   "explanation": "Each set holds one line per way.",
@@ -4423,11 +4423,11 @@
   "question": "A program loops over an array that maps to the same cache set 4 times per iteration in a direct mapped cache. What kind of miss dominates?",
   "options": [
    "capacity misses",
+   "compulsory misses",
    "the array fits in one set",
-   "conflict misses",
-   "compulsory misses"
+   "conflict misses"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Different addresses fighting for one line are conflict misses.",
   "topic_tag": "cache behaviour"
  },
@@ -4438,12 +4438,12 @@
   "difficulty": "hard",
   "question": "With 8 competing addresses in one set of a direct mapped cache, which miss type appears?",
   "options": [
-   "conflict misses",
-   "compulsory misses",
    "the array fits in one set",
-   "capacity misses"
+   "conflict misses",
+   "capacity misses",
+   "compulsory misses"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Different addresses fighting for one line are conflict misses.",
   "topic_tag": "cache behaviour"
  },
@@ -4454,12 +4454,12 @@
   "difficulty": "easy",
   "question": "A cache line holds 64 bytes and one word is four bytes. How many words fit in a line?",
   "options": [
-   "16",
-   "64",
+   "17",
    "32",
-   "17"
+   "64",
+   "16"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The line size divided by the word size gives the word count.",
   "topic_tag": "cache layout"
  },
@@ -4473,7 +4473,7 @@
    "64",
    "16",
    "32",
-   "128"
+   "31"
   ],
   "answer_index": 2,
   "explanation": "The line size divided by the word size gives the word count.",
@@ -4486,12 +4486,12 @@
   "difficulty": "easy",
   "question": "A cache has 256 lines of 64 bytes each. What is its total size in bytes?",
   "options": [
-   "32768",
-   "16384",
    "24576",
-   "16394"
+   "16394",
+   "32768",
+   "16384"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The line count multiplies by the line size.",
   "topic_tag": "cache layout"
  },
@@ -4502,12 +4502,12 @@
   "difficulty": "easy",
   "question": "How many bytes does a cache of 512 lines with 64 byte lines hold?",
   "options": [
-   "65536",
-   "32768",
    "49152",
-   "16384"
+   "16384",
+   "32768",
+   "512"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The line count multiplies by the line size.",
   "topic_tag": "cache layout"
  },
@@ -4519,8 +4519,8 @@
   "question": "A cache line holds 64 bytes. How many bits of the address select a byte inside the line?",
   "options": [
    "7",
-   "12",
    "16",
+   "12",
    "6"
   ],
   "answer_index": 3,
@@ -4535,8 +4535,8 @@
   "question": "With 128 byte lines, how wide is the block offset field?",
   "options": [
    "7",
-   "14",
    "32",
+   "14",
    "17"
   ],
   "answer_index": 0,
@@ -4550,12 +4550,12 @@
   "difficulty": "easy",
   "question": "A program makes 95 percent of its accesses hit the cache and 5 percent miss. Which fraction reaches main memory?",
   "options": [
-   "10",
-   "5",
+   "15",
    "95",
-   "15"
+   "10",
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Misses are the accesses that must go to the next level.",
   "topic_tag": "cache behaviour"
  },
@@ -4582,12 +4582,12 @@
   "difficulty": "easy",
   "question": "With 16 way associativity, how many blocks live in a single set?",
   "options": [
-   "256",
+   "16",
    "17",
    "32",
-   "16"
+   "256"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The way count is the number of lines per set.",
   "topic_tag": "associativity"
  },
@@ -4598,7 +4598,7 @@
   "difficulty": "medium",
   "question": "A cache has 128 lines and is 4 way set associative. How many sets does it contain?",
   "options": [
-   "512",
+   "4",
    "128",
    "32",
    "16"
@@ -4614,12 +4614,12 @@
   "difficulty": "medium",
   "question": "With 256 lines arranged 8 ways per set, what is the set count?",
   "options": [
+   "8",
    "64",
-   "16",
-   "256",
-   "32"
+   "32",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The line count divides by the number of ways.",
   "topic_tag": "cache layout"
  },
@@ -4630,12 +4630,12 @@
   "difficulty": "medium",
   "question": "An address is 64 bits wide, the offset uses 6 bits and the index uses 10 bits. How many tag bits remain?",
   "options": [
-   "58",
+   "48",
+   "6",
    "54",
-   "16",
-   "48"
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The tag takes whatever bits the offset and index do not use.",
   "topic_tag": "cache addressing"
  },
@@ -4646,12 +4646,12 @@
   "difficulty": "medium",
   "question": "With 64 address bits split into 5 offset bits and 12 index bits, how wide is the tag?",
   "options": [
-   "52",
-   "47",
    "17",
-   "59"
+   "52",
+   "5",
+   "47"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The tag takes whatever bits the offset and index do not use.",
   "topic_tag": "cache addressing"
  },
@@ -4663,11 +4663,11 @@
   "question": "The cache hit time is 2 cycles, the miss rate is one in twenty and the miss penalty is 200 cycles. What is the average access time in cycles?",
   "options": [
    "10",
-   "202",
    "12",
-   "14"
+   "14",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The penalty is weighted by the miss rate and added to the hit time.",
   "topic_tag": "average access time"
  },
@@ -4678,12 +4678,12 @@
   "difficulty": "medium",
   "question": "A direct mapped cache has 256 lines. How many index bits does it need?",
   "options": [
-   "8",
    "12",
    "10",
-   "16"
+   "16",
+   "8"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The index must name every line, which is the logarithm of the line count.",
   "topic_tag": "cache addressing"
  },
@@ -4694,12 +4694,12 @@
   "difficulty": "medium",
   "question": "With 512 lines in a direct mapped cache, how wide is the index field?",
   "options": [
-   "9",
-   "10",
+   "3",
    "8",
-   "11"
+   "9",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The index must name every line, which is the logarithm of the line count.",
   "topic_tag": "cache addressing"
  },
@@ -4710,12 +4710,12 @@
   "difficulty": "medium",
   "question": "A direct mapped cache of 256 lines is fully searched on a miss. How many lines does a set associative cache of the same size with four ways compare?",
   "options": [
-   "1",
-   "64",
    "4",
-   "14"
+   "1",
+   "14",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Only the lines of the selected set are compared, and that set holds four ways.",
   "topic_tag": "associativity"
  },
@@ -4728,7 +4728,7 @@
   "options": [
    "8",
    "4",
-   "14",
+   "2",
    "1"
   ],
   "answer_index": 1,
@@ -4742,12 +4742,12 @@
   "difficulty": "hard",
   "question": "A two level cache has a first level hit time of 3 cycles with a 15 cycle miss penalty, and the second level adds 50 cycles with a 250 cycle memory penalty. Treating the first level miss rate as one in ten and the second level miss rate as one in twenty of those misses, what is the average access time in cycles?",
   "options": [
-   "16.25",
-   "2.875",
    "8.625",
-   "5.75"
+   "5.75",
+   "3",
+   "2.875"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each level charges its penalty weighted by the fraction of accesses that reach it.",
   "topic_tag": "average access time"
  },
@@ -4758,12 +4758,12 @@
   "difficulty": "hard",
   "question": "With first level hit time 2, first level penalty 8, second level cost 20 and memory penalty 100, what average access time results from a tenth miss rate and a twentieth second level miss rate?",
   "options": [
-   "13.3",
    "3.3",
    "1.65",
+   "2",
    "4.95"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Each level charges its penalty weighted by the fraction of accesses that reach it.",
   "topic_tag": "average access time"
  },
@@ -4775,11 +4775,11 @@
   "question": "A cache has 256 sets and is 4 way. How many lines does it hold?",
   "options": [
    "2048",
+   "1034",
    "1536",
-   "1024",
-   "1034"
+   "1024"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Each set holds one line per way.",
   "topic_tag": "cache layout"
  },
@@ -4793,7 +4793,7 @@
    "2048",
    "4096",
    "6144",
-   "8192"
+   "512"
   ],
   "answer_index": 1,
   "explanation": "Each set holds one line per way.",
@@ -4806,10 +4806,10 @@
   "difficulty": "easy",
   "question": "An instruction format gives 4 bits to the opcode. How many distinct operations can be encoded?",
   "options": [
-   "32",
-   "16",
    "17",
-   "15"
+   "16",
+   "15",
+   "4"
   ],
   "answer_index": 1,
   "explanation": "Every bit pattern of the field is one opcode.",
@@ -4822,12 +4822,12 @@
   "difficulty": "easy",
   "question": "With a 6-bit opcode field, how many opcodes are available?",
   "options": [
-   "64",
-   "32",
+   "6",
    "12",
-   "128"
+   "32",
+   "64"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Every bit pattern of the field is one opcode.",
   "topic_tag": "instruction encoding"
  },
@@ -4839,11 +4839,11 @@
   "question": "A register field is 3 bits wide. How many registers can it name?",
   "options": [
    "16",
-   "8",
    "12",
+   "8",
    "10"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The field must name each register with a unique pattern.",
   "topic_tag": "instruction encoding"
  },
@@ -4857,7 +4857,7 @@
    "15",
    "16",
    "17",
-   "32"
+   "4"
   ],
   "answer_index": 1,
   "explanation": "The field must name each register with a unique pattern.",
@@ -4870,12 +4870,12 @@
   "difficulty": "easy",
   "question": "An immediate field holds 8 bits in two's complement. What is its largest positive value?",
   "options": [
+   "8",
    "254",
-   "63.5",
-   "255",
-   "127"
+   "127",
+   "63.5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "One pattern is used for zero and half of the rest are negative.",
   "topic_tag": "immediate values"
  },
@@ -4886,12 +4886,12 @@
   "difficulty": "easy",
   "question": "With a signed 12 bit immediate, what is the maximum value it can carry?",
   "options": [
-   "2048",
    "4094",
-   "4095",
-   "2047"
+   "2047",
+   "2048",
+   "4095"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "One pattern is used for zero and half of the rest are negative.",
   "topic_tag": "immediate values"
  },
@@ -4904,8 +4904,8 @@
   "options": [
    "2",
    "12",
-   "4",
-   "1"
+   "1",
+   "4"
   ],
   "answer_index": 0,
   "explanation": "Any of the registers can be the source.",
@@ -4918,12 +4918,12 @@
   "difficulty": "easy",
   "question": "With 4 registers available as a source operand, how many choices exist?",
   "options": [
-   "4",
+   "2",
    "14",
-   "16",
+   "4",
    "3"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Any of the registers can be the source.",
   "topic_tag": "instruction encoding"
  },
@@ -4935,8 +4935,8 @@
   "question": "An instruction is 4 bytes long and the program counter points at its start. By how much does the counter advance?",
   "options": [
    "4",
+   "3",
    "2",
-   "14",
    "1"
   ],
   "answer_index": 0,
@@ -4950,12 +4950,12 @@
   "difficulty": "easy",
   "question": "After fetching an 8 byte instruction, how far does the program counter move?",
   "options": [
-   "10",
    "8",
-   "1",
-   "16"
+   "10",
+   "4",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The counter advances by the length of the fetched instruction.",
   "topic_tag": "program counter"
  },
@@ -4966,12 +4966,12 @@
   "difficulty": "easy",
   "question": "After fetching a 16 byte instruction, how far does the program counter move?",
   "options": [
+   "15",
    "16",
    "17",
-   "32",
-   "15"
+   "8"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The counter advances by the length of the fetched instruction.",
   "topic_tag": "program counter"
  },
@@ -4982,12 +4982,12 @@
   "difficulty": "medium",
   "question": "A load uses base register value 1000 with displacement 24. What address is read?",
   "options": [
-   "1024",
    "1000",
-   "2048",
-   "2024"
+   "2024",
+   "24",
+   "1024"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The displacement is added to the base register value.",
   "topic_tag": "addressing modes"
  },
@@ -4998,7 +4998,7 @@
   "difficulty": "medium",
   "question": "With a base of 2000 and a displacement of 36, what effective address results?",
   "options": [
-   "4072",
+   "36",
    "2000",
    "4036",
    "2036"
@@ -5014,12 +5014,12 @@
   "difficulty": "medium",
   "question": "An immediate field holds 8 bits unsigned. What is the largest value it can represent?",
   "options": [
-   "65535",
+   "8",
    "128",
-   "127",
-   "255"
+   "255",
+   "127"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "All patterns count as positive values in an unsigned field.",
   "topic_tag": "immediate values"
  },
@@ -5030,12 +5030,12 @@
   "difficulty": "medium",
   "question": "With 16 unsigned immediate bits, what is the top value?",
   "options": [
+   "65535",
    "32768",
    "3.277e4",
-   "131070",
-   "65535"
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "All patterns count as positive values in an unsigned field.",
   "topic_tag": "immediate values"
  },
@@ -5046,10 +5046,10 @@
   "difficulty": "medium",
   "question": "An instruction set has 4 distinct operations and each needs a unique opcode. How many opcode bits are required at minimum?",
   "options": [
-   "12",
-   "2",
    "3",
-   "4"
+   "2",
+   "4",
+   "12"
   ],
   "answer_index": 1,
   "explanation": "The field must cover at least the number of operations.",
@@ -5062,12 +5062,12 @@
   "difficulty": "medium",
   "question": "To encode 5 operations, what is the smallest opcode width?",
   "options": [
-   "5",
-   "13",
    "3",
-   "4"
+   "4",
+   "5",
+   "13"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The field must cover at least the number of operations.",
   "topic_tag": "instruction encoding"
  },
@@ -5078,10 +5078,10 @@
   "difficulty": "medium",
   "question": "A memory is byte addressed and an instruction is 4 bits long. How many bytes does it occupy?",
   "options": [
-   "10",
+   "2",
    "0",
    "1",
-   "2"
+   "10"
   ],
   "answer_index": 1,
   "explanation": "Eight bits fill one byte.",
@@ -5094,12 +5094,12 @@
   "difficulty": "medium",
   "question": "For an instruction of 8 bits in a byte addressed memory, how many bytes are fetched?",
   "options": [
-   "8",
    "11",
    "1",
-   "0"
+   "0",
+   "8"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Eight bits fill one byte.",
   "topic_tag": "instruction encoding"
  },
@@ -5110,12 +5110,12 @@
   "difficulty": "medium",
   "question": "A register indirect operand points at memory and the register holds 4 as a byte address. How many memory reads does the instruction need before the operand arrives?",
   "options": [
-   "11",
    "1",
    "2",
+   "11",
    "0"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One read at the address held in the register fetches the operand.",
   "topic_tag": "addressing modes"
  },
@@ -5126,12 +5126,12 @@
   "difficulty": "medium",
   "question": "How many memory accesses does a register indirect read take with the address 6 in the register?",
   "options": [
+   "0",
    "2",
    "1",
-   "11",
-   "0"
+   "11"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "One read at the address held in the register fetches the operand.",
   "topic_tag": "addressing modes"
  },
@@ -5142,12 +5142,12 @@
   "difficulty": "hard",
   "question": "A stack machine pops one operand and pushes one result per operation. For 4 operations on a stack of depth two, how many stack accesses happen?",
   "options": [
-   "16",
-   "12",
    "13",
-   "24"
+   "24",
+   "16",
+   "12"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Every operation reads two operands and writes one result.",
   "topic_tag": "stack machines"
  },
@@ -5158,12 +5158,12 @@
   "difficulty": "hard",
   "question": "With 8 stack operations each popping two and pushing one, how many stack accesses occur?",
   "options": [
+   "32",
    "24",
    "16",
-   "32",
-   "48"
+   "8"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Every operation reads two operands and writes one result.",
   "topic_tag": "stack machines"
  },
@@ -5174,12 +5174,12 @@
   "difficulty": "hard",
   "question": "A conditional branch stores a signed offset in 8 bits and the counter already advanced past the instruction. What is the largest forward jump in bytes?",
   "options": [
-   "254",
-   "255",
    "127",
-   "63.5"
+   "63.5",
+   "254",
+   "8"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The signed range gives half of the patterns to positive offsets, minus zero.",
   "topic_tag": "branch encoding"
  },
@@ -5206,12 +5206,12 @@
   "difficulty": "hard",
   "question": "A load instruction uses base plus index addressing with both registers set. How many address additions happen before the memory read?",
   "options": [
+   "1",
    "0",
    "11",
-   "2",
-   "1"
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The effective address is one addition of the two registers.",
   "topic_tag": "addressing modes"
  },
@@ -5222,12 +5222,12 @@
   "difficulty": "hard",
   "question": "For base plus index addressing over 6 operands, how many additions does the address unit perform per instruction?",
   "options": [
-   "1",
    "0",
-   "2",
-   "11"
+   "1",
+   "11",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The effective address is one addition of the two registers.",
   "topic_tag": "addressing modes"
  },
@@ -5238,12 +5238,12 @@
   "difficulty": "easy",
   "question": "An instruction format gives 8 bits to the opcode. How many distinct operations can be encoded?",
   "options": [
-   "266",
-   "128",
    "256",
-   "512"
+   "8",
+   "266",
+   "128"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Every bit pattern of the field is one opcode.",
   "topic_tag": "instruction encoding"
  },
@@ -5254,12 +5254,12 @@
   "difficulty": "easy",
   "question": "With a 10-bit opcode field, how many opcodes are available?",
   "options": [
-   "1536",
+   "1024",
+   "10",
    "512",
-   "2048",
-   "1024"
+   "1536"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Every bit pattern of the field is one opcode.",
   "topic_tag": "instruction encoding"
  },
@@ -5270,12 +5270,12 @@
   "difficulty": "easy",
   "question": "A register field is 5 bits wide. How many registers can it name?",
   "options": [
-   "25",
    "10",
-   "32",
-   "64"
+   "25",
+   "5",
+   "32"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The field must name each register with a unique pattern.",
   "topic_tag": "instruction encoding"
  },
@@ -5286,12 +5286,12 @@
   "difficulty": "easy",
   "question": "With 6 bits for a register number, how many registers are addressable?",
   "options": [
-   "12",
-   "128",
    "36",
-   "64"
+   "64",
+   "6",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The field must name each register with a unique pattern.",
   "topic_tag": "instruction encoding"
  },
@@ -5318,9 +5318,9 @@
   "difficulty": "easy",
   "question": "With a signed 32 bit immediate, what is the maximum value it can carry?",
   "options": [
+   "2147483648",
    "4294967294",
    "4294967295",
-   "2147483648",
    "2147483647"
   ],
   "answer_index": 3,
@@ -5334,12 +5334,12 @@
   "difficulty": "easy",
   "question": "A machine has 8 general purpose registers and the instruction names one source. How many different sources can appear?",
   "options": [
-   "10",
-   "16",
    "8",
-   "64"
+   "64",
+   "16",
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Any of the registers can be the source.",
   "topic_tag": "instruction encoding"
  },
@@ -5350,12 +5350,12 @@
   "difficulty": "easy",
   "question": "With 16 registers available as a source operand, how many choices exist?",
   "options": [
-   "256",
-   "15",
+   "8",
    "32",
-   "16"
+   "16",
+   "15"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Any of the registers can be the source.",
   "topic_tag": "instruction encoding"
  },
@@ -5366,12 +5366,12 @@
   "difficulty": "easy",
   "question": "An instruction is 12 bytes long and the program counter points at its start. By how much does the counter advance?",
   "options": [
-   "12",
+   "6",
    "11",
-   "13",
-   "24"
+   "12",
+   "13"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The counter advances by the length of the fetched instruction.",
   "topic_tag": "program counter"
  },
@@ -5382,12 +5382,12 @@
   "difficulty": "medium",
   "question": "A load uses base register value 1500 with displacement 12. What address is read?",
   "options": [
-   "3024",
-   "1500",
    "1512",
-   "3012"
+   "3012",
+   "1500",
+   "12"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The displacement is added to the base register value.",
   "topic_tag": "addressing modes"
  },
@@ -5398,12 +5398,12 @@
   "difficulty": "medium",
   "question": "With a base of 3000 and a displacement of 48, what effective address results?",
   "options": [
-   "6096",
-   "3048",
    "6048",
+   "48",
+   "3048",
    "3000"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The displacement is added to the base register value.",
   "topic_tag": "addressing modes"
  },
@@ -5416,8 +5416,8 @@
   "options": [
    "4294967295",
    "2.147e9",
-   "8589934590",
-   "2147483648"
+   "2147483648",
+   "32"
   ],
   "answer_index": 0,
   "explanation": "All patterns count as positive values in an unsigned field.",
@@ -5430,12 +5430,12 @@
   "difficulty": "medium",
   "question": "With 64 unsigned immediate bits, what is the top value?",
   "options": [
+   "64",
    "18446744073709551615",
    "18446744073709551616",
-   "9223372036854775808",
-   "3.689e19"
+   "9223372036854775808"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "All patterns count as positive values in an unsigned field.",
   "topic_tag": "immediate values"
  },
@@ -5446,10 +5446,10 @@
   "difficulty": "medium",
   "question": "An instruction set has 6 distinct operations and each needs a unique opcode. How many opcode bits are required at minimum?",
   "options": [
-   "13",
+   "6",
    "3",
-   "4",
-   "6"
+   "13",
+   "4"
   ],
   "answer_index": 1,
   "explanation": "The field must cover at least the number of operations.",
@@ -5462,12 +5462,12 @@
   "difficulty": "medium",
   "question": "To encode 7 operations, what is the smallest opcode width?",
   "options": [
-   "13",
    "4",
-   "3",
-   "7"
+   "7",
+   "13",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The field must cover at least the number of operations.",
   "topic_tag": "instruction encoding"
  },
@@ -5478,12 +5478,12 @@
   "difficulty": "medium",
   "question": "A memory is byte addressed and an instruction is 16 bits long. How many bytes does it occupy?",
   "options": [
+   "4",
    "2",
    "16",
-   "12",
-   "4"
+   "12"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Eight bits fill one byte.",
   "topic_tag": "instruction encoding"
  },
@@ -5494,12 +5494,12 @@
   "difficulty": "medium",
   "question": "For an instruction of 32 bits in a byte addressed memory, how many bytes are fetched?",
   "options": [
-   "14",
-   "4",
+   "32",
    "8",
-   "32"
+   "14",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Eight bits fill one byte.",
   "topic_tag": "instruction encoding"
  },
@@ -5510,12 +5510,12 @@
   "difficulty": "medium",
   "question": "A register indirect operand points at memory and the register holds 8 as a byte address. How many memory reads does the instruction need before the operand arrives?",
   "options": [
-   "0",
-   "11",
    "1",
-   "2"
+   "0",
+   "2",
+   "11"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "One read at the address held in the register fetches the operand.",
   "topic_tag": "addressing modes"
  },
@@ -5526,12 +5526,12 @@
   "difficulty": "medium",
   "question": "How many memory accesses does a register indirect read take with the address 10 in the register?",
   "options": [
-   "11",
    "0",
-   "1",
-   "10"
+   "10",
+   "11",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "One read at the address held in the register fetches the operand.",
   "topic_tag": "addressing modes"
  },
@@ -5542,12 +5542,12 @@
   "difficulty": "hard",
   "question": "A stack machine pops one operand and pushes one result per operation. For 12 operations on a stack of depth two, how many stack accesses happen?",
   "options": [
-   "48",
+   "18",
    "12",
-   "36",
-   "24"
+   "24",
+   "36"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Every operation reads two operands and writes one result.",
   "topic_tag": "stack machines"
  },
@@ -5558,12 +5558,12 @@
   "difficulty": "hard",
   "question": "With 16 stack operations each popping two and pushing one, how many stack accesses occur?",
   "options": [
-   "64",
-   "16",
+   "24",
    "32",
-   "48"
+   "48",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Every operation reads two operands and writes one result.",
   "topic_tag": "stack machines"
  },
@@ -5575,11 +5575,11 @@
   "question": "A conditional branch stores a signed offset in 16 bits and the counter already advanced past the instruction. What is the largest forward jump in bytes?",
   "options": [
    "32768",
-   "32767",
+   "65535",
    "65534",
-   "65535"
+   "32767"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The signed range gives half of the patterns to positive offsets, minus zero.",
   "topic_tag": "branch encoding"
  },
@@ -5591,9 +5591,9 @@
   "question": "With a signed 24 bit branch offset, how far forward can the branch reach?",
   "options": [
    "16777215",
-   "8388608",
+   "16777214",
    "8388607",
-   "16777214"
+   "8388608"
   ],
   "answer_index": 2,
   "explanation": "The signed range gives half of the patterns to positive offsets, minus zero.",
@@ -5606,12 +5606,12 @@
   "difficulty": "easy",
   "question": "A single cycle datapath executes one instruction in how many cycles when the program has 4 instructions?",
   "options": [
-   "4",
    "11",
-   "0",
-   "1"
+   "4",
+   "1",
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Every instruction completes in one clock in a single cycle design.",
   "topic_tag": "single cycle"
  },
@@ -5623,9 +5623,9 @@
   "question": "With a single cycle datapath and 8 instructions, how many cycles does each instruction take?",
   "options": [
    "1",
+   "8",
    "11",
-   "0",
-   "8"
+   "0"
   ],
   "answer_index": 0,
   "explanation": "Every instruction completes in one clock in a single cycle design.",
@@ -5638,10 +5638,10 @@
   "difficulty": "easy",
   "question": "An ALU supports 4 operations and needs a control field. How many bits are required at minimum?",
   "options": [
-   "12",
+   "4",
    "2",
    "3",
-   "4"
+   "12"
   ],
   "answer_index": 1,
   "explanation": "The field must name every operation with a unique code.",
@@ -5654,12 +5654,12 @@
   "difficulty": "easy",
   "question": "To select among 8 ALU operations, how wide must the control field be?",
   "options": [
-   "8",
-   "13",
    "4",
-   "3"
+   "13",
+   "3",
+   "8"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The field must name every operation with a unique code.",
   "topic_tag": "control unit"
  },
@@ -5670,9 +5670,9 @@
   "difficulty": "easy",
   "question": "A register file serves two reads and one write per cycle for 4 instructions. How many write ports are needed?",
   "options": [
-   "0",
-   "11",
    "2",
+   "11",
+   "0",
    "1"
   ],
   "answer_index": 3,
@@ -5686,12 +5686,12 @@
   "difficulty": "easy",
   "question": "With 8 instructions each writing a result, how many write ports does the register file need?",
   "options": [
-   "0",
-   "11",
+   "1",
    "2",
-   "1"
+   "0",
+   "11"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "One result is written per instruction per cycle.",
   "topic_tag": "datapath"
  },
@@ -5702,12 +5702,12 @@
   "difficulty": "easy",
   "question": "A control signal is asserted for 4 instructions that write back. How many instructions leave the register file unchanged?",
   "options": [
-   "1",
-   "0",
    "2",
-   "10"
+   "1",
+   "10",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The question counts only the instructions that write, so none are left out.",
   "topic_tag": "control unit"
  },
@@ -5719,11 +5719,11 @@
   "question": "If 8 of the instructions write back, how many do not?",
   "options": [
    "2",
-   "0",
    "1",
+   "0",
    "10"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The question counts only the instructions that write, so none are left out.",
   "topic_tag": "control unit"
  },
@@ -5734,12 +5734,12 @@
   "difficulty": "easy",
   "question": "A multicycle datapath uses 3 cycles for a load. How many cycles does it use for a register add?",
   "options": [
-   "2",
    "12",
-   "4",
-   "3"
+   "2",
+   "3",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The add skips the memory access step of the load.",
   "topic_tag": "multicycle"
  },
@@ -5750,10 +5750,10 @@
   "difficulty": "easy",
   "question": "In a datapath where a load takes 4 cycles, how many does a register add take?",
   "options": [
-   "13",
+   "5",
    "3",
    "4",
-   "5"
+   "13"
   ],
   "answer_index": 1,
   "explanation": "The add skips the memory access step of the load.",
@@ -5766,8 +5766,8 @@
   "difficulty": "medium",
   "question": "A multicycle datapath takes 4 cycles per load and four per arithmetic instruction. A program has ten loads and ten arithmetic instructions. How many cycles does it need?",
   "options": [
+   "4",
    "120",
-   "160",
    "40",
    "80"
   ],
@@ -5782,9 +5782,9 @@
   "difficulty": "medium",
   "question": "With 5 cycles per load and four per arithmetic op over ten of each, what is the cycle count?",
   "options": [
-   "100",
-   "135",
    "180",
+   "135",
+   "100",
    "90"
   ],
   "answer_index": 3,
@@ -5798,12 +5798,12 @@
   "difficulty": "medium",
   "question": "A single cycle datapath has a clock period set by its longest path of 4 nanoseconds. What is the clock rate in gigahertz?",
   "options": [
-   "0.375",
-   "1.25",
    "0.125",
-   "0.25"
+   "0.025",
+   "0.25",
+   "0.375"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The frequency is the reciprocal of the period.",
   "topic_tag": "single cycle"
  },
@@ -5814,12 +5814,12 @@
   "difficulty": "medium",
   "question": "With an 8 nanosecond critical path, what clock frequency does the design reach?",
   "options": [
+   "0.125",
    "0.1875",
-   "0.0625",
-   "1.125",
-   "0.125"
+   "0.0125",
+   "0.0625"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The frequency is the reciprocal of the period.",
   "topic_tag": "single cycle"
  },
@@ -5830,8 +5830,8 @@
   "difficulty": "medium",
   "question": "With a 32 nanosecond critical path, what clock frequency does the design reach?",
   "options": [
-   "0.0625",
    "0.01562",
+   "0.0156",
    "0.03125",
    "0.04688"
   ],
@@ -5846,12 +5846,12 @@
   "difficulty": "medium",
   "question": "A multicycle control unit walks 4 states per instruction. How many states are needed to run two instructions back to back?",
   "options": [
-   "16",
-   "10",
    "8",
-   "12"
+   "16",
+   "12",
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Each instruction repeats the full state sequence.",
   "topic_tag": "multicycle"
  },
@@ -5879,7 +5879,7 @@
   "question": "A control unit decodes 4 opcode bits into one hot signals. How many control lines does it drive at most?",
   "options": [
    "17",
-   "32",
+   "4",
    "16",
    "15"
   ],
@@ -5894,12 +5894,12 @@
   "difficulty": "medium",
   "question": "With 8 opcode bits decoded one hot, how many lines can be asserted?",
   "options": [
-   "128",
-   "512",
    "256",
+   "128",
+   "8",
    "266"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "One hot decoding produces a line per opcode pattern.",
   "topic_tag": "control unit"
  },
@@ -5910,12 +5910,12 @@
   "difficulty": "medium",
   "question": "An ALU operation takes 4 nanoseconds and the register file adds five more. What is the critical path of a single cycle design?",
   "options": [
+   "20",
    "9",
    "10",
-   "20",
    "18"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The stages on the longest path add up.",
   "topic_tag": "single cycle"
  },
@@ -5943,11 +5943,11 @@
   "question": "A single cycle design is split into 2 pipeline style stages that each cost one fifth of the original path. How much faster does the clock become?",
   "options": [
    "1",
+   "4",
    "12",
-   "2",
-   "4"
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The clock period shrinks to one stage, so the rate rises by the stage count.",
   "topic_tag": "single cycle"
  },
@@ -5958,10 +5958,10 @@
   "difficulty": "hard",
   "question": "Splitting the datapath into 3 equal stages improves the clock rate by what factor?",
   "options": [
-   "6",
-   "3",
    "2",
-   "13"
+   "3",
+   "6",
+   "1"
   ],
   "answer_index": 1,
   "explanation": "The clock period shrinks to one stage, so the rate rises by the stage count.",
@@ -5975,11 +5975,11 @@
   "question": "A multicycle machine spends 4 cycles on a load and three on a branch. A program has four loads and six branches. What is the average cycles per instruction?",
   "options": [
    "8.5",
-   "13.4",
    "3.4",
-   "5.667"
+   "5.667",
+   "13.4"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The total cycles divide by the instruction count.",
   "topic_tag": "performance"
  },
@@ -5991,11 +5991,11 @@
   "question": "With 6 cycles for loads and three for branches over four loads and six branches, what is the CPI?",
   "options": [
    "10.5",
+   "8.4",
    "14.2",
-   "4.2",
-   "8.4"
+   "4.2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The total cycles divide by the instruction count.",
   "topic_tag": "performance"
  },
@@ -6006,12 +6006,12 @@
   "difficulty": "hard",
   "question": "A datapath has 4 control signals and the control unit is stored as a table of words. How many bits does each word need?",
   "options": [
-   "2",
-   "16",
    "4",
-   "14"
+   "14",
+   "2",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "One bit per control line fills the word.",
   "topic_tag": "control unit"
  },
@@ -6023,11 +6023,11 @@
   "question": "With 8 control signals in a microprogrammed unit, how wide is each control word?",
   "options": [
    "12",
-   "16",
    "8",
-   "10"
+   "10",
+   "16"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "One bit per control line fills the word.",
   "topic_tag": "control unit"
  },
@@ -6039,11 +6039,11 @@
   "question": "A single cycle datapath executes one instruction in how many cycles when the program has 16 instructions?",
   "options": [
    "11",
-   "1",
+   "16",
    "0",
-   "16"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Every instruction completes in one clock in a single cycle design.",
   "topic_tag": "single cycle"
  },
@@ -6086,10 +6086,10 @@
   "difficulty": "easy",
   "question": "To select among 32 ALU operations, how wide must the control field be?",
   "options": [
-   "10",
+   "32",
    "5",
    "15",
-   "32"
+   "10"
   ],
   "answer_index": 1,
   "explanation": "The field must name every operation with a unique code.",
@@ -6102,12 +6102,12 @@
   "difficulty": "easy",
   "question": "A register file serves two reads and one write per cycle for 16 instructions. How many write ports are needed?",
   "options": [
-   "16",
-   "1",
    "0",
-   "11"
+   "11",
+   "16",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "One result is written per instruction per cycle.",
   "topic_tag": "datapath"
  },
@@ -6118,12 +6118,12 @@
   "difficulty": "easy",
   "question": "With 32 instructions each writing a result, how many write ports does the register file need?",
   "options": [
-   "2",
-   "1",
    "11",
-   "0"
+   "0",
+   "1",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "One result is written per instruction per cycle.",
   "topic_tag": "datapath"
  },
@@ -6135,11 +6135,11 @@
   "question": "A control signal is asserted for 16 instructions that write back. How many instructions leave the register file unchanged?",
   "options": [
    "1",
-   "0",
    "16",
+   "0",
    "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The question counts only the instructions that write, so none are left out.",
   "topic_tag": "control unit"
  },
@@ -6151,9 +6151,9 @@
   "question": "If 32 of the instructions write back, how many do not?",
   "options": [
    "0",
-   "32",
    "16",
-   "1"
+   "1",
+   "32"
   ],
   "answer_index": 0,
   "explanation": "The question counts only the instructions that write, so none are left out.",
@@ -6166,12 +6166,12 @@
   "difficulty": "easy",
   "question": "A multicycle datapath uses 5 cycles for a load. How many cycles does it use for a register add?",
   "options": [
-   "5",
-   "14",
+   "2",
    "4",
-   "6"
+   "3",
+   "5"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The add skips the memory access step of the load.",
   "topic_tag": "multicycle"
  },
@@ -6182,12 +6182,12 @@
   "difficulty": "easy",
   "question": "In a datapath where a load takes 6 cycles, how many does a register add take?",
   "options": [
-   "0",
    "5",
-   "15",
-   "10"
+   "4",
+   "10",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The add skips the memory access step of the load.",
   "topic_tag": "multicycle"
  },
@@ -6199,9 +6199,9 @@
   "question": "A multicycle datapath takes 6 cycles per load and four per arithmetic instruction. A program has ten loads and ten arithmetic instructions. How many cycles does it need?",
   "options": [
    "120",
-   "200",
+   "50",
    "100",
-   "150"
+   "6"
   ],
   "answer_index": 2,
   "explanation": "Each instruction class contributes its own cycle count.",
@@ -6215,9 +6215,9 @@
   "question": "With 8 cycles per load and four per arithmetic op over ten of each, what is the cycle count?",
   "options": [
    "120",
-   "240",
-   "160",
-   "180"
+   "60",
+   "8",
+   "160"
   ],
   "answer_index": 0,
   "explanation": "Each instruction class contributes its own cycle count.",
@@ -6230,7 +6230,7 @@
   "difficulty": "medium",
   "question": "A single cycle datapath has a clock period set by its longest path of 16 nanoseconds. What is the clock rate in gigahertz?",
   "options": [
-   "0.125",
+   "0.0063",
    "0.09375",
    "0.0625",
    "0.03125"
@@ -6246,12 +6246,12 @@
   "difficulty": "medium",
   "question": "A multicycle control unit walks 6 states per instruction. How many states are needed to run two instructions back to back?",
   "options": [
-   "12",
    "13",
-   "24",
-   "11"
+   "11",
+   "12",
+   "6"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Each instruction repeats the full state sequence.",
   "topic_tag": "multicycle"
  },
@@ -6262,12 +6262,12 @@
   "difficulty": "medium",
   "question": "With 8 states per instruction, how many state steps do two instructions take?",
   "options": [
+   "16",
    "15",
-   "32",
-   "17",
-   "16"
+   "8",
+   "17"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each instruction repeats the full state sequence.",
   "topic_tag": "multicycle"
  },
@@ -6278,12 +6278,12 @@
   "difficulty": "medium",
   "question": "A control unit decodes 12 opcode bits into one hot signals. How many control lines does it drive at most?",
   "options": [
-   "4096",
-   "4106",
+   "12",
    "2048",
-   "8192"
+   "4106",
+   "4096"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "One hot decoding produces a line per opcode pattern.",
   "topic_tag": "control unit"
  },
@@ -6294,12 +6294,12 @@
   "difficulty": "medium",
   "question": "With 16 opcode bits decoded one hot, how many lines can be asserted?",
   "options": [
-   "65536",
-   "131072",
    "65546",
+   "65536",
+   "16",
    "32768"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "One hot decoding produces a line per opcode pattern.",
   "topic_tag": "control unit"
  },
@@ -6310,12 +6310,12 @@
   "difficulty": "medium",
   "question": "An ALU operation takes 16 nanoseconds and the register file adds five more. What is the critical path of a single cycle design?",
   "options": [
+   "20",
+   "16",
    "42",
-   "80",
-   "21",
-   "16"
+   "21"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The stages on the longest path add up.",
   "topic_tag": "single cycle"
  },
@@ -6326,12 +6326,12 @@
   "difficulty": "medium",
   "question": "With 32 nanoseconds in the ALU and five in the register file, how long is the critical path?",
   "options": [
+   "37",
+   "36",
    "32",
-   "74",
-   "160",
-   "37"
+   "74"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The stages on the longest path add up.",
   "topic_tag": "single cycle"
  },
@@ -6342,12 +6342,12 @@
   "difficulty": "hard",
   "question": "A single cycle design is split into 4 pipeline style stages that each cost one fifth of the original path. How much faster does the clock become?",
   "options": [
+   "8",
+   "2",
    "4",
-   "3",
-   "14",
-   "8"
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The clock period shrinks to one stage, so the rate rises by the stage count.",
   "topic_tag": "single cycle"
  },
@@ -6358,12 +6358,12 @@
   "difficulty": "hard",
   "question": "Splitting the datapath into 5 equal stages improves the clock rate by what factor?",
   "options": [
-   "5",
    "0",
+   "4",
    "10",
-   "15"
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The clock period shrinks to one stage, so the rate rises by the stage count.",
   "topic_tag": "single cycle"
  },
@@ -6374,12 +6374,12 @@
   "difficulty": "hard",
   "question": "A multicycle machine spends 8 cycles on a load and three on a branch. A program has four loads and six branches. What is the average cycles per instruction?",
   "options": [
-   "5",
-   "15",
+   "4",
    "0",
+   "5",
    "10"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The total cycles divide by the instruction count.",
   "topic_tag": "performance"
  },
@@ -6390,12 +6390,12 @@
   "difficulty": "hard",
   "question": "With 10 cycles for loads and three for branches over four loads and six branches, what is the CPI?",
   "options": [
-   "15.8",
    "11.6",
-   "14.5",
-   "5.8"
+   "2.9",
+   "5.8",
+   "0.58"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The total cycles divide by the instruction count.",
   "topic_tag": "performance"
  },
@@ -6407,7 +6407,7 @@
   "question": "A pipeline has 4 stages and runs without stalls. How many cycles does one instruction take from start to finish?",
   "options": [
    "1",
-   "14",
+   "2",
    "4",
    "3"
   ],
@@ -6425,7 +6425,7 @@
    "10",
    "5",
    "0",
-   "15"
+   "4"
   ],
   "answer_index": 1,
   "explanation": "The instruction visits every stage once.",
@@ -6438,8 +6438,8 @@
   "difficulty": "easy",
   "question": "In an 8 stage pipeline, how long does a single instruction spend in the pipe?",
   "options": [
-   "12",
-   "16",
+   "7",
+   "4",
    "8",
    "10"
   ],
@@ -6457,7 +6457,7 @@
    "10",
    "14",
    "13",
-   "40"
+   "4"
   ],
   "answer_index": 2,
   "explanation": "The pipe fills once and then completes one instruction per cycle.",
@@ -6472,7 +6472,7 @@
   "options": [
    "48",
    "24",
-   "100",
+   "5",
    "20"
   ],
   "answer_index": 1,
@@ -6486,7 +6486,7 @@
   "difficulty": "easy",
   "question": "A pipeline has 4 stages. What is the ideal speedup over a single cycle machine?",
   "options": [
-   "14",
+   "2",
    "4",
    "3",
    "8"
@@ -6504,7 +6504,7 @@
   "options": [
    "5",
    "0",
-   "15",
+   "4",
    "10"
   ],
   "answer_index": 0,
@@ -6520,8 +6520,8 @@
   "options": [
    "8",
    "10",
-   "12",
-   "16"
+   "7",
+   "4"
   ],
   "answer_index": 0,
   "explanation": "One instruction finishes per cycle instead of one per stage set of cycles.",
@@ -6553,7 +6553,7 @@
    "3",
    "4",
    "1",
-   "14"
+   "2"
   ],
   "answer_index": 1,
   "explanation": "Each stage holds one instruction, so the pipe holds as many as it has stages.",
@@ -6566,8 +6566,8 @@
   "difficulty": "easy",
   "question": "A 4 stage pipeline has how many pipeline registers between stages?",
   "options": [
-   "5",
-   "13",
+   "1",
+   "2",
    "4",
    "3"
   ],
@@ -6583,8 +6583,8 @@
   "question": "How many register banks separate the 5 stages of a pipeline?",
   "options": [
    "4",
-   "6",
-   "14",
+   "3",
+   "2",
    "5"
   ],
   "answer_index": 0,
@@ -6599,7 +6599,7 @@
   "question": "A 5 stage pipeline runs 20 instructions with one stall cycle per instruction. How many cycles does it take?",
   "options": [
    "24",
-   "100",
+   "5",
    "44",
    "25"
   ],
@@ -6615,8 +6615,8 @@
   "question": "With 40 instructions, 5 stages and one stall each, what is the cycle count?",
   "options": [
    "126",
-   "200",
-   "168",
+   "40",
+   "5",
    "84"
   ],
   "answer_index": 3,
@@ -6631,9 +6631,9 @@
   "question": "A branch resolves after the 4 stage and the pipeline must flush the stages behind it. How many instructions are wasted per taken branch?",
   "options": [
    "4",
-   "5",
+   "1",
    "3",
-   "13"
+   "2"
   ],
   "answer_index": 2,
   "explanation": "The stages behind the branch are discarded, which is all but the branch itself.",
@@ -6646,8 +6646,8 @@
   "difficulty": "medium",
   "question": "With resolution in stage 5, how many instructions are flushed on a taken branch?",
   "options": [
-   "14",
-   "6",
+   "2",
+   "3",
    "4",
    "5"
   ],
@@ -6664,7 +6664,7 @@
   "options": [
    "1.03",
    "1.545",
-   "11.03",
+   "0.103",
    "0.515"
   ],
   "answer_index": 0,
@@ -6678,7 +6678,7 @@
   "difficulty": "medium",
   "question": "For 200 instructions in a 5 stage pipe, what CPI results?",
   "options": [
-   "11.02",
+   "0.102",
    "1.02",
    "2.04",
    "0.51"
@@ -6790,7 +6790,7 @@
   "difficulty": "hard",
   "question": "A 4 stage pipeline runs 50 instructions with 1 stall cycles per instruction. What is the achieved speedup over a single cycle machine that takes one cycle per instruction?",
   "options": [
-   "0.9709",
+   "0.0485",
    "0.4854",
    "0.2427",
    "0.9434"
@@ -6806,7 +6806,7 @@
   "difficulty": "hard",
   "question": "With 100 instructions, 4 stages and 1 stalls each, what speedup results?",
   "options": [
-   "0.9852",
+   "0.0493",
    "0.2463",
    "0.9709",
    "0.4926"
@@ -6823,7 +6823,7 @@
   "question": "A 4 stage pipeline takes a branch every 20 instructions and each taken branch costs 4 minus one wasted slots. What is the extra cycles per instruction from branches?",
   "options": [
    "0.075",
-   "0.225",
+   "0.015",
    "0.15",
    "0.05"
   ],
@@ -6841,7 +6841,7 @@
    "0.2",
    "0.05",
    "0.1",
-   "0.4"
+   "0.02"
   ],
   "answer_index": 0,
   "explanation": "The wasted slots per branch are spread over the instructions between branches.",
@@ -6886,7 +6886,7 @@
   "difficulty": "easy",
   "question": "A pipeline has 6 stages and runs without stalls. How many cycles does one instruction take from start to finish?",
   "options": [
-   "16",
+   "3",
    "12",
    "6",
    "1"
@@ -6902,7 +6902,7 @@
   "difficulty": "easy",
   "question": "A 4 stage pipeline executes 50 instructions with no stalls. How many cycles does the whole run take?",
   "options": [
-   "200",
+   "4",
    "50",
    "106",
    "53"
@@ -6920,7 +6920,7 @@
   "options": [
    "100",
    "208",
-   "500",
+   "5",
    "104"
   ],
   "answer_index": 3,
@@ -6937,7 +6937,7 @@
    "12",
    "6",
    "5",
-   "16"
+   "3"
   ],
   "answer_index": 1,
   "explanation": "One instruction finishes per cycle instead of one per stage set of cycles.",
@@ -6951,7 +6951,7 @@
   "question": "A pipeline has 5 stages and one instruction enters per cycle. How many instructions are in flight at most?",
   "options": [
    "0",
-   "15",
+   "4",
    "10",
    "5"
   ],
@@ -6968,7 +6968,7 @@
   "options": [
    "12",
    "1",
-   "16",
+   "3",
    "6"
   ],
   "answer_index": 3,
@@ -6983,7 +6983,7 @@
   "question": "A 6 stage pipeline has how many pipeline registers between stages?",
   "options": [
    "5",
-   "15",
+   "4",
    "10",
    "0"
   ],
@@ -7016,8 +7016,8 @@
   "options": [
    "125",
    "135",
-   "250",
-   "360"
+   "60",
+   "6"
   ],
   "answer_index": 0,
   "explanation": "Each instruction adds one idle cycle on top of the fill time.",
@@ -7030,9 +7030,9 @@
   "difficulty": "medium",
   "question": "With 80 instructions, 4 stages and one stall each, what is the cycle count?",
   "options": [
-   "320",
+   "4",
    "173",
-   "326",
+   "80",
    "163"
   ],
   "answer_index": 3,
@@ -7081,7 +7081,7 @@
    "1.008",
    "0.5038",
    "2.008",
-   "2.015"
+   "0.504"
   ],
   "answer_index": 0,
   "explanation": "The fill cycles are spread over the whole instruction stream.",
@@ -7097,7 +7097,7 @@
    "1.004",
    "2.004",
    "0.502",
-   "2.008"
+   "0.1004"
   ],
   "answer_index": 0,
   "explanation": "The fill cycles are spread over the whole instruction stream.",
@@ -7142,10 +7142,10 @@
   "difficulty": "hard",
   "question": "A 5 stage pipeline runs 100 instructions with 2 stall cycles per instruction. What is the achieved speedup over a single cycle machine that takes one cycle per instruction?",
   "options": [
-   "0.6579",
+   "0.0329",
    "0.3289",
    "0.3333",
-   "0.9615"
+   "0.1645"
   ],
   "answer_index": 1,
   "explanation": "The ideal speedup is reduced by fill time and by every stall cycle.",
@@ -7158,9 +7158,9 @@
   "difficulty": "hard",
   "question": "With 200 instructions, 5 stages and 2 stalls each, what speedup results?",
   "options": [
-   "0.9804",
+   "0.1656",
    "0.3333",
-   "0.6623",
+   "0.0331",
    "0.3311"
   ],
   "answer_index": 3,
@@ -7175,7 +7175,7 @@
   "question": "A 4 stage pipeline takes a branch every 40 instructions and each taken branch costs 4 minus one wasted slots. What is the extra cycles per instruction from branches?",
   "options": [
    "0.0375",
-   "0.1125",
+   "0.0075",
    "0.075",
    "0.025"
   ],
@@ -7190,7 +7190,7 @@
   "difficulty": "hard",
   "question": "With one branch per 30 instructions and 6 minus one flushed slots each, what CPI penalty appears?",
   "options": [
-   "0.3333",
+   "0.0833",
    "0.08333",
    "0.03333",
    "0.1667"
@@ -7207,11 +7207,11 @@
   "question": "A program runs 1000 instructions with a CPI of 2 and a 1 nanosecond clock. What is the execution time in nanoseconds?",
   "options": [
    "1000",
-   "4000",
+   "2000",
    "3000",
-   "2000"
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Instructions times cycles per instruction times the clock period gives the time.",
   "topic_tag": "cpu time"
  },
@@ -7223,11 +7223,11 @@
   "question": "With 2000 instructions, CPI 3 and a 1 nanosecond period, how long does the program take?",
   "options": [
    "2000",
+   "3000",
    "6000",
-   "12000",
-   "3000"
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Instructions times cycles per instruction times the clock period gives the time.",
   "topic_tag": "cpu time"
  },
@@ -7238,12 +7238,12 @@
   "difficulty": "easy",
   "question": "A processor runs at 1 gigahertz. How many cycles happen in one nanosecond?",
   "options": [
+   "1",
    "11",
    "0",
-   "2",
-   "1"
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "One gigahertz is one cycle per nanosecond.",
   "topic_tag": "clock rate"
  },
@@ -7254,10 +7254,10 @@
   "difficulty": "easy",
   "question": "At 2 gigahertz, how many clock cycles fit in a nanosecond?",
   "options": [
-   "12",
+   "1",
    "2",
    "4",
-   "1"
+   "12"
   ],
   "answer_index": 1,
   "explanation": "One gigahertz is one cycle per nanosecond.",
@@ -7270,12 +7270,12 @@
   "difficulty": "easy",
   "question": "One machine takes 2 seconds and another takes 1 second for the same program. What is the speedup of the second over the first?",
   "options": [
-   "12",
-   "0.5",
+   "0.2",
    "1",
-   "2"
+   "2",
+   "0.5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Speedup is the old time divided by the new time.",
   "topic_tag": "speedup"
  },
@@ -7286,12 +7286,12 @@
   "difficulty": "easy",
   "question": "With run times of 4 and 2 seconds, what speedup does the faster machine give?",
   "options": [
-   "12",
-   "8",
+   "2",
+   "1",
    "0.5",
-   "2"
+   "8"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Speedup is the old time divided by the new time.",
   "topic_tag": "speedup"
  },
@@ -7302,12 +7302,12 @@
   "difficulty": "easy",
   "question": "A processor executes 100 million instructions per second. How many millions of instructions does it complete in four seconds?",
   "options": [
+   "40",
    "400",
    "200",
-   "800",
    "100"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The rate multiplies by the elapsed seconds.",
   "topic_tag": "throughput"
  },
@@ -7318,12 +7318,12 @@
   "difficulty": "easy",
   "question": "At 200 million instructions per second, how many millions finish in four seconds?",
   "options": [
-   "1200",
-   "1600",
    "200",
-   "800"
+   "400",
+   "800",
+   "1200"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The rate multiplies by the elapsed seconds.",
   "topic_tag": "throughput"
  },
@@ -7334,12 +7334,12 @@
   "difficulty": "easy",
   "question": "A bus transfers 2 bytes per clock at one gigahertz. How many gigabytes per second does it carry?",
   "options": [
+   "2",
    "12",
    "1",
-   "4",
-   "2"
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "One gigatransfer per second of n bytes gives n gigabytes per second.",
   "topic_tag": "io bandwidth"
  },
@@ -7350,12 +7350,12 @@
   "difficulty": "easy",
   "question": "With 4 bytes per cycle at one gigahertz, what bandwidth results?",
   "options": [
-   "4",
    "2",
-   "14",
+   "3",
+   "4",
    "8"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "One gigatransfer per second of n bytes gives n gigabytes per second.",
   "topic_tag": "io bandwidth"
  },
@@ -7366,12 +7366,12 @@
   "difficulty": "medium",
   "question": "Half the instructions have a CPI of 2 and the other half have 3. What is the average CPI?",
   "options": [
-   "12.5",
    "2.5",
-   "1.25",
-   "3.75"
+   "3.75",
+   "2",
+   "1.25"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Equal shares make the average the midpoint of the two values.",
   "topic_tag": "cpi"
  },
@@ -7382,12 +7382,12 @@
   "difficulty": "medium",
   "question": "With two equal instruction classes of CPI 1 and 4, what is the overall CPI?",
   "options": [
+   "3.75",
+   "1",
    "2.5",
-   "12.5",
-   "1.25",
-   "3.75"
+   "1.25"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Equal shares make the average the midpoint of the two values.",
   "topic_tag": "cpi"
  },
@@ -7401,7 +7401,7 @@
    "0.3333",
    "0.6667",
    "1.333",
-   "2.667"
+   "0.6665"
   ],
   "answer_index": 2,
   "explanation": "Amdahl's law weights the improved part against the untouched part.",
@@ -7415,8 +7415,8 @@
   "question": "Speeding up half the program by a factor of 4 gives what total speedup?",
   "options": [
    "1.6",
-   "3.2",
-   "11.6",
+   "0.8",
+   "0.16",
    "2.5"
   ],
   "answer_index": 0,
@@ -7430,9 +7430,9 @@
   "difficulty": "medium",
   "question": "A machine runs at 2 gigahertz with a CPI of 2. How many million instructions per second does it complete?",
   "options": [
+   "2",
+   "500",
    "1500",
-   "4000",
-   "2000",
    "1000"
   ],
   "answer_index": 3,
@@ -7446,12 +7446,12 @@
   "difficulty": "medium",
   "question": "With a 2 gigahertz clock and CPI 3, what is the instruction rate in millions per second?",
   "options": [
-   "676.7",
    "333.3",
+   "666.7",
    "166.7",
-   "666.7"
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The instruction rate is the clock rate divided by the cycles per instruction.",
   "topic_tag": "throughput"
  },
@@ -7462,12 +7462,12 @@
   "difficulty": "medium",
   "question": "A program has 2 instruction classes with equal counts and CPIs of one up to 2. What is the average CPI?",
   "options": [
-   "11.5",
-   "1.5",
    "0.75",
-   "2.25"
+   "2.25",
+   "0.15",
+   "1.5"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The average of the numbers from one to n is the midpoint.",
   "topic_tag": "cpi"
  },
@@ -7479,9 +7479,9 @@
   "question": "With 3 equally frequent classes whose CPIs run from one to 3, what average CPI results?",
   "options": [
    "2",
-   "1.5",
    "1.333",
-   "12"
+   "1",
+   "1.5"
   ],
   "answer_index": 0,
   "explanation": "The average of the numbers from one to n is the midpoint.",
@@ -7494,12 +7494,12 @@
   "difficulty": "medium",
   "question": "A disk reads 100 megabytes per second. How long does a 2000 megabyte transfer take in seconds?",
   "options": [
-   "10",
    "30",
-   "20",
-   "40"
+   "2",
+   "10",
+   "20"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The size divides by the transfer rate.",
   "topic_tag": "io bandwidth"
  },
@@ -7510,12 +7510,12 @@
   "difficulty": "medium",
   "question": "At 200 megabytes per second, how many seconds does 2000 megabytes need?",
   "options": [
-   "20",
-   "12",
+   "1",
    "10",
+   "5",
    "11"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The size divides by the transfer rate.",
   "topic_tag": "io bandwidth"
  },
@@ -7526,12 +7526,12 @@
   "difficulty": "hard",
   "question": "A program runs 1000 million instructions at CPI 2 on a 2 gigahertz machine. What is the run time in milliseconds?",
   "options": [
+   "2",
    "1500",
-   "2000",
-   "1000",
-   "4000"
+   "500",
+   "1000"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Millions of instructions times CPI divided by gigahertz gives milliseconds.",
   "topic_tag": "cpu time"
  },
@@ -7542,12 +7542,12 @@
   "difficulty": "hard",
   "question": "With 2000 million instructions, CPI 3 and 2 gigahertz, how many milliseconds does the run take?",
   "options": [
+   "333.3",
+   "2000",
    "1500",
-   "3000",
-   "12000",
-   "333.3"
+   "3000"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Millions of instructions times CPI divided by gigahertz gives milliseconds.",
   "topic_tag": "cpu time"
  },
@@ -7558,12 +7558,12 @@
   "difficulty": "hard",
   "question": "A fraction of 50 percent of a program is improved by a factor of 2. What overall speedup results?",
   "options": [
-   "0.3333",
    "1.333",
-   "2.667",
+   "0.3333",
+   "0.6665",
    "0.6667"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Amdahl's law adds the untouched share to the improved share divided by the factor.",
   "topic_tag": "amdahl"
  },
@@ -7574,12 +7574,12 @@
   "difficulty": "hard",
   "question": "With 80 percent of the run made 4 times faster, what total speedup appears?",
   "options": [
-   "2.5",
    "3.75",
    "1.25",
-   "12.5"
+   "0.25",
+   "2.5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Amdahl's law adds the untouched share to the improved share divided by the factor.",
   "topic_tag": "amdahl"
  },
@@ -7590,12 +7590,12 @@
   "difficulty": "hard",
   "question": "Machine A runs at 1 gigahertz with CPI 4 and machine B runs at 2 gigahertz with CPI 2. How many times faster is B than A?",
   "options": [
-   "8",
+   "2",
+   "1",
    "4",
-   "14",
-   "2"
+   "8"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Instructions per second is clock rate divided by CPI, and the ratio of those rates is the speedup.",
   "topic_tag": "performance"
  },
@@ -7606,12 +7606,12 @@
   "difficulty": "hard",
   "question": "Comparing 2 gigahertz at CPI 3 against 3 gigahertz at CPI 2, what speedup does the second machine show?",
   "options": [
-   "12.25",
-   "1.125",
    "2.25",
-   "3.375"
+   "2",
+   "3.375",
+   "1.125"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Instructions per second is clock rate divided by CPI, and the ratio of those rates is the speedup.",
   "topic_tag": "performance"
  },
@@ -7625,7 +7625,7 @@
    "1000",
    "2000",
    "4000",
-   "8000"
+   "500"
   ],
   "answer_index": 2,
   "explanation": "Instructions times cycles per instruction times the clock period gives the time.",
@@ -7638,12 +7638,12 @@
   "difficulty": "easy",
   "question": "With 4000 instructions, CPI 2 and a 2 nanosecond period, how long does the program take?",
   "options": [
-   "32000",
-   "16010",
    "16000",
-   "24000"
+   "4000",
+   "16010",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Instructions times cycles per instruction times the clock period gives the time.",
   "topic_tag": "cpu time"
  },
@@ -7654,12 +7654,12 @@
   "difficulty": "easy",
   "question": "A processor runs at 4 gigahertz. How many cycles happen in one nanosecond?",
   "options": [
-   "8",
    "2",
-   "4",
-   "14"
+   "3",
+   "8",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "One gigahertz is one cycle per nanosecond.",
   "topic_tag": "clock rate"
  },
@@ -7670,12 +7670,12 @@
   "difficulty": "easy",
   "question": "At 8 gigahertz, how many clock cycles fit in a nanosecond?",
   "options": [
-   "8",
    "10",
-   "16",
-   "12"
+   "4",
+   "7",
+   "8"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "One gigahertz is one cycle per nanosecond.",
   "topic_tag": "clock rate"
  },
@@ -7686,12 +7686,12 @@
   "difficulty": "easy",
   "question": "One machine takes 3 seconds and another takes 1 second for the same program. What is the speedup of the second over the first?",
   "options": [
-   "3",
    "4.5",
-   "1.5",
-   "13"
+   "3",
+   "1",
+   "1.5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Speedup is the old time divided by the new time.",
   "topic_tag": "speedup"
  },
@@ -7702,12 +7702,12 @@
   "difficulty": "easy",
   "question": "With run times of 8 and 2 seconds, what speedup does the faster machine give?",
   "options": [
-   "0.25",
-   "14",
    "4",
-   "16"
+   "14",
+   "2",
+   "0.25"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Speedup is the old time divided by the new time.",
   "topic_tag": "speedup"
  },
@@ -7718,12 +7718,12 @@
   "difficulty": "easy",
   "question": "A processor executes 400 million instructions per second. How many millions of instructions does it complete in four seconds?",
   "options": [
+   "400",
+   "800",
    "1600",
-   "3200",
-   "1610",
-   "2400"
+   "1610"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The rate multiplies by the elapsed seconds.",
   "topic_tag": "throughput"
  },
@@ -7734,8 +7734,8 @@
   "difficulty": "easy",
   "question": "At 800 million instructions per second, how many millions finish in four seconds?",
   "options": [
-   "6400",
-   "4800",
+   "800",
+   "320",
    "3200",
    "1600"
   ],
@@ -7750,12 +7750,12 @@
   "difficulty": "easy",
   "question": "A bus transfers 8 bytes per clock at one gigahertz. How many gigabytes per second does it carry?",
   "options": [
-   "10",
    "8",
-   "16",
-   "12"
+   "7",
+   "4",
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "One gigatransfer per second of n bytes gives n gigabytes per second.",
   "topic_tag": "io bandwidth"
  },
@@ -7766,12 +7766,12 @@
   "difficulty": "easy",
   "question": "With 16 bytes per cycle at one gigahertz, what bandwidth results?",
   "options": [
-   "15",
    "17",
-   "16",
-   "32"
+   "32",
+   "15",
+   "16"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "One gigatransfer per second of n bytes gives n gigabytes per second.",
   "topic_tag": "io bandwidth"
  },
@@ -7782,9 +7782,9 @@
   "difficulty": "medium",
   "question": "Half the instructions have a CPI of 3 and the other half have 5. What is the average CPI?",
   "options": [
-   "15",
+   "2",
+   "3",
    "8",
-   "14",
    "4"
   ],
   "answer_index": 3,
@@ -7798,12 +7798,12 @@
   "difficulty": "medium",
   "question": "With two equal instruction classes of CPI 2 and 6, what is the overall CPI?",
   "options": [
-   "8",
+   "3",
+   "2",
    "4",
-   "14",
-   "12"
+   "8"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Equal shares make the average the midpoint of the two values.",
   "topic_tag": "cpi"
  },
@@ -7814,12 +7814,12 @@
   "difficulty": "medium",
   "question": "One part of a program is made 5 times faster and that part is half of the run time. What overall speedup results?",
   "options": [
+   "0.6667",
    "0.8333",
-   "1.667",
-   "3.333",
-   "0.6667"
+   "0.8335",
+   "1.667"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Amdahl's law weights the improved part against the untouched part.",
   "topic_tag": "amdahl"
  },
@@ -7830,12 +7830,12 @@
   "difficulty": "medium",
   "question": "Speeding up half the program by a factor of 10 gives what total speedup?",
   "options": [
-   "1.818",
-   "3.636",
+   "0.909",
    "0.9091",
+   "1.818",
    "0.8182"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Amdahl's law weights the improved part against the untouched part.",
   "topic_tag": "amdahl"
  },
@@ -7846,12 +7846,12 @@
   "difficulty": "medium",
   "question": "A machine runs at 4 gigahertz with a CPI of 2. How many million instructions per second does it complete?",
   "options": [
-   "1000",
-   "4000",
-   "8000",
-   "2000"
+   "4",
+   "2000",
+   "2",
+   "1000"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The instruction rate is the clock rate divided by the cycles per instruction.",
   "topic_tag": "throughput"
  },
@@ -7862,12 +7862,12 @@
   "difficulty": "medium",
   "question": "With a 4 gigahertz clock and CPI 4, what is the instruction rate in millions per second?",
   "options": [
-   "1000",
    "62.5",
-   "4000",
-   "16000"
+   "4",
+   "500",
+   "1000"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The instruction rate is the clock rate divided by the cycles per instruction.",
   "topic_tag": "throughput"
  },
@@ -7878,12 +7878,12 @@
   "difficulty": "medium",
   "question": "A program has 4 instruction classes with equal counts and CPIs of one up to 4. What is the average CPI?",
   "options": [
-   "12.5",
-   "1.25",
+   "1.5",
    "2.5",
-   "3.75"
+   "1.25",
+   "0.25"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The average of the numbers from one to n is the midpoint.",
   "topic_tag": "cpi"
  },
@@ -7895,9 +7895,9 @@
   "question": "With 6 equally frequent classes whose CPIs run from one to 6, what average CPI results?",
   "options": [
    "1.75",
-   "13.5",
+   "0.35",
    "3.5",
-   "5.25"
+   "2.5"
   ],
   "answer_index": 2,
   "explanation": "The average of the numbers from one to n is the midpoint.",
@@ -7926,12 +7926,12 @@
   "difficulty": "medium",
   "question": "At 500 megabytes per second, how many seconds does 2000 megabytes need?",
   "options": [
+   "2",
    "4",
    "0.25",
-   "14",
-   "2"
+   "0.4"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The size divides by the transfer rate.",
   "topic_tag": "io bandwidth"
  },
@@ -7942,9 +7942,9 @@
   "difficulty": "hard",
   "question": "A program runs 500 million instructions at CPI 4 on a 4 gigahertz machine. What is the run time in milliseconds?",
   "options": [
+   "250",
+   "4",
    "31.25",
-   "1000",
-   "8000",
    "500"
   ],
   "answer_index": 3,
@@ -7959,8 +7959,8 @@
   "question": "With 4000 million instructions, CPI 2 and 4 gigahertz, how many milliseconds does the run take?",
   "options": [
    "1000",
-   "32000",
-   "4000",
+   "4",
+   "2",
    "2000"
   ],
   "answer_index": 3,
@@ -7974,12 +7974,12 @@
   "difficulty": "hard",
   "question": "A fraction of 90 percent of a program is improved by a factor of 10. What overall speedup results?",
   "options": [
-   "5.263",
    "2.632",
-   "10.53",
-   "6.263"
+   "5.263",
+   "2.6315",
+   "0.5263"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Amdahl's law adds the untouched share to the improved share divided by the factor.",
   "topic_tag": "amdahl"
  },
@@ -7990,7 +7990,7 @@
   "difficulty": "hard",
   "question": "With 25 percent of the run made 2 times faster, what total speedup appears?",
   "options": [
-   "1.333",
+   "0.5715",
    "1.143",
    "0.5714",
    "0.1429"
