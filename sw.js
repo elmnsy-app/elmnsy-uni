@@ -3,7 +3,7 @@
    - بيتحقق من بصمة SHA-256 لكل ملف قبل تخزينه: أي ملف اتغيّر أو اتلعب فيه مش هيتخزن.
    - تحديث في الخلفية (stale-while-revalidate) + إعلان للصفحة إن فيه نسخة جديدة.
    © 2026 ELMNSY — كل الحقوق محفوظة */
-const VERSION = "elmnsy-uni-ad5b6d4909";
+const VERSION = "elmnsy-uni-f466318579";
 const META = "elmnsy-meta";
 async function readMeta() {
   try { const c = await caches.open(META); const r = await c.match("./meta.json"); return r ? await r.json() : {}; }

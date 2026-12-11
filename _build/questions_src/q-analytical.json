@@ -7400,7 +7400,7 @@
   "options": [
    "correct for background",
    "check the analyst's skill",
-   "raise the signal level",
+   "raise signal level",
    "measure the column length"
   ],
   "answer_index": 0,
@@ -7414,7 +7414,7 @@
   "difficulty": "easy",
   "question": "A control chart shows the:",
   "options": [
-   "number of samples",
+   "sample count",
    "length of the column",
    "structure of the molecule",
    "results over time"
@@ -7431,7 +7431,7 @@
   "question": "A point outside the action limit on a control chart means the:",
   "options": [
    "run rejected",
-   "run accepted",
+   "run passed",
    "mean has not moved",
    "chart is now void"
   ],
@@ -7449,7 +7449,7 @@
    "sum over the count",
    "taking the middle value",
    "counting the repeats",
-   "ranking the values"
+   "ranking values"
   ],
   "answer_index": 0,
   "explanation": "The mean is the sum divided by the count.",
@@ -7465,7 +7465,7 @@
    "a wide range",
    "a straight line",
    "an outlier",
-   "few values"
+   "few data"
   ],
   "answer_index": 2,
   "explanation": "Half the results lie on each side of the median.",
@@ -7606,7 +7606,7 @@
   "difficulty": "medium",
   "question": "System suitability is checked:",
   "options": [
-   "For new columns",
+   "New columns",
    "after full validation",
    "once in a validation cycle",
    "before each run"
@@ -7686,7 +7686,7 @@
   "difficulty": "medium",
   "question": "A significant F value in the F-test means the:",
   "options": [
-   "data is normal",
+   "normal data",
    "spread differs",
    "means are equal",
    "the slope is zero"
@@ -7799,7 +7799,7 @@
   "question": "A certified reference material provides:",
   "options": [
    "a cleaner blank",
-   "a faster run",
+   "faster run",
    "traceability",
    "a smaller sample"
   ],
@@ -7831,7 +7831,7 @@
   "question": "The standard addition method suits samples with:",
   "options": [
    "matrix effects",
-   "a simple blank",
+   "simple blank",
    "a very wide range",
    "a very high purity"
   ],
@@ -7910,7 +7910,7 @@
   "difficulty": "hard",
   "question": "Points drifting steadily upward on a control chart point to:",
   "options": [
-   "random bias",
+   "noise",
    "a slow bias",
    "a single outlier",
    "a wrong mean"

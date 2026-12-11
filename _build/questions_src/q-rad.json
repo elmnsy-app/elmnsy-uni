@@ -1622,7 +1622,7 @@
   "difficulty": "easy",
   "question": "Which of the following is the best example of Beam hardening?",
   "options": [
-   "A scan reconstructed into cross sections",
+   "A scan in cross sections",
    "Dark streaks between two dense areas",
    "A vessel becoming bright after an injection",
    "A number describing how dense a tissue is"
@@ -1654,7 +1654,7 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Beam hardening is INCORRECT?",
   "options": [
-   "Increase in mean beam energy as low energy photons are absorbed",
+   "Increase in mean beam energy",
    "The beam loses its soft photons in thick tissue so the remainder penetrates more",
    "A scale of attenuation relative to water",
    "The effect produces dark bands between dense structures, which is why correction algorithms are applied"
@@ -1847,7 +1847,7 @@
   "question": "Which of the following best describes Hounsfield unit?",
   "options": [
    "A scale of attenuation relative to water",
-   "Increased attenuation after intravenous contrast medium",
+   "Increased attenuation after contrast",
    "Cross-sectional imaging reconstructed from many projections",
    "Increase in mean beam energy as low energy photons are absorbed"
   ],
@@ -2008,7 +2008,7 @@
   "options": [
    "Cross-sectional imaging reconstructed from many projections",
    "Averaging of attenuation within a single voxel",
-   "Increased attenuation after intravenous contrast medium",
+   "Increased attenuation after contrast",
    "Increase in mean beam energy as low energy photons are absorbed"
   ],
   "answer_index": 1,
@@ -2136,7 +2136,7 @@
   "options": [
    "A higher pitch reduces exposure but can miss small lesions, which is why it is chosen per examination",
    "A larger movement leaves gaps in the beam coverage that must be interpolated",
-   "The distance the table moves per rotation relative to the beam width",
+   "The distance the table moves per rotation",
    "Acquisition of several slices at once with rows of detectors"
   ],
   "answer_index": 3,
@@ -2199,7 +2199,7 @@
   "question": "Which of the following mechanisms underlies Radiation exposure in computed tomography?",
   "options": [
    "A tube and detector rotate around the body and a computer reconstructs the attenuation of each point",
-   "Iodine attenuates radiation strongly and accumulates in vascular tissue",
+   "Iodine attenuates strongly in vessels",
    "Many projections are acquired around the body",
    "The beam loses its soft photons in thick tissue so the remainder penetrates more"
   ],
@@ -2297,7 +2297,7 @@
    "An appearance on the image produced by the reconstruction rather than by the body",
    "Streaks radiate from metal, which is why the beam is hardened and the angle adjusted",
    "Averaging of attenuation within a single voxel",
-   "Dense structures or movement cause errors in the calculated values"
+   "Dense structures cause errors in values"
   ],
   "answer_index": 2,
   "explanation": "The false statement describes Partial volume effect. Reconstruction artefact is defined as an appearance on the image produced by the reconstruction rather than by the body.",
@@ -6425,7 +6425,7 @@
    "An urgent brain scan before treatment is chosen",
    "A dense collection within the brain substance",
    "An outpouching filled with contrast",
-   "A bright patch appearing soon after an event"
+   "A bright patch soon after an event"
   ],
   "answer_index": 2,
   "explanation": "An outpouching filled with contrast is a classic example of Aneurysm on angiography.",
@@ -6615,7 +6615,7 @@
   "question": "Which of the following statements about Diffusion restriction in the brain is INCORRECT?",
   "options": [
    "Displacement of central brain structures to one side",
-   "Reduced water movement shown as a bright area on a specific sequence",
+   "Reduced water movement shown as brightness",
    "The change appears early, which is why it detects infarction before it is visible otherwise",
    "Cellular swelling restricts water movement in acutely injured tissue"
   ],
@@ -6646,7 +6646,7 @@
   "difficulty": "easy",
   "question": "Which of the following best describes Haemorrhage on brain imaging?",
   "options": [
-   "An abnormal outpouching of an artery shown by vessel imaging",
+   "An arterial outpouching shown by angiography",
    "Blood within the brain or its coverings shown on imaging",
    "Cross-sectional brain imaging used when a stroke is suspected",
    "Reduced water movement shown as a bright area on a specific sequence"
@@ -6678,7 +6678,7 @@
   "difficulty": "medium",
   "question": "Which mechanism is central to Haemorrhage on brain imaging?",
   "options": [
-   "Contrast fills the sac and shows its relation to the parent vessel",
+   "Contrast fills the sac and shows its neck",
    "Clotted blood attenuates strongly and appears dense on the scan",
    "The scan separates blood from brain and shows established infarction as low density",
    "Cellular swelling restricts water movement in acutely injured tissue"
@@ -6696,7 +6696,7 @@
   "options": [
    "The density fades with time, which is why timing affects the appearance",
    "Clotted blood attenuates strongly and appears dense on the scan",
-   "Blood within the brain or its coverings shown on imaging",
+   "Blood within the brain or its coverings",
    "An area of altered signal in the white matter"
   ],
   "answer_index": 3,
@@ -6727,7 +6727,7 @@
   "question": "Which statement correctly defines Hydrocephalus on imaging?",
   "options": [
    "Cross-sectional brain imaging used when a stroke is suspected",
-   "An abnormal outpouching of an artery shown by vessel imaging",
+   "An arterial outpouching on angiography",
    "Enlargement of the fluid spaces of the brain",
    "Reduced water movement shown as a bright area on a specific sequence"
   ],
@@ -6744,7 +6744,7 @@
   "options": [
    "Enlarged fluid spaces in the brain",
    "An urgent brain scan before treatment is chosen",
-   "An outpouching filled with contrast",
+   "An outpouching with contrast",
    "A bright patch appearing soon after an event"
   ],
   "answer_index": 0,
