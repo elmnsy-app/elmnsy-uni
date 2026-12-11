@@ -2582,7 +2582,7 @@
   "difficulty": "easy",
   "question": "Which of the following is a classic example of Corneal dystrophy?",
   "options": [
-   "A white scar on the cornea after an old injury",
+   "A white scar on the cornea after an old injury to the eye",
    "Bilateral cloudy patches in the cornea of a young person",
    "A scratch on the eye after a foreign body",
    "A pale ring around the edge of the cornea"
@@ -2598,7 +2598,7 @@
   "difficulty": "medium",
   "question": "Which of the following mechanisms best accounts for Corneal dystrophy?",
   "options": [
-   "Disorganised collagen or deposited material scatters light instead of transmitting it",
+   "Disorganised collagen or deposited material scatters light instead of transmitting it clearly",
    "Friction removes epithelial cells, exposing nerve endings",
    "An inherited defect leads to deposition of material or loss of normal stromal organisation",
    "Lipid deposits in the peripheral corneal stroma at the limbus"
@@ -2646,7 +2646,7 @@
   "difficulty": "easy",
   "question": "Which of the following best describes Corneal opacity?",
   "options": [
-   "A hereditary non-inflammatory disorder of the cornea",
+   "A hereditary non-inflammatory disorder of the cornea itself",
    "A superficial defect of the corneal epithelium",
    "Loss of corneal transparency from scarring or deposit",
    "A grey ring at the margin of the cornea"
@@ -2697,7 +2697,7 @@
    "Disorganised collagen or deposited material scatters light instead of transmitting it",
    "The cornea has no vessels, so the response appears as an opaque infiltrate rather than as redness of the tissue itself",
    "Loss of corneal transparency from scarring or deposit",
-   "The scarring is permanent because corneal collagen is not remodelled, which is why prevention of injury matters"
+   "The scarring is permanent because corneal collagen is not remodelled, which is why early prevention of injury matters"
   ],
   "answer_index": 1,
   "explanation": "The false statement describes Corneal ulcer. Corneal opacity is defined as loss of corneal transparency from scarring or deposit.",
@@ -2711,7 +2711,7 @@
   "question": "Which of the following statements about the importance of Corneal opacity is correct?",
   "options": [
    "It is a degenerative change rather than an inflammatory one, which is why it does not affect vision",
-   "It is bilateral and inherited, which is why it differs from the unilateral scarring of injury or infection",
+   "It is bilateral and inherited, which is why it differs from the unilateral scarring of injury or eye infection",
    "The scarring is permanent because corneal collagen is not remodelled, which is why prevention of injury matters",
    "The epithelium regrows quickly, which is why the pain is severe but the healing is usually complete"
   ],
@@ -2728,7 +2728,7 @@
   "options": [
    "A grey ring at the margin of the cornea",
    "A superficial defect of the corneal epithelium",
-   "A hereditary non-inflammatory disorder of the cornea",
+   "A hereditary non-inflammatory disorder of the cornea with stromal deposits",
    "A defect of the corneal epithelium with underlying stromal inflammation"
   ],
   "answer_index": 3,
@@ -2745,7 +2745,7 @@
    "A white spot on the cornea with pain and light sensitivity",
    "A scratch on the eye after a foreign body",
    "A pale ring around the edge of the cornea",
-   "Bilateral cloudy patches in the cornea of a young person"
+   "Bilateral cloudy patches in the cornea of a young person's eye"
   ],
   "answer_index": 0,
   "explanation": "A white spot on the cornea with pain and light sensitivity is a classic example of Corneal ulcer.",
