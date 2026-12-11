@@ -11,7 +11,7 @@
 """
 import os, json, glob, re, datetime, hashlib, unicodedata
 
-ROOT = "/tmp/b18"
+ROOT = "/downloads/elmnsy-uni"
 SRC = os.path.join(ROOT, "_build", "questions_src")
 OUT = os.path.join(ROOT, "questions")
 DIFF = {"easy": "e", "medium": "m", "hard": "h"}
