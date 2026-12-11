@@ -4038,7 +4038,7 @@
   "difficulty": "easy",
   "question": "What is a page fault?",
   "options": [
-   "a division by zero in the code",
+   "a division by zero somewhere in the code",
    "a write into a read only page",
    "a reference to a page not in memory",
    "a crash inside the page table"
@@ -4153,7 +4153,7 @@
    "segmentation",
    "paging with a TLB",
    "paging with frames",
-   "swapping to disk"
+   "swapping"
   ],
   "answer_index": 0,
   "explanation": "Segments are variable length, so they avoid internal fragmentation but create external.",
@@ -4246,7 +4246,7 @@
   "difficulty": "easy",
   "question": "Which table does the kernel keep to know which process owns each frame?",
   "options": [
-   "the TLB entries of the core",
+   "the TLB entries of the core itself",
    "the interrupt vector table",
    "the frame table of the kernel",
    "the per-process page table"
@@ -4280,7 +4280,7 @@
   "options": [
    "a bus error on the write",
    "a protection fault",
-   "a missing page fault",
+   "a page fault",
    "a TLB miss on the write"
   ],
   "answer_index": 1,
@@ -4297,7 +4297,7 @@
    "a page table for the whole process",
    "a TLB that covers all the pages",
    "one block big enough for the process",
-   "one frame per page, placed anywhere"
+   "one frame for each page, placed anywhere"
   ],
   "answer_index": 2,
   "explanation": "Contiguity is what creates external fragmentation.",
@@ -4839,7 +4839,7 @@
   "question": "Which replacement policy evicts the page that has gone unused for the longest time?",
   "options": [
    "least recently used",
-   "first in first out",
+   "first in first out queue",
    "most recently used",
    "random replacement"
   ],
@@ -4854,7 +4854,7 @@
   "difficulty": "easy",
   "question": "Which replacement policy evicts the page that entered memory first?",
   "options": [
-   "optimal replacement",
+   "optimal",
    "first in first out",
    "least recently used",
    "the working set policy"
@@ -4872,7 +4872,7 @@
   "options": [
    "the swap disk is completely full",
    "the system pages instead of working",
-   "the TLB is disabled by the kernel",
+   "the TLB is disabled by the kernel now",
    "the page table got corrupted"
   ],
   "answer_index": 1,
@@ -4920,7 +4920,7 @@
   "options": [
    "copying the saved register set",
    "copying pages neither process writes",
-   "copying the open file descriptors",
+   "copying the open file descriptors too",
    "copying the page table entries"
   ],
   "answer_index": 1,
@@ -4999,7 +4999,7 @@
   "question": "Which allocation policy lets a process take frames from any other process when it faults?",
   "options": [
    "global replacement",
-   "static allocation",
+   "static allocation policy",
    "equal allocation",
    "local replacement"
   ],
@@ -5113,7 +5113,7 @@
    "the page table entry for that page",
    "the interrupt vector of the CPU",
    "the boot sector of that disk",
-   "the stack of the running process"
+   "the stack of the running process now"
   ],
   "answer_index": 0,
   "explanation": "The entry gains the frame number and a set valid bit.",
@@ -5273,7 +5273,7 @@
    "a fault on nearly every reference",
    "faults only at the start up",
    "no change in the fault rate",
-   "no faults after the first pass"
+   "no faults after the first pass at all"
   ],
   "answer_index": 0,
   "explanation": "The loop is longer than the frames, so pages are evicted before they are needed again.",
@@ -5609,7 +5609,7 @@
    "the directory entry",
    "the inode of the file",
    "the file descriptor",
-   "the superblock table"
+   "the superblock table on disk"
   ],
   "answer_index": 1,
   "explanation": "Names live in directories, and each name points at an inode.",
@@ -5737,7 +5737,7 @@
    "the inode table of the system",
    "the per process descriptor table",
    "the frame table of the kernel",
-   "the system wide open file table"
+   "the system wide open file table now"
   ],
   "answer_index": 1,
   "explanation": "Each process holds its own array of descriptors pointing into the system table.",
@@ -5785,7 +5785,7 @@
    "a file descriptor",
    "a block number",
    "a path name",
-   "an inode number"
+   "an inode number on disk"
   ],
   "answer_index": 0,
   "explanation": "The descriptor indexes the process's open file table.",
@@ -5832,7 +5832,7 @@
   "options": [
    "one bit per block on disk",
    "a table of inodes for the disk",
-   "a copy of each directory",
+   "a directory copy",
    "a chain of free blocks"
   ],
   "answer_index": 3,
@@ -5849,7 +5849,7 @@
    "it has no effect on the waste",
    "it removes all fragmentation",
    "it wastes more in the last block",
-   "it reduces the inode count too"
+   "it reduces the inode count too much"
   ],
   "answer_index": 2,
   "explanation": "A partly filled larger block wastes more bytes.",
@@ -5913,7 +5913,7 @@
    "how many entries point at it",
    "how many processes have it open",
    "how many times it has been read",
-   "how many blocks the file uses"
+   "how many blocks it uses"
   ],
   "answer_index": 0,
   "explanation": "The count of names is separate from the count of open descriptors.",
