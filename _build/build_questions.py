@@ -16,7 +16,15 @@ SRC = os.path.join(ROOT, "_build", "questions_src")
 OUT = os.path.join(ROOT, "questions")
 DIFF = {"easy": "e", "medium": "m", "hard": "h"}
 ARABIC = re.compile(r"[\u0600-\u06FF]")
-FORCE = "--force" in sys.argv  # تجاوز بوابة الحشو مع تسجيل العدد
+FORCE = "--force" in sys.argv
+
+NOTES_PATH = os.path.join(SRC, "..", "notes.json")
+NOTES = {}
+if os.path.exists(NOTES_PATH):
+    try:
+        NOTES = json.load(open(NOTES_PATH, encoding="utf-8"))
+    except Exception:
+        NOTES = {}  # تجاوز بوابة الحشو مع تسجيل العدد
 MISSING = []  # مواد من غير اسم عربي: البناء بيرفض لو فيه حاجة هنا
 DIFF_AR = {"easy": "سهل", "medium": "متوسط", "hard": "صعب"}
 # أسماء عربية واضحة في الواجهة للمواد اللي اسمها في الملف إنجليزي (الاسم الأصلي بيفضل محفوظ في src_n)
@@ -329,6 +337,8 @@ def main():
                 "src_n": subj,
                 "ch": [{"n": c, "q": chapters[c]} for c in order],
             }
+            if NOTES.get(sid):
+                payload["note"] = NOTES[sid]
             with open(os.path.join(OUT, sid + ".json"), "w", encoding="utf-8") as fh:
                 json.dump(payload, fh, ensure_ascii=False, separators=(",", ":"))
 
