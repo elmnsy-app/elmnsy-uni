@@ -6406,7 +6406,7 @@
   "difficulty": "easy",
   "question": "A parenteral product is given by:",
   "options": [
-   "swallowing",
+   "swallow",
    "inhaling vapour",
    "rubbing on skin",
    "injection"
@@ -6439,7 +6439,7 @@
   "question": "Moist heat sterilisation is done in an:",
   "options": [
    "membrane holder",
-   "hot air oven",
+   "hot oven",
    "autoclave",
    "laminar hood"
   ],
@@ -6503,7 +6503,7 @@
   "question": "Ultraviolet light is used mainly to:",
   "options": [
    "sterilise sealed ampoules",
-   "sterilise metal tools",
+   "sterilise tools",
    "sterilise oily injections",
    "disinfect surfaces"
   ],
@@ -6552,7 +6552,7 @@
   "options": [
    "cloudiness in the vial",
    "charge in the solution",
-   "hardness in the glass",
+   "hardness of glass",
    "fever when injected"
   ],
   "answer_index": 3,
@@ -6632,7 +6632,7 @@
   "options": [
    "small volume vials",
    "large infusions",
-   "multi-dose vials",
+   "multi-dose",
    "eye drops in bottles"
   ],
   "answer_index": 1,
@@ -6662,7 +6662,7 @@
   "difficulty": "easy",
   "question": "A clean room is entered through:",
   "options": [
-   "a loading bay",
+   "load bay",
    "a storage rack",
    "a drying oven",
    "an airlock"
@@ -6678,7 +6678,7 @@
   "difficulty": "easy",
   "question": "Filtration is chosen for a drug that is:",
   "options": [
-   "a dry powder",
+   "dry powder",
    "heat labile",
    "stable in steam",
    "an oily paste"
@@ -6696,7 +6696,7 @@
   "options": [
    "seal of the glass",
    "charge of the glass",
-   "weight of the pack",
+   "weight of pack",
    "strength of the neck"
   ],
   "answer_index": 0,
@@ -6825,7 +6825,7 @@
    "the door must stay shut",
    "the glass must be cooled",
    "steam must reach it",
-   "the load must stay dry"
+   "load must stay dry"
   ],
   "answer_index": 2,
   "explanation": "Air pockets stop steam condensing on the load.",
@@ -6854,7 +6854,7 @@
   "difficulty": "medium",
   "question": "Why is a membrane filter tested after use?",
   "options": [
-   "the filter must not bind the drug",
+   "the filter must stay dry",
    "the filter must not dry the drug",
    "it must not pass microbes",
    "the filter must not warm the drug"
@@ -6870,7 +6870,7 @@
   "difficulty": "medium",
   "question": "Why must a product for the eye be sterile?",
   "options": [
-   "the eye has no tear film",
+   "the eye has no tears",
    "the eye has a thick cornea",
    "the eye has no blood supply",
    "the eye defends badly"
@@ -6918,7 +6918,7 @@
   "difficulty": "medium",
   "question": "Why is a preservative avoided in an eye drop for surgery?",
   "options": [
-   "the drug is very potent",
+   "the drug is potent",
    "the solution is buffered",
    "the cornea is exposed",
    "the bottle is very small"

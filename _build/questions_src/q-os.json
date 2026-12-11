@@ -6424,7 +6424,7 @@
   "options": [
    "round robin by turns",
    "the SCAN sweep policy",
-   "first come first served",
+   "first come first served order",
    "shortest seek time first"
   ],
   "answer_index": 3,
@@ -6486,7 +6486,7 @@
   "difficulty": "easy",
   "question": "What does a device driver do?",
   "options": [
-   "it schedules the processes on the CPU",
+   "it schedules the processes running on the CPU",
    "it manages the file names on disk",
    "it turns requests into device commands",
    "it allocates the frames in memory"
@@ -6504,7 +6504,7 @@
   "options": [
    "skip the device driver entirely",
    "move data without copying each byte",
-   "interrupt the CPU for every byte",
+   "interrupt the CPU for every single byte",
    "bypass the page table completely"
   ],
   "answer_index": 1,
@@ -6569,7 +6569,7 @@
    "a vertical stack of sectors",
    "the disk's controller cache",
    "a circle of sectors at one radius",
-   "a file's allocation unit on disk"
+   "a file's allocation unit on the disk"
   ],
   "answer_index": 2,
   "explanation": "The head seeks to a track and waits for the right sector to rotate by.",
@@ -6585,7 +6585,7 @@
    "the transfer rate drops off",
    "a far request waits for ever",
    "the disk cache fills up",
-   "the head moves much too far"
+   "the head moves much too far away"
   ],
   "answer_index": 1,
   "explanation": "Always choosing the nearest starves requests at the other end.",
@@ -6646,7 +6646,7 @@
   "difficulty": "easy",
   "question": "What is wear levelling for on a solid state disk?",
   "options": [
-   "aligning the read and write head",
+   "aligning the read and the write head",
    "reducing the number of sectors",
    "spreading writes across the blocks",
    "increasing the size of the cache"
@@ -6679,7 +6679,7 @@
   "question": "What does C-SCAN change about SCAN?",
   "options": [
    "it returns to the start without serving",
-   "it serves requests in arrival order",
+   "it serves the requests in their arrival order",
    "it uses a much larger block size",
    "it only moves upward on the disk"
   ],
@@ -6902,7 +6902,7 @@
   "difficulty": "medium",
   "question": "Which RAID level needs a read modify write cycle for every small write, and why?",
   "options": [
-   "RAID 1, because both copies are written",
+   "RAID 1, because both of the copies are written",
    "RAID 10, because it mirrors each write",
    "RAID 0, because the blocks are striped",
    "RAID 5, because parity must be recomputed"
@@ -6921,7 +6921,7 @@
    "transfer time of the sectors",
    "seek time and rotational latency",
    "interrupt latency on the bus",
-   "controller latency of the disk"
+   "controller latency inside the disk"
   ],
   "answer_index": 1,
   "explanation": "There is no head to move and nothing to rotate.",
@@ -6969,7 +6969,7 @@
    "interrupt coalescing",
    "block striping",
    "disk mirroring",
-   "printer spooling"
+   "printer spooling system"
   ],
   "answer_index": 0,
   "explanation": "Fewer interrupts for the same work.",
@@ -7145,7 +7145,7 @@
    "it waits until the head reverses",
    "it is served straight away",
    "it is dropped from the queue",
-   "it is served on the way up"
+   "it is served on the way back up again"
   ],
   "answer_index": 0,
   "explanation": "SCAN serves a track only when the sweep reaches it in the current direction.",

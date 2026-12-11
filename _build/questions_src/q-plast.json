@@ -22,7 +22,7 @@
   "difficulty": "medium",
   "question": "What is the normal direction of a relaxed skin tension line?",
   "options": [
-   "Parallel to the muscle fibres",
+   "Parallel to the muscle fibre bundles",
    "Perpendicular to muscle fibres",
    "Across the natural creases",
    "Along the limb long axis"
@@ -72,7 +72,7 @@
   "options": [
    "Polyglactin 910 suture",
    "Nylon monofilament",
-   "Polypropylene suture",
+   "Polypropylene monofilament",
    "Braided silk suture"
   ],
   "answer_index": 0,
@@ -151,7 +151,7 @@
   "question": "Why is adrenaline added to a local anaesthetic solution?",
   "options": [
    "It increases the dose volume",
-   "It speeds the onset of the drug",
+   "It speeds up the onset of the drug action",
    "It cuts bleeding and prolongs action",
    "It lowers the risk of allergy"
   ],
@@ -185,7 +185,7 @@
    "Percentage of body surface burned",
    "Volume of fluid lost so far",
    "Risk of infection in the wound",
-   "Depth of the burn in millimetres"
+   "Depth of the burn measured in millimetres"
   ],
   "answer_index": 0,
   "explanation": "The rule of nines gives the burned surface as a percentage of total body surface.",
@@ -232,7 +232,7 @@
   "options": [
    "It carries its own supply",
    "It is thinner and takes faster",
-   "It contracts much less later",
+   "It contracts much less later on",
    "It needs no immobilisation"
   ],
   "answer_index": 1,
@@ -265,7 +265,7 @@
    "Random pattern",
    "Axial pattern flap",
    "Free skin graft",
-   "Split graft sheet"
+   "Split thickness graft sheet"
   ],
   "answer_index": 1,
   "explanation": "An axial flap is raised on a known direct cutaneous artery.",
@@ -295,7 +295,7 @@
   "question": "A flap becomes dusky and fails to blanch. What is the most likely cause?",
   "options": [
    "Arterial inflow excess",
-   "Infection of the flap bed",
+   "Infection of the flap bed area",
    "Venous outflow obstruction",
    "Excess of topical oxygen"
   ],
@@ -312,7 +312,7 @@
   "options": [
    "Poor blood supply",
    "Young age group",
-   "Small wound size",
+   "Small wound size overall",
    "Mild rest pain"
   ],
   "answer_index": 0,
@@ -376,7 +376,7 @@
   "options": [
    "Smoking does not affect flaps",
    "Cut down to five cigarettes",
-   "Stop smoking two days before",
+   "Stop smoking two days before surgery",
    "Stop smoking four weeks before"
   ],
   "answer_index": 3,
@@ -391,7 +391,7 @@
   "question": "Which scar is likely to be treated with intralesional steroid?",
   "options": [
    "Atrophic wide scar",
-   "Mature fine scarring",
+   "Mature fine scar tissue",
    "Fresh clean scarring",
    "Hypertrophic scarring"
   ],
@@ -407,7 +407,7 @@
   "question": "What is the main difference between a graft and a flap?",
   "options": [
    "Graft is not sutured",
-   "Flap carries free tissue",
+   "Flap carries its own free tissue",
    "Graft has no blood supply",
    "Flap is much thinner"
   ],
@@ -4822,7 +4822,7 @@
   "difficulty": "easy",
   "question": "A 48-year-old woman needs reconstruction after mastectomy and has little abdominal fat. Which pedicled flap is the workhorse for breast reconstruction after mastectomy?",
   "options": [
-   "Rectus femoris free flap",
+   "Rectus femoris flap",
    "Serratus anterior free flap",
    "Gracilis muscle free flap",
    "Latissimus dorsi flap"
@@ -4855,7 +4855,7 @@
   "question": "Which implant pocket reduces visible rippling in a thin patient with little breast tissue?",
   "options": [
    "Dual plane pocket",
-   "Prepectoral pocket",
+   "Prepectoral",
    "Subcutaneous pocket",
    "Subglandular pocket"
   ],
@@ -4998,7 +4998,7 @@
   "difficulty": "easy",
   "question": "Which step precedes definitive implant placement in two stage reconstruction?",
   "options": [
-   "Immediate air inflation",
+   "Air inflation",
    "Single saline fill at once",
    "Continuous drain suction",
    "Serial saline filling"
@@ -5142,7 +5142,7 @@
   "difficulty": "medium",
   "question": "A 48-year-old woman develops skin necrosis over the areola 5 days after a Wise pattern reduction. Which step reduces this risk?",
   "options": [
-   "Using a longer pedicle design",
+   "Using a longer pedicle",
    "Limiting tension at closure",
    "Adding epinephrine infiltration",
    "Closing skin with tight sutures"
