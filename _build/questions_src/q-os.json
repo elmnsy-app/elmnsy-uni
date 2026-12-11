@@ -118,7 +118,7 @@
   "difficulty": "easy",
   "question": "In a layered operating system, which layer sits closest to the hardware?",
   "options": [
-   "the layer that holds the file system",
+   "the layer that holds the file system now",
    "the outermost layer, seen by the user",
    "layer 0, which is the hardware interface",
    "the layer that holds the command shell"
@@ -279,7 +279,7 @@
   "question": "Which structure does a virtual machine monitor present to each guest operating system?",
   "options": [
    "a full virtual machine of its own",
-   "a shared kernel with the host",
+   "a shared kernel with the host now",
    "one address space for all guests",
    "only a set of library calls"
   ],
@@ -2793,7 +2793,7 @@
    "exactly one thread inside",
    "three threads inside the section",
    "the section to be skipped",
-   "no thread inside the section"
+   "no thread inside the section now"
   ],
   "answer_index": 1,
   "explanation": "A mutex needs a starting count of one; a count of three admits three.",
@@ -3017,7 +3017,7 @@
    "the barrier thread count",
    "the full items semaphore",
    "the empty slots semaphore",
-   "the buffer mutex lock"
+   "the buffer mutex lock now"
   ],
   "answer_index": 2,
   "explanation": "No slot is free, so the count of empty slots has reached zero.",
@@ -3670,7 +3670,7 @@
   "difficulty": "medium",
   "question": "A system uses the wait die scheme and an older process requests a resource held by a younger one. What happens?",
   "options": [
-   "both processes proceed",
+   "both processes proceed now",
    "the younger is rolled back",
    "both processes wait",
    "the older process waits"
@@ -4057,7 +4057,7 @@
    "the translation lookaside buffer",
    "the frame table of the kernel",
    "the per-process page table",
-   "the list of free frame slots"
+   "the list of free frame slots now"
   ],
   "answer_index": 0,
   "explanation": "The TLB is a small fast cache of translations.",
@@ -4168,7 +4168,7 @@
   "options": [
    "whether the page is shared by threads",
    "whether the page was accessed recently",
-   "whether the page is dirty or clean",
+   "whether the page is dirty or clean now",
    "the frame number holding the page"
   ],
   "answer_index": 1,
@@ -4183,7 +4183,7 @@
   "question": "What does the dirty bit tell the kernel?",
   "options": [
    "the page is read only in memory",
-   "the page is present in the TLB",
+   "the page is present in the TLB now",
    "the page was written since loading",
    "the page belongs to kernel space"
   ],
@@ -4231,7 +4231,7 @@
   "question": "What does swapping move between disk and memory?",
   "options": [
    "an entire process image",
-   "one frame of memory",
+   "one frame of memory now",
    "one page of memory",
    "one page table entry"
   ],
@@ -4263,7 +4263,7 @@
   "question": "In a two level page table, what does the first level entry point to?",
   "options": [
    "a frame of user data",
-   "the swap area on disk",
+   "the swap area on disk now",
    "the TLB of the core",
    "a second level page table"
   ],
@@ -4761,7 +4761,7 @@
    "the TLB is flushed but misses are free",
    "all accesses hit from the first one",
    "the first accesses miss after the switch",
-   "the pages are reloaded from the disk"
+   "the pages are reloaded from the disk now"
   ],
   "answer_index": 2,
   "explanation": "The TLB holds one program's translations at a time unless entries are tagged.",
@@ -4806,7 +4806,7 @@
   "difficulty": "easy",
   "question": "What does demand paging load when a process starts?",
   "options": [
-   "a few pages at a time",
+   "a few pages at a time only",
    "the pages it touches first",
    "its code and stack pages",
    "its whole address space"
@@ -4905,7 +4905,7 @@
    "the valid bit",
    "the user bit",
    "the reference bit",
-   "the dirty bit"
+   "the dirty bit now"
   ],
   "answer_index": 2,
   "explanation": "A referenced page gets a second chance and its bit is cleared.",
@@ -4950,7 +4950,7 @@
   "difficulty": "easy",
   "question": "Which replacement choice does the optimal algorithm make among pages never used again?",
   "options": [
-   "the dirty page of the set",
+   "the dirty page of the set now",
    "the oldest page of the set",
    "any of them, all equally good",
    "the newest page of the set"
@@ -5017,7 +5017,7 @@
    "restart the whole machine",
    "choose a victim page to evict",
    "flush the entire TLB first",
-   "kill the faulting process"
+   "kill the faulting process now"
   ],
   "answer_index": 1,
   "explanation": "A replacement decision must be made before the page can be loaded.",
@@ -5030,7 +5030,7 @@
   "difficulty": "easy",
   "question": "Which workload suffers most from a page size that is too large?",
   "options": [
-   "one that uses a single small array",
+   "one that uses a single small array now",
    "one that never touches memory",
    "one touching few bytes in many regions",
    "one that scans a single large array"
@@ -5049,7 +5049,7 @@
    "the frame count of the process",
    "the page fault rate of the process",
    "the miss penalty of the TLB",
-   "the hit ratio of the TLB cache"
+   "the hit ratio of the TLB cache now"
   ],
   "answer_index": 1,
   "explanation": "The rate is the probability that a reference faults.",
@@ -5097,7 +5097,7 @@
    "its stack size against the heap size",
    "its priority against the other processes",
    "its fault rate against the cost of faults",
-   "its page count against its file count"
+   "its page count against its file count now"
   ],
   "answer_index": 2,
   "explanation": "A very high fault rate means the frames it holds are too few.",
@@ -5353,7 +5353,7 @@
    "first in first out, evicts the next page",
    "optimal, since it knows the future",
    "random, since it repeats the choices",
-   "least recently used, keeps old pages"
+   "least recently used, keeps old pages now"
   ],
   "answer_index": 0,
   "explanation": "A scan longer than the frames defeats FIFO completely.",
@@ -5654,7 +5654,7 @@
   "difficulty": "easy",
   "question": "Which allocation method gives the best random access but suffers external fragmentation?",
   "options": [
-   "linked allocation",
+   "linked allocation now",
    "indexed allocation",
    "free list allocation",
    "contiguous allocation"
@@ -5673,7 +5673,7 @@
    "storing the names of files",
    "caching directory lookups",
    "tracking which blocks are free",
-   "recording file permissions"
+   "recording file permissions now"
   ],
   "answer_index": 2,
   "explanation": "One bit per block records the allocation state of the disk.",
@@ -5752,7 +5752,7 @@
   "options": [
    "a special device file on the disk",
    "the first block of a disk partition",
-   "the inode of the mounted directory",
+   "the inode of the mounted directory now",
    "a directory where a file system mounts"
   ],
   "answer_index": 3,
