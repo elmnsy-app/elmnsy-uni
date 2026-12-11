@@ -6,12 +6,12 @@
   "difficulty": "easy",
   "question": "A dosage form is:",
   "options": [
-   "the approved trade name",
-   "the pure active ingredient",
+   "the chemical name of the drug",
    "the finished medicine",
-   "the chemical name of the drug"
+   "the pure active ingredient",
+   "the approved trade name"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The dosage form is the medicine as the patient receives it.",
   "topic_tag": "dosage forms"
  },
@@ -22,12 +22,12 @@
   "difficulty": "easy",
   "question": "Which of these is a solid dosage form?",
   "options": [
-   "a compressed tablet",
+   "a solution for injection",
    "an oral syrup",
    "a topical ointment",
-   "a solution for injection"
+   "a compressed tablet"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A tablet is a solid unit of drug with excipients.",
   "topic_tag": "dosage forms"
  },
@@ -38,12 +38,12 @@
   "difficulty": "easy",
   "question": "Which of these is a liquid dosage form?",
   "options": [
-   "a semisolid cream",
-   "an oral elixir",
    "a hard gelatin capsule",
-   "a dusting powder"
+   "a dusting powder",
+   "an oral elixir",
+   "a semisolid cream"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Elixirs are clear hydroalcoholic liquids for oral use.",
   "topic_tag": "dosage forms"
  },
@@ -54,9 +54,9 @@
   "difficulty": "easy",
   "question": "Which dosage form is applied to intact skin?",
   "options": [
+   "an intravenous injection",
    "an oral syrup",
    "a sublingual tablet",
-   "an intravenous injection",
    "an ointment"
   ],
   "answer_index": 3,
@@ -70,10 +70,10 @@
   "difficulty": "easy",
   "question": "A suppository is placed in the:",
   "options": [
-   "nasal cavity",
+   "buccal pouch",
    "conjunctival sac",
    "rectum",
-   "buccal pouch"
+   "nasal cavity"
   ],
   "answer_index": 2,
   "explanation": "Suppositories melt or dissolve in the rectum.",
@@ -86,8 +86,8 @@
   "difficulty": "easy",
   "question": "The sublingual route places the drug:",
   "options": [
-   "between cheek and gum",
    "against the nasal mucosa",
+   "between cheek and gum",
    "on the skin behind the ear",
    "under the tongue"
   ],
@@ -102,12 +102,12 @@
   "difficulty": "easy",
   "question": "An injection is given by the:",
   "options": [
-   "rectal route for local action",
+   "parenteral route",
    "topical route for skin action",
    "buccal route for cheek absorption",
-   "parenteral route"
+   "rectal route for local action"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Parenteral means the drug bypasses the gut.",
   "topic_tag": "routes"
  },
@@ -118,12 +118,12 @@
   "difficulty": "easy",
   "question": "A prescription is written by the:",
   "options": [
-   "wholesaler",
+   "manufacturer",
    "dispenser",
-   "prescriber",
-   "manufacturer"
+   "wholesaler",
+   "prescriber"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The prescriber orders the medicine for the patient.",
   "topic_tag": "prescriptions"
  },
@@ -134,12 +134,12 @@
   "difficulty": "easy",
   "question": "Which part of a prescription gives the directions to the patient?",
   "options": [
-   "the signa",
    "the superscription",
-   "the inscription",
-   "the subscription"
+   "the subscription",
+   "the signa",
+   "the inscription"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The signa carries the instructions to the patient.",
   "topic_tag": "prescriptions"
  },
@@ -150,8 +150,8 @@
   "difficulty": "easy",
   "question": "The inscription of a prescription lists the:",
   "options": [
-   "refill instructions",
    "pharmacy address",
+   "refill instructions",
    "patient's name",
    "ingredients"
   ],
@@ -166,8 +166,8 @@
   "difficulty": "easy",
   "question": "The metric unit of mass is the:",
   "options": [
-   "litre",
    "mole",
+   "litre",
    "gram",
    "metre"
   ],
@@ -198,12 +198,12 @@
   "difficulty": "easy",
   "question": "One thousand milligrams make one:",
   "options": [
-   "gram",
+   "kilogram",
    "millilitre",
-   "microgram",
-   "kilogram"
+   "gram",
+   "microgram"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A gram is a thousand milligrams.",
   "topic_tag": "metrology"
  },
@@ -214,12 +214,12 @@
   "difficulty": "easy",
   "question": "Which balance suits a small powder sample?",
   "options": [
-   "a trip balance",
    "a torsion balance",
+   "a trip balance",
    "a platform balance",
    "a counter balance"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A torsion balance reads small masses closely.",
   "topic_tag": "weighing"
  },
@@ -230,12 +230,12 @@
   "difficulty": "easy",
   "question": "Density is mass divided by:",
   "options": [
-   "time of flow",
-   "surface area",
    "molecular weight",
-   "volume"
+   "volume",
+   "surface area",
+   "time of flow"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Density compares mass with the space it fills.",
   "topic_tag": "density"
  },
@@ -246,12 +246,12 @@
   "difficulty": "easy",
   "question": "Specific gravity is:",
   "options": [
-   "a volume in millilitres",
    "a weight in newtons",
    "a ratio with no unit",
+   "a volume in millilitres",
    "a mass in grams"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "It compares a density with that of water, so it has no unit.",
   "topic_tag": "density"
  },
@@ -262,12 +262,12 @@
   "difficulty": "easy",
   "question": "A graduated cylinder is used to:",
   "options": [
-   "measure a melting point",
+   "measure a volume",
    "weigh a powder",
-   "mix a semisolid base",
-   "measure a volume"
+   "measure a melting point",
+   "mix a semisolid base"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Graduates carry a scale for reading volumes.",
   "topic_tag": "measuring"
  },
@@ -279,9 +279,9 @@
   "question": "Compounding means preparing a medicine:",
   "options": [
    "for one named patient",
-   "for a stability trial",
    "for a wholesale order",
-   "for a production batch"
+   "for a production batch",
+   "for a stability trial"
   ],
   "answer_index": 0,
   "explanation": "Compounding is small scale preparation for a named patient.",
@@ -294,12 +294,12 @@
   "difficulty": "easy",
   "question": "A pharmacopoeia is a book of:",
   "options": [
-   "recipes held by one company",
    "compounds described in journals",
+   "official standards",
    "hospital case notes",
-   "official standards"
+   "recipes held by one company"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "It sets the official tests and limits for medicines.",
   "topic_tag": "standards"
  },
@@ -310,12 +310,12 @@
   "difficulty": "easy",
   "question": "A sterile dosage form must be free of:",
   "options": [
-   "dissolved salts",
-   "viable microbes",
    "suspended solids",
-   "organic solvents"
+   "organic solvents",
+   "dissolved salts",
+   "viable microbes"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Sterility means no living organisms are present.",
   "topic_tag": "sterility"
  },
@@ -326,10 +326,10 @@
   "difficulty": "medium",
   "question": "Why is a small dose mixed with a diluent?",
   "options": [
-   "it is too pure to compress",
+   "it is too pure",
    "it is too small to handle",
-   "it is too coarse to mix",
-   "it dissolves too slowly"
+   "it dissolves too slowly",
+   "it is too coarse to mix"
   ],
   "answer_index": 1,
   "explanation": "A tiny amount cannot be weighed and filled on its own.",
@@ -342,12 +342,12 @@
   "difficulty": "medium",
   "question": "Why is an oral liquid chosen for a young child?",
   "options": [
-   "it is easier to swallow",
    "it gives a slower onset",
-   "It is sterile",
-   "it needs no preservative"
+   "it needs no preservative",
+   "it is easier to swallow",
+   "It is sterile"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A liquid avoids the need to swallow a solid unit.",
   "topic_tag": "dosage forms"
  },
@@ -358,12 +358,12 @@
   "difficulty": "medium",
   "question": "Why is a bitter drug given in a coated tablet?",
   "options": [
-   "to mask the taste",
+   "to speed up disintegration",
    "to raise the dose per tablet",
-   "to sterilise the tablet surface",
-   "to speed up disintegration"
+   "to mask the taste",
+   "to sterilise the tablet surface"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The coat keeps the drug away from the taste buds.",
   "topic_tag": "dosage forms"
  },
@@ -374,12 +374,12 @@
   "difficulty": "medium",
   "question": "Why is a liquid dose measured by volume?",
   "options": [
-   "strength is per tablet",
-   "strength is per batch",
    "strength is per volume",
-   "strength is per container"
+   "strength is per container",
+   "strength is per batch",
+   "strength is per tablet"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The labelled strength refers to a stated volume.",
   "topic_tag": "measuring"
  },
@@ -390,12 +390,12 @@
   "difficulty": "medium",
   "question": "Why is the meniscus read at eye level?",
   "options": [
-   "to avoid a density change",
    "to avoid a parallax error",
    "to avoid a temperature change",
-   "to avoid the meniscus curve"
+   "to avoid the meniscus curve",
+   "to avoid a density change"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Looking from an angle shifts the apparent level.",
   "topic_tag": "measuring"
  },
@@ -406,12 +406,12 @@
   "difficulty": "medium",
   "question": "Why is a minimum weighable quantity set?",
   "options": [
-   "the balance loses accuracy",
    "the beam becomes too short",
-   "the balance loses speed",
-   "the pan becomes too small"
+   "the pan becomes too small",
+   "the balance loses accuracy",
+   "the balance loses speed"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Below that mass the error of the balance is too large.",
   "topic_tag": "weighing"
  },
@@ -422,12 +422,12 @@
   "difficulty": "medium",
   "question": "Why is class A volumetric glass preferred?",
   "options": [
-   "it is calibrated closely",
-   "it resists hot liquids",
    "it is cheaper to replace",
-   "it is thicker walled"
+   "it resists hot liquids",
+   "it is thicker walled",
+   "it is calibrated closely"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Class A glass is calibrated to tight volume limits.",
   "topic_tag": "measuring"
  },
@@ -439,8 +439,8 @@
   "question": "Why is percentage strength stated with its basis?",
   "options": [
    "the hydrate form differs",
-   "the crystal form differs",
    "the density differs",
+   "the crystal form differs",
    "w/w and w/v differ"
   ],
   "answer_index": 3,
@@ -454,12 +454,12 @@
   "difficulty": "medium",
   "question": "Why are two strengths of one drug kept apart?",
   "options": [
-   "look-alike packs confuse",
-   "the release rates differ",
    "the particle sizes differ",
-   "the crystal habits differ"
+   "look-alike packs confuse",
+   "the crystal habits differ",
+   "the release rates differ"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Look-alike packs of different strength are easily mixed up.",
   "topic_tag": "dispensing"
  },
@@ -471,11 +471,11 @@
   "question": "Why is a child dose scaled from the adult dose?",
   "options": [
    "the crystal form differs",
-   "the drug salt differs",
    "body size differs",
+   "the drug salt differs",
    "the route of use differs"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "A smaller body handles a smaller amount of drug.",
   "topic_tag": "dosing"
  },
@@ -487,9 +487,9 @@
   "question": "Why is the metric system used in pharmacy?",
   "options": [
    "its units are decimal",
+   "its units are apothecary",
    "its units are avoirdupois",
-   "its units are imperial",
-   "its units are apothecary"
+   "its units are imperial"
   ],
   "answer_index": 0,
   "explanation": "Decimal steps make conversion simple and safe.",
@@ -502,12 +502,12 @@
   "difficulty": "medium",
   "question": "Why must a prescription be legible?",
   "options": [
-   "the crystal habit depends on it",
-   "a misread order can harm",
+   "the stock depends on the writing",
    "the dose depends on the writing",
-   "the stock depends on the writing"
+   "a misread order can harm",
+   "the crystal habit depends on it"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A misread order can give the wrong drug or dose.",
   "topic_tag": "prescriptions"
  },
@@ -518,12 +518,12 @@
   "difficulty": "medium",
   "question": "Why is an agreed abbreviation list kept?",
   "options": [
-   "abbreviations suit the computer",
-   "abbreviations shorten the directions",
    "one symbol can be misread",
-   "abbreviations save writing time"
+   "abbreviations shorten the directions",
+   "abbreviations save writing time",
+   "abbreviations suit the computer"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Agreed meanings stop two readings of one symbol.",
   "topic_tag": "prescriptions"
  },
@@ -534,12 +534,12 @@
   "difficulty": "medium",
   "question": "Why is the route stated on a prescription?",
   "options": [
+   "it decides the interval",
    "it decides the shelf life",
    "it decides the dosage form",
-   "it decides the dosing interval",
    "it decides the batch size"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The route decides whether a tablet, cream or injection is used.",
   "topic_tag": "routes"
  },
@@ -552,8 +552,8 @@
   "options": [
    "the eye has no tear film",
    "the eye has weak defences",
-   "the eye has no blood supply",
-   "the eye has a thick cornea"
+   "the eye has a thick cornea",
+   "the eye has no blood supply"
   ],
   "answer_index": 1,
   "explanation": "The eye resists infection poorly.",
@@ -567,11 +567,11 @@
   "question": "Why is a hygroscopic powder weighed quickly?",
   "options": [
    "it gains static charge",
-   "it loses its flow",
    "it melts at room heat",
-   "it takes up water"
+   "it takes up water",
+   "it loses its flow"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Water taken from the air changes the mass on the pan.",
   "topic_tag": "weighing"
  },
@@ -582,12 +582,12 @@
   "difficulty": "medium",
   "question": "Why is a balance checked with standard weights?",
   "options": [
+   "to prove the beam is level",
    "to prove the case is closed",
    "to prove the pan is clean",
-   "to prove it reads true",
-   "to prove the beam is level"
+   "to prove it reads true"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Known weights show whether the reading can be trusted.",
   "topic_tag": "weighing"
  },
@@ -598,10 +598,10 @@
   "difficulty": "medium",
   "question": "Why is the volume read after the liquid settles?",
   "options": [
+   "the glass must be dry",
    "the temperature must fall",
-   "the meniscus must invert",
    "the surface must be still",
-   "the glass must be dry"
+   "the meniscus must invert"
   ],
   "answer_index": 2,
   "explanation": "A moving surface gives a false level on the scale.",
@@ -614,12 +614,12 @@
   "difficulty": "medium",
   "question": "Why is a formula scaled by proportion?",
   "options": [
-   "each part keeps its purity",
-   "each part keeps its weight",
    "each part keeps its ratio",
-   "each part keeps its volume"
+   "each part keeps its weight",
+   "each part keeps its volume",
+   "each part keeps its purity"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Every ingredient is multiplied by the same factor.",
   "topic_tag": "compounding"
  },
@@ -630,12 +630,12 @@
   "difficulty": "medium",
   "question": "Why is a storage condition printed on a label?",
   "options": [
-   "the container type must be known",
+   "the drug may degrade",
    "the patient must be warned",
    "the base chosen must be known",
-   "the drug may degrade"
+   "the container type must be known"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Heat, light and damp change how long the product keeps.",
   "topic_tag": "labelling"
  },
@@ -647,11 +647,11 @@
   "question": "A prescription reads 'stat'. The dose is given:",
   "options": [
    "at bedtime",
+   "when required",
    "at hourly intervals",
-   "at once",
-   "when required"
+   "at once"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Stat orders are to be given immediately.",
   "topic_tag": "prescriptions"
  },
@@ -662,10 +662,10 @@
   "difficulty": "hard",
   "question": "A prescription reads 'p.r.n.'. The dose is given:",
   "options": [
-   "before each meal of the day",
+   "at once before the round",
    "when required",
-   "each day at the same hour",
-   "at once before the round"
+   "before each meal of the day",
+   "each day at the same hour"
   ],
   "answer_index": 1,
   "explanation": "Pro re nata means as the need arises.",
@@ -678,12 +678,12 @@
   "difficulty": "hard",
   "question": "Two students weigh the same powder and differ widely. The likely cause is:",
   "options": [
-   "a spatula left on the pan",
-   "a shelf that is too low",
+   "a balance reading false",
    "a bottle past its expiry",
-   "a balance reading false"
+   "a shelf that is too low",
+   "a spatula left on the pan"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "An unchecked balance gives readings that are not true.",
   "topic_tag": "weighing"
  },
@@ -694,12 +694,12 @@
   "difficulty": "hard",
   "question": "A liquid is read at the top of the meniscus. The measured volume is:",
   "options": [
-   "too high",
-   "too low",
    "unaffected",
-   "exact"
+   "too low",
+   "exact",
+   "too high"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Reading above the true level overstates the volume.",
   "topic_tag": "measuring"
  },
@@ -710,12 +710,12 @@
   "difficulty": "hard",
   "question": "Which pair of measurements gives density?",
   "options": [
-   "mass and time",
    "mass and volume",
-   "volume and time",
-   "length and mass"
+   "length and mass",
+   "mass and time",
+   "volume and time"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Density is the mass of a known volume.",
   "topic_tag": "density"
  },
@@ -726,12 +726,12 @@
   "difficulty": "hard",
   "question": "A formula is halved. Which amount needs the closest weighing?",
   "options": [
-   "the potent drug",
-   "the preservative solution",
    "the sucrose base",
-   "the purified water"
+   "the preservative solution",
+   "the purified water",
+   "the potent drug"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A small error in a potent drug changes the dose.",
   "topic_tag": "compounding"
  },
@@ -742,12 +742,12 @@
   "difficulty": "hard",
   "question": "Which dispensing mistake is the most serious?",
   "options": [
+   "a late delivery",
    "a missing receipt",
    "the wrong drug",
-   "a missing signature",
-   "a late delivery"
+   "a missing signature"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The wrong drug can harm the patient directly.",
   "topic_tag": "dispensing"
  },
@@ -758,12 +758,12 @@
   "difficulty": "hard",
   "question": "A balance has a large sensitivity requirement. It needs:",
   "options": [
-   "a faster swinging beam",
-   "a larger sample",
    "a longer balance beam",
-   "a smaller weighing pan"
+   "a smaller weighing pan",
+   "a faster swinging beam",
+   "a larger sample"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "More material is needed to reach acceptable accuracy.",
   "topic_tag": "weighing"
  },
@@ -774,12 +774,12 @@
   "difficulty": "hard",
   "question": "Which pair of tests shows a product meets official standards?",
   "options": [
-   "weight and hardness",
    "appearance and weight",
-   "odour and texture",
-   "identity and assay"
+   "identity and assay",
+   "weight and hardness",
+   "odour and texture"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Identity and assay are the core pharmacopoeial tests.",
   "topic_tag": "standards"
  },
@@ -790,12 +790,12 @@
   "difficulty": "hard",
   "question": "A syrup is measured in a wide mouthed graduate. The problem is:",
   "options": [
-   "a less exact volume",
-   "a wider meniscus in the syrup",
+   "a slower pour from the bottle",
    "a colder liquid in the cylinder",
-   "a slower pour from the bottle"
+   "a less exact volume",
+   "a wider meniscus in the syrup"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A wide mouth makes the level hard to read closely.",
   "topic_tag": "measuring"
  },
@@ -806,12 +806,12 @@
   "difficulty": "easy",
   "question": "Which state of matter has a fixed volume but no fixed shape?",
   "options": [
-   "a crystalline solid",
    "a gas",
+   "a liquid",
    "an amorphous solid",
-   "a liquid"
+   "a crystalline solid"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A liquid keeps its volume and takes the shape of its vessel.",
   "topic_tag": "states"
  },
@@ -823,11 +823,11 @@
   "question": "Latent heat of fusion is the heat needed to:",
   "options": [
    "sublime a solid",
+   "melt a solid",
    "dissolve a solute",
-   "boil a liquid",
-   "melt a solid"
+   "boil a liquid"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "It breaks the crystal lattice at the melting point.",
   "topic_tag": "states"
  },
@@ -838,12 +838,12 @@
   "difficulty": "easy",
   "question": "Sublimation is the change from:",
   "options": [
-   "solid to liquid",
-   "solid to vapour",
+   "liquid to vapour",
    "vapour to solid",
-   "liquid to vapour"
+   "solid to liquid",
+   "solid to vapour"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A solid passes straight into the vapour state.",
   "topic_tag": "states"
  },
@@ -854,12 +854,12 @@
   "difficulty": "easy",
   "question": "Vapour pressure of a liquid rises with:",
   "options": [
-   "volume of liquid",
-   "surface area",
+   "temperature",
    "depth of liquid",
-   "temperature"
+   "surface area",
+   "volume of liquid"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Warmer molecules escape more readily.",
   "topic_tag": "vapour pressure"
  },
@@ -870,12 +870,12 @@
   "difficulty": "easy",
   "question": "A liquid boils when its vapour pressure equals:",
   "options": [
-   "its surface tension",
-   "its osmotic pressure",
    "atmospheric pressure",
-   "its critical pressure"
+   "its critical pressure",
+   "its osmotic pressure",
+   "its surface tension"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Bubbles of vapour can then form and rise.",
   "topic_tag": "vapour pressure"
  },
@@ -886,9 +886,9 @@
   "difficulty": "easy",
   "question": "A saturated solution contains:",
   "options": [
+   "solute and excess solvent",
    "more solute than it can hold",
    "No dissolved solute",
-   "solute and excess solvent",
    "the maximum dissolved solute"
   ],
   "answer_index": 3,
@@ -902,12 +902,12 @@
   "difficulty": "easy",
   "question": "A supersaturated solution is:",
   "options": [
-   "saturated at low heat",
-   "stable and very dilute",
    "unstable, crystallises easily",
-   "a coarse suspension of solute"
+   "a coarse suspension of solute",
+   "saturated at low heat",
+   "stable and very dilute"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "It holds more solute than the equilibrium amount.",
   "topic_tag": "solubility"
  },
@@ -918,12 +918,12 @@
   "difficulty": "easy",
   "question": "Solubility is usually expressed as:",
   "options": [
+   "solute per solvent part",
    "density of the solution",
    "moles of solvent per litre",
-   "grams of solvent per litre",
-   "solute per solvent part"
+   "grams of solvent per litre"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "It states how much solute a solvent holds.",
   "topic_tag": "solubility"
  },
@@ -934,12 +934,12 @@
   "difficulty": "easy",
   "question": "A polar solvent dissolves:",
   "options": [
-   "polar solutes",
    "waxy solids",
-   "non-polar solutes",
-   "oily substances"
+   "oily substances",
+   "polar solutes",
+   "non-polar solutes"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Like dissolves like, so polarity must match.",
   "topic_tag": "solvents"
  },
@@ -952,7 +952,7 @@
   "options": [
    "vapour pressure of mixtures",
    "osmotic pressure of solutions",
-   "surface tension of liquids",
+   "surface tension of a liquid",
    "rate of dissolution of solids"
   ],
   "answer_index": 0,
@@ -966,12 +966,12 @@
   "difficulty": "easy",
   "question": "Osmotic pressure depends on the:",
   "options": [
-   "density of the solvent",
    "viscosity of the solution",
+   "number of solute particles",
    "size of the solute particles",
-   "number of solute particles"
+   "density of the solvent"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "It is a colligative property of particle count.",
   "topic_tag": "colligative"
  },
@@ -984,10 +984,10 @@
   "options": [
    "surface tension of the liquid",
    "viscosity",
-   "freezing point fall",
-   "refractive index"
+   "refractive index",
+   "freezing point fall"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "It depends on particle number, not identity.",
   "topic_tag": "colligative"
  },
@@ -998,12 +998,12 @@
   "difficulty": "easy",
   "question": "The dielectric constant is highest for:",
   "options": [
-   "water",
-   "benzene",
    "castor oil",
-   "hexane"
+   "hexane",
+   "benzene",
+   "water"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Water separates charges best of these solvents.",
   "topic_tag": "solvents"
  },
@@ -1014,9 +1014,9 @@
   "difficulty": "easy",
   "question": "The partition coefficient compares:",
   "options": [
-   "viscosities of two phases",
-   "solute in each phase",
    "refractive indices of them",
+   "solute in each phase",
+   "viscosities of two phases",
    "densities of two phases"
   ],
   "answer_index": 1,
@@ -1030,9 +1030,9 @@
   "difficulty": "easy",
   "question": "Salting out means the solubility:",
   "options": [
-   "rises when water is added",
    "rises when salt is added",
    "stays the same in salt",
+   "rises when water is added",
    "falls when salt is added"
   ],
   "answer_index": 3,
@@ -1046,12 +1046,12 @@
   "difficulty": "easy",
   "question": "A co-solvent is used to:",
   "options": [
-   "lower the drug's stability",
-   "raise the boiling point",
    "raise drug solubility",
-   "lower the surface tension"
+   "lower the surface tension",
+   "raise the boiling point",
+   "lower the drug's stability"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A miscible second solvent lifts solubility.",
   "topic_tag": "solvents"
  },
@@ -1062,12 +1062,12 @@
   "difficulty": "easy",
   "question": "Hydrotropy uses:",
   "options": [
+   "a surfactant micelle",
    "a strong salt solution",
-   "a buffered water phase",
    "an oily inner phase",
-   "a surfactant micelle"
+   "a buffered water phase"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A large amount of a salt-like solute raises solubility.",
   "topic_tag": "solubility"
  },
@@ -1078,12 +1078,12 @@
   "difficulty": "easy",
   "question": "A eutectic mixture melts at:",
   "options": [
-   "the boiling point of both solids",
-   "a higher point than either solid",
-   "the same point as both solids",
-   "a lower point than either solid"
+   "a lower point than either solid",
+   "a higher point than either",
+   "the boiling point of both",
+   "the same point as the solids"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The mixture has a minimum melting point.",
   "topic_tag": "solid state"
  },
@@ -1094,12 +1094,12 @@
   "difficulty": "easy",
   "question": "Efflorescence is the loss of:",
   "options": [
-   "the potency of the drug sample",
+   "the density of a salt",
    "the habit of a crystal",
-   "water of crystallisation",
-   "the density of a salt"
+   "the potency of the drug sample",
+   "water of crystallisation"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A hydrate gives up its water to dry air.",
   "topic_tag": "solid state"
  },
@@ -1110,10 +1110,10 @@
   "difficulty": "easy",
   "question": "Deliquescence is the:",
   "options": [
-   "loss of water to the air",
-   "water uptake to dissolve",
    "melting of a solid by heat",
-   "splitting of a crystal"
+   "water uptake to dissolve",
+   "splitting of a crystal",
+   "loss of water to the air"
   ],
   "answer_index": 1,
   "explanation": "The solid absorbs water until it becomes a solution.",
@@ -1127,9 +1127,9 @@
   "question": "Why does the solubility of a gas fall as temperature rises?",
   "options": [
    "the gas escapes faster",
-   "the pressure rises sharply",
    "the solvent becomes denser",
-   "the gas dissolves faster"
+   "the gas dissolves faster",
+   "the pressure rises sharply"
   ],
   "answer_index": 0,
   "explanation": "Warmer liquid holds less dissolved gas.",
@@ -1142,12 +1142,12 @@
   "difficulty": "medium",
   "question": "Why is a weakly acidic drug more soluble at high pH?",
   "options": [
-   "it is ionised there",
    "it stays unionised in base",
    "it hydrolyses in base",
-   "it crystallises out in base"
+   "it crystallises out in base",
+   "it is ionised there"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The ionised form is more water soluble.",
   "topic_tag": "ionisation"
  },
@@ -1158,12 +1158,12 @@
   "difficulty": "medium",
   "question": "Why does a solid dissolve faster when it is powdered?",
   "options": [
-   "the solubility rises too",
-   "the pH of the liquid falls",
    "the lattice energy falls",
-   "the surface area rises"
+   "the surface area rises",
+   "the pH of the liquid falls",
+   "the solubility rises too"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "More surface meets the solvent at once.",
   "topic_tag": "dissolution"
  },
@@ -1174,12 +1174,12 @@
   "difficulty": "medium",
   "question": "Why is the dissolution of most solids endothermic?",
   "options": [
-   "the solute must be filtered off",
-   "the solvent must be cooled",
    "the lattice must be broken",
+   "the solvent must be cooled",
+   "the solute must be filtered off",
    "the solute must be crushed"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Energy is used to separate the ions or molecules.",
   "topic_tag": "dissolution"
  },
@@ -1206,12 +1206,12 @@
   "difficulty": "medium",
   "question": "Why is a buffer used to keep a drug in solution?",
   "options": [
-   "the drug must be stabilised",
-   "the pH must stay in range",
+   "the solution must be clear",
    "the viscosity must be raised",
-   "the solution must be clear"
+   "the pH must stay in range",
+   "the drug must be stabilised"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A drift in pH can precipitate the drug.",
   "topic_tag": "ionisation"
  },
@@ -1223,11 +1223,11 @@
   "question": "Why is a surfactant used when the drug has a poor solvent?",
   "options": [
    "the drug reacts with it",
-   "micelles take the drug up",
    "the drug melts in the micelle",
-   "the drug becomes ionic"
+   "the drug becomes ionic",
+   "micelles take the drug up"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Drug is held inside the micelle interior.",
   "topic_tag": "surfactants"
  },
@@ -1238,12 +1238,12 @@
   "difficulty": "medium",
   "question": "Why does the vapour pressure fall when a solute is added?",
   "options": [
-   "the solvent becomes much hotter",
-   "fewer solvent molecules escape",
    "the solute raises the boiling point",
-   "the solute evaporates first"
+   "the solvent becomes much hotter",
+   "the solute evaporates first",
+   "fewer solvent molecules escape"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Solute at the surface blocks solvent escape.",
   "topic_tag": "vapour pressure"
  },
@@ -1255,11 +1255,11 @@
   "question": "Why does a solution freeze below the pure solvent?",
   "options": [
    "the solute adds volume",
-   "the solute raises the heat",
+   "the lattice is blocked",
    "the solute freezes first",
-   "the lattice is blocked"
+   "the solute raises the heat"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Solute particles get in the way of ice forming.",
   "topic_tag": "colligative"
  },
@@ -1270,12 +1270,12 @@
   "difficulty": "medium",
   "question": "Why is a supersaturated solution unstable?",
   "options": [
-   "excess solute drops out",
    "the drug can adsorb",
    "the solvent can evaporate",
-   "the pH value can change"
+   "the pH value can change",
+   "excess solute drops out"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Any seed or shock starts crystallisation.",
   "topic_tag": "solubility"
  },
@@ -1286,10 +1286,10 @@
   "difficulty": "medium",
   "question": "Why is pH read with care in a mixed solvent?",
   "options": [
+   "the buffer must be warmed",
    "the electrode must be soaked",
-   "the drug must be filtered",
    "the pH scale shifts in it",
-   "the buffer must be warmed"
+   "the drug must be filtered"
   ],
   "answer_index": 2,
   "explanation": "Mixed solvents change the meaning of the reading.",
@@ -1303,8 +1303,8 @@
   "question": "Why does particle size not change equilibrium solubility?",
   "options": [
    "only the surface changes",
-   "the temperature changes",
    "the crystal form changes",
+   "the temperature changes",
    "the lattice energy changes"
   ],
   "answer_index": 0,
@@ -1318,12 +1318,12 @@
   "difficulty": "medium",
   "question": "Why is a salt of a base preferred for an injection?",
   "options": [
-   "a lower dose is needed",
    "a longer action is produced",
    "a cheaper product results",
-   "more drug can be dissolved"
+   "more drug can be dissolved",
+   "a lower dose is needed"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The salt form dissolves to a stronger solution.",
   "topic_tag": "ionisation"
  },
@@ -1334,12 +1334,12 @@
   "difficulty": "medium",
   "question": "Why does a common ion lower solubility?",
   "options": [
+   "the solvent evaporates fast",
    "the salt melts in the water",
    "the equilibrium shifts back",
-   "the solvent evaporates fast",
    "the temperature falls away"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Le Chatelier shifts the balance to the solid.",
   "topic_tag": "solubility"
  },
@@ -1350,12 +1350,12 @@
   "difficulty": "medium",
   "question": "Why is a clathrate formed?",
   "options": [
-   "the guest expands the host",
    "the guest fits the cage",
    "the guest melts the host",
-   "the guest reacts with it"
+   "the guest reacts with it",
+   "the guest expands the host"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A small molecule is trapped in a host lattice.",
   "topic_tag": "solid state"
  },
@@ -1366,12 +1366,12 @@
   "difficulty": "medium",
   "question": "Why does the dielectric constant matter for solubility?",
   "options": [
+   "it sets the solvent polarity",
    "it sets the density of the solvent",
    "it sets the vapour pressure of it",
-   "it sets the solvent polarity",
    "it sets the boiling point of it"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A high constant separates ions well.",
   "topic_tag": "solvents"
  },
@@ -1382,12 +1382,12 @@
   "difficulty": "medium",
   "question": "Why is a solid dispersion used?",
   "options": [
-   "the drug is dispersed finely",
    "the drug is dried out fully",
    "the drug is coated with sugar",
+   "the drug is dispersed finely",
    "the drug is chemically changed"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Fine dispersion in a carrier speeds dissolution.",
   "topic_tag": "solid state"
  },
@@ -1398,12 +1398,12 @@
   "difficulty": "medium",
   "question": "Why does solubility fall at very high salt levels?",
   "options": [
-   "water is bound by the ions",
    "the drug is bound by the ions",
+   "the pH changes sharply",
    "the temperature falls away",
-   "the pH changes sharply"
+   "water is bound by the ions"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Ions take up the water the drug needs.",
   "topic_tag": "solubility"
  },
@@ -1415,11 +1415,11 @@
   "question": "Why is a hygroscopic powder stored dry?",
   "options": [
    "it may gain static charge",
-   "it may cake and stick",
+   "it may lose its potency",
    "it may lose its flow",
-   "it may lose its potency"
+   "it may cake and stick"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Absorbed water turns the powder sticky.",
   "topic_tag": "solid state"
  },
@@ -1430,12 +1430,12 @@
   "difficulty": "medium",
   "question": "Why does the heat of solution matter in manufacture?",
   "options": [
+   "it heats the batch",
    "it changes the pH value",
    "it changes the assay",
-   "it heats the batch",
    "it changes the dose"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A large heat effect warms or chills the batch.",
   "topic_tag": "dissolution"
  },
@@ -1446,12 +1446,12 @@
   "difficulty": "hard",
   "question": "A drug dissolves poorly in water but well in alcohol. It is:",
   "options": [
-   "lipophilic",
-   "hydrophilic",
    "polymeric",
-   "strongly ionic"
+   "lipophilic",
+   "strongly ionic",
+   "hydrophilic"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "It prefers the non-polar solvent.",
   "topic_tag": "solvents"
  },
@@ -1462,12 +1462,12 @@
   "difficulty": "hard",
   "question": "Two polymorphs dissolve at different rates because they differ in:",
   "options": [
-   "salt form",
-   "particle shape",
+   "molecular weight",
    "lattice energy",
-   "molecular weight"
+   "salt form",
+   "particle shape"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each form needs a different energy to break up.",
   "topic_tag": "solid state"
  },
@@ -1479,9 +1479,9 @@
   "question": "A drug solution turns cloudy when it is cooled. This shows:",
   "options": [
    "the drug load is high",
-   "the solvent evaporated",
-   "the drug hydrolysed",
-   "the pH value was wrong"
+   "the pH was wrong",
+   "the drug hydrolyses",
+   "solvent evaporated"
   ],
   "answer_index": 0,
   "explanation": "Less drug dissolves at the lower temperature.",
@@ -1494,12 +1494,12 @@
   "difficulty": "hard",
   "question": "A drug's solubility rises sharply above its pKa because:",
   "options": [
-   "the ionised form dominates",
    "the unionised form dominates",
-   "the drug forms a complex",
-   "the drug starts to melt"
+   "the drug starts to melt",
+   "the ionised form dominates",
+   "the drug forms a complex"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Ionisation makes the molecule water soluble.",
   "topic_tag": "ionisation"
  },
@@ -1510,12 +1510,12 @@
   "difficulty": "hard",
   "question": "Which pair of properties decides whether a solvent dissolves a drug?",
   "options": [
+   "density and viscosity",
    "boiling point and viscosity",
    "polarity and H bonding",
-   "density and viscosity",
    "density and clarity"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Matching polarity and bonding drive dissolution.",
   "topic_tag": "solvents"
  },
@@ -1526,12 +1526,12 @@
   "difficulty": "hard",
   "question": "Adding salt to a drug solution lowers solubility. The effect is:",
   "options": [
-   "hydrotropy",
    "co-solvency",
-   "salting in",
-   "salting out"
+   "salting out",
+   "hydrotropy",
+   "salting in"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The salt competes for the water.",
   "topic_tag": "solubility"
  },
@@ -1542,10 +1542,10 @@
   "difficulty": "hard",
   "question": "A solid melts below its own melting point when mixed with another solid because:",
   "options": [
-   "a hydrate is formed",
    "a salt is formed",
+   "a solvate is formed",
    "a eutectic forms",
-   "a solvate is formed"
+   "a hydrate is formed"
   ],
   "answer_index": 2,
   "explanation": "The mixture has a lower melting point than either.",
@@ -1558,12 +1558,12 @@
   "difficulty": "hard",
   "question": "A drug solution freezes below the freezing point of water. The effect depends on:",
   "options": [
-   "the size of the particles",
-   "the number of particles",
    "the habit of the drug",
-   "the density of the drug"
+   "the size of the particles",
+   "the density of the drug",
+   "the number of particles"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Freezing point depression counts particles.",
   "topic_tag": "colligative"
  },
@@ -1590,12 +1590,12 @@
   "difficulty": "hard",
   "question": "A drug is stored in a desiccator because it is:",
   "options": [
-   "volatile",
-   "deliquescent",
    "photo labile",
-   "efflorescent"
+   "efflorescent",
+   "volatile",
+   "deliquescent"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "It would otherwise take water from the air.",
   "topic_tag": "solid state"
  },
@@ -1607,11 +1607,11 @@
   "question": "Rheology is the study of:",
   "options": [
    "weight and volume of the sample",
-   "flow and deformation",
+   "heat and light",
    "density and weight",
-   "heat and light"
+   "flow and deformation"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "It describes how materials answer a stress.",
   "topic_tag": "rheology"
  },
@@ -1622,12 +1622,12 @@
   "difficulty": "easy",
   "question": "A Newtonian liquid has a viscosity that is:",
   "options": [
+   "constant at any shear",
    "rising as shear rises",
    "Zero shear rates",
-   "falling as shear rises",
-   "constant at any shear"
+   "falling as shear rises"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Shear stress and shear rate stay in proportion.",
   "topic_tag": "rheology"
  },
@@ -1638,12 +1638,12 @@
   "difficulty": "easy",
   "question": "A pseudoplastic material:",
   "options": [
-   "Flows when warm",
    "thins as shear rises",
    "Rarely flows",
+   "Flows when warm",
    "thickens as shear rises"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Shear lines the molecules up and it flows.",
   "topic_tag": "rheology"
  },
@@ -1655,8 +1655,8 @@
   "question": "A dilatant material:",
   "options": [
    "keeps constant viscosity",
-   "thins as shear rises",
    "Flows when cold",
+   "thins as shear rises",
    "thickens as shear rises"
   ],
   "answer_index": 3,
@@ -1670,12 +1670,12 @@
   "difficulty": "easy",
   "question": "A Bingham body has:",
   "options": [
-   "No viscosity",
    "No yield value",
-   "a yield value",
-   "a constant viscosity"
+   "a constant viscosity",
+   "No viscosity",
+   "a yield value"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "It stays solid until the yield stress is passed.",
   "topic_tag": "rheology"
  },
@@ -1686,10 +1686,10 @@
   "difficulty": "easy",
   "question": "Thixotropy means the structure:",
   "options": [
-   "melts when it is warmed",
+   "breaks down for good",
    "dries when it is standing",
    "rebuilds on standing",
-   "breaks down for good"
+   "melts when it is warmed"
   ],
   "answer_index": 2,
   "explanation": "The gel sets again after the shear stops.",
@@ -1702,12 +1702,12 @@
   "difficulty": "easy",
   "question": "Surface tension is the force at:",
   "options": [
-   "a gas centre",
-   "the centre of a solid mass",
+   "a liquid centre",
    "a liquid surface",
-   "a liquid centre"
+   "the centre of a solid mass",
+   "a gas centre"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Surface molecules pull inwards and tighten the film.",
   "topic_tag": "surface"
  },
@@ -1718,10 +1718,10 @@
   "difficulty": "easy",
   "question": "A surfactant molecule has:",
   "options": [
-   "two water loving parts",
+   "One charged part",
    "two oil loving parts",
    "two different ends",
-   "One charged part"
+   "two water loving parts"
   ],
   "answer_index": 2,
   "explanation": "The two ends give it affinity for both phases.",
@@ -1734,10 +1734,10 @@
   "difficulty": "easy",
   "question": "The CMC is the concentration at which:",
   "options": [
-   "the surface freezes",
+   "the drug precipitates",
    "the viscosity falls",
    "micelles begin to form",
-   "the drug precipitates out"
+   "the surface freezes"
   ],
   "answer_index": 2,
   "explanation": "Above it surfactant molecules cluster into micelles.",
@@ -1750,12 +1750,12 @@
   "difficulty": "easy",
   "question": "Micelles solubilise:",
   "options": [
-   "water soluble inorganic salts",
-   "water insoluble drugs",
    "ionic buffers",
-   "gaseous drugs"
+   "inorganic salts",
+   "gaseous drugs",
+   "water insoluble drugs"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "An oily drug sits inside the micelle core.",
   "topic_tag": "solubilisation"
  },
@@ -1766,12 +1766,12 @@
   "difficulty": "easy",
   "question": "A low HLB surfactant favours:",
   "options": [
-   "a water in oil emulsion",
    "an oil in water emulsion",
-   "a clear true solution",
-   "a dry powder blend"
+   "a dry powder blend",
+   "a water in oil emulsion",
+   "a clear true solution"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Lipophilic surfactants stabilise oily outer phases.",
   "topic_tag": "surfactants"
  },
@@ -1782,12 +1782,12 @@
   "difficulty": "easy",
   "question": "A lyophilic colloid:",
   "options": [
-   "loves the solvent",
    "Is usually coarse",
    "repels the solvent",
-   "has no particles"
+   "has no particles",
+   "loves the solvent"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Its particles are strongly solvated.",
   "topic_tag": "colloids"
  },
@@ -1798,12 +1798,12 @@
   "difficulty": "easy",
   "question": "A lyophobic colloid is:",
   "options": [
-   "a true molecular solution",
    "a coarse powder blend",
    "readily wetted by the solvent",
-   "poorly wetted by the solvent"
+   "poorly wetted by the solvent",
+   "a true molecular solution"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "It has little affinity for the liquid.",
   "topic_tag": "colloids"
  },
@@ -1814,10 +1814,10 @@
   "difficulty": "easy",
   "question": "The Tyndall effect is:",
   "options": [
-   "heat loss by colloids",
+   "charge change on heating",
    "light scattering",
    "light absorption by dyes",
-   "charge change on heating"
+   "heat loss by colloids"
   ],
   "answer_index": 1,
   "explanation": "Colloidal particles scatter a beam of light.",
@@ -1830,9 +1830,9 @@
   "difficulty": "easy",
   "question": "Brownian motion keeps colloids:",
   "options": [
-   "settled out",
    "charged",
    "warm",
+   "settled out",
    "suspended"
   ],
   "answer_index": 3,
@@ -1862,12 +1862,12 @@
   "difficulty": "easy",
   "question": "A protective colloid:",
   "options": [
-   "adds viscosity to the system",
-   "stops particles coagulating",
+   "adds a charge to the system",
    "starts coagulation at once",
-   "adds a charge to the system"
+   "adds viscosity to the system",
+   "stops particles coagulating"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "It coats particles and shields them.",
   "topic_tag": "colloids"
  },
@@ -1878,12 +1878,12 @@
   "difficulty": "easy",
   "question": "Coagulation of a colloid means the particles:",
   "options": [
-   "Dissolve away",
-   "evaporate",
    "clump together",
-   "change charge"
+   "Dissolve away",
+   "change charge",
+   "evaporate"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The charge barrier fails and they aggregate.",
   "topic_tag": "colloids"
  },
@@ -1894,12 +1894,12 @@
   "difficulty": "easy",
   "question": "A gel contains:",
   "options": [
-   "a coarse powder blend",
-   "a true molecular solution",
    "A gas phase",
-   "a network holding liquid"
+   "a true molecular solution",
+   "a network holding liquid",
+   "a coarse powder blend"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A solid network traps the liquid phase.",
   "topic_tag": "gels"
  },
@@ -1912,10 +1912,10 @@
   "options": [
    "beads up on a solid surface",
    "evaporates off it",
-   "spreads over a solid",
-   "reacts with it"
+   "reacts with it",
+   "spreads over a solid"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A low contact angle means good wetting.",
   "topic_tag": "surface"
  },
@@ -1926,12 +1926,12 @@
   "difficulty": "medium",
   "question": "Why does a pseudoplastic gel spread when it is rubbed?",
   "options": [
-   "the gel warms and thins",
-   "the gel dries and sets",
    "shear breaks it up",
-   "the gel absorbs water"
+   "the gel absorbs water",
+   "the gel dries and sets",
+   "the gel warms and thins"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Shear breaks the network and viscosity drops.",
   "topic_tag": "rheology"
  },
@@ -1942,12 +1942,12 @@
   "difficulty": "medium",
   "question": "Why does thixotropy help a suspension?",
   "options": [
-   "It not redisperses",
    "It not settles in the bottle",
    "it sets, then flows",
-   "it thickens when it is shaken"
+   "it thickens when it is shaken",
+   "It not redisperses"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "A gel structure holds particles still.",
   "topic_tag": "rheology"
  },
@@ -1958,12 +1958,12 @@
   "difficulty": "medium",
   "question": "Why does a dilatant paste feel stiff when stirred fast?",
   "options": [
-   "the particles jam together",
    "the polymer melts away",
-   "the liquid freezes solid",
-   "the liquid evaporates fast"
+   "the liquid evaporates fast",
+   "the particles jam together",
+   "the liquid freezes solid"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Fast shear squeezes liquid out of the gaps.",
   "topic_tag": "rheology"
  },
@@ -1975,9 +1975,9 @@
   "question": "Why is a yield value wanted in an ointment?",
   "options": [
    "it stays where spread",
+   "it dries very quickly",
    "it runs off the skin",
-   "it melts at body heat",
-   "it dries very quickly"
+   "it melts at body heat"
   ],
   "answer_index": 0,
   "explanation": "It does not flow until a stress is applied.",
@@ -1990,12 +1990,12 @@
   "difficulty": "medium",
   "question": "Why do surfactants lower surface tension?",
   "options": [
-   "they raise the pH value",
-   "they add charge to it",
    "they raise the viscosity",
-   "they line the interface"
+   "they add charge to it",
+   "they line the interface",
+   "they raise the pH value"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The film is replaced by surfactant molecules.",
   "topic_tag": "surface"
  },
@@ -2006,12 +2006,12 @@
   "difficulty": "medium",
   "question": "Why is a surfactant used as a wetting agent?",
   "options": [
-   "it raises the viscosity",
    "it lowers the pH value",
-   "it lowers the contact angle",
-   "it raises the contact angle"
+   "it raises the contact angle",
+   "it raises the viscosity",
+   "it lowers the contact angle"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Water spreads over the powder instead of beading.",
   "topic_tag": "surface"
  },
@@ -2022,12 +2022,12 @@
   "difficulty": "medium",
   "question": "Why is a surfactant added to a suspension of a hydrophobic drug?",
   "options": [
-   "the powder wets and spreads",
    "the drug dissolves fully",
-   "the drug melts in the water",
-   "the powder settles faster"
+   "the powder wets and spreads",
+   "the powder settles faster",
+   "the drug melts in the water"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Wetting lets the liquid surround each particle.",
   "topic_tag": "surfactants"
  },
@@ -2038,12 +2038,12 @@
   "difficulty": "medium",
   "question": "Why does foaming occur in a surfactant solution?",
   "options": [
+   "the drug crystallises out",
    "the liquid freezes solid",
    "air is trapped in films",
-   "the drug crystallises out",
    "the liquid boils away"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Surfactant films hold bubbles of air.",
   "topic_tag": "surface"
  },
@@ -2054,12 +2054,12 @@
   "difficulty": "medium",
   "question": "Why is an antifoam added?",
   "options": [
-   "it warms the foam up",
-   "it charges the foam",
    "it thickens the foam",
-   "it breaks air films"
+   "it breaks air films",
+   "it warms the foam up",
+   "it charges the foam"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "It spreads on the film and ruptures it.",
   "topic_tag": "surface"
  },
@@ -2071,9 +2071,9 @@
   "question": "Why is a micellar solution clear?",
   "options": [
    "the micelles are very small",
-   "the drug is a coarse solid",
    "the micelles are very large",
-   "the drug is a gas"
+   "the drug is a gas",
+   "the drug is a coarse solid"
   ],
   "answer_index": 0,
   "explanation": "Micelles are too small to scatter visible light.",
@@ -2086,10 +2086,10 @@
   "difficulty": "medium",
   "question": "Why does a colloid scatter light?",
   "options": [
-   "the particles are charged",
+   "the particles are very large",
    "the particles are the right size",
    "the particles are fully dissolved",
-   "the particles are very large"
+   "the particles are charged"
   ],
   "answer_index": 1,
   "explanation": "Particles near the wavelength of light scatter it.",
@@ -2104,8 +2104,8 @@
   "options": [
    "it has no solvent affinity",
    "it is far too warm",
-   "it has too much solvent",
-   "it is far too concentrated"
+   "it is far too concentrated",
+   "it has too much solvent"
   ],
   "answer_index": 0,
   "explanation": "Weak solvation lets particles come together.",
@@ -2118,12 +2118,12 @@
   "difficulty": "medium",
   "question": "Why is an electrolyte added to coagulate a colloid?",
   "options": [
+   "it raises the viscosity",
    "it adds the buffer",
    "it reduces the charge",
-   "it raises the viscosity",
    "it raises the charge"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Ions compress the double layer around particles.",
   "topic_tag": "colloids"
  },
@@ -2134,12 +2134,12 @@
   "difficulty": "medium",
   "question": "Why does zeta potential matter for stability?",
   "options": [
-   "low charge keeps them apart",
    "charge has no effect on them",
+   "a high charge keeps them apart",
    "high charge pulls them together",
-   "a high charge keeps them apart"
+   "low charge keeps them apart"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Repulsion between like charges prevents clumping.",
   "topic_tag": "colloids"
  },
@@ -2150,12 +2150,12 @@
   "difficulty": "medium",
   "question": "Why is a protective colloid used?",
   "options": [
-   "it melts the particles",
-   "it coats the particles",
+   "it charges the particles",
    "it dissolves the particles",
-   "it charges the particles"
+   "it coats the particles",
+   "it melts the particles"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "An adsorbed layer blocks coagulation.",
   "topic_tag": "colloids"
  },
@@ -2168,8 +2168,8 @@
   "options": [
    "it must spread and stay",
    "it must run off quickly",
-   "it must dry at once",
-   "it must stay opaque"
+   "it must stay opaque",
+   "it must dry at once"
   ],
   "answer_index": 0,
   "explanation": "It should flow on rubbing and then hold.",
@@ -2182,12 +2182,12 @@
   "difficulty": "medium",
   "question": "Why does temperature lower the viscosity of a liquid?",
   "options": [
-   "molecules join together",
    "molecules move more easily",
    "molecules grow much larger",
+   "molecules join together",
    "molecules lose their charge"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Warm molecules slide past each other.",
   "topic_tag": "rheology"
  },
@@ -2198,12 +2198,12 @@
   "difficulty": "medium",
   "question": "Why is a gel used to hold a drug at the site?",
   "options": [
+   "the network melts at once",
    "the network evaporates away",
    "the network slows diffusion",
-   "the network speeds up flow",
-   "the network melts at once"
+   "the network speeds up flow"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A tight network releases the drug slowly.",
   "topic_tag": "gels"
  },
@@ -2214,12 +2214,12 @@
   "difficulty": "medium",
   "question": "Why is the contact angle measured?",
   "options": [
-   "it shows the charge of it",
    "it shows how well it wets",
+   "it shows the charge of it",
    "it shows the density of it",
    "it shows the viscosity of it"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A small angle means the liquid spreads.",
   "topic_tag": "surface"
  },
@@ -2230,12 +2230,12 @@
   "difficulty": "medium",
   "question": "Why is a surfactant chosen by its HLB?",
   "options": [
+   "it shows the oil/water balance",
    "it shows the density of the product",
    "it shows the purity of the drug",
-   "it shows the melting point of it",
-   "it shows the oil/water balance"
+   "it shows the melting point of it"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The number places the surfactant on a scale.",
   "topic_tag": "surfactants"
  },
@@ -2246,12 +2246,12 @@
   "difficulty": "hard",
   "question": "A suspension settles and cannot be shaken up. The likely cause is:",
   "options": [
-   "the particles have caked",
    "the particles are flocculated",
    "the viscosity is far too high",
-   "the drug is far too soluble"
+   "the drug is far too soluble",
+   "the particles have caked"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Separate particles pack into a hard cake.",
   "topic_tag": "colloids"
  },
@@ -2262,8 +2262,8 @@
   "difficulty": "hard",
   "question": "A colloid turns cloudy and settles after salt is added. This is:",
   "options": [
-   "peptisation",
    "solubilisation",
+   "peptisation",
    "coagulation",
    "hydrotropy"
   ],
@@ -2278,12 +2278,12 @@
   "difficulty": "hard",
   "question": "A gel becomes fluid after shaking and stays fluid. It lacks:",
   "options": [
-   "no rebuild",
+   "a low viscosity",
    "a high viscosity",
    "a solvent phase",
-   "a low viscosity"
+   "no rebuild"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A thixotropic gel sets again on standing.",
   "topic_tag": "rheology"
  },
@@ -2294,12 +2294,12 @@
   "difficulty": "hard",
   "question": "Which surfactant would best stabilise an oil in water emulsion?",
   "options": [
-   "a fatty alcohol",
-   "an ionic salt",
+   "a lipophilic surfactant",
    "a hydrophilic one",
-   "a lipophilic surfactant"
+   "an ionic salt",
+   "a fatty alcohol"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The outer water phase needs a water loving film.",
   "topic_tag": "surfactants"
  },
@@ -2310,12 +2310,12 @@
   "difficulty": "hard",
   "question": "A foam persists after the surfactant is used up because:",
   "options": [
-   "elastic films",
-   "the films are cold",
    "the films are dry",
-   "the films are dark"
+   "elastic films",
+   "the films are dark",
+   "the films are cold"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Elastic films stretch instead of breaking.",
   "topic_tag": "surface"
  },
@@ -2327,9 +2327,9 @@
   "question": "Which change reduces the viscosity of a pseudoplastic gel?",
   "options": [
    "a higher shear rate",
-   "a lower temperature",
    "a lower shear rate",
-   "a higher polymer level"
+   "a higher polymer level",
+   "a lower temperature"
   ],
   "answer_index": 0,
   "explanation": "More shear breaks more of the structure.",
@@ -2343,9 +2343,9 @@
   "question": "A colloid is protected from coagulation by:",
   "options": [
    "an adsorbed polymer layer",
+   "a higher electrolyte level",
    "a lower pH value",
-   "a warmer temperature",
-   "a higher electrolyte level"
+   "a warmer temperature"
   ],
   "answer_index": 0,
   "explanation": "The layer keeps particles from touching.",
@@ -2359,8 +2359,8 @@
   "question": "Which pair of tests characterises a semisolid?",
   "options": [
    "charge and gloss",
-   "weight and size",
    "hardness and friability",
+   "weight and size",
    "flow curve and yield"
   ],
   "answer_index": 3,
@@ -2374,12 +2374,12 @@
   "difficulty": "hard",
   "question": "Micellar solubilisation raises solubility because the drug:",
   "options": [
+   "enters the micelle",
    "binds the counter ion",
    "melts in the water",
-   "reacts with the surfactant",
-   "enters the micelle"
+   "reacts with the surfactant"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The oily interior dissolves the oily drug.",
   "topic_tag": "solubilisation"
  },
@@ -2390,7 +2390,7 @@
   "difficulty": "hard",
   "question": "Which change would most raise the surface activity of a surfactant?",
   "options": [
-   "a shorter hydrocarbon chain",
+   "a shorter chain",
    "a lower concentration",
    "a higher salt content",
    "a longer hydrocarbon chain"
@@ -2406,10 +2406,10 @@
   "difficulty": "easy",
   "question": "A suspension is a:",
   "options": [
-   "dispersion of gas in liquid",
    "solution of solid in liquid",
+   "dispersion of oil in water",
    "dispersion of solid in liquid",
-   "dispersion of liquid in liquid"
+   "dispersion of gas in liquid"
   ],
   "answer_index": 2,
   "explanation": "Insoluble solid is held throughout a liquid.",
@@ -2423,9 +2423,9 @@
   "question": "An emulsion is a:",
   "options": [
    "liquid dispersed in liquid",
-   "dispersion of solid in liquid",
    "mixture of solid in solid",
-   "solution of gas in liquid"
+   "solution of gas in liquid",
+   "solid dispersed in liquid"
   ],
   "answer_index": 0,
   "explanation": "One liquid is spread through an immiscible one.",
@@ -2438,10 +2438,10 @@
   "difficulty": "easy",
   "question": "Stokes law relates the settling rate to:",
   "options": [
-   "pH and buffer strength",
+   "dose and unit weight",
    "density and refractive index",
    "size and viscosity",
-   "dose and unit weight"
+   "pH and buffer strength"
   ],
   "answer_index": 2,
   "explanation": "Size, density and viscosity set the rate.",
@@ -2454,12 +2454,12 @@
   "difficulty": "easy",
   "question": "Creaming in an emulsion is:",
   "options": [
-   "droplet drift up or down",
    "crystal growth inside it",
    "chemical degradation of it",
-   "irreversible breaking of it"
+   "irreversible breaking of it",
+   "droplet drift up or down"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Droplets gather at the top or bottom.",
   "topic_tag": "emulsions"
  },
@@ -2470,12 +2470,12 @@
   "difficulty": "easy",
   "question": "Coalescence means the droplets:",
   "options": [
-   "divide into smaller drops",
-   "gain a surface charge",
    "merge into larger drops",
-   "lose their surface charge"
+   "gain a surface charge",
+   "divide into smaller drops",
+   "lose surface charge"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The film fails and drops fuse.",
   "topic_tag": "emulsions"
  },
@@ -2486,12 +2486,12 @@
   "difficulty": "easy",
   "question": "Cracking of an emulsion is:",
   "options": [
-   "a slight cream layer on top",
    "total separation of phases",
-   "a pH shift on storage",
-   "a charge change on storage"
+   "a charge change on storage",
+   "a slight cream layer on top",
+   "a pH shift on storage"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The two phases separate for good.",
   "topic_tag": "emulsions"
  },
@@ -2502,12 +2502,12 @@
   "difficulty": "easy",
   "question": "A flocculating agent makes the particles form:",
   "options": [
-   "loose clumps",
-   "a true solution",
    "a hard compacted cake",
-   "large single crystals"
+   "large single crystals",
+   "a true solution",
+   "loose clumps"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Loose flocs settle but redisperse.",
   "topic_tag": "suspensions"
  },
@@ -2518,12 +2518,12 @@
   "difficulty": "easy",
   "question": "A deflocculated suspension settles:",
   "options": [
-   "fast into loose flocs",
    "slowly into a cake",
+   "fast into loose flocs",
    "as a clear solution",
    "Not in storage"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Separate particles pack into a sediment.",
   "topic_tag": "suspensions"
  },
@@ -2535,11 +2535,11 @@
   "question": "The sedimentation volume compares the:",
   "options": [
    "the charge of two samples",
-   "settled and initial bulk",
    "pH of two samples",
-   "dose of two samples"
+   "dose of two samples",
+   "settled and initial bulk"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "It is the settled height over the initial height.",
   "topic_tag": "suspensions"
  },
@@ -2551,11 +2551,11 @@
   "question": "A suspending agent works by:",
   "options": [
    "lowering the pH value",
+   "adding the preservative",
    "raising the viscosity",
-   "adding the buffer",
-   "adding the preservative"
+   "adding the buffer"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A thicker liquid slows the settling.",
   "topic_tag": "suspensions"
  },
@@ -2566,12 +2566,12 @@
   "difficulty": "easy",
   "question": "A wetting agent lowers the:",
   "options": [
-   "osmotic pressure of it",
-   "contact angle",
    "surface charge of the powder",
-   "viscosity of the liquid"
+   "viscosity of the liquid",
+   "contact angle",
+   "osmotic pressure of it"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The liquid then spreads over the powder.",
   "topic_tag": "suspensions"
  },
@@ -2583,11 +2583,11 @@
   "question": "Ostwald ripening is the:",
   "options": [
    "shrinkage of large crystals",
-   "loss of viscosity on storage",
    "growth of big crystals",
+   "loss of viscosity on storage",
    "loss of charge on storage"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Small crystals dissolve and feed the large ones.",
   "topic_tag": "suspensions"
  },
@@ -2615,11 +2615,11 @@
   "question": "A multiple emulsion contains:",
   "options": [
    "solid inside a liquid",
+   "crystals in a gel",
    "gas inside a solid",
-   "droplets in droplets",
-   "crystals inside a gel"
+   "droplets in droplets"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A w/o/w system has drops within drops.",
   "topic_tag": "emulsions"
  },
@@ -2630,12 +2630,12 @@
   "difficulty": "easy",
   "question": "An emulsifier prevents:",
   "options": [
-   "dissolution of the drug",
    "a charge change",
-   "droplet coalescence",
-   "a viscosity rise"
+   "dissolution of the drug",
+   "a viscosity rise",
+   "droplet coalescence"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Its film keeps droplets from touching.",
   "topic_tag": "emulsions"
  },
@@ -2646,12 +2646,12 @@
   "difficulty": "easy",
   "question": "A hydrophilic colloid emulsifier works by:",
   "options": [
-   "raising the drug dose",
    "forming a strong film",
+   "raising the drug dose",
    "lowering the pH value",
    "adding the buffer"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A thick adsorbed film resists merging.",
   "topic_tag": "emulsions"
  },
@@ -2662,12 +2662,12 @@
   "difficulty": "easy",
   "question": "Finely divided solids stabilise emulsions by:",
   "options": [
-   "dissolving in the water",
+   "at the interface",
    "raising the drug dose",
    "dissolving in the oil",
-   "at the interface"
+   "dissolving in the water"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Particles form a mechanical barrier.",
   "topic_tag": "emulsions"
  },
@@ -2678,12 +2678,12 @@
   "difficulty": "easy",
   "question": "Homogenisation reduces the:",
   "options": [
-   "droplet size",
    "charge of the product",
    "drug content",
+   "droplet size",
    "viscosity of the product"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Strong shear breaks drops into smaller ones.",
   "topic_tag": "emulsions"
  },
@@ -2694,12 +2694,12 @@
   "difficulty": "easy",
   "question": "Which test identifies an o/w emulsion?",
   "options": [
-   "heating it to boiling",
    "dilution with water",
-   "freezing it solid",
-   "dilution with oil"
+   "dilution with oil",
+   "heating to boiling",
+   "freezing it solid"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "It mixes with the outer water phase.",
   "topic_tag": "emulsions"
  },
@@ -2712,10 +2712,10 @@
   "options": [
    "the charge fades away",
    "the viscosity falls away",
-   "the drug precipitates out",
-   "o/w changes to w/o"
+   "o/w changes to w/o",
+   "the drug precipitates out"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The phases swap their roles.",
   "topic_tag": "emulsions"
  },
@@ -2726,12 +2726,12 @@
   "difficulty": "medium",
   "question": "Why is a flocculated suspension easier to dose?",
   "options": [
+   "It not settles",
    "it sets solid in the bottle",
    "it redisperses on shaking",
-   "it stays perfectly clear",
-   "It not settles"
+   "it stays perfectly clear"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Loose flocs break up on shaking.",
   "topic_tag": "suspensions"
  },
@@ -2742,12 +2742,12 @@
   "difficulty": "medium",
   "question": "Why does a deflocculated suspension cake?",
   "options": [
+   "the particles stay apart",
    "the particles pack closely",
    "the particles dissolve away",
-   "the particles melt together",
-   "the particles stay apart"
+   "the particles melt"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Close packing leaves no liquid between them.",
   "topic_tag": "suspensions"
  },
@@ -2758,12 +2758,12 @@
   "difficulty": "medium",
   "question": "Why does a smaller particle settle more slowly?",
   "options": [
-   "the pH of the liquid rises",
-   "the rate falls with size",
    "the density of it rises",
-   "the rate rises with size"
+   "the rate rises with size",
+   "the pH of the liquid rises",
+   "the rate falls with size"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Stokes law squares the size term.",
   "topic_tag": "suspensions"
  },
@@ -2774,10 +2774,10 @@
   "difficulty": "medium",
   "question": "Why does a higher viscosity slow settling?",
   "options": [
-   "the charge of the liquid falls",
+   "particle density falls",
    "the pH of the liquid rises",
    "the drag on particles rises",
-   "the density of particles falls"
+   "the charge of the liquid falls"
   ],
   "answer_index": 2,
   "explanation": "A thick liquid holds particles back.",
@@ -2790,12 +2790,12 @@
   "difficulty": "medium",
   "question": "Why is an electrolyte used for flocculation?",
   "options": [
-   "it raises the charge",
-   "it raises the viscosity",
    "it adds the buffer",
-   "it reduces the charge"
+   "it raises the charge",
+   "it reduces the charge",
+   "it raises the viscosity"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The repulsion between particles is weakened.",
   "topic_tag": "suspensions"
  },
@@ -2807,8 +2807,8 @@
   "question": "Why is a polymer used as a flocculating agent?",
   "options": [
    "it charges the particles",
-   "it dissolves the particles",
    "it melts the particles",
+   "it dissolves the particles",
    "it bridges the particles"
   ],
   "answer_index": 3,
@@ -2822,12 +2822,12 @@
   "difficulty": "medium",
   "question": "Why is a surfactant used in a suspension?",
   "options": [
-   "it helps the powder wet",
    "it adds the buffer",
-   "it raises the drug dose",
-   "it raises the pH value"
+   "it helps the powder wet",
+   "it raises the pH value",
+   "it raises the drug dose"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Wetting lets the liquid surround the solid.",
   "topic_tag": "suspensions"
  },
@@ -2839,9 +2839,9 @@
   "question": "Why does crystal growth spoil a suspension?",
   "options": [
    "the dose becomes uneven",
-   "the charge changes on storage",
+   "the viscosity changes on storage",
    "the pH changes on storage",
-   "the viscosity changes on storage"
+   "the charge changes on storage"
   ],
   "answer_index": 0,
   "explanation": "Big crystals settle and dose unevenly.",
@@ -2854,12 +2854,12 @@
   "difficulty": "medium",
   "question": "Why is an emulsion homogenised?",
   "options": [
-   "the charge blends better",
    "small drops cream slowly",
    "the drug dissolves faster",
+   "the charge blends better",
    "the pH becomes stable"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Small drops drift slowly and stay mixed.",
   "topic_tag": "emulsions"
  },
@@ -2870,12 +2870,12 @@
   "difficulty": "medium",
   "question": "Why does an emulsifier need an oil loving part?",
   "options": [
-   "it must add the charge",
-   "it must raise viscosity",
+   "it must dissolve in water",
    "it must enter the oil",
-   "it must dissolve in water"
+   "it must add the charge",
+   "it must raise viscosity"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The tail anchors in the oil droplet.",
   "topic_tag": "emulsions"
  },
@@ -2886,12 +2886,12 @@
   "difficulty": "medium",
   "question": "Why is HLB used to choose an emulsifier?",
   "options": [
-   "it predicts the dose needed",
    "it predicts the charge of it",
    "it predicts the pH value",
-   "it predicts the type formed"
+   "it predicts the type formed",
+   "it predicts the dose needed"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The balance decides which phase is outer.",
   "topic_tag": "emulsions"
  },
@@ -2902,12 +2902,12 @@
   "difficulty": "medium",
   "question": "Why does creaming not always mean failure?",
   "options": [
-   "it improves the dose",
    "it changes the pH value",
+   "it reverses on shaking",
    "It is permanent",
-   "it reverses on shaking"
+   "it improves the dose"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The drops are intact and can be remixed.",
   "topic_tag": "emulsions"
  },
@@ -2918,10 +2918,10 @@
   "difficulty": "medium",
   "question": "Why is a thick emulsion more stable?",
   "options": [
+   "the drug dissolves faster",
    "the pH rises steadily",
-   "the droplets become smaller",
    "droplets move slowly",
-   "the drug dissolves faster"
+   "the droplets become smaller"
   ],
   "answer_index": 2,
   "explanation": "Viscosity slows creaming and collision.",
@@ -2934,10 +2934,10 @@
   "difficulty": "medium",
   "question": "Why does an emulsion break when it is heated?",
   "options": [
-   "the drug dissolves away",
+   "the charge falls",
    "the film is weakened",
    "the pH rises sharply",
-   "the charge falls"
+   "the drug dissolves away"
   ],
   "answer_index": 1,
   "explanation": "Heat disorders the interfacial film.",
@@ -2950,12 +2950,12 @@
   "difficulty": "medium",
   "question": "Why is a preservative needed in an o/w emulsion?",
   "options": [
-   "the drug is unstable",
-   "oil supports microbes",
+   "the emulsifier is toxic",
    "water supports microbes",
-   "the emulsifier is toxic"
+   "oil supports microbes",
+   "the drug is unstable"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The outer water phase carries the growth.",
   "topic_tag": "emulsions"
  },
@@ -2966,12 +2966,12 @@
   "difficulty": "medium",
   "question": "Why is the particle size of a suspension controlled?",
   "options": [
-   "it sets the pH value",
-   "it sets the dose rate",
+   "it sets settling rate",
    "it sets the drug dose",
-   "it sets settling rate"
+   "it sets the dose rate",
+   "it sets the pH value"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Small particles stay suspended longer.",
   "topic_tag": "suspensions"
  },
@@ -2982,10 +2982,10 @@
   "difficulty": "medium",
   "question": "Why is a suspension shaken before a dose?",
   "options": [
-   "the charge must be even",
-   "the drug must be spread",
    "the pH must be checked",
-   "the bottle must be wiped"
+   "the drug must be spread",
+   "the bottle must be wiped",
+   "the charge must be even"
   ],
   "answer_index": 1,
   "explanation": "Settled solid must be redispersed for dosing.",
@@ -2998,12 +2998,12 @@
   "difficulty": "medium",
   "question": "Why does an o/w emulsion feel cool on the skin?",
   "options": [
+   "water evaporates off it",
    "the drug cools the skin",
-   "the emulsifier cools it",
    "oil evaporates from it",
-   "water evaporates off it"
+   "the emulsifier cools it"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Evaporating water takes heat away.",
   "topic_tag": "emulsions"
  },
@@ -3014,12 +3014,12 @@
   "difficulty": "medium",
   "question": "Why is a low HLB emulsifier chosen for a w/o cream?",
   "options": [
-   "it is fully ionic",
    "it is fully water soluble",
-   "it prefers the oil phase",
-   "it prefers the water phase"
+   "it prefers the water phase",
+   "it is fully ionic",
+   "it prefers the oil phase"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "An oil loving film surrounds water drops.",
   "topic_tag": "emulsions"
  },
@@ -3030,12 +3030,12 @@
   "difficulty": "medium",
   "question": "Why is the interfacial film important?",
   "options": [
+   "it raises the pH value",
    "it keeps drops apart",
    "it dissolves the oil",
-   "it raises the pH value",
    "it adds the charge"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The film is a barrier to contact.",
   "topic_tag": "emulsions"
  },
@@ -3046,12 +3046,12 @@
   "difficulty": "hard",
   "question": "A suspension forms a cake that will not shake up. The cause is:",
   "options": [
+   "deflocculation",
    "a very coarse particle size",
-   "flocculation",
    "too much suspending agent",
-   "deflocculation"
+   "flocculation"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Separate particles settle into a hard sediment.",
   "topic_tag": "suspensions"
  },
@@ -3078,12 +3078,12 @@
   "difficulty": "hard",
   "question": "Which change makes an emulsion cream more slowly?",
   "options": [
-   "a warmer store room",
    "a lower viscosity",
-   "smaller droplets",
-   "larger droplets"
+   "a warmer store room",
+   "larger droplets",
+   "smaller droplets"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Small drops drift up more slowly.",
   "topic_tag": "emulsions"
  },
@@ -3094,12 +3094,12 @@
   "difficulty": "hard",
   "question": "A suspension has a high sedimentation volume. This means:",
   "options": [
-   "the pH has fallen",
    "the drug has dissolved",
-   "the cake is very hard",
-   "the flocs are loose"
+   "the flocs are loose",
+   "the pH has fallen",
+   "the cake is very hard"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A tall loose sediment shows flocculation.",
   "topic_tag": "suspensions"
  },
@@ -3111,11 +3111,11 @@
   "question": "Which pair of tests shows an emulsion has inverted?",
   "options": [
    "hardness and friability",
-   "conductivity and dye",
+   "weight and size",
    "charge and gloss",
-   "weight and size"
+   "conductivity and dye"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The outer phase decides both results.",
   "topic_tag": "emulsions"
  },
@@ -3126,12 +3126,12 @@
   "difficulty": "hard",
   "question": "A drug crystallises in a suspension on storage because:",
   "options": [
-   "solubility changed",
-   "the charge faded out",
    "the dose was too low",
+   "the charge faded out",
+   "solubility changed",
    "the stopper was loose"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Cooling or solvent loss lowers solubility.",
   "topic_tag": "suspensions"
  },
@@ -3158,12 +3158,12 @@
   "difficulty": "hard",
   "question": "An o/w emulsion is diluted with oil and separates. This shows:",
   "options": [
+   "the drug has precipitated",
    "the test was wrong for it",
-   "the pH is far too low",
    "the emulsion is truly o/w",
-   "the drug has precipitated"
+   "the pH is far too low"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "An o/w emulsion mixes with water, not oil.",
   "topic_tag": "emulsions"
  },
@@ -3190,12 +3190,12 @@
   "difficulty": "hard",
   "question": "Which pair of tests belongs to a suspension batch?",
   "options": [
-   "settling and shaking",
    "hardness and friability",
+   "settling and shaking",
    "charge and gloss",
    "weight and thickness"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Both show the product can be resuspended.",
   "topic_tag": "suspensions"
  },
@@ -3255,8 +3255,8 @@
   "question": "A water soluble base is made from:",
   "options": [
    "macrogols",
-   "petrolatum",
-   "castor oil",
+   "lanolin",
+   "gelatin",
    "beeswax"
   ],
   "answer_index": 0,
@@ -3273,7 +3273,7 @@
    "a hydrocarbon base",
    "an oleaginous base",
    "a water soluble base",
-   "a silicone grease base"
+   "a silicone base"
   ],
   "answer_index": 2,
   "explanation": "Water dissolves the base away.",
@@ -3289,7 +3289,7 @@
    "an oleaginous base",
    "a water soluble base",
    "a hydrocarbon base",
-   "a wax rich paste base"
+   "a wax paste base"
   ],
   "answer_index": 1,
   "explanation": "A greasy base would trap the exudate.",
@@ -3303,7 +3303,7 @@
   "question": "A paste is an ointment with a high load of:",
   "options": [
    "volatile oils",
-   "an emulsifying wax blend",
+   "an emulsifying wax",
    "dissolved gas",
    "finely divided solids"
   ],
@@ -3321,7 +3321,7 @@
    "hold a drug on skin",
    "coat a tablet core",
    "fill a body cavity",
-   "sterilise an instrument"
+   "clean instruments"
   ],
   "answer_index": 0,
   "explanation": "Plasters are adhesive medicated sheets.",
@@ -3336,7 +3336,7 @@
   "options": [
    "into the rectum",
    "cold to the eye",
-   "into the ear canal",
+   "into the ear",
    "warm to the skin"
   ],
   "answer_index": 3,
@@ -3432,7 +3432,7 @@
   "options": [
    "traps water in skin",
    "cools the skin",
-   "removes water from it",
+   "removes water",
    "dries the skin"
   ],
   "answer_index": 0,
@@ -3543,7 +3543,7 @@
   "question": "Why does a greasy base hold drug back?",
   "options": [
    "the drug stays dissolved",
-   "the drug evaporates from it",
+   "the drug evaporates",
    "the drug reacts with it",
    "the drug crystallises in it"
   ],
@@ -3574,7 +3574,7 @@
   "difficulty": "medium",
   "question": "Why is a w/o base chosen for a dry skin?",
   "options": [
-   "it removes water from it",
+   "it removes water",
    "it dries the surface out",
    "it holds water in skin",
    "it cools the surface"
@@ -3767,7 +3767,7 @@
   "question": "Why is a silicone base used on a moist area?",
   "options": [
    "it repels water well",
-   "it dissolves in water",
+   "dissolves in water",
    "it absorbs water well",
    "it melts in water"
   ],
@@ -3864,7 +3864,7 @@
   "options": [
    "a very stiff base",
    "an unstable emulsion",
-   "an excess of humectant",
+   "an excess humectant",
    "a very small dose"
   ],
   "answer_index": 1,
@@ -4006,10 +4006,10 @@
   "difficulty": "easy",
   "question": "A suppository is a dosage form shaped for:",
   "options": [
-   "the eye",
+   "the nose",
    "the ear canal",
    "the rectum",
-   "the nose"
+   "the eye"
   ],
   "answer_index": 2,
   "explanation": "It is inserted into the rectum for local or systemic use.",
@@ -4023,9 +4023,9 @@
   "question": "Cocoa butter melts at:",
   "options": [
    "body temperature",
+   "boiling point of water",
    "room temperature",
-   "freezing point of water",
-   "boiling point of water"
+   "freezing point of water"
   ],
   "answer_index": 0,
   "explanation": "It is solid in store and melts in the rectum.",
@@ -4038,12 +4038,12 @@
   "difficulty": "easy",
   "question": "Cocoa butter is a:",
   "options": [
-   "macrogol base",
-   "glycerogelatin base",
    "theobroma oil base",
-   "soap base"
+   "soap base",
+   "glycerogelatin base",
+   "macrogol base"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Theobroma oil is a natural triglyceride.",
   "topic_tag": "bases"
  },
@@ -4054,9 +4054,9 @@
   "difficulty": "easy",
   "question": "A macrogol suppository base is:",
   "options": [
+   "a stiff wax",
    "an oily grease",
    "a dry powder",
-   "a stiff wax",
    "water soluble"
   ],
   "answer_index": 3,
@@ -4070,12 +4070,12 @@
   "difficulty": "easy",
   "question": "A glycerogelatin base contains:",
   "options": [
-   "macrogol and water",
    "glycerin and gelatin",
+   "macrogol and water",
    "petrolatum and wax",
    "cocoa butter and oil"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Gelatin sets the mass in a glycerin water mix.",
   "topic_tag": "bases"
  },
@@ -4086,12 +4086,12 @@
   "difficulty": "easy",
   "question": "The displacement value of a drug is the:",
   "options": [
-   "time taken to set",
    "mass that displaces base",
    "melting point of the base",
-   "weight of an empty mould"
+   "weight of an empty mould",
+   "time taken to set"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "It corrects the base weight for the drug added.",
   "topic_tag": "calculation"
  },
@@ -4102,12 +4102,12 @@
   "difficulty": "easy",
   "question": "Moulds are lubricated before pouring to:",
   "options": [
-   "release the suppository",
-   "sterilise the mould",
    "buffer the base",
-   "raise the melting point"
+   "raise the melting point",
+   "release the suppository",
+   "sterilise the mould"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A thin film lets the shape slide out.",
   "topic_tag": "manufacture"
  },
@@ -4118,12 +4118,12 @@
   "difficulty": "easy",
   "question": "Suppositories are stored in a:",
   "options": [
-   "hot water bath",
-   "cool place",
    "bright sunlight",
-   "warm drying oven"
+   "warm drying oven",
+   "hot water bath",
+   "cool place"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Heat would soften and deform them.",
   "topic_tag": "storage"
  },
@@ -4136,10 +4136,10 @@
   "options": [
    "fluid bed drying",
    "wet granulation",
-   "roller compaction",
-   "fusion in a mould"
+   "fusion in a mould",
+   "roller compaction"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Melted base is poured into the mould.",
   "topic_tag": "manufacture"
  },
@@ -4150,12 +4150,12 @@
   "difficulty": "easy",
   "question": "Hand rolling of suppositories uses:",
   "options": [
-   "a fluid bed column",
-   "a colloid mill",
+   "a tablet press",
    "a rolling plate",
-   "a tablet press"
+   "a fluid bed",
+   "a colloid mill"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The mass is rolled and shaped by hand.",
   "topic_tag": "manufacture"
  },
@@ -4166,10 +4166,10 @@
   "difficulty": "easy",
   "question": "Compression moulding of suppositories needs:",
   "options": [
-   "a hot mould and steam",
+   "a spray gun",
    "cold mould, pressure",
    "a vacuum chamber",
-   "a spray gun"
+   "a hot mould and steam"
   ],
   "answer_index": 1,
   "explanation": "Base is pressed into shape without melting.",
@@ -4182,10 +4182,10 @@
   "difficulty": "easy",
   "question": "Rectal absorption partly avoids:",
   "options": [
+   "skin barrier",
    "lung clearance",
-   "kidney filtration",
    "first pass loss",
-   "skin barrier"
+   "kidney filtration"
   ],
   "answer_index": 2,
   "explanation": "Blood from the lower rectum bypasses the liver.",
@@ -4199,11 +4199,11 @@
   "question": "A rectal enema is given as a:",
   "options": [
    "coated tablet",
-   "liquid volume",
    "dry powder",
-   "solid stick"
+   "solid stick",
+   "liquid volume"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Liquid is introduced into the rectum.",
   "topic_tag": "forms"
  },
@@ -4214,12 +4214,12 @@
   "difficulty": "easy",
   "question": "Which suppository base dissolves in the rectum?",
   "options": [
-   "a macrogol",
    "a hard fat",
-   "cocoa butter",
-   "a wax mixture"
+   "a wax mixture",
+   "a macrogol",
+   "cocoa butter"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Water soluble bases dissolve in the fluid there.",
   "topic_tag": "bases"
  },
@@ -4230,12 +4230,12 @@
   "difficulty": "easy",
   "question": "Which suppository base melts in the rectum?",
   "options": [
-   "a carbomer gel",
    "a macrogol base",
+   "cocoa butter",
    "a starch gel",
-   "cocoa butter"
+   "a carbomer gel"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Body heat liquefies the fat.",
   "topic_tag": "bases"
  },
@@ -4247,11 +4247,11 @@
   "question": "A suppository for a local effect is used to:",
   "options": [
    "treat the eye",
-   "treat the skin",
+   "treat rectum",
    "treat the lung",
-   "treat rectum"
+   "treat the skin"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Local action is on the rectal lining.",
   "topic_tag": "action"
  },
@@ -4262,12 +4262,12 @@
   "difficulty": "easy",
   "question": "Which test shows a suppository melts at body heat?",
   "options": [
-   "a melting test",
-   "a friability test",
    "a sieve test",
-   "a crushing test"
+   "a crushing test",
+   "a melting test",
+   "a friability test"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The melting range must sit below body heat.",
   "topic_tag": "testing"
  },
@@ -4278,12 +4278,12 @@
   "difficulty": "easy",
   "question": "A suppository must be free of:",
   "options": [
-   "a glossy surface",
    "loose powder",
    "gritty matter",
+   "a glossy surface",
    "soft edges"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Grit would injure the rectal lining.",
   "topic_tag": "testing"
  },
@@ -4296,10 +4296,10 @@
   "options": [
    "charge of the unit",
    "dose of the drug",
-   "melting point of it",
-   "base weight of unit"
+   "base weight of unit",
+   "melting point of it"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A known mould volume holds a known base mass.",
   "topic_tag": "manufacture"
  },
@@ -4310,12 +4310,12 @@
   "difficulty": "easy",
   "question": "Rectal dosage forms are useful when the patient:",
   "options": [
-   "cannot swallow",
-   "Does not see",
    "Does not breathe",
-   "Does not walk"
+   "cannot swallow",
+   "Does not walk",
+   "Does not see"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The rectal route needs no swallowing.",
   "topic_tag": "action"
  },
@@ -4326,12 +4326,12 @@
   "difficulty": "medium",
   "question": "Why is the mould calibrated before use?",
   "options": [
+   "the base weight is known",
    "the charge must be even",
    "the shape must be round",
-   "the drug must be sterile",
-   "the base weight is known"
+   "the drug must be sterile"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each mould holds a fixed volume of base.",
   "topic_tag": "calculation"
  },
@@ -4342,12 +4342,12 @@
   "difficulty": "medium",
   "question": "Why is the base weight corrected for the drug?",
   "options": [
-   "the drug softens the base",
-   "the drug displaces base",
+   "the drug raises the melting point",
    "the drug binds the base",
-   "the drug raises the melting point"
+   "the drug softens the base",
+   "the drug displaces base"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Displacement keeps the unit weight right.",
   "topic_tag": "calculation"
  },
@@ -4358,12 +4358,12 @@
   "difficulty": "medium",
   "question": "Why is cocoa butter heated gently?",
   "options": [
-   "it can turn alkaline",
    "it changes form",
    "it can become sterile",
+   "it can turn alkaline",
    "it can gain weight"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Overheating gives an unstable polymorph.",
   "topic_tag": "manufacture"
  },
@@ -4374,12 +4374,12 @@
   "difficulty": "medium",
   "question": "Why is the melted mass poured at a low temperature?",
   "options": [
-   "the mould may crack",
    "the mass may shrink",
    "the drug may dissolve",
-   "the mould may warp"
+   "the mould may warp",
+   "the mould may crack"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Cooling slowly keeps the drug evenly spread.",
   "topic_tag": "manufacture"
  },
@@ -4390,12 +4390,12 @@
   "difficulty": "medium",
   "question": "Why is a macrogol base used with a water soluble drug?",
   "options": [
+   "the drug stays in the fat",
    "the drug dissolves out",
-   "the drug softens the base",
    "the drug melts the base",
-   "the drug stays in the fat"
+   "the drug softens the base"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Matching solubility aids release.",
   "topic_tag": "bases"
  },
@@ -4406,12 +4406,12 @@
   "difficulty": "medium",
   "question": "Why is a greasy base avoided for a local rectal treatment?",
   "options": [
-   "it dries the lining",
-   "it dissolves too quickly",
    "it melts too quickly",
-   "it coats the lining"
+   "it dries the lining",
+   "it coats the lining",
+   "it dissolves too quickly"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "An oily film can reduce contact with the drug.",
   "topic_tag": "bases"
  },
@@ -4422,12 +4422,12 @@
   "difficulty": "medium",
   "question": "Why must suppositories be packed individually?",
   "options": [
+   "they gain weight",
    "they lose their gloss",
    "they lose their shape in heat",
-   "they deform on contact",
-   "they gain weight"
+   "they deform on contact"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Foil wrapping keeps each unit intact.",
   "topic_tag": "storage"
  },
@@ -4439,11 +4439,11 @@
   "question": "Why is the suppository shape tapered?",
   "options": [
    "it melts more slowly",
-   "it enters the rectum",
+   "it looks attractive",
    "it holds more drug",
-   "it looks attractive"
+   "it enters the rectum"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A rounded tip passes the sphincter.",
   "topic_tag": "forms"
  },
@@ -4454,12 +4454,12 @@
   "difficulty": "medium",
   "question": "Why is the displacement value needed for a potent drug?",
   "options": [
+   "a small mass displaces",
    "the drug dries the base",
    "the drug binds the base",
-   "a small mass displaces",
    "the drug melts the base"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The base weight must be reduced by that volume.",
   "topic_tag": "calculation"
  },
@@ -4470,12 +4470,12 @@
   "difficulty": "medium",
   "question": "Why is a surfactant added to a suppository?",
   "options": [
-   "it charges the unit",
-   "it raises the melting point",
    "it aids drug release",
+   "it raises the melting point",
+   "it charges the unit",
    "it stiffens the base"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Wetting aids contact with rectal fluid.",
   "topic_tag": "formulation"
  },
@@ -4486,10 +4486,10 @@
   "difficulty": "medium",
   "question": "Why is the melting range of the base tested?",
   "options": [
-   "It must not melt",
    "it must melt above body heat",
+   "it must melt at boiling",
    "it must melt below body heat",
-   "it must melt at boiling"
+   "It must not melt"
   ],
   "answer_index": 2,
   "explanation": "A base that stays solid does not release drug.",
@@ -4503,11 +4503,11 @@
   "question": "Why is the disintegration test used for a water soluble base?",
   "options": [
    "the base is an oil",
-   "the base only dissolves",
+   "the base is a hard fat",
    "the base melts at body heat",
-   "the base is a hard fat"
+   "the base only dissolves"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Dissolution of the base is what releases drug.",
   "topic_tag": "testing"
  },
@@ -4519,8 +4519,8 @@
   "question": "Why is a suppository avoided after recent rectal surgery?",
   "options": [
    "the base is too cold",
-   "the drug is not absorbed",
    "the base melts too fast",
+   "the drug is not absorbed",
    "the tissue is fragile"
   ],
   "answer_index": 3,
@@ -4534,10 +4534,10 @@
   "difficulty": "medium",
   "question": "Why is the base chosen for its melting point?",
   "options": [
-   "it must melt in the hand",
+   "it must boil in water",
    "it must melt in the rectum",
-   "it must stay liquid in store",
-   "it must boil in water"
+   "it must melt in the hand",
+   "it must stay liquid in store"
   ],
   "answer_index": 1,
   "explanation": "Body heat must be enough to liquefy it.",
@@ -4550,12 +4550,12 @@
   "difficulty": "medium",
   "question": "Why is the drug micronised for a suppository?",
   "options": [
-   "a larger unit is needed",
+   "a softer unit is needed",
    "a faster melt is needed",
-   "a smooth melt is needed",
-   "a softer unit is needed"
+   "a larger unit is needed",
+   "a smooth melt is needed"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Gritty particles are felt and settle fast.",
   "topic_tag": "manufacture"
  },
@@ -4567,9 +4567,9 @@
   "question": "Why is glycerin added to a glycerogelatin base?",
   "options": [
    "it keeps it pliable",
-   "it melts the gelatin",
+   "it sterilises the mass",
    "it charges the mass",
-   "it sterilises the mass"
+   "it melts the gelatin"
   ],
   "answer_index": 0,
   "explanation": "Glycerin softens the gel and holds water.",
@@ -4583,11 +4583,11 @@
   "question": "Why does the rectal route suit a vomiting patient?",
   "options": [
    "the drug is not absorbed",
-   "the drug is not measured",
-   "the drug is not metabolised",
-   "the drug is not swallowed"
+   "it is not metabolised",
+   "the drug is not swallowed",
+   "the drug is not measured"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "No oral intake is needed.",
   "topic_tag": "absorption"
  },
@@ -4598,12 +4598,12 @@
   "difficulty": "medium",
   "question": "Why is the suppository weighed after moulding?",
   "options": [
-   "the unit dose is confirmed",
-   "the shape must be checked",
    "the hardness must be checked",
-   "the charge must be checked"
+   "the charge must be checked",
+   "the unit dose is confirmed",
+   "the shape must be checked"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Weight confirms the fill and the displacement.",
   "topic_tag": "testing"
  },
@@ -4615,11 +4615,11 @@
   "question": "Why is the base stored away from light and heat?",
   "options": [
    "it can turn alkaline",
-   "it oxidises",
+   "it can become sterile",
    "it can gain weight",
-   "it can become sterile"
+   "it oxidises"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Fats oxidise and lose their shape in heat.",
   "topic_tag": "storage"
  },
@@ -4630,12 +4630,12 @@
   "difficulty": "medium",
   "question": "Why is a lubricant applied to the mould only lightly?",
   "options": [
-   "excess film marks it",
    "it sterilises the mould",
    "it melts the base",
+   "excess film marks it",
    "it softens the base"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Too much lubricant spoils the surface.",
   "topic_tag": "manufacture"
  },
@@ -4646,12 +4646,12 @@
   "difficulty": "hard",
   "question": "A suppository crumbles when it is unmoulded. The likely cause is:",
   "options": [
-   "a warm pouring mass",
+   "too much lubricant used",
    "a large mould volume",
-   "too little base",
-   "too much lubricant used"
+   "a warm pouring mass",
+   "too little base"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A cold mould chills the mass before it flows.",
   "topic_tag": "defects"
  },
@@ -4662,12 +4662,12 @@
   "difficulty": "hard",
   "question": "A suppository shrinks and hollows on cooling. The cause is:",
   "options": [
-   "the base was too soft",
    "the drug was too fine",
-   "the mould was too warm",
-   "poured too hot"
+   "poured too hot",
+   "the base was too soft",
+   "the mould was too warm"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Hot mass contracts as it sets and forms a pipe.",
   "topic_tag": "defects"
  },
@@ -4680,8 +4680,8 @@
   "options": [
    "the mould was too cold",
    "the mass was too fluid",
-   "the base was too stiff",
-   "the drug was too coarse"
+   "the drug was too coarse",
+   "the base was too stiff"
   ],
   "answer_index": 1,
   "explanation": "A thin melt lets dense particles sink.",
@@ -4694,12 +4694,12 @@
   "difficulty": "hard",
   "question": "Which change would speed release from a fatty base?",
   "options": [
-   "add a miscible co-solvent",
+   "raise the base melting point",
    "increase the base viscosity",
    "use a coarser drug powder",
-   "raise the base melting point"
+   "add a miscible co-solvent"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A hydrophilic additive helps the drug out.",
   "topic_tag": "formulation"
  },
@@ -4710,12 +4710,12 @@
   "difficulty": "hard",
   "question": "A suppository irritates the rectal lining. The likely cause is:",
   "options": [
-   "undissolved drug",
+   "the unit being too small",
    "the base melting slowly",
-   "the unit being too smooth",
-   "the unit being too small"
+   "undissolved drug",
+   "the unit being too smooth"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Undissolved particles irritate the mucosa.",
   "topic_tag": "defects"
  },
@@ -4726,12 +4726,12 @@
   "difficulty": "hard",
   "question": "Which pair is needed to calculate the base weight?",
   "options": [
-   "melting range and hardness",
-   "weight and thickness",
    "volume and displacement",
-   "charge and gloss"
+   "melting range and hardness",
+   "charge and gloss",
+   "weight and thickness"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Both are needed to correct for the drug.",
   "topic_tag": "calculation"
  },
@@ -4742,12 +4742,12 @@
   "difficulty": "hard",
   "question": "A suppository base softens in a warm store. Choose instead:",
   "options": [
-   "a base with more glycerin",
-   "a base with more water",
+   "a higher melting point base",
    "a base with a lower melting point",
-   "a higher melting point base"
+   "a base with more glycerin",
+   "a base with more water"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A higher melting range survives the store.",
   "topic_tag": "bases"
  },
@@ -4758,12 +4758,12 @@
   "difficulty": "hard",
   "question": "Why does a cocoa butter base change form after overheating?",
   "options": [
+   "it loses its glycerin",
    "an unstable form sets",
    "it turns alkaline",
-   "it gains water",
-   "it loses its glycerin"
+   "it gains water"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The wrong crystal form melts too low.",
   "topic_tag": "manufacture"
  },
@@ -4774,12 +4774,12 @@
   "difficulty": "hard",
   "question": "A rectal dose is lower than the oral dose because the drug:",
   "options": [
-   "avoids first pass loss",
    "is bound to faeces",
-   "is absorbed more slowly",
-   "is destroyed in the rectum"
+   "avoids first pass loss",
+   "is destroyed in the rectum",
+   "is absorbed more slowly"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "More drug reaches the circulation unchanged.",
   "topic_tag": "absorption"
  },
@@ -4790,12 +4790,12 @@
   "difficulty": "hard",
   "question": "Which pair of tests belongs to a suppository batch?",
   "options": [
-   "weight and thickness",
+   "melt and disintegrate",
    "charge and gloss",
    "hardness and friability",
-   "melt and disintegrate"
+   "weight and thickness"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Both show the unit will release its drug.",
   "topic_tag": "testing"
  },
@@ -4806,12 +4806,12 @@
   "difficulty": "easy",
   "question": "A tablet is made by:",
   "options": [
-   "dissolving in water",
    "compressing a blend",
+   "dissolving in water",
    "filling a gelatin shell",
    "melting a fat base"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Powder is pressed between two punches.",
   "topic_tag": "manufacture"
  },
@@ -4822,10 +4822,10 @@
   "difficulty": "easy",
   "question": "Which excipient gives a tablet its bulk?",
   "options": [
-   "a glidant",
+   "a lubricant",
    "a disintegrant",
    "a diluent",
-   "a lubricant"
+   "a glidant"
   ],
   "answer_index": 2,
   "explanation": "A diluent makes up the tablet mass.",
@@ -4838,12 +4838,12 @@
   "difficulty": "easy",
   "question": "Which excipient holds the granule together?",
   "options": [
-   "a binder",
    "a lubricant",
    "a glidant",
+   "a binder",
    "a diluent"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A binder bridges the particles.",
   "topic_tag": "excipients"
  },
@@ -4855,11 +4855,11 @@
   "question": "Which excipient splits the tablet in water?",
   "options": [
    "a sweetening agent",
-   "a disintegrant",
+   "a diluent",
    "a binder",
-   "a diluent"
+   "a disintegrant"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A disintegrant swells and breaks the tablet.",
   "topic_tag": "excipients"
  },
@@ -4870,12 +4870,12 @@
   "difficulty": "easy",
   "question": "Which excipient lowers friction at the die wall?",
   "options": [
-   "a lubricant",
-   "a diluent",
    "a binder",
-   "a disintegrant"
+   "a lubricant",
+   "a disintegrant",
+   "a diluent"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A lubricant lets the tablet slide out.",
   "topic_tag": "excipients"
  },
@@ -4903,8 +4903,8 @@
   "question": "Direct compression skips:",
   "options": [
    "the granulation step",
-   "the packing step",
    "the mixing step",
+   "the packing step",
    "the compression step"
   ],
   "answer_index": 0,
@@ -4918,10 +4918,10 @@
   "difficulty": "easy",
   "question": "Tablet weight depends mainly on the:",
   "options": [
-   "compression force",
-   "die fill volume",
    "turret speed",
-   "punch shape"
+   "die fill volume",
+   "punch shape",
+   "compression force"
   ],
   "answer_index": 1,
   "explanation": "A fixed die volume holds a fixed mass.",
@@ -4934,12 +4934,12 @@
   "difficulty": "easy",
   "question": "Tablet hardness is measured by:",
   "options": [
-   "sieving the tablet",
    "tumbling the tablet",
-   "weighing the tablet",
-   "crushing the tablet"
+   "crushing the tablet",
+   "sieving the tablet",
+   "weighing the tablet"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A tester squeezes across the diameter.",
   "topic_tag": "testing"
  },
@@ -4951,11 +4951,11 @@
   "question": "Friability measures the:",
   "options": [
    "force to crush",
-   "loss on tumbling",
    "time to break up",
+   "loss on tumbling",
    "rate of dissolving"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Weight lost in a drum shows abrasion.",
   "topic_tag": "testing"
  },
@@ -4966,9 +4966,9 @@
   "difficulty": "easy",
   "question": "Disintegration measures the:",
   "options": [
-   "rate of drug release",
-   "force to crush",
    "weight of the unit",
+   "force to crush",
+   "rate of drug release",
    "time to break up"
   ],
   "answer_index": 3,
@@ -4982,12 +4982,12 @@
   "difficulty": "easy",
   "question": "Capping is the separation of the:",
   "options": [
-   "tablet edge",
-   "tablet lower base",
+   "tablet core",
    "tablet crown",
-   "tablet core"
+   "tablet base",
+   "tablet edge"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The top of the tablet lifts away.",
   "topic_tag": "defects"
  },
@@ -4998,12 +4998,12 @@
   "difficulty": "easy",
   "question": "Mottling of a tablet surface is:",
   "options": [
-   "sticky punch face",
    "cracked tablet edge",
-   "hollow tablet centre",
-   "patchy colour"
+   "patchy colour",
+   "sticky punch face",
+   "hollow tablet centre"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Uneven colour shows uneven mixing.",
   "topic_tag": "defects"
  },
@@ -5014,12 +5014,12 @@
   "difficulty": "easy",
   "question": "An effervescent tablet contains:",
   "options": [
-   "a fat and a wax",
    "a gel and a salt",
-   "acid, carbonate",
-   "a sugar and a gum"
+   "a sugar and a gum",
+   "a fat and a wax",
+   "acid, carbonate"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Water starts the reaction that gives gas.",
   "topic_tag": "types"
  },
@@ -5032,10 +5032,10 @@
   "options": [
    "the eye",
    "the rectum",
-   "water",
-   "the nose"
+   "the nose",
+   "water"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "It disperses to give a liquid dose.",
   "topic_tag": "types"
  },
@@ -5046,12 +5046,12 @@
   "difficulty": "easy",
   "question": "A sublingual tablet is placed under the:",
   "options": [
-   "heel",
-   "eyelid",
+   "nail",
    "tongue",
-   "nail"
+   "eyelid",
+   "heel"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "It dissolves under the tongue.",
   "topic_tag": "types"
  },
@@ -5062,12 +5062,12 @@
   "difficulty": "easy",
   "question": "An enteric coat protects the drug from:",
   "options": [
-   "saliva",
    "gastric acid",
    "tears",
+   "saliva",
    "intestinal fluid"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "It stays intact in the stomach.",
   "topic_tag": "types"
  },
@@ -5078,12 +5078,12 @@
   "difficulty": "easy",
   "question": "The lower punch of a tablet press:",
   "options": [
-   "feeds the die with powder",
    "enters the die from above",
    "closes the die from below",
+   "feeds the die with powder",
    "removes the tablet by hand"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "It forms the base of the die and ejects the tablet.",
   "topic_tag": "compression"
  },
@@ -5094,9 +5094,9 @@
   "difficulty": "easy",
   "question": "Precompression is used to:",
   "options": [
-   "coat the tablet",
    "raise the tablet weight",
    "buffer the tablet",
+   "coat the tablet",
    "let trapped air escape"
   ],
   "answer_index": 3,
@@ -5110,12 +5110,12 @@
   "difficulty": "easy",
   "question": "Tablet thickness is checked with a:",
   "options": [
-   "dissolution bath",
-   "hardness tester",
    "micrometer",
+   "hardness tester",
+   "dissolution bath",
    "friability drum"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A micrometer reads the tablet height.",
   "topic_tag": "testing"
  },
@@ -5126,12 +5126,12 @@
   "difficulty": "medium",
   "question": "Why is a binder needed in a wet granulation?",
   "options": [
+   "the particles must stick",
    "the particles must dry",
    "the particles must dissolve",
-   "the particles must flow",
-   "the particles must stick"
+   "the particles must flow"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Binder bridges hold the granule together.",
   "topic_tag": "granulation"
  },
@@ -5142,12 +5142,12 @@
   "difficulty": "medium",
   "question": "Why is a lubricant blended briefly at the end?",
   "options": [
-   "a long blend improves the flow",
-   "a long blend adds heat",
    "a long blend adds air",
-   "a long blend harms the tablet"
+   "a long blend adds heat",
+   "a long blend harms the tablet",
+   "a long blend improves the flow"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Over-blending coats the granule with grease.",
   "topic_tag": "excipients"
  },
@@ -5158,10 +5158,10 @@
   "difficulty": "medium",
   "question": "Why does over-lubrication slow dissolution?",
   "options": [
-   "the dose becomes lower",
-   "water cannot wet it",
    "the tablet becomes softer",
-   "the granule becomes harder"
+   "water cannot wet it",
+   "the granule becomes harder",
+   "the dose becomes lower"
   ],
   "answer_index": 1,
   "explanation": "A hydrophobic film blocks the medium.",
@@ -5175,11 +5175,11 @@
   "question": "Why is a glidant added before compression?",
   "options": [
    "the tablet must shine",
-   "the die fills evenly",
+   "the drug must dissolve",
    "the die must stay cool",
-   "the drug must dissolve"
+   "the die fills evenly"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Free flow gives a constant die fill.",
   "topic_tag": "excipients"
  },
@@ -5190,12 +5190,12 @@
   "difficulty": "medium",
   "question": "Why is the granule dried before compression?",
   "options": [
-   "dry granules lose their binding",
-   "dry granules gain a charge",
    "damp granules stick and bridge",
-   "damp granules lose the drug"
+   "dry granules lose their binding",
+   "damp granules lose the drug",
+   "dry granules gain a charge"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Wet granules adhere and stop flowing.",
   "topic_tag": "granulation"
  },
@@ -5206,10 +5206,10 @@
   "difficulty": "medium",
   "question": "Why does trapped air cause capping?",
   "options": [
+   "it melts the lubricant",
    "it reacts with the binder",
-   "it dries the granule",
    "it expands on release",
-   "it melts the lubricant"
+   "it dries the granule"
   ],
   "answer_index": 2,
   "explanation": "Air escapes suddenly and splits the tablet.",
@@ -5222,10 +5222,10 @@
   "difficulty": "medium",
   "question": "Why is the compression force controlled?",
   "options": [
-   "it sets the batch weight",
+   "it sets the release rate",
    "it sets hardness",
    "it sets the drug release",
-   "it sets the release rate"
+   "it sets the batch weight"
   ],
   "answer_index": 1,
   "explanation": "Force changes porosity and dissolution.",
@@ -5238,12 +5238,12 @@
   "difficulty": "medium",
   "question": "Why is weight checked through a run?",
   "options": [
+   "the die fill drifts",
    "the hopper changes itself",
-   "the turret changes itself",
    "the punch shape changes",
-   "the die fill drifts"
+   "the turret changes itself"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A drifting fill changes the dose.",
   "topic_tag": "testing"
  },
@@ -5254,10 +5254,10 @@
   "difficulty": "medium",
   "question": "Why is dissolution tested as well as disintegration?",
   "options": [
-   "dissolution needs no apparatus",
-   "disintegration needs no liquid",
+   "dissolution is a faster test",
+   "disintegration needs no fluid",
    "break-up may not release drug",
-   "dissolution is a faster test"
+   "dissolution needs no apparatus"
   ],
   "answer_index": 2,
   "explanation": "A tablet can break up and still release slowly.",
@@ -5270,9 +5270,9 @@
   "difficulty": "medium",
   "question": "Why is content uniformity tested on single units?",
   "options": [
-   "the script must be clear",
-   "the batch must look even",
    "the blend must weigh right",
+   "the batch must look even",
+   "the script must be clear",
    "each unit holds its dose"
   ],
   "answer_index": 3,
@@ -5302,12 +5302,12 @@
   "difficulty": "medium",
   "question": "Why is a chewable tablet made soft?",
   "options": [
-   "it must break easily",
-   "it must crush in the die",
    "it must dissolve in water",
+   "it must crush in the die",
+   "it must break easily",
    "it must melt in the mouth"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A hard tablet would damage the teeth.",
   "topic_tag": "types"
  },
@@ -5318,12 +5318,12 @@
   "difficulty": "medium",
   "question": "Why is a superdisintegrant effective at low levels?",
   "options": [
-   "it swells a great deal",
+   "it binds very strongly",
    "it wets very strongly",
-   "it dissolves very slowly",
-   "it binds very strongly"
+   "it swells a great deal",
+   "it dissolves very slowly"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "A little swells and splits the tablet.",
   "topic_tag": "excipients"
  },
@@ -5334,12 +5334,12 @@
   "difficulty": "medium",
   "question": "Why does granule size affect tablet weight?",
   "options": [
-   "it changes the drug assay",
    "it changes the die fill",
    "it changes the die wear",
-   "it changes the punch shape"
+   "it changes the punch shape",
+   "it changes the drug assay"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Different packing gives different fill weights.",
   "topic_tag": "granulation"
  },
@@ -5350,12 +5350,12 @@
   "difficulty": "medium",
   "question": "Why is the tablet ejected with a little force?",
   "options": [
+   "too little force wears",
+   "too much force cracks it",
    "too much force dries it",
-   "too little force melts it",
-   "too little force wears it",
-   "too much force cracks it"
+   "too little force melts it"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A tablet forced from a dry die may split.",
   "topic_tag": "compression"
  },
@@ -5366,12 +5366,12 @@
   "difficulty": "medium",
   "question": "Why is a fines fraction useful in a granulation?",
   "options": [
-   "it raises the tablet hardness",
-   "it lubricates the die wall",
    "it fills gaps between granules",
-   "it binds the granules together"
+   "it binds the granules together",
+   "it lubricates the die wall",
+   "it raises the tablet hardness"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Fines give a denser and more even fill.",
   "topic_tag": "granulation"
  },
@@ -5382,12 +5382,12 @@
   "difficulty": "medium",
   "question": "Why does picking happen at the punch face?",
   "options": [
-   "sticky granule clings",
    "the granule is too dry",
    "the die is too wide",
+   "sticky granule clings",
    "the force is too low"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Damp material is lifted from the surface.",
   "topic_tag": "defects"
  },
@@ -5398,12 +5398,12 @@
   "difficulty": "medium",
   "question": "Why is a colourant blended as a lake?",
   "options": [
-   "it dissolves in the granule",
-   "it spreads in the blend",
+   "it melts during drying",
    "it binds the granule",
-   "it melts during drying"
+   "it dissolves in the granule",
+   "it spreads in the blend"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A lake disperses without dissolving.",
   "topic_tag": "excipients"
  },
@@ -5414,12 +5414,12 @@
   "difficulty": "medium",
   "question": "Why is a tablet dried after aqueous granulation?",
   "options": [
-   "water destabilises it",
    "water swells it unevenly",
    "water hardens it too much",
+   "water destabilises it",
    "water raises the dose"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Residual water affects stability and hardness.",
   "topic_tag": "granulation"
  },
@@ -5430,12 +5430,12 @@
   "difficulty": "medium",
   "question": "Why is the die polished and clean?",
   "options": [
-   "a rough die adds air",
-   "a rough die wears the punch",
    "a rough die warms the powder",
-   "a rough die raises ejection"
+   "a rough die raises ejection",
+   "a rough die adds air",
+   "a rough die wears the punch"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Friction at the wall damages the tablet.",
   "topic_tag": "compression"
  },
@@ -5446,12 +5446,12 @@
   "difficulty": "hard",
   "question": "Tablets cap only at high turret speed. The likely cause is:",
   "options": [
-   "air cannot escape in time",
-   "the granule is too coarse",
    "the lubricant level is high",
-   "the binder level is low"
+   "the binder level is low",
+   "air cannot escape in time",
+   "the granule is too coarse"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Fast compression traps air in the compact.",
   "topic_tag": "defects"
  },
@@ -5462,12 +5462,12 @@
   "difficulty": "hard",
   "question": "A tablet is hard but releases the drug slowly. The cause is:",
   "options": [
+   "a low compression force",
    "over-lubrication",
    "too much disintegrant",
-   "a low compression force",
    "a very fine granule size"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A grease film keeps water out of the granule.",
   "topic_tag": "excipients"
  },
@@ -5479,11 +5479,11 @@
   "question": "Tablet weight falls steadily during a run because:",
   "options": [
    "the granule has grown",
-   "the hopper runs low",
    "the die has worn wider",
+   "the hopper runs low",
    "the force has risen"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A short powder supply gives a shallow fill.",
   "topic_tag": "compression"
  },
@@ -5496,8 +5496,8 @@
   "options": [
    "layers split flat",
    "a chipped tablet edge",
-   "a sticky punch face",
-   "a mottled top surface"
+   "a mottled top surface",
+   "a sticky punch face"
   ],
   "answer_index": 0,
   "explanation": "Trapped air splits the tablet in layers.",
@@ -5510,12 +5510,12 @@
   "difficulty": "hard",
   "question": "Which change would raise tablet hardness?",
   "options": [
+   "a higher force",
    "a higher lubricant level",
-   "a coarser granule",
    "a lower binder level",
-   "a higher force"
+   "a coarser granule"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "More force brings particles into contact.",
   "topic_tag": "compression"
  },
@@ -5526,9 +5526,9 @@
   "difficulty": "hard",
   "question": "A batch fails friability. The likely cause is:",
   "options": [
-   "a high binder level",
    "a high compression force",
    "a fine uniform granule",
+   "a high binder level",
    "too little binder"
   ],
   "answer_index": 3,
@@ -5543,8 +5543,8 @@
   "question": "Which step most affects content uniformity of a low dose drug?",
   "options": [
    "the mixing order",
-   "the turret speed",
    "the compression force",
+   "the turret speed",
    "the punch shape"
   ],
   "answer_index": 0,
@@ -5559,11 +5559,11 @@
   "question": "An effervescent tablet is made in a dry room because:",
   "options": [
    "the dose fades in light",
-   "the tablet melts at room heat",
    "acid and carbonate react",
-   "the dose turns uneven"
+   "the dose turns uneven",
+   "the tablet melts at room heat"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Moisture starts the gas reaction early.",
   "topic_tag": "types"
  },
@@ -5574,12 +5574,12 @@
   "difficulty": "hard",
   "question": "A tablet sticks to the punch face. The likely cause is:",
   "options": [
+   "an over-dry granule",
    "a low compression force",
-   "an over-wet granule",
    "a very coarse granule",
-   "an over-dry granule"
+   "an over-wet granule"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Damp granules adhere to the polished metal.",
   "topic_tag": "defects"
  },
@@ -5590,12 +5590,12 @@
   "difficulty": "hard",
   "question": "Which pair of tests belongs to a tablet batch?",
   "options": [
-   "weight and dissolution",
-   "charge and gloss",
    "sterility and clarity",
-   "melting range and consistency"
+   "melting range and consistency",
+   "weight and dissolution",
+   "charge and gloss"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Both show the units are consistent and release drug.",
   "topic_tag": "testing"
  },
@@ -5607,11 +5607,11 @@
   "question": "A hard capsule shell is made of:",
   "options": [
    "starch with oil",
-   "wax with talc",
+   "gelatin and water",
    "resin with spirit",
-   "gelatin and water"
+   "wax with talc"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Gelatin and water form the shell film.",
   "topic_tag": "capsules"
  },
@@ -5622,12 +5622,12 @@
   "difficulty": "easy",
   "question": "A soft capsule shell contains added:",
   "options": [
-   "a disintegrant such as starch",
    "a plasticiser like glycerin",
    "a lubricant such as talc",
-   "a surfactant such as lecithin"
+   "a surfactant such as lecithin",
+   "a disintegrant like starch"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Glycerin keeps the shell flexible.",
   "topic_tag": "capsules"
  },
@@ -5638,12 +5638,12 @@
   "difficulty": "easy",
   "question": "A capsule is filled with:",
   "options": [
+   "powder, pellets or liquid",
    "a compressed tablet core",
-   "a sterile aqueous solution",
    "a melted fatty base",
-   "powder, pellets or liquid"
+   "a sterile aqueous solution"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Hard shells take powders, pellets and granules.",
   "topic_tag": "capsules"
  },
@@ -5654,12 +5654,12 @@
   "difficulty": "easy",
   "question": "Capsule fill weight depends on the:",
   "options": [
+   "charge of the shell",
    "bulk density",
    "size of the dosator",
-   "length of the cap",
-   "charge of the shell"
+   "length of the cap"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A fixed volume holds a mass set by density.",
   "topic_tag": "powders"
  },
@@ -5670,12 +5670,12 @@
   "difficulty": "easy",
   "question": "The angle of repose measures:",
   "options": [
-   "the flow of a powder",
+   "the assay of a powder",
    "the charge of a powder",
    "the moisture of a powder",
-   "the assay of a powder"
+   "the flow of a powder"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A steep heap means poor flow.",
   "topic_tag": "powders"
  },
@@ -5687,9 +5687,9 @@
   "question": "Geometric dilution is used to mix:",
   "options": [
    "a granule with a lubricant",
-   "two liquids of equal density",
+   "a powder with a binder",
    "a small amount of drug",
-   "a powder with a binder"
+   "two liquids of equal density"
   ],
   "answer_index": 2,
   "explanation": "A small amount is spread in steps.",
@@ -5702,10 +5702,10 @@
   "difficulty": "easy",
   "question": "Trituration means:",
   "options": [
-   "drying in an oven",
+   "melting in a dish",
    "grinding in a mortar",
-   "sieving through a mesh",
-   "melting in a dish"
+   "drying in an oven",
+   "sieving on a mesh"
   ],
   "answer_index": 1,
   "explanation": "Rubbing reduces the particle size.",
@@ -5718,12 +5718,12 @@
   "difficulty": "easy",
   "question": "Which sieve gives a finer powder?",
   "options": [
-   "a thicker wire gauge",
-   "a lower mesh number",
    "a higher mesh number",
-   "a wider frame size"
+   "a wider frame size",
+   "a thicker wire gauge",
+   "a lower mesh number"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "More wires per inch means smaller holes.",
   "topic_tag": "powders"
  },
@@ -5734,12 +5734,12 @@
   "difficulty": "easy",
   "question": "A divided powder is packed as:",
   "options": [
-   "one coated tablet",
-   "one bulk jar for the doses",
    "one sterile vial",
-   "one dose per paper"
+   "one coated tablet",
+   "one dose per paper",
+   "one bulk jar for the doses"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Each paper holds a single dose.",
   "topic_tag": "powders"
  },
@@ -5750,12 +5750,12 @@
   "difficulty": "easy",
   "question": "Sustained release means the drug is released:",
   "options": [
-   "In the mouth",
-   "in a sudden burst",
    "over long time",
-   "at the start of the period"
+   "at the start of the period",
+   "In the mouth",
+   "in a sudden burst"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Release is spread out after dosing.",
   "topic_tag": "modified release"
  },
@@ -5766,12 +5766,12 @@
   "difficulty": "easy",
   "question": "A matrix system holds the drug in:",
   "options": [
-   "a gelatin shell",
-   "An oil phase",
    "a glass ampoule",
-   "a polymer network"
+   "a gelatin shell",
+   "a polymer network",
+   "An oil phase"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Drug diffuses out through the network.",
   "topic_tag": "modified release"
  },
@@ -5782,12 +5782,12 @@
   "difficulty": "easy",
   "question": "A reservoir system has:",
   "options": [
-   "drug spread in a matrix",
-   "drug in a wax block",
    "core inside membrane",
+   "drug in a wax block",
+   "drug spread in a matrix",
    "drug bound to a resin"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A membrane controls the release.",
   "topic_tag": "modified release"
  },
@@ -5798,12 +5798,12 @@
   "difficulty": "easy",
   "question": "An osmotic system releases drug by:",
   "options": [
-   "water pushing it out",
-   "the matrix eroding",
+   "the shell melting",
    "the resin exchanging",
-   "the shell melting"
+   "the matrix eroding",
+   "water pushing it out"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Water enters and drives the drug out.",
   "topic_tag": "modified release"
  },
@@ -5814,12 +5814,12 @@
   "difficulty": "easy",
   "question": "Enteric coating delays release until the:",
   "options": [
+   "the stomach",
    "mouth",
    "skin",
-   "intestine",
-   "the stomach"
+   "intestine"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The coat dissolves at intestinal pH.",
   "topic_tag": "modified release"
  },
@@ -5830,12 +5830,12 @@
   "difficulty": "easy",
   "question": "Zero order release gives:",
   "options": [
-   "constant amount per time",
-   "No release",
    "a falling amount per time",
-   "a rising amount per time"
+   "a rising amount per time",
+   "constant amount per time",
+   "No release"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The rate does not change with concentration.",
   "topic_tag": "kinetics"
  },
@@ -5862,12 +5862,12 @@
   "difficulty": "easy",
   "question": "A pellet used in capsule filling is:",
   "options": [
-   "a large tablet core",
+   "a rounded granule",
    "a liquid drop",
-   "a glass bead",
-   "a rounded granule"
+   "a large tablet core",
+   "a glass bead"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Pellets are small units filled into capsules.",
   "topic_tag": "modified release"
  },
@@ -5879,9 +5879,9 @@
   "question": "Dose dumping is:",
   "options": [
    "a sudden dose release",
+   "a slow steady release",
    "a delay before release",
-   "a loss of dose in packing",
-   "a slow steady release"
+   "a loss of dose in packing"
   ],
   "answer_index": 0,
   "explanation": "The barrier fails and the dose comes out at once.",
@@ -5910,12 +5910,12 @@
   "difficulty": "easy",
   "question": "Which polymer is used for a hydrophilic matrix?",
   "options": [
-   "purified talc",
+   "beeswax",
    "ethyl cellulose, a hydrophobic film",
-   "hydroxypropyl methylcellulose",
-   "beeswax"
+   "purified talc",
+   "hydroxypropyl methylcellulose"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "It gels in water and slows release.",
   "topic_tag": "modified release"
  },
@@ -5926,12 +5926,12 @@
   "difficulty": "medium",
   "question": "Why is a diluent added to a capsule fill?",
   "options": [
+   "the shell is too large to close",
    "the drug is too potent to weigh",
    "the dose is too small to fill",
-   "the shell is too large to close",
    "the drug is too fine to sieve"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A small dose cannot fill the shell alone.",
   "topic_tag": "capsules"
  },
@@ -5943,9 +5943,9 @@
   "question": "Why is a lubricant used in capsule filling?",
   "options": [
    "the plug leaves the dosator",
-   "the shell must shine brighter",
+   "the plug must bind tighter",
    "the drug must dissolve faster",
-   "the plug must bind tighter"
+   "the shell must shine bright"
   ],
   "answer_index": 0,
   "explanation": "Friction in the tube is reduced.",
@@ -5958,9 +5958,9 @@
   "difficulty": "medium",
   "question": "Why is shell humidity controlled?",
   "options": [
-   "a wet shell becomes brittle",
-   "a dry shell becomes sticky",
    "a wet shell becomes hard",
+   "a dry shell becomes sticky",
+   "a wet shell becomes brittle",
    "a dry shell becomes brittle"
   ],
   "answer_index": 3,
@@ -5975,11 +5975,11 @@
   "question": "Why is a eutectic mixture avoided in a powder?",
   "options": [
    "it turns gritty in store",
+   "it turns acid in store",
    "it turns damp and sticky",
-   "it turns hard and brittle",
-   "it turns acid in store"
+   "it turns hard and brittle"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The mixture liquefies at low temperature.",
   "topic_tag": "powders"
  },
@@ -5991,11 +5991,11 @@
   "question": "Why is geometric dilution used?",
   "options": [
    "the drug is very coarse",
+   "the drug is strongly charged",
    "the drug is very hygroscopic",
-   "the drug is a small fraction",
-   "the drug is strongly charged"
+   "the drug is a small fraction"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Stepwise mixing spreads a small amount evenly.",
   "topic_tag": "powders"
  },
@@ -6006,8 +6006,8 @@
   "difficulty": "medium",
   "question": "Why is a powder sieved before blending?",
   "options": [
+   "moisture must be added",
    "the drug must be added",
-   "the moisture must be added",
    "the charge must be set",
    "lumps must be broken up"
   ],
@@ -6022,12 +6022,12 @@
   "difficulty": "medium",
   "question": "Why is a glidant added to a cohesive powder?",
   "options": [
-   "the particles bind together",
-   "the particles gain moisture",
    "the particles dissolve faster",
-   "friction between them falls"
+   "the particles bind together",
+   "friction between them falls",
+   "the particles gain moisture"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A glidant lets the powder flow.",
   "topic_tag": "powders"
  },
@@ -6038,12 +6038,12 @@
   "difficulty": "medium",
   "question": "Why does a hydrophilic matrix slow release?",
   "options": [
-   "a gel layer forms on it",
    "a wax layer forms on it",
-   "the drug crystallises out",
-   "the shell ruptures at once"
+   "the shell ruptures at once",
+   "a gel layer forms on it",
+   "the drug crystallises out"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The gel layer is a diffusion barrier.",
   "topic_tag": "modified release"
  },
@@ -6055,11 +6055,11 @@
   "question": "Why is a loading dose included in a slow release product?",
   "options": [
    "the dose is split",
-   "the level falls quickly",
    "the level rises quickly",
-   "the polymer is protected"
+   "the polymer is protected",
+   "the level falls quickly"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "A quick start fills the body first.",
   "topic_tag": "modified release"
  },
@@ -6070,12 +6070,12 @@
   "difficulty": "medium",
   "question": "Why is dose dumping dangerous?",
   "options": [
-   "the drug is simply wasted",
    "a toxic level is reached",
    "the tablet dissolves slowly",
+   "the drug is simply wasted",
    "the polymer swells up"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The whole dose is absorbed at once.",
   "topic_tag": "safety"
  },
@@ -6086,12 +6086,12 @@
   "difficulty": "medium",
   "question": "Why is release tested over several hours?",
   "options": [
-   "the profile shows the pattern",
    "one point shows the pattern",
-   "the hardness shows the pattern",
-   "the assay shows the pattern"
+   "hardness shows the pattern",
+   "the assay shows the pattern",
+   "the profile shows the pattern"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A profile shows the whole release curve.",
   "topic_tag": "testing"
  },
@@ -6102,12 +6102,12 @@
   "difficulty": "medium",
   "question": "Why is a poorly soluble drug hard to make slow release?",
   "options": [
+   "the polymer is too soft",
    "the dose is far too low",
-   "the polymer is far too soft",
-   "dissolution limits release",
-   "the tablet is far too small"
+   "the tablet is too small",
+   "dissolution limits release"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Dissolution, not diffusion, sets the rate.",
   "topic_tag": "modified release"
  },
@@ -6118,12 +6118,12 @@
   "difficulty": "medium",
   "question": "Why are multiple pellets used in one capsule?",
   "options": [
+   "the dose is protected from acid",
    "the dose spreads in the gut",
    "the dose is released at once",
-   "the dose is sweetened",
-   "the dose is protected from acid"
+   "the dose is sweetened"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Many units spread out and release evenly.",
   "topic_tag": "modified release"
  },
@@ -6136,10 +6136,10 @@
   "options": [
    "acid would absorb the drug",
    "acid would dilute the drug",
-   "acid would buffer the drug",
-   "acid destroys the drug"
+   "acid destroys the drug",
+   "acid would buffer the drug"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The coat keeps the drug away from acid.",
   "topic_tag": "modified release"
  },
@@ -6150,8 +6150,8 @@
   "difficulty": "medium",
   "question": "Why is a soft capsule used for a liquid drug?",
   "options": [
-   "the dose is far too large",
    "the drug is far too potent",
+   "the dose is far too large",
    "the shell must be sterile",
    "powder fill is impossible"
   ],
@@ -6166,12 +6166,12 @@
   "difficulty": "medium",
   "question": "Why must a capsule blend be lubricated briefly?",
   "options": [
+   "over-blending adds charge",
    "over-blending adds heat",
    "it repels water",
-   "over-blending adds charge",
    "over-blending adds air"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Too much lubricant slows dissolution.",
   "topic_tag": "capsules"
  },
@@ -6182,12 +6182,12 @@
   "difficulty": "medium",
   "question": "Why is the fill weight checked during a run?",
   "options": [
-   "the dosing disc can jam",
-   "the lid can stick fast",
    "the hopper can bridge",
-   "plug density can drift"
+   "plug density can drift",
+   "the dosing disc can jam",
+   "the lid can stick fast"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A density drift changes the dose.",
   "topic_tag": "testing"
  },
@@ -6198,12 +6198,12 @@
   "difficulty": "medium",
   "question": "Why is a hygroscopic powder packed with a desiccant?",
   "options": [
-   "the charge must be kept low",
    "water must be kept away",
-   "dose must be kept low",
-   "the shell must be kept bright"
+   "the shell must be kept bright",
+   "the charge must be kept low",
+   "dose must be kept low"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A desiccant holds the headspace dry.",
   "topic_tag": "storage"
  },
@@ -6214,12 +6214,12 @@
   "difficulty": "medium",
   "question": "Why is an insoluble polymer used for a matrix?",
   "options": [
-   "it holds its shape",
    "it melts at body heat",
    "it swells into a gel",
-   "it dissolves in the gut"
+   "it dissolves in the gut",
+   "it holds its shape"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "An inert matrix keeps a steady surface.",
   "topic_tag": "modified release"
  },
@@ -6230,12 +6230,12 @@
   "difficulty": "medium",
   "question": "Why is the coating thickness of a pellet critical?",
   "options": [
-   "it sets the lag and rate",
-   "it sets the pellet weight",
+   "it sets the pellet gloss",
    "it sets the shell weight",
-   "it sets the pellet gloss"
+   "it sets the lag and rate",
+   "it sets the pellet weight"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Thicker films hold the drug back longer.",
   "topic_tag": "modified release"
  },
@@ -6246,10 +6246,10 @@
   "difficulty": "hard",
   "question": "Capsules show weight variation. The likely cause is:",
   "options": [
-   "a worn dosing disc",
-   "an uneven powder bed",
    "a dull polisher",
-   "a slow dosator cycle"
+   "an uneven powder bed",
+   "a slow dosator cycle",
+   "a worn dosing disc"
   ],
   "answer_index": 1,
   "explanation": "An uneven bed gives plugs of different size.",
@@ -6263,11 +6263,11 @@
   "question": "A capsule splits at the joint. The cause is:",
   "options": [
    "the fill was far too fine",
-   "the shell dried too far",
+   "the shell was too tight",
    "the powder was far too dry",
-   "the shell was too tight"
+   "the shell dried too far"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A brittle shell cracks when the cap is fitted.",
   "topic_tag": "defects"
  },
@@ -6278,12 +6278,12 @@
   "difficulty": "hard",
   "question": "A powder cakes in the hopper. The likely cause is:",
   "options": [
+   "a coarse sieve",
    "absorbed moisture",
-   "a very low dose",
    "a very warm store",
-   "a coarse sieve"
+   "a very low dose"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Water bonds the particles at contact points.",
   "topic_tag": "powders"
  },
@@ -6294,12 +6294,12 @@
   "difficulty": "hard",
   "question": "Which change reduces dusting during filling?",
   "options": [
-   "dry the powder further",
    "mill the powder finer",
    "granulate the powder",
+   "dry the powder further",
    "add more drug to it"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Granules dust far less than fine powders.",
   "topic_tag": "powders"
  },
@@ -6310,12 +6310,12 @@
   "difficulty": "hard",
   "question": "A matrix tablet releases too fast at first because:",
   "options": [
+   "the polymer is strong",
    "the drug load is low",
    "surface drug dissolves",
-   "the polymer is strong",
    "the gel layer is thick"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Surface drug dissolves before the gel forms.",
   "topic_tag": "modified release"
  },
@@ -6328,8 +6328,8 @@
   "options": [
    "the drug is too soluble",
    "the membrane is thick",
-   "the core is too soft",
-   "the orifice is too wide"
+   "the orifice is too big",
+   "the core is too soft"
   ],
   "answer_index": 1,
   "explanation": "Water enters too slowly through a thick film.",
@@ -6342,12 +6342,12 @@
   "difficulty": "hard",
   "question": "Which change raises the release rate from a matrix?",
   "options": [
+   "a thicker tablet",
    "a higher polymer level",
-   "a lower polymer level",
    "a denser matrix",
-   "a thicker tablet"
+   "a lower polymer level"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Less polymer gives a thinner gel barrier.",
   "topic_tag": "modified release"
  },
@@ -6358,12 +6358,12 @@
   "difficulty": "hard",
   "question": "A pellet product releases all at once because:",
   "options": [
-   "the core is too hard",
-   "the pellet is too round",
    "the dose is too high",
-   "the coat is ruptured"
+   "the coat is ruptured",
+   "the pellet is too round",
+   "the core is too hard"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A broken film leaves the dose unprotected.",
   "topic_tag": "defects"
  },
@@ -6374,12 +6374,12 @@
   "difficulty": "hard",
   "question": "A low dose powder mixes unevenly. The best fix is:",
   "options": [
-   "a coarser sieve",
-   "a hotter drying step",
+   "a short tumble blend",
    "a geometric dilution",
-   "a short tumble blend"
+   "a coarser sieve",
+   "a hotter drying step"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Stepwise dilution spreads a tiny dose.",
   "topic_tag": "powders"
  },
@@ -6406,12 +6406,12 @@
   "difficulty": "easy",
   "question": "A parenteral product is given by:",
   "options": [
-   "inhaling vapour",
    "swallowing",
-   "injection",
-   "rubbing on skin"
+   "inhaling vapour",
+   "rubbing on skin",
+   "injection"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Parenterals bypass the gut.",
   "topic_tag": "routes"
  },
@@ -6422,12 +6422,12 @@
   "difficulty": "easy",
   "question": "Sterility means the product is free of:",
   "options": [
+   "organic solvents",
    "viable microorganisms",
    "suspended particles",
-   "organic solvents",
    "dissolved salts"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "No living organisms are present.",
   "topic_tag": "sterility"
  },
@@ -6439,11 +6439,11 @@
   "question": "Moist heat sterilisation is done in an:",
   "options": [
    "membrane holder",
+   "hot air oven",
    "autoclave",
-   "laminar hood",
-   "hot air oven"
+   "laminar hood"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Pressurised steam kills organisms.",
   "topic_tag": "methods"
  },
@@ -6454,12 +6454,12 @@
   "difficulty": "easy",
   "question": "Dry heat sterilisation is used for:",
   "options": [
-   "glass and powders",
-   "rubber closures",
    "aqueous injections",
+   "rubber closures",
+   "glass and powders",
    "plastic tubing"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Dry heat suits heat stable dry items.",
   "topic_tag": "methods"
  },
@@ -6470,12 +6470,12 @@
   "difficulty": "easy",
   "question": "Membrane filtration sterilises by:",
   "options": [
-   "killing them with heat",
    "drying them out",
-   "holding back organisms",
-   "dissolving them away"
+   "killing them with heat",
+   "dissolving them away",
+   "holding back organisms"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Pores trap microbes as liquid passes.",
   "topic_tag": "methods"
  },
@@ -6487,11 +6487,11 @@
   "question": "Ethylene oxide is used to sterilise:",
   "options": [
    "glass ampoules",
-   "metal instruments",
    "aqueous solutions",
-   "plastic tubing"
+   "plastic tubing",
+   "metal instruments"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "It is a gas that works at low temperature.",
   "topic_tag": "methods"
  },
@@ -6502,12 +6502,12 @@
   "difficulty": "easy",
   "question": "Ultraviolet light is used mainly to:",
   "options": [
-   "sterilise oily injections",
+   "sterilise sealed ampoules",
    "sterilise metal tools",
-   "disinfect surfaces",
-   "sterilise sealed ampoules"
+   "sterilise oily injections",
+   "disinfect surfaces"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "It works only where the light reaches.",
   "topic_tag": "methods"
  },
@@ -6518,12 +6518,12 @@
   "difficulty": "easy",
   "question": "An aseptic area is designed to:",
   "options": [
-   "warm the product",
-   "keep microbes out",
    "kill the microbes inside",
-   "charge the product"
+   "warm the product",
+   "charge the product",
+   "keep microbes out"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Clean air and technique prevent contamination.",
   "topic_tag": "asepsis"
  },
@@ -6534,12 +6534,12 @@
   "difficulty": "easy",
   "question": "Water for injection must be:",
   "options": [
+   "sterile but pyrogenic",
    "pyrogen free but unsterile",
    "sterile and pyrogen free",
-   "sterile but pyrogenic",
    "filtered but unsterile"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "It must carry no organisms and no pyrogens.",
   "topic_tag": "vehicles"
  },
@@ -6550,8 +6550,8 @@
   "difficulty": "easy",
   "question": "A pyrogen causes:",
   "options": [
-   "charge in the solution",
    "cloudiness in the vial",
+   "charge in the solution",
    "hardness in the glass",
    "fever when injected"
   ],
@@ -6566,12 +6566,12 @@
   "difficulty": "easy",
   "question": "An ampoule is sealed by:",
   "options": [
-   "a rubber stopper",
-   "a screw thread",
    "fusing the glass",
+   "a screw thread",
+   "a rubber stopper",
    "a paper cap"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The glass is melted shut.",
   "topic_tag": "containers"
  },
@@ -6582,12 +6582,12 @@
   "difficulty": "easy",
   "question": "A vial is closed with:",
   "options": [
-   "a cork and string",
-   "A wax seal",
+   "rubber closure",
+   "a cork",
    "a fused glass tip",
-   "rubber closure"
+   "a wax seal"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The rubber allows needle entry.",
   "topic_tag": "containers"
  },
@@ -6598,12 +6598,12 @@
   "difficulty": "easy",
   "question": "An isotonic solution matches the:",
   "options": [
-   "viscosity of blood",
-   "charge of plasma",
    "pH value of blood",
-   "osmotic pressure"
+   "osmotic pressure",
+   "viscosity of blood",
+   "charge of plasma"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Cell damage is avoided by matching it.",
   "topic_tag": "formulation"
  },
@@ -6616,10 +6616,10 @@
   "options": [
    "charge high on storage",
    "viscosity high on storage",
-   "dose high on storage",
-   "pH steady on storage"
+   "pH steady on storage",
+   "dose high on storage"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A stable pH keeps the drug dissolved.",
   "topic_tag": "formulation"
  },
@@ -6630,12 +6630,12 @@
   "difficulty": "easy",
   "question": "A preservative is usually left out of:",
   "options": [
-   "eye drops in bottles",
    "small volume vials",
    "large infusions",
-   "multi-dose vials"
+   "multi-dose vials",
+   "eye drops in bottles"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Preservatives are unsafe at infusion volumes.",
   "topic_tag": "formulation"
  },
@@ -6646,12 +6646,12 @@
   "difficulty": "easy",
   "question": "Which route is the most demanding for sterility?",
   "options": [
-   "the rectal route",
    "the topical route",
+   "intrathecal route",
    "the oral route",
-   "intrathecal route"
+   "the rectal route"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The spinal space has little defence.",
   "topic_tag": "routes"
  },
@@ -6663,11 +6663,11 @@
   "question": "A clean room is entered through:",
   "options": [
    "a loading bay",
-   "an airlock",
    "a storage rack",
-   "a drying oven"
+   "a drying oven",
+   "an airlock"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Gowning and airlocks keep the room clean.",
   "topic_tag": "asepsis"
  },
@@ -6679,11 +6679,11 @@
   "question": "Filtration is chosen for a drug that is:",
   "options": [
    "a dry powder",
-   "stable in steam",
    "heat labile",
+   "stable in steam",
    "an oily paste"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "No heat is used in filtration.",
   "topic_tag": "methods"
  },
@@ -6694,12 +6694,12 @@
   "difficulty": "easy",
   "question": "A leak test on an ampoule checks the:",
   "options": [
-   "strength of the neck",
-   "charge of the glass",
    "seal of the glass",
-   "weight of the pack"
+   "charge of the glass",
+   "weight of the pack",
+   "strength of the neck"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A dye bath shows a broken seal.",
   "topic_tag": "testing"
  },
@@ -6710,10 +6710,10 @@
   "difficulty": "easy",
   "question": "Which test shows a product is sterile?",
   "options": [
-   "a friability test",
+   "a sieve test",
    "a sterility test",
    "a hardness test",
-   "a sieve test"
+   "a friability test"
   ],
   "answer_index": 1,
   "explanation": "No growth in the media means no survivors.",
@@ -6726,12 +6726,12 @@
   "difficulty": "medium",
   "question": "Why must a parenteral be pyrogen free?",
   "options": [
-   "the drug precipitates out",
    "the glass cracks on heating",
    "fever follows the injection",
+   "the drug precipitates out",
    "the solution turns cloudy"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Pyrogens raise the body temperature.",
   "topic_tag": "pyrogens"
  },
@@ -6743,9 +6743,9 @@
   "question": "Why is sodium chloride added to an injection?",
   "options": [
    "it makes the solution isotonic",
-   "it makes the solution sterile",
+   "it makes the solution viscous",
    "it makes the solution alkaline",
-   "it makes the solution viscous"
+   "it makes the solution sterile"
   ],
   "answer_index": 0,
   "explanation": "The salt matches blood osmotic pressure.",
@@ -6758,9 +6758,9 @@
   "difficulty": "medium",
   "question": "Why is nitrogen used in an ampoule?",
   "options": [
+   "the glass is cooled",
    "pressure is increased",
    "the liquid is sterilised",
-   "the glass is cooled",
    "oxygen is displaced"
   ],
   "answer_index": 3,
@@ -6774,12 +6774,12 @@
   "difficulty": "medium",
   "question": "Why is a chelating agent added?",
   "options": [
+   "it binds the water",
    "it binds metal ions",
    "it binds the drug",
-   "it binds the rubber",
-   "it binds the water"
+   "it binds the rubber"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Trace metals that speed breakdown are held.",
   "topic_tag": "formulation"
  },
@@ -6790,12 +6790,12 @@
   "difficulty": "medium",
   "question": "Why is a heat labile drug filter sterilised?",
   "options": [
+   "heat would crack it",
    "heat would dilute it",
    "heat would thicken it",
-   "heat would destroy it",
-   "heat would crack it"
+   "heat would destroy it"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Filtration avoids heat altogether.",
   "topic_tag": "methods"
  },
@@ -6807,11 +6807,11 @@
   "question": "Why is the autoclave loaded loosely?",
   "options": [
    "the load must stay warm",
-   "steam reaches all of it",
    "the load must stay dry",
-   "the load must stay cool"
+   "the load must stay cool",
+   "steam reaches all of it"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Trapped air blocks steam penetration.",
   "topic_tag": "methods"
  },
@@ -6823,9 +6823,9 @@
   "question": "Why is air removed from the autoclave?",
   "options": [
    "the door must stay shut",
-   "the load must stay dry",
+   "the glass must be cooled",
    "steam must reach it",
-   "the glass must be cooled"
+   "the load must stay dry"
   ],
   "answer_index": 2,
   "explanation": "Air pockets stop steam condensing on the load.",
@@ -6838,12 +6838,12 @@
   "difficulty": "medium",
   "question": "Why is the sterilisation cycle validated?",
   "options": [
-   "the closures must survive it",
    "every load reaches the heat",
    "the water must be softened",
+   "the closures must survive it",
    "the glass must be dried out"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Validation proves the whole load was treated.",
   "topic_tag": "methods"
  },
@@ -6855,11 +6855,11 @@
   "question": "Why is a membrane filter tested after use?",
   "options": [
    "the filter must not bind the drug",
-   "it must not pass microbes",
    "the filter must not dry the drug",
+   "it must not pass microbes",
    "the filter must not warm the drug"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A bubble point test shows the pores are intact.",
   "topic_tag": "methods"
  },
@@ -6870,12 +6870,12 @@
   "difficulty": "medium",
   "question": "Why must a product for the eye be sterile?",
   "options": [
-   "the eye has a thick cornea",
-   "the eye defends badly",
    "the eye has no tear film",
-   "the eye has no blood supply"
+   "the eye has a thick cornea",
+   "the eye has no blood supply",
+   "the eye defends badly"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Infection in the eye is dangerous.",
   "topic_tag": "sterility"
  },
@@ -6886,12 +6886,12 @@
   "difficulty": "medium",
   "question": "Why is an ampoule inspected against light?",
   "options": [
-   "the shape must be judged",
-   "the weight must be checked",
    "particles and cracks show",
-   "the fill must be read"
+   "the shape must be judged",
+   "the fill must be read",
+   "the weight must be checked"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Visual inspection finds glass and particles.",
   "topic_tag": "testing"
  },
@@ -6902,12 +6902,12 @@
   "difficulty": "medium",
   "question": "Why is the rubber closure washed and sterilised?",
   "options": [
-   "the rubber must be softened",
    "the rubber must be dried",
+   "particles and microbes go",
    "the cap must be loosened",
-   "particles and microbes go"
+   "the rubber is softened"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Closures arrive with dust and organisms.",
   "topic_tag": "containers"
  },
@@ -6918,12 +6918,12 @@
   "difficulty": "medium",
   "question": "Why is a preservative avoided in an eye drop for surgery?",
   "options": [
-   "the solution is buffered",
    "the drug is very potent",
-   "the bottle is very small",
-   "the cornea is exposed"
+   "the solution is buffered",
+   "the cornea is exposed",
+   "the bottle is very small"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "An open eye tolerates no preservative.",
   "topic_tag": "formulation"
  },
@@ -6934,12 +6934,12 @@
   "difficulty": "medium",
   "question": "Why is a suspension for injection shaken before use?",
   "options": [
-   "the pH must be checked",
-   "the dose is uniform",
    "the charge must be even",
-   "the drug must dissolve"
+   "the drug must dissolve",
+   "the pH must be checked",
+   "the dose is uniform"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Settled particles must be redispersed.",
   "topic_tag": "dosing"
  },
@@ -6950,12 +6950,12 @@
   "difficulty": "medium",
   "question": "Why is a suspension for injection not terminally sterilised?",
   "options": [
-   "heat would soften the rubber",
    "heat would crack the glass",
-   "heat would warp the closure",
-   "heat would clump them"
+   "heat would clump them",
+   "heat would soften the rubber",
+   "heat would warp the closure"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Heat can grow crystals or change the form.",
   "topic_tag": "methods"
  },
@@ -6966,12 +6966,12 @@
   "difficulty": "medium",
   "question": "Why is an aseptic area kept under positive pressure?",
   "options": [
-   "warm air flows inwards",
-   "cold air flows outwards",
    "clean air flows out",
+   "cold air flows outwards",
+   "warm air flows inwards",
    "dry air flows inwards"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Air leaves the room and keeps dust out.",
   "topic_tag": "asepsis"
  },
@@ -6983,11 +6983,11 @@
   "question": "Why is the particle size of an ophthalmic suspension controlled?",
   "options": [
    "large particles dissolve too fast",
-   "large particles irritate",
    "large particles clog the drop",
-   "large particles settle too slowly"
+   "large particles settle too slowly",
+   "large particles irritate"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Gritty particles scratch the cornea.",
   "topic_tag": "formulation"
  },
@@ -6998,12 +6998,12 @@
   "difficulty": "medium",
   "question": "Why is a large volume infusion free of preservative?",
   "options": [
-   "a large dose is toxic",
+   "it would turn cloudy fast",
    "it would lose its potency",
-   "it would raise the tonicity",
-   "it would turn cloudy fast"
+   "a large dose is toxic",
+   "it would raise the tonicity"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Preservatives harm at infusion volumes.",
   "topic_tag": "formulation"
  },
@@ -7014,12 +7014,12 @@
   "difficulty": "medium",
   "question": "Why is dry heat used for glassware?",
   "options": [
-   "it is faster than steam",
-   "it sterilises plastics as well",
    "it works at a lower heat",
-   "it does not corrode"
+   "it sterilises plastics as well",
+   "it does not corrode",
+   "it is faster than steam"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Dry heat sterilises without moisture damage.",
   "topic_tag": "methods"
  },
@@ -7030,10 +7030,10 @@
   "difficulty": "medium",
   "question": "Why is the container checked for alkalinity?",
   "options": [
-   "glass may release oil",
+   "glass may release sugar",
    "glass releases alkali",
    "glass may release acid",
-   "glass may release sugar"
+   "glass may release oil"
   ],
   "answer_index": 1,
   "explanation": "Alkali from the glass can break down the drug.",
@@ -7046,12 +7046,12 @@
   "difficulty": "hard",
   "question": "An autoclave load fails its indicator. The likely cause is:",
   "options": [
-   "air was not removed",
-   "the steam was too dry",
    "the chamber was too large",
-   "the load was too light"
+   "the load was too light",
+   "the steam was too dry",
+   "air was not removed"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Trapped air stops steam reaching the load.",
   "topic_tag": "methods"
  },
@@ -7064,8 +7064,8 @@
   "options": [
    "reaction with glass",
    "an excess of buffer",
-   "a very tight closure",
-   "a very low drug dose"
+   "a very low drug dose",
+   "a very tight closure"
   ],
   "answer_index": 0,
   "explanation": "Alkali from the glass precipitates the drug.",
@@ -7078,12 +7078,12 @@
   "difficulty": "hard",
   "question": "A patient develops fever after an injection. The likely cause is:",
   "options": [
-   "a warm solution given",
-   "a cold solution given",
+   "pyrogens present",
    "a very small dose",
-   "pyrogens present"
+   "a cold solution given",
+   "a warm solution given"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Pyrogens raise body temperature.",
   "topic_tag": "pyrogens"
  },
@@ -7094,12 +7094,12 @@
   "difficulty": "hard",
   "question": "A vial closure lifts in storage. The likely cause is:",
   "options": [
-   "gas pressure",
    "a loose closure ring",
    "a small fill volume",
+   "gas pressure",
    "a cold storage room"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Pressure builds until the closure is pushed off.",
   "topic_tag": "containers"
  },
@@ -7111,9 +7111,9 @@
   "question": "Which change protects a light sensitive injection?",
   "options": [
    "an amber ampoule",
+   "clear glass vials",
    "a paper wrapper",
-   "a wide neck bottle",
-   "a clear glass vial"
+   "a wide neck bottle"
   ],
   "answer_index": 0,
   "explanation": "Coloured glass filters harmful light.",
@@ -7126,12 +7126,12 @@
   "difficulty": "hard",
   "question": "A drug is inactivated by steam. Choose:",
   "options": [
+   "moist heat sterilisation",
    "aseptic filtration",
    "dry heat sterilisation",
-   "moist heat sterilisation",
    "steam under pressure"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Filtration avoids heat completely.",
   "topic_tag": "methods"
  },
@@ -7142,12 +7142,12 @@
   "difficulty": "hard",
   "question": "An ophthalmic drop stings on instillation. The likely cause is:",
   "options": [
-   "a pH off the tear range",
+   "the drop being too small",
    "the drop being too clear",
    "the drop being too sterile",
-   "the drop being too small"
+   "a pH off the tear range"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Tears buffer only a narrow pH band.",
   "topic_tag": "formulation"
  },
@@ -7158,12 +7158,12 @@
   "difficulty": "hard",
   "question": "Which test proves a filter held back the microbes?",
   "options": [
+   "a disintegration test",
    "a friability test",
    "a bubble point test",
-   "a sieve analysis",
-   "a disintegration test"
+   "a sieve analysis"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The bubble point shows the pores are intact.",
   "topic_tag": "testing"
  },
@@ -7174,12 +7174,12 @@
   "difficulty": "hard",
   "question": "Which pair of tests belongs to an injection batch?",
   "options": [
-   "sterility and pyrogens",
+   "charge and gloss",
    "weight and thickness",
-   "hardness and friability",
-   "charge and gloss"
+   "sterility and pyrogens",
+   "hardness and friability"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Both are essential for a parenteral.",
   "topic_tag": "testing"
  },
@@ -7192,8 +7192,8 @@
   "options": [
    "microbes and particles",
    "the charge is compared",
-   "the temperature is recorded",
-   "the weight is confirmed"
+   "the weight is confirmed",
+   "the temperature is recorded"
   ],
   "answer_index": 0,
   "explanation": "Monitoring proves the zone stays clean.",
@@ -7206,12 +7206,12 @@
   "difficulty": "easy",
   "question": "Degradation kinetics describes:",
   "options": [
-   "how far a drug spreads",
-   "how fast a drug dissolves",
+   "how much of the drug is absorbed",
    "how fast a drug degrades",
-   "how much drug is absorbed"
+   "how fast a drug dissolves",
+   "how far a drug spreads"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "It gives the rate of chemical breakdown.",
   "topic_tag": "kinetics"
  },
@@ -7222,12 +7222,12 @@
   "difficulty": "easy",
   "question": "A zero order reaction has a rate that is:",
   "options": [
-   "proportional to concentration",
    "inversely proportional to it",
+   "constant in time",
    "doubling hour by hour",
-   "constant in time"
+   "proportional to concentration"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The same amount breaks down per unit time.",
   "topic_tag": "kinetics"
  },
@@ -7238,12 +7238,12 @@
   "difficulty": "easy",
   "question": "A first order reaction rate depends on the:",
   "options": [
+   "the volume of the vessel",
    "the pH of the medium",
    "drug level",
-   "the volume of the vessel",
    "Temperature"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Rate is proportional to what is left.",
   "topic_tag": "kinetics"
  },
@@ -7254,12 +7254,12 @@
   "difficulty": "easy",
   "question": "The half life of a first order reaction is:",
   "options": [
-   "zero at the start of it",
-   "longer as concentration falls",
    "constant at any concentration",
-   "shorter as concentration falls"
+   "shorter as concentration falls",
+   "longer as concentration falls",
+   "zero at the start of it"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "First order half life does not change with level.",
   "topic_tag": "kinetics"
  },
@@ -7272,8 +7272,8 @@
   "options": [
    "heat",
    "volume",
-   "charge",
-   "pressure"
+   "pressure",
+   "charge"
   ],
   "answer_index": 0,
   "explanation": "Rate rises exponentially with heat.",
@@ -7287,11 +7287,11 @@
   "question": "Shelf life is the time for the drug to fall to:",
   "options": [
    "half of the stated dose",
-   "a stated potency limit",
    "twice the stated dose",
+   "a stated potency limit",
    "zero potency in the pack"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "It ends at the accepted potency limit.",
   "topic_tag": "stability"
  },
@@ -7302,9 +7302,9 @@
   "difficulty": "easy",
   "question": "Hydrolysis needs:",
   "options": [
-   "light and oxygen",
-   "water",
    "a dry powder",
+   "water",
+   "light and oxygen",
    "heat and pressure"
   ],
   "answer_index": 1,
@@ -7319,11 +7319,11 @@
   "question": "Oxidation of a drug is slowed by:",
   "options": [
    "a buffer acid",
+   "a sweetener",
    "a plasticiser",
-   "antioxidant",
-   "a sweetener"
+   "antioxidant"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A reducing agent is used up in its place.",
   "topic_tag": "degradation"
  },
@@ -7334,12 +7334,12 @@
   "difficulty": "easy",
   "question": "Photolysis is breakdown caused by:",
   "options": [
+   "light",
    "oxygen",
-   "water",
    "heat",
-   "light"
+   "water"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Absorbed light energy breaks bonds.",
   "topic_tag": "degradation"
  },
@@ -7350,12 +7350,12 @@
   "difficulty": "easy",
   "question": "Racemisation changes a drug's:",
   "options": [
-   "dose",
+   "optical form",
    "particle size",
    "weight",
-   "optical form"
+   "dose"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "One enantiomer turns into the other.",
   "topic_tag": "degradation"
  },
@@ -7382,10 +7382,10 @@
   "difficulty": "easy",
   "question": "Bioavailability measures the:",
   "options": [
-   "hardness and friability",
+   "charge and clarity",
    "rate and extent",
-   "weight and volume",
-   "charge and clarity"
+   "hardness and friability",
+   "weight and volume"
   ],
   "answer_index": 1,
   "explanation": "Both speed and amount reaching blood count.",
@@ -7398,12 +7398,12 @@
   "difficulty": "easy",
   "question": "Bioequivalence compares two products' :",
   "options": [
-   "charge and packaging",
-   "rate and extent",
    "weight and shape",
-   "weight and size"
+   "charge and packaging",
+   "weight and size",
+   "rate and extent"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Two products must behave the same in the body.",
   "topic_tag": "biopharmaceutics"
  },
@@ -7414,12 +7414,12 @@
   "difficulty": "easy",
   "question": "First pass metabolism happens in the:",
   "options": [
-   "kidney and bladder",
    "eye and ear",
-   "lung and skin",
-   "liver and gut wall"
+   "kidney and bladder",
+   "liver and gut wall",
+   "lung and skin"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Drug is metabolised before reaching the rest.",
   "topic_tag": "biopharmaceutics"
  },
@@ -7431,11 +7431,11 @@
   "question": "The volume of distribution shows:",
   "options": [
    "how long the drug lasts",
-   "how much drug is bound",
    "how widely it spreads",
-   "how fast the drug clears"
+   "how fast the drug clears",
+   "how much drug is bound"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "It relates dose in the body to plasma level.",
   "topic_tag": "pharmacokinetics"
  },
@@ -7446,10 +7446,10 @@
   "difficulty": "easy",
   "question": "Clearance is the:",
   "options": [
-   "time taken to peak",
+   "rate of absorption",
    "volume cleared",
    "mass given per dose",
-   "rate of absorption"
+   "time taken to peak"
   ],
   "answer_index": 1,
   "explanation": "It measures the body's removal of drug.",
@@ -7462,12 +7462,12 @@
   "difficulty": "easy",
   "question": "The elimination half life is the time for the level to:",
   "options": [
-   "double",
-   "halve",
    "reach zero",
-   "reach its peak"
+   "reach its peak",
+   "halve",
+   "double"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Half the drug leaves in each half life.",
   "topic_tag": "pharmacokinetics"
  },
@@ -7479,8 +7479,8 @@
   "question": "Protein binding affects the:",
   "options": [
    "free drug fraction",
-   "dose of the drug",
    "charge of the plasma",
+   "dose of the drug",
    "volume of the vial"
   ],
   "answer_index": 0,
@@ -7495,9 +7495,9 @@
   "question": "The dissolution rate falls when the drug is:",
   "options": [
    "coarse and crystalline",
+   "highly soluble in water",
    "fine and amorphous",
-   "well wetted by water",
-   "highly soluble in water"
+   "well wetted by water"
   ],
   "answer_index": 0,
   "explanation": "Less surface and a lattice both slow it.",
@@ -7511,11 +7511,11 @@
   "question": "A drug with a high first pass effect has low:",
   "options": [
    "renal clearance",
+   "molecular weight",
    "protein binding",
-   "oral bioavailability",
-   "molecular weight of the drug"
+   "oral bioavailability"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Much of the dose is removed before circulation.",
   "topic_tag": "biopharmaceutics"
  },
@@ -7526,9 +7526,9 @@
   "difficulty": "medium",
   "question": "Why is an acid drug often more stable at a low pH?",
   "options": [
+   "the dose is masked there",
    "the charge is stable there",
    "oxidation is slowed there",
-   "the dose is masked there",
    "hydrolysis is slowed there"
   ],
   "answer_index": 3,
@@ -7542,12 +7542,12 @@
   "difficulty": "medium",
   "question": "Why is a buffer used in a liquid product?",
   "options": [
-   "the assay must stay high",
-   "the viscosity must stay high",
+   "the pH must stay in range",
+   "the viscosity stays high",
    "the charge must stay low",
-   "the pH must stay in range"
+   "the assay must stay high"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A drifting pH speeds breakdown.",
   "topic_tag": "stability"
  },
@@ -7558,12 +7558,12 @@
   "difficulty": "medium",
   "question": "Why is a chelating agent added to a solution?",
   "options": [
-   "it binds metals",
-   "it holds the sugar",
    "it holds the water",
-   "it holds the drug"
+   "it binds metals",
+   "it holds the drug",
+   "it holds the sugar"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Metals that catalyse oxidation are bound.",
   "topic_tag": "degradation"
  },
@@ -7590,12 +7590,12 @@
   "difficulty": "medium",
   "question": "Why is nitrogen used in a headspace?",
   "options": [
-   "light is blocked out",
-   "heat is removed",
+   "oxygen is removed",
    "moisture is added",
-   "oxygen is removed"
+   "heat is removed",
+   "light is blocked out"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "No oxygen means no oxidation.",
   "topic_tag": "packaging"
  },
@@ -7606,12 +7606,12 @@
   "difficulty": "medium",
   "question": "Why are stability samples held at raised temperature?",
   "options": [
+   "the charge is sped up",
    "the dose is speeded up",
    "breakdown is speeded up",
-   "the weight is speeded up",
-   "the charge is speeded up"
+   "the weight is speeded up"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Heat shows in weeks what takes years.",
   "topic_tag": "stability"
  },
@@ -7622,12 +7622,12 @@
   "difficulty": "medium",
   "question": "Why is a zero order release useful?",
   "options": [
+   "the level is erratic",
    "the level stays constant",
-   "the level becomes erratic",
-   "the level peaks at once",
-   "the level falls at once"
+   "the level falls at once",
+   "the level peaks at once"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A flat level avoids peaks and troughs.",
   "topic_tag": "kinetics"
  },
@@ -7638,12 +7638,12 @@
   "difficulty": "medium",
   "question": "Why is the pH checked before autoclaving?",
   "options": [
-   "heat can shift the pH",
-   "heat can shift the weight",
    "heat can shift the volume",
-   "heat can shift the charge"
+   "heat can shift the weight",
+   "heat can shift the charge",
+   "heat can shift the pH"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Heat changes the balance of the buffer.",
   "topic_tag": "stability"
  },
@@ -7654,10 +7654,10 @@
   "difficulty": "medium",
   "question": "Why does a fine powder dissolve faster?",
   "options": [
-   "more water is used up",
+   "more lattice is present",
    "more surface area",
-   "more charge is exposed",
-   "more lattice is present"
+   "more water is used up",
+   "more charge is exposed"
   ],
   "answer_index": 1,
   "explanation": "Dissolution happens at the surface.",
@@ -7670,12 +7670,12 @@
   "difficulty": "medium",
   "question": "Why is a drug's pKa useful in formulation?",
   "options": [
-   "it shows ionisation",
    "it shows the particle size",
    "it shows the melting point",
-   "it shows the crystal habit"
+   "it shows the crystal habit",
+   "it shows ionisation"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Ionisation sets solubility and absorption.",
   "topic_tag": "biopharmaceutics"
  },
@@ -7687,11 +7687,11 @@
   "question": "Why is a salt form usually better absorbed?",
   "options": [
    "it flows faster",
-   "it compresses faster",
    "it melts faster",
-   "it dissolves faster"
+   "it dissolves faster",
+   "it compacts faster"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Faster dissolution gives more drug in solution.",
   "topic_tag": "biopharmaceutics"
  },
@@ -7702,10 +7702,10 @@
   "difficulty": "medium",
   "question": "Why does food slow absorption of some drugs?",
   "options": [
+   "the drug is charged",
    "the drug binds the sugar",
-   "the dose is destroyed",
    "gastric emptying slows",
-   "the drug is charged"
+   "the dose is destroyed"
   ],
   "answer_index": 2,
   "explanation": "A slower stomach empties later into the gut.",
@@ -7718,12 +7718,12 @@
   "difficulty": "medium",
   "question": "Why is protein binding important?",
   "options": [
+   "Bound drug acts",
    "binding speeds the clearance",
-   "only free drug acts",
    "binding destroys the drug",
-   "Bound drug acts"
+   "only free drug acts"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Bound drug is held and cannot act.",
   "topic_tag": "pharmacokinetics"
  },
@@ -7734,12 +7734,12 @@
   "difficulty": "medium",
   "question": "Why is a drug with a short half life dosed often?",
   "options": [
-   "the level falls quickly",
    "the level stays flat",
-   "The level not changes",
-   "the level rises quickly"
+   "the level falls quickly",
+   "the level rises quickly",
+   "The level not changes"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Frequent doses keep the level up.",
   "topic_tag": "pharmacokinetics"
  },
@@ -7751,8 +7751,8 @@
   "question": "Why is an antioxidant used with a chelator?",
   "options": [
    "they thicken together",
-   "they react together",
    "they buffer together",
+   "they react together",
    "they protect together"
   ],
   "answer_index": 3,
@@ -7766,12 +7766,12 @@
   "difficulty": "medium",
   "question": "Why is the moisture of a tablet checked?",
   "options": [
-   "water affects stability",
-   "water affects the dose",
+   "water affects the assay",
    "water affects the powder",
-   "water affects the assay"
+   "water affects the dose",
+   "water affects stability"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Water drives hydrolysis and microbial growth.",
   "topic_tag": "stability"
  },
@@ -7782,12 +7782,12 @@
   "difficulty": "medium",
   "question": "Why is a light resistant pack needed for some drugs?",
   "options": [
+   "light raises the dose",
    "light breaks the drug",
    "light warms the drug up",
-   "light warms the closure",
-   "light raises the dose"
+   "light warms the closure"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Absorbed light energy starts photolysis.",
   "topic_tag": "packaging"
  },
@@ -7814,12 +7814,12 @@
   "difficulty": "medium",
   "question": "Why is log P useful for absorption?",
   "options": [
-   "it predicts the melting point",
-   "it predicts the crystal habit",
    "it predicts the dissolution rate",
-   "it predicts membrane crossing"
+   "it predicts the melting point",
+   "it predicts membrane crossing",
+   "it predicts the crystal habit"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "It shows how readily the drug enters lipids.",
   "topic_tag": "biopharmaceutics"
  },
@@ -7830,12 +7830,12 @@
   "difficulty": "medium",
   "question": "Why is a bioequivalence study needed?",
   "options": [
-   "two products must look alike",
-   "two products must weigh alike",
+   "two products must weigh the same",
    "two products must act alike",
-   "two products must weigh the same"
+   "two products must look alike",
+   "two products must weigh alike"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Patients must get the same exposure.",
   "topic_tag": "biopharmaceutics"
  },
@@ -7846,10 +7846,10 @@
   "difficulty": "hard",
   "question": "A solution loses potency fastest at high temperature. The data fit:",
   "options": [
-   "Stokes law",
+   "Fick's first law",
    "Raoult's law",
    "Arrhenius",
-   "Fick's first law"
+   "Stokes law"
   ],
   "answer_index": 2,
   "explanation": "Rate against temperature follows Arrhenius.",
@@ -7862,12 +7862,12 @@
   "difficulty": "hard",
   "question": "A product degrades at a rate proportional to what remains. It follows:",
   "options": [
-   "second order kinetics",
    "zero order kinetics",
    "first order kinetics",
+   "second order kinetics",
    "No kinetics"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The rate falls as the drug is used up.",
   "topic_tag": "kinetics"
  },
@@ -7879,11 +7879,11 @@
   "question": "Which change would slow hydrolysis in a liquid?",
   "options": [
    "raising the storage heat",
-   "adding more water to it",
    "raising the pH sharply",
-   "removing water"
+   "removing water",
+   "adding more water to it"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "No water means no hydrolysis.",
   "topic_tag": "degradation"
  },
@@ -7894,12 +7894,12 @@
   "difficulty": "hard",
   "question": "A drug turns yellow on storage in light. The pathway is:",
   "options": [
-   "hydrolysis",
-   "photolysis",
    "racemisation",
-   "polymerisation"
+   "polymerisation",
+   "photolysis",
+   "hydrolysis"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Light energy breaks the molecule down.",
   "topic_tag": "degradation"
  },
@@ -7910,12 +7910,12 @@
   "difficulty": "hard",
   "question": "A drug loses activity when stored with a metal spoon. The cause is:",
   "options": [
-   "metal catalysed",
-   "photolysis by light",
    "racemisation by heat",
-   "hydrolysis by water"
+   "metal catalysed",
+   "hydrolysis by water",
+   "photolysis by light"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Trace metals speed up oxidation.",
   "topic_tag": "degradation"
  },
@@ -7926,10 +7926,10 @@
   "difficulty": "hard",
   "question": "An oral product dissolves fully in vitro but has low bioavailability. The cause is:",
   "options": [
-   "poor tablet hardness",
-   "poor closure sealing",
+   "poor sealing",
+   "poor powder flow",
    "poor permeability",
-   "poor powder flow"
+   "poor tablet hardness"
   ],
   "answer_index": 2,
   "explanation": "The drug must cross the gut wall.",
@@ -7942,12 +7942,12 @@
   "difficulty": "hard",
   "question": "Which pair of parameters describes absorption?",
   "options": [
-   "hardness and friability",
    "rate and extent",
+   "charge and gloss",
    "weight and size",
-   "charge and gloss"
+   "hardness and friability"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Both speed and amount must be known.",
   "topic_tag": "biopharmaceutics"
  },
@@ -7974,12 +7974,12 @@
   "difficulty": "hard",
   "question": "A suspension shows a falling dissolution rate as crystals grow. This is:",
   "options": [
-   "peptisation",
-   "Ostwald ripening",
+   "simple coacervation",
    "phase inversion",
-   "simple coacervation"
+   "peptisation",
+   "Ostwald ripening"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Large crystals dissolve slowly.",
   "topic_tag": "dissolution"
  },
@@ -7990,12 +7990,12 @@
   "difficulty": "hard",
   "question": "Which change would most improve the shelf life of a hydrolysable drug?",
   "options": [
-   "a warmer store room",
    "a more dilute buffer",
    "a clearer bottle",
-   "a non-aqueous base"
+   "a non-aqueous base",
+   "a warmer store room"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Removing water stops hydrolysis.",
   "topic_tag": "stability"
  }
