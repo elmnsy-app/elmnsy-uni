@@ -2328,7 +2328,7 @@
   "options": [
    "A complete mole",
    "A missed miscarriage at 20 weeks",
-   "A placental abruption",
+   "A subserosal fibroid",
    "A very early intrauterine pregnancy"
   ],
   "answer_index": 3,
@@ -2412,7 +2412,7 @@
    "Uterine rupture"
   ],
   "answer_index": 0,
-  "explanation": "Painless bright red bleeding in late pregnancy is the classic picture of placenta praevia.",
+  "explanation": "Painless bleeding in the third trimester points to praevia; abruption is typically painful with a tense uterus.",
   "topic_tag": "third trimester bleeding"
  },
  {
@@ -2488,7 +2488,7 @@
   "options": [
    "Praevia now",
    "Placenta accreta",
-   "Placental abruption",
+   "Placenta succenturiata",
    "Vasa praevia"
   ],
   "answer_index": 0,
@@ -2588,7 +2588,7 @@
    "Vasa praevia"
   ],
   "answer_index": 0,
-  "explanation": "Praevia bleeds out through the vagina; abruption usually forms a concealed retroplacental clot.",
+  "explanation": "Praevia bleeds revealed; abruption bleeds behind the placenta so the loss is concealed.",
   "topic_tag": "third trimester bleeding"
  },
  {
@@ -2983,7 +2983,7 @@
   "question": "Which of these is a cause of antepartum haemorrhage from the genital tract?",
   "options": [
    "Placenta praevia",
-   "Placental abruption",
+   "Uterine fibroid",
    "Cervical carcinoma",
    "Vasa praevia"
   ],
@@ -3142,7 +3142,7 @@
   "difficulty": "medium",
   "question": "What does a 'show' at term usually indicate?",
   "options": [
-   "Placental abruption",
+   "Uterine atony",
    "Placenta praevia",
    "Vasa praevia",
    "Cervix dilating"
@@ -5671,7 +5671,7 @@
   "question": "Which maternal complication follows prolonged obstruction?",
   "options": [
    "Vesicovaginal fistula",
-   "Placental abruption in labour",
+   "Gestational diabetes",
    "Cholestasis",
    "Hyperemesis"
   ],
@@ -7351,7 +7351,7 @@
   "question": "Which is a recognised complication of a large fibroid in pregnancy?",
   "options": [
    "Red degeneration with pain",
-   "Placental abruption in labour",
+   "Puerperal sepsis",
    "Pre-eclampsia",
    "Cholestasis"
   ],
