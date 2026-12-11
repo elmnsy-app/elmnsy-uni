@@ -648,6 +648,12 @@ function pageQSubject(sid) {
         '<a class="btn ghost" href="#/q/' + esc(sid) + '/0">ابدأ من الفصل الأول</a>' +
         '</div></div>';
 
+      if (doc.note) {
+        html += '<div class="card" style="border-inline-start:4px solid #b8860b">' +
+          '<h3 style="margin-top:0">ملاحظة على المادة</h3>' +
+          '<p class="hint" style="margin:0">' + esc(doc.note) + '</p></div>';
+      }
+
       var courses = qbCoursesFor(meta);
       if (courses.length) {
         html += '<div class="card"><h3 style="margin-top:0">نفس المادة في المناهج</h3>' +
