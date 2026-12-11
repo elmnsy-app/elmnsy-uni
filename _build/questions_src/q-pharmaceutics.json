@@ -4839,7 +4839,7 @@
   "question": "Which excipient holds the granule together?",
   "options": [
    "a lubricant",
-   "a glidant",
+   "glidant",
    "a binder",
    "a diluent"
   ],
@@ -5111,7 +5111,7 @@
   "question": "Tablet thickness is checked with a:",
   "options": [
    "micrometer",
-   "hardness tester",
+   "hardness",
    "dissolution bath",
    "friability drum"
   ],
@@ -5174,7 +5174,7 @@
   "difficulty": "medium",
   "question": "Why is a glidant added before compression?",
   "options": [
-   "the tablet must shine",
+   "tablet must shine",
    "the drug must dissolve",
    "the die must stay cool",
    "the die fills evenly"
@@ -7224,7 +7224,7 @@
   "options": [
    "inversely proportional to it",
    "constant in time",
-   "doubling hour by hour",
+   "doubling hourly",
    "proportional to concentration"
   ],
   "answer_index": 1,
@@ -7239,7 +7239,7 @@
   "question": "A first order reaction rate depends on the:",
   "options": [
    "the volume of the vessel",
-   "the pH of the medium",
+   "the pH",
    "drug level",
    "Temperature"
   ],
@@ -7369,7 +7369,7 @@
    "weight and hardness",
    "shape and hardness",
    "potency and look",
-   "odour and hardness"
+   "odour"
   ],
   "answer_index": 2,
   "explanation": "Stability covers content and quality.",
@@ -7385,7 +7385,7 @@
    "charge and clarity",
    "rate and extent",
    "hardness and friability",
-   "weight and volume"
+   "weight"
   ],
   "answer_index": 1,
   "explanation": "Both speed and amount reaching blood count.",

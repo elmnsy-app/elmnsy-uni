@@ -134,7 +134,7 @@
   "difficulty": "easy",
   "question": "A driver fault brings down the whole system on one design and only restarts the driver on another. Which design gives the second behaviour?",
   "options": [
-   "a virtual machine monitor with one guest",
+   "a virtual machine monitor",
    "a monolithic kernel with loadable modules",
    "a microkernel with drivers in user mode",
    "a layered kernel with drivers at the bottom"
@@ -263,7 +263,7 @@
   "question": "A process tries to write to an address outside its own address space. What does the memory management unit do?",
   "options": [
    "returns zero to the process",
-   "switches it to kernel mode",
+   "switches to kernel mode",
    "silently ignores the write",
    "raises a protection fault"
   ],
@@ -966,7 +966,7 @@
   "difficulty": "easy",
   "question": "A process is in the ready queue. What is it waiting for?",
   "options": [
-   "a lock held by another",
+   "a lock held",
    "its parent to call wait",
    "a disk block to arrive",
    "a free CPU to run on"
@@ -983,7 +983,7 @@
   "question": "What does the wait system call return to the parent?",
   "options": [
    "the size of the child's memory",
-   "the identifier of a new child",
+   "the identifier of a child",
    "the number of signals it caught",
    "the exit status of a child"
   ],
@@ -1001,7 +1001,7 @@
    "a zombie",
    "a daemon",
    "orphan",
-   "a ghost"
+   "ghost"
   ],
   "answer_index": 2,
   "explanation": "The kernel re-parents it, usually to the init process.",
@@ -1095,7 +1095,7 @@
   "question": "Which of these is stored per thread rather than per process?",
   "options": [
    "the list of open files",
-   "the page table base",
+   "the page table",
    "the stack pointer",
    "the working directory"
   ],
@@ -1622,7 +1622,7 @@
   "difficulty": "easy",
   "question": "A scheduler switches from one process to another. Which part of the kernel saves and restores the register state?",
   "options": [
-   "the page reclaimer",
+   "reclaimer",
    "the dispatcher",
    "the linker and loader",
    "the program loader"
@@ -1831,7 +1831,7 @@
   "question": "Which queue does a process enter when its time quantum expires but it still needs the CPU?",
   "options": [
    "the ready queue",
-   "the device queue",
+   "device queue",
    "the terminated list",
    "the blocked queue"
   ],
@@ -1894,7 +1894,7 @@
   "difficulty": "easy",
   "question": "In a multilevel queue scheduler, what separates the queues?",
   "options": [
-   "each queue maps to one core",
+   "each queue gets a core",
    "each queue is one time slice",
    "each queue has a policy",
    "each queue holds one process"
