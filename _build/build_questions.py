@@ -11,7 +11,7 @@
 """
 import os, json, glob, re, datetime, hashlib, unicodedata
 
-ROOT = "/downloads/elmnsy-uni"
+ROOT = "/tmp/b18"
 SRC = os.path.join(ROOT, "_build", "questions_src")
 OUT = os.path.join(ROOT, "questions")
 DIFF = {"easy": "e", "medium": "m", "hard": "h"}
@@ -79,6 +79,7 @@ DISPLAY = {
     "Tropical Medicine": "طب المناطق الحارة",
     "Tropical Medicine (TROP)": "طب المناطق الحارة",
     "Pharmaceutical Technology": "تكنولوجيا الصيدلة",
+    "الباثوفسيولوجيا": "الباثوفسيولوجيا — تمريض",
     "التمريض الباطني الجراحي": "التمريض الباطني الجراحي",
     "Adult Health Nursing": "التمريض الباطني الجراحي",
     "Medical Surgical Nursing": "التمريض الباطني الجراحي",
