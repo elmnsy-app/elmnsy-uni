@@ -1990,7 +1990,7 @@
   "difficulty": "hard",
   "question": "A combinational circuit over 3 variables has a static one hazard on a transition. What causes it?",
   "options": [
-   "too many inputs",
+   "too many input pins",
    "a missing clock",
    "unequal path delays",
    "a floating output"
@@ -2006,7 +2006,7 @@
   "difficulty": "hard",
   "question": "What produces a static hazard in a two level circuit over 4 variables?",
   "options": [
-   "a missing clock",
+   "a missing clock pin",
    "a floating output",
    "too many inputs",
    "unequal path delays"
@@ -2697,7 +2697,7 @@
    "linear",
    "quadratic",
    "logarithmic",
-   "constant"
+   "linear time"
   ],
   "answer_index": 2,
   "explanation": "The lookahead tree halves the span at every level.",
@@ -2713,7 +2713,7 @@
    "logarithmic",
    "constant",
    "quadratic",
-   "linear"
+   "linear time"
   ],
   "answer_index": 0,
   "explanation": "The lookahead tree halves the span at every level.",
@@ -2729,7 +2729,7 @@
    "logarithmic",
    "quadratic",
    "constant",
-   "linear"
+   "linear time"
   ],
   "answer_index": 0,
   "explanation": "The lookahead tree halves the span at every level.",
@@ -3097,7 +3097,7 @@
    "logarithmic",
    "constant",
    "quadratic",
-   "linear"
+   "linear time"
   ],
   "answer_index": 0,
   "explanation": "The lookahead tree halves the span at every level.",
@@ -3561,7 +3561,7 @@
    "the slowest single stage path",
    "the reset line",
    "the number of stages",
-   "the supply voltage level"
+   "the supply voltage level here"
   ],
   "answer_index": 0,
   "explanation": "All stages settle in parallel, so only one stage delay matters.",
@@ -3574,7 +3574,7 @@
   "difficulty": "hard",
   "question": "What sets the top clock rate of a 4 stage synchronous counter?",
   "options": [
-   "the supply voltage level",
+   "the supply voltage level here",
    "the number of stages",
    "the reset line",
    "the slowest single stage path"
@@ -3977,7 +3977,7 @@
    "the reset line",
    "the slowest single stage path",
    "the number of stages",
-   "the supply voltage level"
+   "the supply voltage level here"
   ],
   "answer_index": 1,
   "explanation": "All stages settle in parallel, so only one stage delay matters.",
@@ -3991,7 +3991,7 @@
   "question": "What sets the top clock rate of a 6 stage synchronous counter?",
   "options": [
    "the slowest single stage path",
-   "the supply voltage level",
+   "the supply voltage level here",
    "the number of stages",
    "the reset line"
   ],
