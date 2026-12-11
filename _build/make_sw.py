@@ -2,7 +2,7 @@
 """يبني manifest.webmanifest وsw.js ببصمات SHA-256 لكل ملف (زي ELMNSY)."""
 import os, json, hashlib, base64
 
-ROOT = "/downloads/elmnsy-uni"
+ROOT = "/tmp/full"
 SKIP_DIRS = {"_build", ".git"}
 
 files = []
@@ -39,7 +39,7 @@ for fn in qfiles:
         qhash.append(hashlib.sha256(fh.read()).hexdigest())
 
 # اي تغيير في منطق الـservice worker نفسه لازم يغير رقم الاصدار
-SWLOGIC = "gen2-cache-generations"
+SWLOGIC = "gen3-adopt-legacy"
 version = "elmnsy-uni-" + hashlib.sha256((SWLOGIC + "|" + "".join(hashes.values()) + "|" + "|".join(qhash)).encode()).hexdigest()[:10]
 
 manifest = {
@@ -139,6 +139,12 @@ self.addEventListener("install", event => {
     if (shell) await cache.put("./", shell.clone());
     const meta = await readMeta();
     if (meta.current && meta.current !== VERSION) meta.previous = meta.current;
+    /* أول ترقية من نسخة قديمة مفيهاش ميتا: بنتبنّى الكاش اللي كانت شغالة عليه كجيل سابق،
+       وإلا الـactivate هيمسحه وتاب قديم يطلب ملف مش متخزن ياخد 504. */
+    if (!meta.previous) {
+      const olds = (await caches.keys()).filter(k => k !== VERSION && k !== META && k.indexOf("elmnsy-uni-") === 0);
+      if (olds.length) meta.previous = olds[0];
+    }
     meta.current = VERSION;
     await writeMeta(meta);
     await self.skipWaiting();

@@ -3,7 +3,7 @@
    - بيتحقق من بصمة SHA-256 لكل ملف قبل تخزينه: أي ملف اتغيّر أو اتلعب فيه مش هيتخزن.
    - تحديث في الخلفية (stale-while-revalidate) + إعلان للصفحة إن فيه نسخة جديدة.
    © 2026 ELMNSY — كل الحقوق محفوظة */
-const VERSION = "elmnsy-uni-8bd755ccb2";
+const VERSION = "elmnsy-uni-dbbda83227";
 const META = "elmnsy-meta";
 async function readMeta() {
   try { const c = await caches.open(META); const r = await c.match("./meta.json"); return r ? await r.json() : {}; }
@@ -64,6 +64,12 @@ self.addEventListener("install", event => {
     if (shell) await cache.put("./", shell.clone());
     const meta = await readMeta();
     if (meta.current && meta.current !== VERSION) meta.previous = meta.current;
+    /* أول ترقية من نسخة قديمة مفيهاش ميتا: بنتبنّى الكاش اللي كانت شغالة عليه كجيل سابق،
+       وإلا الـactivate هيمسحه وتاب قديم يطلب ملف مش متخزن ياخد 504. */
+    if (!meta.previous) {
+      const olds = (await caches.keys()).filter(k => k !== VERSION && k !== META && k.indexOf("elmnsy-uni-") === 0);
+      if (olds.length) meta.previous = olds[0];
+    }
     meta.current = VERSION;
     await writeMeta(meta);
     await self.skipWaiting();
