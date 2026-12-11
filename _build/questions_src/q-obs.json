@@ -2,7 +2,7 @@
  {
   "id": "OBS-0001",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "A pregnancy is described as term when delivery occurs within which range of completed weeks?",
   "options": [
@@ -18,11 +18,11 @@
  {
   "id": "OBS-0002",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Using Naegele's rule, the expected date of delivery is calculated by which adjustment of the last menstrual period?",
   "options": [
-   "Subtract 3 months and add 14 days to the first day",
+   "Subtract 3 months",
    "Add 7 months and 9 days to the last day of the period",
    "Add 9 months and 7 days to the first day of the period",
    "Add 10 months and subtract 7 days from the first day"
@@ -34,7 +34,7 @@
  {
   "id": "OBS-0003",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Implantation of the blastocyst normally takes place at which time after fertilisation?",
   "options": [
@@ -50,7 +50,7 @@
  {
   "id": "OBS-0004",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Which part of the decidua takes part in forming the maternal surface of the placenta?",
   "options": [
@@ -66,7 +66,7 @@
  {
   "id": "OBS-0005",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "The chorion frondosum is best described as which of the following?",
   "options": [
@@ -82,12 +82,12 @@
  {
   "id": "OBS-0006",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Which statement about the amnion is correct?",
   "options": [
    "It fuses with the decidua basalis to form the placental disc",
-   "It is the outer membrane of the sac and carries the umbilical vessels",
+   "The outer layer",
    "It is derived from maternal decidua and contains maternal blood",
    "It is the inner membrane of the sac and carries no blood vessels"
   ],
@@ -98,7 +98,7 @@
  {
   "id": "OBS-0007",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Human chorionic gonadotrophin in early pregnancy is secreted mainly by which cells?",
   "options": [
@@ -114,7 +114,7 @@
  {
   "id": "OBS-0008",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "What is the main function of human chorionic gonadotrophin in early pregnancy?",
   "options": [
@@ -130,7 +130,7 @@
  {
   "id": "OBS-0009",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "By the third trimester, progesterone is produced mainly by which source?",
   "options": [
@@ -146,7 +146,7 @@
  {
   "id": "OBS-0010",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "The corpus luteum of pregnancy normally regresses at which stage?",
   "options": [
@@ -162,7 +162,7 @@
  {
   "id": "OBS-0011",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Amenorrhoea in a woman of reproductive age is classified as which type of evidence of pregnancy?",
   "options": [
@@ -178,7 +178,7 @@
  {
   "id": "OBS-0012",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Hegar's sign of pregnancy refers to which finding on pelvic examination?",
   "options": [
@@ -194,12 +194,12 @@
  {
   "id": "OBS-0013",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Chadwick's sign of pregnancy is which of the following?",
   "options": [
    "A pulsation felt in the lateral vaginal fornix",
-   "A softening of the isthmus of the uterus on palpation",
+   "Softening of the isthmus",
    "A bluish violet discolouration of the vaginal mucosa",
    "A softening of the cervix felt at the external os"
   ],
@@ -210,7 +210,7 @@
  {
   "id": "OBS-0014",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Goodell's sign in early pregnancy describes which change?",
   "options": [
@@ -226,7 +226,7 @@
  {
   "id": "OBS-0015",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Which of the following is a positive sign that confirms pregnancy?",
   "options": [
@@ -242,7 +242,7 @@
  {
   "id": "OBS-0016",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "In the first trimester, which ultrasound measurement is the most accurate for dating a pregnancy?",
   "options": [
@@ -258,7 +258,7 @@
  {
   "id": "OBS-0017",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "A gestational sac can first be seen on transvaginal ultrasound at about which age?",
   "options": [
@@ -274,13 +274,13 @@
  {
   "id": "OBS-0018",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Fetal heart activity is normally first detectable by transvaginal ultrasound at which stage?",
   "options": [
    "About 6 weeks of gestation",
-   "About 4 weeks of gestation",
-   "About 9 weeks of gestation",
+   "About 4 weeks of amenorrhoea",
+   "About 9 weeks of amenorrhoea",
    "About 12 weeks of gestation"
   ],
   "answer_index": 0,
@@ -290,14 +290,14 @@
  {
   "id": "OBS-0019",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Quickening, the first perception of fetal movements, is usually felt by a first-time mother at which time?",
   "options": [
-   "Between 12 and 14 weeks of gestation",
+   "12 to 14 weeks",
    "Between 18 and 20 weeks of gestation",
-   "Between 24 and 26 weeks of gestation",
-   "Between 28 and 30 weeks of gestation"
+   "24 to 26 weeks",
+   "28 to 30 weeks"
   ],
   "answer_index": 1,
   "explanation": "A primigravida feels movements at 18 to 20 weeks; a multipara may feel them two weeks earlier.",
@@ -306,7 +306,7 @@
  {
   "id": "OBS-0020",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "At 20 weeks of gestation, the uterine fundus is normally palpable at which level?",
   "options": [
@@ -322,12 +322,12 @@
  {
   "id": "OBS-0021",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Maternal blood volume in a normal pregnancy increases by approximately how much?",
   "options": [
    "It stays unchanged until the third trimester",
-   "About 10 to 15 per cent above the non-pregnant level",
+   "About 10 to 15 percent",
    "About 70 to 80 per cent above the non-pregnant level",
    "About 40 to 45 per cent above the non-pregnant level"
   ],
@@ -338,14 +338,14 @@
  {
   "id": "OBS-0022",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Cardiac output in a normal pregnancy reaches its maximum at which stage?",
   "options": [
    "At 12 weeks of gestation and then falls",
    "Around 30 to 34 weeks of gestation",
    "Not until the second stage of labour",
-   "Around 38 to 40 weeks of gestation"
+   "Around 38 to 40 weeks of amenorrhoea"
   ],
   "answer_index": 1,
   "explanation": "Cardiac output rises early and peaks at about 30 to 34 weeks, then plateaus until delivery.",
@@ -354,11 +354,11 @@
  {
   "id": "OBS-0023",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "hard",
   "question": "The physiological anaemia of pregnancy is caused mainly by which change?",
   "options": [
-   "Increased destruction of red cells by the placenta",
+   "Increased destruction",
    "A fall in the total red cell mass from blood loss",
    "Reduced erythropoietin production by the kidney",
    "A larger rise in plasma volume than in red cell mass"
@@ -370,7 +370,7 @@
  {
   "id": "OBS-0024",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "hard",
   "question": "Glomerular filtration rate in normal pregnancy changes in which way?",
   "options": [
@@ -386,7 +386,7 @@
  {
   "id": "OBS-0025",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Which respiratory change is typical of normal pregnancy?",
   "options": [
@@ -402,7 +402,7 @@
  {
   "id": "OBS-0026",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Dextrorotation of the uterus in late pregnancy is caused mainly by which structure?",
   "options": [
@@ -418,7 +418,7 @@
  {
   "id": "OBS-0027",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "A woman at 18 weeks reports a sharp pain in the right groin on standing quickly. What is the likely cause?",
   "options": [
@@ -434,7 +434,7 @@
  {
   "id": "OBS-0028",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "hard",
   "question": "Striae gravidarum on the abdominal wall arise from which change?",
   "options": [
@@ -450,7 +450,7 @@
  {
   "id": "OBS-0029",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Chloasma of pregnancy is characterised by which finding?",
   "options": [
@@ -466,7 +466,7 @@
  {
   "id": "OBS-0030",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "For a woman with a normal body mass index, the recommended total weight gain in pregnancy is about which range?",
   "options": [
@@ -482,7 +482,7 @@
  {
   "id": "OBS-0031",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "What daily folic acid dose is advised before conception and in early pregnancy for a woman at average risk?",
   "options": [
@@ -498,7 +498,7 @@
  {
   "id": "OBS-0032",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "The total additional iron requirement over a normal pregnancy is about which amount?",
   "options": [
@@ -514,7 +514,7 @@
  {
   "id": "OBS-0033",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "The tetanus, diphtheria and pertussis vaccine is recommended in pregnancy at which time?",
   "options": [
@@ -530,7 +530,7 @@
  {
   "id": "OBS-0034",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "hard",
   "question": "Which statement about influenza vaccination in pregnancy is correct?",
   "options": [
@@ -546,11 +546,11 @@
  {
   "id": "OBS-0035",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Fetal lie describes which of the following relationships?",
   "options": [
-   "The position of the fetal back relative to the maternal side",
+   "The position of the fetus",
    "The part of the fetus that enters the pelvis first",
    "The long axis of the fetus to the long axis of the uterus",
    "The degree of flexion of the fetal head in labour"
@@ -562,14 +562,14 @@
  {
   "id": "OBS-0036",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Fetal presentation is defined as which of the following?",
   "options": [
    "The part of the fetus that occupies the lower uterine pole",
    "The relation of the fetal axis to the maternal spine",
    "The side of the uterus where the back is felt",
-   "The station of the head relative to the ischial spines"
+   "The station of the head"
   ],
   "answer_index": 0,
   "explanation": "Presentation is the part felt in the lower pole, most often the cephalic presentation.",
@@ -578,12 +578,12 @@
  {
   "id": "OBS-0037",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Engagement of the fetal head means which of the following?",
   "options": [
    "The widest part of the head has passed the pelvic inlet",
-   "The head is fixed and cannot be moved at all",
+   "The head is fixed and cannot be moved",
    "The head has reached the pelvic floor before labour",
    "The head is felt two fingers above the symphysis"
   ],
@@ -594,7 +594,7 @@
  {
   "id": "OBS-0038",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "hard",
   "question": "The obstetrical conjugate of the pelvic inlet normally measures about which value?",
   "options": [
@@ -610,7 +610,7 @@
  {
   "id": "OBS-0039",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Which pelvic type is the most common in women and most favourable for labour?",
   "options": [
@@ -626,7 +626,7 @@
  {
   "id": "OBS-0040",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "The biparietal diameter of the fetal skull at term measures about which value?",
   "options": [
@@ -642,7 +642,7 @@
  {
   "id": "OBS-0041",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Moulding of the fetal skull refers to which process?",
   "options": [
@@ -658,7 +658,7 @@
  {
   "id": "OBS-0042",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "hard",
   "question": "Caput succedaneum differs from a cephalhaematoma in which way?",
   "options": [
@@ -674,7 +674,7 @@
  {
   "id": "OBS-0043",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Gravidity in obstetric history means which of the following?",
   "options": [
@@ -690,7 +690,7 @@
  {
   "id": "OBS-0044",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "medium",
   "question": "Parity in obstetric history is best defined as which of the following?",
   "options": [
@@ -706,7 +706,7 @@
  {
   "id": "OBS-0045",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "hard",
   "question": "Braxton Hicks contractions are characterised by which feature?",
   "options": [
@@ -722,7 +722,7 @@
  {
   "id": "OBS-0046",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "hard",
   "question": "Which feature suggests false rather than true labour?",
   "options": [
@@ -738,7 +738,7 @@
  {
   "id": "OBS-0047",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "hard",
   "question": "A normal umbilical cord contains which vessels?",
   "options": [
@@ -754,7 +754,7 @@
  {
   "id": "OBS-0048",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "What is the main function of Wharton's jelly in the umbilical cord?",
   "options": [
@@ -770,7 +770,7 @@
  {
   "id": "OBS-0049",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "hard",
   "question": "The ductus venosus in the fetal circulation has which function?",
   "options": [
@@ -786,28 +786,28 @@
  {
   "id": "OBS-0050",
   "subject": "النساء والتوليد",
-  "chapter": "Normal pregnancy and its diagnosis",
+  "chapter": "الحمل الطبيعي وتشخيصه",
   "difficulty": "easy",
   "question": "Which statement about the placental barrier is correct?",
   "options": [
    "It stops all molecules larger than water from crossing",
-   "Many drugs and most viruses cross it despite its name",
+   "It is complete no earlier than 20 weeks of gestation",
    "It prevents every virus from reaching the fetus",
-   "It is complete no earlier than 20 weeks of gestation"
+   "Many drugs and most viruses cross it despite its name"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The placental barrier is selective rather than absolute; many drugs, antibodies and viruses cross it.",
   "topic_tag": "normal pregnancy and diagnosis"
  },
  {
   "id": "OBS-0051",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "How many antenatal visits are usual in an uncomplicated first pregnancy?",
   "options": [
-   "About twenty to thirty visits",
-   "About two to three visits",
+   "About twenty times",
+   "About two to three",
    "About eight to ten visits",
    "One single visit at term"
   ],
@@ -818,7 +818,7 @@
  {
   "id": "OBS-0052",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which history item gives the best dating at the first visit?",
   "options": [
@@ -834,7 +834,7 @@
  {
   "id": "OBS-0053",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which test at booking detects asymptomatic bacteriuria?",
   "options": [
@@ -850,14 +850,14 @@
  {
   "id": "OBS-0054",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which test is offered at booking to a rhesus negative woman?",
   "options": [
-   "A fetal genotype amniocentesis",
+   "A fetal genotype",
    "A direct Coombs test",
    "A red cell antibody screen",
-   "A middle cerebral artery Doppler"
+   "Middle cerebral artery"
   ],
   "answer_index": 2,
   "explanation": "An indirect antibody screen at booking and at 28 weeks detects alloimmunisation before prophylaxis.",
@@ -866,14 +866,14 @@
  {
   "id": "OBS-0055",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "At what gestation is the routine dating scan done?",
   "options": [
-   "Between 6 and 8 weeks",
+   "Between 6 and 8 weeks of gestation",
    "Between 11 and 14 weeks",
-   "Between 18 and 20 weeks",
-   "Between 24 and 28 weeks"
+   "Between 18 and 20 weeks of gestation",
+   "Between 24 and 26 weeks of gestation"
   ],
   "answer_index": 1,
   "explanation": "The 11 to 14 week scan dates the pregnancy by crown-rump length and measures nuchal translucency.",
@@ -882,7 +882,7 @@
  {
   "id": "OBS-0056",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "At what gestation is the routine anomaly scan done?",
   "options": [
@@ -898,7 +898,7 @@
  {
   "id": "OBS-0057",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "When is the nuchal translucency validly measured?",
   "options": [
@@ -914,8 +914,8 @@
  {
   "id": "OBS-0058",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
-  "difficulty": "easy",
+  "chapter": "رعاية الحمل",
+  "difficulty": "medium",
   "question": "Which second trimester serum pattern suggests trisomy 21?",
   "options": [
    "High oestriol, low AFP, low hCG",
@@ -930,7 +930,7 @@
  {
   "id": "OBS-0059",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "What is cell-free fetal DNA testing best used for?",
   "options": [
@@ -946,13 +946,13 @@
  {
   "id": "OBS-0060",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "A combined screening risk of 1 in 5000 is reported. What is the advice?",
   "options": [
    "No further aneuploidy testing",
    "Immediate amniocentesis now",
-   "Termination should be offered",
+   "Termination of pregnancy",
    "Cordocentesis at 20 weeks"
   ],
   "answer_index": 0,
@@ -962,7 +962,7 @@
  {
   "id": "OBS-0061",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "hard",
   "question": "Which supplement reduces pre-eclampsia in a high-risk woman?",
   "options": [
@@ -978,14 +978,14 @@
  {
   "id": "OBS-0062",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "Which measurement estimates fetal size at the anomaly scan?",
   "options": [
    "Crown-rump length measured again",
    "Middle cerebral artery pulsatility index",
    "Biparietal diameter and head circumference",
-   "Umbilical artery systolic to diastolic ratio"
+   "Umbilical artery Doppler"
   ],
   "answer_index": 2,
   "explanation": "Head and abdominal measurements with femur length estimate fetal size at the anomaly scan.",
@@ -994,7 +994,7 @@
  {
   "id": "OBS-0063",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "From which week is symphysis-fundal height plotted?",
   "options": [
@@ -1010,7 +1010,7 @@
  {
   "id": "OBS-0064",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "A fundal height 4 cm below the dates needs which first step?",
   "options": [
@@ -1026,7 +1026,7 @@
  {
   "id": "OBS-0065",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which booking finding most strongly predicts gestational diabetes?",
   "options": [
@@ -1042,8 +1042,8 @@
  {
   "id": "OBS-0066",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
-  "difficulty": "medium",
+  "chapter": "رعاية الحمل",
+  "difficulty": "hard",
   "question": "Which values diagnose gestational diabetes on the 75 g test?",
   "options": [
    "Fasting 5.1, two-hour 8.5 millimoles",
@@ -1058,7 +1058,7 @@
  {
   "id": "OBS-0067",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "hard",
   "question": "When is routine anti-D prophylaxis given to a rhesus negative woman?",
   "options": [
@@ -1074,7 +1074,7 @@
  {
   "id": "OBS-0068",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "Which symptom in late pregnancy needs immediate assessment?",
   "options": [
@@ -1090,7 +1090,7 @@
  {
   "id": "OBS-0069",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Reduced fetal movements at 34 weeks need which action?",
   "options": [
@@ -1106,7 +1106,7 @@
  {
   "id": "OBS-0070",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "Which vaccine is contraindicated in pregnancy?",
   "options": [
@@ -1122,7 +1122,7 @@
  {
   "id": "OBS-0071",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "A woman is rubella non-immune at booking. What is advised?",
   "options": [
@@ -1138,7 +1138,7 @@
  {
   "id": "OBS-0072",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which statement about air travel is correct in a singleton pregnancy?",
   "options": [
@@ -1154,7 +1154,7 @@
  {
   "id": "OBS-0073",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "Which exercise advice fits an uncomplicated pregnancy?",
   "options": [
@@ -1170,7 +1170,7 @@
  {
   "id": "OBS-0074",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which food should be avoided because of listeria risk?",
   "options": [
@@ -1186,7 +1186,7 @@
  {
   "id": "OBS-0075",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Folic acid is continued until which gestation at average risk?",
   "options": [
@@ -1202,7 +1202,7 @@
  {
   "id": "OBS-0076",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which statement about alcohol in pregnancy is correct?",
   "options": [
@@ -1218,7 +1218,7 @@
  {
   "id": "OBS-0077",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "Itching of the palms at 26 weeks needs which test?",
   "options": [
@@ -1234,7 +1234,7 @@
  {
   "id": "OBS-0078",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "hard",
   "question": "Which booking finding makes menstrual dates unreliable?",
   "options": [
@@ -1250,7 +1250,7 @@
  {
   "id": "OBS-0079",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "Which history is an indication for a growth scan at 32 weeks?",
   "options": [
@@ -1266,7 +1266,7 @@
  {
   "id": "OBS-0080",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "A woman with a body mass index of 35 books at 9 weeks. What is added?",
   "options": [
@@ -1282,7 +1282,7 @@
  {
   "id": "OBS-0081",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "hard",
   "question": "Which statement about dating by ultrasound is correct?",
   "options": [
@@ -1298,12 +1298,12 @@
  {
   "id": "OBS-0082",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "hard",
   "question": "Which test detects open neural tube defects?",
   "options": [
    "Cell-free fetal DNA testing",
-   "Maternal serum inhibin A alone",
+   "Maternal serum inhibin A by itself",
    "The nuchal translucency measurement",
    "Maternal serum alpha-fetoprotein"
   ],
@@ -1314,7 +1314,7 @@
  {
   "id": "OBS-0083",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "A previous preterm birth at 32 weeks warrants which measure?",
   "options": [
@@ -1330,7 +1330,7 @@
  {
   "id": "OBS-0084",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "hard",
   "question": "Which item belongs to the abdominal examination after 24 weeks?",
   "options": [
@@ -1346,7 +1346,7 @@
  {
   "id": "OBS-0085",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which blood test at booking identifies hepatitis B carriage?",
   "options": [
@@ -1362,7 +1362,7 @@
  {
   "id": "OBS-0086",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which statement about HIV screening in pregnancy is correct?",
   "options": [
@@ -1378,7 +1378,7 @@
  {
   "id": "OBS-0087",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "Which haemoglobin value at booking suggests anaemia?",
   "options": [
@@ -1394,7 +1394,7 @@
  {
   "id": "OBS-0088",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "A breech presentation at 36 weeks allows which option?",
   "options": [
@@ -1410,8 +1410,8 @@
  {
   "id": "OBS-0089",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
-  "difficulty": "easy",
+  "chapter": "رعاية الحمل",
+  "difficulty": "medium",
   "question": "Which statement about group B streptococcus is correct?",
   "options": [
    "Oral antibiotics at booking clear it",
@@ -1426,7 +1426,7 @@
  {
   "id": "OBS-0090",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which advice about fetal movements is correct at 30 weeks?",
   "options": [
@@ -1442,12 +1442,12 @@
  {
   "id": "OBS-0091",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "hard",
   "question": "Which statement about caffeine is correct in pregnancy?",
   "options": [
    "Limit intake to about 200 mg a day",
-   "Caffeine has no effect on pregnancy",
+   "Caffeine has no limit",
    "Six cups of coffee a day are fine",
    "Tea is the one drink to restrict"
   ],
@@ -1458,7 +1458,7 @@
  {
   "id": "OBS-0092",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "Which supplement is advised for all women in the third trimester?",
   "options": [
@@ -1474,7 +1474,7 @@
  {
   "id": "OBS-0093",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "Burning on passing urine at 20 weeks needs which action?",
   "options": [
@@ -1490,7 +1490,7 @@
  {
   "id": "OBS-0094",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "Which statement about domestic abuse enquiry is correct?",
   "options": [
@@ -1506,7 +1506,7 @@
  {
   "id": "OBS-0095",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "Which finding suggests a multiple pregnancy before scanning?",
   "options": [
@@ -1522,23 +1522,23 @@
  {
   "id": "OBS-0096",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "hard",
   "question": "Which test confirms wellbeing after reduced movements at term?",
   "options": [
    "A plain abdominal radiograph",
-   "Cardiotocography with a scan",
+   "A repeat booking blood test",
    "Maternal serum alpha-fetoprotein",
-   "A repeat booking blood test"
+   "Cardiotocography with a scan"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "CTG assesses the fetal heart pattern and ultrasound assesses growth, liquor and Doppler.",
   "topic_tag": "antenatal care"
  },
  {
   "id": "OBS-0097",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "A woman with previous gestational diabetes needs which testing?",
   "options": [
@@ -1554,7 +1554,7 @@
  {
   "id": "OBS-0098",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "medium",
   "question": "How should a seat belt be worn in pregnancy?",
   "options": [
@@ -1570,14 +1570,14 @@
  {
   "id": "OBS-0099",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "hard",
   "question": "When are antenatal corticosteroids indicated?",
   "options": [
    "Preterm birth before 34 weeks",
    "A normal growth scan at 32 weeks",
    "A single episode of Braxton Hicks",
-   "Mild ankle oedema in the evening"
+   "A cervical smear in the first visit"
   ],
   "answer_index": 0,
   "explanation": "Corticosteroids are given when preterm birth is expected before 34 to 36 weeks to mature the lungs.",
@@ -1586,7 +1586,7 @@
  {
   "id": "OBS-0100",
   "subject": "النساء والتوليد",
-  "chapter": "Antenatal care",
+  "chapter": "رعاية الحمل",
   "difficulty": "easy",
   "question": "A booking blood pressure of 140 over 90 needs which action?",
   "options": [
@@ -1602,7 +1602,7 @@
  {
   "id": "OBS-0101",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "A woman at 9 weeks has painless vaginal bleeding with a closed cervix. What is the diagnosis?",
   "options": [
@@ -1618,7 +1618,7 @@
  {
   "id": "OBS-0102",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "A woman at 10 weeks has bleeding with an open cervix and products in the os. What is this?",
   "options": [
@@ -1634,7 +1634,7 @@
  {
   "id": "OBS-0103",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "A woman at 12 weeks has heavy bleeding and the uterus is empty on scan. What is the diagnosis?",
   "options": [
@@ -1650,7 +1650,7 @@
  {
   "id": "OBS-0104",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "A woman at 11 weeks has a scan showing a dead embryo with no bleeding. What is the diagnosis?",
   "options": [
@@ -1666,7 +1666,7 @@
  {
   "id": "OBS-0105",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "hard",
   "question": "Which finding on scan confirms an anembryonic pregnancy?",
   "options": [
@@ -1682,7 +1682,7 @@
  {
   "id": "OBS-0106",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which management is offered for a missed miscarriage at 8 weeks in a stable woman?",
   "options": [
@@ -1698,7 +1698,7 @@
  {
   "id": "OBS-0107",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Which organism is most often implicated in septic abortion?",
   "options": [
@@ -1714,7 +1714,7 @@
  {
   "id": "OBS-0108",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Recurrent miscarriage is defined as how many consecutive pregnancy losses?",
   "options": [
@@ -1730,7 +1730,7 @@
  {
   "id": "OBS-0109",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which investigation is part of the recurrent miscarriage screen?",
   "options": [
@@ -1746,14 +1746,14 @@
  {
   "id": "OBS-0110",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "A woman with three losses and antiphospholipid antibodies is treated with which regimen?",
   "options": [
    "Low-dose aspirin and heparin",
    "Methotrexate and folinic acid",
    "Progesterone in labour, not before",
-   "High-dose steroids alone"
+   "High-dose steroids by themselves"
   ],
   "answer_index": 0,
   "explanation": "Aspirin with low molecular weight heparin improves live birth rates in antiphospholipid syndrome.",
@@ -1762,7 +1762,7 @@
  {
   "id": "OBS-0111",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "What is the most common site of an ectopic pregnancy?",
   "options": [
@@ -1778,7 +1778,7 @@
  {
   "id": "OBS-0112",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "A woman at 7 weeks has amenorrhoea, lower abdominal pain and a positive test. What is the first step?",
   "options": [
@@ -1794,7 +1794,7 @@
  {
   "id": "OBS-0113",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "An empty uterus on scan with an hCG of 2000 units suggests which diagnosis?",
   "options": [
@@ -1810,7 +1810,7 @@
  {
   "id": "OBS-0114",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which finding at laparoscopy confirms a tubal ectopic pregnancy?",
   "options": [
@@ -1826,7 +1826,7 @@
  {
   "id": "OBS-0115",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which treatment is suitable for a small unruptured ectopic with low hCG?",
   "options": [
@@ -1842,7 +1842,7 @@
  {
   "id": "OBS-0116",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Which criterion contraindicates methotrexate for an ectopic pregnancy?",
   "options": [
@@ -1858,7 +1858,7 @@
  {
   "id": "OBS-0117",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Which symptom triad is classic for a ruptured ectopic pregnancy?",
   "options": [
@@ -1874,7 +1874,7 @@
  {
   "id": "OBS-0118",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "hard",
   "question": "A complete hydatidiform mole is characterised by which karyotype?",
   "options": [
@@ -1890,7 +1890,7 @@
  {
   "id": "OBS-0119",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which finding suggests a molar pregnancy on ultrasound?",
   "options": [
@@ -1906,7 +1906,7 @@
  {
   "id": "OBS-0120",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "A woman with a molar pregnancy reports passing grape-like tissue. What follows?",
   "options": [
@@ -1922,13 +1922,13 @@
  {
   "id": "OBS-0121",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "hard",
   "question": "Which complication follows evacuation of a molar pregnancy most often?",
   "options": [
    "Acute fatty liver of pregnancy",
    "Trophoblastic disease",
-   "Uterine rupture in labour",
+   "Secondary infertility",
    "Placenta praevia next pregnancy"
   ],
   "answer_index": 1,
@@ -1938,7 +1938,7 @@
  {
   "id": "OBS-0122",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Hyperemesis gravidarum is distinguished from morning sickness by which feature?",
   "options": [
@@ -1954,7 +1954,7 @@
  {
   "id": "OBS-0123",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which electrolyte pattern is typical of hyperemesis gravidarum?",
   "options": [
@@ -1970,7 +1970,7 @@
  {
   "id": "OBS-0124",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which treatment is first line for hyperemesis gravidarum after admission?",
   "options": [
@@ -1986,7 +1986,7 @@
  {
   "id": "OBS-0125",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "hard",
   "question": "Which condition must be excluded in a woman with hyperemesis and a swollen tender neck?",
   "options": [
@@ -2002,30 +2002,30 @@
  {
   "id": "OBS-0126",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Cervical insufficiency typically presents in which way?",
   "options": [
    "Painful bleeding in the first trimester",
-   "Painless cervical dilatation in the second trimester",
+   "Sudden hypertension and proteinuria",
    "Fever with offensive discharge",
-   "Sudden hypertension and proteinuria"
+   "Painless cervical dilatation in the second trimester"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Cervical insufficiency causes painless shortening and dilatation, often with bulging membranes.",
   "topic_tag": "early complications"
  },
  {
   "id": "OBS-0127",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Which procedure is used for cervical insufficiency?",
   "options": [
    "Dilatation and curettage",
    "Hysteroscopic resection",
    "Cervical cerclage insertion",
-   "Salpingectomy by laparoscopy"
+   "Salpingectomy"
   ],
   "answer_index": 2,
   "explanation": "A cerclage is placed in a woman with a history of mid-trimester loss and a short cervix.",
@@ -2034,7 +2034,7 @@
  {
   "id": "OBS-0128",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "A woman at 14 weeks has a uterus larger than dates, and no fetal heart is seen. What is likely?",
   "options": [
@@ -2050,7 +2050,7 @@
  {
   "id": "OBS-0129",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Which is the most common cause of first trimester miscarriage?",
   "options": [
@@ -2066,14 +2066,14 @@
  {
   "id": "OBS-0130",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Which drug used for medical evacuation of the uterus is a prostaglandin analogue?",
   "options": [
    "Mifepristone",
    "Methotrexate",
    "Misoprostol",
-   "Oxytocin"
+   "Danazol tablets"
   ],
   "answer_index": 2,
   "explanation": "Misoprostol is a prostaglandin E1 analogue that ripens the cervix and expels the contents.",
@@ -2082,14 +2082,14 @@
  {
   "id": "OBS-0131",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "What is the main risk of surgical evacuation of a uterus beyond 14 weeks?",
   "options": [
    "Cervical laceration",
    "Pre-eclampsia",
    "Uterine perforation",
-   "Cholestasis"
+   "Retained placenta"
   ],
   "answer_index": 2,
   "explanation": "Later evacuation carries more bleeding and perforation risk, so cervical preparation is used.",
@@ -2098,7 +2098,7 @@
  {
   "id": "OBS-0132",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "A woman has bleeding at 7 weeks with a closed cervix and a viable fetus. What is the advice?",
   "options": [
@@ -2114,7 +2114,7 @@
  {
   "id": "OBS-0133",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Which sign suggests a septic miscarriage rather than a simple one?",
   "options": [
@@ -2130,7 +2130,7 @@
  {
   "id": "OBS-0134",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which blood group precaution applies after a miscarriage at 10 weeks?",
   "options": [
@@ -2146,7 +2146,7 @@
  {
   "id": "OBS-0135",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which investigation is important after a mid-trimester loss?",
   "options": [
@@ -2162,7 +2162,7 @@
  {
   "id": "OBS-0136",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "hard",
   "question": "A woman at 20 weeks has painless dilatation and bulging membranes. What is the best immediate step?",
   "options": [
@@ -2178,7 +2178,7 @@
  {
   "id": "OBS-0137",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Which finding suggests an incomplete rather than a complete miscarriage?",
   "options": [
@@ -2194,7 +2194,7 @@
  {
   "id": "OBS-0138",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "hard",
   "question": "Which hCG pattern suggests a failing intrauterine pregnancy?",
   "options": [
@@ -2210,7 +2210,7 @@
  {
   "id": "OBS-0139",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which structure is seen first on transvaginal scan in a normal early pregnancy?",
   "options": [
@@ -2226,7 +2226,7 @@
  {
   "id": "OBS-0140",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "A woman with a previous ectopic has a positive test and abdominal pain. What is the priority?",
   "options": [
@@ -2242,7 +2242,7 @@
  {
   "id": "OBS-0141",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which statement about expectant management of miscarriage is correct?",
   "options": [
@@ -2258,7 +2258,7 @@
  {
   "id": "OBS-0142",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which fetal structure is absent in a complete hydatidiform mole?",
   "options": [
@@ -2274,12 +2274,12 @@
  {
   "id": "OBS-0143",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "hard",
   "question": "What is the risk of a subsequent pregnancy after one molar pregnancy?",
   "options": [
    "A repeat mole in fifty per cent",
-   "No increased risk at all",
+   "No increased risk",
    "A guaranteed normal pregnancy",
    "Repeat mole in 1 to 2 per cent"
   ],
@@ -2290,11 +2290,11 @@
  {
   "id": "OBS-0144",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which symptom in early pregnancy suggests an ectopic rather than a miscarriage?",
   "options": [
-   "Painless bleeding with cramps",
+   "Brown discharge without pain",
    "Passing clots with relief",
    "A positive test with nausea",
    "Severe one-sided pain with shoulder tip pain"
@@ -2306,7 +2306,7 @@
  {
   "id": "OBS-0145",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "easy",
   "question": "Which method confirms fetal viability most reliably at 8 weeks?",
   "options": [
@@ -2322,7 +2322,7 @@
  {
   "id": "OBS-0146",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "hard",
   "question": "Which condition mimics an ectopic pregnancy with a positive test and an empty uterus?",
   "options": [
@@ -2338,7 +2338,7 @@
  {
   "id": "OBS-0147",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "hard",
   "question": "A woman with hyperemesis has a raised free T4 and suppressed TSH. What is the likely cause?",
   "options": [
@@ -2354,7 +2354,7 @@
  {
   "id": "OBS-0148",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which treatment reduces vomiting in hyperemesis and is safe in pregnancy?",
   "options": [
@@ -2370,13 +2370,13 @@
  {
   "id": "OBS-0149",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "medium",
   "question": "Which complication of severe hyperemesis needs thiamine supplementation?",
   "options": [
    "Mallory Weiss tear of the oesophagus",
    "Placenta praevia",
-   "Uterine rupture",
+   "Hypokalaemia from vomiting",
    "Thiamine deficiency"
   ],
   "answer_index": 3,
@@ -2386,7 +2386,7 @@
  {
   "id": "OBS-0150",
   "subject": "النساء والتوليد",
-  "chapter": "Early complications",
+  "chapter": "المضاعفات المبكرة",
   "difficulty": "hard",
   "question": "Which finding on scan suggests a partial hydatidiform mole?",
   "options": [
@@ -2402,14 +2402,14 @@
  {
   "id": "OBS-0151",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "A woman at 34 weeks presents with painless vaginal bleeding. What is the most likely diagnosis?",
   "options": [
    "Placenta praevia",
    "Placental abruption",
    "Vasa praevia",
-   "Uterine rupture"
+   "Cervical ectropion"
   ],
   "answer_index": 0,
   "explanation": "Painless bleeding in the third trimester points to praevia; abruption is typically painful with a tense uterus.",
@@ -2418,7 +2418,7 @@
  {
   "id": "OBS-0152",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "Which finding most supports abruption rather than praevia?",
   "options": [
@@ -2434,7 +2434,7 @@
  {
   "id": "OBS-0153",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "What is the first step in a woman at 36 weeks with heavy vaginal bleeding?",
   "options": [
@@ -2450,7 +2450,7 @@
  {
   "id": "OBS-0154",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "hard",
   "question": "Why is a digital vaginal examination avoided in third trimester bleeding?",
   "options": [
@@ -2466,7 +2466,7 @@
  {
   "id": "OBS-0155",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "Which imaging confirms the placental site in suspected praevia?",
   "options": [
@@ -2482,14 +2482,14 @@
  {
   "id": "OBS-0156",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "A placenta covering the internal os at 20 weeks is best described as:",
   "options": [
    "Praevia now",
-   "Placenta accreta",
+   "Accreta",
    "Placenta succenturiata",
-   "Vasa praevia"
+   "Placenta membranacea"
   ],
   "answer_index": 0,
   "explanation": "At 20 weeks the finding is low-lying placenta; most migrate, so it is reported as praevia at this gestation only.",
@@ -2498,7 +2498,7 @@
  {
   "id": "OBS-0157",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "Which type of praevia lies in the lower segment but does not reach the os?",
   "options": [
@@ -2514,12 +2514,12 @@
  {
   "id": "OBS-0158",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "A woman with praevia and a previous caesarean has a morbidly adherent placenta. The risk is highest with:",
   "options": [
    "Placenta percreta",
-   "Placenta succenturiata",
+   "Succenturiata",
    "Placenta circumvallata",
    "Placenta membranacea"
   ],
@@ -2530,12 +2530,12 @@
  {
   "id": "OBS-0159",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "What is the danger of placenta accreta at delivery?",
   "options": [
    "Massive bleeding",
-   "Cord prolapse",
+   "Postpartum haemorrhage",
    "Fetal malformation",
    "Uterine infection"
   ],
@@ -2546,7 +2546,7 @@
  {
   "id": "OBS-0160",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "hard",
   "question": "A woman with placenta praevia and heavy bleeding at 34 weeks is best managed by:",
   "options": [
@@ -2562,14 +2562,14 @@
  {
   "id": "OBS-0161",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "Which blood product is given early in massive obstetric haemorrhage?",
   "options": [
    "Fresh frozen plasma",
-   "Packed cells alone",
+   "Packed cells by themselves",
    "Cryoprecipitate on its own",
-   "Platelets alone"
+   "Platelets by themselves"
   ],
   "answer_index": 0,
   "explanation": "Clotting factors are consumed, so fresh frozen plasma is given early with red cells.",
@@ -2578,7 +2578,7 @@
  {
   "id": "OBS-0162",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "What is the commonest cause of third trimester bleeding that is revealed rather than concealed?",
   "options": [
@@ -2594,14 +2594,14 @@
  {
   "id": "OBS-0163",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "Which sign in abruption suggests a concealed haemorrhage?",
   "options": [
    "Woody uterus",
    "Bright red vaginal loss",
-   "A soft uterus",
-   "Painless bleeding"
+   "Soft uterus",
+   "A fall in haemoglobin within hours"
   ],
   "answer_index": 0,
   "explanation": "A woody, tender uterus with little visible loss points to a large concealed retroplacental clot.",
@@ -2610,7 +2610,7 @@
  {
   "id": "OBS-0164",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "Which complication is most typical of severe abruption?",
   "options": [
@@ -2626,7 +2626,7 @@
  {
   "id": "OBS-0165",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "hard",
   "question": "A woman at 38 weeks has sudden severe abdominal pain with a hard uterus and fetal bradycardia. The action is:",
   "options": [
@@ -2642,7 +2642,7 @@
  {
   "id": "OBS-0166",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "hard",
   "question": "Vasa praevia is dangerous because:",
   "options": [
@@ -2658,7 +2658,7 @@
  {
   "id": "OBS-0167",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "Which finding at membrane rupture suggests vasa praevia?",
   "options": [
@@ -2674,7 +2674,7 @@
  {
   "id": "OBS-0168",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "The best test for suspected vasa praevia is:",
   "options": [
@@ -2690,11 +2690,11 @@
  {
   "id": "OBS-0169",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "hard",
   "question": "Which is a risk factor for placenta praevia?",
   "options": [
-   "Nulliparity",
+   "None",
    "Old scar",
    "Young maternal age",
    "Twin pregnancy"
@@ -2706,11 +2706,11 @@
  {
   "id": "OBS-0170",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "How is a low-lying placenta at 32 weeks managed if the woman is not bleeding?",
   "options": [
-   "Immediate caesarean",
+   "A repeat scan in two weeks",
    "A repeat scan at 36",
    "Induce labour now",
    "Give methotrexate"
@@ -2722,7 +2722,7 @@
  {
   "id": "OBS-0171",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "A woman with praevia at term and no bleeding is delivered by:",
   "options": [
@@ -2738,7 +2738,7 @@
  {
   "id": "OBS-0172",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "hard",
   "question": "Which anaesthetic precaution matters in praevia caesarean?",
   "options": [
@@ -2754,11 +2754,11 @@
  {
   "id": "OBS-0173",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "Uterine rupture in labour typically presents with:",
   "options": [
-   "Painless bleeding",
+   "Contractions that strengthen",
    "Loss of fetal heart with abdominal pain",
    "A soft uterus",
    "Gradual cervical dilatation"
@@ -2770,7 +2770,7 @@
  {
   "id": "OBS-0174",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "Which woman is at highest risk of uterine rupture in labour?",
   "options": [
@@ -2786,7 +2786,7 @@
  {
   "id": "OBS-0175",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "hard",
   "question": "A woman with a previous classical caesarean should be delivered by:",
   "options": [
@@ -2802,30 +2802,30 @@
  {
   "id": "OBS-0176",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "What is the first sign of hypovolaemia in obstetric haemorrhage?",
   "options": [
-   "Bradycardia",
-   "Tachycardia",
-   "Hypertension",
-   "Rising urine output"
+   "Slow pulse",
+   "More urine",
+   "High BP",
+   "Tachycardia"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Tachycardia is the earliest compensatory sign; blood pressure falls late.",
   "topic_tag": "third trimester bleeding"
  },
  {
   "id": "OBS-0177",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "Which drug is used to relax the uterus in retained placenta?",
   "options": [
    "Ergometrine",
    "Carboprost",
    "Nitroglycerin",
-   "Oxytocin infusion"
+   "Oxytocin"
   ],
   "answer_index": 2,
   "explanation": "Uterine relaxation allows manual removal; ergometrine and prostaglandins do the opposite.",
@@ -2834,7 +2834,7 @@
  {
   "id": "OBS-0178",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "Ergometrine should be avoided in a woman with:",
   "options": [
@@ -2850,7 +2850,7 @@
  {
   "id": "OBS-0179",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "Which uterotonic is contraindicated in asthma?",
   "options": [
@@ -2866,7 +2866,7 @@
  {
   "id": "OBS-0180",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "What is the most common cause of postpartum haemorrhage?",
   "options": [
@@ -2882,7 +2882,7 @@
  {
   "id": "OBS-0181",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "Which measure is used in atonic haemorrhage after drugs fail?",
   "options": [
@@ -2898,7 +2898,7 @@
  {
   "id": "OBS-0182",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "A woman at 30 weeks has painless bleeding and a low-lying placenta. She is stable. She should be:",
   "options": [
@@ -2914,7 +2914,7 @@
  {
   "id": "OBS-0183",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "Which injection is given to a rhesus negative woman with third trimester bleeding?",
   "options": [
@@ -2930,7 +2930,7 @@
  {
   "id": "OBS-0184",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "The Kleihauer test is used to:",
   "options": [
@@ -2946,7 +2946,7 @@
  {
   "id": "OBS-0185",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "A woman with abruption and a clotting screen showing low fibrinogen needs:",
   "options": [
@@ -2962,7 +2962,7 @@
  {
   "id": "OBS-0186",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "hard",
   "question": "Which sign suggests the placenta is separating normally in the third stage?",
   "options": [
@@ -2978,7 +2978,7 @@
  {
   "id": "OBS-0187",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "Which of these is a cause of antepartum haemorrhage from the genital tract?",
   "options": [
@@ -2994,7 +2994,7 @@
  {
   "id": "OBS-0188",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "A 'warning bleed' at 30 weeks in a woman with a previous caesarean suggests:",
   "options": [
@@ -3010,7 +3010,7 @@
  {
   "id": "OBS-0189",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "What is the target haematocrit in a woman with acute massive haemorrhage?",
   "options": [
@@ -3026,7 +3026,7 @@
  {
   "id": "OBS-0190",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "The commonest presenting feature of placenta praevia is:",
   "options": [
@@ -3042,7 +3042,7 @@
  {
   "id": "OBS-0191",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "Which of these makes abruption more likely than praevia?",
   "options": [
@@ -3058,7 +3058,7 @@
  {
   "id": "OBS-0192",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "hard",
   "question": "A woman at 33 weeks with a small painless bleed and praevia is given steroids to:",
   "options": [
@@ -3074,7 +3074,7 @@
  {
   "id": "OBS-0193",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "Which is a sign of concealed abruption on ultrasound?",
   "options": [
@@ -3090,7 +3090,7 @@
  {
   "id": "OBS-0194",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "In massive haemorrhage, tranexamic acid is given to:",
   "options": [
@@ -3106,7 +3106,7 @@
  {
   "id": "OBS-0195",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "hard",
   "question": "A woman with praevia goes into labour at 37 weeks with heavy bleeding. The priority is:",
   "options": [
@@ -3122,7 +3122,7 @@
  {
   "id": "OBS-0196",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "Which of these is not a cause of antepartum haemorrhage?",
   "options": [
@@ -3138,13 +3138,13 @@
  {
   "id": "OBS-0197",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "What does a 'show' at term usually indicate?",
   "options": [
    "Uterine atony",
    "Placenta praevia",
-   "Vasa praevia",
+   "A cervical polyp",
    "Cervix dilating"
   ],
   "answer_index": 3,
@@ -3154,7 +3154,7 @@
  {
   "id": "OBS-0198",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "The most reliable sign of fetal compromise in abruption is:",
   "options": [
@@ -3170,7 +3170,7 @@
  {
   "id": "OBS-0199",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "easy",
   "question": "A woman with praevia and a transverse lie at 37 weeks is managed by:",
   "options": [
@@ -3186,7 +3186,7 @@
  {
   "id": "OBS-0200",
   "subject": "النساء والتوليد",
-  "chapter": "Third trimester bleeding",
+  "chapter": "نزيف الثلث الثالث",
   "difficulty": "medium",
   "question": "Which of these best prevents postpartum haemorrhage after a praevia caesarean?",
   "options": [
@@ -3202,7 +3202,7 @@
  {
   "id": "OBS-0201",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Pre-eclampsia is defined by hypertension after 20 weeks with which additional finding?",
   "options": [
@@ -3218,14 +3218,14 @@
  {
   "id": "OBS-0202",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "At what gestation can pre-eclampsia first appear?",
   "options": [
    "After 20 weeks",
-   "After 12 weeks",
-   "After 32 weeks",
-   "After 37 weeks"
+   "12 weeks",
+   "32 weeks",
+   "37 weeks"
   ],
   "answer_index": 0,
   "explanation": "By definition it arises after 20 weeks; earlier disease suggests a molar pregnancy or chronic disease.",
@@ -3234,7 +3234,7 @@
  {
   "id": "OBS-0203",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which blood pressure reading defines hypertension in pregnancy?",
   "options": [
@@ -3250,7 +3250,7 @@
  {
   "id": "OBS-0204",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which of these is a severe feature of pre-eclampsia?",
   "options": [
@@ -3266,7 +3266,7 @@
  {
   "id": "OBS-0205",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which symptom warns of impending eclampsia?",
   "options": [
@@ -3282,7 +3282,7 @@
  {
   "id": "OBS-0206",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which drug is used to prevent and treat eclamptic fits?",
   "options": [
@@ -3298,7 +3298,7 @@
  {
   "id": "OBS-0207",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "hard",
   "question": "Which is the loading dose regimen for magnesium sulphate in eclampsia?",
   "options": [
@@ -3314,7 +3314,7 @@
  {
   "id": "OBS-0208",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "hard",
   "question": "Which sign indicates magnesium toxicity?",
   "options": [
@@ -3330,7 +3330,7 @@
  {
   "id": "OBS-0209",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "What is the antidote for magnesium sulphate toxicity?",
   "options": [
@@ -3346,7 +3346,7 @@
  {
   "id": "OBS-0210",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which antihypertensive is first line for severe hypertension in pregnancy?",
   "options": [
@@ -3362,7 +3362,7 @@
  {
   "id": "OBS-0211",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which antihypertensive must be stopped in pregnancy because of fetal renal damage?",
   "options": [
@@ -3378,7 +3378,7 @@
  {
   "id": "OBS-0212",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which drug is used to lower blood pressure rapidly in a severe hypertensive crisis of pregnancy?",
   "options": [
@@ -3394,7 +3394,7 @@
  {
   "id": "OBS-0213",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "HELLP syndrome stands for haemolysis, elevated liver enzymes and what else?",
   "options": [
@@ -3410,7 +3410,7 @@
  {
   "id": "OBS-0214",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which laboratory finding is typical of HELLP syndrome?",
   "options": [
@@ -3426,7 +3426,7 @@
  {
   "id": "OBS-0215",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "hard",
   "question": "A woman with pre-eclampsia develops right upper quadrant pain. What does this suggest?",
   "options": [
@@ -3442,7 +3442,7 @@
  {
   "id": "OBS-0216",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "What is the definitive treatment of pre-eclampsia?",
   "options": [
@@ -3458,14 +3458,14 @@
  {
   "id": "OBS-0217",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "At what gestation is delivery usually advised for pre-eclampsia with severe features?",
   "options": [
-   "From 28 weeks",
+   "28 weeks",
    "From 34 weeks",
-   "From 37 weeks",
-   "From 40 weeks"
+   "37 weeks",
+   "40 weeks"
   ],
   "answer_index": 1,
   "explanation": "Delivery from 34 weeks is usual in severe disease, after steroids if earlier.",
@@ -3474,7 +3474,7 @@
  {
   "id": "OBS-0218",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which woman should receive low dose aspirin from 12 weeks?",
   "options": [
@@ -3490,7 +3490,7 @@
  {
   "id": "OBS-0219",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "What is chronic hypertension in pregnancy?",
   "options": [
@@ -3506,7 +3506,7 @@
  {
   "id": "OBS-0220",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "hard",
   "question": "A woman with hypertension and proteinuria before 20 weeks most likely has:",
   "options": [
@@ -3522,7 +3522,7 @@
  {
   "id": "OBS-0221",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which complication is caused by pre-eclampsia in the fetus?",
   "options": [
@@ -3538,7 +3538,7 @@
  {
   "id": "OBS-0222",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which of these is a recognised risk factor for pre-eclampsia?",
   "options": [
@@ -3554,7 +3554,7 @@
  {
   "id": "OBS-0223",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which finding on ultrasound accompanies severe early pre-eclampsia?",
   "options": [
@@ -3570,11 +3570,11 @@
  {
   "id": "OBS-0224",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "hard",
   "question": "Eclampsia is defined as:",
   "options": [
-   "Severe hypertension alone",
+   "Severe hypertension by itself",
    "A fit in a woman with pre-eclampsia",
    "Proteinuria in pregnancy",
    "Headache in pregnancy"
@@ -3586,7 +3586,7 @@
  {
   "id": "OBS-0225",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which is a common trigger of an eclamptic fit?",
   "options": [
@@ -3602,23 +3602,23 @@
  {
   "id": "OBS-0226",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "What is the risk of recurrence of pre-eclampsia in a later pregnancy?",
   "options": [
    "About one in fifty",
-   "About one in six",
+   "No risk",
    "About one in two",
-   "No risk at all"
+   "About one in six"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Roughly 15 to 20 per cent recur, higher if the disease came early.",
   "topic_tag": "hypertensive disorders"
  },
  {
   "id": "OBS-0227",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which of these prevents seizures in severe pre-eclampsia?",
   "options": [
@@ -3634,7 +3634,7 @@
  {
   "id": "OBS-0228",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "A woman with severe pre-eclampsia at 30 weeks is given dexamethasone to:",
   "options": [
@@ -3650,7 +3650,7 @@
  {
   "id": "OBS-0229",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "hard",
   "question": "Which fluid regimen is safest in severe pre-eclampsia?",
   "options": [
@@ -3666,7 +3666,7 @@
  {
   "id": "OBS-0230",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which sign suggests pulmonary oedema in severe pre-eclampsia?",
   "options": [
@@ -3682,7 +3682,7 @@
  {
   "id": "OBS-0231",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "hard",
   "question": "Gestational hypertension differs from pre-eclampsia because:",
   "options": [
@@ -3698,7 +3698,7 @@
  {
   "id": "OBS-0232",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which finding on a blood film supports HELLP?",
   "options": [
@@ -3714,7 +3714,7 @@
  {
   "id": "OBS-0233",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "hard",
   "question": "Which renal change is typical of pre-eclampsia?",
   "options": [
@@ -3730,7 +3730,7 @@
  {
   "id": "OBS-0234",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "hard",
   "question": "Which anaesthetic technique is preferred for caesarean in severe pre-eclampsia?",
   "options": [
@@ -3746,7 +3746,7 @@
  {
   "id": "OBS-0235",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Why is general anaesthesia hazardous in severe pre-eclampsia?",
   "options": [
@@ -3762,7 +3762,7 @@
  {
   "id": "OBS-0236",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which platelet count makes regional anaesthesia unsafe?",
   "options": [
@@ -3778,7 +3778,7 @@
  {
   "id": "OBS-0237",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which of these is a maternal complication of pre-eclampsia?",
   "options": [
@@ -3794,14 +3794,14 @@
  {
   "id": "OBS-0238",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which fetal monitoring finding suggests placental insufficiency in pre-eclampsia?",
   "options": [
    "A reactive trace",
    "A normal growth scan",
    "Absent flow",
-   "A fundal height on the centile"
+   "A bishop score of four"
   ],
   "answer_index": 2,
   "explanation": "Absent or reversed end diastolic flow indicates severe placental resistance.",
@@ -3810,7 +3810,7 @@
  {
   "id": "OBS-0239",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "What is the maximum recommended daily dose of elemental aspirin for prophylaxis?",
   "options": [
@@ -3826,7 +3826,7 @@
  {
   "id": "OBS-0240",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "A woman with pre-eclampsia has a blood pressure of 165/115. The first action is:",
   "options": [
@@ -3842,7 +3842,7 @@
  {
   "id": "OBS-0241",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which of these is not a severe feature of pre-eclampsia?",
   "options": [
@@ -3858,7 +3858,7 @@
  {
   "id": "OBS-0242",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which is true of blood pressure after delivery in pre-eclampsia?",
   "options": [
@@ -3874,7 +3874,7 @@
  {
   "id": "OBS-0243",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which contraceptive is avoided in a woman with uncontrolled hypertension?",
   "options": [
@@ -3890,7 +3890,7 @@
  {
   "id": "OBS-0244",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which of these is a sign of imminent eclampsia on examination?",
   "options": [
@@ -3906,7 +3906,7 @@
  {
   "id": "OBS-0245",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "hard",
   "question": "A woman at 35 weeks has pre-eclampsia with a normal platelet count and no symptoms. She should be:",
   "options": [
@@ -3922,7 +3922,7 @@
  {
   "id": "OBS-0246",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which change in the placenta causes pre-eclampsia?",
   "options": [
@@ -3938,7 +3938,7 @@
  {
   "id": "OBS-0247",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which of these women needs assessment for pre-eclampsia at every visit?",
   "options": [
@@ -3954,7 +3954,7 @@
  {
   "id": "OBS-0248",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "medium",
   "question": "Which is the commonest cause of death in eclampsia?",
   "options": [
@@ -3970,7 +3970,7 @@
  {
   "id": "OBS-0249",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "How long should magnesium sulphate continue after delivery in eclampsia?",
   "options": [
@@ -3986,7 +3986,7 @@
  {
   "id": "OBS-0250",
   "subject": "النساء والتوليد",
-  "chapter": "Hypertensive disorders and pre-eclampsia",
+  "chapter": "ارتفاع الضغط وتسمم الحمل",
   "difficulty": "easy",
   "question": "Which of these is the best way to confirm proteinuria in pregnancy?",
   "options": [
@@ -4002,7 +4002,7 @@
  {
   "id": "OBS-0251",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which test is used to screen for gestational diabetes at 24 to 28 weeks?",
   "options": [
@@ -4018,14 +4018,14 @@
  {
   "id": "OBS-0252",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which fasting plasma glucose value diagnoses gestational diabetes?",
   "options": [
    "5.1 mmol/L or more",
-   "3.5 mmol/L or more",
-   "7.8 mmol/L or more",
-   "11.1 mmol/L or more"
+   "3.5 mmol/L",
+   "7.8 mmol/L",
+   "11.1 mmol/L"
   ],
   "answer_index": 0,
   "explanation": "Fasting glucose of 5.1 or more, or 8.5 or more at two hours, is diagnostic.",
@@ -4034,7 +4034,7 @@
  {
   "id": "OBS-0253",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Gestational diabetes is defined as glucose intolerance first recognised:",
   "options": [
@@ -4050,12 +4050,12 @@
  {
   "id": "OBS-0254",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which fetal complication is typical of maternal diabetes?",
   "options": [
    "Macrosomia",
-   "Fetal growth restriction",
+   "FGR",
    "Oligohydramnios",
    "Hydrops fetalis"
   ],
@@ -4066,7 +4066,7 @@
  {
   "id": "OBS-0255",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which neonatal problem follows maternal diabetes?",
   "options": [
@@ -4082,7 +4082,7 @@
  {
   "id": "OBS-0256",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which congenital anomaly is most associated with pre-gestational diabetes?",
   "options": [
@@ -4098,12 +4098,12 @@
  {
   "id": "OBS-0257",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "hard",
   "question": "What is the target HbA1c before conception in a diabetic woman?",
   "options": [
    "Under 6.5%",
-   "Below 9 per cent",
+   "9%",
    "Below 8 per cent",
    "Below 11 per cent"
   ],
@@ -4114,7 +4114,7 @@
  {
   "id": "OBS-0258",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which drug is used to control blood glucose in most women with gestational diabetes first?",
   "options": [
@@ -4130,7 +4130,7 @@
  {
   "id": "OBS-0259",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "hard",
   "question": "Which insulin is preferred for rapid control of postprandial glucose in pregnancy?",
   "options": [
@@ -4146,7 +4146,7 @@
  {
   "id": "OBS-0260",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "What is the risk of gestational diabetes in a later pregnancy?",
   "options": [
@@ -4162,7 +4162,7 @@
  {
   "id": "OBS-0261",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "hard",
   "question": "A woman with gestational diabetes on diet alone should be induced or delivered by:",
   "options": [
@@ -4178,12 +4178,12 @@
  {
   "id": "OBS-0262",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which complication is increased in a macrosomic fetus of a diabetic mother?",
   "options": [
    "Shoulder dystocia",
-   "Cord prolapse",
+   "Uterine atony",
    "Breech presentation",
    "Hydrops"
   ],
@@ -4194,7 +4194,7 @@
  {
   "id": "OBS-0263",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which maternal condition is linked to maternal obesity?",
   "options": [
@@ -4210,7 +4210,7 @@
  {
   "id": "OBS-0264",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which is a recognised risk of obesity at caesarean section?",
   "options": [
@@ -4226,11 +4226,11 @@
  {
   "id": "OBS-0265",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "hard",
   "question": "Which thromboprophylaxis is considered in an obese pregnant woman?",
   "options": [
-   "Aspirin alone",
+   "Aspirin by itself",
    "LMWH",
    "Warfarin",
    "No prophylaxis ever"
@@ -4242,11 +4242,11 @@
  {
   "id": "OBS-0266",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "What body mass index defines obesity in pregnancy?",
   "options": [
-   "25 or more",
+   "25",
    "30 or more",
    "20 or more",
    "35 or more"
@@ -4258,14 +4258,14 @@
  {
   "id": "OBS-0267",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "How much weight gain is advised in pregnancy for an obese woman?",
   "options": [
    "About 20 kg",
    "5 to 9 kg",
    "About 15 kg",
-   "No gain at all"
+   "No gain"
   ],
   "answer_index": 1,
   "explanation": "Guidance suggests roughly 5 to 9 kg for an obese woman, guided by local policy.",
@@ -4274,7 +4274,7 @@
  {
   "id": "OBS-0268",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which test is used to detect fetal anomaly in a diabetic pregnancy?",
   "options": [
@@ -4290,7 +4290,7 @@
  {
   "id": "OBS-0269",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which neonatal unit problem is caused by maternal hyperglycaemia in labour?",
   "options": [
@@ -4306,7 +4306,7 @@
  {
   "id": "OBS-0270",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "hard",
   "question": "What should a diabetic woman receive during labour to control glucose?",
   "options": [
@@ -4322,7 +4322,7 @@
  {
   "id": "OBS-0271",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which of these is a feature of diabetic ketoacidosis in pregnancy?",
   "options": [
@@ -4338,7 +4338,7 @@
  {
   "id": "OBS-0272",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which test screens for diabetes in the first trimester in a high risk woman?",
   "options": [
@@ -4354,14 +4354,14 @@
  {
   "id": "OBS-0273",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which fetal monitoring is needed in a diabetic pregnancy in the third trimester?",
   "options": [
    "A single scan at booking",
    "Repeated scans",
    "No monitoring",
-   "A blood count and nothing further"
+   "A single ultrasound at booking"
   ],
   "answer_index": 1,
   "explanation": "Growth scans and movement awareness detect macrosomia and placental insufficiency.",
@@ -4370,7 +4370,7 @@
  {
   "id": "OBS-0274",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which vitamin is advised before conception in a diabetic woman?",
   "options": [
@@ -4386,7 +4386,7 @@
  {
   "id": "OBS-0275",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "hard",
   "question": "Which of these is a cause of insulin resistance in pregnancy?",
   "options": [
@@ -4402,27 +4402,27 @@
  {
   "id": "OBS-0276",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Insulin requirement in the first trimester of a diabetic pregnancy usually:",
   "options": [
    "Rises sharply",
-   "Falls",
+   "Doubles",
    "Stays fixed",
-   "Doubles"
+   "Falls"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Nausea and fetal glucose use lower requirements, so hypoglycaemia is a risk.",
   "topic_tag": "diabetes and obesity"
  },
  {
   "id": "OBS-0277",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Insulin requirement in the third trimester usually:",
   "options": [
-   "Falls",
+   "Down",
    "Is unchanged",
    "Rises",
    "Stops"
@@ -4434,7 +4434,7 @@
  {
   "id": "OBS-0278",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which test is used to check for fetal macrosomia?",
   "options": [
@@ -4450,7 +4450,7 @@
  {
   "id": "OBS-0279",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "hard",
   "question": "Which is the preferred route of delivery for a diabetic woman with a macrosomic fetus?",
   "options": [
@@ -4466,7 +4466,7 @@
  {
   "id": "OBS-0280",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "hard",
   "question": "Which of these is true of gestational diabetes after delivery?",
   "options": [
@@ -4482,7 +4482,7 @@
  {
   "id": "OBS-0281",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which of these is a risk factor for gestational diabetes?",
   "options": [
@@ -4498,7 +4498,7 @@
  {
   "id": "OBS-0282",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which congenital defect is linked to poor control in the first trimester?",
   "options": [
@@ -4514,7 +4514,7 @@
  {
   "id": "OBS-0283",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "What is the effect of maternal obesity on ultrasound assessment of the fetus?",
   "options": [
@@ -4530,7 +4530,7 @@
  {
   "id": "OBS-0284",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "hard",
   "question": "Which of these should be avoided in a pregnant diabetic woman?",
   "options": [
@@ -4546,7 +4546,7 @@
  {
   "id": "OBS-0285",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "A diabetic woman at 38 weeks has a non-reassuring cardiotocograph. The action is:",
   "options": [
@@ -4562,7 +4562,7 @@
  {
   "id": "OBS-0286",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which of these is a sign of neonatal hypoglycaemia?",
   "options": [
@@ -4578,12 +4578,12 @@
  {
   "id": "OBS-0287",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "hard",
   "question": "Which of these is the main aim of good glycaemic control in labour?",
   "options": [
    "Glucose above 10 mmol/L",
-   "No monitoring",
+   "A single glucose level at booking",
    "Glucose 4 to 7",
    "Glucose below 3 mmol/L"
   ],
@@ -4594,7 +4594,7 @@
  {
   "id": "OBS-0288",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which of these is increased in pregnancy in a woman with obesity?",
   "options": [
@@ -4610,11 +4610,11 @@
  {
   "id": "OBS-0289",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which of these is a complication of a macrosomic infant at delivery?",
   "options": [
-   "Cord prolapse",
+   "Uterine atony",
    "Caput succedaneum and nothing else",
    "Moulding",
    "Brachial plexus injury"
@@ -4626,7 +4626,7 @@
  {
   "id": "OBS-0290",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which of these is true about metformin in pregnancy?",
   "options": [
@@ -4642,7 +4642,7 @@
  {
   "id": "OBS-0291",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which test confirms glucose control over the last three months?",
   "options": [
@@ -4658,7 +4658,7 @@
  {
   "id": "OBS-0292",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which of these is a risk of a very large fetus in labour?",
   "options": [
@@ -4674,7 +4674,7 @@
  {
   "id": "OBS-0293",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which is the correct timing for the glucose tolerance test in pregnancy?",
   "options": [
@@ -4690,7 +4690,7 @@
  {
   "id": "OBS-0294",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which of these is a fetal effect of tight maternal control with hypoglycaemia?",
   "options": [
@@ -4706,7 +4706,7 @@
  {
   "id": "OBS-0295",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which of these is a feature of the metabolic syndrome linked to obesity?",
   "options": [
@@ -4722,7 +4722,7 @@
  {
   "id": "OBS-0296",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which of these is a reason to deliver a diabetic woman at 37 to 38 weeks?",
   "options": [
@@ -4738,13 +4738,13 @@
  {
   "id": "OBS-0297",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "medium",
   "question": "Which of these is used to assess fetal wellbeing in a diabetic pregnancy?",
   "options": [
    "Maternal weight and nothing else",
    "A urine protein test",
-   "A blood count",
+   "A urine culture",
    "Cardiotocography and amniotic fluid volume"
   ],
   "answer_index": 3,
@@ -4754,7 +4754,7 @@
  {
   "id": "OBS-0298",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which of these is true of insulin in pregnancy?",
   "options": [
@@ -4770,7 +4770,7 @@
  {
   "id": "OBS-0299",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which of these is a consequence of maternal obesity for the newborn?",
   "options": [
@@ -4786,7 +4786,7 @@
  {
   "id": "OBS-0300",
   "subject": "النساء والتوليد",
-  "chapter": "Diabetes and obesity in pregnancy",
+  "chapter": "السكري والسمنة في الحمل",
   "difficulty": "easy",
   "question": "Which of these is the first step in managing a woman with obesity at booking?",
   "options": [
@@ -4802,13 +4802,13 @@
  {
   "id": "OBS-0301",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Labour is defined as:",
   "options": [
    "Regular painful contractions with cervical change",
-   "Any contraction after 37 weeks",
-   "Rupture of the membranes alone",
+   "Any contraction that is regular and painful at term",
+   "A single painful contraction",
    "A show with backache"
   ],
   "answer_index": 0,
@@ -4818,7 +4818,7 @@
  {
   "id": "OBS-0302",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "What marks the start of the first stage of labour?",
   "options": [
@@ -4834,14 +4834,14 @@
  {
   "id": "OBS-0303",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "The second stage of labour ends with:",
   "options": [
    "Delivery of the baby",
-   "Full dilatation",
+   "Contractions every two minutes",
    "Delivery of the placenta",
-   "Rupture of membranes"
+   "Descent of the head to the perineum"
   ],
   "answer_index": 0,
   "explanation": "The second stage is from full dilatation to the birth of the baby.",
@@ -4850,13 +4850,13 @@
  {
   "id": "OBS-0304",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "The third stage of labour ends with:",
   "options": [
    "The placenta comes",
    "Delivery of the baby",
-   "Full dilatation",
+   "Maternal shivering",
    "The first contraction"
   ],
   "answer_index": 0,
@@ -4866,14 +4866,14 @@
  {
   "id": "OBS-0305",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "hard",
   "question": "How long is the latent phase of the first stage usually?",
   "options": [
    "Roughly 8 hours",
-   "Up to 24 hours",
+   "Up to 24 hours of labour",
    "About 30 minutes",
-   "About 2 hours"
+   "About 2 hours in total"
   ],
   "answer_index": 0,
   "explanation": "The latent phase is slow and irregular and may last up to about 8 hours in a first labour.",
@@ -4882,7 +4882,7 @@
  {
   "id": "OBS-0306",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "What is the usual rate of cervical dilatation in established first labour?",
   "options": [
@@ -4898,14 +4898,14 @@
  {
   "id": "OBS-0307",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which is a sign of the second stage of labour?",
   "options": [
    "An urge to push with perineal bulging",
-   "Full dilatation and nothing else",
-   "A show alone",
-   "Rupture of membranes"
+   "Full dilatation",
+   "A show of blood",
+   "Contractions every ten minutes"
   ],
   "answer_index": 0,
   "explanation": "The urge to bear down with visible perineal stretching marks the second stage.",
@@ -4914,7 +4914,7 @@
  {
   "id": "OBS-0308",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "The fetal head normally engages with which movement first?",
   "options": [
@@ -4930,14 +4930,14 @@
  {
   "id": "OBS-0309",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "hard",
   "question": "Which movement of the fetal head occurs at the pelvic floor?",
   "options": [
    "Rotation",
-   "Extension",
+   "Extension of the head",
    "Restitution",
-   "Expulsion"
+   "Expulsion of the body"
   ],
   "answer_index": 0,
   "explanation": "The head rotates to the occipito-anterior at the pelvic floor.",
@@ -4946,7 +4946,7 @@
  {
   "id": "OBS-0310",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Restitution of the fetal head corrects which movement?",
   "options": [
@@ -4962,7 +4962,7 @@
  {
   "id": "OBS-0311",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which is the normal position of the vertex at delivery?",
   "options": [
@@ -4978,14 +4978,14 @@
  {
   "id": "OBS-0312",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "What is the normal lie of the fetus at term?",
   "options": [
    "Long",
    "Transverse",
-   "Oblique",
-   "Unstable"
+   "Oblique lie",
+   "Unstable lie"
   ],
   "answer_index": 0,
   "explanation": "A longitudinal lie with a cephalic presentation is normal at term.",
@@ -4994,7 +4994,7 @@
  {
   "id": "OBS-0313",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which term describes the relation of the fetal back to the maternal back?",
   "options": [
@@ -5010,7 +5010,7 @@
  {
   "id": "OBS-0314",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "hard",
   "question": "Attitude of the fetus refers to:",
   "options": [
@@ -5026,7 +5026,7 @@
  {
   "id": "OBS-0315",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which station means the head is at the level of the ischial spines?",
   "options": [
@@ -5042,7 +5042,7 @@
  {
   "id": "OBS-0316",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which is the most common fetal presentation at term?",
   "options": [
@@ -5058,7 +5058,7 @@
  {
   "id": "OBS-0317",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "The pelvic inlet is widest in which diameter?",
   "options": [
@@ -5074,13 +5074,13 @@
  {
   "id": "OBS-0318",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "hard",
   "question": "The pelvic outlet is widest in which diameter?",
   "options": [
    "Transverse",
    "Vertical",
-   "Oblique",
+   "The sacrococcygeal diameter",
    "Diagonal"
   ],
   "answer_index": 1,
@@ -5090,7 +5090,7 @@
  {
   "id": "OBS-0319",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which pelvic shape is most favourable for vaginal delivery?",
   "options": [
@@ -5106,13 +5106,13 @@
  {
   "id": "OBS-0320",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which is the most common cause of a prolonged latent phase?",
   "options": [
    "Fetal anomaly",
    "Slow weak pains",
-   "Cord prolapse",
+   "Excessive sedation in early labour",
    "Placenta praevia"
   ],
   "answer_index": 1,
@@ -5122,14 +5122,14 @@
  {
   "id": "OBS-0321",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "What is the normal duration of the third stage?",
   "options": [
-   "Up to 2 hours",
+   "Up to 2 hours in total",
    "Around 30 min",
    "Up to 5 minutes",
-   "Up to 4 hours"
+   "Up to 4 hours in total"
   ],
   "answer_index": 1,
   "explanation": "The third stage normally completes within 30 minutes with active management.",
@@ -5138,7 +5138,7 @@
  {
   "id": "OBS-0322",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "hard",
   "question": "Active management of the third stage includes:",
   "options": [
@@ -5154,7 +5154,7 @@
  {
   "id": "OBS-0323",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which is a sign of placental separation?",
   "options": [
@@ -5170,7 +5170,7 @@
  {
   "id": "OBS-0324",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which is the mechanism of the first stage of labour?",
   "options": [
@@ -5186,7 +5186,7 @@
  {
   "id": "OBS-0325",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "What is the normal fetal heart rate range in labour?",
   "options": [
@@ -5202,23 +5202,23 @@
  {
   "id": "OBS-0326",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which finding on a cardiotocograph is reassuring?",
   "options": [
    "Late decelerations",
-   "A baseline of 140 with accelerations",
+   "Sinusoidal pattern",
    "A baseline of 90",
-   "Sinusoidal pattern"
+   "A baseline of 140 with accelerations"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Accelerations with a normal baseline and variability are reassuring.",
   "topic_tag": "normal labour"
  },
  {
   "id": "OBS-0327",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "hard",
   "question": "Which deceleration is benign?",
   "options": [
@@ -5234,7 +5234,7 @@
  {
   "id": "OBS-0328",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "hard",
   "question": "Which is the first stage of an abnormal fetal heart pattern to act on?",
   "options": [
@@ -5250,7 +5250,7 @@
  {
   "id": "OBS-0329",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which position shortens the second stage in many women?",
   "options": [
@@ -5266,7 +5266,7 @@
  {
   "id": "OBS-0330",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "What is the usual duration of the second stage in a first labour?",
   "options": [
@@ -5282,7 +5282,7 @@
  {
   "id": "OBS-0331",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "hard",
   "question": "Which manoeuvre controls the birth of the head?",
   "options": [
@@ -5298,7 +5298,7 @@
  {
   "id": "OBS-0332",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which shoulder delivers first in a normal birth?",
   "options": [
@@ -5314,7 +5314,7 @@
  {
   "id": "OBS-0333",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "What is the normal amount of blood loss at vaginal delivery?",
   "options": [
@@ -5330,7 +5330,7 @@
  {
   "id": "OBS-0334",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which hormone drives uterine contractions in labour?",
   "options": [
@@ -5346,12 +5346,12 @@
  {
   "id": "OBS-0335",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "What is effacement of the cervix?",
   "options": [
    "Dilatation of the os",
-   "Rupture of membranes",
+   "Lengthening of the cervix",
    "Cervical thinning",
    "Formation of a show"
   ],
@@ -5362,7 +5362,7 @@
  {
   "id": "OBS-0336",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which is true of the cervix in a first labour compared with later labours?",
   "options": [
@@ -5378,14 +5378,14 @@
  {
   "id": "OBS-0337",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which is a sign of full dilatation without vaginal examination?",
   "options": [
    "Regular contractions",
-   "A show",
+   "Maternal urge to vomit",
    "A bulging perineum",
-   "Rupture of membranes"
+   "Sudden cessation of pains"
   ],
   "answer_index": 2,
   "explanation": "An irresistible urge to push with perineal bulging suggests full dilatation.",
@@ -5394,7 +5394,7 @@
  {
   "id": "OBS-0338",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "What is the purpose of the passive second stage?",
   "options": [
@@ -5410,7 +5410,7 @@
  {
   "id": "OBS-0339",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which analgesia is most commonly used in labour in the United Kingdom?",
   "options": [
@@ -5426,13 +5426,13 @@
  {
   "id": "OBS-0340",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "hard",
   "question": "Which is a disadvantage of epidural analgesia in labour?",
   "options": [
    "Fetal hypoxia at once",
    "Uterine rupture",
-   "Cord prolapse",
+   "Retention of urine",
    "Longer second stage and more instrumental delivery"
   ],
   "answer_index": 3,
@@ -5442,7 +5442,7 @@
  {
   "id": "OBS-0341",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which is the recommended fetal monitoring in a low risk labour?",
   "options": [
@@ -5458,7 +5458,7 @@
  {
   "id": "OBS-0342",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "hard",
   "question": "Which finding suggests cord prolapse?",
   "options": [
@@ -5474,12 +5474,12 @@
  {
   "id": "OBS-0343",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "What is the first action in cord prolapse?",
   "options": [
    "Await progress",
-   "Give a tocolytic",
+   "Await full dilatation",
    "Rupture the other membranes",
    "Relieve pressure and prepare immediate delivery"
   ],
@@ -5490,12 +5490,12 @@
  {
   "id": "OBS-0344",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which is the correct management of a normal third stage with active care?",
   "options": [
    "Pull the cord hard",
-   "Leave the woman alone",
+   "Leave the woman undisturbed",
    "Manual removal for all",
    "Uterotonic first"
   ],
@@ -5506,7 +5506,7 @@
  {
   "id": "OBS-0345",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "What should be checked on the placenta after delivery?",
   "options": [
@@ -5522,11 +5522,11 @@
  {
   "id": "OBS-0346",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which is a normal finding in the first hour after delivery?",
   "options": [
-   "A soft uterus with heavy bleeding",
+   "A pulse of 110 with pallor",
    "No urine output",
    "A rising pulse with pallor",
    "A contracted uterus with lochia"
@@ -5538,7 +5538,7 @@
  {
   "id": "OBS-0347",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which is the correct definition of a normal labour?",
   "options": [
@@ -5554,7 +5554,7 @@
  {
   "id": "OBS-0348",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "medium",
   "question": "Which of these is part of the partogram?",
   "options": [
@@ -5570,13 +5570,13 @@
  {
   "id": "OBS-0349",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which of these is an indication to transfer a labouring woman to hospital?",
   "options": [
    "A normal first stage",
    "Rupture of membranes at term",
-   "A show",
+   "Irregular pains every ten minutes",
    "Slow progress with a non-reassuring trace"
   ],
   "answer_index": 3,
@@ -5586,7 +5586,7 @@
  {
   "id": "OBS-0350",
   "subject": "النساء والتوليد",
-  "chapter": "Normal labour and its stages",
+  "chapter": "الولادة الطبيعية ومراحلها",
   "difficulty": "easy",
   "question": "Which of these describes a normal mechanism of labour in the occipito-posterior position?",
   "options": [
@@ -5602,12 +5602,12 @@
  {
   "id": "OBS-0351",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "hard",
   "question": "Obstructed labour is best defined as:",
   "options": [
    "Arrest of descent despite good contractions",
-   "Slow labour in a first pregnancy",
+   "Slow labour in a first pregnancy at full term",
    "Labour lasting over 12 hours",
    "Any labour needing oxytocin"
   ],
@@ -5618,7 +5618,7 @@
  {
   "id": "OBS-0352",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which is the most common cause of obstructed labour?",
   "options": [
@@ -5634,14 +5634,14 @@
  {
   "id": "OBS-0353",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which sign suggests obstruction rather than poor contractions?",
   "options": [
    "A retracted Bandl ring",
    "Regular contractions of established labour",
    "Cervical dilatation",
-   "A show"
+   "Pains that stop on lying down"
   ],
   "answer_index": 0,
   "explanation": "A visible Bandl ring with a distended lower segment means the uterus is working against a block.",
@@ -5650,13 +5650,13 @@
  {
   "id": "OBS-0354",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "What happens to the fetal skull in prolonged obstructed labour?",
   "options": [
    "Excessive moulding with caput",
    "Normal moulding and nothing else",
-   "No change at all",
+   "No change",
    "Immediate hydrocephalus after obstruction"
   ],
   "answer_index": 0,
@@ -5666,14 +5666,14 @@
  {
   "id": "OBS-0355",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which maternal complication follows prolonged obstruction?",
   "options": [
    "Vesicovaginal fistula",
-   "Gestational diabetes",
-   "Cholestasis",
-   "Hyperemesis"
+   "Gestational diabetes mellitus",
+   "Cholestasis of pregnancy",
+   "Hyperemesis gravidarum"
   ],
   "answer_index": 0,
   "explanation": "Pressure necrosis of the bladder base leads to a fistula in obstructed labour.",
@@ -5682,14 +5682,14 @@
  {
   "id": "OBS-0356",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which fetal complication is typical of obstructed labour?",
   "options": [
    "Hypoxic injury and stillbirth",
    "Macrosomia",
    "Polyhydramnios with excess fluid",
-   "Hydrops"
+   "Hydrops fetalis with severe anaemia"
   ],
   "answer_index": 0,
   "explanation": "Uteroplacental flow falls with strong contractions, so the fetus becomes hypoxic.",
@@ -5698,13 +5698,13 @@
  {
   "id": "OBS-0357",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "What is the management of established obstructed labour?",
   "options": [
    "Caesarean section after resuscitation",
-   "Oxytocin to strengthen pains",
-   "Vacuum extraction",
+   "Oxytocin to strengthen the contractions",
+   "Vacuum extraction attempted on the perineum",
    "Awaiting spontaneous delivery"
   ],
   "answer_index": 0,
@@ -5714,14 +5714,14 @@
  {
   "id": "OBS-0358",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "hard",
   "question": "Why is oxytocin dangerous in obstructed labour?",
   "options": [
    "It may rupture the uterus",
    "It causes hypoglycaemia in the mother",
-   "It stops contractions",
-   "It causes infection"
+   "It stops contractions completely",
+   "It causes infection of the uterus"
   ],
   "answer_index": 0,
   "explanation": "Stimulating a uterus that is already obstructed risks rupture.",
@@ -5730,14 +5730,14 @@
  {
   "id": "OBS-0359",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which is a sign of impending uterine rupture in obstructed labour?",
   "options": [
    "Loss of contractions with fetal bradycardia",
    "Strong regular pains",
    "A soft uterus",
-   "A show"
+   "A rising pulse with pallor"
   ],
   "answer_index": 0,
   "explanation": "The uterus tires and ruptures, so pains stop and the fetal heart falls.",
@@ -5746,7 +5746,7 @@
  {
   "id": "OBS-0360",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "What is a Bandl ring?",
   "options": [
@@ -5762,14 +5762,14 @@
  {
   "id": "OBS-0361",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which pelvic shape most predisposes to obstruction?",
   "options": [
    "Android",
-   "Gynaecoid",
-   "Anthropoid",
-   "Round"
+   "Gynaecoid shape",
+   "Anthropoid shape",
+   "Round shape"
   ],
   "answer_index": 0,
   "explanation": "The android pelvis has a narrow inlet and convergent side walls.",
@@ -5778,7 +5778,7 @@
  {
   "id": "OBS-0362",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which fetal presentation most commonly causes obstruction?",
   "options": [
@@ -5794,7 +5794,7 @@
  {
   "id": "OBS-0363",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "hard",
   "question": "Which is the correct definition of a caesarean section?",
   "options": [
@@ -5810,7 +5810,7 @@
  {
   "id": "OBS-0364",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which uterine incision is used in most caesareans?",
   "options": [
@@ -5826,14 +5826,14 @@
  {
   "id": "OBS-0365",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which is an indication for an elective caesarean?",
   "options": [
-   "Poor progress in labour",
+   "Poor progress in established labour",
    "A placenta covering the os",
    "Fetal distress in labour with a bad trace",
-   "Cord prolapse"
+   "Cord prolapse in early labour"
   ],
   "answer_index": 1,
   "explanation": "Praevia, a previous classical scar and some malpresentations are elective indications.",
@@ -5842,7 +5842,7 @@
  {
   "id": "OBS-0366",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which is an indication for an emergency caesarean?",
   "options": [
@@ -5858,7 +5858,7 @@
  {
   "id": "OBS-0367",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which incision is used for a caesarean in most units?",
   "options": [
@@ -5874,13 +5874,13 @@
  {
   "id": "OBS-0368",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "hard",
   "question": "Which structure is opened first at caesarean section?",
   "options": [
-   "The uterus",
+   "The uterus with its muscles",
    "The parietal peritoneum",
-   "The bladder",
+   "The bladder wall anteriorly",
    "The rectus sheath and the muscle"
   ],
   "answer_index": 1,
@@ -5890,14 +5890,14 @@
  {
   "id": "OBS-0369",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which complication is most feared at caesarean in a woman with a low-lying placenta?",
   "options": [
-   "Wound hernia",
+   "Wound hernia later on",
    "Massive haemorrhage",
    "Urinary retention after delivery",
-   "Chest infection"
+   "Chest infection after surgery"
   ],
   "answer_index": 1,
   "explanation": "The placenta lies in the incision line, so torrential bleeding can follow.",
@@ -5906,14 +5906,14 @@
  {
   "id": "OBS-0370",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which antibiotic is given before a caesarean?",
   "options": [
-   "No antibiotic at all",
+   "No antibiotic before the operation",
    "A prophylactic cephalosporin",
    "A single dose given after a week",
-   "If fever starts, not before"
+   "If a fever starts, and not before"
   ],
   "answer_index": 1,
   "explanation": "Prophylaxis before the incision lowers endometritis and wound infection.",
@@ -5922,7 +5922,7 @@
  {
   "id": "OBS-0371",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which measure reduces thromboembolism after caesarean?",
   "options": [
@@ -5938,13 +5938,13 @@
  {
   "id": "OBS-0372",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "hard",
   "question": "Which is the commonest complication of caesarean section?",
   "options": [
-   "Uterine rupture",
+   "Uterine rupture during labour",
    "Wound and uterine infection",
-   "Bladder fistula",
+   "Bladder fistula formation later",
    "Pulmonary embolism after surgery"
   ],
   "answer_index": 1,
@@ -5954,14 +5954,14 @@
  {
   "id": "OBS-0373",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "What is the risk of uterine rupture in a later labour after a lower segment caesarean?",
   "options": [
    "About one in five hundred women",
    "About one in two hundred",
-   "About one in ten",
-   "No risk at all"
+   "About one in ten pregnant women",
+   "No risk above the general population"
   ],
   "answer_index": 1,
   "explanation": "The risk with a single lower segment scar is roughly 0.5 per cent.",
@@ -5970,7 +5970,7 @@
  {
   "id": "OBS-0374",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which scar carries the highest risk of rupture in later labour?",
   "options": [
@@ -5986,7 +5986,7 @@
  {
   "id": "OBS-0375",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "What is a trial of labour after caesarean?",
   "options": [
@@ -6002,23 +6002,23 @@
  {
   "id": "OBS-0376",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "hard",
   "question": "Which finding should stop a trial of labour at once?",
   "options": [
    "Slow dilatation",
-   "Fetal bradycardia with scar pain",
-   "A show",
-   "Rupture of the membranes at term in labour"
+   "Contractions of forty seconds",
+   "Contractions that remain strong",
+   "Fetal bradycardia with scar pain"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Scar pain with fetal compromise suggests rupture and needs immediate surgery.",
   "topic_tag": "obstructed labour and caesarean"
  },
  {
   "id": "OBS-0377",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which is a contraindication to vaginal birth after caesarean?",
   "options": [
@@ -6034,12 +6034,12 @@
  {
   "id": "OBS-0378",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "What does a 'destructive' operation mean in obstructed labour?",
   "options": [
    "A caesarean on a live fetus at term in labour",
-   "A forceps delivery",
+   "A ventouse delivery",
    "An operation to deliver a dead fetus",
    "A symphysiotomy"
   ],
@@ -6050,7 +6050,7 @@
  {
   "id": "OBS-0379",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which is a sign of a neglected obstructed labour?",
   "options": [
@@ -6066,7 +6066,7 @@
  {
   "id": "OBS-0380",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which is the first step before caesarean in a neglected obstructed labour?",
   "options": [
@@ -6082,14 +6082,14 @@
  {
   "id": "OBS-0381",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which structure is at risk of injury at a second caesarean?",
   "options": [
    "The spleen",
    "The stomach",
    "The bladder adherent to the scar",
-   "The pancreas at the upper abdomen"
+   "The pancreas at the back"
   ],
   "answer_index": 2,
   "explanation": "Adhesions between bladder and the uterine scar make bladder injury likely.",
@@ -6098,7 +6098,7 @@
  {
   "id": "OBS-0382",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which anaesthetic is usually used for an emergency caesarean in labour?",
   "options": [
@@ -6114,7 +6114,7 @@
  {
   "id": "OBS-0383",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "hard",
   "question": "What is a 'category 1' caesarean?",
   "options": [
@@ -6130,14 +6130,14 @@
  {
   "id": "OBS-0384",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which is a fetal indication for caesarean in the second stage?",
   "options": [
    "A fully dilated cervix in the second stage",
-   "A normal fetal heart",
+   "A normal fetal heart trace throughout",
    "A failed instrumental delivery",
-   "A spontaneous birth"
+   "A spontaneous vaginal birth at term"
   ],
   "answer_index": 2,
   "explanation": "A failed attempt at instrumental delivery is delivered by caesarean.",
@@ -6146,7 +6146,7 @@
  {
   "id": "OBS-0385",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which of these is a complication of a caesarean for the baby?",
   "options": [
@@ -6162,11 +6162,11 @@
  {
   "id": "OBS-0386",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "What should be given to a rhesus negative woman after caesarean?",
   "options": [
-   "Heparin",
+   "Heparin given at booking",
    "Magnesium sulphate for seizures",
    "Anti-D immunoglobulin",
    "A uterotonic on its own"
@@ -6178,14 +6178,14 @@
  {
   "id": "OBS-0387",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which is a risk of a caesarean for future pregnancies?",
   "options": [
    "Gestational hypertension in labour",
-   "Hyperemesis",
+   "Shoulder dystocia",
    "Placenta praevia and accreta",
-   "Cholestasis"
+   "Gestational diabetes"
   ],
   "answer_index": 2,
   "explanation": "Scarring raises the risk of praevia, accreta and rupture in later pregnancies.",
@@ -6194,14 +6194,14 @@
  {
   "id": "OBS-0388",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "hard",
   "question": "Which sign at full dilatation suggests obstruction with a large caput?",
   "options": [
-   "Full dilatation",
+   "A cervical rim of one centimetre",
    "Rupture of the membranes at term in labour",
    "The head does not advance with pushing",
-   "A show"
+   "Maternal pyrexia of 38 C"
   ],
   "answer_index": 2,
   "explanation": "No descent despite good pushing at full dilatation suggests disproportion.",
@@ -6210,14 +6210,14 @@
  {
   "id": "OBS-0389",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which is the correct management of a woman with a transverse lie in labour?",
   "options": [
    "Await spontaneous rotation",
    "External version in labour",
    "Forceps delivery",
-   "Caesarean section"
+   "Caesarean section now"
   ],
   "answer_index": 3,
   "explanation": "A transverse lie in labour risks cord prolapse and rupture, so caesarean is done.",
@@ -6226,7 +6226,7 @@
  {
   "id": "OBS-0390",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which of these is a cause of obstructed labour in a woman with a small pelvis?",
   "options": [
@@ -6242,7 +6242,7 @@
  {
   "id": "OBS-0391",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "hard",
   "question": "What is a symphysiotomy?",
   "options": [
@@ -6258,11 +6258,11 @@
  {
   "id": "OBS-0392",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which finding on examination suggests a ruptured uterus?",
   "options": [
-   "A soft uterus with a live fetus in labour",
+   "A rising blood pressure with headache",
    "A show",
    "Regular pains",
    "A tender abdomen with absent fetal heart"
@@ -6274,13 +6274,13 @@
  {
   "id": "OBS-0393",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which is the immediate management of uterine rupture?",
   "options": [
-   "Oxytocin",
+   "Oxytocin infusion to contract the uterus",
    "Awaiting delivery at home without review",
-   "A tocolytic",
+   "A tocolytic drug given immediately",
    "Resuscitation and laparotomy"
   ],
   "answer_index": 3,
@@ -6290,7 +6290,7 @@
  {
   "id": "OBS-0394",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "hard",
   "question": "Which type of caesarean is done at full dilatation with a deeply engaged head?",
   "options": [
@@ -6306,11 +6306,11 @@
  {
   "id": "OBS-0395",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which of these increases the risk of obstructed labour?",
   "options": [
-   "Grand multiparity alone",
+   "Grand multiparity by itself",
    "A previous vaginal birth at term",
    "A short first stage",
    "Female genital mutilation"
@@ -6322,11 +6322,11 @@
  {
   "id": "OBS-0396",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which is a sign of dehydration in obstructed labour?",
   "options": [
-   "A soft uterus",
+   "A rising temperature with foul liquor",
    "A show",
    "Regular fetal heart heard on auscultation",
    "A dry tongue with concentrated urine"
@@ -6338,7 +6338,7 @@
  {
   "id": "OBS-0397",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which is true of the lower segment at caesarean?",
   "options": [
@@ -6354,11 +6354,11 @@
  {
   "id": "OBS-0398",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "easy",
   "question": "Which is a reason to avoid a caesarean on maternal request before 39 weeks?",
   "options": [
-   "Uterine rupture",
+   "Anaesthetic complications for the mother",
    "Placental accreta in a scarred uterus",
    "Cord prolapse",
    "Neonatal respiratory problems"
@@ -6370,7 +6370,7 @@
  {
   "id": "OBS-0399",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which is the correct sequence after a caesarean delivery of the baby?",
   "options": [
@@ -6386,7 +6386,7 @@
  {
   "id": "OBS-0400",
   "subject": "النساء والتوليد",
-  "chapter": "Obstructed labour and caesarean",
+  "chapter": "تعسر الولادة والقيصرية",
   "difficulty": "medium",
   "question": "Which of these is a sign that a caesarean scar has dehisced in a later pregnancy?",
   "options": [
@@ -6402,7 +6402,7 @@
  {
   "id": "OBS-0401",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "The puerperium is the period:",
   "options": [
@@ -6418,7 +6418,7 @@
  {
   "id": "OBS-0402",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "What is lochia?",
   "options": [
@@ -6434,13 +6434,13 @@
  {
   "id": "OBS-0403",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which lochia is red in the first days?",
   "options": [
    "Lochia rubra",
    "Lochia serosa",
-   "Lochia alba",
+   "Lochia alba and serosa",
    "Lochia mucosa"
   ],
   "answer_index": 0,
@@ -6450,14 +6450,14 @@
  {
   "id": "OBS-0404",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "For how long does lochia usually continue?",
   "options": [
    "Up to six weeks",
    "Up to three days",
-   "Up to one year",
-   "Up to two days"
+   "Up to one whole year",
+   "Up to two short days"
   ],
   "answer_index": 0,
   "explanation": "Lochia usually stops by four to six weeks after delivery.",
@@ -6466,14 +6466,14 @@
  {
   "id": "OBS-0405",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "hard",
   "question": "Which is a sign of puerperal sepsis?",
   "options": [
    "Fever with a tender uterus",
    "Lochia rubra",
    "Breast milk flow on day three",
-   "After pains"
+   "A tender uterus with foul lochia"
   ],
   "answer_index": 0,
   "explanation": "Fever, uterine tenderness and offensive lochia suggest infection.",
@@ -6482,13 +6482,13 @@
  {
   "id": "OBS-0406",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which organism most commonly causes puerperal sepsis?",
   "options": [
    "Group A streptococcus",
-   "Clostridium tetani",
-   "Vibrio cholerae",
+   "Clostridium tetani spores",
+   "Vibrio cholerae organism",
    "Neisseria meningitidis"
   ],
   "answer_index": 0,
@@ -6498,7 +6498,7 @@
  {
   "id": "OBS-0407",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "What is the most common cause of primary postpartum haemorrhage?",
   "options": [
@@ -6514,7 +6514,7 @@
  {
   "id": "OBS-0408",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "What is secondary postpartum haemorrhage?",
   "options": [
@@ -6530,7 +6530,7 @@
  {
   "id": "OBS-0409",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "hard",
   "question": "Which is the commonest cause of secondary postpartum haemorrhage?",
   "options": [
@@ -6546,14 +6546,14 @@
  {
   "id": "OBS-0410",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "What is a common cause of fever on the third day after delivery?",
   "options": [
    "Breast engorgement",
    "Malaria in every case of fever",
-   "Urinary stones",
-   "Appendicitis"
+   "Urinary stones at two weeks",
+   "Appendicitis after delivery"
   ],
   "answer_index": 0,
   "explanation": "Breast engorgement and urinary infection are common causes of early fever.",
@@ -6562,13 +6562,13 @@
  {
   "id": "OBS-0411",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which is a risk of retained products of conception?",
   "options": [
    "Heavy bleeding and infection",
    "Ovarian torsion in pregnancy",
-   "Pre-eclampsia",
+   "Gestational diabetes",
    "Cholestasis"
   ],
   "answer_index": 0,
@@ -6578,13 +6578,13 @@
  {
   "id": "OBS-0412",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "How is retained placenta best confirmed?",
   "options": [
    "Ultrasound of the uterine cavity",
-   "Clinical examination of the uterus alone",
-   "A urine test",
+   "Clinical examination of the uterus by itself",
+   "An abdominal radiograph",
    "A blood count"
   ],
   "answer_index": 0,
@@ -6594,12 +6594,12 @@
  {
   "id": "OBS-0413",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "What is the treatment for retained products with heavy bleeding?",
   "options": [
    "Evacuation of the uterus",
-   "Antibiotics alone without evacuation",
+   "Antibiotics without evacuation",
    "Ergometrine on its own",
    "Observation"
   ],
@@ -6610,7 +6610,7 @@
  {
   "id": "OBS-0414",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "hard",
   "question": "Which is a feature of puerperal psychosis?",
   "options": [
@@ -6626,7 +6626,7 @@
  {
   "id": "OBS-0415",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "When does postpartum blues usually appear?",
   "options": [
@@ -6642,13 +6642,13 @@
  {
   "id": "OBS-0416",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which is a sign of postpartum depression?",
   "options": [
    "Transient tearfulness on day three",
    "Persistent low mood with loss of interest",
-   "Breast engorgement",
+   "A low mood with poor sleep",
    "After pains"
   ],
   "answer_index": 1,
@@ -6658,14 +6658,14 @@
  {
   "id": "OBS-0417",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which is a risk of thromboembolism in the puerperium?",
   "options": [
-   "Breast feeding",
+   "Breast feeding on demand",
    "Obesity with immobility",
-   "A short labour",
-   "Young age alone without other risk"
+   "A short labour and early walking",
+   "Young age without other risk"
   ],
   "answer_index": 1,
   "explanation": "Obesity, immobility and operative delivery raise the risk of thrombosis.",
@@ -6674,14 +6674,14 @@
  {
   "id": "OBS-0418",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which symptom suggests deep vein thrombosis after delivery?",
   "options": [
    "Breast pain with engorgement",
    "Calf pain with swelling",
-   "After pains",
-   "Lochia alba"
+   "A painless swollen ankle",
+   "A painless ankle"
   ],
   "answer_index": 1,
   "explanation": "Unilateral calf pain and swelling need urgent assessment.",
@@ -6690,7 +6690,7 @@
  {
   "id": "OBS-0419",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "hard",
   "question": "What is the first sign of pulmonary embolism?",
   "options": [
@@ -6706,14 +6706,14 @@
  {
   "id": "OBS-0420",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which is a cause of urinary retention after delivery?",
   "options": [
    "Breast engorgement in the first week",
    "Perineal pain with bruising",
    "Lochia",
-   "After pains"
+   "Urethral spasm from fear"
   ],
   "answer_index": 1,
   "explanation": "Perineal pain and trauma impair bladder emptying.",
@@ -6722,7 +6722,7 @@
  {
   "id": "OBS-0421",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which is the management of a distended bladder after delivery?",
   "options": [
@@ -6738,14 +6738,14 @@
  {
   "id": "OBS-0422",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which is a sign of infected perineal repair?",
   "options": [
    "Mild bruising",
    "Wound gaping with offensive discharge",
    "A healed line",
-   "Lochia alba"
+   "A painless wound"
   ],
   "answer_index": 1,
   "explanation": "Gaping with discharge needs opening, cleaning and antibiotics.",
@@ -6754,7 +6754,7 @@
  {
   "id": "OBS-0423",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "hard",
   "question": "What is the commonest site of puerperal infection after caesarean?",
   "options": [
@@ -6770,7 +6770,7 @@
  {
   "id": "OBS-0424",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which is the correct management of puerperal mastitis?",
   "options": [
@@ -6786,7 +6786,7 @@
  {
   "id": "OBS-0425",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which sign suggests a breast abscess?",
   "options": [
@@ -6802,30 +6802,30 @@
  {
   "id": "OBS-0426",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "hard",
   "question": "What is the let-down reflex?",
   "options": [
    "Uterine contraction after the birth of the baby",
-   "Milk ejection in response to suckling",
+   "Lochia stopping",
    "Cervical closure",
-   "Lochia stopping"
+   "Milk ejection in response to suckling"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Oxytocin release on suckling ejects milk from the alveoli.",
   "topic_tag": "puerperium"
  },
  {
   "id": "OBS-0427",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which hormone suppresses ovulation during breastfeeding?",
   "options": [
-   "Progesterone",
-   "Oestradiol",
+   "Progesterone of the luteal phase",
+   "Oestradiol circulating",
    "Prolactin",
-   "FSH"
+   "FSH from the pituitary"
   ],
   "answer_index": 2,
   "explanation": "High prolactin with suckling suppresses gonadotrophin release.",
@@ -6834,12 +6834,12 @@
  {
   "id": "OBS-0428",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "When does ovulation usually return in a woman who does not breastfeed?",
   "options": [
-   "By six months",
-   "By two years",
+   "By six months after delivery",
+   "By two years after the birth",
    "By six to eight weeks",
    "By the end of the first week"
   ],
@@ -6850,14 +6850,14 @@
  {
   "id": "OBS-0429",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which contraceptive is safe during breastfeeding?",
   "options": [
    "The combined pill at once",
    "Injectable testosterone",
    "Levonorgestrel 30 micrograms daily",
-   "None at all"
+   "None whatsoever"
   ],
   "answer_index": 2,
   "explanation": "Progestogen only methods do not reduce milk supply.",
@@ -6866,7 +6866,7 @@
  {
   "id": "OBS-0430",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "What is uterine involution?",
   "options": [
@@ -6882,7 +6882,7 @@
  {
   "id": "OBS-0431",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Where is the uterine fundus on the first day after delivery?",
   "options": [
@@ -6898,7 +6898,7 @@
  {
   "id": "OBS-0432",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which is a sign of a subinvolution of the uterus?",
   "options": [
@@ -6914,14 +6914,14 @@
  {
   "id": "OBS-0433",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "hard",
   "question": "Which is a cause of puerperal collapse with a soft uterus and heavy bleeding?",
   "options": [
-   "Breast engorgement",
+   "Uterine inversion",
    "Urinary retention",
    "Uterine atony",
-   "Constipation"
+   "Constipation and straining"
   ],
   "answer_index": 2,
   "explanation": "A soft uterus with heavy loss is atony until proven otherwise.",
@@ -6930,7 +6930,7 @@
  {
   "id": "OBS-0434",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "What should be checked before treating puerperal fever as breast engorgement?",
   "options": [
@@ -6946,14 +6946,14 @@
  {
   "id": "OBS-0435",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which is the most important measure to prevent puerperal sepsis?",
   "options": [
    "Routine antibiotics for all women",
-   "Bed rest",
+   "Bed rest for the first two weeks",
    "Hand hygiene and aseptic care",
-   "Fluid restriction"
+   "Fluid restriction for the first day"
   ],
   "answer_index": 2,
   "explanation": "Clean hands and asepsis at delivery and perineal care prevent infection.",
@@ -6962,7 +6962,7 @@
  {
   "id": "OBS-0436",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which of these is a puerperal complication of the bladder?",
   "options": [
@@ -6978,14 +6978,14 @@
  {
   "id": "OBS-0437",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which is a sign of a vesicovaginal fistula?",
   "options": [
    "Retention of urine with pain",
-   "Offensive lochia",
+   "Offensive lochia with a high fever",
    "Continuous leakage of urine",
-   "Fever with chills"
+   "Fever with chills and rigors"
   ],
   "answer_index": 2,
   "explanation": "Continuous incontinence after delivery suggests a fistula.",
@@ -6994,7 +6994,7 @@
  {
   "id": "OBS-0438",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "hard",
   "question": "Which is true of the cervix after delivery?",
   "options": [
@@ -7010,7 +7010,7 @@
  {
   "id": "OBS-0439",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which of these is normal in the first 24 hours after birth?",
   "options": [
@@ -7026,7 +7026,7 @@
  {
   "id": "OBS-0440",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which is a cause of constipation in the puerperium?",
   "options": [
@@ -7042,7 +7042,7 @@
  {
   "id": "OBS-0441",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which is the correct advice for perineal care?",
   "options": [
@@ -7058,7 +7058,7 @@
  {
   "id": "OBS-0442",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "hard",
   "question": "Which is a sign of endometritis after delivery?",
   "options": [
@@ -7074,7 +7074,7 @@
  {
   "id": "OBS-0443",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which is the drug of choice for a woman with puerperal psychosis?",
   "options": [
@@ -7090,11 +7090,11 @@
  {
   "id": "OBS-0444",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which of these is a common cause of anaemia in the puerperium?",
   "options": [
-   "Breast feeding",
+   "A low iron intake",
    "Lochia stopping in the first week",
    "Involution",
    "Blood loss at delivery"
@@ -7106,13 +7106,13 @@
  {
   "id": "OBS-0445",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "hard",
   "question": "When is the postnatal visit usually arranged?",
   "options": [
-   "At two days",
+   "At two days after birth",
    "At six months after delivery",
-   "At one year",
+   "At one year after the birth",
    "At six to eight weeks"
   ],
   "answer_index": 3,
@@ -7122,13 +7122,13 @@
  {
   "id": "OBS-0446",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which is a sign of a wound haematoma after caesarean?",
   "options": [
    "A dry wound",
    "Lochia alba",
-   "Breast engorgement in the first week",
+   "Wound infection with cellulitis",
    "A tense swelling with pain"
   ],
   "answer_index": 3,
@@ -7138,7 +7138,7 @@
  {
   "id": "OBS-0447",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which is the most common cause of puerperal fever within 24 hours?",
   "options": [
@@ -7154,7 +7154,7 @@
  {
   "id": "OBS-0448",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which advice about breastfeeding is correct?",
   "options": [
@@ -7170,7 +7170,7 @@
  {
   "id": "OBS-0449",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "medium",
   "question": "Which of these is a puerperal emergency?",
   "options": [
@@ -7186,7 +7186,7 @@
  {
   "id": "OBS-0450",
   "subject": "النساء والتوليد",
-  "chapter": "Puerperium and its complications",
+  "chapter": "النفاس ومضاعفاته",
   "difficulty": "easy",
   "question": "Which is the correct management of uterine inversion?",
   "options": [
@@ -7202,12 +7202,12 @@
  {
   "id": "OBS-0451",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Abnormal uterine bleeding is best defined as:",
   "options": [
    "Bleeding abnormal in amount, duration or timing",
-   "Any bleeding after the age of forty",
+   "Any bleeding after the age of fifty years of age",
    "Bleeding during pregnancy and nothing else",
    "Bleeding after the menopause and nothing else"
   ],
@@ -7218,7 +7218,7 @@
  {
   "id": "OBS-0452",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which is a cause of postmenopausal bleeding that must be excluded first?",
   "options": [
@@ -7234,7 +7234,7 @@
  {
   "id": "OBS-0453",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which investigation is first line in postmenopausal bleeding?",
   "options": [
@@ -7250,12 +7250,12 @@
  {
   "id": "OBS-0454",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which endometrial thickness usually requires biopsy?",
   "options": [
    "More than 4 mm",
-   "More than 1 mm",
+   "More than 1 mm in total",
    "More than 15 mm",
    "More than 25 mm"
   ],
@@ -7266,7 +7266,7 @@
  {
   "id": "OBS-0455",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "hard",
   "question": "Which is the commonest cause of abnormal uterine bleeding in a teenager?",
   "options": [
@@ -7282,7 +7282,7 @@
  {
   "id": "OBS-0456",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which hormone is given to control acute heavy bleeding in a young woman?",
   "options": [
@@ -7298,14 +7298,14 @@
  {
   "id": "OBS-0457",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which is the most common benign tumour of the uterus?",
   "options": [
    "Leiomyoma",
    "Adenomyosis",
-   "Polyp",
-   "Sarcoma"
+   "A small polyp",
+   "A uterine sarcoma"
   ],
   "answer_index": 0,
   "explanation": "Fibroids are the commonest benign uterine tumours.",
@@ -7314,14 +7314,14 @@
  {
   "id": "OBS-0458",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which type of fibroid causes heavy periods most often?",
   "options": [
    "Submucous",
-   "Subserous",
+   "Subserous fibroid",
    "Intramural",
-   "Cervical"
+   "Cervical fibroid"
   ],
   "answer_index": 0,
   "explanation": "Submucous fibroids distort the cavity and cause heavy bleeding.",
@@ -7330,12 +7330,12 @@
  {
   "id": "OBS-0459",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which symptom suggests a fibroid pressing on the bladder?",
   "options": [
    "Frequency of micturition",
-   "Painless bleeding after the age of fifty",
+   "Stress incontinence on coughing",
    "Vaginal discharge",
    "Weight loss"
   ],
@@ -7346,14 +7346,14 @@
  {
   "id": "OBS-0460",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "hard",
   "question": "Which is a recognised complication of a large fibroid in pregnancy?",
   "options": [
    "Red degeneration with pain",
    "Puerperal sepsis",
    "Pre-eclampsia",
-   "Cholestasis"
+   "Uterine atony"
   ],
   "answer_index": 0,
   "explanation": "Red degeneration causes acute pain as the fibroid outgrows its blood supply.",
@@ -7362,14 +7362,14 @@
  {
   "id": "OBS-0461",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which treatment shrinks fibroids before surgery?",
   "options": [
    "A gonadotrophin releasing hormone agonist",
    "Progesterone on its own",
-   "Oxytocin",
-   "Ergometrine"
+   "A progestogen",
+   "Gonadotrophin agonist"
   ],
   "answer_index": 0,
   "explanation": "GnRH agonists induce a temporary menopause and reduce fibroid size.",
@@ -7378,7 +7378,7 @@
  {
   "id": "OBS-0462",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which is the operation that removes fibroids and keeps the uterus?",
   "options": [
@@ -7394,13 +7394,13 @@
  {
   "id": "OBS-0463",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which is a risk of myomectomy?",
   "options": [
    "Heavy bleeding at operation",
    "Ovarian failure after surgery",
-   "Ovarian torsion",
+   "Uterine perforation",
    "Cervical stenosis"
   ],
   "answer_index": 0,
@@ -7410,7 +7410,7 @@
  {
   "id": "OBS-0464",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Adenomyosis is best described as:",
   "options": [
@@ -7426,11 +7426,11 @@
  {
   "id": "OBS-0465",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "hard",
   "question": "Which is a feature of adenomyosis?",
   "options": [
-   "A small painless uterus",
+   "A small painless uterus of normal size and shape",
    "A bulky tender uterus with heavy periods",
    "A cervical ulcer",
    "An ovarian mass"
@@ -7442,7 +7442,7 @@
  {
   "id": "OBS-0466",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which is the commonest ovarian tumour in a young woman?",
   "options": [
@@ -7458,7 +7458,7 @@
  {
   "id": "OBS-0467",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which ovarian tumour is associated with thyroid tissue?",
   "options": [
@@ -7474,7 +7474,7 @@
  {
   "id": "OBS-0468",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which ovarian tumour produces oestrogen and causes bleeding?",
   "options": [
@@ -7490,7 +7490,7 @@
  {
   "id": "OBS-0469",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which is a marker for epithelial ovarian cancer?",
   "options": [
@@ -7506,7 +7506,7 @@
  {
   "id": "OBS-0470",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "hard",
   "question": "Which tumour marker is raised in a dysgerminoma?",
   "options": [
@@ -7522,11 +7522,11 @@
  {
   "id": "OBS-0471",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "What is the most common presenting symptom of ovarian cancer?",
   "options": [
-   "Painless bleeding after the age of fifty",
+   "Deep dyspareunia",
    "Abdominal bloating and distension",
    "Vaginal discharge",
    "Breast pain"
@@ -7538,11 +7538,11 @@
  {
   "id": "OBS-0472",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which is a risk factor for ovarian cancer?",
   "options": [
-   "Grand multiparity",
+   "Long term progesterone use",
    "Nulliparity",
    "Early menopause",
    "Breast feeding"
@@ -7554,7 +7554,7 @@
  {
   "id": "OBS-0473",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which of these protects against ovarian cancer?",
   "options": [
@@ -7570,7 +7570,7 @@
  {
   "id": "OBS-0474",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "hard",
   "question": "Which is the commonest site of cervical cancer?",
   "options": [
@@ -7586,7 +7586,7 @@
  {
   "id": "OBS-0475",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which virus is central to cervical cancer?",
   "options": [
@@ -7602,23 +7602,23 @@
  {
   "id": "OBS-0476",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which screening test is used for cervical cancer?",
   "options": [
    "A urine test",
-   "A cervical smear test",
+   "An ultrasound pelvis",
    "An ultrasound scan of the pelvis",
-   "A blood count"
+   "A cervical smear test"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Cytology or a human papillomavirus test screens the cervix.",
   "topic_tag": "gynaecology"
  },
  {
   "id": "OBS-0477",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which stage of cervical cancer involves the whole pelvis?",
   "options": [
@@ -7634,7 +7634,7 @@
  {
   "id": "OBS-0478",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which is the treatment for microinvasive cervical cancer?",
   "options": [
@@ -7650,7 +7650,7 @@
  {
   "id": "OBS-0479",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "hard",
   "question": "Which is a risk factor for endometrial cancer?",
   "options": [
@@ -7666,12 +7666,12 @@
  {
   "id": "OBS-0480",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which is the treatment of stage I endometrial cancer?",
   "options": [
-   "Radiotherapy alone",
-   "Chemotherapy alone",
+   "Radiotherapy by itself",
+   "Chemotherapy by itself",
    "Hysterectomy with salpingo-oophorectomy",
    "Hormone therapy"
   ],
@@ -7682,7 +7682,7 @@
  {
   "id": "OBS-0481",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Polycystic ovary syndrome is characterised by:",
   "options": [
@@ -7698,7 +7698,7 @@
  {
   "id": "OBS-0482",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which is a typical finding in polycystic ovary syndrome?",
   "options": [
@@ -7714,7 +7714,7 @@
  {
   "id": "OBS-0483",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which drug induces ovulation in polycystic ovary syndrome?",
   "options": [
@@ -7730,12 +7730,12 @@
  {
   "id": "OBS-0484",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "hard",
   "question": "Which is a risk of untreated polycystic ovary syndrome?",
   "options": [
    "Cervical cancer in a young woman",
-   "Ovarian torsion",
+   "Bartholin cyst",
    "Endometrial hyperplasia",
    "Vulval cancer"
   ],
@@ -7746,7 +7746,7 @@
  {
   "id": "OBS-0485",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Endometriosis is defined as:",
   "options": [
@@ -7762,7 +7762,7 @@
  {
   "id": "OBS-0486",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which symptom is typical of endometriosis?",
   "options": [
@@ -7778,11 +7778,11 @@
  {
   "id": "OBS-0487",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which is the best way to diagnose endometriosis?",
   "options": [
-   "Ultrasound alone without biopsy",
+   "Ultrasound without biopsy",
    "A blood count",
    "Laparoscopy with biopsy",
    "A cervical smear"
@@ -7794,7 +7794,7 @@
  {
   "id": "OBS-0488",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which is a classic finding in endometriosis at laparoscopy?",
   "options": [
@@ -7810,11 +7810,11 @@
  {
   "id": "OBS-0489",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "hard",
   "question": "Which is the treatment for a large endometrioma?",
   "options": [
-   "Hormonal suppression alone",
+   "Hormonal suppression by itself",
    "Radiotherapy",
    "Observation with no active treatment",
    "Laparoscopic excision"
@@ -7826,7 +7826,7 @@
  {
   "id": "OBS-0490",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which organism is the commonest cause of pelvic inflammatory disease?",
   "options": [
@@ -7842,13 +7842,13 @@
  {
   "id": "OBS-0491",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which is a complication of pelvic inflammatory disease?",
   "options": [
    "Endometrial cancer",
-   "Ovarian dermoid",
-   "Cervical polyp",
+   "Ovarian dermoid cyst",
+   "Uterine fibroid tumour",
    "Tubal infertility"
   ],
   "answer_index": 3,
@@ -7858,7 +7858,7 @@
  {
   "id": "OBS-0492",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which is a sign of pelvic inflammatory disease?",
   "options": [
@@ -7874,11 +7874,11 @@
  {
   "id": "OBS-0493",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which is the treatment for pelvic inflammatory disease?",
   "options": [
-   "Antifungals alone",
+   "Antifungals by themselves",
    "Surgery in every case",
    "Observation",
    "Broad spectrum antibiotics"
@@ -7890,13 +7890,13 @@
  {
   "id": "OBS-0494",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "hard",
   "question": "Which is a cause of primary infertility?",
   "options": [
    "A recent pregnancy",
-   "A short cycle",
-   "Regular periods",
+   "A short menstrual cycle",
+   "Regular periods every month",
    "Ovulatory failure"
   ],
   "answer_index": 3,
@@ -7906,7 +7906,7 @@
  {
   "id": "OBS-0495",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which test confirms ovulation in a cycle?",
   "options": [
@@ -7922,13 +7922,13 @@
  {
   "id": "OBS-0496",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "medium",
   "question": "Which is the first line treatment for anovulatory infertility?",
   "options": [
    "In vitro fertilisation",
-   "Donor eggs",
-   "Surgery first",
+   "Donor eggs from a sister",
+   "Surgery first in all cases",
    "Clomifene citrate"
   ],
   "answer_index": 3,
@@ -7938,7 +7938,7 @@
  {
   "id": "OBS-0497",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which structure is assessed by a hysterosalpingogram?",
   "options": [
@@ -7954,7 +7954,7 @@
  {
   "id": "OBS-0498",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which is a symptom of the menopause?",
   "options": [
@@ -7970,7 +7970,7 @@
  {
   "id": "OBS-0499",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "hard",
   "question": "Which is a risk of long term hormone replacement therapy?",
   "options": [
@@ -7986,7 +7986,7 @@
  {
   "id": "OBS-0500",
   "subject": "النساء والتوليد",
-  "chapter": "Gynaecology",
+  "chapter": "أمراض النساء",
   "difficulty": "easy",
   "question": "Which of these is a cause of vaginal discharge with a fishy odour?",
   "options": [
