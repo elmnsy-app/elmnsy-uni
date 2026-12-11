@@ -239,6 +239,25 @@ def main():
             if up > by_subject[subj]["up"]:
                 by_subject[subj]["up"] = up
 
+    # ---------- بوابات الجودة: النص والطول بيتقاسوا قبل أي كتابة ----------
+    import qa_gate
+    violations = []
+    for subj, box in by_subject.items():
+        chmap = {}
+        for r in box["rows"]:
+            chmap.setdefault(r["ch"], []).append((r["id"], r["o"], r["a"]))
+        res = qa_gate.run([(r["id"], r["o"], r["a"]) for r in box["rows"]], list(chmap.items()))
+        if res["blocks"]:
+            violations.append((subj, res["blocks"]))
+        if res["length"]:
+            print("   طول %-10s gain %5.1f%%  %s" % (subj[:10], res["length"]["gain"], res["length"]["verdict"]))
+    if violations:
+        print("⛔ البناء موقوف — بوابات النص رفضت: " + " · ".join("%s %d" % (s2, len(bl)) for s2, bl in violations))
+        for subj, bl in violations:
+            for kind, qid, txt in bl[:4]:
+                print("   %-6s %-14s %s" % (kind, qid, txt[:70]))
+        raise SystemExit(1)
+
     if True:
         missing = sorted([x for x in by_subject if not DISPLAY.get(x) and not ARABIC.search(x)])
         if missing:
