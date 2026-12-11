@@ -6,9 +6,9 @@
   "difficulty": "easy",
   "question": "Which of the following best describes Capsule?",
   "options": [
-   "A filamentous appendage that rotates to propel the bacterial cell",
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli",
-   "A molecule of the outer membrane of Gram-negative bacteria made of lipid A, core and a repeating side chain",
+   "A long thread-like structure whose rotation drives the organism through fluid",
+   "A resting dehydrated body that develops within Gram-positive rods and later germinates",
+   "An outer membrane component with three parts: lipid A, a core, and a repeating side chain",
    "A polysaccharide layer outside the cell wall that resists phagocytosis"
   ],
   "answer_index": 3,
@@ -24,8 +24,8 @@
   "options": [
    "The endotoxin of a Gram-negative bacillus released during rapid killing",
    "The polysaccharide coat of a pneumococcus",
-   "The tuft of flagella propelling a vibrio through water",
-   "The heat-resistant spore of a clostridial species in soil"
+   "The single polar flagellum of Vibrio cholerae that drives it through water",
+   "The spore of Clostridium tetani that survives boiling in the soil"
   ],
   "answer_index": 1,
   "explanation": "The polysaccharide coat of a pneumococcus is a classic example of Capsule.",
@@ -39,9 +39,9 @@
   "question": "Which mechanism is central to Capsule?",
   "options": [
    "Lipid A anchors the molecule and acts as the endotoxin that triggers inflammatory mediator release",
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus",
+   "A motor at the base, powered by a proton gradient, spins the filament so the cell swims toward or away",
    "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces",
-   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation"
+   "Starvation triggers the chromosome to be wrapped in dipicolinate and protein, forming a tough core"
   ],
   "answer_index": 2,
   "explanation": "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces. This mechanism underlies Capsule.",
@@ -54,13 +54,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Capsule is INCORRECT?",
   "options": [
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli",
-   "A polysaccharide layer outside the cell wall that resists phagocytosis",
-   "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines",
-   "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces"
+   "The capsule is a layer of lipid A that triggers fever and shock when the cell lyses",
+   "A slimy coat outside the wall that hides the cell from phagocytes and helps it stick to surfaces",
+   "Encapsulated strains are far more dangerous, and their capsular polysaccharide is the antigen in conjugate vaccines",
+   "Its slippery surface prevents the phagocyte from gripping, so the organism is not engulfed"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Endospore. Capsule is defined as a polysaccharide layer outside the cell wall that resists phagocytosis.",
+  "explanation": "Lipid A belongs to the lipopolysaccharide of the Gram-negative outer membrane, not to the capsule; the capsule is a polysaccharide layer outside the cell wall that resists phagocytosis.",
   "topic_tag": "bacterial structure"
  },
  {
@@ -70,10 +70,10 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Capsule?",
   "options": [
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
+   "It survives boiling and chemical disinfection for years, then returns to growth when conditions allow",
    "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines",
    "Its release on cell lysis explains fever and shock in Gram-negative sepsis rather than any exotoxin action",
-   "Motility allows spread through mucus and tissue and is used in laboratory identification"
+   "Movement lets the organism travel through mucus, and the pattern of motility helps identify it"
   ],
   "answer_index": 1,
   "explanation": "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines. Capsule is defined as a polysaccharide layer outside the cell wall that resists phagocytosis.",
@@ -87,9 +87,9 @@
   "question": "Which statement correctly defines Endospore?",
   "options": [
    "A dormant dehydrated structure formed inside certain Gram-positive bacilli",
-   "A polysaccharide layer outside the cell wall that resists phagocytosis",
-   "A molecule of the outer membrane of Gram-negative bacteria made of lipid A, core and a repeating side chain",
-   "A filamentous appendage that rotates to propel the bacterial cell"
+   "An external sugar layer of the envelope that blocks engulfment by neutrophils",
+   "The endotoxin-bearing constituent of the Gram-negative outer membrane, in three regions",
+   "A helical protein filament that spins and gives the cell directed movement"
   ],
   "answer_index": 0,
   "explanation": "Endospore is defined as a dormant dehydrated structure formed inside certain Gram-positive bacilli.",
@@ -102,8 +102,8 @@
   "difficulty": "easy",
   "question": "Which of the following illustrates Endospore?",
   "options": [
-   "The polysaccharide coat of a pneumococcus",
-   "The tuft of flagella propelling a vibrio through water",
+   "The sugar envelope of a pneumococcus that types the organism by its antigen",
+   "The lophotrichous tuft of a pseudomonas swimming in a film of water",
    "The endotoxin of a Gram-negative bacillus released during rapid killing",
    "The heat-resistant spore of a clostridial species in soil"
   ],
@@ -118,10 +118,10 @@
   "difficulty": "medium",
   "question": "Which of the following mechanisms underlies Endospore?",
   "options": [
-   "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces",
+   "Complement is diverted away from the membrane, and adhesion to epithelial cells is strengthened",
    "Lipid A anchors the molecule and acts as the endotoxin that triggers inflammatory mediator release",
    "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation",
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus"
+   "Rotation driven by protons across the membrane moves the cell along a chemical gradient"
   ],
   "answer_index": 2,
   "explanation": "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation. This mechanism underlies Endospore.",
@@ -134,13 +134,13 @@
   "difficulty": "medium",
   "question": "Which statement about Endospore is NOT correct?",
   "options": [
-   "Plasmids spread between unrelated bacteria, which is why resistance traits move faster than the organisms themselves",
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli",
-   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation"
+   "The endospore is a polysaccharide layer outside the cell wall that resists phagocytosis and serves as a vaccine antigen",
+   "Sterilisation by heat or disinfectant fails against it, and it can revive long afterwards",
+   "A highly resistant resting form built inside the rod-shaped Gram-positive cell",
+   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation, so it survives for years"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Plasmid. Endospore is defined as a dormant dehydrated structure formed inside certain Gram-positive bacilli.",
+  "explanation": "That describes the capsule; the endospore is a dormant dehydrated structure formed inside certain Gram-positive bacilli, not a surface polysaccharide layer.",
   "topic_tag": "bacterial structure"
  },
  {
@@ -150,10 +150,10 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Endospore is correct?",
   "options": [
-   "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines",
+   "Loss of the coat greatly reduces virulence, and the polysaccharide serves as a vaccine antigen",
    "Its release on cell lysis explains fever and shock in Gram-negative sepsis rather than any exotoxin action",
    "It resists heat and disinfectants, survives for years and germinates when conditions improve",
-   "Motility allows spread through mucus and tissue and is used in laboratory identification"
+   "It spreads through secretions and tissues, and its movement is a typing feature in the laboratory"
   ],
   "answer_index": 2,
   "explanation": "It resists heat and disinfectants, survives for years and germinates when conditions improve. Endospore is defined as a dormant dehydrated structure formed inside certain Gram-positive bacilli.",
@@ -166,9 +166,9 @@
   "difficulty": "easy",
   "question": "Which of the following is the best description of Flagellum?",
   "options": [
-   "A polysaccharide layer outside the cell wall that resists phagocytosis",
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli",
-   "A molecule of the outer membrane of Gram-negative bacteria made of lipid A, core and a repeating side chain",
+   "A gelatinous envelope of polysaccharide that interferes with opsonisation and phagocytosis",
+   "An inactive dehydrated form produced within bacilli and able to survive for years",
+   "A three-part outer membrane molecule whose lipid portion carries the toxic activity",
    "A filamentous appendage that rotates to propel the bacterial cell"
   ],
   "answer_index": 3,
@@ -184,8 +184,8 @@
   "options": [
    "The endotoxin of a Gram-negative bacillus released during rapid killing",
    "The tuft of flagella propelling a vibrio through water",
-   "The heat-resistant spore of a clostridial species in soil",
-   "The polysaccharide coat of a pneumococcus"
+   "The resistant body of Bacillus anthracis that persists in contaminated soil for decades",
+   "The capsular material of Streptococcus pneumoniae used in the polysaccharide vaccine"
   ],
   "answer_index": 1,
   "explanation": "The tuft of flagella propelling a vibrio through water is a classic example of Flagellum.",
@@ -198,9 +198,9 @@
   "difficulty": "medium",
   "question": "Which of the following mechanisms best accounts for Flagellum?",
   "options": [
-   "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces",
+   "Recognition by antibody and complement is impaired while the cell stays attached to the mucosa",
    "A proton-driven motor turns the filament, producing movement toward or away from a stimulus",
-   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation",
+   "Calcium dipicolinate and small acid-soluble proteins are laid down around the DNA as nutrients fail",
    "Lipid A anchors the molecule and acts as the endotoxin that triggers inflammatory mediator release"
   ],
   "answer_index": 1,
@@ -214,13 +214,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Flagellum is INCORRECT?",
   "options": [
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
-   "A filamentous appendage that rotates to propel the bacterial cell",
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus",
-   "Motility allows spread through mucus and tissue and is used in laboratory identification"
+   "The flagellum is a dormant dehydrated structure that resists heat for years and germinates when conditions improve",
+   "A whip-like organ of locomotion anchored in the cell envelope",
+   "A proton-driven motor turns the filament, producing movement toward or away from a chemical or light stimulus",
+   "Swimming carries the bacterium into tissues, and motility tests separate species in the lab"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Endospore. Flagellum is defined as a filamentous appendage that rotates to propel the bacterial cell.",
+  "explanation": "That describes the endospore; the flagellum is a filamentous appendage that rotates to propel the cell and does not survive as a dormant heat-resistant structure.",
   "topic_tag": "bacterial structure"
  },
  {
@@ -230,8 +230,8 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Flagellum?",
   "options": [
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
-   "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines",
+   "Its resistance explains sterilisation failure, and it germinates when nutrients return",
+   "The coat is what makes encapsulated strains virulent, and it is the target of conjugate vaccine antibody",
    "Its release on cell lysis explains fever and shock in Gram-negative sepsis rather than any exotoxin action",
    "Motility allows spread through mucus and tissue and is used in laboratory identification"
   ],
@@ -246,10 +246,10 @@
   "difficulty": "easy",
   "question": "Which of the following best describes Lipopolysaccharide?",
   "options": [
-   "A polysaccharide layer outside the cell wall that resists phagocytosis",
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli",
+   "A loose mucoid covering that surrounds the wall and impairs complement-mediated killing",
+   "A metabolically silent body that appears inside the bacterial cell when nutrients run out",
    "A molecule of the outer membrane of Gram-negative bacteria made of lipid A, core and a repeating side chain",
-   "A filamentous appendage that rotates to propel the bacterial cell"
+   "An axial filament turned by a motor at its base to move the cell"
   ],
   "answer_index": 2,
   "explanation": "Lipopolysaccharide is defined as a molecule of the outer membrane of Gram-negative bacteria made of lipid A, core and a repeating side chain.",
@@ -262,10 +262,10 @@
   "difficulty": "easy",
   "question": "Which of the following is the best example of Lipopolysaccharide?",
   "options": [
-   "The polysaccharide coat of a pneumococcus",
-   "The tuft of flagella propelling a vibrio through water",
+   "The mucoid layer around Klebsiella that makes its colonies look wet",
+   "The peritrichous coat of a proteus swarming across agar",
    "The endotoxin of a Gram-negative bacillus released during rapid killing",
-   "The heat-resistant spore of a clostridial species in soil"
+   "The spore formed by Clostridium perfringens in cooked meat"
   ],
   "answer_index": 2,
   "explanation": "The endotoxin of a Gram-negative bacillus released during rapid killing is a classic example of Lipopolysaccharide.",
@@ -278,10 +278,10 @@
   "difficulty": "medium",
   "question": "Which mechanism is central to Lipopolysaccharide?",
   "options": [
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus",
+   "The cell directs its movement by reversing the direction of a proton-powered rotor",
    "Lipid A anchors the molecule and acts as the endotoxin that triggers inflammatory mediator release",
-   "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces",
-   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation"
+   "The coat conceals the underlying wall from opsonins and keeps the bacterium bound to host cells",
+   "The DNA is dehydrated and mineralised with calcium dipicolinate inside a protein coat"
   ],
   "answer_index": 1,
   "explanation": "Lipid A anchors the molecule and acts as the endotoxin that triggers inflammatory mediator release. This mechanism underlies Lipopolysaccharide.",
@@ -294,13 +294,13 @@
   "difficulty": "medium",
   "question": "Which statement about Lipopolysaccharide is NOT correct?",
   "options": [
-   "It carries accessory genes that are not needed for growth but may confer resistance or virulence",
-   "A molecule of the outer membrane of Gram-negative bacteria made of lipid A, core and a repeating side chain",
+   "The lipopolysaccharide is a small circular DNA molecule that replicates independently and carries resistance genes",
+   "A molecule of the outer membrane of Gram-negative bacteria made of lipid A, a core polysaccharide and a repeating side chain",
    "Its release on cell lysis explains fever and shock in Gram-negative sepsis rather than any exotoxin action",
    "Lipid A anchors the molecule and acts as the endotoxin that triggers inflammatory mediator release"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Plasmid. Lipopolysaccharide is defined as a molecule of the outer membrane of Gram-negative bacteria made of lipid A, core and a repeating side chain.",
+  "explanation": "That describes a plasmid; the lipopolysaccharide is a molecule of the outer membrane built from lipid A, core and a repeating side chain, and it carries no genes.",
   "topic_tag": "bacterial structure"
  },
  {
@@ -310,9 +310,9 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Lipopolysaccharide is correct?",
   "options": [
-   "Motility allows spread through mucus and tissue and is used in laboratory identification",
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
-   "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines",
+   "The ability to move aids invasion, and the way it moves is used to classify the organism",
+   "It withstands the usual sterilising methods and remains viable for long periods before germinating",
+   "Virulence depends on the coat, and antibody against its polysaccharide protects after conjugate vaccination",
    "Its release on cell lysis explains fever and shock in Gram-negative sepsis rather than any exotoxin action"
   ],
   "answer_index": 3,
@@ -327,9 +327,9 @@
   "question": "Which statement correctly defines Nucleoid?",
   "options": [
    "The single circular chromosome of a bacterium, not enclosed in a nuclear membrane",
-   "A filamentous appendage that rotates to propel the bacterial cell",
-   "A polysaccharide layer outside the cell wall that resists phagocytosis",
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli"
+   "A long thread-like structure whose rotation drives the organism through fluid",
+   "A slimy coat outside the wall that hides the cell from phagocytes and helps it stick to surfaces",
+   "A resting dehydrated body that develops within Gram-positive rods and later germinates"
   ],
   "answer_index": 0,
   "explanation": "Nucleoid is defined as the single circular chromosome of a bacterium, not enclosed in a nuclear membrane.",
@@ -342,10 +342,10 @@
   "difficulty": "easy",
   "question": "Which of the following illustrates Nucleoid?",
   "options": [
-   "The polysaccharide coat of a pneumococcus",
-   "The heat-resistant spore of a clostridial species in soil",
+   "The thick sugar covering of the pneumococcus that the quellung reaction swells",
+   "The refractile body of a Bacillus species that survives failed autoclaving",
    "The coiled chromosome of a bacterium dividing without a nucleus",
-   "The tuft of flagella propelling a vibrio through water"
+   "The polar filament of a pseudomonad that gives it darting movement"
   ],
   "answer_index": 2,
   "explanation": "The coiled chromosome of a bacterium dividing without a nucleus is a classic example of Nucleoid.",
@@ -358,9 +358,9 @@
   "difficulty": "medium",
   "question": "Which of the following mechanisms underlies Nucleoid?",
   "options": [
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus",
-   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation",
-   "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces",
+   "Protons passing through a basal motor rotate the filament, steering the cell toward attractants",
+   "A proteinaceous cortex and dipicolinate surround the chromosome when growth stops",
+   "Its slippery surface prevents the phagocyte from gripping, so the organism is not engulfed",
    "The DNA is supercoiled and attached to the membrane so it can be segregated during division"
   ],
   "answer_index": 3,
@@ -375,12 +375,12 @@
   "question": "Which of the following statements about Nucleoid is INCORRECT?",
   "options": [
    "Its organisation without a nuclear envelope is the structural feature that separates prokaryotes from eukaryotes",
-   "Adhesive tips bind specific host cell receptors, while a specialised pilus forms the conjugation channel",
+   "The nucleoid is a cross-linked polymer of sugar chains that forms the rigid framework of the bacterial wall",
    "The DNA is supercoiled and attached to the membrane so it can be segregated during division",
-   "The single circular chromosome of a bacterium, not enclosed in a nuclear membrane"
+   "The coiled chromosome lying free in the cytoplasm without a nuclear envelope"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Pili. Nucleoid is defined as the single circular chromosome of a bacterium, not enclosed in a nuclear membrane.",
+  "explanation": "That describes peptidoglycan; the nucleoid is the single circular chromosome of the bacterium, not enclosed in a nuclear membrane.",
   "topic_tag": "bacterial structure"
  },
  {
@@ -390,9 +390,9 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Nucleoid?",
   "options": [
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
-   "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines",
-   "Motility allows spread through mucus and tissue and is used in laboratory identification",
+   "It survives boiling and chemical disinfection for years, then returns to growth when conditions allow",
+   "Encapsulated strains are far more dangerous, and their capsular polysaccharide is the antigen in conjugate vaccines",
+   "Movement lets the organism travel through mucus, and the pattern of motility helps identify it",
    "Its organisation without a nuclear envelope is the structural feature that separates prokaryotes from eukaryotes"
   ],
   "answer_index": 3,
@@ -406,10 +406,10 @@
   "difficulty": "easy",
   "question": "Which of the following is the best description of Peptidoglycan?",
   "options": [
-   "A polysaccharide layer outside the cell wall that resists phagocytosis",
-   "A filamentous appendage that rotates to propel the bacterial cell",
+   "An external sugar layer of the envelope that blocks engulfment by neutrophils",
+   "A helical protein filament that spins and gives the cell directed movement",
    "A cross-linked polymer of sugar chains that forms the rigid framework of the bacterial wall",
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli"
+   "A highly resistant resting form built inside the rod-shaped Gram-positive cell"
   ],
   "answer_index": 2,
   "explanation": "Peptidoglycan is defined as a cross-linked polymer of sugar chains that forms the rigid framework of the bacterial wall.",
@@ -422,10 +422,10 @@
   "difficulty": "easy",
   "question": "Which of the following is a classic example of Peptidoglycan?",
   "options": [
-   "The polysaccharide coat of a pneumococcus",
+   "The sugar envelope of a pneumococcus that types the organism by its antigen",
    "The thick wall of a Gram-positive coccus",
-   "The heat-resistant spore of a clostridial species in soil",
-   "The tuft of flagella propelling a vibrio through water"
+   "The spore of Clostridium tetani that survives boiling in the soil",
+   "The single polar flagellum of Vibrio cholerae that drives it through water"
   ],
   "answer_index": 1,
   "explanation": "The thick wall of a Gram-positive coccus is a classic example of Peptidoglycan.",
@@ -439,9 +439,9 @@
   "question": "Which of the following mechanisms best accounts for Peptidoglycan?",
   "options": [
    "Transpeptidase enzymes join peptide side chains between glycan strands to build a continuous mesh",
-   "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces",
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus",
-   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation"
+   "Complement is diverted away from the membrane, and adhesion to epithelial cells is strengthened",
+   "A motor at the base, powered by a proton gradient, spins the filament so the cell swims toward or away",
+   "Starvation triggers the chromosome to be wrapped in dipicolinate and protein, forming a tough core"
   ],
   "answer_index": 0,
   "explanation": "Transpeptidase enzymes join peptide side chains between glycan strands to build a continuous mesh. This mechanism underlies Peptidoglycan.",
@@ -454,13 +454,13 @@
   "difficulty": "medium",
   "question": "Which statement about Peptidoglycan is NOT correct?",
   "options": [
-   "A cross-linked polymer of sugar chains that forms the rigid framework of the bacterial wall",
-   "Its unique chemistry provides the target for beta-lactam antibiotics and the basis of the Gram stain reaction",
+   "The meshwork of glycan strands joined by peptide bridges that gives the wall its strength",
    "Transpeptidase enzymes join peptide side chains between glycan strands to build a continuous mesh",
-   "Motility allows spread through mucus and tissue and is used in laboratory identification"
+   "Its unique chemistry provides the target for beta-lactam antibiotics and the basis of the Gram stain reaction",
+   "Peptidoglycan is a hair-like surface structure that mediates attachment and genetic exchange"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Flagellum. Peptidoglycan is defined as a cross-linked polymer of sugar chains that forms the rigid framework of the bacterial wall.",
+  "explanation": "That describes pili; peptidoglycan is a cross-linked polymer of sugar chains that forms the rigid framework of the wall.",
   "topic_tag": "bacterial structure"
  },
  {
@@ -471,9 +471,9 @@
   "question": "Which of the following statements about the importance of Peptidoglycan is correct?",
   "options": [
    "Its unique chemistry provides the target for beta-lactam antibiotics and the basis of the Gram stain reaction",
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
-   "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines",
-   "Motility allows spread through mucus and tissue and is used in laboratory identification"
+   "Sterilisation by heat or disinfectant fails against it, and it can revive long afterwards",
+   "Loss of the coat greatly reduces virulence, and the polysaccharide serves as a vaccine antigen",
+   "It spreads through secretions and tissues, and its movement is a typing feature in the laboratory"
   ],
   "answer_index": 0,
   "explanation": "Its unique chemistry provides the target for beta-lactam antibiotics and the basis of the Gram stain reaction. Peptidoglycan is defined as a cross-linked polymer of sugar chains that forms the rigid framework of the bacterial wall.",
@@ -486,10 +486,10 @@
   "difficulty": "easy",
   "question": "Which of the following best describes Pili?",
   "options": [
-   "A polysaccharide layer outside the cell wall that resists phagocytosis",
-   "A filamentous appendage that rotates to propel the bacterial cell",
+   "A gelatinous envelope of polysaccharide that interferes with opsonisation and phagocytosis",
+   "A whip-like organ of locomotion anchored in the cell envelope",
    "Hair-like surface structures that mediate attachment and, in some species, genetic exchange",
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli"
+   "An inactive dehydrated form produced within bacilli and able to survive for years"
   ],
   "answer_index": 2,
   "explanation": "Pili is defined as hair-like surface structures that mediate attachment and, in some species, genetic exchange.",
@@ -502,10 +502,10 @@
   "difficulty": "easy",
   "question": "Which of the following is the best example of Pili?",
   "options": [
-   "The tuft of flagella propelling a vibrio through water",
+   "The lophotrichous tuft of a pseudomonas swimming in a film of water",
    "The pili that let gonococci attach to urethral cells",
-   "The heat-resistant spore of a clostridial species in soil",
-   "The polysaccharide coat of a pneumococcus"
+   "The resistant body of Bacillus anthracis that persists in contaminated soil for decades",
+   "The capsular material of Streptococcus pneumoniae used in the polysaccharide vaccine"
   ],
   "answer_index": 1,
   "explanation": "The pili that let gonococci attach to urethral cells is a classic example of Pili.",
@@ -518,9 +518,9 @@
   "difficulty": "medium",
   "question": "Which mechanism is central to Pili?",
   "options": [
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus",
-   "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces",
-   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation",
+   "Rotation driven by protons across the membrane moves the cell along a chemical gradient",
+   "Recognition by antibody and complement is impaired while the cell stays attached to the mucosa",
+   "Calcium dipicolinate and small acid-soluble proteins are laid down around the DNA as nutrients fail",
    "Adhesive tips bind specific host cell receptors, while a specialised pilus forms the conjugation channel"
   ],
   "answer_index": 3,
@@ -534,13 +534,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Pili is INCORRECT?",
   "options": [
+   "Short thread-like projections used for adhesion and, in some organisms, for conjugation",
    "Attachment is the first step of colonisation, so blocking pili prevents infection at mucosal surfaces",
-   "Adhesive tips bind specific host cell receptors, while a specialised pilus forms the conjugation channel",
-   "Transpeptidase enzymes join peptide side chains between glycan strands to build a continuous mesh",
-   "Hair-like surface structures that mediate attachment and, in some species, genetic exchange"
+   "Pili are channel proteins of the outer membrane through which small hydrophilic molecules diffuse passively",
+   "Adhesive tips bind specific host cell receptors, while a specialised pilus forms the conjugation channel between the two cells"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Peptidoglycan. Pili is defined as hair-like surface structures that mediate attachment and, in some species, genetic exchange.",
+  "explanation": "That describes a porin; pili are hair-like surface structures that mediate attachment and, in some species, genetic exchange.",
   "topic_tag": "bacterial structure"
  },
  {
@@ -550,10 +550,10 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Pili?",
   "options": [
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
+   "Its resistance explains sterilisation failure, and it germinates when nutrients return",
    "Attachment is the first step of colonisation, so blocking pili prevents infection at mucosal surfaces",
-   "Motility allows spread through mucus and tissue and is used in laboratory identification",
-   "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines"
+   "Swimming carries the bacterium into tissues, and motility tests separate species in the lab",
+   "The coat is what makes encapsulated strains virulent, and it is the target of conjugate vaccine antibody"
   ],
   "answer_index": 1,
   "explanation": "Attachment is the first step of colonisation, so blocking pili prevents infection at mucosal surfaces. Pili is defined as hair-like surface structures that mediate attachment and, in some species, genetic exchange.",
@@ -567,9 +567,9 @@
   "question": "Which statement correctly defines Plasmid?",
   "options": [
    "A small circular DNA molecule replicating independently of the chromosome",
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli",
-   "A polysaccharide layer outside the cell wall that resists phagocytosis",
-   "A filamentous appendage that rotates to propel the bacterial cell"
+   "A metabolically silent body that appears inside the bacterial cell when nutrients run out",
+   "A loose mucoid covering that surrounds the wall and impairs complement-mediated killing",
+   "An axial filament turned by a motor at its base to move the cell"
   ],
   "answer_index": 0,
   "explanation": "Plasmid is defined as a small circular DNA molecule replicating independently of the chromosome.",
@@ -583,9 +583,9 @@
   "question": "Which of the following illustrates Plasmid?",
   "options": [
    "A resistance plasmid transferred between bowel organisms",
-   "The polysaccharide coat of a pneumococcus",
-   "The tuft of flagella propelling a vibrio through water",
-   "The heat-resistant spore of a clostridial species in soil"
+   "The mucoid layer around Klebsiella that makes its colonies look wet",
+   "The peritrichous coat of a proteus swarming across agar",
+   "The spore formed by Clostridium perfringens in cooked meat"
   ],
   "answer_index": 0,
   "explanation": "A resistance plasmid transferred between bowel organisms is a classic example of Plasmid.",
@@ -598,9 +598,9 @@
   "difficulty": "medium",
   "question": "Which of the following mechanisms underlies Plasmid?",
   "options": [
-   "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces",
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus",
-   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation",
+   "The coat conceals the underlying wall from opsonins and keeps the bacterium bound to host cells",
+   "The cell directs its movement by reversing the direction of a proton-powered rotor",
+   "The DNA is dehydrated and mineralised with calcium dipicolinate inside a protein coat",
    "It carries accessory genes that are not needed for growth but may confer resistance or virulence"
   ],
   "answer_index": 3,
@@ -615,12 +615,12 @@
   "question": "Which statement about Plasmid is NOT correct?",
   "options": [
    "It carries accessory genes that are not needed for growth but may confer resistance or virulence",
-   "Its release on cell lysis explains fever and shock in Gram-negative sepsis rather than any exotoxin action",
-   "A small circular DNA molecule replicating independently of the chromosome",
-   "Plasmids spread between unrelated bacteria, which is why resistance traits move faster than the organisms themselves"
+   "The plasmid is a polymer of the Gram-positive wall anchored in peptidoglycan that provokes a specific antibody response",
+   "Plasmids spread between unrelated bacteria, which is why resistance traits move faster than the organisms that carry them",
+   "An extrachromosomal DNA circle that replicates on its own"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Lipopolysaccharide. Plasmid is defined as a small circular DNA molecule replicating independently of the chromosome.",
+  "explanation": "That describes teichoic acid; the plasmid is a small circular DNA molecule replicating independently of the chromosome.",
   "topic_tag": "bacterial structure"
  },
  {
@@ -630,10 +630,10 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Plasmid is correct?",
   "options": [
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
-   "Motility allows spread through mucus and tissue and is used in laboratory identification",
+   "It withstands the usual sterilising methods and remains viable for long periods before germinating",
+   "The ability to move aids invasion, and the way it moves is used to classify the organism",
    "Plasmids spread between unrelated bacteria, which is why resistance traits move faster than the organisms themselves",
-   "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines"
+   "Virulence depends on the coat, and antibody against its polysaccharide protects after conjugate vaccination"
   ],
   "answer_index": 2,
   "explanation": "Plasmids spread between unrelated bacteria, which is why resistance traits move faster than the organisms themselves. Plasmid is defined as a small circular DNA molecule replicating independently of the chromosome.",
@@ -646,9 +646,9 @@
   "difficulty": "easy",
   "question": "Which of the following is the best description of Porin?",
   "options": [
-   "A polysaccharide layer outside the cell wall that resists phagocytosis",
-   "A filamentous appendage that rotates to propel the bacterial cell",
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli",
+   "A slimy coat outside the wall that hides the cell from phagocytes and helps it stick to surfaces",
+   "A long thread-like structure whose rotation drives the organism through fluid",
+   "A resting dehydrated body that develops within Gram-positive rods and later germinates",
    "A channel protein in the outer membrane of Gram-negative bacteria"
   ],
   "answer_index": 3,
@@ -663,9 +663,9 @@
   "question": "Which of the following is a classic example of Porin?",
   "options": [
    "An outer membrane channel allowing a beta-lactam to enter a bacillus",
-   "The tuft of flagella propelling a vibrio through water",
-   "The polysaccharide coat of a pneumococcus",
-   "The heat-resistant spore of a clostridial species in soil"
+   "The polar filament of a pseudomonad that gives it darting movement",
+   "The thick sugar covering of the pneumococcus that the quellung reaction swells",
+   "The refractile body of a Bacillus species that survives failed autoclaving"
   ],
   "answer_index": 0,
   "explanation": "An outer membrane channel allowing a beta-lactam to enter a bacillus is a classic example of Porin.",
@@ -678,10 +678,10 @@
   "difficulty": "medium",
   "question": "Which of the following mechanisms best accounts for Porin?",
   "options": [
-   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation",
-   "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces",
+   "A proteinaceous cortex and dipicolinate surround the chromosome when growth stops",
+   "Its slippery surface prevents the phagocyte from gripping, so the organism is not engulfed",
    "The pore permits passive diffusion of small hydrophilic molecules across the outer membrane",
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus"
+   "Protons passing through a basal motor rotate the filament, steering the cell toward attractants"
   ],
   "answer_index": 2,
   "explanation": "The pore permits passive diffusion of small hydrophilic molecules across the outer membrane. This mechanism underlies Porin.",
@@ -695,12 +695,12 @@
   "question": "Which of the following statements about Porin is INCORRECT?",
   "options": [
    "The pore permits passive diffusion of small hydrophilic molecules across the outer membrane",
-   "Hair-like surface structures that mediate attachment and, in some species, genetic exchange",
-   "A channel protein in the outer membrane of Gram-negative bacteria",
-   "Loss of porins reduces the entry of hydrophilic drugs, which contributes to antibiotic resistance"
+   "Porins are surface structures that rotate like a propeller to drive the cell toward a stimulus",
+   "Loss of porins reduces the entry of hydrophilic drugs, which contributes to antibiotic resistance",
+   "A pore-forming protein of the outer membrane that admits small hydrophilic solutes"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Pili. Porin is defined as a channel protein in the outer membrane of Gram-negative bacteria.",
+  "explanation": "That describes a flagellum; a porin is a channel protein of the Gram-negative outer membrane that lets small hydrophilic molecules diffuse passively.",
   "topic_tag": "bacterial structure"
  },
  {
@@ -710,10 +710,10 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Porin?",
   "options": [
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
-   "Motility allows spread through mucus and tissue and is used in laboratory identification",
+   "It survives boiling and chemical disinfection for years, then returns to growth when conditions allow",
+   "Movement lets the organism travel through mucus, and the pattern of motility helps identify it",
    "Loss of porins reduces the entry of hydrophilic drugs, which contributes to antibiotic resistance",
-   "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines"
+   "Encapsulated strains are far more dangerous, and their capsular polysaccharide is the antigen in conjugate vaccines"
   ],
   "answer_index": 2,
   "explanation": "Loss of porins reduces the entry of hydrophilic drugs, which contributes to antibiotic resistance. Porin is defined as a channel protein in the outer membrane of Gram-negative bacteria.",
@@ -727,9 +727,9 @@
   "question": "Which of the following best describes Teichoic acid?",
   "options": [
    "A polymer of the Gram-positive cell wall anchored in peptidoglycan",
-   "A filamentous appendage that rotates to propel the bacterial cell",
-   "A polysaccharide layer outside the cell wall that resists phagocytosis",
-   "A dormant dehydrated structure formed inside certain Gram-positive bacilli"
+   "A helical protein filament that spins and gives the cell directed movement",
+   "An external sugar layer of the envelope that blocks engulfment by neutrophils",
+   "A highly resistant resting form built inside the rod-shaped Gram-positive cell"
   ],
   "answer_index": 0,
   "explanation": "Teichoic acid is defined as a polymer of the Gram-positive cell wall anchored in peptidoglycan.",
@@ -742,9 +742,9 @@
   "difficulty": "easy",
   "question": "Which of the following is the best example of Teichoic acid?",
   "options": [
-   "The polysaccharide coat of a pneumococcus",
-   "The heat-resistant spore of a clostridial species in soil",
-   "The tuft of flagella propelling a vibrio through water",
+   "The sugar envelope of a pneumococcus that types the organism by its antigen",
+   "The spore of Clostridium tetani that survives boiling in the soil",
+   "The single polar flagellum of Vibrio cholerae that drives it through water",
    "The wall polymer of a staphylococcus detected by antibodies"
   ],
   "answer_index": 3,
@@ -758,10 +758,10 @@
   "difficulty": "medium",
   "question": "Which mechanism is central to Teichoic acid?",
   "options": [
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus",
+   "A motor at the base, powered by a proton gradient, spins the filament so the cell swims toward or away",
    "Its negative charge binds cations and its antigenicity provokes a specific antibody response",
-   "The hydrophilic coat blocks recognition and engulfment by phagocytes and adheres the cell to surfaces",
-   "The cell packages its chromosome in a tough coat of calcium dipicolinate and protein during starvation"
+   "Complement is diverted away from the membrane, and adhesion to epithelial cells is strengthened",
+   "Starvation triggers the chromosome to be wrapped in dipicolinate and protein, forming a tough core"
   ],
   "answer_index": 1,
   "explanation": "Its negative charge binds cations and its antigenicity provokes a specific antibody response. This mechanism underlies Teichoic acid.",
@@ -774,13 +774,13 @@
   "difficulty": "medium",
   "question": "Which statement about Teichoic acid is NOT correct?",
   "options": [
-   "Its negative charge binds cations and its antigenicity provokes a specific antibody response",
+   "A wall-attached polymer of Gram-positive organisms that carries a negative charge",
    "It is a surface antigen used in typing and a target of innate immune recognition",
-   "A proton-driven motor turns the filament, producing movement toward or away from a stimulus",
-   "A polymer of the Gram-positive cell wall anchored in peptidoglycan"
+   "Teichoic acid is a molecule of the outer membrane of Gram-negative bacteria made of lipid A, core and a repeating side chain",
+   "Its negative charge binds cations and its antigenicity provokes a specific antibody response in the host"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Flagellum. Teichoic acid is defined as a polymer of the Gram-positive cell wall anchored in peptidoglycan.",
+  "explanation": "That describes the lipopolysaccharide of the Gram-negative outer membrane; teichoic acid is a polymer of the Gram-positive cell wall anchored in peptidoglycan.",
   "topic_tag": "bacterial structure"
  },
  {
@@ -790,9 +790,9 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Teichoic acid is correct?",
   "options": [
-   "It resists heat and disinfectants, survives for years and germinates when conditions improve",
-   "It is the main virulence factor of encapsulated organisms and the antigen used in conjugate vaccines",
-   "Motility allows spread through mucus and tissue and is used in laboratory identification",
+   "Sterilisation by heat or disinfectant fails against it, and it can revive long afterwards",
+   "Loss of the coat greatly reduces virulence, and the polysaccharide serves as a vaccine antigen",
+   "It spreads through secretions and tissues, and its movement is a typing feature in the laboratory",
    "It is a surface antigen used in typing and a target of innate immune recognition"
   ],
   "answer_index": 3,
@@ -854,13 +854,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Adhesin is INCORRECT?",
   "options": [
-   "A surface molecule that binds the organism to a host cell receptor",
-   "Transfer of DNA between bacteria through direct cell-to-cell contact",
    "Without adhesion an organism is swept away by mucus and urine, so it cannot establish infection",
-   "Specific molecular interaction anchors the bacterium against mechanical clearance"
+   "Adhesins are toxins that are released into the bloodstream and kill phagocytes",
+   "A surface molecule that binds the organism to a host cell receptor",
+   "A fimbrial protein that binds a urinary epithelial receptor"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Conjugation. Adhesin is defined as a surface molecule that binds the organism to a host cell receptor.",
+  "explanation": "Adhesins are surface molecules that bind host cell receptors; they are not secreted toxins and do not kill phagocytes.",
   "topic_tag": "bacterial virulence"
  },
  {
@@ -935,12 +935,12 @@
   "question": "Which statement about Beta-lactamase is NOT correct?",
   "options": [
    "Its production is the commonest mechanism of resistance to this antibiotic family and is often plasmid-borne",
-   "A protein toxin secreted by living bacteria with a specific target in the host",
+   "Beta-lactamase binds the penicillin molecule and blocks its entry through the outer membrane porins",
    "An enzyme that hydrolyses the beta-lactam ring of penicillin-type antibiotics",
-   "Cleavage of the ring removes the active structure before it can reach the wall-building enzymes"
+   "An enzyme destroying penicillin in a resistant staphylococcus"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Exotoxin. Beta-lactamase is defined as an enzyme that hydrolyses the beta-lactam ring of penicillin-type antibiotics.",
+  "explanation": "Beta-lactamase is an enzyme that hydrolyses the beta-lactam ring; blocking entry through porins is a separate resistance mechanism.",
   "topic_tag": "bacterial genetics"
  },
  {
@@ -1014,13 +1014,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Conjugation is INCORRECT?",
   "options": [
-   "A pilus brings donor and recipient together and a single DNA strand passes through the pore",
    "It is the main route by which resistance plasmids spread through a bacterial population",
-   "It accounts for toxigenicity appearing in strains that would otherwise cause no disease",
-   "Transfer of DNA between bacteria through direct cell-to-cell contact"
+   "Transfer of DNA between bacteria through direct cell-to-cell contact",
+   "Conjugation requires a bacteriophage to carry the DNA from one bacterial cell to the next",
+   "A resistance plasmid moving between two bowel organisms"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Lysogenic conversion. Conjugation is defined as transfer of DNA between bacteria through direct cell-to-cell contact.",
+  "explanation": "That describes transduction; conjugation needs direct cell-to-cell contact, and no phage is involved.",
   "topic_tag": "bacterial genetics"
  },
  {
@@ -1094,13 +1094,13 @@
   "difficulty": "medium",
   "question": "Which statement about Endotoxin is NOT correct?",
   "options": [
-   "Lipid A activates macrophage receptors and triggers release of cytokines and vasoactive mediators",
    "Its effects are general rather than specific, so fever and circulatory collapse follow rather than a localised lesion",
    "The lipopolysaccharide component of the Gram-negative outer membrane that provokes inflammation",
-   "It allows a harmless strain to acquire virulence or resistance genes from dead neighbours"
+   "The mediator of shock during a Gram-negative bloodstream infection",
+   "Endotoxin is a heat-labile protein that is secreted by living Gram-positive cocci"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Transformation. Endotoxin is defined as the lipopolysaccharide component of the Gram-negative outer membrane that provokes inflammation.",
+  "explanation": "Endotoxin is the heat-stable lipopolysaccharide of the Gram-negative outer membrane, not a secreted protein, and it comes from Gram-negative organisms.",
   "topic_tag": "bacterial virulence"
  },
  {
@@ -1174,13 +1174,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Exotoxin is INCORRECT?",
   "options": [
-   "A protein toxin secreted by living bacteria with a specific target in the host",
    "Its specificity explains the discrete clinical effects of each toxigenic disease, unlike the general effects of endotoxin",
-   "The toxin binds a specific receptor and alters a defined cell function through an enzymatic action",
-   "Accumulated autoinducers bind regulators that switch on genes once a threshold density is reached"
+   "A protein toxin secreted by living bacteria with a specific target in the host",
+   "A neurotoxin blocking transmitter release at a nerve terminal",
+   "Exotoxins are heat-stable lipopolysaccharides released only when the bacterial cell lyses"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Quorum sensing. Exotoxin is defined as a protein toxin secreted by living bacteria with a specific target in the host.",
+  "explanation": "Exotoxins are heat-labile proteins secreted by living bacteria; the lipopolysaccharide released on lysis is endotoxin.",
   "topic_tag": "bacterial virulence"
  },
  {
@@ -1254,13 +1254,13 @@
   "difficulty": "medium",
   "question": "Which statement about Lysogenic conversion is NOT correct?",
   "options": [
+   "Acquisition of new properties when a temperate phage integrates into the bacterial chromosome",
    "It accounts for toxigenicity appearing in strains that would otherwise cause no disease",
-   "Prophage genes are expressed along with the host genes and alter its phenotype",
-   "Specific molecular interaction anchors the bacterium against mechanical clearance",
-   "Acquisition of new properties when a temperate phage integrates into the bacterial chromosome"
+   "Lysogenic conversion is the uptake of naked DNA from the environment by a competent cell",
+   "A harmless bacillus becoming toxigenic after phage integration"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Adhesin. Lysogenic conversion is defined as acquisition of new properties when a temperate phage integrates into the bacterial chromosome.",
+  "explanation": "That describes transformation; lysogenic conversion needs a temperate phage to integrate its DNA into the chromosome.",
   "topic_tag": "bacterial genetics"
  },
  {
@@ -1334,13 +1334,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Quorum sensing is INCORRECT?",
   "options": [
-   "Accumulated autoinducers bind regulators that switch on genes once a threshold density is reached",
-   "Its specificity explains the discrete clinical effects of each toxigenic disease, unlike the general effects of endotoxin",
+   "It coordinates virulence and biofilm formation only when numbers are sufficient to overwhelm defences",
+   "Quorum sensing depends on a phage packaging host DNA and injecting it into another cell",
    "Regulation of gene expression in response to population density through secreted signals",
-   "It coordinates virulence and biofilm formation only when numbers are sufficient to overwhelm defences"
+   "Bacteria turning on toxin production once their density is high"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Exotoxin. Quorum sensing is defined as regulation of gene expression in response to population density through secreted signals.",
+  "explanation": "That describes transduction; quorum sensing is regulation by secreted signals that report the population density.",
   "topic_tag": "bacterial genetics"
  },
  {
@@ -1414,13 +1414,13 @@
   "difficulty": "medium",
   "question": "Which statement about Transduction is NOT correct?",
   "options": [
-   "A phage packages host DNA instead of its own and injects it into the next cell it infects",
    "It explains the appearance of toxin genes in strains that lack them, as with diphtheria toxin",
-   "It coordinates virulence and biofilm formation only when numbers are sufficient to overwhelm defences",
+   "A toxin gene carried into a harmless strain by a phage",
+   "Transduction is the transfer of DNA through direct contact between a donor and a recipient cell",
    "Transfer of bacterial DNA by a bacteriophage"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Quorum sensing. Transduction is defined as transfer of bacterial DNA by a bacteriophage.",
+  "explanation": "That describes conjugation; transduction is bacterial DNA transfer mediated by a bacteriophage.",
   "topic_tag": "bacterial genetics"
  },
  {
@@ -1494,13 +1494,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Transformation is INCORRECT?",
   "options": [
+   "It allows a harmless strain to acquire virulence or resistance genes from dead neighbours",
+   "Transformation needs a pilus to bring the donor and the recipient into direct contact",
    "Uptake of free DNA from the environment by a competent bacterium",
-   "Its effects are general rather than specific, so fever and circulatory collapse follow rather than a localised lesion",
-   "Competence proteins bind and transport extracellular DNA, which may then recombine into the chromosome",
-   "It allows a harmless strain to acquire virulence or resistance genes from dead neighbours"
+   "A pneumococcus acquiring a capsule gene from the medium"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Endotoxin. Transformation is defined as uptake of free DNA from the environment by a competent bacterium.",
+  "explanation": "That describes conjugation; transformation is the uptake of free DNA by a competent cell.",
   "topic_tag": "bacterial genetics"
  },
  {
@@ -1574,13 +1574,13 @@
   "difficulty": "medium",
   "question": "Which statement about Transposon is NOT correct?",
   "options": [
-   "The element encodes its own transposase, which cuts and inserts the segment at a new target site",
-   "Without adhesion an organism is swept away by mucus and urine, so it cannot establish infection",
    "Its movement can disrupt genes or carry resistance determinants between chromosome and plasmid",
-   "A mobile DNA segment that can move from one site in the genome to another"
+   "A transposon is a small circular molecule that replicates independently of the chromosome",
+   "A mobile DNA segment that can move from one site in the genome to another",
+   "A resistance gene jumping from a plasmid to the chromosome"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Adhesin. Transposon is defined as a mobile DNA segment that can move from one site in the genome to another.",
+  "explanation": "That describes a plasmid; a transposon is a segment that moves within the genome and encodes its own transposase.",
   "topic_tag": "bacterial genetics"
  },
  {
@@ -1654,13 +1654,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Bacillus anthracis is INCORRECT?",
   "options": [
-   "The toxin combines an entry component with factors that raise cyclic AMP and cause oedema",
-   "Intrinsic low permeability and acquired resistance allow it to persist where other organisms are killed",
+   "Spores persist in soil for years, so animal exposure rather than person-to-person spread drives human disease",
+   "Bacillus anthracis is a non-spore-forming coccus that spreads readily from person to person",
    "A Gram-positive spore-forming bacillus with a polypeptide capsule and a tripartite toxin",
-   "Spores persist in soil for years, so animal exposure rather than person-to-person spread drives human disease"
+   "A box-car shaped bacillus from a hide worker skin lesion"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Enterococcus. Bacillus anthracis is defined as a Gram-positive spore-forming bacillus with a polypeptide capsule and a tripartite toxin.",
+  "explanation": "Bacillus anthracis is a spore-forming bacillus, not a coccus, and person-to-person spread is not what drives human disease; animal exposure does.",
   "topic_tag": "gram positive"
  },
  {
@@ -1734,13 +1734,13 @@
   "difficulty": "medium",
   "question": "Which statement about Clostridium difficile is NOT correct?",
   "options": [
-   "Toxins glucosylate small GTPases, disrupting the cytoskeleton and opening tight junctions",
-   "An anaerobic spore-forming bacillus whose toxins damage the colonic mucosa after antibiotic disruption of flora",
    "The disease follows loss of competing flora rather than acquisition alone, which is why antibiotic exposure is the trigger",
-   "Intracellular spread hides it from antibody, so control depends on cell-mediated immunity"
+   "An anaerobic spore-forming bacillus whose toxins damage the colonic mucosa after antibiotic disruption of flora",
+   "A spore former overgrowing after broad antibiotic use",
+   "Clostridium difficile spreads through the bloodstream and forms abscesses in the liver and the lung"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Listeria monocytogenes. Clostridium difficile is defined as an anaerobic spore-forming bacillus whose toxins damage the colonic mucosa after antibiotic disruption of flora.",
+  "explanation": "The disease stays in the colon after disruption of the flora; the organism does not spread through the blood to form abscesses.",
   "topic_tag": "gram positive"
  },
  {
@@ -1814,13 +1814,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Clostridium perfringens is INCORRECT?",
   "options": [
-   "The alpha toxin splits membrane phospholipid, causing cell lysis, oedema and myonecrosis",
-   "Its immune sequelae arise from antibody cross-reaction with heart and kidney rather than from direct invasion",
    "Rapid gas and toxin production outrun host defences, which is why the infection spreads so quickly through muscle",
-   "An anaerobic spore-forming bacillus that produces lecithinase and gas in tissue"
+   "Its toxin blocks inhibitory transmitter release, so the disease is a spastic paralysis",
+   "An anaerobic spore-forming bacillus that produces lecithinase and gas in tissue",
+   "A gas-forming bacillus from a traumatic wound"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Streptococcus pyogenes. Clostridium perfringens is defined as an anaerobic spore-forming bacillus that produces lecithinase and gas in tissue.",
+  "explanation": "Blocking inhibitory transmitter release is tetanus toxin; the alpha toxin of Clostridium perfringens splits phospholipid and causes myonecrosis.",
   "topic_tag": "gram positive"
  },
  {
@@ -1894,13 +1894,13 @@
   "difficulty": "medium",
   "question": "Which statement about Clostridium tetani is NOT correct?",
   "options": [
-   "An anaerobic spore-forming bacillus whose toxin blocks inhibitory transmitter release",
-   "A lancet-shaped diplococcus with a polysaccharide capsule that causes pneumonia and meningitis",
    "Loss of inhibition rather than direct excitation produces the sustained spasm of the disease",
-   "The toxin travels along axons to the cord and prevents glycine release from inhibitory interneurons"
+   "Clostridium tetani is a lancet-shaped diplococcus that causes pneumonia and meningitis",
+   "An anaerobic spore-forming bacillus whose toxin blocks inhibitory transmitter release",
+   "A drumstick spore former from a contaminated wound"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Streptococcus pneumoniae. Clostridium tetani is defined as an anaerobic spore-forming bacillus whose toxin blocks inhibitory transmitter release.",
+  "explanation": "That describes Streptococcus pneumoniae; Clostridium tetani is an anaerobic spore-forming bacillus whose toxin removes inhibition in the cord.",
   "topic_tag": "gram positive"
  },
  {
@@ -1974,13 +1974,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Corynebacterium diphtheriae is INCORRECT?",
   "options": [
-   "A Gram-positive club-shaped bacillus whose toxin inhibits protein synthesis",
-   "The disease follows loss of competing flora rather than acquisition alone, which is why antibiotic exposure is the trigger",
    "A grey pseudomembrane in the throat and toxin damage to heart and nerves follow from local growth with distant toxaemia",
-   "The toxin ADP-ribosylates an elongation factor, halting translation in affected cells"
+   "The disease follows loss of competing flora after antibiotics rather than acquisition of the organism",
+   "A Gram-positive club-shaped bacillus whose toxin inhibits protein synthesis",
+   "A Chinese-letter arrangement of bacilli in a throat swab"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Clostridium difficile. Corynebacterium diphtheriae is defined as a Gram-positive club-shaped bacillus whose toxin inhibits protein synthesis.",
+  "explanation": "That describes Clostridium difficile; diphtheria follows acquisition of a toxigenic strain, and the toxin halts translation.",
   "topic_tag": "gram positive"
  },
  {
@@ -2054,13 +2054,13 @@
   "difficulty": "medium",
   "question": "Which statement about Enterococcus is NOT correct?",
   "options": [
-   "Its hardiness makes it a leading cause of device-related and hospital-acquired infection",
-   "Intrinsic low permeability and acquired resistance allow it to persist where other organisms are killed",
    "A Gram-positive coccus of the bowel flora that grows in pairs and chains and survives harsh conditions",
-   "An anaerobic spore-forming bacillus whose toxin blocks inhibitory transmitter release"
+   "Its hardiness makes it a leading cause of device-related and hospital-acquired infection",
+   "A bowel coccus recovered from an infected urinary catheter",
+   "Enterococcus is an anaerobic spore-forming bacillus whose toxin blocks inhibitory transmitter release"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Clostridium tetani. Enterococcus is defined as a Gram-positive coccus of the bowel flora that grows in pairs and chains and survives harsh conditions.",
+  "explanation": "That describes Clostridium tetani; Enterococcus is a Gram-positive bowel coccus that grows in pairs and chains.",
   "topic_tag": "gram positive"
  },
  {
@@ -2134,13 +2134,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Listeria monocytogenes is INCORRECT?",
   "options": [
-   "Surface proteins trigger uptake into the cell, and actin-based motility propels it into neighbouring cells",
-   "Its ability to form abscesses and to invade through breaches in skin explains both local and bloodstream disease",
+   "Intracellular spread hides it from antibody, so control depends on cell-mediated immunity",
+   "Listeria monocytogenes is an extracellular organism that antibody and complement clear on their own",
    "A Gram-positive bacillus that invades host cells and spreads directly between them",
-   "Intracellular spread hides it from antibody, so control depends on cell-mediated immunity"
+   "A bacillus spreading from cell to cell without leaving them"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Staphylococcus aureus. Listeria monocytogenes is defined as a Gram-positive bacillus that invades host cells and spreads directly between them.",
+  "explanation": "Listeria spreads inside cells and from cell to cell, so antibody alone does not clear it; cell-mediated immunity is needed.",
   "topic_tag": "gram positive"
  },
  {
@@ -2214,13 +2214,13 @@
   "difficulty": "medium",
   "question": "Which statement about Staphylococcus aureus is NOT correct?",
   "options": [
-   "Coagulase converts fibrinogen to fibrin and walls off the lesion, while toxins and enzymes spread damage",
-   "Surface proteins trigger uptake into the cell, and actin-based motility propels it into neighbouring cells",
    "Its ability to form abscesses and to invade through breaches in skin explains both local and bloodstream disease",
-   "A Gram-positive coccus in clusters that produces coagulase and a range of toxins"
+   "Staphylococcus aureus is a lancet-shaped diplococcus whose polysaccharide capsule is the vaccine antigen",
+   "A Gram-positive coccus in clusters that produces coagulase and a range of toxins",
+   "A clustered Gram-positive coccus from a skin abscess"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Listeria monocytogenes. Staphylococcus aureus is defined as a Gram-positive coccus in clusters that produces coagulase and a range of toxins.",
+  "explanation": "That describes Streptococcus pneumoniae; Staphylococcus aureus is a clustered coccus that produces coagulase.",
   "topic_tag": "gram positive"
  },
  {
@@ -2294,13 +2294,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Streptococcus pneumoniae is INCORRECT?",
   "options": [
-   "The capsule resists phagocytosis while pneumolysin damages epithelium and cilia",
    "Protection depends on antibody to the capsule, which is why the polysaccharide is the vaccine antigen",
-   "Spores persist in soil for years, so animal exposure rather than person-to-person spread drives human disease",
-   "A lancet-shaped diplococcus with a polysaccharide capsule that causes pneumonia and meningitis"
+   "A lancet-shaped diplococcus with a polysaccharide capsule that causes pneumonia and meningitis",
+   "Its spores persist in soil for years, and animal exposure rather than person-to-person spread drives human disease",
+   "An encapsulated diplococcus from a sputum sample"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Bacillus anthracis. Streptococcus pneumoniae is defined as a lancet-shaped diplococcus with a polysaccharide capsule that causes pneumonia and meningitis.",
+  "explanation": "That describes Bacillus anthracis; the pneumococcus forms no spores and spreads from person to person by droplets.",
   "topic_tag": "gram positive"
  },
  {
@@ -2374,13 +2374,13 @@
   "difficulty": "medium",
   "question": "Which statement about Streptococcus pyogenes is NOT correct?",
   "options": [
-   "An anaerobic spore-forming bacillus whose toxins damage the colonic mucosa after antibiotic disruption of flora",
+   "Streptococcus pyogenes is an anaerobic spore-forming bacillus that damages the colon after antibiotics",
    "Its immune sequelae arise from antibody cross-reaction with heart and kidney rather than from direct invasion",
    "A Gram-positive coccus in chains that is beta-haemolytic and carries the group A antigen",
-   "Surface proteins and streptolysins allow invasion while a streptococcal toxin drives the rash of scarlet fever"
+   "A chain-forming coccus causing spreading cellulitis"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Clostridium difficile. Streptococcus pyogenes is defined as a Gram-positive coccus in chains that is beta-haemolytic and carries the group A antigen.",
+  "explanation": "That describes Clostridium difficile; Streptococcus pyogenes is a beta-haemolytic chain-forming coccus carrying the group A antigen.",
   "topic_tag": "gram positive"
  },
  {
@@ -2454,13 +2454,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Campylobacter jejuni is INCORRECT?",
   "options": [
-   "It invades and inflames the mucosa, aided by motility and surface adhesins",
    "Its surface sugars resemble nerve gangliosides, which is why it can be followed by a paralytic neuropathy",
-   "Alginate production in biofilm and low outer membrane permeability limit both immune access and drug entry",
-   "A curved Gram-negative bacillus that colonises the bowel and causes inflammatory diarrhoea"
+   "A curved Gram-negative bacillus that colonises the bowel and causes inflammatory diarrhoea",
+   "Campylobacter jejuni is a non-motile coccus that makes a toxin locking adenylate cyclase on",
+   "A curved bacillus growing at high temperature from a poultry source"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Pseudomonas aeruginosa. Campylobacter jejuni is defined as a curved Gram-negative bacillus that colonises the bowel and causes inflammatory diarrhoea.",
+  "explanation": "That describes Vibrio cholerae; Campylobacter is a curved motile bacillus that invades and inflames the mucosa.",
   "topic_tag": "gram negative"
  },
  {
@@ -2536,11 +2536,11 @@
   "options": [
    "A Gram-negative lactose-fermenting bacillus that is a normal bowel commensal and a common pathogen",
    "The same species can be harmless flora or a pathogen depending on the virulence genes it carries",
-   "The capsule resists phagocytosis while endotoxin release drives the inflammatory cascade",
-   "Adhesins and toxins of specific strains determine whether it colonises quietly or causes diarrhoea"
+   "Escherichia coli is a curved bacillus that produces urease and buffers acid in the stomach",
+   "A lactose-fermenting bacillus from a urinary infection"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Neisseria meningitidis. Escherichia coli is defined as a Gram-negative lactose-fermenting bacillus that is a normal bowel commensal and a common pathogen.",
+  "explanation": "That describes Helicobacter pylori; Escherichia coli is a lactose-fermenting bacillus of the bowel.",
   "topic_tag": "gram negative"
  },
  {
@@ -2614,13 +2614,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Haemophilus influenzae is INCORRECT?",
   "options": [
-   "Pili and outer membrane proteins attach to epithelial cells, and antigenic variation evades the immune response",
+   "Haemophilus influenzae is a spore-forming Gram-positive bacillus that grows on plain agar without blood",
    "The capsule type determines invasive potential, which is why the conjugated capsular antigen is used for protection",
-   "A polysaccharide capsule resists phagocytosis, while non-capsulated strains cause mucosal infection",
-   "A small Gram-negative coccobacillus that requires blood factors for growth"
+   "A small Gram-negative coccobacillus that requires blood factors for growth",
+   "A coccobacillus requiring blood-enriched medium"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Neisseria gonorrhoeae. Haemophilus influenzae is defined as a small Gram-negative coccobacillus that requires blood factors for growth.",
+  "explanation": "It is a small Gram-negative coccobacillus that needs blood factors; it forms no spores and will not grow on plain agar.",
   "topic_tag": "gram negative"
  },
  {
@@ -2694,13 +2694,13 @@
   "difficulty": "medium",
   "question": "Which statement about Helicobacter pylori is NOT correct?",
   "options": [
-   "Urease splits urea and buffers acid locally, allowing survival in the stomach while inflammation damages the mucosa",
    "Chronic colonisation is linked to ulceration and to gastric malignancy rather than to acute infection",
-   "Its surface sugars resemble nerve gangliosides, which is why it can be followed by a paralytic neuropathy",
-   "A curved Gram-negative bacillus that colonises the gastric mucosa and produces urease"
+   "A curved Gram-negative bacillus that colonises the gastric mucosa and produces urease",
+   "Its surface sugars resemble nerve gangliosides, which is why it is followed by a paralytic neuropathy",
+   "A urease-positive bacillus from a gastric biopsy"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Campylobacter jejuni. Helicobacter pylori is defined as a curved Gram-negative bacillus that colonises the gastric mucosa and produces urease.",
+  "explanation": "That describes Campylobacter jejuni; Helicobacter pylori stays in the gastric mucosa and its urease buffers acid locally.",
   "topic_tag": "gram negative"
  },
  {
@@ -2774,13 +2774,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Neisseria gonorrhoeae is INCORRECT?",
   "options": [
-   "Adhesins and toxins of specific strains determine whether it colonises quietly or causes diarrhoea",
-   "Pili and outer membrane proteins attach to epithelial cells, and antigenic variation evades the immune response",
+   "Neisseria gonorrhoeae is a lactose-fermenting bacillus whose adhesins decide whether it causes diarrhoea",
    "A Gram-negative diplococcus that infects mucosa and avoids antibody by varying its surface antigens",
-   "Repeated infection is possible in the same person because the surface keeps changing"
+   "Repeated infection is possible in the same person because the surface keeps changing",
+   "An intracellular diplococcus in a urethral smear"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Escherichia coli. Neisseria gonorrhoeae is defined as a Gram-negative diplococcus that infects mucosa and avoids antibody by varying its surface antigens.",
+  "explanation": "That describes Escherichia coli; the gonococcus is a Gram-negative diplococcus that varies its surface antigens.",
   "topic_tag": "gram negative"
  },
  {
@@ -2855,12 +2855,12 @@
   "question": "Which statement about Neisseria meningitidis is NOT correct?",
   "options": [
    "Rapid progression and a rash of vascular damage reflect endotoxin-driven injury rather than bacterial mass",
-   "The capsule resists phagocytosis while endotoxin release drives the inflammatory cascade",
-   "Repeated infection is possible in the same person because the surface keeps changing",
-   "A Gram-negative diplococcus with a polysaccharide capsule that causes meningitis"
+   "A Gram-negative diplococcus with a polysaccharide capsule that causes meningitis",
+   "Neisseria meningitidis is a curved bacillus that produces urease and survives gastric acid",
+   "A diplococcus in cerebrospinal fluid"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Neisseria gonorrhoeae. Neisseria meningitidis is defined as a Gram-negative diplococcus with a polysaccharide capsule that causes meningitis.",
+  "explanation": "That describes Helicobacter pylori; the meningococcus is a Gram-negative diplococcus with a polysaccharide capsule.",
   "topic_tag": "gram negative"
  },
  {
@@ -2934,13 +2934,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Pseudomonas aeruginosa is INCORRECT?",
   "options": [
-   "Alginate production in biofilm and low outer membrane permeability limit both immune access and drug entry",
-   "The capsule type determines invasive potential, which is why the conjugated capsular antigen is used for protection",
+   "Its environmental hardiness and intrinsic resistance make it a leading cause of infection in damaged tissue and devices",
+   "Pseudomonas aeruginosa is a small coccobacillus that needs blood factors and whose capsule decides invasiveness",
    "A Gram-negative aerobic bacillus that produces pigments and forms biofilms",
-   "Its environmental hardiness and intrinsic resistance make it a leading cause of infection in damaged tissue and devices"
+   "A blue-green pigmented bacillus from a burn wound"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Haemophilus influenzae. Pseudomonas aeruginosa is defined as a Gram-negative aerobic bacillus that produces pigments and forms biofilms.",
+  "explanation": "That describes Haemophilus influenzae; Pseudomonas is an aerobic pigmented bacillus that forms biofilms.",
   "topic_tag": "gram negative"
  },
  {
@@ -3014,13 +3014,13 @@
   "difficulty": "medium",
   "question": "Which statement about Salmonella typhi is NOT correct?",
   "options": [
-   "A polysaccharide capsule resists phagocytosis, while non-capsulated strains cause mucosal infection",
+   "Salmonella typhi stays in the colon and causes a bloody dysentery without bloodstream spread",
    "The illness is systemic rather than a local colitis, which is why the fever and spleen findings dominate",
    "A Gram-negative bacillus that causes enteric fever through bloodstream spread",
-   "It invades through the gut mucosa, survives within macrophages and disseminates via the reticuloendothelial system"
+   "A bacillus cultured from blood in a prolonged fever"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Haemophilus influenzae. Salmonella typhi is defined as a Gram-negative bacillus that causes enteric fever through bloodstream spread.",
+  "explanation": "That describes Shigella; typhoid invades through the mucosa, survives in macrophages and spreads through the blood.",
   "topic_tag": "gram negative"
  },
  {
@@ -3095,12 +3095,12 @@
   "question": "Which of the following statements about Shigella is INCORRECT?",
   "options": [
    "A small infecting dose is enough because the organism survives gastric acid, so person-to-person spread is easy",
-   "It enters epithelial cells from the luminal side and spreads laterally, provoking intense inflammation",
-   "Rapid progression and a rash of vascular damage reflect endotoxin-driven injury rather than bacterial mass",
-   "A Gram-negative bacillus that invades colonic epithelium and causes bloody dysentery"
+   "A Gram-negative bacillus that invades colonic epithelium and causes bloody dysentery",
+   "Shigella is a curved bacillus whose toxin locks adenylate cyclase on and produces rice-water stool",
+   "A non-motile bacillus from a dysenteric stool"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Neisseria meningitidis. Shigella is defined as a Gram-negative bacillus that invades colonic epithelium and causes bloody dysentery.",
+  "explanation": "That describes Vibrio cholerae; Shigella invades the colonic epithelium and produces bloody dysentery.",
   "topic_tag": "gram negative"
  },
  {
@@ -3174,13 +3174,13 @@
   "difficulty": "medium",
   "question": "Which statement about Vibrio cholerae is NOT correct?",
   "options": [
-   "Its environmental hardiness and intrinsic resistance make it a leading cause of infection in damaged tissue and devices",
-   "The toxin ADP-ribosylates a regulatory protein, locking adenylate cyclase on and driving chloride and water secretion",
+   "Vibrio cholerae is an aerobic pigmented bacillus that forms biofilms on burns and catheters",
    "The mucosa remains intact, so the loss is pure fluid rather than inflammatory diarrhoea",
-   "A curved Gram-negative bacillus that produces a secretory enterotoxin"
+   "A curved Gram-negative bacillus that produces a secretory enterotoxin",
+   "A comma-shaped bacillus from rice-water stool"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Pseudomonas aeruginosa. Vibrio cholerae is defined as a curved Gram-negative bacillus that produces a secretory enterotoxin.",
+  "explanation": "That describes Pseudomonas aeruginosa; Vibrio cholerae is a curved bacillus whose enterotoxin drives secretory diarrhoea.",
   "topic_tag": "gram negative"
  },
  {
@@ -3255,12 +3255,12 @@
   "question": "Which of the following statements about Actinomyces is INCORRECT?",
   "options": [
    "Its spread ignores tissue planes, so infection crosses from mouth to jaw and skin without regard to anatomy",
-   "It grows in dense colonies within tissue, forming granules that resist immune penetration",
-   "Control depends on T cell immunity rather than antibody, which is why impaired cellular defence reactivates latent infection",
-   "A branching anaerobic bacterium of the mouth flora that causes chronic indurated lesions"
+   "A branching anaerobic bacterium of the mouth flora that causes chronic indurated lesions",
+   "Actinomyces is an acid-fast bacillus with a waxy wall that survives inside macrophages",
+   "Sulphur granules in a chronic jaw swelling"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Mycobacterium tuberculosis. Actinomyces is defined as a branching anaerobic bacterium of the mouth flora that causes chronic indurated lesions.",
+  "explanation": "That describes Mycobacterium tuberculosis; Actinomyces is a branching anaerobic organism of the mouth flora.",
   "topic_tag": "mycobacteria"
  },
  {
@@ -3335,12 +3335,12 @@
   "question": "Which statement about Borrelia burgdorferi is NOT correct?",
   "options": [
    "Its reliance on a tick vector means the disease follows the distribution of the vector rather than of people",
-   "It multiplies at the bite site and disseminates through blood, changing surface proteins to escape clearance",
-   "Its excretion in urine sustains transmission in wet environments, which is why water exposure is the risk",
-   "A spiral organism transmitted by tick bite that causes a multisystem illness"
+   "A spiral organism transmitted by tick bite that causes a multisystem illness",
+   "Borrelia burgdorferi is a non-motile coccus that spreads from person to person by droplets",
+   "A spiral organism from a tick engorged on a walker"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Leptospira. Borrelia burgdorferi is defined as a spiral organism transmitted by tick bite that causes a multisystem illness.",
+  "explanation": "It is a spiral organism spread by ticks, not a coccus spread between people by droplets.",
   "topic_tag": "spirochetes"
  },
  {
@@ -3415,12 +3415,12 @@
   "question": "Which of the following statements about Chlamydia trachomatis is INCORRECT?",
   "options": [
    "It cannot make its own energy, so it must live inside a host cell, which explains why culture is difficult",
-   "The infectious body is taken into the cell and converts to a replicating form that reorganises into a new inclusion",
    "An obligate intracellular bacterium with a biphasic life cycle of elementary and reticulate bodies",
-   "The infection progresses in stages separated by long silent intervals, so the clinical picture depends on the stage"
+   "An intracellular inclusion in a conjunctival scraping",
+   "Chlamydia trachomatis grows on ordinary agar within a few hours and is easy to culture from any specimen"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Treponema pallidum. Chlamydia trachomatis is defined as an obligate intracellular bacterium with a biphasic life cycle of elementary and reticulate bodies.",
+  "explanation": "It is obligate intracellular and cannot make its own energy, so it will not grow on ordinary agar.",
   "topic_tag": "atypical bacteria"
  },
  {
@@ -3494,13 +3494,13 @@
   "difficulty": "medium",
   "question": "Which statement about Leptospira is NOT correct?",
   "options": [
-   "An obligate intracellular bacterium transmitted by arthropod vectors",
-   "It enters through mucosa or broken skin and multiplies in blood before localising in kidney and liver",
+   "Leptospira is a thick-walled Gram-positive coccus that spreads from person to person by droplets",
+   "Its excretion in urine sustains transmission in wet environments, which is why water exposure is the risk",
    "A thin spiral organism carried in rodent urine that causes fever with liver and kidney involvement",
-   "Its excretion in urine sustains transmission in wet environments, which is why water exposure is the risk"
+   "A spiral organism from a rice-field worker with jaundice"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Rickettsia. Leptospira is defined as a thin spiral organism carried in rodent urine that causes fever with liver and kidney involvement.",
+  "explanation": "It is a thin spiral organism acquired from water or urine, not a coccus spread between people.",
   "topic_tag": "spirochetes"
  },
  {
@@ -3574,13 +3574,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Mycobacterium leprae is INCORRECT?",
   "options": [
-   "An acid-fast bacillus that grows only in cool peripheral tissues and in armadillos",
    "The disease form depends on the host immune response rather than on the organism, spanning tuberculoid to lepromatous patterns",
-   "It multiplies inside macrophages and Schwann cells, and its slow growth prolongs the incubation period",
-   "It penetrates intact mucosa and spreads systemically early while evading antibody by a poorly antigenic surface"
+   "An acid-fast bacillus that grows only in cool peripheral tissues and in armadillos",
+   "An acid-fast bacillus inside a skin nerve biopsy",
+   "Mycobacterium leprae grows quickly on ordinary agar within two days of inoculation"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Treponema pallidum. Mycobacterium leprae is defined as an acid-fast bacillus that grows only in cool peripheral tissues and in armadillos.",
+  "explanation": "The organism has never been grown on artificial media and multiplies very slowly inside macrophages and Schwann cells.",
   "topic_tag": "mycobacteria"
  },
  {
@@ -3654,13 +3654,13 @@
   "difficulty": "medium",
   "question": "Which statement about Mycobacterium tuberculosis is NOT correct?",
   "options": [
-   "An acid-fast bacillus with a lipid-rich wall that survives inside macrophages",
-   "It multiplies at the bite site and disseminates through blood, changing surface proteins to escape clearance",
    "Control depends on T cell immunity rather than antibody, which is why impaired cellular defence reactivates latent infection",
-   "Its waxy mycolic acid wall resists killing and allows intracellular survival while cell-mediated immunity walls it off"
+   "Mycobacterium tuberculosis is a Gram-negative diplococcus whose endotoxin produces shock",
+   "An acid-fast bacillus with a lipid-rich wall that survives inside macrophages",
+   "An acid-fast bacillus in a caseating lung lesion"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Borrelia burgdorferi. Mycobacterium tuberculosis is defined as an acid-fast bacillus with a lipid-rich wall that survives inside macrophages.",
+  "explanation": "It is an acid-fast bacillus with a lipid-rich wall, not a Gram-negative diplococcus, and its damage is not endotoxin-mediated.",
   "topic_tag": "mycobacteria"
  },
  {
@@ -3734,13 +3734,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Mycoplasma pneumoniae is INCORRECT?",
   "options": [
+   "Because it has no wall, beta-lactams are useless and the illness is treated as an atypical pneumonia",
    "A bacterium that lacks a cell wall and grows on cholesterol-containing media",
-   "Adhesion to respiratory epithelium damages cilia and produces a prolonged cough without much sputum",
-   "It enters through mucosa or broken skin and multiplies in blood before localising in kidney and liver",
-   "Because it has no wall, beta-lactams are useless and the illness is treated as an atypical pneumonia"
+   "Mycoplasma pneumoniae is an acid-fast bacillus with a thick waxy wall that resists decolorisation",
+   "A wall-less organism from a young person with a persistent dry cough"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Leptospira. Mycoplasma pneumoniae is defined as a bacterium that lacks a cell wall and grows on cholesterol-containing media.",
+  "explanation": "It has no cell wall at all, so it is neither acid-fast nor waxy, and beta-lactams cannot act on it.",
   "topic_tag": "atypical bacteria"
  },
  {
@@ -3814,13 +3814,13 @@
   "difficulty": "medium",
   "question": "Which statement about Nocardia is NOT correct?",
   "options": [
-   "A branching filamentous bacterium that is weakly acid-fast and grows aerobically",
-   "It multiplies in endothelial cells after vector inoculation and damages vessel walls",
    "Its branching filaments mimic fungi on microscopy but it responds to antibacterial drugs, so the distinction matters",
-   "It resists phagocyte killing and spreads by direct extension from a lung focus"
+   "Nocardia is an obligate intracellular organism that can grow only inside a living cell",
+   "A branching filamentous bacterium that is weakly acid-fast and grows aerobically",
+   "Branching acid-fast filaments in a lung abscess"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Rickettsia. Nocardia is defined as a branching filamentous bacterium that is weakly acid-fast and grows aerobically.",
+  "explanation": "Nocardia grows aerobically on ordinary media as branching filaments; it is not obligate intracellular.",
   "topic_tag": "mycobacteria"
  },
  {
@@ -3894,13 +3894,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Rickettsia is INCORRECT?",
   "options": [
-   "An acid-fast bacillus with a lipid-rich wall that survives inside macrophages",
+   "Rickettsia is a branching filamentous bacterium that grows aerobically on ordinary agar",
    "The resulting vasculitis produces rash and organ injury, so exposure comes from the vector rather than from another person",
    "An obligate intracellular bacterium transmitted by arthropod vectors",
-   "It multiplies in endothelial cells after vector inoculation and damages vessel walls"
+   "An intracellular organism from a tick-bitten febrile traveller"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Mycobacterium tuberculosis. Rickettsia is defined as an obligate intracellular bacterium transmitted by arthropod vectors.",
+  "explanation": "Rickettsia is obligate intracellular and needs a vector; it will not grow on agar as branching filaments.",
   "topic_tag": "rickettsia"
  },
  {
@@ -3974,13 +3974,13 @@
   "difficulty": "medium",
   "question": "Which statement about Treponema pallidum is NOT correct?",
   "options": [
-   "A thin spiral organism that cannot be seen on ordinary stains and is transmitted by direct contact",
-   "It penetrates intact mucosa and spreads systemically early while evading antibody by a poorly antigenic surface",
    "The infection progresses in stages separated by long silent intervals, so the clinical picture depends on the stage",
-   "Adhesion to respiratory epithelium damages cilia and produces a prolonged cough without much sputum"
+   "A thin spiral organism that cannot be seen on ordinary stains and is transmitted by direct contact",
+   "A spiral organism seen only by dark-ground microscopy",
+   "Treponema pallidum is a Gram-negative diplococcus that grows readily on blood agar"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Mycoplasma pneumoniae. Treponema pallidum is defined as a thin spiral organism that cannot be seen on ordinary stains and is transmitted by direct contact.",
+  "explanation": "It is a thin spiral organism seen by dark-ground microscopy and cannot be grown on ordinary media.",
   "topic_tag": "spirochetes"
  },
  {
@@ -4054,13 +4054,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Antigenic drift is INCORRECT?",
   "options": [
-   "Error-prone replication introduces small changes that are selected by existing antibody pressure",
-   "Two strains infecting one cell exchange genome segments, creating a virus with a new surface protein",
-   "Gradual accumulation of point mutations in viral surface antigens",
-   "Drift causes seasonal reinfection and is the reason vaccines are periodically updated"
+   "Drift causes seasonal reinfection and is the reason vaccines are periodically updated",
+   "Antigenic drift is an abrupt change produced when two strains exchange whole genome segments",
+   "Small changes in a surface protein that let a virus evade old antibody",
+   "Gradual accumulation of point mutations in viral surface antigens"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Antigenic shift. Antigenic drift is defined as gradual accumulation of point mutations in viral surface antigens.",
+  "explanation": "That describes antigenic shift; drift is the gradual accumulation of point mutations in surface antigens.",
   "topic_tag": "virology"
  },
  {
@@ -4134,13 +4134,13 @@
   "difficulty": "medium",
   "question": "Which statement about Antigenic shift is NOT correct?",
   "options": [
-   "Abrupt change in viral antigens produced by reassortment of segmented genomes",
    "Because the population has no prior immunity, shift can produce a pandemic rather than a seasonal outbreak",
-   "Error-prone replication introduces small changes that are selected by existing antibody pressure",
-   "Two strains infecting one cell exchange genome segments, creating a virus with a new surface protein"
+   "Abrupt change in viral antigens produced by reassortment of segmented genomes",
+   "Antigenic shift happens only in viruses whose genome is a single unsegmented molecule",
+   "A new surface protein appearing after two strains coinfect one host"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Antigenic drift. Antigenic shift is defined as abrupt change in viral antigens produced by reassortment of segmented genomes.",
+  "explanation": "Shift depends on reassortment of segmented genomes; a single unsegmented genome cannot reassort.",
   "topic_tag": "virology"
  },
  {
@@ -4216,11 +4216,11 @@
   "options": [
    "Tropism and host range follow from this single step, so a missing receptor makes a cell resistant regardless of other factors",
    "The first step of infection in which a viral protein binds a specific host cell receptor",
-   "Molecular interaction between the viral ligand and the surface receptor determines which cells can be entered",
-   "Infectivity is therefore intrinsic to the naked genome, unlike negative-sense viruses that must carry their own polymerase"
+   "A viral glycoprotein fitting a lymphocyte surface receptor",
+   "Attachment is the step in which the genome escapes from the capsid inside the cytoplasm"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Positive-sense RNA genome. Attachment is defined as the first step of infection in which a viral protein binds a specific host cell receptor.",
+  "explanation": "That describes uncoating; attachment is the binding of a viral protein to a specific host cell receptor.",
   "topic_tag": "virology"
  },
  {
@@ -4295,12 +4295,12 @@
   "question": "Which statement about Budding is NOT correct?",
   "options": [
    "The process leaves the cell intact for a time, which is why enveloped viruses can be shed without immediate lysis",
-   "Receptor binding switches on genes whose products block viral protein synthesis and degrade viral RNA",
+   "Budding kills the cell at once by bursting it open and releasing all the particles together",
    "Release of progeny virus by outward extrusion through the host cell membrane",
-   "Viral proteins insert into the membrane and the particle wraps itself in a lipid patch as it exits"
+   "A virus leaving a cell wrapped in a piece of its membrane"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Interferon. Budding is defined as release of progeny virus by outward extrusion through the host cell membrane.",
+  "explanation": "Bursting the cell open is lysis; budding extrudes the particle through the membrane and can leave the cell intact for a time.",
   "topic_tag": "virology"
  },
  {
@@ -4374,13 +4374,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Capsid is INCORRECT?",
   "options": [
-   "Because it is lipid, it is destroyed by detergents and drying, so enveloped viruses spread poorly by fomites",
-   "Repeating protein subunits assemble symmetrically around the nucleic acid, and the shell binds host receptors",
+   "The capsid is a lipid bilayer that the virus takes from the host cell membrane",
+   "Its symmetry allows a small genome to encode a large structure, and its proteins are the main antigenic targets",
    "The protein shell that encloses and protects the viral genome",
-   "Its symmetry allows a small genome to encode a large structure, and its proteins are the main antigenic targets"
+   "The icosahedral protein shell of a naked virus"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Viral envelope. Capsid is defined as the protein shell that encloses and protects the viral genome.",
+  "explanation": "A lipid bilayer taken from the host is the envelope; the capsid is the protein shell around the genome.",
   "topic_tag": "virology"
  },
  {
@@ -4454,13 +4454,13 @@
   "difficulty": "medium",
   "question": "Which statement about Interferon is NOT correct?",
   "options": [
-   "Reactivation can occur years later, which is why a person who recovered can still transmit",
+   "Interferon is a viral protein that the virus uses to block the host immune response",
    "It acts on the neighbouring cell rather than on the virus itself, so its value lies in limiting spread rather than curing the infected cell",
-   "Receptor binding switches on genes whose products block viral protein synthesis and degrade viral RNA",
-   "A cytokine released by infected cells that induces antiviral resistance in neighbouring cells"
+   "A cytokine released by infected cells that induces antiviral resistance in neighbouring cells",
+   "A cytokine that makes surrounding cells resistant to infection"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Viral latency. Interferon is defined as a cytokine released by infected cells that induces antiviral resistance in neighbouring cells.",
+  "explanation": "Interferon is a host cytokine released by infected cells, not a viral protein, and it acts on neighbouring cells.",
   "topic_tag": "virology"
  },
  {
@@ -4534,13 +4534,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Positive-sense RNA genome is INCORRECT?",
   "options": [
-   "The genome is read immediately after entry, producing the polymerase needed to copy it",
-   "Tropism and host range follow from this single step, so a missing receptor makes a cell resistant regardless of other factors",
+   "Infectivity is therefore intrinsic to the naked genome, unlike negative-sense viruses that must carry their own polymerase",
+   "A positive-sense RNA genome must be copied into messenger RNA before any protein can be made",
    "A viral RNA that can be translated directly as messenger RNA by the host ribosome",
-   "Infectivity is therefore intrinsic to the naked genome, unlike negative-sense viruses that must carry their own polymerase"
+   "A genome that infects a cell as soon as it enters the cytoplasm"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Attachment. Positive-sense RNA genome is defined as a viral RNA that can be translated directly as messenger RNA by the host ribosome.",
+  "explanation": "Positive-sense RNA is already messenger RNA; it is the negative-sense genome that must be copied before translation.",
   "topic_tag": "virology"
  },
  {
@@ -4614,13 +4614,13 @@
   "difficulty": "medium",
   "question": "Which statement about Uncoating is NOT correct?",
   "options": [
-   "Release of the viral genome from its capsid inside the host cell",
-   "Because the population has no prior immunity, shift can produce a pandemic rather than a seasonal outbreak",
    "The step is often the point at which the cell is committed, since a virus that cannot uncoat cannot replicate",
-   "Acidification in an endosome or interaction with a receptor triggers a conformational change that opens the shell"
+   "Uncoating is the binding of the viral protein to a receptor on the surface of the cell",
+   "Release of the viral genome from its capsid inside the host cell",
+   "A genome escaping its shell after endosomal acidification"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Antigenic shift. Uncoating is defined as release of the viral genome from its capsid inside the host cell.",
+  "explanation": "That describes attachment; uncoating is the release of the genome from the capsid inside the cell.",
   "topic_tag": "virology"
  },
  {
@@ -4694,13 +4694,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Viral envelope is INCORRECT?",
   "options": [
-   "A lipid bilayer derived from host membrane that surrounds some viruses",
    "Because it is lipid, it is destroyed by detergents and drying, so enveloped viruses spread poorly by fomites",
-   "Gradual accumulation of point mutations in viral surface antigens",
-   "The virus buds through the cell membrane and takes a patch of it studded with its own glycoproteins"
+   "A lipid bilayer derived from host membrane that surrounds some viruses",
+   "The viral envelope is a shell of repeating protein subunits assembled around the genome",
+   "The lipid coat of a virus that survives only in droplets"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Antigenic drift. Viral envelope is defined as a lipid bilayer derived from host membrane that surrounds some viruses.",
+  "explanation": "A shell of repeating protein subunits is the capsid; the envelope is a lipid bilayer taken from the host membrane.",
   "topic_tag": "virology"
  },
  {
@@ -4775,12 +4775,12 @@
   "question": "Which statement about Viral latency is NOT correct?",
   "options": [
    "Reactivation can occur years later, which is why a person who recovered can still transmit",
-   "Repeating protein subunits assemble symmetrically around the nucleic acid, and the shell binds host receptors",
+   "Viral latency means the virus multiplies continuously and releases particles all the time",
    "Persistence of viral genome in a cell without production of infectious particles",
-   "The genome is maintained as an episome or integrated copy while most viral genes are silenced"
+   "A herpes genome resting in a sensory ganglion"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Capsid. Viral latency is defined as persistence of viral genome in a cell without production of infectious particles.",
+  "explanation": "Latency is persistence of the genome without production of infectious particles; continuous release is a chronic productive infection.",
   "topic_tag": "virology"
  },
  {
@@ -4855,12 +4855,12 @@
   "question": "Which of the following statements about Adenovirus is INCORRECT?",
   "options": [
    "Some serotypes transform cells in culture, which is why the virus is used as a gene delivery vector",
-   "It enters through the respiratory or intestinal epithelium and replicates in the nucleus",
-   "Viral proteins inactivate host tumour suppressor proteins, disturbing cell cycle control",
-   "A DNA virus that causes respiratory, conjunctival and intestinal infection"
+   "A DNA virus that causes respiratory, conjunctival and intestinal infection",
+   "Adenovirus replicates entirely in the cytoplasm because it brings its own RNA polymerase",
+   "A DNA virus causing fever with conjunctivitis in a dormitory"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Human papillomavirus. Adenovirus is defined as a DNA virus that causes respiratory, conjunctival and intestinal infection.",
+  "explanation": "Replicating in the cytoplasm with its own polymerase is poxvirus; adenovirus replicates in the nucleus.",
   "topic_tag": "dna viruses"
  },
  {
@@ -4934,13 +4934,13 @@
   "difficulty": "medium",
   "question": "Which statement about Cytomegalovirus is NOT correct?",
   "options": [
-   "The same virus produces two distinct illnesses depending on whether the episode is primary or reactivated",
+   "Cytomegalovirus establishes latency only in sensory ganglia and reactivates as a painful band of vesicles",
    "Its risk is greatest where cellular immunity is impaired, which is why it reactivates after transplantation",
-   "It spreads cell to cell and evades antibody, remaining latent in myeloid cells",
+   "A DNA virus with large inclusion-bearing cells in a transplant recipient",
    "A herpesvirus that enlarges infected cells and persists for life"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Varicella zoster virus. Cytomegalovirus is defined as a herpesvirus that enlarges infected cells and persists for life.",
+  "explanation": "That describes herpes simplex or varicella zoster; cytomegalovirus stays latent in myeloid cells.",
   "topic_tag": "dna viruses"
  },
  {
@@ -5014,13 +5014,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Epstein-Barr virus is INCORRECT?",
   "options": [
-   "Primary infection seeds dorsal root ganglia, where latency is established until immunity wanes",
+   "Epstein-Barr virus infects squamous epithelium and drives malignant change through oncoproteins that inactivate tumour suppressors",
    "Its tropism for lymphocytes explains both the atypical blood picture and the association with lymphoid malignancy",
-   "It binds a complement receptor on B cells and drives their proliferation while evading cytotoxic control",
-   "A herpesvirus that infects B lymphocytes and establishes lifelong latency in them"
+   "A herpesvirus that infects B lymphocytes and establishes lifelong latency in them",
+   "A DNA virus causing fever with atypical lymphocytes in a young adult"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Varicella zoster virus. Epstein-Barr virus is defined as a herpesvirus that infects B lymphocytes and establishes lifelong latency in them.",
+  "explanation": "That describes human papillomavirus; Epstein-Barr virus infects B lymphocytes and establishes latency in them.",
   "topic_tag": "dna viruses"
  },
  {
@@ -5095,12 +5095,12 @@
   "question": "Which statement about Hepatitis B virus is NOT correct?",
   "options": [
    "Its reverse transcriptase lacks proofreading, so variants arise readily and persistence is common",
+   "A DNA virus with reverse transcriptase activity in a chronically infected liver",
    "A partly double-stranded DNA virus that replicates through an RNA intermediate",
-   "Reverse transcription of the RNA intermediate produces the DNA genome that persists in the nucleus",
-   "It binds a complement receptor on B cells and drives their proliferation while evading cytotoxic control"
+   "Hepatitis B virus makes its protein directly from the DNA in the cytoplasm without any RNA step"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Epstein-Barr virus. Hepatitis B virus is defined as a partly double-stranded DNA virus that replicates through an RNA intermediate.",
+  "explanation": "It replicates through an RNA intermediate using reverse transcriptase, not directly from the DNA.",
   "topic_tag": "dna viruses"
  },
  {
@@ -5174,13 +5174,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Herpes simplex virus is INCORRECT?",
   "options": [
+   "Reactivation follows a trigger and produces lesions in the same dermatome, which is why recurrences repeat their site",
    "A DNA virus that establishes latency in sensory ganglia and reactivates to cause vesicular lesions",
-   "It replicates in epithelium, enters nerve endings and travels to the ganglion where it remains silent",
-   "Its tropism for lymphocytes explains both the atypical blood picture and the association with lymphoid malignancy",
-   "Reactivation follows a trigger and produces lesions in the same dermatome, which is why recurrences repeat their site"
+   "Herpes simplex virus remains latent in myeloid cells and reactivates when cellular immunity fails",
+   "A DNA virus recovered from a cold sore vesicle"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Epstein-Barr virus. Herpes simplex virus is defined as a DNA virus that establishes latency in sensory ganglia and reactivates to cause vesicular lesions.",
+  "explanation": "Latency in myeloid cells describes cytomegalovirus; herpes simplex virus is latent in sensory ganglia.",
   "topic_tag": "dna viruses"
  },
  {
@@ -5254,13 +5254,13 @@
   "difficulty": "medium",
   "question": "Which statement about Human papillomavirus is NOT correct?",
   "options": [
-   "Its risk is greatest where cellular immunity is impaired, which is why it reactivates after transplantation",
-   "Viral proteins inactivate host tumour suppressor proteins, disturbing cell cycle control",
+   "Human papillomavirus establishes latency in sensory ganglia and reactivates as a vesicular rash",
    "Because the oncoproteins act on the same pathway as human tumours, infection is a necessary but not sufficient cause of the cancer",
-   "A DNA virus that infects squamous epithelium and can drive malignant transformation"
+   "A DNA virus that infects squamous epithelium and can drive malignant transformation",
+   "A DNA virus found in a cervical dysplastic lesion"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Cytomegalovirus. Human papillomavirus is defined as a DNA virus that infects squamous epithelium and can drive malignant transformation.",
+  "explanation": "Latency in sensory ganglia describes herpes simplex; papillomavirus infects squamous epithelium and acts through its oncoproteins.",
   "topic_tag": "dna viruses"
  },
  {
@@ -5336,11 +5336,11 @@
   "options": [
    "Because it stops red cell production briefly, it causes a transient anaemia that is severe where red cell survival is already short",
    "A small single-stranded DNA virus that requires dividing cells for replication",
-   "It depends on host DNA polymerase and so targets rapidly dividing erythroid precursors",
-   "Its independence from nuclear machinery explains why it replicates entirely outside the nucleus"
+   "A small DNA virus causing a facial rash with transient anaemia",
+   "Parvovirus carries its own DNA polymerase, so it can replicate in cells that are not dividing"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Poxvirus. Parvovirus is defined as a small single-stranded DNA virus that requires dividing cells for replication.",
+  "explanation": "It has no polymerase of its own and depends on host DNA polymerase, so it needs dividing cells.",
   "topic_tag": "dna viruses"
  },
  {
@@ -5414,13 +5414,13 @@
   "difficulty": "medium",
   "question": "Which statement about Polyomavirus is NOT correct?",
   "options": [
-   "Because the oncoproteins act on the same pathway as human tumours, infection is a necessary but not sufficient cause of the cancer",
-   "A small DNA virus that remains latent in kidney and urinary tissue and reactivates with immunosuppression",
+   "Polyomavirus infects the squamous epithelium of the cervix and drives malignant change there",
    "Its reactivation damages the graft rather than the host, which is why it is monitored after transplantation",
-   "The genome persists in renal epithelium and begins replicating when T cell control fails"
+   "A small DNA virus that remains latent in kidney and urinary tissue and reactivates with immunosuppression",
+   "A DNA virus reactivating in a transplanted kidney"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Human papillomavirus. Polyomavirus is defined as a small DNA virus that remains latent in kidney and urinary tissue and reactivates with immunosuppression.",
+  "explanation": "That describes human papillomavirus; polyomavirus stays latent in kidney and urinary tissue.",
   "topic_tag": "dna viruses"
  },
  {
@@ -5495,12 +5495,12 @@
   "question": "Which of the following statements about Poxvirus is INCORRECT?",
   "options": [
    "Its independence from nuclear machinery explains why it replicates entirely outside the nucleus",
-   "Because it stops red cell production briefly, it causes a transient anaemia that is severe where red cell survival is already short",
-   "It brings its own DNA-dependent RNA polymerase so it does not need the host nucleus",
-   "A large DNA virus that replicates in the cytoplasm and forms intracytoplasmic inclusions"
+   "Poxvirus is a small single-stranded DNA virus that replicates only inside the nucleus of dividing cells",
+   "A large DNA virus that replicates in the cytoplasm and forms intracytoplasmic inclusions",
+   "A large DNA virus with cytoplasmic inclusions in a skin lesion"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Parvovirus. Poxvirus is defined as a large DNA virus that replicates in the cytoplasm and forms intracytoplasmic inclusions.",
+  "explanation": "That describes parvovirus; poxvirus is large and replicates in the cytoplasm with its own polymerase.",
   "topic_tag": "dna viruses"
  },
  {
@@ -5574,13 +5574,13 @@
   "difficulty": "medium",
   "question": "Which statement about Varicella zoster virus is NOT correct?",
   "options": [
+   "The same virus produces two distinct illnesses depending on whether the episode is primary or reactivated",
    "A herpesvirus that causes a generalised vesicular illness then reactivates in a single dermatome",
-   "Primary infection seeds dorsal root ganglia, where latency is established until immunity wanes",
-   "It brings its own DNA-dependent RNA polymerase so it does not need the host nucleus",
-   "The same virus produces two distinct illnesses depending on whether the episode is primary or reactivated"
+   "Varicella zoster virus remains latent in B lymphocytes and reactivates to drive lymphoid proliferation",
+   "A DNA virus causing a painful band of vesicles on one side of the chest"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Poxvirus. Varicella zoster virus is defined as a herpesvirus that causes a generalised vesicular illness then reactivates in a single dermatome.",
+  "explanation": "Latency in B lymphocytes describes Epstein-Barr virus; varicella zoster virus is latent in dorsal root ganglia.",
   "topic_tag": "dna viruses"
  },
  {
@@ -5656,11 +5656,11 @@
   "options": [
    "Antibody from a previous serotype can worsen the second infection, so prior exposure is a risk rather than a protection",
    "A mosquito-borne RNA virus that causes fever with severe body pain and can lead to plasma leakage",
-   "It infects monocytes and endothelium, and a secondary infection with another serotype enhances uptake and injury",
-   "Surface proteins attach and release the particle, and the segmented genome allows reassortment"
+   "An RNA virus from a febrile traveller with bone pain",
+   "Dengue virus spreads along the peripheral nerves from the site of a bite until it reaches the brain"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Influenza virus. Dengue virus is defined as a mosquito-borne RNA virus that causes fever with severe body pain and can lead to plasma leakage.",
+  "explanation": "Nerve spread to the brain describes rabies; dengue is mosquito-borne and infects monocytes and endothelium.",
   "topic_tag": "rna viruses"
  },
  {
@@ -5735,12 +5735,12 @@
   "question": "Which statement about Hepatitis C virus is NOT correct?",
   "options": [
    "Chronicity rather than acute illness is the main danger, because years of inflammation end in fibrosis",
-   "It infects monocytes and endothelium, and a secondary infection with another serotype enhances uptake and injury",
+   "Hepatitis C virus spreads by the respiratory route and causes a self-limiting illness that always clears",
    "An RNA virus that establishes chronic liver infection and can lead to cirrhosis",
-   "Its error-prone replication generates variants that escape antibody, allowing persistence"
+   "An RNA virus found in a person with chronic liver inflammation"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Dengue virus. Hepatitis C virus is defined as an RNA virus that establishes chronic liver infection and can lead to cirrhosis.",
+  "explanation": "It is an RNA virus spread through blood, and it commonly persists instead of clearing.",
   "topic_tag": "rna viruses"
  },
  {
@@ -5816,11 +5816,11 @@
   "options": [
    "Loss of helper cells disables both cellular and humoral responses, so the infections that appear are opportunistic",
    "A retrovirus that infects helper T lymphocytes and progressively destroys cellular immunity",
-   "The long journey to the brain is the window in which post-exposure measures can still work",
-   "Reverse transcription of its RNA into DNA allows integration into the host genome and lifelong infection"
+   "Human immunodeficiency virus is a DNA virus that never integrates and is cleared by antibody within weeks",
+   "A retrovirus detected in a person with recurrent opportunistic infection"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Rabies virus. Human immunodeficiency virus is defined as a retrovirus that infects helper T lymphocytes and progressively destroys cellular immunity.",
+  "explanation": "It is a retrovirus whose RNA is reverse-transcribed and integrated, so the infection persists for life.",
   "topic_tag": "rna viruses"
  },
  {
@@ -5894,13 +5894,13 @@
   "difficulty": "medium",
   "question": "Which statement about Influenza virus is NOT correct?",
   "options": [
-   "It destroys mature enterocytes, leaving immature cells that secrete rather than absorb",
+   "Influenza virus has a single unsegmented genome, so it cannot reassort and changes only by drift",
+   "Segmentation is what makes antigenic shift possible, so the virus can change abruptly as well as gradually",
    "A segmented negative-sense RNA virus that infects the respiratory epithelium",
-   "Surface proteins attach and release the particle, and the segmented genome allows reassortment",
-   "Segmentation is what makes antigenic shift possible, so the virus can change abruptly as well as gradually"
+   "A segmented RNA virus causing seasonal respiratory outbreaks"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Rotavirus. Influenza virus is defined as a segmented negative-sense RNA virus that infects the respiratory epithelium.",
+  "explanation": "Its genome is segmented, and that segmentation is exactly what allows reassortment and antigenic shift.",
   "topic_tag": "rna viruses"
  },
  {
@@ -5974,13 +5974,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Measles virus is INCORRECT?",
   "options": [
-   "It infects respiratory epithelium then lymphoid tissue, spreading through the bloodstream to skin and mucosa",
    "Its ability to infect immune cells explains the immune suppression that follows the illness",
    "A highly transmissible RNA virus that causes fever with rash and depletes lymphocytes",
-   "The timing of infection determines the damage, since early organogenesis is when the fetus is most vulnerable"
+   "An RNA virus with rash, cough and white spots on the cheek mucosa",
+   "Measles virus infects only the skin and never reaches lymphoid tissue or the bloodstream"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Rubella virus. Measles virus is defined as a highly transmissible RNA virus that causes fever with rash and depletes lymphocytes.",
+  "explanation": "It infects respiratory epithelium and lymphoid tissue before spreading through the blood, which is why immune suppression follows.",
   "topic_tag": "rna viruses"
  },
  {
@@ -6054,13 +6054,13 @@
   "difficulty": "medium",
   "question": "Which statement about Mumps virus is NOT correct?",
   "options": [
-   "It enters through the respiratory route and spreads through blood to glandular tissue",
-   "Its error-prone replication generates variants that escape antibody, allowing persistence",
    "The swelling is a local manifestation of a systemic infection, which is why other organs may be involved",
-   "An RNA virus that infects salivary glands and can spread to other organs"
+   "Mumps virus is a DNA virus that infects the liver and establishes a chronic infection there",
+   "An RNA virus that infects salivary glands and can spread to other organs",
+   "An RNA virus causing painful parotid swelling"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Hepatitis C virus. Mumps virus is defined as an RNA virus that infects salivary glands and can spread to other organs.",
+  "explanation": "Mumps is an RNA virus that infects salivary glands and spreads through the blood; it does not cause chronic liver infection.",
   "topic_tag": "rna viruses"
  },
  {
@@ -6136,11 +6136,11 @@
   "options": [
    "An enteric RNA virus that occasionally invades the nervous system and destroys motor neurons",
    "The paralysis is asymmetric and permanent because destroyed motor neurons are not replaced",
-   "It multiplies in the gut, enters the blood and rarely reaches the anterior horn cells of the cord",
-   "Antibody from a previous serotype can worsen the second infection, so prior exposure is a risk rather than a protection"
+   "An RNA virus recovered from stool in a paralysed child",
+   "Poliovirus always reaches the cord and destroys motor neurons in every infected person"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Dengue virus. Poliovirus is defined as an enteric RNA virus that occasionally invades the nervous system and destroys motor neurons.",
+  "explanation": "Most infections stay in the gut or the blood; only rarely does the virus reach the anterior horn cells.",
   "topic_tag": "rna viruses"
  },
  {
@@ -6214,13 +6214,13 @@
   "difficulty": "medium",
   "question": "Which statement about Rabies virus is NOT correct?",
   "options": [
+   "The long journey to the brain is the window in which post-exposure measures can still work",
    "A neurotropic RNA virus transmitted in saliva that causes fatal encephalitis",
-   "It replicates in muscle then travels along peripheral nerves to the cord and brain",
-   "Loss of helper cells disables both cellular and humoral responses, so the infections that appear are opportunistic",
-   "The long journey to the brain is the window in which post-exposure measures can still work"
+   "Rabies virus spreads through the blood to the salivary glands without ever entering the nerves",
+   "An RNA virus spreading along nerves after a bite"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Human immunodeficiency virus. Rabies virus is defined as a neurotropic RNA virus transmitted in saliva that causes fatal encephalitis.",
+  "explanation": "It replicates in muscle and then travels along peripheral nerves to the cord and the brain.",
   "topic_tag": "rna viruses"
  },
  {
@@ -6294,13 +6294,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Rotavirus is INCORRECT?",
   "options": [
-   "The diarrhoea is osmotic and secretory at once, which is why fluid loss dominates the illness",
-   "It destroys mature enterocytes, leaving immature cells that secrete rather than absorb",
    "A segmented RNA virus that infects the small bowel villi and causes watery diarrhoea in infants",
-   "Segmentation is what makes antigenic shift possible, so the virus can change abruptly as well as gradually"
+   "The diarrhoea is osmotic and secretory at once, which is why fluid loss dominates the illness",
+   "A wheel-shaped RNA virus in an infant stool sample",
+   "Rotavirus infects the respiratory epithelium and causes its damage by depleting lymphocytes"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Influenza virus. Rotavirus is defined as a segmented RNA virus that infects the small bowel villi and causes watery diarrhoea in infants.",
+  "explanation": "Rotavirus destroys mature enterocytes in the small bowel; it does not act through the respiratory route.",
   "topic_tag": "rna viruses"
  },
  {
@@ -6375,12 +6375,12 @@
   "question": "Which statement about Rubella virus is NOT correct?",
   "options": [
    "The timing of infection determines the damage, since early organogenesis is when the fetus is most vulnerable",
-   "The paralysis is asymmetric and permanent because destroyed motor neurons are not replaced",
-   "It spreads through the bloodstream and crosses the placenta to infect developing organs",
-   "An RNA virus that causes a mild illness but severely damages the fetus in early pregnancy"
+   "Rubella virus destroys motor neurons in the anterior horn and leaves a permanent paralysis",
+   "An RNA virus that causes a mild illness but severely damages the fetus in early pregnancy",
+   "An RNA virus causing rash and joint pain in a young adult"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Poliovirus. Rubella virus is defined as an RNA virus that causes a mild illness but severely damages the fetus in early pregnancy.",
+  "explanation": "That describes poliovirus; rubella causes a mild illness and damages the fetus when infection happens early in pregnancy.",
   "topic_tag": "rna viruses"
  },
  {
@@ -6455,12 +6455,12 @@
   "question": "Which of the following statements about Aspergillus is INCORRECT?",
   "options": [
    "Angioinvasion is why the disease presents as tissue death rather than as simple inflammation",
-   "Inhaled conidia germinate in the airway and invade blood vessels, causing thrombosis and infarction",
    "A mould with septate hyphae branching at acute angles",
-   "It adheres to epithelium and produces enzymes that aid invasion when local defences are disturbed"
+   "Septate hyphae with sharp branching in lung tissue",
+   "Aspergillus is a dimorphic fungus that forms broad-based budding yeasts in tissue"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Candida albicans. Aspergillus is defined as a mould with septate hyphae branching at acute angles.",
+  "explanation": "Broad-based budding yeasts in tissue describe Blastomyces; Aspergillus is a mould with septate hyphae branching at acute angles.",
   "topic_tag": "mycology"
  },
  {
@@ -6534,13 +6534,13 @@
   "difficulty": "medium",
   "question": "Which statement about Blastomyces is NOT correct?",
   "options": [
-   "Inhaled conidia convert to yeast and provoke granulomatous inflammation that can mimic tuberculosis",
-   "A mould with septate hyphae branching at acute angles",
+   "Its clinical resemblance to tuberculosis is why the diagnosis depends on identifying the yeast form",
+   "Blastomyces is a yeast that depends on lipids and grows only where sebum is plentiful",
    "A dimorphic fungus that forms broad-based budding yeasts in tissue",
-   "Its clinical resemblance to tuberculosis is why the diagnosis depends on identifying the yeast form"
+   "A yeast with a broad-based bud in a skin specimen"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Aspergillus. Blastomyces is defined as a dimorphic fungus that forms broad-based budding yeasts in tissue.",
+  "explanation": "That describes Malassezia; Blastomyces is a dimorphic fungus with broad-based budding yeasts in tissue.",
   "topic_tag": "mycology"
  },
  {
@@ -6614,13 +6614,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Candida albicans is INCORRECT?",
   "options": [
-   "It adheres to epithelium and produces enzymes that aid invasion when local defences are disturbed",
-   "Rapid hyphal growth occludes vessels and destroys surrounding tissue with little inflammatory response",
    "It is an opportunist, so disease reflects a change in the host rather than a new exposure",
-   "A yeast that forms pseudohyphae and is part of the normal mucosal flora"
+   "Candida albicans is a dimorphic soil fungus acquired by inhaling arthroconidia",
+   "A yeast that forms pseudohyphae and is part of the normal mucosal flora",
+   "A budding yeast with pseudohyphae in a mouth smear"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Mucormycete. Candida albicans is defined as a yeast that forms pseudohyphae and is part of the normal mucosal flora.",
+  "explanation": "That describes Coccidioides; Candida is a yeast of the normal mucosal flora that becomes pathogenic when host defences change.",
   "topic_tag": "mycology"
  },
  {
@@ -6696,11 +6696,11 @@
   "options": [
    "The spherule is both the tissue form and the structure that spreads infection within the lung",
    "A dimorphic fungus of dry soil that forms spherules containing endospores in tissue",
-   "Its intracellular residence means the disease follows the same cell-mediated defence pattern as intracellular bacteria",
-   "Arthroconidia are inhaled and convert in the lung into spherules that release endospores on rupture"
+   "Coccidioides grows in tissue as a mould with broad non-septate hyphae that invade vessels",
+   "A spherule with endospores in a lung specimen"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Histoplasma capsulatum. Coccidioides is defined as a dimorphic fungus of dry soil that forms spherules containing endospores in tissue.",
+  "explanation": "Broad non-septate hyphae describe the mucormycetes; Coccidioides forms spherules containing endospores.",
   "topic_tag": "mycology"
  },
  {
@@ -6776,11 +6776,11 @@
   "options": [
    "Its capsule is both the virulence factor and the diagnostic marker, which is why capsular antigen testing is used",
    "An encapsulated yeast acquired from soil and bird droppings",
-   "The thick polysaccharide capsule resists phagocytosis and can be detected in cerebrospinal fluid",
-   "It adheres to alveolar cells and damages surfactant, producing a foamy exudate that blocks gas exchange"
+   "An encapsulated yeast in cerebrospinal fluid",
+   "Cryptococcus neoformans is a mould with broad non-septate hyphae that invades blood vessels"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Pneumocystis jirovecii. Cryptococcus neoformans is defined as an encapsulated yeast acquired from soil and bird droppings.",
+  "explanation": "That describes the mucormycetes; Cryptococcus is an encapsulated yeast.",
   "topic_tag": "mycology"
  },
  {
@@ -6854,13 +6854,13 @@
   "difficulty": "medium",
   "question": "Which statement about Dermatophyte is NOT correct?",
   "options": [
-   "Keratinases allow it to colonise the dead keratin layer while it avoids deeper tissue",
-   "Its dependence on lipid explains the distribution of the lesions on the trunk",
    "Because it stays in keratin, the lesion is superficial and the immune response is limited",
-   "A fungus that digests keratin in skin, hair and nails"
+   "A dermatophyte is a dimorphic fungus that converts to a yeast inside macrophages",
+   "A fungus that digests keratin in skin, hair and nails",
+   "A fungus cultured from scaly ring-shaped skin lesion"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Malassezia. Dermatophyte is defined as a fungus that digests keratin in skin, hair and nails.",
+  "explanation": "Dermatophytes digest keratin and stay in the keratin layer; they are not dimorphic fungi of macrophages.",
   "topic_tag": "mycology"
  },
  {
@@ -6934,13 +6934,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Histoplasma capsulatum is INCORRECT?",
   "options": [
-   "Inhaled spores convert to yeast and survive inside macrophages",
-   "Its capsule is both the virulence factor and the diagnostic marker, which is why capsular antigen testing is used",
+   "Its intracellular residence means the disease follows the same cell-mediated defence pattern as intracellular bacteria",
+   "Histoplasma capsulatum is a mould with broad non-septate hyphae that occludes vessels",
    "A dimorphic fungus that grows as a mould in soil and a yeast in tissue",
-   "Its intracellular residence means the disease follows the same cell-mediated defence pattern as intracellular bacteria"
+   "A small yeast seen inside macrophages in a lung biopsy"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Cryptococcus neoformans. Histoplasma capsulatum is defined as a dimorphic fungus that grows as a mould in soil and a yeast in tissue.",
+  "explanation": "That describes the mucormycetes; Histoplasma is a dimorphic fungus that survives as a yeast inside macrophages.",
   "topic_tag": "mycology"
  },
  {
@@ -7014,13 +7014,13 @@
   "difficulty": "medium",
   "question": "Which statement about Malassezia is NOT correct?",
   "options": [
-   "Angioinvasion is why the disease presents as tissue death rather than as simple inflammation",
-   "It requires fatty acids and grows where sebum is plentiful, provoking a local inflammatory response",
+   "Malassezia is a mould with septate hyphae that branch at acute angles in lung tissue",
+   "Its dependence on lipid explains the distribution of the lesions on the trunk",
    "A lipid-dependent yeast that forms part of normal skin flora",
-   "Its dependence on lipid explains the distribution of the lesions on the trunk"
+   "A yeast recovered from a scaly patch on the chest"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Aspergillus. Malassezia is defined as a lipid-dependent yeast that forms part of normal skin flora.",
+  "explanation": "That describes Aspergillus; Malassezia is a lipid-dependent yeast of normal skin flora.",
   "topic_tag": "mycology"
  },
  {
@@ -7096,11 +7096,11 @@
   "options": [
    "Its speed and vascular invasion make it a surgical as well as a medical problem",
    "A mould with broad non-septate hyphae that invades blood vessels and tissue",
-   "Rapid hyphal growth occludes vessels and destroys surrounding tissue with little inflammatory response",
-   "Its clinical resemblance to tuberculosis is why the diagnosis depends on identifying the yeast form"
+   "Broad ribbon-like hyphae in a necrotic facial lesion",
+   "Mucormycetes are encapsulated yeasts acquired from soil and bird droppings"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Blastomyces. Mucormycete is defined as a mould with broad non-septate hyphae that invades blood vessels and tissue.",
+  "explanation": "That describes Cryptococcus; the mucormycetes are moulds with broad non-septate hyphae.",
   "topic_tag": "mycology"
  },
  {
@@ -7174,13 +7174,13 @@
   "difficulty": "medium",
   "question": "Which statement about Pneumocystis jirovecii is NOT correct?",
   "options": [
-   "A fungus that colonises alveoli and causes pneumonia in the immunocompromised",
-   "It adheres to alveolar cells and damages surfactant, producing a foamy exudate that blocks gas exchange",
    "The organism rarely causes disease in a competent host, so its appearance marks a defect in cellular immunity",
-   "An encapsulated yeast acquired from soil and bird droppings"
+   "A fungus that colonises alveoli and causes pneumonia in the immunocompromised",
+   "A foamy alveolar exudate in a person with impaired cellular immunity",
+   "Pneumocystis jirovecii is a dimorphic fungus that forms spherules with endospores in lung tissue"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Cryptococcus neoformans. Pneumocystis jirovecii is defined as a fungus that colonises alveoli and causes pneumonia in the immunocompromised.",
+  "explanation": "That describes Coccidioides; Pneumocystis colonises alveoli and produces a foamy exudate.",
   "topic_tag": "mycology"
  },
  {
@@ -7254,13 +7254,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Active immunisation is INCORRECT?",
   "options": [
-   "Production of immunity by exposure to an antigen that stimulates the host response",
    "Protection takes time to develop but lasts, unlike the immediate short-lived effect of ready-made antibody",
-   "Invasive devices, antibiotics and crowded wards allow resistant organisms to colonise and enter",
-   "Antigen presentation generates memory cells, so a later exposure is met rapidly"
+   "Production of immunity by exposure to an antigen that stimulates the host response",
+   "Active immunisation gives immediate protection through ready-made antibody that lasts only a few weeks",
+   "Memory cells formed after a vaccine dose"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Healthcare-associated infection. Active immunisation is defined as production of immunity by exposure to an antigen that stimulates the host response.",
+  "explanation": "That describes passive immunisation; active immunisation takes time and generates memory.",
   "topic_tag": "immunity"
  },
  {
@@ -7334,13 +7334,13 @@
   "difficulty": "medium",
   "question": "Which statement about Autoclave sterilisation is NOT correct?",
   "options": [
-   "B cells recognising antigen differentiate into antibody-secreting cells with T cell help",
-   "Pressurised steam raises the temperature above boiling so proteins denature irreversibly",
+   "Boiling at atmospheric pressure destroys spores and is therefore true sterilisation",
+   "Only a process that kills spores can be called sterilisation, which is why boiling alone is insufficient",
    "Destruction of all microbial life including spores by steam under pressure",
-   "Only a process that kills spores can be called sterilisation, which is why boiling alone is insufficient"
+   "Steam under pressure used for surgical instruments"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Humoral immunity. Autoclave sterilisation is defined as destruction of all microbial life including spores by steam under pressure.",
+  "explanation": "Boiling leaves spores intact; sterilisation needs steam under pressure above the boiling point.",
   "topic_tag": "infection control"
  },
  {
@@ -7414,13 +7414,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Cell-mediated immunity is INCORRECT?",
   "options": [
-   "Cytotoxic cells kill infected targets while helper cells activate macrophages to destroy ingested organisms",
+   "It is the defence against intracellular organisms, which is why its loss permits reactivation of latent infection",
    "Protection mediated by T lymphocytes acting on infected cells and on macrophages",
-   "An antibody dimer secreted onto mucosal surfaces",
-   "It is the defence against intracellular organisms, which is why its loss permits reactivation of latent infection"
+   "Cell-mediated immunity depends on antibody produced by plasma cells neutralising toxins",
+   "Macrophage activation in a tuberculous granuloma"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Secretory IgA. Cell-mediated immunity is defined as protection mediated by T lymphocytes acting on infected cells and on macrophages.",
+  "explanation": "That describes humoral immunity; cell-mediated immunity is carried out by T lymphocytes acting on infected cells and macrophages.",
   "topic_tag": "immunity"
  },
  {
@@ -7495,12 +7495,12 @@
   "question": "Which statement about Disinfection is NOT correct?",
   "options": [
    "The distinction from sterilisation matters, since spore-forming organisms may survive a disinfectant",
-   "Chemical agents disrupt membranes or proteins of vegetative organisms on contact",
-   "Barriers, phagocytes, complement and cytokines respond to conserved microbial patterns",
-   "Reduction of pathogenic organisms on inanimate surfaces without necessarily destroying spores"
+   "Reduction of pathogenic organisms on inanimate surfaces without necessarily destroying spores",
+   "Disinfection is the destruction of all microbial life including spores on any surface",
+   "Chemical treatment of a ward surface"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Innate immunity. Disinfection is defined as reduction of pathogenic organisms on inanimate surfaces without necessarily destroying spores.",
+  "explanation": "That describes sterilisation; disinfection reduces organisms on surfaces and may leave spores alive.",
   "topic_tag": "infection control"
  },
  {
@@ -7574,13 +7574,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Healthcare-associated infection is INCORRECT?",
   "options": [
-   "An infection acquired during care that was not present or incubating on admission",
-   "Antigen presentation generates memory cells, so a later exposure is met rapidly",
    "The organisms involved are usually the host own flora or ward strains selected by antimicrobial pressure",
-   "Invasive devices, antibiotics and crowded wards allow resistant organisms to colonise and enter"
+   "A healthcare-associated infection is one that was already present or incubating at the time of admission",
+   "An infection acquired during care that was not present or incubating on admission",
+   "A urinary infection appearing after catheter insertion"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Active immunisation. Healthcare-associated infection is defined as an infection acquired during care that was not present or incubating on admission.",
+  "explanation": "An infection present or incubating on admission is community-acquired; a healthcare-associated one appears during or after care.",
   "topic_tag": "infection control"
  },
  {
@@ -7655,12 +7655,12 @@
   "question": "Which statement about Herd immunity is NOT correct?",
   "options": [
    "The proportion needed depends on how transmissible the organism is, so a highly infectious agent demands higher coverage",
-   "Reduced susceptible density interrupts chains of transmission so the organism cannot circulate",
    "Indirect protection of susceptible people when enough of the population is immune",
-   "Cytotoxic cells kill infected targets while helper cells activate macrophages to destroy ingested organisms"
+   "Unvaccinated children protected because most classmates are immune",
+   "Herd immunity protects the individual by giving them ready-made antibody directly"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Cell-mediated immunity. Herd immunity is defined as indirect protection of susceptible people when enough of the population is immune.",
+  "explanation": "Herd immunity is indirect protection from reduced transmission; it does not supply antibody to the individual.",
   "topic_tag": "epidemiology"
  },
  {
@@ -7734,13 +7734,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Humoral immunity is INCORRECT?",
   "options": [
+   "Antibody acts against extracellular organisms and toxins, so it fails once the organism is inside a cell",
+   "Humoral immunity is carried out by cytotoxic T cells that kill infected cells",
    "Protection mediated by antibody produced by plasma cells",
-   "An infection acquired during care that was not present or incubating on admission",
-   "B cells recognising antigen differentiate into antibody-secreting cells with T cell help",
-   "Antibody acts against extracellular organisms and toxins, so it fails once the organism is inside a cell"
+   "Neutralising antibody produced after vaccination"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Healthcare-associated infection. Humoral immunity is defined as protection mediated by antibody produced by plasma cells.",
+  "explanation": "That describes cell-mediated immunity; humoral immunity is antibody from plasma cells acting on extracellular organisms and toxins.",
   "topic_tag": "immunity"
  },
  {
@@ -7814,13 +7814,13 @@
   "difficulty": "medium",
   "question": "Which statement about Innate immunity is NOT correct?",
   "options": [
-   "Chemical agents disrupt membranes or proteins of vegetative organisms on contact",
+   "Innate immunity is specific and requires prior exposure to the organism",
    "It holds the infection while specific immunity develops, and its failure shows as repeated pyogenic infection",
-   "Barriers, phagocytes, complement and cytokines respond to conserved microbial patterns",
-   "The immediate non-specific defence that operates without prior exposure"
+   "The immediate non-specific defence that operates without prior exposure",
+   "Phagocyte attack on bacteria within minutes of entry"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Disinfection. Innate immunity is defined as the immediate non-specific defence that operates without prior exposure.",
+  "explanation": "Innate immunity is immediate and non-specific; specificity and memory belong to the adaptive response.",
   "topic_tag": "immunity"
  },
  {
@@ -7894,13 +7894,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Normal flora is INCORRECT?",
   "options": [
-   "The distinction from sterilisation matters, since spore-forming organisms may survive a disinfectant",
-   "The resident microbial population of the body surfaces",
+   "Normal flora consists of organisms that are always pathogenic whenever they are present",
    "Its disruption by antibiotics removes colonisation resistance, which is why overgrowth follows treatment",
-   "It occupies receptors and consumes nutrients, depriving pathogens of attachment sites and food"
+   "The resident microbial population of the body surfaces",
+   "Bowel bacteria preventing overgrowth of a newcomer"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Disinfection. Normal flora is defined as the resident microbial population of the body surfaces.",
+  "explanation": "Normal flora is the resident population of body surfaces; it is usually harmless and provides colonisation resistance.",
   "topic_tag": "immunity"
  },
  {
@@ -7974,13 +7974,13 @@
   "difficulty": "medium",
   "question": "Which statement about Secretory IgA is NOT correct?",
   "options": [
-   "It occupies receptors and consumes nutrients, depriving pathogens of attachment sites and food",
+   "Secretory IgA is a pentamer found mainly in the bloodstream that activates complement strongly",
    "It neutralises organisms before they attach, so it protects the surface without invoking inflammation",
    "An antibody dimer secreted onto mucosal surfaces",
-   "It is transported across epithelium by a receptor that releases it into secretions"
+   "Antibody in breast milk or intestinal secretions"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Normal flora. Secretory IgA is defined as an antibody dimer secreted onto mucosal surfaces.",
+  "explanation": "That describes IgM; secretory IgA is a dimer on mucosal surfaces and does not rely on complement.",
   "topic_tag": "immunity"
  },
  {
