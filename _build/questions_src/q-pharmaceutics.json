@@ -6,7 +6,7 @@
   "difficulty": "easy",
   "question": "A dosage form is:",
   "options": [
-   "the chemical name of the drug",
+   "the chemical name",
    "the finished medicine",
    "the pure active ingredient",
    "the approved trade name"
@@ -38,10 +38,10 @@
   "difficulty": "easy",
   "question": "Which of these is a liquid dosage form?",
   "options": [
-   "a hard gelatin capsule",
+   "hard capsule",
    "a dusting powder",
    "an oral elixir",
-   "a semisolid cream"
+   "semisolid"
   ],
   "answer_index": 2,
   "explanation": "Elixirs are clear hydroalcoholic liquids for oral use.",
@@ -54,8 +54,8 @@
   "difficulty": "easy",
   "question": "Which dosage form is applied to intact skin?",
   "options": [
-   "an intravenous injection",
-   "an oral syrup",
+   "injection",
+   "oral syrup",
    "a sublingual tablet",
    "an ointment"
   ],
@@ -73,7 +73,7 @@
    "buccal pouch",
    "conjunctival sac",
    "rectum",
-   "nasal cavity"
+   "nose"
   ],
   "answer_index": 2,
   "explanation": "Suppositories melt or dissolve in the rectum.",
@@ -86,8 +86,8 @@
   "difficulty": "easy",
   "question": "The sublingual route places the drug:",
   "options": [
-   "against the nasal mucosa",
-   "between cheek and gum",
+   "nasal mucosa",
+   "cheek and gum",
    "on the skin behind the ear",
    "under the tongue"
   ],
@@ -103,9 +103,9 @@
   "question": "An injection is given by the:",
   "options": [
    "parenteral route",
-   "topical route for skin action",
+   "topical route",
    "buccal route for cheek absorption",
-   "rectal route for local action"
+   "rectal route"
   ],
   "answer_index": 0,
   "explanation": "Parenteral means the drug bypasses the gut.",
@@ -150,8 +150,8 @@
   "difficulty": "easy",
   "question": "The inscription of a prescription lists the:",
   "options": [
-   "pharmacy address",
-   "refill instructions",
+   "pharmacy",
+   "refills",
    "patient's name",
    "ingredients"
   ],
@@ -198,7 +198,7 @@
   "difficulty": "easy",
   "question": "One thousand milligrams make one:",
   "options": [
-   "kilogram",
+   "kg",
    "millilitre",
    "gram",
    "microgram"
@@ -232,8 +232,8 @@
   "options": [
    "molecular weight",
    "volume",
-   "surface area",
-   "time of flow"
+   "area",
+   "flow"
   ],
   "answer_index": 1,
   "explanation": "Density compares mass with the space it fills.",
@@ -296,7 +296,7 @@
   "options": [
    "compounds described in journals",
    "official standards",
-   "hospital case notes",
+   "case notes",
    "recipes held by one company"
   ],
   "answer_index": 1,
@@ -439,7 +439,7 @@
   "question": "Why is percentage strength stated with its basis?",
   "options": [
    "the hydrate form differs",
-   "the density differs",
+   "density differs",
    "the crystal form differs",
    "w/w and w/v differ"
   ],
@@ -472,7 +472,7 @@
   "options": [
    "the crystal form differs",
    "body size differs",
-   "the drug salt differs",
+   "salt differs",
    "the route of use differs"
   ],
   "answer_index": 1,
@@ -489,7 +489,7 @@
    "its units are decimal",
    "its units are apothecary",
    "its units are avoirdupois",
-   "its units are imperial"
+   "units are imperial"
   ],
   "answer_index": 0,
   "explanation": "Decimal steps make conversion simple and safe.",
@@ -520,7 +520,7 @@
   "options": [
    "one symbol can be misread",
    "abbreviations shorten the directions",
-   "abbreviations save writing time",
+   "abbreviations save time",
    "abbreviations suit the computer"
   ],
   "answer_index": 0,
@@ -646,7 +646,7 @@
   "difficulty": "hard",
   "question": "A prescription reads 'stat'. The dose is given:",
   "options": [
-   "at bedtime",
+   "hourly",
    "when required",
    "at hourly intervals",
    "at once"
@@ -726,7 +726,7 @@
   "difficulty": "hard",
   "question": "A formula is halved. Which amount needs the closest weighing?",
   "options": [
-   "the sucrose base",
+   "sucrose base",
    "the preservative solution",
    "the purified water",
    "the potent drug"
@@ -742,7 +742,7 @@
   "difficulty": "hard",
   "question": "Which dispensing mistake is the most serious?",
   "options": [
-   "a late delivery",
+   "late delivery",
    "a missing receipt",
    "the wrong drug",
    "a missing signature"
