@@ -809,7 +809,7 @@
    "6",
    "12",
    "8",
-   "24"
+   "108"
   ],
   "answer_index": 1,
   "explanation": "The power rule gives f'(x) = 3x^2, so at x = 2 the value is 3 times 4 = 12.",
@@ -825,7 +825,7 @@
    "16",
    "24",
    "32",
-   "64"
+   "128"
   ],
   "answer_index": 2,
   "explanation": "The derivative is 4x^3, which is 4 times 8 = 32 at x = 2.",
@@ -840,7 +840,7 @@
   "options": [
    "7",
    "14",
-   "98",
+   "686",
    "49"
   ],
   "answer_index": 1,
@@ -887,7 +887,7 @@
   "question": "If f'(x) = 4 and g'(x) = 6, what is the derivative of f + g?",
   "options": [
    "4",
-   "24",
+   "240",
    "2",
    "10"
   ],
@@ -921,7 +921,7 @@
    "2",
    "4",
    "0",
-   "5"
+   "105"
   ],
   "answer_index": 1,
   "explanation": "Differentiate term by term to 6x^2 + 2x - 4, then put x = 1: 6 + 2 - 4 = 4.",
@@ -936,7 +936,7 @@
   "options": [
    "46",
    "12",
-   "72",
+   "108",
    "36"
   ],
   "answer_index": 3,
@@ -950,7 +950,7 @@
   "difficulty": "easy",
   "question": "What is the derivative of 1/x at x = 2?",
   "options": [
-   "-0.5",
+   "-0.125",
    "-2",
    "-0.25",
    "0.25"
@@ -969,7 +969,7 @@
    "0.0625",
    "-0.0625",
    "-4",
-   "-0.25"
+   "-0.03125"
   ],
   "answer_index": 1,
   "explanation": "The derivative -1/x^2 gives -1/16 = -0.0625 at x = 4.",
@@ -982,7 +982,7 @@
   "difficulty": "easy",
   "question": "What is the derivative of sqrt(x) at x = 9?",
   "options": [
-   "0.3333",
+   "0.08333",
    "0.1667",
    "6",
    "3"
@@ -998,7 +998,7 @@
   "difficulty": "easy",
   "question": "What is the slope of the tangent to y = x^2 - 3 at x = 2?",
   "options": [
-   "3",
+   "2.5",
    "1",
    "5",
    "4"
@@ -1016,7 +1016,7 @@
   "options": [
    "3",
    "4",
-   "1",
+   "0.5",
    "2"
   ],
   "answer_index": 0,
@@ -1047,7 +1047,7 @@
   "question": "A particle has position s(t) = 2t^2 - 3t + 1 metres. What is its velocity at t = 2 seconds?",
   "options": [
    "5",
-   "7",
+   "7.5",
    "3",
    "4"
   ],
@@ -1079,7 +1079,7 @@
   "question": "For f(x) = 3x^2, what is f'(2)?",
   "options": [
    "12",
-   "6",
+   "6.5",
    "9",
    "24"
   ],
@@ -1096,7 +1096,7 @@
   "options": [
    "20",
    "11",
-   "25",
+   "125",
    "10"
   ],
   "answer_index": 3,
@@ -1113,7 +1113,7 @@
    "12",
    "6",
    "8",
-   "24"
+   "128"
   ],
   "answer_index": 0,
   "explanation": "The derivative 3s^2 gives 3 times 4 = 12 at s = 2.",
@@ -1126,7 +1126,7 @@
   "difficulty": "medium",
   "question": "If f(x) = (2x + 1)(x^2 + 3), what is f'(2)?",
   "options": [
-   "8",
+   "8.5",
    "14",
    "20",
    "34"
@@ -1142,7 +1142,7 @@
   "difficulty": "medium",
   "question": "What is the derivative of (3x - 1)(2x^2 + 1) at x = 1?",
   "options": [
-   "9",
+   "9.5",
    "8",
    "12",
    "17"
@@ -1160,7 +1160,7 @@
   "options": [
    "0.75",
    "2",
-   "1.25",
+   "0.375",
    "0"
   ],
   "answer_index": 0,
@@ -1177,7 +1177,7 @@
    "4",
    "0.6875",
    "0",
-   "1.312"
+   "0.91667"
   ],
   "answer_index": 1,
   "explanation": "The rule gives (4(x + 4) - (4x + 5))/(x + 4)^2, which is 11/16 = 0.6875 at x = 0.",
@@ -1225,7 +1225,7 @@
    "16",
    "32",
    "42",
-   "64"
+   "128"
   ],
   "answer_index": 1,
   "explanation": "The derivative is 4(x + 2)^3, which is 4 times 8 = 32 at x = 0.",
@@ -1239,7 +1239,7 @@
   "question": "If f(x) = 5x^3 + 2x^2 - 3x + 1, what is f''(1)?",
   "options": [
    "34",
-   "12",
+   "12.5",
    "30",
    "4"
   ],
@@ -1257,7 +1257,7 @@
    "32",
    "29",
    "18",
-   "64"
+   "128"
   ],
   "answer_index": 0,
   "explanation": "The second derivative is 18x - 4, which is 32 at x = 2.",
@@ -1270,7 +1270,7 @@
   "difficulty": "medium",
   "question": "The tangent to y = x^3 - 3x^2 + 2x + 5 at x = 2 meets the y-axis at which value?",
   "options": [
-   "9",
+   "9.5",
    "1",
    "5",
    "2"
@@ -1289,7 +1289,7 @@
    "-2",
    "2",
    "4",
-   "6"
+   "6.5"
   ],
   "answer_index": 0,
   "explanation": "The value is 2 and the slope is 4, so the tangent is y = 2 + 4(x - 1) and the intercept is -2.",
@@ -1304,7 +1304,7 @@
   "options": [
    "-0.25",
    "4",
-   "-0.2",
+   "-0.125",
    "-4"
   ],
   "answer_index": 0,
@@ -1336,7 +1336,7 @@
   "options": [
    "3",
    "13",
-   "14",
+   "14.5",
    "12"
   ],
   "answer_index": 1,
@@ -1351,7 +1351,7 @@
   "question": "If f(x) = (3x - 1)^2(2x + 4), what is f'(0)?",
   "options": [
    "-11",
-   "-44",
+   "-44.5",
    "-22",
    "4"
   ],
@@ -1368,7 +1368,7 @@
   "options": [
    "82",
    "72",
-   "10",
+   "10.5",
    "12"
   ],
   "answer_index": 0,
@@ -1382,7 +1382,7 @@
   "difficulty": "medium",
   "question": "If f(x) = x^4 - 2x^3, what is f'''(1)?",
   "options": [
-   "18",
+   "18.5",
    "6",
    "12",
    "4"
@@ -1400,7 +1400,7 @@
   "options": [
    "6",
    "3 + h",
-   "9 + h",
+   "9 + 3h",
    "6 + h"
   ],
   "answer_index": 3,
@@ -1414,7 +1414,7 @@
   "difficulty": "medium",
   "question": "The surface area of a sphere is A(r) = 4(3.14)r^2. What is dA/dr at r = 3?",
   "options": [
-   "113",
+   "113.04",
    "37.68",
    "75.36",
    "28.26"
@@ -1433,7 +1433,7 @@
    "50.24",
    "25.12",
    "12.56",
-   "33.49"
+   "167.47"
   ],
   "answer_index": 0,
   "explanation": "The derivative is 4(3.14)r^2, which is 4 times 3.14 times 4 = 50.24 at r = 2.",
@@ -1462,7 +1462,7 @@
   "difficulty": "hard",
   "question": "A circle x^2 + y^2 = r^2 passes through (4, 3). What is the slope of its tangent there?",
   "options": [
-   "1.333",
+   "1.33333",
    "-0.75",
    "-1",
    "-1.333"
@@ -1496,7 +1496,7 @@
   "options": [
    "11",
    "5",
-   "6",
+   "6.5",
    "0"
   ],
   "answer_index": 0,
@@ -1511,7 +1511,7 @@
   "question": "If f(x) = (x + 1)(x + 2)(x + 4), what is f'(0)?",
   "options": [
    "6",
-   "10",
+   "10.5",
    "8",
    "14"
   ],
@@ -1527,7 +1527,7 @@
   "question": "If f(x) = sqrt(x + 1)/(x + 3), what is f'(0)?",
   "options": [
    "0.05556",
-   "0.04167",
+   "0.041667",
    "0.08333",
    "0.25"
   ],
@@ -1558,7 +1558,7 @@
   "difficulty": "hard",
   "question": "Where does y = x^2 - 4x + 1 have a horizontal tangent?",
   "options": [
-   "4",
+   "4.5",
    "2",
    "1",
    "0"
@@ -1576,7 +1576,7 @@
   "options": [
    "-4",
    "0.25",
-   "-0.5",
+   "-0.125",
    "-0.25"
   ],
   "answer_index": 3,
@@ -1591,7 +1591,7 @@
   "question": "For the curve xy = 12, what is dy/dx at the point (3, 4)?",
   "options": [
    "-0.75",
-   "1.333",
+   "1.33333",
    "-1.333",
    "4"
   ],
