@@ -61,6 +61,7 @@ DISPLAY = {
     "Computer Networks": "شبكات الحاسب",
     "Algorithms": "الخوارزميات وتركيب البيانات",
     "Clinical Pharmacy and Practice": "الصيدلة الإكلينيكية",
+    "Software Engineering": "هندسة البرمجيات",
     "Critical Care": "الرعاية المركزة",
     "Programming Fundamentals": "أساسيات البرمجة",
     "CS": "أساسيات البرمجة",
