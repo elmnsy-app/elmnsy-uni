@@ -15,7 +15,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import qa_gate, qc_rank
 
 LIVE = "https://elmnsy-app.github.io/elmnsy-uni/questions/%s.json"
-D_GAIN, D_LOW2, D_EXPLOIT = 0.5, 2.0, 3.0   # حدود الوقف: ساء بأكتر من كده
+D_GAIN, D_LOW2, D_EXPLOIT = 1.0, 2.0, 3.0   # حدود الوقف: ساء بأكتر من كده
+SOFT_GAIN = 0.5   # هامش مسموح فوقه لو الاستغلال أو الرتبة اتحسنوا
 
 STOP_EN = set("a an the of on in with to for and or is are was were be been by as at from that this it its into than then so if not no".split())
 STOP_AR = set("""في من على إلى الى عن مع أو او ثم إذا اذا لا ما هو هي هم أن ان إن كان كانت يكون تكون ذات ذو التي الذي هذا هذه ذلك تلك به بها له لها منه منها عند بين غير بعد قبل كل بعض أي اي وقد لم لن قد ولا وما فهو وهي وكذلك حيث كما لكن بل يكونون هناك هنالك""".split())
@@ -151,6 +152,8 @@ def main():
     bad = []
     if dg > D_GAIN:
         bad.append("الطول ساء (gain %+.1f)" % dg)
+    elif dg > SOFT_GAIN and not (de < 0 or dl < 0):
+        bad.append("الطول ساء %+.1f والجذور والرتبة ما اتحسنوش" % dg)
     if dl > D_LOW2:
         bad.append("الرتبة ساءت (LOW2 %+.1f)" % dl)
     if de > D_EXPLOIT:

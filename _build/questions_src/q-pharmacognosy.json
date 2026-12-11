@@ -6,12 +6,12 @@
   "difficulty": "easy",
   "question": "Pharmacognosy is the study of:",
   "options": [
-   "synthetic dye manufacture",
-   "synthetic drugs and their synthesis",
+   "surgical procedures",
    "drugs of natural origin",
-   "surgical procedures"
+   "synthetic drugs and their synthesis",
+   "synthetic dye manufacture"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "It covers crude drugs and their constituents.",
   "topic_tag": "definition"
  },
@@ -22,12 +22,12 @@
   "difficulty": "easy",
   "question": "A crude drug is a natural substance used as medicine with:",
   "options": [
-   "minimal processing",
+   "a synthetic route",
    "full chemical purification",
    "no plant origin",
-   "a synthetic route"
+   "minimal processing"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "It is used much as it is obtained from nature.",
   "topic_tag": "definition"
  },
@@ -38,12 +38,12 @@
   "difficulty": "easy",
   "question": "Crude drugs come from:",
   "options": [
-   "The animal kingdom of the body",
-   "The three natural kingdoms of life",
    "The plant kingdom and no other",
-   "The mineral kingdom of the rocks"
+   "The mineral kingdom of the rocks",
+   "The three natural kingdoms of life",
+   "The animal kingdom of the body"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "All three kingdoms supply crude drugs.",
   "topic_tag": "sources"
  },
@@ -54,9 +54,9 @@
   "difficulty": "easy",
   "question": "An organised crude drug is one that:",
   "options": [
+   "is fully extracted",
    "is a dried juice",
    "is a gum or resin",
-   "is fully extracted",
    "has cells"
   ],
   "answer_index": 3,
@@ -70,10 +70,10 @@
   "difficulty": "easy",
   "question": "An unorganised crude drug is one that:",
   "options": [
-   "is a whole leaf",
+   "has cellular structure",
    "is a root",
    "is a secretion",
-   "has cellular structure"
+   "is a whole leaf"
   ],
   "answer_index": 2,
   "explanation": "Secretions and extracts have no cellular form.",
@@ -86,8 +86,8 @@
   "difficulty": "easy",
   "question": "The morphological classification of crude drugs groups them by:",
   "options": [
-   "therapeutic action",
    "alphabetical order",
+   "therapeutic action",
    "chemical family",
    "plant part used"
   ],
@@ -102,12 +102,12 @@
   "difficulty": "easy",
   "question": "A chemical classification of crude drugs groups them by their:",
   "options": [
-   "harvest season",
+   "chemical constituents",
    "plant part",
    "their country of origin",
-   "chemical constituents"
+   "harvest season"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Glycosides, alkaloids and oils form the groups.",
   "topic_tag": "classification"
  },
@@ -118,12 +118,12 @@
   "difficulty": "easy",
   "question": "A pharmacological classification groups crude drugs by their:",
   "options": [
-   "botanical family",
+   "solubility in water",
    "molecular weight",
-   "therapeutic action",
-   "solubility in water"
+   "botanical family",
+   "therapeutic action"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Drugs acting on the gut are placed together.",
   "topic_tag": "classification"
  },
@@ -134,12 +134,12 @@
   "difficulty": "easy",
   "question": "A taxonomic classification uses the:",
   "options": [
-   "plant family and species",
    "plant part",
-   "active constituent",
-   "the therapeutic use of the drug"
+   "the therapeutic use of the drug",
+   "plant family and species",
+   "active constituent"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Botanical names define the group.",
   "topic_tag": "classification"
  },
@@ -150,8 +150,8 @@
   "difficulty": "easy",
   "question": "The botanical name of a plant is written as:",
   "options": [
-   "family and variety",
    "species and family",
+   "family and variety",
    "order and genus",
    "genus and species"
   ],
@@ -166,8 +166,8 @@
   "difficulty": "easy",
   "question": "A leaf drug is collected mainly when the plant is:",
   "options": [
-   "dormant in winter",
    "fully dried",
+   "dormant in winter",
    "actively growing",
    "cut down"
   ],
@@ -198,12 +198,12 @@
   "difficulty": "easy",
   "question": "Roots and rhizomes are usually collected when the plant is:",
   "options": [
-   "dying back",
+   "in full flower",
    "seedling stage",
-   "in early leaf",
-   "in full flower"
+   "dying back",
+   "in early leaf"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Underground parts store food at that stage.",
   "topic_tag": "collection"
  },
@@ -214,12 +214,12 @@
   "difficulty": "easy",
   "question": "Drying a crude drug mainly serves to:",
   "options": [
-   "raise its water content",
    "prevent enzyme action",
+   "raise its water content",
    "add bulk",
    "increase weight"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Water removal stops enzymes and moulds.",
   "topic_tag": "processing"
  },
@@ -230,12 +230,12 @@
   "difficulty": "easy",
   "question": "Crude drugs are stored away from:",
   "options": [
-   "dry air",
-   "dark cupboards",
    "sealed jars",
-   "light and damp"
+   "light and damp",
+   "dark cupboards",
+   "dry air"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Light and damp spoil the constituents.",
   "topic_tag": "storage"
  },
@@ -246,12 +246,12 @@
   "difficulty": "easy",
   "question": "A pharmacopoeia is a book that gives:",
   "options": [
-   "The shelf life of the food products",
    "The trade names of the products",
    "The official standards for drugs",
+   "The shelf life of the food products",
    "Notes on the collection of plants"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "It sets the tests a drug must pass.",
   "topic_tag": "standards"
  },
@@ -262,12 +262,12 @@
   "difficulty": "easy",
   "question": "Primary metabolites are those needed for:",
   "options": [
-   "The therapeutic action of the drug",
+   "Growth and the life of the plant",
    "The formation of the plant pigments",
-   "The defence of the plant against pests",
-   "Growth and the life of the plant"
+   "The therapeutic action of the drug",
+   "The defence of the plant against pests"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Sugars and amino acids keep the plant alive.",
   "topic_tag": "metabolites"
  },
@@ -279,9 +279,9 @@
   "question": "Secondary metabolites are compounds that mainly serve the plant for:",
   "options": [
    "defence",
-   "basic growth",
    "water transport",
-   "cell division"
+   "cell division",
+   "basic growth"
   ],
   "answer_index": 0,
   "explanation": "Alkaloids and oils help the plant survive.",
@@ -294,12 +294,12 @@
   "difficulty": "easy",
   "question": "A cultivated source of a crude drug gives:",
   "options": [
-   "no standardisation",
    "unpredictable supply",
+   "a steady supply",
    "lower purity",
-   "a steady supply"
+   "no standardisation"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Farming gives a regular and graded crop.",
   "topic_tag": "sources"
  },
@@ -310,12 +310,12 @@
   "difficulty": "easy",
   "question": "Ethnobotany is the study of:",
   "options": [
-   "Plant chemistry in the laboratory",
-   "The use of plants by local people",
    "Plant tissue culture in the laboratory",
-   "Plant genetics and its own variation"
+   "Plant genetics and its own variation",
+   "Plant chemistry in the laboratory",
+   "The use of plants by local people"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "It records how communities use plants.",
   "topic_tag": "history"
  },
@@ -328,8 +328,8 @@
   "options": [
    "Metal working in the ancient world",
    "Medicinal plants and their uses",
-   "Roman law and its own courts",
-   "Surgical tools that were used then"
+   "Surgical tools that were used then",
+   "Roman law and its own courts"
   ],
   "answer_index": 1,
   "explanation": "It lists hundreds of plant remedies.",
@@ -342,12 +342,12 @@
   "difficulty": "medium",
   "question": "Dioscorides is known for his work on:",
   "options": [
-   "medicinal plants",
    "mineral acids",
-   "animal anatomy",
-   "surgical stitching"
+   "surgical stitching",
+   "medicinal plants",
+   "animal anatomy"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "His herbal described hundreds of drugs.",
   "topic_tag": "history"
  },
@@ -358,12 +358,12 @@
   "difficulty": "medium",
   "question": "Wild collection of a crude drug is preferred when the plant:",
   "options": [
-   "cannot be cultivated",
+   "is very common",
    "has a short season",
-   "grows quickly on farms",
-   "is very common"
+   "cannot be cultivated",
+   "grows quickly on farms"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Some species refuse field cultivation.",
   "topic_tag": "sources"
  },
@@ -374,12 +374,12 @@
   "difficulty": "medium",
   "question": "Which factor most affects the alkaloid content of a leaf drug?",
   "options": [
-   "the drying tray material",
-   "the storage shelf",
    "the harvest season",
-   "the sieve mesh size"
+   "the sieve mesh size",
+   "the storage shelf",
+   "the drying tray material"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Alkaloids peak at a particular growth stage.",
   "topic_tag": "quality"
  },
@@ -390,12 +390,12 @@
   "difficulty": "medium",
   "question": "A crude drug is described as official when it is:",
   "options": [
-   "sold in a market",
    "in a pharmacopoeia",
    "used by local healers",
-   "grown abroad"
+   "grown abroad",
+   "sold in a market"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Official means it has a published standard.",
   "topic_tag": "standards"
  },
@@ -406,12 +406,12 @@
   "difficulty": "medium",
   "question": "An organised drug is examined microscopically for its:",
   "options": [
-   "cells and tissues",
    "extractive value",
-   "the volatile content",
-   "ash value"
+   "trichomes",
+   "cells and tissues",
+   "the infusion content"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Cells, fibres and stomata identify the part.",
   "topic_tag": "evaluation"
  },
@@ -422,12 +422,12 @@
   "difficulty": "medium",
   "question": "A gum is classed as an unorganised drug because it is a:",
   "options": [
-   "secretion",
-   "whole leaf",
    "dried root",
-   "flower bud"
+   "whole leaf",
+   "flower bud",
+   "secretion"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Secretions carry no cellular organisation.",
   "topic_tag": "classification"
  },
@@ -439,8 +439,8 @@
   "question": "The genus and species name of a drug plant is called its:",
   "options": [
    "trade name",
-   "local dialect name",
    "common name",
+   "local dialect name",
    "Latin name"
   ],
   "answer_index": 3,
@@ -454,12 +454,12 @@
   "difficulty": "medium",
   "question": "Adulteration of a crude drug means the drug is:",
   "options": [
-   "debased",
-   "stored badly",
    "collected late",
-   "dried too fast"
+   "debased",
+   "dried too fast",
+   "stored badly"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A cheaper material is passed off as the drug.",
   "topic_tag": "quality"
  },
@@ -471,11 +471,11 @@
   "question": "The chief value of a herbarium specimen is that it:",
   "options": [
    "shows the drug's action",
-   "gives the plant's age",
    "identifies the plant",
+   "gives the plant's age",
    "gives the dose"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "A pressed specimen fixes the plant's identity.",
   "topic_tag": "evaluation"
  },
@@ -487,9 +487,9 @@
   "question": "The stage of collection matters because the active constituent:",
   "options": [
    "Varies through the course of the year",
+   "Depends on the demand of the market",
    "Not changes in the living plant tissue",
-   "Depends on the soil and nothing else",
-   "Depends on the demand of the market"
+   "Depends on the soil and nothing else"
   ],
   "answer_index": 0,
   "explanation": "Each drug has a best harvest time.",
@@ -502,12 +502,12 @@
   "difficulty": "medium",
   "question": "Drying at too high a temperature can:",
   "options": [
-   "remove the ash",
-   "destroy the drug",
+   "improve the texture",
    "increase the yield",
-   "improve the texture"
+   "destroy the drug",
+   "remove the ash"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Heat damages volatile and labile compounds.",
   "topic_tag": "processing"
  },
@@ -518,12 +518,12 @@
   "difficulty": "medium",
   "question": "Storage in damp conditions mainly leads to:",
   "options": [
-   "loss of weight",
-   "higher potency",
    "mould and pests",
-   "a firmer texture"
+   "higher potency",
+   "a firmer texture",
+   "loss of weight"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Moisture invites moulds and pests.",
   "topic_tag": "storage"
  },
@@ -534,12 +534,12 @@
   "difficulty": "medium",
   "question": "A drug obtained from an animal source is:",
   "options": [
+   "fermentation",
    "acacia",
    "cod liver oil",
-   "starch",
    "the gum tragacanth"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Cod liver oil comes from fish livers.",
   "topic_tag": "sources"
  },
@@ -552,8 +552,8 @@
   "options": [
    "agar",
    "kaolin",
-   "gelatin",
-   "honey"
+   "honey",
+   "gelatin"
   ],
   "answer_index": 1,
   "explanation": "Kaolin is a natural clay.",
@@ -567,11 +567,11 @@
   "question": "The chemical classification of drugs is useful because it:",
   "options": [
    "groups by plant part",
-   "follows the alphabet",
    "follows the family",
-   "links class to use"
+   "links class to use",
+   "follows the alphabet"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Related structures often act in related ways.",
   "topic_tag": "classification"
  },
@@ -582,12 +582,12 @@
   "difficulty": "medium",
   "question": "A tincture differs from a crude drug because the drug has been:",
   "options": [
+   "Frozen at a very low temperature",
    "Dried and then finely powdered first",
    "Powdered and then stored for long",
-   "Extracted into an alcohol solvent",
-   "Frozen at a very low temperature"
+   "Extracted into an alcohol solvent"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A solvent pulls out the soluble constituents.",
   "topic_tag": "processing"
  },
@@ -598,10 +598,10 @@
   "difficulty": "medium",
   "question": "Collection of a drug by hand is preferred when the plant part is:",
   "options": [
+   "a thick bark",
    "very abundant",
-   "hard and dry",
    "fragile",
-   "a thick bark"
+   "hard and dry"
   ],
   "answer_index": 2,
   "explanation": "Delicate flowers and leaves need careful picking.",
@@ -614,12 +614,12 @@
   "difficulty": "medium",
   "question": "Pests in stored drugs are best controlled by:",
   "options": [
-   "adding water",
-   "raising the temperature",
    "a dry sealed store",
-   "open shelving"
+   "raising the temperature",
+   "open shelving",
+   "adding water"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Dry sealed storage denies pests moisture.",
   "topic_tag": "storage"
  },
@@ -630,12 +630,12 @@
   "difficulty": "medium",
   "question": "A drug is classed as organised when it can be identified by:",
   "options": [
-   "its ash value",
-   "its volatile content",
+   "its cellular structure",
+   "its infusion content",
    "its solubility in water",
-   "its cellular structure"
+   "its trichomes"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Microscopy shows cells only in organised drugs.",
   "topic_tag": "classification"
  },
@@ -647,11 +647,11 @@
   "question": "Two samples of one drug differ in potency. The first check is:",
   "options": [
    "the storage jar",
+   "the shape of the container",
    "the shop name",
-   "its origin",
-   "the shape of the container"
+   "its origin"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Origin and collection decide the content.",
   "topic_tag": "quality"
  },
@@ -662,10 +662,10 @@
   "difficulty": "hard",
   "question": "An organised drug is powdered and shows no cellular structure under the microscope. It is most likely:",
   "options": [
-   "freshly collected",
+   "correctly dried",
    "adulterated",
-   "a genuine leaf",
-   "correctly dried"
+   "freshly collected",
+   "a genuine leaf"
   ],
   "answer_index": 1,
   "explanation": "Lost structure means the drug was replaced.",
@@ -678,12 +678,12 @@
   "difficulty": "hard",
   "question": "The advantage of a chemical classification over a morphological one is that it:",
   "options": [
-   "is easier to teach",
-   "needs no analysis",
+   "predicts properties",
    "follows the alphabet",
-   "predicts properties"
+   "needs no analysis",
+   "is easier to teach"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Constituent class hints at solubility and action.",
   "topic_tag": "classification"
  },
@@ -694,12 +694,12 @@
   "difficulty": "hard",
   "question": "A drug that is official in one country may be unofficial elsewhere because:",
   "options": [
-   "laws differ",
-   "climates differ",
    "harvests differ",
-   "plants differ"
+   "climates differ",
+   "plants differ",
+   "laws differ"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each country sets its own standards.",
   "topic_tag": "standards"
  },
@@ -710,12 +710,12 @@
   "difficulty": "hard",
   "question": "The best reason to cultivate rather than collect a drug plant is:",
   "options": [
-   "Faster growth",
    "standardised quality",
-   "Higher potency",
-   "no need to dry"
+   "no need to dry",
+   "Faster growth",
+   "Higher potency"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Cultivation allows selection and grading.",
   "topic_tag": "sources"
  },
@@ -726,12 +726,12 @@
   "difficulty": "hard",
   "question": "A plant collected at the wrong season most likely shows:",
   "options": [
-   "weak content",
-   "higher yield",
    "better structure",
-   "no water"
+   "higher yield",
+   "no water",
+   "weak content"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The constituent was not at its peak.",
   "topic_tag": "collection"
  },
@@ -742,12 +742,12 @@
   "difficulty": "hard",
   "question": "Enzyme action during slow drying is harmful because it:",
   "options": [
+   "raises the yield of the drug",
    "adds water",
    "splits the glycosides",
-   "raises the ash",
-   "raises the yield of the drug"
+   "raises the ash"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Enzymes hydrolyse glycosides and esters.",
   "topic_tag": "processing"
  },
@@ -758,12 +758,12 @@
   "difficulty": "hard",
   "question": "The relation between a drug's morphology and its evaluation is that morphology:",
   "options": [
-   "fixes the grade",
-   "identifies the part",
    "fixes the shelf life",
-   "gives the dose"
+   "gives the dose",
+   "fixes the grade",
+   "identifies the part"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The part used decides which tests apply.",
   "topic_tag": "evaluation"
  },
@@ -774,12 +774,12 @@
   "difficulty": "hard",
   "question": "A drug whose ash value is far above the limit most likely contains:",
   "options": [
+   "more infusion oil",
+   "earthy matter",
    "extra moisture",
-   "more volatile oil",
-   "more alkaloid",
-   "earthy matter"
+   "more alkaloid"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "High ash points to soil or sand contamination.",
   "topic_tag": "quality"
  },
@@ -790,12 +790,12 @@
   "difficulty": "hard",
   "question": "A crude drug described as unorganised cannot be identified by:",
   "options": [
-   "microscopy of cells",
-   "its extractive value",
+   "its decoction",
    "its solubility",
-   "its ash value"
+   "microscopy of cells",
+   "its extractive value"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "There are no cells to examine.",
   "topic_tag": "classification"
  },
@@ -806,12 +806,12 @@
   "difficulty": "easy",
   "question": "Carbohydrates are compounds made of carbon, hydrogen and:",
   "options": [
-   "nitrogen",
    "phosphorus",
+   "oxygen",
    "sulphur",
-   "oxygen"
+   "nitrogen"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The name comes from the hydrated carbon ratio.",
   "topic_tag": "definition"
  },
@@ -823,11 +823,11 @@
   "question": "A monosaccharide contains:",
   "options": [
    "two sugar units",
+   "one sugar unit",
    "no sugar unit",
-   "many sugar units",
-   "one sugar unit"
+   "many sugar units"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "One unit cannot be hydrolysed further.",
   "topic_tag": "classification"
  },
@@ -838,12 +838,12 @@
   "difficulty": "easy",
   "question": "A disaccharide is formed from:",
   "options": [
-   "a fatty acid",
-   "two sugar units",
+   "one sugar unit",
    "three sugar units",
-   "one sugar unit"
+   "a fatty acid",
+   "two sugar units"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Two monosaccharides join with loss of water.",
   "topic_tag": "classification"
  },
@@ -854,12 +854,12 @@
   "difficulty": "easy",
   "question": "A polysaccharide contains:",
   "options": [
-   "No oxygen atoms in its structure",
-   "One single sugar unit in the chain",
+   "Many sugar units joined together",
    "Two sugar units in the chain",
-   "Many sugar units joined together"
+   "One single sugar unit in the chain",
+   "No oxygen atoms in its structure"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Starch and cellulose are polysaccharides.",
   "topic_tag": "classification"
  },
@@ -870,12 +870,12 @@
   "difficulty": "easy",
   "question": "The commonest monosaccharide in nature is:",
   "options": [
-   "sucrose",
-   "starch",
    "glucose",
-   "cellulose"
+   "cellulose",
+   "true density",
+   "sucrose"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Glucose is the fuel of most living cells.",
   "topic_tag": "monosaccharides"
  },
@@ -886,9 +886,9 @@
   "difficulty": "easy",
   "question": "Sucrose is made of glucose and:",
   "options": [
+   "xylose",
    "galactose",
    "mannose",
-   "xylose",
    "fructose"
   ],
   "answer_index": 3,
@@ -902,12 +902,12 @@
   "difficulty": "easy",
   "question": "Lactose is made of glucose and:",
   "options": [
-   "fructose",
-   "ribose",
    "galactose",
-   "the mannose unit"
+   "the mannose unit",
+   "fructose",
+   "ribose"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Milk sugar carries a galactose unit.",
   "topic_tag": "disaccharides"
  },
@@ -918,12 +918,12 @@
   "difficulty": "easy",
   "question": "Starch is a polymer of:",
   "options": [
+   "glucose",
    "sorbitol",
    "fructose",
-   "galactose",
-   "glucose"
+   "galactose"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Many glucose units are joined in chains.",
   "topic_tag": "starch"
  },
@@ -934,12 +934,12 @@
   "difficulty": "easy",
   "question": "Starch contains two fractions named:",
   "options": [
-   "amylose and amylopectin",
    "gum and mucilage",
-   "inulin and glycogen stores",
-   "pectin and agar"
+   "pectin and agar",
+   "amylose and amylopectin",
+   "inulin and glycogen stores"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "One is a straight chain, the other branched.",
   "topic_tag": "starch"
  },
@@ -966,12 +966,12 @@
   "difficulty": "easy",
   "question": "Acacia is obtained from:",
   "options": [
-   "a mineral",
    "an animal",
+   "a tree stem",
    "a red seaweed",
-   "a tree stem"
+   "a mineral"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The gum exudes from the acacia tree.",
   "topic_tag": "gums"
  },
@@ -984,10 +984,10 @@
   "options": [
    "a fungus",
    "a seaweed",
-   "a shrub",
-   "a fish"
+   "a fish",
+   "a shrub"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The shrub yields gum from its stem.",
   "topic_tag": "gums"
  },
@@ -998,12 +998,12 @@
   "difficulty": "easy",
   "question": "A gum in pharmacy is used mainly as a:",
   "options": [
-   "suspending aid",
-   "a plain solvent",
-   "preservative",
-   "sweetener"
+   "azepine ring",
+   "sweetener",
+   "a plain stomata",
+   "suspending aid"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Gums thicken and hold other material.",
   "topic_tag": "uses"
  },
@@ -1014,9 +1014,9 @@
   "difficulty": "easy",
   "question": "Agar is obtained from:",
   "options": [
-   "animal bone",
-   "red seaweeds",
    "the bark of a tree",
+   "red seaweeds",
+   "animal bone",
    "seeds"
   ],
   "answer_index": 1,
@@ -1030,9 +1030,9 @@
   "difficulty": "easy",
   "question": "Alginates come from:",
   "options": [
-   "roots",
    "animal hides and skins",
    "green leaves",
+   "roots",
    "brown seaweeds"
   ],
   "answer_index": 3,
@@ -1046,12 +1046,12 @@
   "difficulty": "easy",
   "question": "Pectin is richest in:",
   "options": [
-   "tree bark",
-   "the root wood",
    "citrus peel",
-   "dry seeds"
+   "dry seeds",
+   "the root wood",
+   "tree bark"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Fruit peel supplies the gelling fibre.",
   "topic_tag": "pectin"
  },
@@ -1062,12 +1062,12 @@
   "difficulty": "easy",
   "question": "Cellulose is not digested by humans because it has:",
   "options": [
+   "no glucose",
    "beta links",
-   "too much water",
    "no oxygen",
-   "no glucose"
+   "too much water"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Human enzymes split only alpha links.",
   "topic_tag": "cellulose"
  },
@@ -1078,12 +1078,12 @@
   "difficulty": "easy",
   "question": "Inulin is a storage polysaccharide found in:",
   "options": [
-   "cereals",
+   "dahlia tubers",
    "seaweeds",
-   "the citrus peel",
-   "dahlia tubers"
+   "cereals",
+   "the citrus peel"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Tubers of the dahlia store inulin.",
   "topic_tag": "polysaccharides"
  },
@@ -1094,12 +1094,12 @@
   "difficulty": "easy",
   "question": "Glycogen is the storage polysaccharide of:",
   "options": [
-   "Plants and their green leaves",
+   "Fungi and their cell walls",
    "Bacteria and their cell walls",
-   "Animals and their tissues",
-   "Fungi and their cell walls"
+   "Plants and their green leaves",
+   "Animals and their tissues"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Animal liver and muscle store glycogen.",
   "topic_tag": "polysaccharides"
  },
@@ -1110,10 +1110,10 @@
   "difficulty": "easy",
   "question": "Honey is mainly a mixture of:",
   "options": [
-   "starch and cellulose",
-   "glucose and fructose",
    "pectin and agar",
-   "gums and mucilages"
+   "glucose and fructose",
+   "gums and mucilages",
+   "stomata and cellulose"
   ],
   "answer_index": 1,
   "explanation": "Bees invert sucrose into those two sugars.",
@@ -1127,9 +1127,9 @@
   "question": "Acacia is used mainly as an:",
   "options": [
    "emulsifying agent",
-   "a strong disinfectant",
    "oxidant",
-   "sweetener"
+   "sweetener",
+   "a strong disinfectant"
   ],
   "answer_index": 0,
   "explanation": "It coats oil droplets and keeps them apart.",
@@ -1142,12 +1142,12 @@
   "difficulty": "medium",
   "question": "Tragacanth is preferred over acacia as a:",
   "options": [
-   "suspending agent",
    "a flavouring agent",
-   "solvent",
-   "preservative"
+   "surface area",
+   "preservative",
+   "suspending agent"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "It thickens strongly at low concentration.",
   "topic_tag": "gums"
  },
@@ -1158,12 +1158,12 @@
   "difficulty": "medium",
   "question": "Acacia is a poor suspending agent because its solutions are:",
   "options": [
-   "very thick",
-   "strongly acidic",
    "unstable on heating",
-   "low in viscosity"
+   "low in viscosity",
+   "strongly acidic",
+   "very thick"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Thin solutions let particles settle.",
   "topic_tag": "gums"
  },
@@ -1174,12 +1174,12 @@
   "difficulty": "medium",
   "question": "Tragacanth swells in water to form a:",
   "options": [
-   "clear solution",
-   "dry powder",
    "stiff gel",
+   "dry powder",
+   "clear solution",
    "gas"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "It absorbs water into a gel.",
   "topic_tag": "gums"
  },
@@ -1206,12 +1206,12 @@
   "difficulty": "medium",
   "question": "Sodium alginate is used in pharmacy mainly as a:",
   "options": [
-   "preservative",
-   "suspending agent",
+   "buffer",
    "tablet disintegrant",
-   "buffer"
+   "suspending agent",
+   "preservative"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "It thickens water based preparations.",
   "topic_tag": "marine"
  },
@@ -1223,11 +1223,11 @@
   "question": "A tablet disintegrant made from starch works because starch:",
   "options": [
    "dissolves",
-   "swells in water",
    "reacts with acid",
-   "melts"
+   "melts",
+   "swells in water"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Swelling breaks the tablet apart.",
   "topic_tag": "starch"
  },
@@ -1238,12 +1238,12 @@
   "difficulty": "medium",
   "question": "The amylose fraction of starch gives with iodine a:",
   "options": [
-   "green gas",
-   "blue complex",
    "red tint",
-   "no colour change"
+   "green gas",
+   "no colour change",
+   "blue complex"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The helix traps iodine molecules.",
   "topic_tag": "starch"
  },
@@ -1255,11 +1255,11 @@
   "question": "Amylopectin differs from amylose because it is:",
   "options": [
    "a protein",
-   "a fat",
+   "branched",
    "straight chained",
-   "branched"
+   "a fat"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Branch points every few dozen units.",
   "topic_tag": "starch"
  },
@@ -1270,12 +1270,12 @@
   "difficulty": "medium",
   "question": "Hydrolysis of sucrose gives:",
   "options": [
-   "Glucose and fructose",
    "Galactose and nothing else",
    "Two units of glucose",
-   "Glucose and galactose"
+   "Glucose and galactose",
+   "Glucose and fructose"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Inversion splits it into those two sugars.",
   "topic_tag": "disaccharides"
  },
@@ -1286,10 +1286,10 @@
   "difficulty": "medium",
   "question": "The sweetness of honey is greater than the same mass of sucrose because honey contains:",
   "options": [
+   "fluorescence",
    "cellulose",
-   "pectin",
    "fructose",
-   "starch"
+   "pectin"
   ],
   "answer_index": 2,
   "explanation": "Fructose tastes sweeter than sucrose.",
@@ -1303,9 +1303,9 @@
   "question": "A mucilage differs from a gum because a mucilage is:",
   "options": [
    "a normal cell product",
-   "a seaweed extract",
    "a pathological exudate",
-   "a starch fraction"
+   "a seaweed extract",
+   "a stomata fraction"
   ],
   "answer_index": 0,
   "explanation": "Mucilages form in normal cells; gums exude after injury.",
@@ -1318,12 +1318,12 @@
   "difficulty": "medium",
   "question": "Ispaghula husk is used in pharmacy as a:",
   "options": [
-   "sedative",
-   "diuretic",
+   "thiol group",
    "a strong mineral acid",
-   "bulk laxative"
+   "bulk laxative",
+   "furan ring"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The husk swells and adds bulk to the stool.",
   "topic_tag": "gums"
  },
@@ -1334,12 +1334,12 @@
   "difficulty": "medium",
   "question": "Guar gum is used as a:",
   "options": [
+   "tablet lubricant",
    "flavouring syrup",
    "thickening agent",
-   "tablet lubricant",
-   "solvent"
+   "resin content"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "It thickens water based products.",
   "topic_tag": "gums"
  },
@@ -1350,12 +1350,12 @@
   "difficulty": "medium",
   "question": "Carrageenan is extracted from:",
   "options": [
-   "seeds",
    "the red seaweeds",
    "tree bark",
-   "the brown seaweeds"
+   "the brown seaweeds",
+   "seeds"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Red algae supply this gelling agent.",
   "topic_tag": "marine"
  },
@@ -1366,12 +1366,12 @@
   "difficulty": "medium",
   "question": "The reducing property of glucose is due to its:",
   "options": [
+   "aldehyde group",
    "hydroxyl groups",
    "ring oxygen",
-   "aldehyde group",
    "beta links"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The open chain form has an aldehyde end.",
   "topic_tag": "monosaccharides"
  },
@@ -1382,12 +1382,12 @@
   "difficulty": "medium",
   "question": "Fehling's solution is reduced by glucose to give a:",
   "options": [
-   "red solid",
    "clear gas",
    "blue tint",
+   "red solid",
    "silver mirror"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Copper two becomes red copper one oxide.",
   "topic_tag": "tests"
  },
@@ -1398,12 +1398,12 @@
   "difficulty": "medium",
   "question": "Molisch's test detects carbohydrates by giving a:",
   "options": [
-   "violet ring",
    "blue tint",
+   "white solid",
    "red ring",
-   "white solid"
+   "violet ring"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A furfural derivative condenses with the reagent.",
   "topic_tag": "tests"
  },
@@ -1415,11 +1415,11 @@
   "question": "Starch paste is used in pharmacy as a:",
   "options": [
    "a preservative agent",
-   "tablet coating base",
+   "solvent",
    "sweetener",
-   "solvent"
+   "tablet coating base"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "It forms a smooth film or a paste base.",
   "topic_tag": "uses"
  },
@@ -1430,12 +1430,12 @@
   "difficulty": "medium",
   "question": "A gum that swells in water without dissolving is a:",
   "options": [
+   "mucilage",
    "fat",
    "sugar syrup",
-   "mucilage",
    "true solution"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Mucilages swell into a slimy gel without full solution.",
   "topic_tag": "gums"
  },
@@ -1446,12 +1446,12 @@
   "difficulty": "hard",
   "question": "Two gum samples both thicken water. The one that gives a clear solution is more likely:",
   "options": [
-   "acacia",
-   "tragacanth",
    "pectin",
-   "agar"
+   "acacia",
+   "agar",
+   "tragacanth"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Acacia dissolves clear, tragacanth forms a gel.",
   "topic_tag": "gums"
  },
@@ -1462,12 +1462,12 @@
   "difficulty": "hard",
   "question": "A starch sample gives a weak iodine tint. The likely reason is:",
   "options": [
-   "more moisture",
-   "less moisture",
+   "very high amylose",
    "high amylopectin",
-   "very high amylose"
+   "more moisture",
+   "less moisture"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Amylopectin gives a weaker tint than amylose.",
   "topic_tag": "starch"
  },
@@ -1479,9 +1479,9 @@
   "question": "Inulin gives no red solid with Fehling's solution because it:",
   "options": [
    "has no free aldehyde",
-   "holds a ketone group",
+   "is a reducing sugar",
    "has free hydroxyls",
-   "is a reducing sugar"
+   "holds a ketone group"
   ],
   "answer_index": 0,
   "explanation": "Its fructose units are joined at both ends.",
@@ -1494,12 +1494,12 @@
   "difficulty": "hard",
   "question": "Sucrose is not a reducing sugar because:",
   "options": [
-   "both ends joined",
    "it has no oxygen",
-   "it is a polymer",
-   "it holds fructose"
+   "it holds fructose",
+   "both ends joined",
+   "it is a polymer"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "No free aldehyde or ketone is left.",
   "topic_tag": "disaccharides"
  },
@@ -1510,12 +1510,12 @@
   "difficulty": "hard",
   "question": "A gum that is required to hold oil droplets apart in an emulsion must act as an:",
   "options": [
+   "oxidant",
    "preservative",
    "emulsifier",
-   "oxidant",
    "buffer"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The film around each droplet keeps them apart.",
   "topic_tag": "gums"
  },
@@ -1526,12 +1526,12 @@
   "difficulty": "hard",
   "question": "The viscosity of a sodium alginate solution falls sharply on adding acid because the alginate:",
   "options": [
-   "gains water from the acid bath",
    "becomes a simple sugar",
-   "swells more in the acid",
-   "precipitates as alginic acid"
+   "precipitates as alginic acid",
+   "gains water from the acid bath",
+   "swells more in the acid"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The free acid is insoluble and separates.",
   "topic_tag": "marine"
  },
@@ -1542,10 +1542,10 @@
   "difficulty": "hard",
   "question": "Agar is preferred to gelatin for culture media because agar:",
   "options": [
-   "melts at body heat",
    "is acidic",
+   "is a protein",
    "resists digestion",
-   "is a protein"
+   "melts at body heat"
   ],
   "answer_index": 2,
   "explanation": "Bacteria cannot feed on agar.",
@@ -1558,12 +1558,12 @@
   "difficulty": "hard",
   "question": "Cellulose is a useful tablet excipient because it is:",
   "options": [
-   "soluble in water",
-   "insoluble, inert",
    "a reducing sugar",
-   "a strong acid"
+   "soluble in water",
+   "a strong acid",
+   "insoluble, inert"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "It adds strength without dissolving.",
   "topic_tag": "cellulose"
  },
@@ -1590,12 +1590,12 @@
   "difficulty": "hard",
   "question": "Pectin gels are used in pharmacy mainly to:",
   "options": [
-   "preserve injections",
-   "thicken liquids",
    "dissolve tablets",
-   "sweeten syrups"
+   "sweeten syrups",
+   "preserve injections",
+   "thicken liquids"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Pectin gives body to oral liquids.",
   "topic_tag": "pectin"
  },
@@ -1607,11 +1607,11 @@
   "question": "A glycoside is a compound of a sugar joined to:",
   "options": [
    "A metal ion in the plant cell",
-   "A non sugar part called the aglycone",
+   "A mineral salt inside the plant",
    "A fatty acid of the plant tissue",
-   "A mineral salt inside the plant"
+   "A non sugar part called the aglycone"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The non sugar part is the aglycone.",
   "topic_tag": "definition"
  },
@@ -1622,12 +1622,12 @@
   "difficulty": "easy",
   "question": "The non sugar part of a glycoside is called the:",
   "options": [
+   "Aglycone of the glycoside",
    "Glycone part of the molecule",
    "Sapogenin of the molecule",
-   "Genin salt of the glycoside",
-   "Aglycone of the glycoside"
+   "Genin salt of the glycoside"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Aglycone means the part without sugar.",
   "topic_tag": "definition"
  },
@@ -1638,12 +1638,12 @@
   "difficulty": "easy",
   "question": "In a glycoside, the sugar portion is known as the:",
   "options": [
-   "aglycone",
    "glycone",
    "genin",
-   "ether"
+   "aglycone",
+   "azide group"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Glycone is the sugar portion.",
   "topic_tag": "definition"
  },
@@ -1655,8 +1655,8 @@
   "question": "Glycosides are split by:",
   "options": [
    "filtration",
+   "lactam ring",
    "strong light",
-   "freezing",
    "hydrolysis"
   ],
   "answer_index": 3,
@@ -1670,12 +1670,12 @@
   "difficulty": "easy",
   "question": "Hydrolysis of a glycoside gives a sugar and an:",
   "options": [
-   "oil",
    "ester",
-   "aglycone",
-   "alkaloid salt"
+   "alkaloid salt",
+   "oil",
+   "aglycone"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The two halves separate on hydrolysis.",
   "topic_tag": "chemistry"
  },
@@ -1686,10 +1686,10 @@
   "difficulty": "easy",
   "question": "Cardiac glycosides act on the:",
   "options": [
-   "liver",
+   "lung",
    "kidney",
    "heart",
-   "lung"
+   "liver"
   ],
   "answer_index": 2,
   "explanation": "They strengthen the failing heart.",
@@ -1702,12 +1702,12 @@
   "difficulty": "easy",
   "question": "The aglycone of a cardiac glycoside is called the:",
   "options": [
-   "alkamine",
-   "sapogenin",
+   "glycone",
    "genin",
-   "glycone"
+   "sapogenin",
+   "alkamine"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The steroid part is the genin.",
   "topic_tag": "cardiac"
  },
@@ -1718,10 +1718,10 @@
   "difficulty": "easy",
   "question": "Digitalis leaves contain:",
   "options": [
-   "sennosides",
+   "cyanogenetic glycosides",
    "tannins",
    "cardiac glycosides",
-   "cyanogenetic glycosides"
+   "sennosides"
   ],
   "answer_index": 2,
   "explanation": "Digoxin and digitoxin come from digitalis.",
@@ -1734,10 +1734,10 @@
   "difficulty": "easy",
   "question": "Cyanogenetic glycosides release on hydrolysis:",
   "options": [
-   "hydrogen sulphide",
+   "carbon dioxide",
    "ammonia",
    "hydrogen cyanide",
-   "carbon dioxide"
+   "hydrogen sulphide"
   ],
   "answer_index": 2,
   "explanation": "The sugar splits off and cyanide is freed.",
@@ -1750,12 +1750,12 @@
   "difficulty": "easy",
   "question": "Amygdalin is found in:",
   "options": [
+   "urea group",
    "opium latex",
-   "bitter almond",
-   "clove bud",
-   "cinchona bark"
+   "quinone group",
+   "bitter almond"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Bitter almonds carry amygdalin.",
   "topic_tag": "cyanogenetic"
  },
@@ -1766,12 +1766,12 @@
   "difficulty": "easy",
   "question": "Anthraquinone glycosides are used as:",
   "options": [
+   "furan rings",
+   "antiseptics",
    "purgatives",
-   "sedatives",
-   "diuretics",
-   "antiseptics"
+   "diuretics"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "They act on the large bowel.",
   "topic_tag": "anthraquinone"
  },
@@ -1782,12 +1782,12 @@
   "difficulty": "easy",
   "question": "Sennosides are obtained from:",
   "options": [
-   "senna pods",
    "digitalis leaf",
-   "clove bud",
-   "cinchona bark"
+   "enol group",
+   "cinchona bark",
+   "senna pods"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Senna is the classic anthraquinone drug.",
   "topic_tag": "anthraquinone"
  },
@@ -1798,12 +1798,12 @@
   "difficulty": "easy",
   "question": "Salicin is a glycoside that gives on hydrolysis:",
   "options": [
-   "a volatile oil fraction",
    "a tannin",
    "an alkaloid",
-   "salicylic alcohol"
+   "salicylic alcohol",
+   "a infusion oil fraction"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Salicin yields saligenin and glucose.",
   "topic_tag": "phenolic"
  },
@@ -1814,10 +1814,10 @@
   "difficulty": "easy",
   "question": "Glycyrrhizin is a glycoside that is strongly:",
   "options": [
-   "bitter",
+   "sour",
    "sweet",
    "salty",
-   "sour"
+   "bitter"
   ],
   "answer_index": 1,
   "explanation": "Liquorice owes its sweetness to it.",
@@ -1830,9 +1830,9 @@
   "difficulty": "easy",
   "question": "Saponin glycosides give a soapy lather because they:",
   "options": [
-   "Carry a charge on their own surface",
    "Raise the surface tension of the water",
    "Form salts with the acids of the plant",
+   "Carry a charge on their own surface",
    "Reduce the surface tension of water"
   ],
   "answer_index": 3,
@@ -1862,12 +1862,12 @@
   "difficulty": "easy",
   "question": "A glycoside joined through nitrogen is an:",
   "options": [
-   "S-glycoside",
-   "N-glycoside",
+   "O-glycoside",
    "C-glycoside",
-   "O-glycoside"
+   "S-glycoside",
+   "N-glycoside"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The link goes through a nitrogen atom.",
   "topic_tag": "classification"
  },
@@ -1878,12 +1878,12 @@
   "difficulty": "easy",
   "question": "Sinigrin is the glycoside of:",
   "options": [
-   "digitalis",
-   "senna",
    "mustard",
-   "liquorice"
+   "digitalis",
+   "liquorice",
+   "senna"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Black mustard carries sinigrin.",
   "topic_tag": "glucosinolate"
  },
@@ -1894,12 +1894,12 @@
   "difficulty": "easy",
   "question": "Glycosides are often stored in the plant as:",
   "options": [
-   "An insoluble mineral deposit in it",
-   "A storage protein body in the cell",
    "Inert waste material in the cell",
-   "A soluble conjugate in the cell"
+   "A storage protein body in the cell",
+   "A soluble conjugate in the cell",
+   "An insoluble mineral deposit in it"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Sugar attachment makes the aglycone soluble.",
   "topic_tag": "occurrence"
  },
@@ -1912,10 +1912,10 @@
   "options": [
    "cardiac",
    "cyanogenetic",
-   "flavonoid",
-   "anthraquinone"
+   "anthraquinone",
+   "flavonoid"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Rutin is a flavonol glycoside.",
   "topic_tag": "flavonoid"
  },
@@ -1926,12 +1926,12 @@
   "difficulty": "medium",
   "question": "The glycosidic link is broken most easily by:",
   "options": [
-   "light",
-   "dry air",
    "dilute acid",
-   "boiling water"
+   "boiling water",
+   "dry air",
+   "light"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Acid hydrolysis splits the acetal link.",
   "topic_tag": "chemistry"
  },
@@ -1942,12 +1942,12 @@
   "difficulty": "medium",
   "question": "Emulsin from sweet almonds splits:",
   "options": [
-   "The alpha linked glycosides",
    "Both links, but the alpha one faster",
    "The beta linked glycosides",
-   "Neither link, since it acts on lipids"
+   "Neither link, since it acts on lipids",
+   "The alpha linked glycosides"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Emulsin is a beta glucosidase and splits only beta links.",
   "topic_tag": "chemistry"
  },
@@ -1958,12 +1958,12 @@
   "difficulty": "medium",
   "question": "Digitalis leaves are dried quickly to:",
   "options": [
-   "Stop enzymes, which act in broken cells",
    "Stop enzymes, which act in the intact leaf",
-   "Keep the sugar chain of the drug from loss",
-   "Keep the colour of the leaf as it was before"
+   "Keep the colour of the leaf as it was before",
+   "Stop enzymes, which act in broken cells",
+   "Keep the sugar chain of the drug from loss"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Fast drying protects the glycosides.",
   "topic_tag": "processing"
  },
@@ -1975,9 +1975,9 @@
   "question": "Cardiac glycosides are detected with:",
   "options": [
    "Keller-Kiliani, which acts on the sugar part",
+   "Ninhydrin, which reacts with the free bases",
    "Fehling's solution, which acts on the ring",
-   "Sudan red, which stains the waxy leaf part",
-   "Ninhydrin, which reacts with the free bases"
+   "Sudan red, which stains the sterolsy leaf part"
   ],
   "answer_index": 0,
   "explanation": "The Keller-Kiliani test colours the sugar part.",
@@ -1990,12 +1990,12 @@
   "difficulty": "medium",
   "question": "A cardiac glycoside with a five membered lactone ring is classed as a:",
   "options": [
-   "bufadienolide",
-   "flavonoid",
    "saponin",
-   "cardenolide"
+   "flavonoid",
+   "cardenolide",
+   "bufadienolide"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Cardenolides carry a five membered lactone ring.",
   "topic_tag": "cardiac"
  },
@@ -2006,12 +2006,12 @@
   "difficulty": "medium",
   "question": "Cardiac glycosides increase the force of:",
   "options": [
-   "skeletal muscle",
    "gut movement",
-   "heart contraction",
-   "kidney filtration"
+   "kidney filtration",
+   "skeletal muscle",
+   "heart contraction"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "They act on the myocardium.",
   "topic_tag": "cardiac"
  },
@@ -2022,12 +2022,12 @@
   "difficulty": "medium",
   "question": "The narrow margin between the useful and toxic dose of digitalis makes it:",
   "options": [
-   "a drug that needs care",
    "useless",
-   "a harmless vitamin supplement",
-   "safe in any dose"
+   "a drug that needs care",
+   "safe in any dose",
+   "a harmless vitamin supplement"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Its therapeutic range is small.",
   "topic_tag": "cardiac"
  },
@@ -2038,12 +2038,12 @@
   "difficulty": "medium",
   "question": "Amygdalin on hydrolysis gives glucose, benzaldehyde and:",
   "options": [
+   "methanol",
    "ammonium carbonate",
    "hydrogen cyanide",
-   "methanol",
    "acetic acid"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The cyanide is the toxic product.",
   "topic_tag": "cyanogenetic"
  },
@@ -2054,12 +2054,12 @@
   "difficulty": "medium",
   "question": "The danger of eating bitter almonds is due to:",
   "options": [
-   "their fixed oil content",
-   "their sugar",
    "their fibre",
-   "cyanide release"
+   "cyanide release",
+   "their fixed oil content",
+   "their sugar"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Enzyme action frees cyanide in the gut.",
   "topic_tag": "cyanogenetic"
  },
@@ -2071,9 +2071,9 @@
   "question": "Senna works as a purgative because the glycoside is split by:",
   "options": [
    "Gut bacteria inside the colon",
-   "Saliva inside the human mouth",
    "Acid inside the human stomach",
-   "Bile salts inside the intestine"
+   "Bile salts inside the intestine",
+   "Saliva inside the human mouth"
   ],
   "answer_index": 0,
   "explanation": "Colonic bacteria release the active aglycone.",
@@ -2086,10 +2086,10 @@
   "difficulty": "medium",
   "question": "Salicin is chemically related to:",
   "options": [
-   "digoxin",
+   "atropine",
    "aspirin",
    "quinine",
-   "atropine"
+   "digoxin"
   ],
   "answer_index": 1,
   "explanation": "Salicin was the model for aspirin.",
@@ -2104,8 +2104,8 @@
   "options": [
    "sweetener and demulcent",
    "a strong purgative agent",
-   "sedative",
-   "diuretic"
+   "diuretic",
+   "ester bond"
   ],
   "answer_index": 0,
   "explanation": "Its sweetness masks bitter drugs.",
@@ -2118,12 +2118,12 @@
   "difficulty": "medium",
   "question": "Saponins haemolyse red cells because they:",
   "options": [
+   "raise pH",
    "carry oxygen to the tissues",
    "attack the cell membrane",
-   "raise pH",
    "bind calcium"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Their surface action ruptures the membrane.",
   "topic_tag": "saponin"
  },
@@ -2134,12 +2134,12 @@
   "difficulty": "medium",
   "question": "A glycoside with a C-C link between sugar and aglycone is an:",
   "options": [
-   "N-glycoside",
    "S-glycoside",
+   "C-glycoside",
    "O-glycoside",
-   "C-glycoside"
+   "N-glycoside"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Carbon joins sugar to aglycone directly.",
   "topic_tag": "classification"
  },
@@ -2150,12 +2150,12 @@
   "difficulty": "medium",
   "question": "C-glycosides are harder to hydrolyse because the link is:",
   "options": [
-   "an ester",
-   "a carbon bond",
+   "a salt bridge",
    "an ether",
-   "a salt bridge"
+   "a carbon bond",
+   "an ester"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Carbon to carbon bonds resist acid.",
   "topic_tag": "chemistry"
  },
@@ -2168,8 +2168,8 @@
   "options": [
    "an isothiocyanate",
    "a simple alkaloid",
-   "a tannin",
-   "a resin"
+   "a resin",
+   "a tannin"
   ],
   "answer_index": 0,
   "explanation": "Mustard oils are isothiocyanates.",
@@ -2182,12 +2182,12 @@
   "difficulty": "medium",
   "question": "The bitterness of many glycosides is used in pharmacy as a:",
   "options": [
-   "sedative",
    "flavouring bitter tonic",
    "a local anaesthetic agent",
+   "sedative",
    "laxative"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Bitters stimulate appetite and flow.",
   "topic_tag": "uses"
  },
@@ -2198,12 +2198,12 @@
   "difficulty": "medium",
   "question": "Glycyrrhizin is a glycoside of:",
   "options": [
+   "quinic acid",
    "salicylic acid itself",
    "glycyrrhetinic acid",
-   "cinnamic acid",
-   "quinic acid"
+   "cinnamic acid"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The aglycone is a triterpene acid.",
   "topic_tag": "saponin"
  },
@@ -2214,12 +2214,12 @@
   "difficulty": "medium",
   "question": "A plant rich in glycosides is extracted with:",
   "options": [
-   "Dry ether, used as the solvent",
    "Aqueous alcohol as the solvent",
+   "Dry ether, used as the solvent",
    "Hot strong alkali as the solvent",
    "Concentrated acid as the solvent"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Alcohol protects the glycoside from enzymes.",
   "topic_tag": "extraction"
  },
@@ -2230,12 +2230,12 @@
   "difficulty": "medium",
   "question": "Amygdalin is a cyanogenetic glycoside found in:",
   "options": [
+   "bitter almond",
    "cinchona bark",
-   "senna pod",
-   "clove bud",
-   "bitter almond"
+   "ketal group",
+   "amide bond"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Bitter almond kernel carries amygdalin.",
   "topic_tag": "cyanogenetic"
  },
@@ -2246,12 +2246,12 @@
   "difficulty": "hard",
   "question": "A digitalis leaf sample loses potency on storage. The likely cause is:",
   "options": [
-   "enzyme or acid hydrolysis",
    "gain of ash",
-   "loss of starch",
-   "loss of sugar dust by shaking"
+   "loss of stomata",
+   "loss of sugar dust by shaking",
+   "enzyme or acid hydrolysis"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Hydrolysis splits the active glycoside.",
   "topic_tag": "processing"
  },
@@ -2262,10 +2262,10 @@
   "difficulty": "hard",
   "question": "Keller-Kiliani test colours come from the:",
   "options": [
-   "The steroid ring of the aglycone",
    "Aglycone part of the whole molecule",
+   "The steroid ring of the aglycone",
    "The sugar part, not the aglycone",
-   "Plant wax on the leaf surface of it"
+   "Plant stomata on the leaf surface of it"
   ],
   "answer_index": 2,
   "explanation": "The deoxy sugar gives the colour.",
@@ -2278,12 +2278,12 @@
   "difficulty": "hard",
   "question": "Senna glycosides act only in the colon because:",
   "options": [
-   "bacteria release the aglycone",
+   "the acid destroys them",
    "the sugar part is digested first",
    "the stomach absorbs them",
-   "the acid destroys them"
+   "bacteria release the aglycone"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Only colonic flora split the link.",
   "topic_tag": "anthraquinone"
  },
@@ -2294,12 +2294,12 @@
   "difficulty": "hard",
   "question": "Saponin glycosides in an injectable would be:",
   "options": [
-   "useful as buffers",
-   "safe",
+   "useful as preservatives in vials",
    "unsafe, they haemolyse cells",
-   "useful as preservatives in vials"
+   "safe",
+   "useful as buffers"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "They rupture red cells in the blood.",
   "topic_tag": "saponin"
  },
@@ -2310,12 +2310,12 @@
   "difficulty": "hard",
   "question": "A glycoside that survives mild acid but splits with strong acid is most likely:",
   "options": [
-   "a C-glycoside",
-   "an O-glycoside",
    "an ester",
-   "a salt"
+   "a C-glycoside",
+   "a salt",
+   "an O-glycoside"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Carbon linked sugars resist acid hydrolysis.",
   "topic_tag": "chemistry"
  },
@@ -2327,9 +2327,9 @@
   "question": "The reason glycosides are water soluble in the plant is the:",
   "options": [
    "sugar part",
-   "aglycone",
    "mineral content",
-   "wax coat"
+   "stomata coat",
+   "aglycone"
   ],
   "answer_index": 0,
   "explanation": "Sugar units hydrogen bond with water.",
@@ -2343,9 +2343,9 @@
   "question": "Bitter almond toxicity is prevented in processing by:",
   "options": [
    "removing the enzyme action",
+   "adding sugar",
    "drying at high heat for a short time",
-   "adding acid",
-   "adding sugar"
+   "adding acid"
   ],
   "answer_index": 0,
   "explanation": "Blocking the enzyme stops cyanide release.",
@@ -2359,8 +2359,8 @@
   "question": "Liquorice taken in large amounts can cause:",
   "options": [
    "Liver damage together with jaundice",
-   "A sharp fall in the blood pressure",
    "A rise in the blood sugar level",
+   "A sharp fall in the blood pressure",
    "Potassium loss and fluid retention"
   ],
   "answer_index": 3,
@@ -2374,12 +2374,12 @@
   "difficulty": "hard",
   "question": "The best storage condition for a glycoside drug is:",
   "options": [
+   "cool and dry",
    "hot and open",
    "warm and damp",
-   "damp and dark",
-   "cool and dry"
+   "damp and dark"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Cool dry storage slows hydrolysis and mould.",
   "topic_tag": "processing"
  },
@@ -2406,10 +2406,10 @@
   "difficulty": "easy",
   "question": "Alkaloids are basic compounds that contain:",
   "options": [
-   "silicon",
    "phosphorus",
+   "sulphur",
    "nitrogen",
-   "sulphur"
+   "silicon"
   ],
   "answer_index": 2,
   "explanation": "The basic centre is a nitrogen atom.",
@@ -2423,9 +2423,9 @@
   "question": "Most alkaloids are basic because the nitrogen keeps:",
   "options": [
    "a lone pair",
-   "a metal",
    "a proton",
-   "a double bond"
+   "a double bond",
+   "a metal"
   ],
   "answer_index": 0,
   "explanation": "The pair takes a proton from acid.",
@@ -2438,10 +2438,10 @@
   "difficulty": "easy",
   "question": "Alkaloids in plants are usually present as:",
   "options": [
-   "Waxes on the surface of the leaf",
-   "Free volatile gases inside the cell",
+   "Sugars dissolved in the plant cell sap",
+   "Free infusion gases inside the cell",
    "Salts formed with the plant acids",
-   "Sugars dissolved in the plant cell sap"
+   "stomata on the surface of the leaf"
   ],
   "answer_index": 2,
   "explanation": "They exist as salts with acids such as malic.",
@@ -2454,12 +2454,12 @@
   "difficulty": "easy",
   "question": "Morphine is obtained from:",
   "options": [
-   "opium latex",
-   "clove bud",
+   "ether bond",
    "cinchona bark",
-   "senna pods"
+   "urea groups",
+   "opium latex"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Opium is the dried latex of the poppy.",
   "topic_tag": "examples"
  },
@@ -2470,12 +2470,12 @@
   "difficulty": "easy",
   "question": "Atropine is obtained from:",
   "options": [
-   "cinchona bark",
-   "rauwolfia",
    "belladonna",
+   "rauwolfia",
+   "cinchona bark",
    "coca leaf"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Deadly nightshade supplies atropine.",
   "topic_tag": "examples"
  },
@@ -2486,12 +2486,12 @@
   "difficulty": "easy",
   "question": "Quinine is obtained from:",
   "options": [
-   "dried tea leaf",
    "cinchona bark",
-   "coca leaf",
-   "opium latex"
+   "opium latex",
+   "dried tea leaf",
+   "coca leaf"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Cinchona bark is the quinine source.",
   "topic_tag": "examples"
  },
@@ -2502,12 +2502,12 @@
   "difficulty": "easy",
   "question": "Caffeine belongs to the class:",
   "options": [
-   "purine",
-   "tropane",
    "isoquinoline",
-   "indole"
+   "indole",
+   "tropane",
+   "purine"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Caffeine is a methylxanthine purine.",
   "topic_tag": "classification"
  },
@@ -2518,12 +2518,12 @@
   "difficulty": "easy",
   "question": "Nicotine is obtained from:",
   "options": [
-   "tea",
    "tobacco",
+   "tea",
    "cinchona",
    "opium"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Tobacco leaf carries nicotine.",
   "topic_tag": "examples"
  },
@@ -2535,11 +2535,11 @@
   "question": "Alkaloids are extracted from a basified drug into:",
   "options": [
    "An organic solvent, which takes the salt as well",
-   "An organic solvent, which takes the free base",
    "Water, which takes the free base and the salt",
-   "Acid water, which keeps the base in the water"
+   "Acid water, which keeps the base in the water",
+   "An organic solvent, which takes the free base"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The free base passes into the organic layer.",
   "topic_tag": "extraction"
  },
@@ -2551,11 +2551,11 @@
   "question": "The free alkaloid base is soluble in organic solvents because it is:",
   "options": [
    "fully ionised",
+   "a salt",
    "un-ionised",
-   "a sugar",
-   "a salt"
+   "a sugar"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The neutral base dissolves in organic solvents.",
   "topic_tag": "extraction"
  },
@@ -2566,12 +2566,12 @@
   "difficulty": "easy",
   "question": "Alkaloid salts are soluble in:",
   "options": [
-   "ether",
+   "imine group",
+   "chloroform",
    "water",
-   "benzene",
-   "chloroform"
+   "ether"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Ionic salts prefer water.",
   "topic_tag": "extraction"
  },
@@ -2583,11 +2583,11 @@
   "question": "Dragendorff's reagent is used to detect:",
   "options": [
    "fats",
-   "tannins and phenols",
    "alkaloids",
+   "tannins and phenols",
    "sugars"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "It gives an orange red precipitate.",
   "topic_tag": "tests"
  },
@@ -2615,11 +2615,11 @@
   "question": "A protoalkaloid has its nitrogen:",
   "options": [
    "Inside a closed ring system",
+   "As an amide group inside it",
    "As a quaternary ammonium salt",
-   "Outside the ring system",
-   "As an amide group inside it"
+   "Outside the ring system"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The nitrogen is not part of a ring.",
   "topic_tag": "classification"
  },
@@ -2630,12 +2630,12 @@
   "difficulty": "easy",
   "question": "A pseudoalkaloid is one that:",
   "options": [
-   "Has no nitrogen in its molecule",
    "Exists as a simple inorganic salt",
-   "Is not derived from an amino acid",
-   "Is a simple amine in the plant cell"
+   "Has no nitrogen in its molecule",
+   "Is a simple amine in the plant cell",
+   "Is not derived from an amino acid"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Its skeleton comes from another route.",
   "topic_tag": "classification"
  },
@@ -2646,12 +2646,12 @@
   "difficulty": "easy",
   "question": "Reserpine is obtained from:",
   "options": [
-   "senna pod",
    "rauwolfia root",
+   "acetal group",
    "coca leaf",
    "clove flower bud"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Rauwolfia is the source of reserpine.",
   "topic_tag": "examples"
  },
@@ -2662,12 +2662,12 @@
   "difficulty": "easy",
   "question": "Ephedrine is obtained from:",
   "options": [
-   "cinchona",
+   "ephedra",
    "opium",
    "tobacco",
-   "ephedra"
+   "cinchona"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The ephedra shrub supplies ephedrine.",
   "topic_tag": "examples"
  },
@@ -2678,12 +2678,12 @@
   "difficulty": "easy",
   "question": "Cocaine is obtained from:",
   "options": [
-   "coca leaf",
    "tea leaf",
    "opium latex",
+   "coca leaf",
    "belladonna root"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Coca leaves carry cocaine.",
   "topic_tag": "examples"
  },
@@ -2694,12 +2694,12 @@
   "difficulty": "easy",
   "question": "Alkaloids are usually bitter and often:",
   "options": [
-   "pharmacologically inactive in man",
    "very active on the body",
-   "useless in medicine",
-   "quite harmless"
+   "quite harmless",
+   "pharmacologically inactive in man",
+   "useless in medicine"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Most are potent pharmacologically.",
   "topic_tag": "properties"
  },
@@ -2712,10 +2712,10 @@
   "options": [
    "no charge",
    "a negative charge",
-   "two protons",
-   "a positive charge"
+   "a positive charge",
+   "two protons"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Four groups on nitrogen give a cation.",
   "topic_tag": "classification"
  },
@@ -2726,12 +2726,12 @@
   "difficulty": "medium",
   "question": "Alkaloids are extracted after adding alkali because the free base is:",
   "options": [
-   "volatile",
+   "ionic",
+   "phloem tissue",
    "organic soluble",
-   "freely water soluble",
-   "ionic"
+   "freely water soluble"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Free bases move into the organic layer.",
   "topic_tag": "extraction"
  },
@@ -2742,12 +2742,12 @@
   "difficulty": "medium",
   "question": "Back extraction of an alkaloid into water needs:",
   "options": [
+   "dry ether",
    "dilute acid",
    "a salt",
-   "more alkali",
-   "dry ether"
+   "more alkali"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Acid forms the water soluble salt.",
   "topic_tag": "extraction"
  },
@@ -2758,12 +2758,12 @@
   "difficulty": "medium",
   "question": "Morphine is classed as an alkaloid of the:",
   "options": [
-   "purine type",
-   "isoquinoline type",
    "tropane alkaloid type",
-   "tropolone type"
+   "tropolone type",
+   "purine type",
+   "isoquinoline type"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Morphine has the isoquinoline skeleton.",
   "topic_tag": "classification"
  },
@@ -2774,10 +2774,10 @@
   "difficulty": "medium",
   "question": "Atropine belongs to the class:",
   "options": [
-   "Tropane, and both forms are natural",
+   "Indole, and the plant holds the D form",
    "Isoquinoline, and the L is natural",
    "Tropane, and the L form is natural",
-   "Indole, and the plant holds the D form"
+   "Tropane, and both forms are natural"
   ],
   "answer_index": 2,
   "explanation": "Atropine carries a tropane ring.",
@@ -2790,12 +2790,12 @@
   "difficulty": "medium",
   "question": "Quinine belongs to the class:",
   "options": [
-   "tropolone",
-   "purine",
    "tropane",
-   "quinoline"
+   "tropolone",
+   "quinoline",
+   "purine"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Quinine has a quinoline nucleus.",
   "topic_tag": "classification"
  },
@@ -2807,8 +2807,8 @@
   "question": "Vincristine is an alkaloid of the:",
   "options": [
    "purine type",
-   "quinoline type",
    "tropane type",
+   "quinoline type",
    "indole type"
   ],
   "answer_index": 3,
@@ -2822,12 +2822,12 @@
   "difficulty": "medium",
   "question": "Colchicine belongs to the class:",
   "options": [
-   "tropolone",
    "tropane",
-   "purine",
-   "isoquinoline"
+   "tropolone",
+   "isoquinoline",
+   "purine"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Its ring carries a tropolone unit.",
   "topic_tag": "classification"
  },
@@ -2839,9 +2839,9 @@
   "question": "Most alkaloid biosynthesis starts from:",
   "options": [
    "Amino acids in the plant",
-   "Fatty acids of the plant",
+   "Minerals taken from the soil",
    "Sugars of the plant cell sap",
-   "Minerals taken from the soil"
+   "Fatty acids of the plant"
   ],
   "answer_index": 0,
   "explanation": "Ornithine, lysine and tyrosine are typical.",
@@ -2854,12 +2854,12 @@
   "difficulty": "medium",
   "question": "The nitrogen of nicotine comes from the amino acid:",
   "options": [
-   "tyrosine",
    "ornithine",
    "tryptophan",
+   "tyrosine",
    "glycine and serine"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Ornithine supplies the pyrrolidine ring.",
   "topic_tag": "biosynthesis"
  },
@@ -2870,12 +2870,12 @@
   "difficulty": "medium",
   "question": "Quinine is used mainly to treat:",
   "options": [
-   "asthma",
-   "diabetes",
+   "anaemia",
    "malaria",
-   "anaemia"
+   "asthma",
+   "diabetes"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "It is the classic antimalarial.",
   "topic_tag": "uses"
  },
@@ -2886,12 +2886,12 @@
   "difficulty": "medium",
   "question": "Morphine is used mainly for:",
   "options": [
-   "constipation",
    "high blood pressure",
    "infection",
-   "strong pain"
+   "strong pain",
+   "constipation"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "It is a powerful analgesic.",
   "topic_tag": "uses"
  },
@@ -2902,12 +2902,12 @@
   "difficulty": "medium",
   "question": "Atropine is used mainly to:",
   "options": [
-   "stop bleeding",
    "lower blood sugar",
+   "dilate the pupil",
    "raise blood pressure",
-   "dilate the pupil"
+   "stop bleeding"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "It relaxes the iris muscle.",
   "topic_tag": "uses"
  },
@@ -2918,10 +2918,10 @@
   "difficulty": "medium",
   "question": "Reserpine lowers blood pressure by:",
   "options": [
+   "Widening the arteries of the body",
    "Raising the urine flow rate of the body",
-   "Blocking the heart muscle directly",
    "Depleting the amine stores in nerve",
-   "Widening the arteries of the body"
+   "Blocking the heart muscle directly"
   ],
   "answer_index": 2,
   "explanation": "It empties vesicular amine stores.",
@@ -2934,10 +2934,10 @@
   "difficulty": "medium",
   "question": "Alkaloid bases are volatile only when they:",
   "options": [
-   "carry a salt",
+   "hold a sugar residue",
    "have a small molecule",
    "are quaternary ammonium salts",
-   "hold a sugar residue"
+   "carry a salt"
   ],
   "answer_index": 1,
   "explanation": "Small bases such as nicotine distil.",
@@ -2950,12 +2950,12 @@
   "difficulty": "medium",
   "question": "An alkaloid that is insoluble in both acid and alkali water is likely:",
   "options": [
-   "a sugar",
-   "a simple inorganic salt",
+   "a strong base",
    "a very weak base",
-   "a strong base"
+   "a simple inorganic salt",
+   "a sugar"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Weak bases do not form stable salts.",
   "topic_tag": "extraction"
  },
@@ -2966,12 +2966,12 @@
   "difficulty": "medium",
   "question": "The precipitate with Wagner's reagent is:",
   "options": [
-   "blue",
-   "silver",
+   "brown",
    "white",
-   "brown"
+   "silver",
+   "blue"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Wagner's reagent gives a brown solid.",
   "topic_tag": "tests"
  },
@@ -2982,10 +2982,10 @@
   "difficulty": "medium",
   "question": "Alkaloid content of a leaf drug is usually highest when the plant is:",
   "options": [
-   "dormant in the winter months",
-   "mature and actively growing",
    "a seedling",
-   "dying back"
+   "mature and actively growing",
+   "dying back",
+   "dormant in the winter months"
   ],
   "answer_index": 1,
   "explanation": "Active growth raises alkaloid content.",
@@ -2998,12 +2998,12 @@
   "difficulty": "medium",
   "question": "Caffeine is used in pharmacy mainly as a:",
   "options": [
+   "Mild stimulant of the nervous system",
    "A mild sedative for the patient",
-   "A purgative drug given to the patient",
    "A diuretic drug given to the patient",
-   "Mild stimulant of the nervous system"
+   "A purgative drug given to the patient"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "It is a mild central stimulant.",
   "topic_tag": "uses"
  },
@@ -3014,12 +3014,12 @@
   "difficulty": "medium",
   "question": "Alkaloid bases are freed from their salts by adding:",
   "options": [
-   "pure water",
    "an acid",
-   "a dilute alkali",
-   "a thick sugar syrup"
+   "a thick sugar syrup",
+   "pure water",
+   "a dilute alkali"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Alkali turns the salt back into the free base.",
   "topic_tag": "extraction"
  },
@@ -3030,12 +3030,12 @@
   "difficulty": "medium",
   "question": "Ephedrine is classed as a protoalkaloid because its nitrogen is:",
   "options": [
+   "in a ring",
    "outside the ring",
    "carried as a charge",
-   "in a ring",
    "part of an amide"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The nitrogen sits on a side chain, not in a ring.",
   "topic_tag": "classification"
  },
@@ -3046,12 +3046,12 @@
   "difficulty": "hard",
   "question": "Two alkaloid samples differ in base strength. The one extracted with weaker alkali is the:",
   "options": [
+   "stronger base",
    "weaker base",
-   "neutral compound",
    "quaternary salt",
-   "stronger base"
+   "neutral compound"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A strong base is freed by weaker alkali.",
   "topic_tag": "extraction"
  },
@@ -3078,12 +3078,12 @@
   "difficulty": "hard",
   "question": "Quaternary alkaloids cannot be extracted by the usual base method because they are:",
   "options": [
+   "xylem vessels",
    "neutral",
-   "volatile",
-   "always ionic",
-   "insoluble in water"
+   "insoluble in water",
+   "always ionic"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "They carry a permanent charge.",
   "topic_tag": "extraction"
  },
@@ -3094,12 +3094,12 @@
   "difficulty": "hard",
   "question": "A plant extract gives a positive Dragendorff test but no precipitate with Mayer. The likely reason is:",
   "options": [
-   "the extract is strongly acidic",
    "No alkaloid",
-   "the extract is dry",
-   "the alkaloid is quaternary"
+   "the alkaloid is quaternary",
+   "the extract is strongly acidic",
+   "the extract is dry"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Quaternary salts behave differently with Mayer.",
   "topic_tag": "tests"
  },
@@ -3111,11 +3111,11 @@
   "question": "Morphine is a much stronger analgesic than codeine because it has:",
   "options": [
    "more sugar",
-   "a free phenolic OH",
+   "no nitrogen",
    "a much larger ring system",
-   "no nitrogen"
+   "a free phenolic OH"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The free phenol group raises activity.",
   "topic_tag": "structure"
  },
@@ -3126,12 +3126,12 @@
   "difficulty": "hard",
   "question": "The reason alkaloids are stored as salts in the plant is that salts are:",
   "options": [
-   "soluble in the cell sap",
-   "volatile at room temperature",
    "electrically neutral",
+   "volatile at room temperature",
+   "soluble in the cell sap",
    "insoluble in water"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Salts dissolve in the watery cell sap.",
   "topic_tag": "occurrence"
  },
@@ -3158,12 +3158,12 @@
   "difficulty": "hard",
   "question": "An alkaloid that distils with steam is most likely:",
   "options": [
+   "a quaternary salt",
    "small and volatile",
-   "a large molecule",
    "a glycoside with sugar",
-   "a quaternary salt"
+   "a large molecule"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Small bases such as nicotine steam distil.",
   "topic_tag": "properties"
  },
@@ -3190,12 +3190,12 @@
   "difficulty": "hard",
   "question": "The main risk in handling pure alkaloid bases is their:",
   "options": [
-   "high toxicity",
    "poor solubility",
+   "high toxicity",
    "low potency",
    "low melting point"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Small amounts can be dangerous.",
   "topic_tag": "properties"
  },
@@ -3209,7 +3209,7 @@
    "fixed oils",
    "light mineral oils",
    "essential oils",
-   "waxes"
+   "stomata"
   ],
   "answer_index": 2,
   "explanation": "Essential oil is the older name for a volatile oil.",
@@ -3240,7 +3240,7 @@
   "options": [
    "filtration",
    "steam distillation",
-   "cold pressing of the peel",
+   "quinone group of the peel",
    "solvent boiling"
   ],
   "answer_index": 1,
@@ -3302,9 +3302,9 @@
   "difficulty": "easy",
   "question": "Turpentine oil is obtained from:",
   "options": [
-   "fennel fruit",
+   "ketone chain",
    "senna pod",
-   "clove bud",
+   "purine ring",
    "pine resin"
   ],
   "answer_index": 3,
@@ -3449,7 +3449,7 @@
    "balsam",
    "fixed oil",
    "mineral",
-   "wax"
+   "latex"
   ],
   "answer_index": 0,
   "explanation": "Benzoin is a resin with benzoic acid.",
@@ -3478,7 +3478,7 @@
   "difficulty": "easy",
   "question": "The aromatic part of a volatile oil is mainly made of:",
   "options": [
-   "starches",
+   "stomataes",
    "terpenes",
    "glycerides",
    "proteins"
@@ -3671,7 +3671,7 @@
   "question": "Turpentine oil adulterated with kerosene is detected by:",
   "options": [
    "its lower flash point",
-   "its ash value",
+   "its foam index",
    "its acid value",
    "its higher specific gravity"
   ],
@@ -3767,9 +3767,9 @@
   "question": "The acid value of a resin measures its:",
   "options": [
    "free acid content",
-   "ash content",
+   "gum content",
    "ester content",
-   "water content of the resin"
+   "particle size of the resin"
   ],
   "answer_index": 0,
   "explanation": "It titrates the free acids present.",
@@ -3801,7 +3801,7 @@
    "water as well",
    "sugar as well",
    "resin as well",
-   "starch as well"
+   "stomata as well"
   ],
   "answer_index": 2,
   "explanation": "An oleoresin holds oil and resin.",
@@ -3847,8 +3847,8 @@
   "question": "The alcohol solubility test of a volatile oil mainly reveals its:",
   "options": [
    "terpene content",
-   "water content of the oil",
-   "ash content",
+   "particle size of the oil",
+   "ester value",
    "acid value"
   ],
   "answer_index": 0,
@@ -3942,8 +3942,8 @@
   "difficulty": "hard",
   "question": "Volatile oil in a drug is usually determined by:",
   "options": [
-   "Soxhlet solvent extraction",
-   "ash value",
+   "Soxhlet soxhlet extraction",
+   "decoction",
    "moisture balance",
    "Clevenger distillation"
   ],
@@ -3976,7 +3976,7 @@
   "options": [
    "steam distillation",
    "alcohol percolation",
-   "cold maceration in water",
+   "epidermal cells in water",
    "hot water decoction"
   ],
   "answer_index": 0,
@@ -4006,10 +4006,10 @@
   "difficulty": "easy",
   "question": "Tannins are chemically:",
   "options": [
-   "natural waxes",
+   "proteins",
    "alkaloids",
    "polyphenols",
-   "proteins"
+   "natural stomata"
   ],
   "answer_index": 2,
   "explanation": "Tannins are polyhydroxy phenolic compounds.",
@@ -4023,9 +4023,9 @@
   "question": "Tannins are applied to the skin as an:",
   "options": [
    "astringent",
+   "laxative",
    "a soothing emollient",
-   "diuretic",
-   "laxative"
+   "diuretic"
   ],
   "answer_index": 0,
   "explanation": "They tighten and dry the tissue.",
@@ -4038,12 +4038,12 @@
   "difficulty": "easy",
   "question": "Tannins bind strongly to:",
   "options": [
-   "sugars",
-   "waxes",
    "proteins",
-   "minerals"
+   "minerals",
+   "infusion",
+   "sugars"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Protein binding is the basis of tanning.",
   "topic_tag": "properties"
  },
@@ -4054,9 +4054,9 @@
   "difficulty": "easy",
   "question": "The main industrial use of tannins is:",
   "options": [
+   "glass making",
    "paper making",
    "soap making from fat",
-   "glass making",
    "leather tanning"
   ],
   "answer_index": 3,
@@ -4070,12 +4070,12 @@
   "difficulty": "easy",
   "question": "Hydrolysable tannins yield on hydrolysis:",
   "options": [
-   "sterols",
    "gallic acid",
+   "pyridine ring",
    "flavones",
    "catechin units"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Gallic acid units are released by hydrolysis.",
   "topic_tag": "classification"
  },
@@ -4086,12 +4086,12 @@
   "difficulty": "easy",
   "question": "Condensed tannins are built from:",
   "options": [
-   "gallic acid units",
    "catechin units",
    "amino acid units",
-   "glucose units"
+   "glucose units",
+   "gallic acid units"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Catechin units are linked together.",
   "topic_tag": "classification"
  },
@@ -4102,12 +4102,12 @@
   "difficulty": "easy",
   "question": "Gallotannins are found in:",
   "options": [
-   "nutgalls",
-   "senna pod",
    "fennel fruit",
-   "clove bud"
+   "clove bud",
+   "nutgalls",
+   "senna pod"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Oak galls are the classic gallotannin source.",
   "topic_tag": "examples"
  },
@@ -4118,12 +4118,12 @@
   "difficulty": "easy",
   "question": "Catechu is rich in:",
   "options": [
+   "precipitation",
+   "fixed oil",
    "a volatile oil fraction",
-   "condensed tannins",
-   "starch",
-   "fixed oil"
+   "condensed tannins"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Catechu is a condensed tannin drug.",
   "topic_tag": "examples"
  },
@@ -4136,10 +4136,10 @@
   "options": [
    "Dragendorff reagent",
    "Millon reagent",
-   "Fehling solution",
-   "ferric chloride"
+   "ferric chloride",
+   "Fehling solution"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Phenols give a dark ferric complex.",
   "topic_tag": "tests"
  },
@@ -4150,12 +4150,12 @@
   "difficulty": "easy",
   "question": "Fixed oils are chemically:",
   "options": [
-   "phospholipids",
-   "sterols",
+   "foam index",
    "triglycerides",
-   "waxes"
+   "phospholipids",
+   "sterols"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Three fatty acids on a glycerol.",
   "topic_tag": "definition"
  },
@@ -4166,10 +4166,10 @@
   "difficulty": "easy",
   "question": "Fats differ from oils in being:",
   "options": [
-   "volatile",
+   "liquid",
    "solid",
    "water soluble",
-   "liquid"
+   "volatile"
   ],
   "answer_index": 1,
   "explanation": "Fats stay solid at room temperature.",
@@ -4182,10 +4182,10 @@
   "difficulty": "easy",
   "question": "Waxes are esters of fatty acids with:",
   "options": [
+   "sugars",
    "sterols",
-   "glycerol and sugars",
    "long chain alcohols",
-   "sugars"
+   "glycerol and sugars"
   ],
   "answer_index": 2,
   "explanation": "The alcohol is a long chain one.",
@@ -4199,11 +4199,11 @@
   "question": "A wax is saponified by:",
   "options": [
    "Plain water at the room temperature",
-   "An alkali, such as a hydroxide",
    "A cold alcohol that dissolves the wax",
-   "A dilute acid that splits the ester"
+   "A dilute acid that splits the ester",
+   "An alkali, such as a hydroxide"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Alkali is the only reagent that saponifies a wax.",
   "topic_tag": "classification"
  },
@@ -4214,12 +4214,12 @@
   "difficulty": "easy",
   "question": "Lanolin is obtained from:",
   "options": [
-   "wool fat",
    "cocoa seeds",
-   "olive fruit",
-   "bees"
+   "bees",
+   "wool fat",
+   "olive fruit"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Sheep wool carries lanolin.",
   "topic_tag": "examples"
  },
@@ -4230,12 +4230,12 @@
   "difficulty": "easy",
   "question": "Castor oil is obtained from:",
   "options": [
-   "cocoa seeds",
    "wool",
+   "castor seeds",
    "olive fruit pulp",
-   "castor seeds"
+   "cocoa seeds"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The castor bean yields the oil.",
   "topic_tag": "examples"
  },
@@ -4247,11 +4247,11 @@
   "question": "Olive oil is obtained from:",
   "options": [
    "castor seeds",
-   "cocoa seeds",
+   "olive fruit",
    "bees",
-   "olive fruit"
+   "cocoa seeds"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The fruit pulp is pressed for oil.",
   "topic_tag": "examples"
  },
@@ -4262,12 +4262,12 @@
   "difficulty": "easy",
   "question": "Cocoa butter is obtained from:",
   "options": [
-   "cocoa seeds",
-   "castor seeds",
    "olive fruit",
-   "bees"
+   "bees",
+   "cocoa seeds",
+   "castor seeds"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Cocoa seeds give the solid fat.",
   "topic_tag": "examples"
  },
@@ -4278,12 +4278,12 @@
   "difficulty": "easy",
   "question": "Fixed oils are extracted from seeds mainly by:",
   "options": [
-   "steam distillation",
    "sublimation",
    "expression",
+   "steam distillation",
    "maceration in water"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Pressing squeezes the oil out.",
   "topic_tag": "extraction"
  },
@@ -4296,10 +4296,10 @@
   "options": [
    "freezing",
    "hydrolysis",
-   "drying",
-   "oxidation"
+   "oxidation",
+   "drying"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Air attacks the double bonds.",
   "topic_tag": "properties"
  },
@@ -4310,12 +4310,12 @@
   "difficulty": "easy",
   "question": "Lecithin is classed as a:",
   "options": [
-   "phospholipid",
-   "tannin",
    "wax",
-   "a plant sterol"
+   "phospholipid",
+   "a plant sterol",
+   "tannin"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Lecithin is a phosphorus containing lipid.",
   "topic_tag": "definition"
  },
@@ -4326,12 +4326,12 @@
   "difficulty": "medium",
   "question": "Tannins give with gelatin a:",
   "options": [
+   "precipitate",
    "clear solution",
    "blue solution",
-   "gas",
-   "precipitate"
+   "gas"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The protein is cross linked and drops out.",
   "topic_tag": "tests"
  },
@@ -4342,12 +4342,12 @@
   "difficulty": "medium",
   "question": "The Stiasny test separates:",
   "options": [
-   "volatile oils",
-   "condensed tannins",
+   "fixed oils",
    "hydrolysable tannins",
-   "fixed oils"
+   "volatile oils",
+   "condensed tannins"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Formaldehyde precipitates the condensed type.",
   "topic_tag": "tests"
  },
@@ -4358,12 +4358,12 @@
   "difficulty": "medium",
   "question": "Tannins are incompatible with:",
   "options": [
-   "alcohol",
    "alkaloids",
    "acetone",
+   "alcohol",
    "pure water"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The two form an insoluble complex.",
   "topic_tag": "properties"
  },
@@ -4374,12 +4374,12 @@
   "difficulty": "medium",
   "question": "Tannins are extracted from plant material with:",
   "options": [
-   "light petroleum ether",
    "water and acetone",
    "benzene",
-   "chloroform"
+   "chloroform",
+   "light petroleum ether"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The polar solvents dissolve polyphenols.",
   "topic_tag": "extraction"
  },
@@ -4390,12 +4390,12 @@
   "difficulty": "medium",
   "question": "Tannins are biosynthesised through the:",
   "options": [
+   "glyoxylate pathway",
    "shikimate pathway",
-   "acetate pathway",
    "mevalonate pathway",
-   "glyoxylate pathway"
+   "acetate pathway"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The aromatic ring comes from shikimate.",
   "topic_tag": "biosynthesis"
  },
@@ -4406,12 +4406,12 @@
   "difficulty": "medium",
   "question": "Pomegranate rind is used as an:",
   "options": [
-   "sedative",
-   "expectorant",
    "purgative",
-   "astringent"
+   "sedative",
+   "astringent",
+   "expectorant"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The rind is rich in tannins.",
   "topic_tag": "uses"
  },
@@ -4422,12 +4422,12 @@
   "difficulty": "medium",
   "question": "In acute alkaloid poisoning, tannin is given to:",
   "options": [
+   "raise blood sugar",
    "speed up its absorption rate",
    "neutralise the acid",
-   "precipitate the alkaloid",
-   "raise blood sugar"
+   "precipitate the alkaloid"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The complex is not absorbed.",
   "topic_tag": "uses"
  },
@@ -4439,11 +4439,11 @@
   "question": "The iodine value of an oil measures its:",
   "options": [
    "ester content",
-   "unsaturation",
+   "particle size",
    "acidity",
-   "water content"
+   "unsaturation"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Iodine adds across double bonds.",
   "topic_tag": "evaluation"
  },
@@ -4454,12 +4454,12 @@
   "difficulty": "medium",
   "question": "The saponification value of a fat measures its:",
   "options": [
-   "water content",
-   "unsaturation",
    "average chain length",
+   "flow property",
+   "unsaturation",
    "free fatty acid level"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Short chains need more alkali.",
   "topic_tag": "evaluation"
  },
@@ -4470,12 +4470,12 @@
   "difficulty": "medium",
   "question": "The acid value of an oil measures its:",
   "options": [
-   "water content",
-   "unsaturation",
    "free fatty acids",
+   "unsaturation",
+   "water content",
    "total fatty acids"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "It titrates the acids already free.",
   "topic_tag": "evaluation"
  },
@@ -4486,10 +4486,10 @@
   "difficulty": "medium",
   "question": "Hydrogenation of a fixed oil makes it:",
   "options": [
-   "liquid",
    "volatile",
+   "water soluble",
    "solid",
-   "water soluble"
+   "liquid"
   ],
   "answer_index": 2,
   "explanation": "Saturation raises the melting point.",
@@ -4502,12 +4502,12 @@
   "difficulty": "medium",
   "question": "Coconut oil is rich in:",
   "options": [
-   "waxes",
-   "saturated fatty acids",
+   "percolation",
+   "unsaturated fatty acids",
    "tannins",
-   "unsaturated fatty acids"
+   "saturated fatty acids"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Lauric acid dominates coconut oil.",
   "topic_tag": "constituents"
  },
@@ -4519,8 +4519,8 @@
   "question": "Waxes are used in pharmacy mainly to:",
   "options": [
    "raise solubility",
-   "act as a buffer",
    "dissolve alkaloids",
+   "act as a buffer",
    "stiffen ointments"
   ],
   "answer_index": 3,
@@ -4534,10 +4534,10 @@
   "difficulty": "medium",
   "question": "A fixed oil that dries on exposure to air is rich in:",
   "options": [
-   "free glycerol",
+   "bulk volume",
    "unsaturated acids",
-   "saturated fatty acids",
-   "waxes"
+   "free glycerol",
+   "saturated fatty acids"
   ],
   "answer_index": 1,
   "explanation": "Double bonds take up oxygen and harden.",
@@ -4550,12 +4550,12 @@
   "difficulty": "medium",
   "question": "Fixed oils are stored in well filled containers to limit:",
   "options": [
-   "loss of water",
+   "gain of ash",
    "attack by moulds",
-   "oxidation by air",
-   "gain of ash"
+   "loss of water",
+   "oxidation by air"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Less air above the oil means less oxidation.",
   "topic_tag": "storage"
  },
@@ -4567,9 +4567,9 @@
   "question": "Tannin drugs are used in diarrhoea because tannins:",
   "options": [
    "tighten the gut wall",
-   "kill the gut bacteria",
+   "raise gut motility",
    "absorb water fast",
-   "raise gut motility"
+   "kill the gut bacteria"
   ],
   "answer_index": 0,
   "explanation": "The astringent action reduces secretion.",
@@ -4583,11 +4583,11 @@
   "question": "Catechin belongs to the class:",
   "options": [
    "gallic acid esters",
-   "sterols",
-   "waxes",
-   "flavan-3-ols"
+   "iodine value",
+   "flavan-3-ols",
+   "sterols"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Catechin is a flavan-3-ol unit.",
   "topic_tag": "classification"
  },
@@ -4598,12 +4598,12 @@
   "difficulty": "medium",
   "question": "Hydrolysable tannins are esters of:",
   "options": [
-   "glucose with gallic acid",
-   "glycerol with fatty acids",
    "sterols with acids",
-   "long alcohols with acids"
+   "long alcohols with acids",
+   "glucose with gallic acid",
+   "glycerol with fatty acids"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Sugar carries the gallic acid units.",
   "topic_tag": "classification"
  },
@@ -4615,11 +4615,11 @@
   "question": "Wool fat is a wax because it holds:",
   "options": [
    "free glycerol",
-   "sterol esters",
+   "gallic esters",
    "triglycerides",
-   "gallic esters"
+   "sterol esters"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Its esters come from sterols, not glycerol.",
   "topic_tag": "classification"
  },
@@ -4630,12 +4630,12 @@
   "difficulty": "medium",
   "question": "Cocoa butter is valued in suppositories for its:",
   "options": [
-   "melting near body heat",
    "high acid value",
    "strong polarity",
+   "melting near body heat",
    "a very low viscosity at rest"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "It melts just below body temperature.",
   "topic_tag": "uses"
  },
@@ -4646,12 +4646,12 @@
   "difficulty": "hard",
   "question": "Tannins precipitate proteins by forming:",
   "options": [
-   "ionic pairs",
+   "ester bonds formed with the protein",
    "stable covalent salts",
-   "hydrogen bonds and cross links",
-   "ester bonds formed with the protein"
+   "ionic pairs",
+   "hydrogen bonds and cross links"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Many phenol groups link to the protein.",
   "topic_tag": "properties"
  },
@@ -4662,12 +4662,12 @@
   "difficulty": "hard",
   "question": "A tannin giving a blue ferric test is likely:",
   "options": [
-   "a simple flavonoid",
    "a sterol",
-   "condensed",
-   "hydrolysable"
+   "hydrolysable",
+   "a simple flavonoid",
+   "condensed"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Gallotannins give the blue colour.",
   "topic_tag": "tests"
  },
@@ -4680,8 +4680,8 @@
   "options": [
    "store nitrogen for winter",
    "bind to proteins of pests",
-   "carry water",
-   "raise cell pH"
+   "raise cell pH",
+   "carry water"
   ],
   "answer_index": 1,
   "explanation": "Bound protein cannot be digested.",
@@ -4694,12 +4694,12 @@
   "difficulty": "hard",
   "question": "Tannins are removed before an alkaloid assay because they:",
   "options": [
-   "bind the alkaloid first",
+   "crystallise out of solution",
    "raise the pH",
    "are volatile",
-   "crystallise out of solution"
+   "bind the alkaloid first"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "They bind the alkaloid and spoil the assay.",
   "topic_tag": "assay"
  },
@@ -4710,12 +4710,12 @@
   "difficulty": "hard",
   "question": "Waxes resist water because their chains are:",
   "options": [
-   "long and non polar",
+   "held by glycerol",
    "short and polar",
-   "branched and charged",
-   "held by glycerol"
+   "long and non polar",
+   "branched and charged"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Long hydrocarbon chains repel water.",
   "topic_tag": "properties"
  },
@@ -4726,12 +4726,12 @@
   "difficulty": "hard",
   "question": "A high peroxide value in an oil indicates:",
   "options": [
-   "ester content",
-   "free fatty acids",
    "oxidative damage",
-   "water content"
+   "ester content",
+   "water content",
+   "free fatty acids"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Peroxides are the first oxidation products.",
   "topic_tag": "evaluation"
  },
@@ -4742,12 +4742,12 @@
   "difficulty": "hard",
   "question": "Sesame oil resists rancidity because it contains:",
   "options": [
+   "a natural antioxidant",
+   "a stomata",
    "a large amount of saturated fat",
-   "free glycerol",
-   "a wax",
-   "a natural antioxidant"
+   "free glycerol"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Sesamol protects the oil from oxidation.",
   "topic_tag": "constituents"
  },
@@ -4758,12 +4758,12 @@
   "difficulty": "hard",
   "question": "Tannin treatment of burns works by:",
   "options": [
+   "blocking the pain carrying nerves",
    "forming a protective layer",
    "cooling the skin",
-   "killing bacteria",
-   "blocking the pain carrying nerves"
+   "killing bacteria"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The dried film covers the raw surface.",
   "topic_tag": "uses"
  },
@@ -4774,12 +4774,12 @@
   "difficulty": "hard",
   "question": "A drug holding both tannins and alkaloids is assayed for alkaloids after:",
   "options": [
-   "removing the tannins",
    "adding more water",
-   "boiling with acid",
-   "drying the whole extract"
+   "removing the tannins",
+   "drying the whole extract",
+   "boiling with acid"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The tannin must be taken out first.",
   "topic_tag": "assay"
  },
@@ -4790,12 +4790,12 @@
   "difficulty": "hard",
   "question": "The iodine value falls after hydrogenation because:",
   "options": [
-   "esters are split",
+   "double bonds are removed",
    "water is taken up by the oil",
    "acids are freed",
-   "double bonds are removed"
+   "esters are split"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Saturation leaves no site for iodine.",
   "topic_tag": "evaluation"
  },
@@ -4806,12 +4806,12 @@
   "difficulty": "easy",
   "question": "The culture of plant cells on a nutrient medium is called:",
   "options": [
-   "yeast fermentation",
    "tissue culture",
+   "yeast fermentation",
    "microscopy",
    "distillation"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Growing plant parts in vitro is tissue culture.",
   "topic_tag": "definition"
  },
@@ -4822,10 +4822,10 @@
   "difficulty": "easy",
   "question": "A small piece of plant used to start a culture is an:",
   "options": [
-   "inoculum",
+   "exudate",
    "aliquot",
    "explant",
-   "exudate"
+   "inoculum"
   ],
   "answer_index": 2,
   "explanation": "The starting fragment is the explant.",
@@ -4838,12 +4838,12 @@
   "difficulty": "easy",
   "question": "An unorganised mass of dividing plant cells is a:",
   "options": [
-   "callus",
    "leaf",
    "a green shoot",
+   "callus",
    "root"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Dividing cells form a callus.",
   "topic_tag": "definition"
  },
@@ -4855,11 +4855,11 @@
   "question": "The nutrient medium most used in plant tissue culture is:",
   "options": [
    "a simple nutrient broth",
-   "Murashige and Skoog",
+   "MacConkey agar",
    "Sabouraud agar",
-   "MacConkey agar"
+   "Murashige and Skoog"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "MS medium is the standard plant medium.",
   "topic_tag": "media"
  },
@@ -4870,12 +4870,12 @@
   "difficulty": "easy",
   "question": "Shoot formation in culture is promoted by a high ratio of:",
   "options": [
-   "cytokinin to auxin",
-   "auxin to cytokinin",
    "agar to water",
-   "sugar to salts"
+   "cytokinin to auxin",
+   "sugar to salts",
+   "auxin to cytokinin"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "More cytokinin pushes shoot formation.",
   "topic_tag": "media"
  },
@@ -4903,8 +4903,8 @@
   "question": "The loss of cell specialisation in culture is called:",
   "options": [
    "dedifferentiation",
-   "cell differentiation",
    "senescence",
+   "cell differentiation",
    "necrosis"
   ],
   "answer_index": 0,
@@ -4918,10 +4918,10 @@
   "difficulty": "easy",
   "question": "A culture of single cells in liquid medium is a:",
   "options": [
-   "callus culture",
-   "suspension culture",
    "a solid agar slant",
-   "root culture"
+   "suspension culture",
+   "root culture",
+   "callus culture"
   ],
   "answer_index": 1,
   "explanation": "Cells float free in the shaken liquid.",
@@ -4934,12 +4934,12 @@
   "difficulty": "easy",
   "question": "Crown gall disease is caused by:",
   "options": [
-   "Bacillus subtilis endospores",
    "Escherichia coli",
-   "Agrobacterium rhizogenes",
-   "Agrobacterium tumefaciens"
+   "Agrobacterium tumefaciens",
+   "Bacillus subtilis endospores",
+   "Agrobacterium rhizogenes"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "It transfers its plasmid into the plant cell.",
   "topic_tag": "genetics"
  },
@@ -4951,11 +4951,11 @@
   "question": "Hairy root cultures are induced by:",
   "options": [
    "Agrobacterium tumefaciens",
-   "Agrobacterium rhizogenes",
    "Rhizobium leguminosarum",
+   "Agrobacterium rhizogenes",
    "Pseudomonas aeruginosa"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "This bacterium carries the root inducing plasmid.",
   "topic_tag": "types"
  },
@@ -4966,9 +4966,9 @@
   "difficulty": "easy",
   "question": "The Ti plasmid of Agrobacterium is used to:",
   "options": [
-   "digest cellulose",
-   "fix atmospheric nitrogen",
    "produce antibiotics",
+   "fix atmospheric nitrogen",
+   "digest cellulose",
    "transfer genes to plants"
   ],
   "answer_index": 3,
@@ -4982,12 +4982,12 @@
   "difficulty": "easy",
   "question": "The carbon source of a plant medium is usually:",
   "options": [
-   "cellulose",
-   "lactose",
+   "boiling range",
    "sucrose",
-   "starch"
+   "lactose",
+   "cellulose"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Sucrose is the usual sugar added.",
   "topic_tag": "media"
  },
@@ -4998,12 +4998,12 @@
   "difficulty": "easy",
   "question": "The gelling agent in a solid plant medium is usually:",
   "options": [
-   "silica",
    "gelatin",
-   "starch",
-   "agar"
+   "agar",
+   "silica",
+   "starch"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Agar sets the medium without being eaten.",
   "topic_tag": "media"
  },
@@ -5014,12 +5014,12 @@
   "difficulty": "easy",
   "question": "A culture grown from a single pollen grain is:",
   "options": [
-   "polyploid",
    "triploid",
-   "haploid",
-   "diploid"
+   "diploid",
+   "polyploid",
+   "haploid"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Pollen carries one set of chromosomes.",
   "topic_tag": "types"
  },
@@ -5032,10 +5032,10 @@
   "options": [
    "a single gamete",
    "explant",
-   "hybrid cell",
-   "callus"
+   "callus",
+   "hybrid cell"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Two cells merge into one hybrid.",
   "topic_tag": "genetics"
  },
@@ -5046,12 +5046,12 @@
   "difficulty": "easy",
   "question": "Aromatic amino acids are made by the:",
   "options": [
-   "mevalonate pathway",
-   "glycolytic route",
+   "acetate pathway",
    "shikimate pathway",
-   "acetate pathway"
+   "glycolytic route",
+   "mevalonate pathway"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Shikimate gives phenylalanine and tyrosine.",
   "topic_tag": "biosynthesis"
  },
@@ -5062,12 +5062,12 @@
   "difficulty": "easy",
   "question": "Terpenes and steroids are built through the:",
   "options": [
-   "urea cycle",
    "mevalonate pathway",
    "shikimate pathway",
+   "urea cycle",
    "the acetate pathway"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Mevalonate supplies the terpene units.",
   "topic_tag": "biosynthesis"
  },
@@ -5078,12 +5078,12 @@
   "difficulty": "easy",
   "question": "Fatty acids are built from:",
   "options": [
-   "amino acids",
    "glucose units",
    "acetate units",
+   "amino acids",
    "nitrate"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Two carbon units are joined repeatedly.",
   "topic_tag": "biosynthesis"
  },
@@ -5094,9 +5094,9 @@
   "difficulty": "easy",
   "question": "Secondary products are studied in culture mainly to:",
   "options": [
-   "carry mineral salts upward",
    "store water",
    "feed the plant",
+   "carry mineral salts upward",
    "study their formation"
   ],
   "answer_index": 3,
@@ -5110,12 +5110,12 @@
   "difficulty": "easy",
   "question": "The growth regulator 2,4-D is used in culture as an:",
   "options": [
-   "ethylene",
-   "gibberellin",
    "auxin",
+   "gibberellin",
+   "ethylene",
    "cytokinin"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "2,4-D is a synthetic auxin.",
   "topic_tag": "media"
  },
@@ -5126,12 +5126,12 @@
   "difficulty": "medium",
   "question": "Precursor feeding in culture means adding:",
   "options": [
+   "an early building block",
    "a strong chelating agent",
    "a growth inhibitor",
-   "an antibiotic",
-   "an early building block"
+   "an antibiotic"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A pathway intermediate is supplied.",
   "topic_tag": "technique"
  },
@@ -5142,12 +5142,12 @@
   "difficulty": "medium",
   "question": "An elicitor is added to a culture to:",
   "options": [
-   "sterilise the medium",
-   "stop browning",
    "speed up the cell division rate",
-   "raise secondary product yield"
+   "stop browning",
+   "raise secondary product yield",
+   "sterilise the medium"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Stress signals switch on the pathway.",
   "topic_tag": "technique"
  },
@@ -5158,10 +5158,10 @@
   "difficulty": "medium",
   "question": "Cultured cells often make little alkaloid because they:",
   "options": [
-   "hold far too much sugar",
-   "lack organised tissues",
    "grow too slowly",
-   "lack nitrogen"
+   "lack organised tissues",
+   "lack nitrogen",
+   "hold far too much sugar"
   ],
   "answer_index": 1,
   "explanation": "Alkaloid formation needs organised tissue.",
@@ -5175,11 +5175,11 @@
   "question": "Immobilised plant cells are used to:",
   "options": [
    "store germplasm for years",
-   "run a continuous process",
+   "make haploids",
    "induce rooting",
-   "make haploids"
+   "run a continuous process"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Fixed cells work in a flow reactor.",
   "topic_tag": "technique"
  },
@@ -5190,12 +5190,12 @@
   "difficulty": "medium",
   "question": "Biotransformation by cultured cells means:",
   "options": [
-   "killing contaminants",
-   "freezing the cells",
    "converting a supplied compound",
-   "Making a new medium"
+   "killing contaminants",
+   "Making a new medium",
+   "freezing the cells"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The cells change a compound fed to them.",
   "topic_tag": "technique"
  },
@@ -5206,10 +5206,10 @@
   "difficulty": "medium",
   "question": "Cryopreservation of cultures uses:",
   "options": [
+   "dry ice and acetone",
    "cold water",
-   "ice and salt",
    "liquid nitrogen",
-   "dry ice and acetone"
+   "ice and salt"
   ],
   "answer_index": 2,
   "explanation": "Very low temperature stops all change.",
@@ -5222,10 +5222,10 @@
   "difficulty": "medium",
   "question": "Somaclonal variation arises during:",
   "options": [
-   "a short dry storage spell",
+   "cold pressing",
    "long culture in vitro",
    "steam distillation",
-   "cold pressing"
+   "a short dry storage spell"
   ],
   "answer_index": 1,
   "explanation": "Long culture raises the chance of change.",
@@ -5238,12 +5238,12 @@
   "difficulty": "medium",
   "question": "Somatic embryogenesis gives rise to:",
   "options": [
+   "A whole plantlet from a cell",
    "A single leaf that is detached",
-   "A root and no shoot",
    "A callus mass and no plantlet",
-   "A whole plantlet from a cell"
+   "A root and no shoot"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A body cell forms a complete embryo.",
   "topic_tag": "development"
  },
@@ -5254,10 +5254,10 @@
   "difficulty": "medium",
   "question": "The precursor of tropane alkaloids in the plant is:",
   "options": [
-   "phenylalanine",
+   "tyrosine",
    "tryptophan",
    "ornithine",
-   "tyrosine"
+   "phenylalanine"
   ],
   "answer_index": 2,
   "explanation": "Ornithine closes into the tropane ring.",
@@ -5270,9 +5270,9 @@
   "difficulty": "medium",
   "question": "Morphine in the poppy is built from:",
   "options": [
-   "ornithine",
-   "lysine",
    "tryptophan",
+   "lysine",
+   "ornithine",
    "tyrosine"
   ],
   "answer_index": 3,
@@ -5302,12 +5302,12 @@
   "difficulty": "medium",
   "question": "Phenylpropanoids are built from:",
   "options": [
-   "phenylalanine",
-   "ornithine",
    "tryptophan units",
+   "ornithine",
+   "phenylalanine",
    "acetate"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Phenylalanine loses ammonia to the acid.",
   "topic_tag": "biosynthesis"
  },
@@ -5318,12 +5318,12 @@
   "difficulty": "medium",
   "question": "Micropropagation is used mainly to:",
   "options": [
-   "multiply a selected clone",
+   "store the seed",
    "test new fertiliser blends",
-   "extract the drug",
-   "store the seed"
+   "multiply a selected clone",
+   "extract the drug"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Many identical plants come from one.",
   "topic_tag": "uses"
  },
@@ -5334,12 +5334,12 @@
   "difficulty": "medium",
   "question": "The cover of a culture vessel should allow:",
   "options": [
-   "high pressure",
    "gas exchange",
    "water entry",
-   "full darkness"
+   "full darkness",
+   "high pressure"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The culture needs air but not germs.",
   "topic_tag": "media"
  },
@@ -5350,12 +5350,12 @@
   "difficulty": "medium",
   "question": "The pH of a plant medium is usually set near:",
   "options": [
-   "Strongly acid conditions",
-   "Neutral conditions",
    "Strongly alkaline conditions",
-   "Slightly acid conditions"
+   "Slightly acid conditions",
+   "Strongly acid conditions",
+   "Neutral conditions"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A mild acid pH suits uptake of salts.",
   "topic_tag": "media"
  },
@@ -5366,12 +5366,12 @@
   "difficulty": "medium",
   "question": "Sterilisation of the medium is usually done by:",
   "options": [
-   "membrane filtration",
-   "boiling",
    "autoclaving",
-   "dry heat"
+   "dry heat",
+   "boiling",
+   "membrane filtration"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Steam under pressure kills all spores.",
   "topic_tag": "media"
  },
@@ -5382,12 +5382,12 @@
   "difficulty": "medium",
   "question": "An anther culture is used to obtain:",
   "options": [
-   "haploid plants",
    "sterile plants",
    "dwarf plants",
+   "haploid plants",
    "triploid plants"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Half the chromosome set is enough to grow.",
   "topic_tag": "types"
  },
@@ -5398,12 +5398,12 @@
   "difficulty": "medium",
   "question": "A high auxin level in a suspension culture tends to:",
   "options": [
-   "force early rooting of the cells",
-   "keep cells undifferentiated",
+   "raise alkaloid yield",
    "stop the growth of the cells",
-   "raise alkaloid yield"
+   "force early rooting of the cells",
+   "keep cells undifferentiated"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Auxin keeps the cells dividing as callus.",
   "topic_tag": "development"
  },
@@ -5414,12 +5414,12 @@
   "difficulty": "medium",
   "question": "The main drawback of a culture making a secondary product is:",
   "options": [
-   "low and unstable yield",
    "slow drying",
    "very poor solubility in water",
+   "low and unstable yield",
    "too high a purity"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Yields fall far short of the whole plant.",
   "topic_tag": "limitations"
  },
@@ -5430,12 +5430,12 @@
   "difficulty": "medium",
   "question": "Browning of a culture is usually due to:",
   "options": [
-   "too much agar",
-   "a loss of nitrate from the medium",
    "excess light",
-   "oxidation of phenols"
+   "oxidation of phenols",
+   "too much agar",
+   "a loss of nitrate from the medium"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Phenols oxidise to dark products.",
   "topic_tag": "limitations"
  },
@@ -5446,12 +5446,12 @@
   "difficulty": "hard",
   "question": "Adding a precursor late in a pathway gives a better yield because that step is:",
   "options": [
-   "close to the product",
-   "far from the product",
    "Rate limiting",
-   "blocked by enzymes"
+   "blocked by enzymes",
+   "close to the product",
+   "far from the product"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Few steps remain, so little is lost on the way.",
   "topic_tag": "technique"
  },
@@ -5462,12 +5462,12 @@
   "difficulty": "hard",
   "question": "A culture that makes the precursor but no alkaloid probably lacks:",
   "options": [
+   "a usable nitrogen source",
    "a late enzyme step",
    "an auxin supply",
-   "a usable nitrogen source",
    "a carbon source"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The last enzyme of the pathway is missing.",
   "topic_tag": "limitations"
  },
@@ -5479,11 +5479,11 @@
   "question": "The advantage of a hairy root culture is that it:",
   "options": [
    "Makes sugars and no other product",
-   "Grows fast without added hormones",
    "Stays a single cell in the flask",
+   "Grows fast without added hormones",
    "Needs no added carbon source"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The transferred genes supply its own hormones.",
   "topic_tag": "types"
  },
@@ -5496,8 +5496,8 @@
   "options": [
    "a pathogen attack",
    "a long drought spell",
-   "a cold night",
-   "a rich soil"
+   "a rich soil",
+   "a cold night"
   ],
   "answer_index": 0,
   "explanation": "The plant answers stress with secondary products.",
@@ -5510,12 +5510,12 @@
   "difficulty": "hard",
   "question": "The mevalonate pathway starts from:",
   "options": [
+   "Acetyl CoA in the cell",
    "Shikimic acid in the plant",
-   "Pyruvate and nothing else",
    "Erythrose phosphate in it",
-   "Acetyl CoA in the cell"
+   "Pyruvate and nothing else"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Three acetyl units build mevalonate.",
   "topic_tag": "biosynthesis"
  },
@@ -5526,9 +5526,9 @@
   "difficulty": "hard",
   "question": "The MEP pathway makes terpene precursors in the:",
   "options": [
-   "mitochondrion",
    "vacuole",
    "cytosol",
+   "mitochondrion",
    "plastid"
   ],
   "answer_index": 3,
@@ -5543,8 +5543,8 @@
   "question": "A cell line selected for high alkaloid yield may lose it because the trait is:",
   "options": [
    "unstable in culture",
-   "fixed firmly in the seed",
    "carried by pollen",
+   "fixed firmly in the seed",
    "linked to rooting"
   ],
   "answer_index": 0,
@@ -5559,11 +5559,11 @@
   "question": "Protoplast fusion is done after removing the:",
   "options": [
    "chloroplast",
-   "vacuole",
    "cell wall",
-   "nucleus"
+   "nucleus",
+   "vacuole"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Bare cells can then fuse together.",
   "topic_tag": "genetics"
  },
@@ -5574,12 +5574,12 @@
   "difficulty": "hard",
   "question": "Germplasm of a rare medicinal plant is best kept long term by:",
   "options": [
+   "open culture",
    "ordinary dry storage",
-   "cryopreservation",
    "cold maceration",
-   "open culture"
+   "cryopreservation"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Frozen cells stay viable for years.",
   "topic_tag": "storage"
  },
@@ -5590,12 +5590,12 @@
   "difficulty": "hard",
   "question": "Cultures need light for some products because light induces:",
   "options": [
-   "enzymes of the pathway",
-   "nitrate uptake",
    "cell wall thickening",
-   "rapid starch breakdown"
+   "rapid starch breakdown",
+   "enzymes of the pathway",
+   "nitrate uptake"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Light switches on the genes of the route.",
   "topic_tag": "technique"
  },
@@ -5607,11 +5607,11 @@
   "question": "The simplest evaluation of a crude drug is its:",
   "options": [
    "a total ash figure",
-   "chromatography",
+   "organoleptic check",
    "assay",
-   "organoleptic check"
+   "chromatography"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Shape, surface and fracture are judged first.",
   "topic_tag": "organoleptic"
  },
@@ -5622,12 +5622,12 @@
   "difficulty": "easy",
   "question": "Total ash of a drug measures:",
   "options": [
-   "oil content",
    "total mineral matter",
    "moisture content of the drug",
-   "sugar content"
+   "sugar content",
+   "tannin content"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Burning leaves the inorganic residue.",
   "topic_tag": "ash"
  },
@@ -5638,12 +5638,12 @@
   "difficulty": "easy",
   "question": "Acid insoluble ash mainly shows contamination with:",
   "options": [
+   "sand and earth",
    "water",
-   "a resinous residue",
    "starch",
-   "sand and earth"
+   "a resinous residue"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Silica survives the acid treatment.",
   "topic_tag": "ash"
  },
@@ -5654,12 +5654,12 @@
   "difficulty": "easy",
   "question": "The water soluble extractive value shows:",
   "options": [
+   "fibre content",
    "water soluble matter",
    "volatile matter",
-   "ash content of the drug",
-   "fibre content"
+   "gum content of the drug"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "It weighs what water dissolves from the drug.",
   "topic_tag": "extractives"
  },
@@ -5670,12 +5670,12 @@
   "difficulty": "easy",
   "question": "Moisture in a drug is usually measured by:",
   "options": [
-   "loss on drying",
-   "ash value",
+   "foaming index",
+   "bitter value",
    "swelling index",
-   "foaming index"
+   "loss on drying"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The weight lost on heating is the water.",
   "topic_tag": "moisture"
  },
@@ -5687,9 +5687,9 @@
   "question": "Foreign matter in a drug is found by:",
   "options": [
    "Titration of the sample solution",
-   "Chromatography of the sample",
+   "Weighing the sample on a balance",
    "Visual inspection of the sample",
-   "Weighing the sample on a balance"
+   "Chromatography of the sample"
   ],
   "answer_index": 2,
   "explanation": "The sample is sorted and the odd pieces weighed.",
@@ -5702,10 +5702,10 @@
   "difficulty": "easy",
   "question": "The swelling index measures:",
   "options": [
-   "oil content",
+   "swelling index of the drug",
    "mucilage content",
-   "ash content",
-   "starch content of the drug"
+   "starch content",
+   "ash content"
   ],
   "answer_index": 1,
   "explanation": "Mucilage swells and takes up water.",
@@ -5718,12 +5718,12 @@
   "difficulty": "easy",
   "question": "The foaming index measures:",
   "options": [
-   "oil content",
-   "ash content",
    "saponin content",
-   "tannin content of the drug"
+   "tannin content of the drug",
+   "oil content",
+   "ash content"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Saponins froth when the extract is shaken.",
   "topic_tag": "foaming"
  },
@@ -5734,12 +5734,12 @@
   "difficulty": "easy",
   "question": "The stomatal index is a:",
   "options": [
-   "a biological value",
-   "physical value",
    "chemical value",
-   "microscopic value"
+   "a biological value",
+   "microscopic value",
+   "physical value"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "It is counted under the microscope.",
   "topic_tag": "microscopy"
  },
@@ -5750,12 +5750,12 @@
   "difficulty": "easy",
   "question": "Calcium oxalate crystals in a drug are seen with a:",
   "options": [
-   "balance",
-   "burette",
    "microscope",
-   "spectrophotometer"
+   "spectrophotometer",
+   "balance",
+   "burette"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Crystals are a microscopic feature.",
   "topic_tag": "microscopy"
  },
@@ -5766,12 +5766,12 @@
   "difficulty": "easy",
   "question": "Lignified tissue is stained with:",
   "options": [
-   "sudan red",
-   "ferric chloride",
    "iodine",
-   "phloroglucinol"
+   "sudan red",
+   "phloroglucinol",
+   "ferric chloride"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Lignin turns red with phloroglucinol and acid.",
   "topic_tag": "microscopy"
  },
@@ -5782,12 +5782,12 @@
   "difficulty": "easy",
   "question": "Starch grains in a drug are identified with:",
   "options": [
-   "sudan red",
-   "ferric chloride",
    "iodine solution",
+   "ferric chloride",
+   "sudan red",
    "phloroglucinol"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Starch gives a blue black colour with iodine.",
   "topic_tag": "microscopy"
  },
@@ -5798,12 +5798,12 @@
   "difficulty": "easy",
   "question": "A marker compound is used to:",
   "options": [
-   "identify the drug",
-   "weigh out the drug",
+   "dry the drug",
    "grind the drug",
-   "dry the drug"
+   "weigh out the drug",
+   "identify the drug"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A known substance proves the identity.",
   "topic_tag": "markers"
  },
@@ -5814,12 +5814,12 @@
   "difficulty": "easy",
   "question": "Thin layer chromatography of an extract gives a:",
   "options": [
-   "ash figure",
+   "swelling figure",
+   "crystal shape",
    "a moisture figure for it",
-   "fingerprint pattern",
-   "swelling figure"
+   "fingerprint pattern"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The spot pattern is the drug fingerprint.",
   "topic_tag": "chromatography"
  },
@@ -5830,12 +5830,12 @@
   "difficulty": "easy",
   "question": "The bitterness value of a drug is measured by:",
   "options": [
-   "a panel of tasters",
-   "a titration",
    "an ash value",
-   "a precision balance set"
+   "a precision balance set",
+   "a panel of tasters",
+   "a titration"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Dilutions are judged by trained tasters.",
   "topic_tag": "bitterness"
  },
@@ -5862,12 +5862,12 @@
   "difficulty": "easy",
   "question": "Aflatoxins in a crude drug come from:",
   "options": [
-   "soil minerals",
+   "mould growth",
    "insect bites",
-   "plant enzymes",
-   "mould growth"
+   "soil minerals",
+   "plant enzymes"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Moulds on stored drugs make aflatoxins.",
   "topic_tag": "contaminants"
  },
@@ -5879,9 +5879,9 @@
   "question": "Microbial limits are set for drugs because they:",
   "options": [
    "carry germs to the patient",
+   "lower the yield of the drug",
    "raise the ash",
-   "spoil the sample",
-   "lower the yield of the drug"
+   "spoil the sample"
   ],
   "answer_index": 0,
   "explanation": "Live germs in a drug can infect the patient.",
@@ -5910,12 +5910,12 @@
   "difficulty": "easy",
   "question": "Sampling of a bulk drug must be:",
   "options": [
-   "Taken from the top of the whole drum",
+   "Taken after drying the whole lot",
    "Taken from a single corner of it",
-   "Random and then thoroughly mixed",
-   "Taken after drying the whole lot"
+   "Taken from the top of the whole drum",
+   "Random and then thoroughly mixed"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A random mixed sample represents the bulk.",
   "topic_tag": "sampling"
  },
@@ -5926,12 +5926,12 @@
   "difficulty": "medium",
   "question": "Vein islet number is counted on a:",
   "options": [
+   "a dried root piece",
    "powdered drug",
    "cleared leaf piece",
-   "a dried root piece",
    "aqueous extract"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Clearing lets the vein network be seen.",
   "topic_tag": "microscopy"
  },
@@ -5943,9 +5943,9 @@
   "question": "The palisade ratio is the number of palisade cells under one:",
   "options": [
    "epidermal cell",
-   "trichome base",
+   "a stomatal pore",
    "vein islet",
-   "a stomatal pore"
+   "trichome base"
   ],
   "answer_index": 0,
   "explanation": "Cells are counted beneath a single epidermal cell.",
@@ -5958,9 +5958,9 @@
   "difficulty": "medium",
   "question": "An ash value above the pharmacopoeial limit suggests:",
   "options": [
-   "old stock",
-   "poor drying of the drug",
    "high oil content",
+   "poor drying of the drug",
+   "old stock",
    "earthy contamination"
   ],
   "answer_index": 3,
@@ -5974,12 +5974,12 @@
   "difficulty": "medium",
   "question": "Volatile oil in a drug is assayed by:",
   "options": [
-   "dry ashing in a muffle",
+   "furan ring in a muffle",
+   "cold pressing",
    "steam distillation",
-   "titration",
-   "cold pressing"
+   "titration"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The oil is distilled and measured.",
   "topic_tag": "assay"
  },
@@ -5991,11 +5991,11 @@
   "question": "A bitterness value is reported as units per:",
   "options": [
    "litre of water",
+   "kilogram of ash",
    "millilitre of acid",
-   "gram of drug",
-   "kilogram of ash"
+   "gram of drug"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The unit is tied to the weight of drug.",
   "topic_tag": "bitterness"
  },
@@ -6006,8 +6006,8 @@
   "difficulty": "medium",
   "question": "Water soluble ash is used to detect:",
   "options": [
-   "fixed oil",
    "starch grains",
+   "fixed oil",
    "acid insoluble sand",
    "water soluble salts"
   ],
@@ -6022,12 +6022,12 @@
   "difficulty": "medium",
   "question": "A drug with a high acid insoluble ash is:",
   "options": [
-   "freshly dried",
-   "well stored",
    "rich in fixed oil",
-   "of poor quality"
+   "freshly dried",
+   "of poor quality",
+   "well stored"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Sand and earth make it unfit.",
   "topic_tag": "ash"
  },
@@ -6038,12 +6038,12 @@
   "difficulty": "medium",
   "question": "Sudan red stains:",
   "options": [
-   "fixed oil drops",
    "lignified walls",
-   "calcium oxalate",
-   "starch grains"
+   "starch grains",
+   "fixed oil drops",
+   "calcium oxalate"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Sudan red dissolves into fats.",
   "topic_tag": "microscopy"
  },
@@ -6055,11 +6055,11 @@
   "question": "DNA barcoding identifies a drug by its:",
   "options": [
    "the sugar content",
-   "oil content",
    "genetic sequence",
-   "ash figure"
+   "palisade cells",
+   "oil content"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "A short DNA stretch is read and matched.",
   "topic_tag": "identity"
  },
@@ -6070,12 +6070,12 @@
   "difficulty": "medium",
   "question": "The refractive index of a drug extract is a:",
   "options": [
-   "chemical test",
    "physical constant",
    "microscopic value",
+   "chemical test",
    "biological test"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "It is a fixed physical figure.",
   "topic_tag": "physical"
  },
@@ -6086,12 +6086,12 @@
   "difficulty": "medium",
   "question": "A drug is judged unfit if its ash is:",
   "options": [
-   "above the limit",
    "reported late",
    "below the limit",
-   "measured twice"
+   "measured twice",
+   "above the limit"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Too much ash means too much mineral matter.",
   "topic_tag": "ash"
  },
@@ -6102,12 +6102,12 @@
   "difficulty": "medium",
   "question": "Organoleptic evaluation covers:",
   "options": [
-   "ash and sand",
    "oil and resin",
-   "shape and surface",
-   "germs and mould counts"
+   "ash and sand",
+   "germs and mould counts",
+   "shape and surface"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "It judges the outward appearance of the drug.",
   "topic_tag": "organoleptic"
  },
@@ -6118,12 +6118,12 @@
   "difficulty": "medium",
   "question": "A crude drug is powdered to pass a:",
   "options": [
+   "glass tube",
    "sieve of known mesh",
    "a sheet of filter paper",
-   "cotton plug",
-   "glass tube"
+   "cotton plug"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A fixed mesh gives a standard powder.",
   "topic_tag": "sampling"
  },
@@ -6136,10 +6136,10 @@
   "options": [
    "root drugs",
    "bark drugs",
-   "seed drugs",
-   "leaf drugs"
+   "leaf drugs",
+   "seed drugs"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Only leaves carry stomata.",
   "topic_tag": "microscopy"
  },
@@ -6150,8 +6150,8 @@
   "difficulty": "medium",
   "question": "Pesticide residue limits in herbal drugs protect against:",
   "options": [
-   "poor extraction of the drug",
    "loss of oil",
+   "poor extraction of the drug",
    "high ash",
    "long term poisoning"
   ],
@@ -6166,12 +6166,12 @@
   "difficulty": "medium",
   "question": "A drug stored in damp conditions mainly gains:",
   "options": [
+   "ash",
    "a little volatile oil",
    "moisture and mould",
-   "ash",
    "resin"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Damp storage invites water and mould.",
   "topic_tag": "storage"
  },
@@ -6182,12 +6182,12 @@
   "difficulty": "medium",
   "question": "Chromatographic fingerprinting is required because a crude drug:",
   "options": [
-   "Holds one compound and no other",
-   "Has no marker compound in it",
    "Is pure in the batches that are harvested",
-   "Varies with its source and season"
+   "Varies with its source and season",
+   "Holds one compound and no other",
+   "Has no marker compound in it"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Source and season change the mixture.",
   "topic_tag": "chromatography"
  },
@@ -6198,12 +6198,12 @@
   "difficulty": "medium",
   "question": "The ash of a drug is obtained by:",
   "options": [
-   "dissolving in acid",
    "heating to redness",
-   "freezing",
-   "drying at low heat"
+   "drying at low heat",
+   "dissolving in acid",
+   "freezing"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The drug is burnt until only ash is left.",
   "topic_tag": "ash"
  },
@@ -6214,12 +6214,12 @@
   "difficulty": "medium",
   "question": "Loss on drying of a drug above the limit shows:",
   "options": [
-   "excess moisture",
    "excess resin",
    "excess of fixed oil",
-   "excess ash"
+   "excess ash",
+   "excess moisture"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The extra weight lost was water.",
   "topic_tag": "moisture"
  },
@@ -6230,12 +6230,12 @@
   "difficulty": "medium",
   "question": "A pharmacopoeial monograph gives for a drug:",
   "options": [
-   "Its identity, purity and limits",
-   "The name of the grower of the drug",
+   "The market value of the crude drug",
    "The crop year of the whole harvest",
-   "The market value of the crude drug"
+   "Its identity, purity and limits",
+   "The name of the grower of the drug"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The monograph sets the official standards.",
   "topic_tag": "standards"
  },
@@ -6246,10 +6246,10 @@
   "difficulty": "hard",
   "question": "Two leaf samples with the same ash differ in stomatal index. The difference points to:",
   "options": [
-   "a higher level of oil",
-   "a different species",
    "a poorer drying",
-   "a wetter season"
+   "a different species",
+   "a wetter season",
+   "a higher level of oil"
   ],
   "answer_index": 1,
   "explanation": "The index is fixed for each species.",
@@ -6263,11 +6263,11 @@
   "question": "A drug passes every chemical test but fails the assay. The likely cause is:",
   "options": [
    "the wrong ash figure",
-   "a diluted sample",
+   "a weak extract",
    "the wrong pH",
-   "a weak extract"
+   "a diluted sample"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The identity is right but the strength is low.",
   "topic_tag": "assay"
  },
@@ -6278,12 +6278,12 @@
   "difficulty": "hard",
   "question": "Acid insoluble ash is preferred to total ash because it:",
   "options": [
+   "uses a bigger sample",
    "ignores plant salts",
-   "needs less acid",
    "is quicker to run",
-   "uses a bigger sample"
+   "needs less acid"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Plant salts dissolve and only sand remains.",
   "topic_tag": "ash"
  },
@@ -6294,12 +6294,12 @@
   "difficulty": "hard",
   "question": "A high water extractive with a low alcohol extractive suggests:",
   "options": [
-   "much oil",
    "much resin",
    "much sugar and gum",
+   "much oil",
    "much alkaloid content"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Sugars and gums go into water, not alcohol.",
   "topic_tag": "extractives"
  },
@@ -6310,12 +6310,12 @@
   "difficulty": "hard",
   "question": "The bitterness value must be read against a standard because it is:",
   "options": [
+   "a chemical titre",
    "a routine microscopic count",
    "a subjective measure",
-   "a chemical titre",
    "a physical constant"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Human judging needs a reference to compare.",
   "topic_tag": "bitterness"
  },
@@ -6328,8 +6328,8 @@
   "options": [
    "its ash",
    "its saponins",
-   "its stored starch",
-   "its fibre"
+   "its fibre",
+   "its stored starch"
   ],
   "answer_index": 1,
   "explanation": "Saponins break down as the drug ages.",
@@ -6342,12 +6342,12 @@
   "difficulty": "hard",
   "question": "Microbial limits are stricter for drugs taken:",
   "options": [
+   "in a capsule shell",
    "as a dried powder",
-   "by the oral route",
    "after boiling",
-   "in a capsule shell"
+   "by the oral route"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Germs swallowed reach the gut alive.",
   "topic_tag": "contaminants"
  },
@@ -6358,12 +6358,12 @@
   "difficulty": "hard",
   "question": "The main weakness of organoleptic evaluation is that it:",
   "options": [
-   "needs much sample",
-   "takes a long time to run",
    "needs a trained panel",
-   "depends on the observer"
+   "depends on the observer",
+   "takes a long time to run",
+   "needs much sample"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Two people may judge the same drug differently.",
   "topic_tag": "organoleptic"
  },
@@ -6374,12 +6374,12 @@
   "difficulty": "hard",
   "question": "A crude drug giving two spots on TLC where the monograph shows one is likely:",
   "options": [
-   "over dried",
-   "freshly picked",
+   "rich in ash",
    "adulterated",
-   "rich in ash"
+   "over dried",
+   "freshly picked"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The second spot is another substance.",
   "topic_tag": "chromatography"
  },
@@ -6406,12 +6406,12 @@
   "difficulty": "easy",
   "question": "Maceration means soaking the drug in a solvent:",
   "options": [
-   "under pressure",
    "at the boiling point of the solvent",
-   "at room temperature",
-   "in steam"
+   "under pressure",
+   "in steam",
+   "at room temperature"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The drug stands in the solvent without heat.",
   "topic_tag": "extraction"
  },
@@ -6422,12 +6422,12 @@
   "difficulty": "easy",
   "question": "Percolation differs from maceration in that the solvent:",
   "options": [
+   "is pressed out",
    "flows through the drug",
    "is boiled together with the drug",
-   "is pressed out",
    "is frozen"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The solvent drains slowly through the powder.",
   "topic_tag": "extraction"
  },
@@ -6439,11 +6439,11 @@
   "question": "A decoction is made by:",
   "options": [
    "cold maceration",
+   "steam distillation",
    "boiling the drug in water",
-   "slow percolation in alcohol",
-   "steam distillation"
+   "slow percolation in alcohol"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Decoctions are boiled water extracts.",
   "topic_tag": "extraction"
  },
@@ -6454,12 +6454,12 @@
   "difficulty": "easy",
   "question": "An infusion is made by:",
   "options": [
-   "pouring hot water on the drug",
-   "boiling the drug for hours on end",
    "cold pressing",
+   "boiling the drug for hours on end",
+   "pouring hot water on the drug",
    "soaking in ether"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Hot water is poured over and left to stand.",
   "topic_tag": "extraction"
  },
@@ -6470,12 +6470,12 @@
   "difficulty": "easy",
   "question": "The Soxhlet apparatus allows:",
   "options": [
-   "cold maceration",
    "crystallisation",
-   "continuous hot extraction",
-   "steam distillation of the drug"
+   "cold maceration",
+   "steam distillation of the drug",
+   "continuous hot extraction"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Fresh solvent cycles through the drug.",
   "topic_tag": "extraction"
  },
@@ -6487,11 +6487,11 @@
   "question": "In Soxhlet extraction the solvent is:",
   "options": [
    "thrown away",
-   "frozen",
    "filtered out",
-   "recycled"
+   "recycled",
+   "frozen"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Condensed solvent returns to the flask.",
   "topic_tag": "extraction"
  },
@@ -6502,12 +6502,12 @@
   "difficulty": "easy",
   "question": "The most non polar solvent of these is:",
   "options": [
-   "water",
+   "acetic acid",
    "methanol",
-   "hexane",
-   "acetic acid"
+   "water",
+   "hexane"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Hexane is a hydrocarbon with no polar group.",
   "topic_tag": "solvents"
  },
@@ -6518,12 +6518,12 @@
   "difficulty": "easy",
   "question": "The solvent with the greatest polarity among these is:",
   "options": [
-   "hexane",
-   "water",
    "benzene",
-   "ether"
+   "hexane",
+   "ether",
+   "water"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Water is the most polar of the four.",
   "topic_tag": "solvents"
  },
@@ -6534,12 +6534,12 @@
   "difficulty": "easy",
   "question": "Thin layer chromatography uses a:",
   "options": [
+   "paper sheet",
    "gas stream",
    "silica layer",
-   "paper sheet",
    "capillary tube"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Silica spread on glass is the usual layer.",
   "topic_tag": "tlc"
  },
@@ -6550,8 +6550,8 @@
   "difficulty": "easy",
   "question": "The Rf value of a spot is a:",
   "options": [
-   "a volume",
    "an angle",
+   "a volume",
    "a ratio of weights",
    "distance ratio"
   ],
@@ -6566,12 +6566,12 @@
   "difficulty": "easy",
   "question": "The stationary phase in TLC is the:",
   "options": [
-   "eluent",
-   "the filtrate",
    "adsorbent",
+   "the filtrate",
+   "eluent",
    "solvent"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The layer that holds the sample is stationary.",
   "topic_tag": "tlc"
  },
@@ -6582,12 +6582,12 @@
   "difficulty": "easy",
   "question": "Alkaloids are isolated by shaking with:",
   "options": [
+   "Acid first, then alkali",
    "Plain water used on its own",
-   "Hot fixed oil of the plant",
    "Brine made from common salt",
-   "Acid first, then alkali"
+   "Hot fixed oil of the plant"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Acid takes them into water, alkali frees them.",
   "topic_tag": "isolation"
  },
@@ -6598,12 +6598,12 @@
   "difficulty": "easy",
   "question": "Column chromatography separates mainly by:",
   "options": [
-   "filtration",
-   "sublimation",
    "evaporation",
-   "adsorption"
+   "adsorption",
+   "filtration",
+   "sublimation"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The packing holds compounds with different strength.",
   "topic_tag": "column"
  },
@@ -6616,10 +6616,10 @@
   "options": [
    "boiling point",
    "acidity",
-   "charge",
-   "size"
+   "size",
+   "charge"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Small molecules enter the beads, large ones pass.",
   "topic_tag": "column"
  },
@@ -6630,12 +6630,12 @@
   "difficulty": "easy",
   "question": "Ion exchange separates substances by:",
   "options": [
-   "size",
    "mass",
    "charge",
-   "volatility"
+   "volatility",
+   "size"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The resin swaps ions with the solution.",
   "topic_tag": "column"
  },
@@ -6646,12 +6646,12 @@
   "difficulty": "easy",
   "question": "Volatile oils are best examined by:",
   "options": [
-   "gel filtration",
    "ion exchange",
+   "gas chromatography",
    "paper chromatography",
-   "gas chromatography"
+   "gel filtration"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A gas phase suits volatile substances.",
   "topic_tag": "gc"
  },
@@ -6663,11 +6663,11 @@
   "question": "Crystallisation is used to:",
   "options": [
    "mix two oils",
-   "purify a solid",
    "dry a liquid",
-   "grind a powder"
+   "grind a powder",
+   "purify a solid"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Slow crystal growth leaves impurities behind.",
   "topic_tag": "purification"
  },
@@ -6679,11 +6679,11 @@
   "question": "Spots on a TLC plate are often seen under:",
   "options": [
    "a lens",
-   "a balance",
    "UV light",
+   "a balance",
    "a funnel"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Many compounds quench or glow under UV.",
   "topic_tag": "tlc"
  },
@@ -6694,12 +6694,12 @@
   "difficulty": "easy",
   "question": "Sublimation is used for compounds that:",
   "options": [
-   "are very polar",
-   "hold a large amount of sugar",
    "vaporise on heating",
-   "melt with water"
+   "hold a large amount of sugar",
+   "melt with water",
+   "are very polar"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The solid turns straight to vapour.",
   "topic_tag": "purification"
  },
@@ -6710,10 +6710,10 @@
   "difficulty": "easy",
   "question": "The solvent that moves the sample in TLC is the:",
   "options": [
-   "adsorbent",
+   "support",
    "mobile phase",
    "stationary phase",
-   "support"
+   "adsorbent"
   ],
   "answer_index": 1,
   "explanation": "The moving solvent is the mobile phase.",
@@ -6726,12 +6726,12 @@
   "difficulty": "medium",
   "question": "In reverse phase chromatography the stationary phase is:",
   "options": [
-   "ionic",
    "polar",
    "non polar",
+   "ionic",
    "an aqueous layer"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The packing carries hydrocarbon chains.",
   "topic_tag": "column"
  },
@@ -6743,9 +6743,9 @@
   "question": "Chlorophyll pigments are best separated on silica with:",
   "options": [
    "a non polar mobile phase",
-   "dilute acid",
+   "strong alkali",
    "water used as the eluent phase",
-   "strong alkali"
+   "dilute acid"
   ],
   "answer_index": 0,
   "explanation": "Non polar pigments move in a non polar solvent.",
@@ -6758,9 +6758,9 @@
   "difficulty": "medium",
   "question": "The eluotropic series ranks solvents by their:",
   "options": [
+   "density",
    "boiling point",
    "viscosity",
-   "density",
    "eluting power"
   ],
   "answer_index": 3,
@@ -6774,12 +6774,12 @@
   "difficulty": "medium",
   "question": "A compound with a high Rf value on silica is:",
   "options": [
+   "polymeric",
    "less polar",
    "more polar",
-   "ionic",
-   "polymeric"
+   "ionic"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Weak adsorption lets it travel far.",
   "topic_tag": "tlc"
  },
@@ -6790,12 +6790,12 @@
   "difficulty": "medium",
   "question": "Raising the polarity of the mobile phase makes an Rf value:",
   "options": [
+   "stay fixed",
    "vanish",
    "fall",
-   "rise",
-   "stay fixed"
+   "rise"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A stronger solvent carries the compound further.",
   "topic_tag": "tlc"
  },
@@ -6807,11 +6807,11 @@
   "question": "Alkaloid bases are separated from plant acids by:",
   "options": [
    "sublimation",
-   "partition between solvents",
    "simple filtration of the extract",
-   "dry ashing"
+   "dry ashing",
+   "partition between solvents"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The two go into different layers.",
   "topic_tag": "isolation"
  },
@@ -6823,9 +6823,9 @@
   "question": "Preparative TLC is used to:",
   "options": [
    "Test the solvent system of the run",
-   "Measure the Rf value of the spot",
+   "Dry the plate after the whole run",
    "Collect a pure band from the plate",
-   "Dry the plate after the whole run"
+   "Measure the Rf value of the spot"
   ],
   "answer_index": 2,
   "explanation": "The band is scraped off and eluted.",
@@ -6838,12 +6838,12 @@
   "difficulty": "medium",
   "question": "The best method to remove a dark impurity from a solution is:",
   "options": [
-   "adding water",
    "adsorption on charcoal",
    "warming the solution",
+   "adding water",
    "filtering through paper"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Charcoal adsorbs the dark matter.",
   "topic_tag": "purification"
  },
@@ -6855,11 +6855,11 @@
   "question": "HPLC differs from plain column chromatography mainly in its:",
   "options": [
    "its use of fine silica",
-   "pumping and detection",
    "paper support",
+   "pumping and detection",
    "glass column"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A pump and a detector drive and read the run.",
   "topic_tag": "hplc"
  },
@@ -6870,12 +6870,12 @@
   "difficulty": "medium",
   "question": "Two spots with nearly the same Rf are described as:",
   "options": [
-   "well resolved",
-   "poorly resolved",
    "co-eluting",
-   "showing heavy tailing"
+   "well resolved",
+   "showing heavy tailing",
+   "poorly resolved"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The plate cannot separate them.",
   "topic_tag": "tlc"
  },
@@ -6886,12 +6886,12 @@
   "difficulty": "medium",
   "question": "Tailing of a spot usually points to:",
   "options": [
-   "too little sample",
-   "a dry plate",
    "strong adsorption",
-   "a fast solvent"
+   "too little sample",
+   "a fast solvent",
+   "a dry plate"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The compound clings to active sites.",
   "topic_tag": "tlc"
  },
@@ -6902,12 +6902,12 @@
   "difficulty": "medium",
   "question": "The choice of extraction solvent depends on the:",
   "options": [
-   "size of the flask",
    "time of the day",
+   "polarity of the solute",
    "the age of the drug sample",
-   "polarity of the solute"
+   "size of the flask"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Like dissolves like in extraction.",
   "topic_tag": "solvents"
  },
@@ -6918,12 +6918,12 @@
   "difficulty": "medium",
   "question": "A substance that is steam volatile is separated by:",
   "options": [
-   "cold maceration in water",
    "gel filtration",
-   "ion exchange",
-   "steam distillation"
+   "cold maceration in water",
+   "steam distillation",
+   "ion exchange"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Steam lifts it out of the mixture.",
   "topic_tag": "extraction"
  },
@@ -6934,12 +6934,12 @@
   "difficulty": "medium",
   "question": "Exhaustive extraction means extracting until the drug:",
   "options": [
-   "turns steadily darker",
-   "gives nothing more",
    "swells fully",
-   "is fully dry"
+   "is fully dry",
+   "turns steadily darker",
+   "gives nothing more"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Fresh solvent no longer removes anything.",
   "topic_tag": "extraction"
  },
@@ -6950,12 +6950,12 @@
   "difficulty": "medium",
   "question": "The menstrum in extraction is the:",
   "options": [
-   "residue drug",
    "final extract",
-   "filter aid",
-   "solvent used"
+   "solvent used",
+   "residue drug",
+   "filter aid"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The menstrum is the liquid that dissolves.",
   "topic_tag": "extraction"
  },
@@ -6966,12 +6966,12 @@
   "difficulty": "medium",
   "question": "The marc is the:",
   "options": [
-   "liquid extract",
-   "filter aid",
    "spent drug",
+   "filter aid",
+   "liquid extract",
    "fresh solvent"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The marc is what is left after extraction.",
   "topic_tag": "extraction"
  },
@@ -6983,11 +6983,11 @@
   "question": "A separating funnel is used for:",
   "options": [
    "grinding",
-   "liquid liquid partition",
    "drying a solid sample fully",
-   "gas sampling"
+   "gas sampling",
+   "liquid liquid partition"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Two immiscible layers are separated there.",
   "topic_tag": "isolation"
  },
@@ -6998,12 +6998,12 @@
   "difficulty": "medium",
   "question": "Flash chromatography differs from plain column chromatography by using:",
   "options": [
-   "pressure and fine silica",
+   "a warmer room",
    "a much bigger sample load",
-   "a longer column",
-   "a warmer room"
+   "pressure and fine silica",
+   "a longer column"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Gas pressure pushes the solvent quickly.",
   "topic_tag": "column"
  },
@@ -7014,12 +7014,12 @@
   "difficulty": "medium",
   "question": "Sephadex separates a protein from a salt because the protein:",
   "options": [
-   "dissolves in the gel",
-   "binds to the beads",
    "is charged positively",
-   "is too large to enter"
+   "binds to the beads",
+   "is too large to enter",
+   "dissolves in the gel"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Large molecules stay in the outer liquid.",
   "topic_tag": "column"
  },
@@ -7030,10 +7030,10 @@
   "difficulty": "medium",
   "question": "A gradient elution in column chromatography means:",
   "options": [
-   "recycling the same sample",
+   "keeping it constant",
    "changing the mobile phase",
    "heating the column",
-   "keeping it constant"
+   "recycling the same sample"
   ],
   "answer_index": 1,
   "explanation": "Solvent strength is raised step by step.",
@@ -7046,12 +7046,12 @@
   "difficulty": "hard",
   "question": "Two alkaloids with similar basicity are separated best by:",
   "options": [
-   "a pH controlled partition",
-   "dry ashing",
    "simple filtration",
-   "steam distillation of the drug"
+   "steam distillation of the drug",
+   "dry ashing",
+   "a pH controlled partition"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each is freed at a different pH.",
   "topic_tag": "isolation"
  },
@@ -7064,8 +7064,8 @@
   "options": [
    "aqueous alcohol",
    "hot hexane fractions",
-   "dry ether",
-   "benzene"
+   "benzene",
+   "dry ether"
   ],
   "answer_index": 0,
   "explanation": "The polar sugar part needs a polar solvent.",
@@ -7078,12 +7078,12 @@
   "difficulty": "hard",
   "question": "An Rf value above one is impossible because the spot:",
   "options": [
-   "evaporates first",
-   "moves along with the water front",
+   "cannot outrun the solvent front",
    "sticks to the plate",
-   "cannot outrun the solvent front"
+   "moves along with the water front",
+   "evaporates first"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The front is the fastest anything can move.",
   "topic_tag": "tlc"
  },
@@ -7094,12 +7094,12 @@
   "difficulty": "hard",
   "question": "Saponins are freed from a plant extract by:",
   "options": [
-   "precipitation with ether",
    "heating the extract with alkali",
    "adding strong acid",
+   "precipitation with ether",
    "passing through silica"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Ether drops them out of the alcohol.",
   "topic_tag": "isolation"
  },
@@ -7111,9 +7111,9 @@
   "question": "A compound that co-elutes with an impurity on silica may be purified by:",
   "options": [
    "changing the stationary phase",
+   "running the same plate",
    "using a drier plate",
-   "loading a far larger sample load",
-   "running the same plate"
+   "loading a far larger sample load"
   ],
   "answer_index": 0,
   "explanation": "A different packing gives a different order.",
@@ -7126,12 +7126,12 @@
   "difficulty": "hard",
   "question": "A crude extract is defatted before alkaloid isolation because fats:",
   "options": [
+   "raise the pH",
    "dissolve in the organic layer",
    "bind the silica",
-   "raise the pH",
    "carry water over into the layer"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Fats would come through with the free base.",
   "topic_tag": "isolation"
  },
@@ -7142,12 +7142,12 @@
   "difficulty": "hard",
   "question": "A high back pressure in an HPLC column usually means:",
   "options": [
-   "a blocked frit or fine particles",
+   "a cold detector",
    "too weak a solvent for the column",
    "a small sample",
-   "a cold detector"
+   "a blocked frit or fine particles"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The flow path has become obstructed.",
   "topic_tag": "hplc"
  },
@@ -7158,12 +7158,12 @@
   "difficulty": "hard",
   "question": "The best evidence that a chromatographic band is one pure compound is:",
   "options": [
+   "a clear plate",
    "a very strong signal",
    "a single sharp peak",
-   "a fast run",
-   "a clear plate"
+   "a fast run"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "One peak means one substance.",
   "topic_tag": "column"
  },
@@ -7174,12 +7174,12 @@
   "difficulty": "hard",
   "question": "A basic alkaloid is held too strongly on silica; the practical fix is to:",
   "options": [
-   "add a little ammonia",
+   "cool the column",
    "add more water",
-   "use a much wider tube",
-   "cool the column"
+   "add a little ammonia",
+   "use a much wider tube"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Ammonia keeps the base uncharged.",
   "topic_tag": "column"
  },
@@ -7192,8 +7192,8 @@
   "options": [
    "cold maceration",
    "hot decoction",
-   "Soxhlet boiling",
-   "dry ashing"
+   "dry ashing",
+   "Soxhlet boiling"
   ],
   "answer_index": 0,
   "explanation": "No heat means no hydrolysis.",
@@ -7206,12 +7206,12 @@
   "difficulty": "easy",
   "question": "Adulteration of a crude drug means:",
   "options": [
-   "careful drying",
-   "honest grading of the drug",
+   "proper storage",
    "deliberate debasement",
-   "proper storage"
+   "honest grading of the drug",
+   "careful drying"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The drug is lowered in value on purpose.",
   "topic_tag": "adulteration"
  },
@@ -7222,12 +7222,12 @@
   "difficulty": "easy",
   "question": "A drug from which the active part has been removed is:",
   "options": [
-   "fresh",
    "pure",
+   "exhausted",
    "properly graded",
-   "exhausted"
+   "fresh"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "It has been spent and no longer works.",
   "topic_tag": "adulteration"
  },
@@ -7238,12 +7238,12 @@
   "difficulty": "easy",
   "question": "Substitution means replacing a drug with:",
   "options": [
+   "a dried form of it",
    "its own powder",
    "another article",
-   "a dried form of it",
    "a purer grade"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A different material takes the drug's place.",
   "topic_tag": "adulteration"
  },
@@ -7254,12 +7254,12 @@
   "difficulty": "easy",
   "question": "Deterioration of a drug differs from adulteration in being:",
   "options": [
-   "deliberate in intent",
-   "profitable",
    "unintentional",
-   "illegal"
+   "illegal",
+   "profitable",
+   "deliberate in intent"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Deterioration happens without intent.",
   "topic_tag": "adulteration"
  },
@@ -7272,8 +7272,8 @@
   "options": [
    "a fixed oil",
    "plain water",
-   "sand",
-   "starch"
+   "starch",
+   "sand"
   ],
   "answer_index": 0,
   "explanation": "A fixed oil bulks out the volatile oil.",
@@ -7287,11 +7287,11 @@
   "question": "Standardization of a herbal drug means:",
   "options": [
    "drying it well",
-   "setting fixed limits",
    "grinding it much finer",
+   "setting fixed limits",
    "growing it anew"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Limits define what counts as acceptable.",
   "topic_tag": "standardization"
  },
@@ -7302,9 +7302,9 @@
   "difficulty": "easy",
   "question": "A pharmacopoeial monograph for a herb gives its:",
   "options": [
-   "the crop year",
-   "identity and limits",
    "the grower name",
+   "identity and limits",
+   "the crop year",
    "the market value today"
   ],
   "answer_index": 1,
@@ -7319,11 +7319,11 @@
   "question": "Good agricultural practice for herbs covers:",
   "options": [
    "grinding and sieving of the crop",
+   "sieving and mixing",
    "drying and milling",
-   "cultivation and harvest",
-   "sieving and mixing"
+   "cultivation and harvest"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "It starts in the field with the crop.",
   "topic_tag": "regulation"
  },
@@ -7334,12 +7334,12 @@
   "difficulty": "easy",
   "question": "A herb is best collected when its active content is:",
   "options": [
+   "at its highest",
    "already falling",
-   "absent",
    "lowest",
-   "at its highest"
+   "absent"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Collection follows the peak of active content.",
   "topic_tag": "quality"
  },
@@ -7350,12 +7350,12 @@
   "difficulty": "easy",
   "question": "Drying of a crude drug is done mainly to:",
   "options": [
-   "raise the ash",
+   "prevent spoilage",
    "add weight",
    "change the grade",
-   "prevent spoilage"
+   "raise the ash"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Water invites mould and enzymes.",
   "topic_tag": "quality"
  },
@@ -7382,10 +7382,10 @@
   "difficulty": "easy",
   "question": "Adulteration with a synthetic drug is common in herbal:",
   "options": [
-   "dried leaf powders",
+   "root powders",
    "slimming products",
-   "seed oils",
-   "root powders"
+   "dried leaf powders",
+   "seed oils"
   ],
   "answer_index": 1,
   "explanation": "Hidden drugs give quick visible results.",
@@ -7398,12 +7398,12 @@
   "difficulty": "easy",
   "question": "Detection of a synthetic adulterant needs:",
   "options": [
-   "a simple weight check",
-   "chemical analysis",
    "a visual check",
-   "a drying test"
+   "a simple weight check",
+   "a drying test",
+   "chemical analysis"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Only analysis can show the added drug.",
   "topic_tag": "testing"
  },
@@ -7414,12 +7414,12 @@
   "difficulty": "easy",
   "question": "A herb-drug interaction matters most when the herb is:",
   "options": [
-   "used by itself",
    "dried well",
-   "freshly picked and dried",
-   "taken with medicines"
+   "used by itself",
+   "taken with medicines",
+   "freshly picked and dried"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The two can change each other's effect.",
   "topic_tag": "safety"
  },
@@ -7431,11 +7431,11 @@
   "question": "Traceability of a herbal product means knowing its:",
   "options": [
    "weight and size of the lot",
-   "dose and form",
    "source and history",
-   "ash and moisture"
+   "ash and moisture",
+   "dose and form"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The chain from field to product is recorded.",
   "topic_tag": "regulation"
  },
@@ -7446,10 +7446,10 @@
   "difficulty": "easy",
   "question": "Stability studies on a herbal product establish its:",
   "options": [
-   "its ash value",
+   "moisture",
    "shelf life",
    "density",
-   "moisture"
+   "its ash value"
   ],
   "answer_index": 1,
   "explanation": "They show how long the product stays good.",
@@ -7462,12 +7462,12 @@
   "difficulty": "easy",
   "question": "Wild collection of a medicinal plant needs care to avoid:",
   "options": [
-   "clean storage",
-   "over exploitation",
    "careful sorting of the crop",
-   "good drying"
+   "good drying",
+   "over exploitation",
+   "clean storage"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Heavy picking can wipe out the stand.",
   "topic_tag": "regulation"
  },
@@ -7479,8 +7479,8 @@
   "question": "A herb adulterated with soil shows a high:",
   "options": [
    "acid insoluble ash",
-   "oil content",
    "extractive value",
+   "oil content",
    "moisture content of the drug"
   ],
   "answer_index": 0,
@@ -7495,9 +7495,9 @@
   "question": "WHO guidelines on herbal drugs are meant to:",
   "options": [
    "harmonise quality",
+   "fix the grades",
    "limit the trade",
-   "raise the output of growers",
-   "fix the grades"
+   "raise the output of growers"
   ],
   "answer_index": 0,
   "explanation": "Common standards help every country.",
@@ -7511,11 +7511,11 @@
   "question": "A herb must be identified before use by its:",
   "options": [
    "trade name",
+   "the grower name",
    "local name",
-   "botanical name",
-   "the grower name"
+   "botanical name"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The botanical name is the exact identity.",
   "topic_tag": "identity"
  },
@@ -7526,9 +7526,9 @@
   "difficulty": "medium",
   "question": "A drug adulterated with a similar looking species is detected first by:",
   "options": [
+   "a pH reading",
    "a simple moisture test",
    "weighing the sample",
-   "a pH reading",
    "microscopic study"
   ],
   "answer_index": 3,
@@ -7542,12 +7542,12 @@
   "difficulty": "medium",
   "question": "Exhausted clove is detected by its low:",
   "options": [
-   "ash content",
+   "volatile oil content",
    "moisture content of the drug",
    "fibre content",
-   "volatile oil content"
+   "ash content"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The oil has already been distilled away.",
   "topic_tag": "adulteration"
  },
@@ -7558,12 +7558,12 @@
   "difficulty": "medium",
   "question": "Standardization against a marker compound shows the herb is:",
   "options": [
-   "Present in the right amount of marker",
-   "Dried at a low heat and then stored",
    "Free from any germ in the sample",
-   "Grown in a single field of the farm"
+   "Present in the right amount of marker",
+   "Grown in a single field of the farm",
+   "Dried at a low heat and then stored"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The marker measures the strength of the drug.",
   "topic_tag": "standardization"
  },
@@ -7590,12 +7590,12 @@
   "difficulty": "medium",
   "question": "A herb stored in humid air mainly risks:",
   "options": [
-   "finer powder",
-   "a higher bulk density",
+   "mould and toxins",
    "loss of ash",
-   "mould and toxins"
+   "a higher bulk density",
+   "finer powder"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Damp storage grows mould that makes toxins.",
   "topic_tag": "storage"
  },
@@ -7606,12 +7606,12 @@
   "difficulty": "medium",
   "question": "Adulteration of a powdered drug is best found by:",
   "options": [
+   "a drying test",
    "a simple weighing check",
    "microscopic characters",
-   "a pH reading",
-   "a drying test"
+   "a pH reading"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Powders are judged by their tissue fragments.",
   "topic_tag": "testing"
  },
@@ -7622,12 +7622,12 @@
   "difficulty": "medium",
   "question": "A herbal product claiming to cure every disease should be:",
   "options": [
-   "treated with doubt",
    "used at once",
-   "bought in bulk at once",
-   "stored longer"
+   "treated with doubt",
+   "stored longer",
+   "bought in bulk at once"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "No single herb cures all conditions.",
   "topic_tag": "safety"
  },
@@ -7638,12 +7638,12 @@
   "difficulty": "medium",
   "question": "Pharmacovigilance for herbal drugs collects data on:",
   "options": [
-   "adverse reactions",
-   "the drying methods used",
    "trade volumes",
-   "crop yields"
+   "the drying methods used",
+   "crop yields",
+   "adverse reactions"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Reports of harm are gathered and studied.",
   "topic_tag": "safety"
  },
@@ -7654,10 +7654,10 @@
   "difficulty": "medium",
   "question": "A pesticide residue in a herbal drug comes mainly from:",
   "options": [
-   "wet storage",
+   "fine milling of the drug",
    "field spraying",
-   "poor drying",
-   "fine milling of the drug"
+   "wet storage",
+   "poor drying"
   ],
   "answer_index": 1,
   "explanation": "Sprays used on the crop stay on the drug.",
@@ -7670,12 +7670,12 @@
   "difficulty": "medium",
   "question": "Good collection practice requires recording the:",
   "options": [
-   "place and date",
    "ash figure",
    "The weight",
-   "oil figure"
+   "oil figure",
+   "place and date"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Where and when it was picked must be known.",
   "topic_tag": "regulation"
  },
@@ -7687,11 +7687,11 @@
   "question": "A herb failing its assay but passing identity tests is:",
   "options": [
    "freshly dried",
-   "of a good grade",
    "well stored",
-   "below standard"
+   "below standard",
+   "of a good grade"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "It is the right drug but too weak.",
   "topic_tag": "standardization"
  },
@@ -7702,10 +7702,10 @@
   "difficulty": "medium",
   "question": "Aflatoxin contamination of a herb is controlled by:",
   "options": [
+   "quick sieving",
    "fine grinding of the drug",
-   "hot milling",
    "proper drying and storage",
-   "quick sieving"
+   "hot milling"
   ],
   "answer_index": 2,
   "explanation": "Dry, airy storage denies the mould water.",
@@ -7718,12 +7718,12 @@
   "difficulty": "medium",
   "question": "Microscopic examination of a powder can reveal:",
   "options": [
+   "its pH value",
    "its own moisture level",
-   "added starch grains",
    "its ash figure",
-   "its pH value"
+   "added starch grains"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Foreign starch shows as extra grains.",
   "topic_tag": "testing"
  },
@@ -7734,12 +7734,12 @@
   "difficulty": "medium",
   "question": "A pharmacopoeial assay of a herb measures its:",
   "options": [
-   "active constituents",
    "its bulk density value",
-   "total minerals",
-   "water content"
+   "active constituents",
+   "water content",
+   "total minerals"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The assay checks the strength of the drug.",
   "topic_tag": "standardization"
  },
@@ -7751,8 +7751,8 @@
   "question": "Adulteration with a harmful substance is the most serious because it:",
   "options": [
    "raises the ash",
-   "spoils the look",
    "lowers the drug grade",
+   "spoils the look",
    "endangers the patient"
   ],
   "answer_index": 3,
@@ -7766,12 +7766,12 @@
   "difficulty": "medium",
   "question": "A herb gathered from the wild may be misidentified because:",
   "options": [
-   "similar species grow together",
-   "it dries quickly",
+   "It is clean",
    "It is sold by weight today",
-   "It is clean"
+   "it dries quickly",
+   "similar species grow together"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Look alike plants share the same ground.",
   "topic_tag": "identity"
  },
@@ -7782,12 +7782,12 @@
   "difficulty": "medium",
   "question": "Certification of a herbal product confirms its:",
   "options": [
+   "market value",
    "quality and origin",
    "shelf space",
-   "the whole crop season",
-   "market value"
+   "the whole crop season"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The certificate states standard and source.",
   "topic_tag": "regulation"
  },
@@ -7814,12 +7814,12 @@
   "difficulty": "medium",
   "question": "Contamination of a herb with another plant part is found by:",
   "options": [
-   "ash value",
-   "moisture test",
    "a simple pH reading",
-   "microscopic study"
+   "ash value",
+   "microscopic study",
+   "moisture test"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The foreign tissue is seen under the lens.",
   "topic_tag": "testing"
  },
@@ -7830,12 +7830,12 @@
   "difficulty": "medium",
   "question": "Adulteration raises the ash of a drug when the added matter is:",
   "options": [
-   "sugary",
-   "starchy",
+   "oily in its nature",
    "mineral in nature",
-   "oily in its nature"
+   "sugary",
+   "starchy"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Mineral matter survives burning as ash.",
   "topic_tag": "adulteration"
  },
@@ -7846,10 +7846,10 @@
   "difficulty": "hard",
   "question": "A drug that passes every test but fails the assay is best described as:",
   "options": [
-   "adulterated",
+   "spoiled",
    "exhausted",
    "substandard",
-   "spoiled"
+   "adulterated"
   ],
   "answer_index": 2,
   "explanation": "It is genuine but below the strength set.",
@@ -7862,12 +7862,12 @@
   "difficulty": "hard",
   "question": "Exhausted ginger and fresh ginger differ mainly in their:",
   "options": [
-   "moisture figure",
    "starch level",
    "oleoresin level",
+   "moisture figure",
    "ash figure"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The pungent oleoresin has been removed.",
   "topic_tag": "adulteration"
  },
@@ -7879,11 +7879,11 @@
   "question": "The best proof that two samples are the same species is:",
   "options": [
    "weight matching",
-   "moisture matching",
    "ash matching",
-   "DNA matching"
+   "DNA matching",
+   "moisture matching"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The genetic code settles the identity.",
   "topic_tag": "identity"
  },
@@ -7894,12 +7894,12 @@
   "difficulty": "hard",
   "question": "A herb whose marker level is right but whose fingerprint differs is likely:",
   "options": [
-   "freshly harvested that week",
-   "mixed with a look alike",
    "dried too slowly",
-   "milled too finely"
+   "milled too finely",
+   "mixed with a look alike",
+   "freshly harvested that week"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A second species has been blended in.",
   "topic_tag": "adulteration"
  },
@@ -7910,12 +7910,12 @@
   "difficulty": "hard",
   "question": "A high microbial count with a normal chemical assay points to:",
   "options": [
-   "poor drying and storage",
-   "a wholly different species",
    "high ash",
-   "excess marker"
+   "poor drying and storage",
+   "excess marker",
+   "a wholly different species"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Germs grow when drying and storage are poor.",
   "topic_tag": "contaminants"
  },
@@ -7926,10 +7926,10 @@
   "difficulty": "hard",
   "question": "Setting limits from one harvest is unsound because natural drugs:",
   "options": [
-   "Not change",
    "dry at once",
+   "Match each other",
    "vary with the season",
-   "Match each other"
+   "Not change"
   ],
   "answer_index": 2,
   "explanation": "Season and soil shift the constituents.",
@@ -7942,12 +7942,12 @@
   "difficulty": "hard",
   "question": "A herbal product with a hidden synthetic steroid is dangerous because it:",
   "options": [
-   "spoils on keeping for long",
    "acts at an unknown dose",
+   "is hard to dry",
    "is often weak",
-   "is hard to dry"
+   "spoils on keeping for long"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Nobody knows how much drug the user gets.",
   "topic_tag": "safety"
  },
@@ -7974,12 +7974,12 @@
   "difficulty": "hard",
   "question": "The main reason a herbal monograph sets an ash limit is to:",
   "options": [
-   "measure the oil level",
-   "catch mineral adulteration",
+   "test the marker level",
    "fix the moisture level of the drug",
-   "test the marker level"
+   "measure the oil level",
+   "catch mineral adulteration"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Excess ash means sand or soil was added.",
   "topic_tag": "standardization"
  },
@@ -7990,12 +7990,12 @@
   "difficulty": "hard",
   "question": "A supplier's certificate is not enough on its own because:",
   "options": [
-   "certificates can expire early",
    "tests are hard",
    "suppliers forget",
-   "the buyer must verify"
+   "the buyer must verify",
+   "certificates can expire early"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The buyer still has to test the material.",
   "topic_tag": "regulation"
  }
