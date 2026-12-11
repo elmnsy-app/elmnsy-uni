@@ -90,6 +90,36 @@ def exploit(qs, min_app=4):
             "worst": sorted([r for r in rows if r[0] in bad], key=lambda x: x[3])[:6]}
 
 
+def concentration(qs):
+    """§٢٨ التاني: تركيز العائلات — بيتقيس للتقرير بس، مش بوابة.
+    الجذور اللي بتتكرر كتير هي اللي الطالب بيحفظها؛ فالمهم مش عدد الجذور الخارجة
+    عن النطاق، المهم كام خيار متحكوم عليه بعائلة واحدة كبيرة."""
+    cnt = collections.Counter()
+    tot = 0
+    for q in qs:
+        seen = set()
+        for o in q["o"]:
+            r = root_of(o)
+            if not r or r in seen:
+                continue
+            seen.add(r)
+            cnt[r] += 1
+            tot += 1
+    if not tot:
+        return None
+    fam = sorted(cnt.values(), reverse=True)
+    acc = 0
+    half = len(fam)
+    for i, c in enumerate(fam):
+        acc += c
+        if acc >= tot / 2:
+            half = i + 1
+            break
+    big = [c for c in fam if c >= 40]
+    return {"roots": len(cnt), "tot": tot, "top6": 100 * sum(fam[:6]) / tot, "half": half,
+            "big": len(big), "big_pct": 100 * sum(big) / tot, "biggest": fam[0] if fam else 0}
+
+
 def measure(chapters):
     qs = [q for _, rows in chapters for q in rows]
     verbal = [q for q in qs if not is_numeric(q)]
@@ -101,7 +131,8 @@ def measure(chapters):
     ex = exploit(verbal if len(verbal) >= 60 else qs)
     return {"n": len(qs), "n_verbal": len(verbal), "Lv": Lv, "La": La, "rank": st,
             "low2": (st["shares"][1] + st["shares"][2]) * 100 if st["n"] else 0.0,
-            "dup": dup, "ex": ex}
+            "dup": dup, "ex": ex,
+            "conc": concentration(verbal if len(verbal) >= 60 else qs)}
 
 
 def show(tag, m):
@@ -119,6 +150,10 @@ def show(tag, m):
     else:
         print("     rank n=0 (مفيش أسئلة رقمية) | exploit %4.1f%% (%d/%d, %d جذر خارج النطاق) | dup %d"
               % (m["ex"]["pct"], m["ex"]["hit"], m["n"], m["ex"]["bad"], m["dup"]))
+    c = m.get("conc")
+    if c:
+        print("     تركيز: %d جذر · أكبر ٦ عائلات %.1f%% من الخيارات · عائلات ≥٤٠ ظهور: %d (%.1f%% من الخيارات، أكبرها %d) · جذور لتغطية ٥٠٪: %d"
+              % (c["roots"], c["top6"], c["big"], c["big_pct"], c["biggest"], c["half"]))
 
 
 def main():
