@@ -4087,7 +4087,7 @@
   "question": "Which statement correctly defines Cystoscopy?",
   "options": [
    "A mass arising in the adrenal gland",
-   "Bladder cancer confined to the lining",
+   "Bladder cancer confined to the lining layer of the wall",
    "Blood in the urine",
    "Inspection of the inside of the bladder with a scope"
   ],
@@ -4265,7 +4265,7 @@
    "A bladder tumour limited to the surface layer",
    "A lump found above the kidney",
    "Blood seen in the urine",
-   "A scope looking inside the bladder"
+   "A scope looking inside the bladder at the lining"
   ],
   "answer_index": 0,
   "explanation": "A bladder tumour limited to the surface layer is a classic example of Non-muscle-invasive bladder cancer.",
@@ -4342,7 +4342,7 @@
   "difficulty": "easy",
   "question": "Which of the following illustrates Paraneoplastic feature of renal cancer?",
   "options": [
-   "A scope looking inside the bladder",
+   "A scope looking inside the bladder at the lining",
    "Blood seen in the urine",
    "A lump found above the kidney",
    "A general disturbance caused by a kidney tumour"
@@ -4422,7 +4422,7 @@
   "difficulty": "easy",
   "question": "Which of the following is a classic example of Renal cell carcinoma?",
   "options": [
-   "A scope looking inside the bladder",
+   "A scope looking inside the bladder wall",
    "A lump found above the kidney",
    "Blood seen in the urine",
    "A mass arising in the kidney cortex"
@@ -4583,7 +4583,7 @@
   "question": "Which of the following illustrates Testicular germ cell tumour?",
   "options": [
    "A lump found above the kidney",
-   "A scope looking inside the bladder",
+   "A scope that looks inside the bladder lining",
    "A firm swelling of the testis in a young man",
    "Blood seen in the urine"
   ],
@@ -4664,7 +4664,7 @@
   "options": [
    "Noticing a new lump by feeling the testis",
    "A lump found above the kidney",
-   "A scope looking inside the bladder",
+   "A scope that looks inside the bladder lining",
    "Blood seen in the urine"
   ],
   "answer_index": 0,
