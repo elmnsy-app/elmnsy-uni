@@ -7208,7 +7208,7 @@
   "options": [
    "the run queue",
    "the page table",
-   "the inode table",
+   "the inode table on disk",
    "the access matrix"
   ],
   "answer_index": 3,
@@ -7239,7 +7239,7 @@
   "question": "What is a capability?",
   "options": [
    "a token that grants access to one object",
-   "a list of users attached to an object",
+   "a list of users attached to each object type",
    "a hash of the user's own password",
    "a copy of the file's data blocks"
   ],
@@ -7320,7 +7320,7 @@
   "options": [
    "allocating frames in memory",
    "predicting where code and data sit",
-   "reading files from the disk fast",
+   "reading files from the disk very fast",
    "scheduling the threads on cores"
   ],
   "answer_index": 1,
@@ -7383,7 +7383,7 @@
   "question": "What is a virtual machine?",
   "options": [
    "a guest that thinks it owns hardware",
-   "a process with extra privileges",
+   "a process running with extra privileges",
    "a partition on the host's disk",
    "a container sharing one kernel"
   ],
@@ -7398,7 +7398,7 @@
   "difficulty": "easy",
   "question": "What is the main difference between a container and a virtual machine?",
   "options": [
-   "a container needs a hypervisor",
+   "a container cannot run any processes",
    "a container shares the host kernel",
    "a container has its own kernel",
    "a container cannot run processes"
@@ -7415,7 +7415,7 @@
   "question": "What does a buffer overflow let an attacker do?",
   "options": [
    "read the disk faster than usual",
-   "skip the process scheduler entirely",
+   "skip the whole process scheduler entirely",
    "overwrite memory past the buffer's end",
    "change the file system type on disk"
   ],
@@ -7433,7 +7433,7 @@
    "a stolen file reveals no passwords",
    "the hashes are much shorter",
    "hashing makes the login faster",
-   "the salt encrypts the whole file"
+   "the salt encrypts the whole file on disk"
   ],
   "answer_index": 0,
   "explanation": "Hashing is one way, and the salt stops precomputed tables.",
@@ -7464,7 +7464,7 @@
   "options": [
    "a deadlock on the file lock",
    "a time of check to time of use race",
-   "a livelock inside the file system",
+   "a livelock inside the file system code",
    "a page fault on the file data"
   ],
   "answer_index": 1,
@@ -7480,7 +7480,7 @@
   "options": [
    "security events and who caused them",
    "the run queues of the scheduler",
-   "the page table entries per process",
+   "the page table entries for each process",
    "the free block list of the disk"
   ],
   "answer_index": 0,
@@ -7510,7 +7510,7 @@
   "difficulty": "easy",
   "question": "Which instruction may a user process not execute?",
   "options": [
-   "a jump inside its own code block",
+   "a jump inside its own code block area",
    "an addition of two registers",
    "a load from the process's stack",
    "one that changes the page table base"
@@ -7591,7 +7591,7 @@
   "question": "A system checks permissions on every open, not on every read. What does a revoked permission fail to stop?",
   "options": [
    "a directory listing of it",
-   "a new login attempt by a user",
+   "a new login attempt by a valid user",
    "a process that has the file open",
    "a fresh open of the same file"
   ],
@@ -7641,7 +7641,7 @@
    "the guest has no kernel of its own",
    "the guest runs in ring 0 directly",
    "the guest uses a hypervisor interface",
-   "the host kernel is removed entirely"
+   "the host kernel is removed entirely too"
   ],
   "answer_index": 2,
   "explanation": "A tailored interface avoids emulating every device detail.",
@@ -7703,7 +7703,7 @@
   "question": "Which defence stops an overflow from executing injected code even when it succeeds?",
   "options": [
    "a bigger buffer",
-   "a longer password",
+   "a much longer password",
    "an audit log",
    "a no execute stack"
   ],
@@ -7750,7 +7750,7 @@
   "difficulty": "medium",
   "question": "Which of these is a covert channel?",
   "options": [
-   "a page fault on a page that is shared",
+   "a page fault on a page that is shared twice",
    "a file that holds a weak password",
    "a process signalling by its disk timing",
    "an audit record of the audit events"
