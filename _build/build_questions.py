@@ -63,6 +63,7 @@ DISPLAY = {
     "Clinical Pharmacy and Practice": "الصيدلة الإكلينيكية",
     "Software Engineering": "هندسة البرمجيات",
     "Fundamentals of Nursing": "أساسيات التمريض",
+    "Cardiology": "أمراض القلب",
     "Critical Care": "الرعاية المركزة",
     "Programming Fundamentals": "أساسيات البرمجة",
     "CS": "أساسيات البرمجة",
