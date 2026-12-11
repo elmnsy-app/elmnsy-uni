@@ -65,6 +65,7 @@ DISPLAY = {
     "Software Engineering": "هندسة البرمجيات",
     "Fundamentals of Nursing": "أساسيات التمريض",
     "Cardiology": "أمراض القلب",
+    "Medical Ethics": "الأخلاقيات الطبية وآداب المهنة",
     "Critical Care": "الرعاية المركزة",
     "Programming Fundamentals": "أساسيات البرمجة",
     "CS": "أساسيات البرمجة",
