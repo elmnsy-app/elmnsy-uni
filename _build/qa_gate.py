@@ -118,3 +118,19 @@ def run(rows, chapters=None):
                 ch_len.append((name, m["gain"], m["verdict"]))
         ch_len.sort(key=lambda x: -x[1])
     return dict(blocks=blocks, review=review, length=length, chapter_length=ch_len)
+
+# ---------- حشو آخر الخيار: لاحقة بلا معنى بتطوّل الخيار عشان تلعب على الطول ----------
+PAD_END = re.compile(r"(في الحال كلها|في الحالة كلها|في جميع الأحوال كلها|على الإطلاق كلها|بصفة عامة كلها)\s*$")
+
+
+def padding_check(rows):
+    """rows: [(qid, options)] -> [(qid, index, text)] لكل خيار فيه حشو في آخره.
+
+    تقريري: بيطبع في البناء وبيدخل تقرير الجودة، مش بيوقف البناء لوحده.
+    """
+    out = []
+    for qid, opts in rows:
+        for i, o in enumerate(opts):
+            if PAD_END.search(str(o)):
+                out.append((qid, i, str(o)))
+    return out

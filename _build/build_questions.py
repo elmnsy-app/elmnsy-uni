@@ -275,6 +275,9 @@ def main():
         if res["length"]:
             lenres[subj] = res["length"]
             print("   طول %-10s gain %5.1f%%  src %s  %s" % (subj[:10], res["length"]["gain"], src_md5(box["files"]), res["length"]["verdict"]))
+        ph = qa_gate.padding_check([(r["id"], r["o"]) for r in box["rows"]])
+        if ph:
+            print("   حشو  %-10s %d خيار في %d سؤال" % (subj[:10], len(ph), len({x[0] for x in ph})))
     if violations:
         print("⛔ البناء موقوف — بوابات النص رفضت: " + " · ".join("%s %d" % (s2, len(bl)) for s2, bl in violations))
         for subj, bl in violations:
