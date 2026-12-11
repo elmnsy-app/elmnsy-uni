@@ -58,6 +58,7 @@ DISPLAY = {
     "Neurosurgery": "جراحة الأعصاب",
     "Emergency Medicine": "طب الطوارئ",
     "Intensive Care": "الرعاية المركزة",
+    "Computer Networks": "شبكات الحاسب",
     "Critical Care": "الرعاية المركزة",
     "Programming Fundamentals": "أساسيات البرمجة",
     "CS": "أساسيات البرمجة",
