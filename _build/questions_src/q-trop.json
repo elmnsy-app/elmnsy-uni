@@ -56,7 +56,7 @@
   "options": [
    "A new pathogen in the region",
    "A seasonal rise in the cases",
-   "A vaccine failure in the district",
+   "A vaccine failure",
    "An epidemic on endemic disease"
   ],
   "answer_index": 3,
@@ -72,7 +72,7 @@
   "options": [
    "Draining water near houses",
    "Vaccinating the whole village",
-   "Spraying walls with insecticide",
+   "Spraying the walls",
    "Insecticide-treated bed nets"
   ],
   "answer_index": 3,
@@ -167,7 +167,7 @@
   "question": "Why does malnutrition worsen many tropical infections?",
   "options": [
    "Delayed health seeking care",
-   "More contact with the vectors",
+   "More vector contact",
    "Reduced absorption of drugs",
    "Impaired immunity and repair"
   ],
@@ -182,7 +182,7 @@
   "difficulty": "easy",
   "question": "Which infection is the commonest coinfection that worsens tuberculosis?",
   "options": [
-   "Hepatitis B virus coinfection",
+   "Hepatitis B coinfection",
    "Human immunodeficiency virus",
    "Cytomegalovirus infection",
    "Malaria parasite infection"
@@ -247,7 +247,7 @@
   "question": "What is a rapid diagnostic test used for in tropical medicine?",
   "options": [
    "Measuring antibody in the blood",
-   "Counting the white cells in blood",
+   "Counting white cells",
    "Growing the organism in culture",
    "Detecting organism material fast"
   ],
@@ -265,7 +265,7 @@
    "Drugs are too expensive",
    "Drugs are poorly absorbed",
    "Drugs used without guidance",
-   "Patients refuse the treatment"
+   "Patients refuse treatment"
   ],
   "answer_index": 2,
   "explanation": "Limited diagnostics encourage empirical use, which selects resistant organisms.",
@@ -838,7 +838,7 @@
   "difficulty": "easy",
   "question": "A child in an endemic area has fever and a positive rapid test for malaria. Which finding defines severe malaria?",
   "options": [
-   "Fever of 38 °C or above",
+   "Fever above 38 °C",
    "Impaired consciousness",
    "Mild headache with aches",
    "A single vomit after food"
@@ -855,7 +855,7 @@
   "question": "A child with malaria has a fever spike every second day. Which blood stage invades red cells and causes the fever?",
   "options": [
    "The gametocyte in the blood",
-   "The sporozoite in the skin",
+   "The sporozoite",
    "The asexual blood stages",
    "The oocyst in the mosquito"
   ],
@@ -904,7 +904,7 @@
   "options": [
    "Haemolysis with dark urine",
    "Typhoid with bowel perforation",
-   "Dengue shock with plasma leak",
+   "Dengue shock",
    "Hepatitis A with liver failure"
   ],
   "answer_index": 0,
@@ -920,7 +920,7 @@
   "options": [
    "A raised platelet count",
    "Acidosis with hypoglycaemia",
-   "A normal chest radiograph",
+   "A normal chest radiograph film",
    "Slightly raised enzymes"
   ],
   "answer_index": 1,
@@ -953,7 +953,7 @@
    "Quinine slow infusion",
    "Doxycycline for a week",
    "Primaquine for the liver",
-   "Artemether by injection"
+   "Artemether by injection now"
   ],
   "answer_index": 2,
   "explanation": "Primaquine clears hypnozoites and needs glucose-6-phosphate dehydrogenase testing.",
@@ -1144,7 +1144,7 @@
   "options": [
    "Between dusk and dawn",
    "In the dry season months",
-   "During the rainy season",
+   "In the rainy season",
    "In the middle of the day"
   ],
   "answer_index": 0,
@@ -1158,7 +1158,7 @@
   "difficulty": "easy",
   "question": "Which sign in a child with malaria suggests cerebral involvement?",
   "options": [
-   "A rash over the trunk",
+   "A rash on the trunk",
    "Drowsiness with fits",
    "Mild abdominal discomfort",
    "A runny nose and cough"
@@ -1209,7 +1209,7 @@
    "It causes the drug to crystallise",
    "Deficiency blocks the drug action",
    "Deficiency causes haemolysis",
-   "It shortens the drug half life"
+   "It shortens drug half life"
   ],
   "answer_index": 2,
   "explanation": "Primaquine haemolyses red cells in G6PD deficiency.",
@@ -1223,7 +1223,7 @@
   "question": "An adult with falciparum malaria is breathing fast. Which complication of falciparum malaria causes respiratory distress in adults?",
   "options": [
    "Acidosis from lactic acid",
-   "Pneumonia from the parasite",
+   "Pneumonia from parasite",
    "Fluid overload from infusion",
    "Pleural effusion with malaria"
   ],
@@ -1254,7 +1254,7 @@
   "difficulty": "medium",
   "question": "A film from a returned traveller shows band forms. Which malaria species shows band forms and a seventy two hour cycle?",
   "options": [
-   "Plasmodium vivax form",
+   "Plasmodium vivax",
    "Plasmodium malariae",
    "Plasmodium falciparum",
    "Plasmodium ovale form"
@@ -3206,7 +3206,7 @@
   "difficulty": "easy",
   "question": "Which worm causes schistosomiasis?",
   "options": [
-   "A pork tapeworm",
+   "Tapeworm",
    "A blood fluke",
    "A human pinworm",
    "A gut roundworm"
@@ -3270,7 +3270,7 @@
   "difficulty": "medium",
   "question": "A child has itchy feet after walking in wet ground, then cough and wheeze. What is the cause?",
   "options": [
-   "Toxin release phase",
+   "Toxin release",
    "Gut invasion phase",
    "Blood vessel block",
    "Larval migration"
@@ -3287,7 +3287,7 @@
   "question": "Which test diagnoses intestinal schistosomiasis?",
   "options": [
    "Stool for eggs",
-   "Urine for casts",
+   "Urine casts",
    "Sputum for bacilli",
    "Blood for culture"
   ],
@@ -3400,7 +3400,7 @@
   "options": [
    "Red cell destruction",
    "Chronic blood loss",
-   "Bone marrow failure",
+   "Marrow failure",
    "Poor iron absorption"
   ],
   "answer_index": 1,
@@ -3449,7 +3449,7 @@
    "Ascaris larvae",
    "Trichuris eggs",
    "Taenia cysts",
-   "Hookworm eggs"
+   "Hookworm"
   ],
   "answer_index": 2,
   "explanation": "Neurocysticercosis follows pork tapeworm infection.",
@@ -4006,7 +4006,7 @@
   "difficulty": "easy",
   "question": "A boy from the Mediterranean has fever, a big spleen and pancytopenia. Which parasite causes visceral leishmaniasis?",
   "options": [
-   "Plasmodium vivax",
+   "Plasmodium vivax species",
    "Trypanosoma spp",
    "Leishmania species",
    "Entamoeba coli"
@@ -4119,7 +4119,7 @@
   "question": "Which drug treats giardiasis?",
   "options": [
    "Chloroquine tablets",
-   "Praziquantel tablets",
+   "Praziquantel tablets now",
    "Nitazoxanide tablets",
    "Metronidazole tablets"
   ],
@@ -4135,7 +4135,7 @@
   "question": "Which patient group suffers severe cryptosporidiosis?",
   "options": [
    "People with HIV",
-   "People with asthma",
+   "Asthmatics",
    "People with eczema",
    "People with anaemia"
   ],
@@ -4150,7 +4150,7 @@
   "difficulty": "medium",
   "question": "Which test diagnoses visceral leishmaniasis from bone marrow?",
   "options": [
-   "Cysts with four nuclei",
+   "Cysts with four nuclei seen",
    "Rings inside red cells",
    "Amastigotes in macrophages",
    "Eggs in the aspirate"
@@ -4326,7 +4326,7 @@
   "difficulty": "easy",
   "question": "Which structure lets Giardia attach to the small bowel mucosa?",
   "options": [
-   "Posterior flagellum",
+   "Posterior flagellum too",
    "Lateral basal body",
    "Ventral sucking disc",
    "Anterior polar ring"
@@ -4408,7 +4408,7 @@
   "options": [
    "Balantidium coli species",
    "Entamoeba histolytica",
-   "Cryptosporidium parvum",
+   "Cryptosporidium",
    "Isospora belli species"
   ],
   "answer_index": 1,
@@ -4472,7 +4472,7 @@
   "options": [
    "Leishmania braziliensis",
    "Leishmania donovani",
-   "Leishmania tropica spp",
+   "Leishmania tropica species",
    "Leishmania major spp"
   ],
   "answer_index": 0,

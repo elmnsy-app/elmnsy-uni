@@ -840,7 +840,7 @@
   "options": [
    "Pannus growing over cartilage",
    "New bone at the joint edge",
-   "Infection of the joint fluid",
+   "Infection of the joint fluid now",
    "Crystals in the cartilage"
   ],
   "answer_index": 0,
@@ -854,7 +854,7 @@
   "difficulty": "hard",
   "question": "Why do the earliest erosions in rheumatoid arthritis appear at the margins of the joint?",
   "options": [
-   "Bone is densest at the margin",
+   "Bone densest at the margin",
    "Cartilage is thinnest centrally",
    "Pannus enters the bare area",
    "Tendons insert at the joint edge"
@@ -888,7 +888,7 @@
   "options": [
    "A separate granulomatous infection",
    "An allergic reaction to treatment",
-   "Resolution of joint inflammation",
+   "Resolution of inflammation",
    "More active systemic disease"
   ],
   "answer_index": 3,
@@ -1015,7 +1015,7 @@
   "question": "Which drug is usually the first disease-modifying treatment for rheumatoid arthritis?",
   "options": [
    "Hydroxychloroquine",
-   "Allopurinol treatment",
+   "Allopurinol treatment alone",
    "Colchicine treatment",
    "Methotrexate treatment"
   ],
@@ -1081,7 +1081,7 @@
    "Peripheral neuropathy",
    "Amyloid deposition",
    "Scleral inflammation",
-   "Pericardial effusion"
+   "Pericarditis"
   ],
   "answer_index": 1,
   "explanation": "Long-standing inflammation raises serum amyloid A, and its deposition produces secondary amyloidosis.",
@@ -1096,7 +1096,7 @@
   "options": [
    "Neutropenia with splenomegaly",
    "Lymphopenia without splenomegaly",
-   "Polycythaemia with splenomegaly",
+   "Polycythaemia",
    "Thrombocytosis with splenomegaly"
   ],
   "answer_index": 0,
@@ -4039,7 +4039,7 @@
   "question": "A woman of seventy has a new headache, a tender scalp artery and sudden loss of vision in one eye. What is the immediate step?",
   "options": [
    "Wait for biopsy result",
-   "Urgent carotid ultrasound",
+   "Urgent carotid ultrasound scan",
    "High-dose steroids at once",
    "Aspirin at a high dose"
   ],
@@ -4055,7 +4055,7 @@
   "question": "Which test supports the diagnosis of giant cell arteritis?",
   "options": [
    "Temporal artery biopsy",
-   "Blood sedimentation rate",
+   "Sedimentation rate",
    "Temporal artery ultrasound",
    "Magnetic resonance imaging"
   ],
@@ -4103,7 +4103,7 @@
   "question": "Which vessel type is affected in polyarteritis nodosa?",
   "options": [
    "Medium sized arteries",
-   "Large elastic arteries",
+   "Large elastic artery",
    "Small skin capillaries",
    "Veins of the lower limbs"
   ],
@@ -4137,7 +4137,7 @@
    "Large vessels supply the lung",
    "Lung capillaries are small",
    "The lung has no blood vessels",
-   "The antibody spares the lung"
+   "The antibody spares lung"
   ],
   "answer_index": 1,
   "explanation": "Small vessel involvement in granulomatosis reaches the lung capillaries, while medium vessel disease does not.",
@@ -4150,7 +4150,7 @@
   "difficulty": "easy",
   "question": "Which antibody is associated with granulomatosis with polyangiitis?",
   "options": [
-   "Antibody to the centromere",
+   "Antibody to centromere",
    "Antibody to myeloperoxidase",
    "Antibody to basement membrane",
    "Antibody to proteinase 3"
@@ -4182,7 +4182,7 @@
   "difficulty": "medium",
   "question": "A person with asthma has a rising eosinophil count, tingling in the feet and a purpuric rash. Which vasculitis fits?",
   "options": [
-   "IgA vasculitis of the skin",
+   "IgA vasculitis of the skin now",
    "Granulomatosis vasculitis",
    "Eosinophilic granulomatosis",
    "Microscopic polyangiitis"
