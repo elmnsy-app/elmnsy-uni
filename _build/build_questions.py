@@ -135,6 +135,12 @@ def slug(name, used, hint=""):
     return out
 
 
+def _file_md5(path):
+    """بصمة الملف اللي اتكتب."""
+    with open(path, "rb") as fh:
+        return hashlib.md5(fh.read()).hexdigest()[:10]
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     files = sorted(glob.glob(os.path.join(SRC, "*.json")))
@@ -241,7 +247,18 @@ def main():
 
     # ---------- بوابات الجودة: النص والطول بيتقاسوا قبل أي كتابة ----------
     import qa_gate
+
+    def src_md5(names):
+        """بصمة ملفات المصدر لمادة — عشان كل رقم يتقال يكون معاه بصمته."""
+        h = hashlib.md5()
+        for nm in sorted(names):
+            p = os.path.join(SRC, nm)
+            if os.path.exists(p):
+                with open(p, "rb") as fh:
+                    h.update(fh.read())
+        return h.hexdigest()[:10]
     violations = []
+    lenres = {}
     for subj, box in by_subject.items():
         chmap = {}
         for r in box["rows"]:
@@ -250,7 +267,8 @@ def main():
         if res["blocks"]:
             violations.append((subj, res["blocks"]))
         if res["length"]:
-            print("   طول %-10s gain %5.1f%%  %s" % (subj[:10], res["length"]["gain"], res["length"]["verdict"]))
+            lenres[subj] = res["length"]
+            print("   طول %-10s gain %5.1f%%  src %s  %s" % (subj[:10], res["length"]["gain"], src_md5(box["files"]), res["length"]["verdict"]))
     if violations:
         print("⛔ البناء موقوف — بوابات النص رفضت: " + " · ".join("%s %d" % (s2, len(bl)) for s2, bl in violations))
         for subj, bl in violations:
@@ -313,10 +331,11 @@ def main():
     total = sum(s["c"] for s in subjects)
     print("subjects", len(subjects), "questions", total)
     for sid, subj, n, nch, up, lang, f, dropped in report:
-        print("  %-10s %-22s %4d q · %2d ch · %s · %s · dropped %s" % (sid, subj, n, nch, up, lang, dropped))
-    for sid in [s["id"] for s in subjects]:
         p = os.path.join(OUT, sid + ".json")
-        print("  file", sid + ".json", os.path.getsize(p), "bytes")
+        lr = lenres.get(subj) or {}
+        print("  %-10s %-22s %4d q %7d B · %2d ch · %s · %s · drop %s · md5 %s · gain %5.1f%% %s"
+              % (sid, subj, n, os.path.getsize(p), nch, up, lang, dropped,
+                 _file_md5(p), lr.get("gain", 0.0), lr.get("verdict", "-")))
     print("index bytes", os.path.getsize(os.path.join(OUT, "index.json")))
 
 
