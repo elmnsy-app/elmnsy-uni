@@ -153,7 +153,7 @@
    "At about 20 weeks of gestation, at the time of the anomaly scan",
    "At about 4 to 5 weeks of gestation, before the placenta forms",
    "At about 10 to 12 weeks of gestation",
-   "Only after delivery of the placenta, when hCG falls"
+   "Not until the placenta is delivered and hCG falls"
   ],
   "answer_index": 2,
   "explanation": "Placental steroidogenesis is sufficient by 10 to 12 weeks, so the corpus luteum regresses.",
@@ -344,7 +344,7 @@
   "options": [
    "At 12 weeks of gestation and then falls",
    "Around 30 to 34 weeks of gestation",
-   "Only during the second stage of labour",
+   "Not until the second stage of labour",
    "Around 38 to 40 weeks of gestation"
   ],
   "answer_index": 1,
@@ -377,7 +377,7 @@
    "It rises by about 50 per cent above non-pregnant values",
    "It falls by about 30 per cent until delivery and returns later",
    "It stays exactly the same throughout pregnancy and labour",
-   "It rises only during the last four weeks before delivery"
+   "It rises in the last four weeks before delivery, not earlier"
   ],
   "answer_index": 0,
   "explanation": "GFR increases by about 50 per cent, which is why creatinine and urea fall in pregnancy.",
@@ -518,9 +518,9 @@
   "difficulty": "easy",
   "question": "The tetanus, diphtheria and pertussis vaccine is recommended in pregnancy at which time?",
   "options": [
-   "At any time in the first trimester only",
+   "At any time in the first trimester, but not later",
    "Between 4 and 8 weeks of gestation",
-   "Only in the first 24 hours after delivery",
+   "In the first 24 hours after delivery, not later",
    "Between 27 and 36 weeks of gestation"
   ],
   "answer_index": 3,
@@ -534,10 +534,10 @@
   "difficulty": "hard",
   "question": "Which statement about influenza vaccination in pregnancy is correct?",
   "options": [
-   "It is given only after delivery so that the fetus is never exposed in utero",
+   "It is given after delivery, so the fetus is not exposed in utero",
    "It is contraindicated throughout because the virus is live and can infect the fetus",
    "It is recommended in any trimester and protects mother and newborn",
-   "It is safe only in the third trimester, once organogenesis is complete"
+   "It is safe in the third trimester and unsafe in the first"
   ],
   "answer_index": 2,
   "explanation": "Inactivated influenza vaccine is recommended in any trimester and antibody passes to the fetus.",
@@ -664,8 +664,8 @@
   "options": [
    "It is blood that is limited by the suture lines",
    "It is scalp oedema that crosses the suture lines",
-   "It appears only after the head is delivered",
-   "It never resolves without surgical drainage"
+   "It appears after the head is delivered, not before",
+   "It does not resolve without surgical drainage"
   ],
   "answer_index": 1,
   "explanation": "Caput is serous oedema crossing sutures and resolves in days; a cephalhaematoma is subperiosteal and limited by sutures.",
@@ -697,7 +697,7 @@
    "The number of children alive at present",
    "The number of pregnancies of any duration",
    "The number of births after 24 weeks of gestation",
-   "The number of vaginal deliveries only"
+   "The number of vaginal deliveries and nothing else"
   ],
   "answer_index": 2,
   "explanation": "Parity counts births after the age of viability, whether the baby was live born or stillborn.",
@@ -713,7 +713,7 @@
    "Irregular painless tightenings that do not dilate the cervix",
    "Regular painful contractions that progressively dilate the cervix",
    "A constant tonic contraction of the uterus without relaxation",
-   "Sharp pains felt only in the lower back on walking"
+   "Sharp pains confined to the lower back on walking"
   ],
   "answer_index": 0,
   "explanation": "Braxton Hicks contractions are irregular and painless and do not efface or dilate the cervix.",
@@ -793,7 +793,7 @@
    "It stops all molecules larger than water from crossing",
    "Many drugs and most viruses cross it despite its name",
    "It prevents every virus from reaching the fetus",
-   "It is complete only after 20 weeks of gestation"
+   "It is complete no earlier than 20 weeks of gestation"
   ],
   "answer_index": 1,
   "explanation": "The placental barrier is selective rather than absolute; many drugs, antibodies and viruses cross it.",
@@ -968,7 +968,7 @@
   "options": [
    "Heparin in every pregnancy",
    "High-dose vitamin C and E",
-   "Calcium only in the third trimester",
+   "Calcium in the third trimester, not before",
    "Low-dose aspirin before 16 weeks"
   ],
   "answer_index": 3,
@@ -1062,10 +1062,10 @@
   "difficulty": "hard",
   "question": "When is routine anti-D prophylaxis given to a rhesus negative woman?",
   "options": [
-   "Only at booking before 12 weeks",
+   "At the booking visit before 12 weeks, not later",
    "At 28 weeks and after delivery",
    "At 20 weeks and again at 34 weeks",
-   "Only after a mid-trimester miscarriage"
+   "After a mid-trimester miscarriage, not before"
   ],
   "answer_index": 1,
   "explanation": "Anti-D is given at 28 weeks and again within 72 hours of delivering a rhesus positive baby.",
@@ -1144,7 +1144,7 @@
   "options": [
    "It is allowed up to 36 weeks",
    "It is forbidden at every stage",
-   "It is allowed only in the first trimester",
+   "It is allowed in the first trimester, not after",
    "It requires a caesarean on return"
   ],
   "answer_index": 0,
@@ -1208,7 +1208,7 @@
   "options": [
    "One unit a week is proven safe",
    "No safe level is known, so avoid it",
-   "It harms only in the third trimester",
+   "It causes harm in the third trimester, not earlier",
    "Beer is safer than spirits"
   ],
   "answer_index": 1,
@@ -1289,7 +1289,7 @@
    "A first trimester scan is best",
    "A scan at 32 weeks is best",
    "Fundal height is the best guide",
-   "Menstrual dates always beat a scan"
+   "Menstrual dates beat a dating scan"
   ],
   "answer_index": 0,
   "explanation": "Dating accuracy falls with advancing gestation, so first trimester crown-rump length is the reference.",
@@ -1366,7 +1366,7 @@
   "difficulty": "easy",
   "question": "Which statement about HIV screening in pregnancy is correct?",
   "options": [
-   "It is done only on request",
+   "It is done on request, not as routine",
    "It is offered to all and treated",
    "It is unnecessary without symptoms",
    "It is delayed to the third trimester"
@@ -1449,7 +1449,7 @@
    "Limit intake to about 200 mg a day",
    "Caffeine has no effect on pregnancy",
    "Six cups of coffee a day are fine",
-   "Only tea needs to be restricted"
+   "Tea is the one drink to restrict"
   ],
   "answer_index": 0,
   "explanation": "Caffeine is limited to about 200 mg daily because high intake is linked to low birth weight.",
@@ -1480,7 +1480,7 @@
   "options": [
    "Reassure that frequency is normal",
    "Send a urine culture and treat",
-   "Advise cranberry juice only",
+   "Advise cranberry juice with nothing else",
    "Wait for the anomaly scan"
   ],
   "answer_index": 1,
@@ -1494,8 +1494,8 @@
   "difficulty": "easy",
   "question": "Which statement about domestic abuse enquiry is correct?",
   "options": [
-   "Ask only after the delivery",
-   "Ask only if bruises are visible",
+   "Ask after the delivery, not before",
+   "Ask if bruises are visible, and not otherwise",
    "It is not part of antenatal care",
    "Routine private enquiry at booking"
   ],
@@ -1545,7 +1545,7 @@
    "No testing in later pregnancies",
    "Testing delayed until 34 weeks",
    "An early test in this pregnancy",
-   "Only a urine dipstick"
+   "A urine dipstick and no more"
   ],
   "answer_index": 2,
   "explanation": "Previous gestational diabetes warrants early testing and again at 24 to 28 weeks if normal.",
@@ -1561,7 +1561,7 @@
    "Lap belt across the fundus",
    "Seat belts should be avoided",
    "Lap belt below the bump",
-   "Only the shoulder belt used"
+   "The shoulder belt used without the lap belt"
   ],
   "answer_index": 2,
   "explanation": "The lap belt goes under the bump across the upper thighs, the shoulder strap between the breasts.",
@@ -1737,7 +1737,7 @@
    "Antiphospholipid antibodies",
    "Serum CA-125 level",
    "Endometrial biopsy in phase",
-   "Routine karyotype of the parents only"
+   "Routine karyotype of the parents, nothing further"
   ],
   "answer_index": 0,
   "explanation": "Antiphospholipid antibodies, thyroid function and pelvic imaging are standard in recurrent loss.",
@@ -1752,7 +1752,7 @@
   "options": [
    "Low-dose aspirin and heparin",
    "Methotrexate and folinic acid",
-   "Progesterone only in labour",
+   "Progesterone in labour, not before",
    "High-dose steroids alone"
   ],
   "answer_index": 0,
@@ -1800,7 +1800,7 @@
   "options": [
    "An ectopic pregnancy until proven otherwise",
    "A normal early intrauterine pregnancy",
-   "A complete miscarriage only",
+   "A complete miscarriage and no other type",
    "A molar pregnancy"
   ],
   "answer_index": 0,
@@ -1879,7 +1879,7 @@
   "question": "A complete hydatidiform mole is characterised by which karyotype?",
   "options": [
    "46,XY from both parents",
-   "Paternal 46,XX only",
+   "Paternal 46,XX with no maternal set",
    "69,XXX triploid",
    "45,X monosomy"
   ],
@@ -1911,7 +1911,7 @@
   "question": "A woman with a molar pregnancy reports passing grape-like tissue. What follows?",
   "options": [
    "Immediate chemotherapy for all",
-   "Suction evacuation only",
+   "Suction evacuation, then serial hCG",
    "Delivery by caesarean section",
    "Cerclage and progesterone"
   ],
@@ -1942,7 +1942,7 @@
   "difficulty": "easy",
   "question": "Hyperemesis gravidarum is distinguished from morning sickness by which feature?",
   "options": [
-   "Nausea only in the first trimester",
+   "Nausea in the first trimester, not later",
    "Weight loss, ketosis and dehydration",
    "Mild vomiting after breakfast",
    "A craving for dry food"
@@ -1961,7 +1961,7 @@
    "Hyperkalaemia and hypernatraemia",
    "Hypokalaemia and hypochloraemia",
    "Hypercalcaemia and hyperphosphataemia",
-   "Normal electrolytes with alkalosis only"
+   "Normal electrolytes with alkalosis, nothing else"
   ],
   "answer_index": 1,
   "explanation": "Vomiting causes hypokalaemic hypochloraemic metabolic alkalosis with ketosis.",
@@ -2119,7 +2119,7 @@
   "question": "Which sign suggests a septic miscarriage rather than a simple one?",
   "options": [
    "Painless bleeding with a closed cervix",
-   "A positive pregnancy test only",
+   "A positive pregnancy test and no more",
    "Fever with a tender uterus and discharge",
    "Mild backache for one day"
   ],
@@ -2137,7 +2137,7 @@
    "Anti-D is given to all women",
    "No anti-D is ever needed",
    "Anti-D is given to rhesus negative women",
-   "Anti-D is given only after 20 weeks"
+   "Anti-D is given after 20 weeks, not before"
   ],
   "answer_index": 2,
   "explanation": "Anti-D prophylaxis is given to non-sensitised rhesus negative women after any loss or procedure.",
@@ -2150,7 +2150,7 @@
   "difficulty": "medium",
   "question": "Which investigation is important after a mid-trimester loss?",
   "options": [
-   "Routine karyotype of the mother only",
+   "Routine karyotype of the mother, nothing further",
    "Serum CA-125 measurement",
    "Post-mortem and placental histology",
    "Thyroid ultrasound scan"
@@ -2169,7 +2169,7 @@
    "Immediate caesarean section",
    "Methotrexate injection",
    "Urgent cerclage",
-   "Progesterone by mouth only"
+   "Progesterone by mouth and by no other route"
   ],
   "answer_index": 2,
   "explanation": "Bulging membranes with a viable pregnancy may allow a rescue cerclage if infection is excluded.",
@@ -2248,7 +2248,7 @@
   "options": [
    "It requires admission in every case",
    "It is contraindicated in all women",
-   "It always needs antibiotics first",
+   "It needs antibiotics first at every stage",
    "It is safe if she is stable"
   ],
   "answer_index": 3,
@@ -2455,8 +2455,8 @@
   "question": "Why is a digital vaginal examination avoided in third trimester bleeding?",
   "options": [
    "It may provoke torrential bleeding",
-   "It is always painful",
-   "It causes infection only",
+   "It is painful at every stage",
+   "It causes infection and nothing else",
    "It ruptures the membranes"
   ],
   "answer_index": 0,
@@ -2568,7 +2568,7 @@
   "options": [
    "Fresh frozen plasma",
    "Packed cells alone",
-   "Cryoprecipitate only",
+   "Cryoprecipitate on its own",
    "Platelets alone"
   ],
   "answer_index": 0,
@@ -2744,7 +2744,7 @@
   "options": [
    "No intravenous access",
    "Two wide-bore cannulae and cross-matched blood",
-   "Oral fluids only",
+   "Oral fluids and nothing more",
    "Avoid blood products"
   ],
   "answer_index": 1,
@@ -2953,7 +2953,7 @@
    "Heparin infusion",
    "Aspirin",
    "Blood products",
-   "Observation only"
+   "Observation with no active treatment"
   ],
   "answer_index": 2,
   "explanation": "Consumption coagulopathy requires replacement of fibrinogen and clotting factors.",
@@ -3190,7 +3190,7 @@
   "difficulty": "medium",
   "question": "Which of these best prevents postpartum haemorrhage after a praevia caesarean?",
   "options": [
-   "Delayed cord clamping only",
+   "Delayed cord clamping on its own",
    "Bed rest",
    "Antibiotics",
    "Active management of the third stage"
@@ -3480,8 +3480,8 @@
   "options": [
    "Every primigravida",
    "Women at high risk",
-   "Only women with diabetes",
-   "Only women over 40"
+   "Women with diabetes, not others",
+   "Women over 40, not younger women"
   ],
   "answer_index": 1,
   "explanation": "Aspirin 75 to 150 mg from 12 weeks reduces pre-eclampsia in high risk women.",
@@ -3496,7 +3496,7 @@
   "options": [
    "Hypertension after 34 weeks",
    "Hypertension present before 20 weeks",
-   "Hypertension only in labour",
+   "Hypertension in labour, not before",
    "Hypertension after delivery"
   ],
   "answer_index": 1,
@@ -3655,7 +3655,7 @@
   "question": "Which fluid regimen is safest in severe pre-eclampsia?",
   "options": [
    "Five litres of saline daily",
-   "Free oral fluids only",
+   "Free oral fluids and nothing more",
    "Restricted fluids to avoid pulmonary oedema",
    "Rapid plasma expanders"
   ],
@@ -3670,7 +3670,7 @@
   "difficulty": "easy",
   "question": "Which sign suggests pulmonary oedema in severe pre-eclampsia?",
   "options": [
-   "A dry cough only",
+   "A dry cough and nothing else",
    "Bradycardia",
    "Basal crackles",
    "Polyuria"
@@ -3686,10 +3686,10 @@
   "difficulty": "hard",
   "question": "Gestational hypertension differs from pre-eclampsia because:",
   "options": [
-   "Blood pressure is always higher",
+   "Blood pressure is higher at every visit",
    "It occurs before 20 weeks",
    "There is no proteinuria or organ damage",
-   "It always needs delivery"
+   "It needs delivery at every stage"
   ],
   "answer_index": 2,
   "explanation": "Gestational hypertension is raised pressure alone, appearing after 20 weeks.",
@@ -3719,9 +3719,9 @@
   "question": "Which renal change is typical of pre-eclampsia?",
   "options": [
    "A raised urea with polyuria",
-   "Normal creatinine always",
+   "Normal creatinine at every visit",
    "A raised creatinine with reduced urine output",
-   "Glycosuria only"
+   "Glycosuria on its own"
   ],
   "answer_index": 2,
   "explanation": "Renal impairment with oliguria is a severe feature of the disease.",
@@ -3737,7 +3737,7 @@
    "General anaesthesia for all",
    "No anaesthesia",
    "Spinal anaesthesia",
-   "Local infiltration only"
+   "Local infiltration on its own"
   ],
   "answer_index": 2,
   "explanation": "Regional anaesthesia is preferred if the platelet count allows; general anaesthesia raises the pressor risk.",
@@ -3863,7 +3863,7 @@
   "question": "Which is true of blood pressure after delivery in pre-eclampsia?",
   "options": [
    "It falls at once",
-   "It never needs treatment",
+   "It does not need treatment",
    "It settles in an hour",
    "It rises first"
   ],
@@ -3878,7 +3878,7 @@
   "difficulty": "easy",
   "question": "Which contraceptive is avoided in a woman with uncontrolled hypertension?",
   "options": [
-   "The progestogen only pill",
+   "The progestogen pill taken daily",
    "The implant",
    "The copper coil",
    "The combined pill"
@@ -3942,7 +3942,7 @@
   "difficulty": "medium",
   "question": "Which of these women needs assessment for pre-eclampsia at every visit?",
   "options": [
-   "One with ankle oedema only",
+   "One with ankle oedema and nothing else",
    "One with back pain",
    "One with heartburn",
    "One with a rise in blood pressure and new proteinuria"
@@ -3992,7 +3992,7 @@
   "options": [
    "A urine dipstick at home",
    "A random urine sample by eye",
-   "A 24 hour collection only",
+   "A 24 hour collection and nothing more",
    "PCR ratio"
   ],
   "answer_index": 3,
@@ -4072,7 +4072,7 @@
   "options": [
    "Hypoglycaemia after birth",
    "Hypercalcaemia",
-   "Polycythaemia with jaundice only",
+   "Polycythaemia with jaundice, nothing else",
    "Hypernatraemia"
   ],
   "answer_index": 0,
@@ -4135,7 +4135,7 @@
   "question": "Which insulin is preferred for rapid control of postprandial glucose in pregnancy?",
   "options": [
    "Short acting insulin",
-   "A long acting analogue only",
+   "A long acting analogue on its own",
    "Premixed insulin at night",
    "No insulin"
   ],
@@ -4214,7 +4214,7 @@
   "difficulty": "medium",
   "question": "Which is a recognised risk of obesity at caesarean section?",
   "options": [
-   "Uterine atony only",
+   "Uterine atony and nothing else",
    "Wound sepsis",
    "Shortened labour",
    "Low blood loss"
@@ -4294,7 +4294,7 @@
   "difficulty": "medium",
   "question": "Which neonatal unit problem is caused by maternal hyperglycaemia in labour?",
   "options": [
-   "Fetal polycythaemia only",
+   "Fetal polycythaemia on its own",
    "Fetal hypoxia from hyperinsulinaemia",
    "Neonatal sepsis",
    "Neonatal hypothermia"
@@ -4329,7 +4329,7 @@
    "Bradycardia",
    "Ketosis",
    "Hypoglycaemia",
-   "Polyuria only"
+   "Polyuria and nothing else"
   ],
   "answer_index": 1,
   "explanation": "Euglycaemic ketoacidosis can occur in pregnancy with vomiting and ketones.",
@@ -4361,7 +4361,7 @@
    "A single scan at booking",
    "Repeated scans",
    "No monitoring",
-   "Only a blood count"
+   "A blood count and nothing further"
   ],
   "answer_index": 1,
   "explanation": "Growth scans and movement awareness detect macrosomia and placental insufficiency.",
@@ -4376,8 +4376,8 @@
   "options": [
    "Vitamin C",
    "Folate daily",
-   "Iron only",
-   "Vitamin D only"
+   "Iron on its own",
+   "Vitamin D on its own"
   ],
   "answer_index": 1,
   "explanation": "A high dose of folic acid reduces the neural tube defect risk.",
@@ -4438,7 +4438,7 @@
   "difficulty": "medium",
   "question": "Which test is used to check for fetal macrosomia?",
   "options": [
-   "Fundal height only",
+   "Fundal height and nothing else",
    "Maternal weight",
    "Ultrasound weight",
    "A urine test"
@@ -4470,7 +4470,7 @@
   "difficulty": "hard",
   "question": "Which of these is true of gestational diabetes after delivery?",
   "options": [
-   "It always persists",
+   "It persists at every visit",
    "It becomes type 1",
    "It usually resolves but needs a repeat test",
    "It needs lifelong insulin"
@@ -4569,7 +4569,7 @@
    "A birth weight over 4 kg",
    "A normal blood sugar",
    "Jittery and feeding",
-   "Polycythaemia only"
+   "Polycythaemia on its own"
   ],
   "answer_index": 2,
   "explanation": "Jitteriness, hypotonia and poor feeding suggest low blood glucose.",
@@ -4601,7 +4601,7 @@
    "Spontaneous vaginal delivery",
    "Low birth weight",
    "Caesarean section rate",
-   "Anaemia only"
+   "Anaemia on its own"
   ],
   "answer_index": 2,
   "explanation": "Obesity is linked with longer labour, shoulder dystocia and caesarean delivery.",
@@ -4615,7 +4615,7 @@
   "question": "Which of these is a complication of a macrosomic infant at delivery?",
   "options": [
    "Cord prolapse",
-   "Caput succedaneum only",
+   "Caput succedaneum and nothing else",
    "Moulding",
    "Brachial plexus injury"
   ],
@@ -4742,7 +4742,7 @@
   "difficulty": "medium",
   "question": "Which of these is used to assess fetal wellbeing in a diabetic pregnancy?",
   "options": [
-   "Maternal weight only",
+   "Maternal weight and nothing else",
    "A urine protein test",
    "A blood count",
    "Cardiotocography and amniotic fluid volume"
@@ -4903,7 +4903,7 @@
   "question": "Which is a sign of the second stage of labour?",
   "options": [
    "An urge to push with perineal bulging",
-   "Full dilatation only",
+   "Full dilatation and nothing else",
    "A show alone",
    "Rupture of membranes"
   ],
@@ -5145,7 +5145,7 @@
    "Waiting for a hour",
    "A uterotonic with controlled cord traction",
    "Pulling the cord at once",
-   "Massage only"
+   "Massage on its own"
   ],
   "answer_index": 1,
   "explanation": "A prophylactic uterotonic, cord clamping and controlled traction reduce bleeding.",
@@ -5288,7 +5288,7 @@
   "options": [
    "Fundal pressure",
    "Rapid traction",
-   "Flexion only",
+   "Controlled flexion of the head",
    "Manual rotation"
   ],
   "answer_index": 2,
@@ -5510,9 +5510,9 @@
   "difficulty": "medium",
   "question": "What should be checked on the placenta after delivery?",
   "options": [
-   "Weight only",
-   "Colour only",
-   "Cord length only",
+   "Weight and nothing further",
+   "Colour and nothing further",
+   "Cord length and nothing further",
    "All lobes"
   ],
   "answer_index": 3,
@@ -5559,7 +5559,7 @@
   "question": "Which of these is part of the partogram?",
   "options": [
    "Maternal weight",
-   "Fetal lie only",
+   "Fetal lie and nothing else",
    "Blood group",
    "Dilatation"
   ],
@@ -5655,7 +5655,7 @@
   "question": "What happens to the fetal skull in prolonged obstructed labour?",
   "options": [
    "Excessive moulding with caput",
-   "Normal moulding only",
+   "Normal moulding and nothing else",
    "No change at all",
    "Immediate hydrocephalus after obstruction"
   ],
@@ -5913,7 +5913,7 @@
    "No antibiotic at all",
    "A prophylactic cephalosporin",
    "A single dose given after a week",
-   "Only if fever starts"
+   "If fever starts, not before"
   ],
   "answer_index": 1,
   "explanation": "Prophylaxis before the incision lowers endometritis and wound infection.",
@@ -6102,10 +6102,10 @@
   "difficulty": "medium",
   "question": "Which anaesthetic is usually used for an emergency caesarean in labour?",
   "options": [
-   "General anaesthesia always in every case",
+   "General anaesthesia at every stage",
    "No anaesthetic",
    "A regional block if time allows",
-   "Local spray only"
+   "Local spray on its own"
   ],
   "answer_index": 2,
   "explanation": "Spinal or epidural top up is preferred when there is time.",
@@ -6153,7 +6153,7 @@
    "Macrosomia",
    "Hydrops",
    "Transient tachypnoea of the newborn",
-   "Cephalhaematoma only in a normal birth"
+   "Cephalhaematoma confined to a normal birth"
   ],
   "answer_index": 2,
   "explanation": "Babies born by caesarean before labour start have more transient tachypnoea.",
@@ -6169,7 +6169,7 @@
    "Heparin",
    "Magnesium sulphate for seizures",
    "Anti-D immunoglobulin",
-   "A uterotonic only"
+   "A uterotonic on its own"
   ],
   "answer_index": 2,
   "explanation": "Anti-D is given after delivery of a rhesus positive baby.",
@@ -6600,7 +6600,7 @@
   "options": [
    "Evacuation of the uterus",
    "Antibiotics alone without evacuation",
-   "Ergometrine only",
+   "Ergometrine on its own",
    "Observation"
   ],
   "answer_index": 0,
@@ -6729,7 +6729,7 @@
    "Fluid restriction for the whole day",
    "Catheterisation with analgesia",
    "Diuretics",
-   "Observation only"
+   "Observation with no active treatment"
   ],
   "answer_index": 1,
   "explanation": "Emptying the bladder relieves retention and prevents infection.",
@@ -6856,7 +6856,7 @@
   "options": [
    "The combined pill at once",
    "Injectable testosterone",
-   "The progestogen only pill",
+   "Levonorgestrel 30 micrograms daily",
    "None at all"
   ],
   "answer_index": 2,
@@ -6934,10 +6934,10 @@
   "difficulty": "medium",
   "question": "What should be checked before treating puerperal fever as breast engorgement?",
   "options": [
-   "Lochia colour and smell only, nothing else",
-   "Breast size only",
+   "Lochia colour and smell, and nothing else",
+   "Breast size and nothing further",
    "Pulse, urine and uterine tenderness",
-   "Weight only"
+   "Weight and nothing further"
   ],
   "answer_index": 2,
   "explanation": "Sepsis, urinary infection and endometritis must be excluded.",
@@ -6999,7 +6999,7 @@
   "question": "Which is true of the cervix after delivery?",
   "options": [
    "It closes within an hour",
-   "It never closes",
+   "It does not close",
    "The external os remains wider than before",
    "It stays fully dilated"
   ],
@@ -7062,7 +7062,7 @@
   "difficulty": "hard",
   "question": "Which is a sign of endometritis after delivery?",
   "options": [
-   "Lochia alba only",
+   "Lochia alba and nothing else",
    "Breast fullness",
    "Calf pain",
    "Fever with tender uterus and offensive lochia"
@@ -7078,7 +7078,7 @@
   "difficulty": "medium",
   "question": "Which is the drug of choice for a woman with puerperal psychosis?",
   "options": [
-   "A sedative only",
+   "A sedative on its own",
    "An antibiotic",
    "Iron tablets",
    "An antipsychotic with specialist care"
@@ -7158,7 +7158,7 @@
   "difficulty": "medium",
   "question": "Which advice about breastfeeding is correct?",
   "options": [
-   "Feed by the clock only",
+   "Feed by the clock, not on demand",
    "Give water between the feeds each day",
    "Stop at night",
    "Feed on demand day and night"
@@ -7190,7 +7190,7 @@
   "difficulty": "easy",
   "question": "Which is the correct management of uterine inversion?",
   "options": [
-   "Give antibiotics only",
+   "Give antibiotics and nothing else",
    "Await spontaneous recovery",
    "Give a diuretic",
    "Replace the uterus and give fluids"
@@ -7208,8 +7208,8 @@
   "options": [
    "Bleeding abnormal in amount, duration or timing",
    "Any bleeding after the age of forty",
-   "Bleeding during pregnancy only",
-   "Bleeding after the menopause only"
+   "Bleeding during pregnancy and nothing else",
+   "Bleeding after the menopause and nothing else"
   ],
   "answer_index": 0,
   "explanation": "The term covers any bleeding that departs from the normal pattern.",
@@ -7367,7 +7367,7 @@
   "question": "Which treatment shrinks fibroids before surgery?",
   "options": [
    "A gonadotrophin releasing hormone agonist",
-   "Progesterone only",
+   "Progesterone on its own",
    "Oxytocin",
    "Ergometrine"
   ],
@@ -7718,7 +7718,7 @@
   "difficulty": "easy",
   "question": "Which drug induces ovulation in polycystic ovary syndrome?",
   "options": [
-   "Progesterone only",
+   "Progesterone on its own",
    "Danazol",
    "Clomifene citrate",
    "GnRH antagonist"
@@ -7816,7 +7816,7 @@
   "options": [
    "Hormonal suppression alone",
    "Radiotherapy",
-   "Observation only",
+   "Observation with no active treatment",
    "Laparoscopic excision"
   ],
   "answer_index": 3,
@@ -7942,8 +7942,8 @@
   "difficulty": "easy",
   "question": "Which structure is assessed by a hysterosalpingogram?",
   "options": [
-   "The ovaries only",
-   "The cervix only",
+   "The ovaries and nothing else",
+   "The cervix and nothing else",
    "The vulva",
    "The uterine cavity and the tubes"
   ],
