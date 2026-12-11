@@ -8,10 +8,10 @@
   "options": [
    "2",
    "6",
-   "3",
-   "4"
+   "4",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The // operator divides and throws away the fractional part.",
   "topic_tag": "operators"
  },
@@ -22,12 +22,12 @@
   "difficulty": "easy",
   "question": "What does the expression 23 // 4 evaluate to in Python?",
   "options": [
-   "5",
-   "10",
    "6",
-   "3"
+   "3",
+   "10",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The // operator divides and throws away the fractional part.",
   "topic_tag": "operators"
  },
@@ -38,12 +38,12 @@
   "difficulty": "easy",
   "question": "In Python, what is the remainder when 17 is divided by 5 using the % operator?",
   "options": [
-   "12",
    "2",
+   "12",
    "4",
    "3"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The % operator gives the remainder after division.",
   "topic_tag": "operators"
  },
@@ -71,9 +71,9 @@
   "question": "In C++, what is the value of the expression 17 / 5 when both operands are int?",
   "options": [
    "3",
-   "13",
    "4",
-   "2"
+   "2",
+   "13"
   ],
   "answer_index": 0,
   "explanation": "Integer division in C++ truncates toward zero, so the fraction is lost.",
@@ -102,12 +102,12 @@
   "difficulty": "easy",
   "question": "What is the value of 2 + 3 * 4 in most programming languages?",
   "options": [
-   "20",
-   "28",
+   "14",
    "10",
-   "14"
+   "28",
+   "20"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Multiplication is evaluated before addition.",
   "topic_tag": "operator precedence"
  },
@@ -118,12 +118,12 @@
   "difficulty": "easy",
   "question": "In an expression written as 5 + 2 * 3, what value does the whole expression take?",
   "options": [
-   "13",
    "10",
    "11",
-   "21"
+   "21",
+   "13"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Multiplication is evaluated before addition.",
   "topic_tag": "operator precedence"
  },
@@ -136,10 +136,10 @@
   "options": [
    "16",
    "10",
-   "15",
-   "8"
+   "8",
+   "15"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The += operator adds the right side to the variable and stores it back.",
   "topic_tag": "assignment"
  },
@@ -151,11 +151,11 @@
   "question": "Starting from x = 12, what does x become after the statement x += 4?",
   "options": [
    "32",
+   "16",
    "48",
-   "17",
-   "16"
+   "17"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The += operator adds the right side to the variable and stores it back.",
   "topic_tag": "assignment"
  },
@@ -166,12 +166,12 @@
   "difficulty": "easy",
   "question": "In C++, what is the value of (int)7.9?",
   "options": [
-   "7",
-   "8",
    "6",
-   "0"
+   "0",
+   "8",
+   "7"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A cast to int truncates the fractional part, it does not round.",
   "topic_tag": "type conversion"
  },
@@ -182,12 +182,12 @@
   "difficulty": "medium",
   "question": "In Python, what is the value of 2 ** 3?",
   "options": [
-   "10",
-   "12",
+   "16",
    "8",
-   "16"
+   "12",
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The ** operator raises the left operand to the power on the right.",
   "topic_tag": "operators"
  },
@@ -198,12 +198,12 @@
   "difficulty": "medium",
   "question": "What result does the expression 3 ** 3 produce in Python?",
   "options": [
-   "27",
    "37",
-   "54",
-   "17"
+   "17",
+   "27",
+   "54"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The ** operator raises the left operand to the power on the right.",
   "topic_tag": "operators"
  },
@@ -214,12 +214,12 @@
   "difficulty": "medium",
   "question": "Python groups repeated exponentiation to the right, so what is 3 ** 2 ** 2?",
   "options": [
-   "162",
    "12",
-   "81",
-   "11"
+   "11",
+   "3",
+   "81"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The power operator is right associative, so the rightmost pair is evaluated first.",
   "topic_tag": "operator precedence"
  },
@@ -230,9 +230,9 @@
   "difficulty": "medium",
   "question": "What does the comparison 7 != 3 evaluate to?",
   "options": [
-   "False",
    "0",
    "1",
+   "False",
    "True"
   ],
   "answer_index": 3,
@@ -263,11 +263,11 @@
   "question": "In Python, what is the value of (7 // 2) * 2 + 7 % 2?",
   "options": [
    "9",
-   "7",
+   "6",
    "14",
-   "6"
+   "7"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Quotient times divisor plus remainder gives back the original number.",
   "topic_tag": "operators"
  },
@@ -278,12 +278,12 @@
   "difficulty": "medium",
   "question": "The quotient and remainder identity is written as (9 // 4) * 4 + 9 % 4. What does it give back?",
   "options": [
-   "13",
+   "10",
    "18",
-   "9",
-   "10"
+   "13",
+   "9"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Quotient times divisor plus remainder gives back the original number.",
   "topic_tag": "operators"
  },
@@ -294,12 +294,12 @@
   "difficulty": "medium",
   "question": "What is the value of x + y * 2 - x // y when x = 3 and y = 4?",
   "options": [
-   "22",
-   "11",
+   "12",
    "14",
-   "12"
+   "11",
+   "22"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Apply multiplication and floor division first, then add and subtract left to right.",
   "topic_tag": "operator precedence"
  },
@@ -311,9 +311,9 @@
   "question": "With x = 2 and y = 5, what does x + y * 2 - x // y come out to?",
   "options": [
    "12",
-   "14",
+   "24",
    "13",
-   "24"
+   "14"
   ],
   "answer_index": 0,
   "explanation": "Apply multiplication and floor division first, then add and subtract left to right.",
@@ -326,12 +326,12 @@
   "difficulty": "medium",
   "question": "In Python, what is the value of int(str(3) + str(3))?",
   "options": [
-   "33",
-   "66",
    "43",
-   "30"
+   "30",
+   "66",
+   "33"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Joining the two texts gives a longer number, not the sum.",
   "topic_tag": "type conversion"
  },
@@ -342,7 +342,7 @@
   "difficulty": "medium",
   "question": "Python evaluates int(str(4) + str(4)). What value does it produce?",
   "options": [
-   "88",
+   "4",
    "44",
    "40",
    "16"
@@ -358,12 +358,12 @@
   "difficulty": "medium",
   "question": "In Python, what is the result of '5' + '3'?",
   "options": [
-   "a TypeError is raised",
-   "8",
    "53",
-   "5 3"
+   "8",
+   "5 3",
+   "a TypeError is raised"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Adding two strings joins them into one longer string.",
   "topic_tag": "strings"
  },
@@ -374,12 +374,12 @@
   "difficulty": "medium",
   "question": "The strings '2' and '7' are joined with the + operator. What is the result?",
   "options": [
-   "2 7",
    "27",
    "9",
-   "a TypeError is raised"
+   "a TypeError is raised",
+   "2 7"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Adding two strings joins them into one longer string.",
   "topic_tag": "strings"
  },
@@ -406,12 +406,12 @@
   "difficulty": "hard",
   "question": "With 16-bit two's complement arithmetic, 32767 plus 1 wraps to what value?",
   "options": [
-   "-65536",
-   "-32758",
    "-16384",
-   "-32768"
+   "-32768",
+   "-32758",
+   "-65536"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Signed overflow wraps to the most negative value, which is one below the negation of the maximum.",
   "topic_tag": "integer overflow"
  },
@@ -422,12 +422,12 @@
   "difficulty": "hard",
   "question": "In C++ the expression -7 / 2 is evaluated with both operands int. What is the result?",
   "options": [
-   "-6",
+   "-4",
    "-13",
-   "-3",
-   "-4"
+   "-6",
+   "-3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Truncation moves toward zero, so the magnitude is the floor of the positive quotient.",
   "topic_tag": "integer division"
  },
@@ -454,8 +454,8 @@
   "difficulty": "hard",
   "question": "A variable x starts at 1. The expression (x++ > 0) && (x++ > 0) is evaluated once. What is x afterwards?",
   "options": [
-   "1",
    "6",
+   "1",
    "3",
    "2"
   ],
@@ -486,12 +486,12 @@
   "difficulty": "easy",
   "question": "In Python, what value does the floor division operator // give for the numbers 41 and 6?",
   "options": [
-   "16",
-   "5",
    "12",
-   "6"
+   "16",
+   "6",
+   "5"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The // operator divides and throws away the fractional part.",
   "topic_tag": "operators"
  },
@@ -503,11 +503,11 @@
   "question": "What does the expression 100 // 7 evaluate to in Python?",
   "options": [
    "13",
+   "14",
    "15",
-   "28",
-   "14"
+   "28"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The // operator divides and throws away the fractional part.",
   "topic_tag": "operators"
  },
@@ -518,12 +518,12 @@
   "difficulty": "easy",
   "question": "In Python, what is the remainder when 41 is divided by 6 using the % operator?",
   "options": [
-   "15",
    "5",
    "0",
+   "15",
    "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The % operator gives the remainder after division.",
   "topic_tag": "operators"
  },
@@ -534,12 +534,12 @@
   "difficulty": "easy",
   "question": "After computing 100 % 7 in Python, what value is left?",
   "options": [
-   "12",
    "5",
-   "2",
-   "14"
+   "14",
+   "12",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The % operator gives the remainder after division.",
   "topic_tag": "operators"
  },
@@ -550,10 +550,10 @@
   "difficulty": "easy",
   "question": "In C++, what is the value of the expression 41 / 6 when both operands are int?",
   "options": [
-   "5",
    "16",
+   "12",
    "6",
-   "12"
+   "5"
   ],
   "answer_index": 2,
   "explanation": "Integer division in C++ truncates toward zero, so the fraction is lost.",
@@ -567,8 +567,8 @@
   "question": "What is the value of 10 + 4 * 1 in most programming languages?",
   "options": [
    "28",
-   "15",
    "41",
+   "15",
    "14"
   ],
   "answer_index": 3,
@@ -583,9 +583,9 @@
   "question": "In an expression written as 3 + 3 * 3, what value does the whole expression take?",
   "options": [
    "12",
-   "13",
+   "18",
    "24",
-   "18"
+   "13"
   ],
   "answer_index": 0,
   "explanation": "Multiplication is evaluated before addition.",
@@ -614,12 +614,12 @@
   "difficulty": "easy",
   "question": "Starting from x = 9, what does x become after the statement x += 2?",
   "options": [
-   "12",
-   "22",
    "18",
-   "11"
+   "12",
+   "11",
+   "22"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The += operator adds the right side to the variable and stores it back.",
   "topic_tag": "assignment"
  },
@@ -630,12 +630,12 @@
   "difficulty": "medium",
   "question": "In Python, what is the value of 2 ** 10?",
   "options": [
-   "1024",
    "2048",
+   "1536",
    "1034",
-   "1536"
+   "1024"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The ** operator raises the left operand to the power on the right.",
   "topic_tag": "operators"
  },
@@ -646,12 +646,12 @@
   "difficulty": "medium",
   "question": "What result does the expression 5 ** 2 produce in Python?",
   "options": [
-   "25",
    "50",
    "35",
-   "10"
+   "10",
+   "25"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The ** operator raises the left operand to the power on the right.",
   "topic_tag": "operators"
  },
@@ -662,12 +662,12 @@
   "difficulty": "medium",
   "question": "What does the comparison 9 != 9 evaluate to?",
   "options": [
-   "True",
-   "0",
+   "1",
    "False",
-   "1"
+   "True",
+   "0"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The != operator is true only when the two values differ.",
   "topic_tag": "booleans"
  },
@@ -678,12 +678,12 @@
   "difficulty": "medium",
   "question": "Is the claim 5 != 2 true or false?",
   "options": [
-   "0",
-   "1",
    "False",
-   "True"
+   "1",
+   "True",
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The != operator is true only when the two values differ.",
   "topic_tag": "booleans"
  },
@@ -694,12 +694,12 @@
   "difficulty": "medium",
   "question": "In Python, what is the value of (15 // 6) * 6 + 15 % 6?",
   "options": [
-   "30",
    "12",
+   "15",
    "21",
-   "15"
+   "30"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Quotient times divisor plus remainder gives back the original number.",
   "topic_tag": "operators"
  },
@@ -710,12 +710,12 @@
   "difficulty": "medium",
   "question": "What is the value of x + y * 2 - x // y when x = 6 and y = 1?",
   "options": [
-   "12",
-   "2",
    "4",
-   "8"
+   "8",
+   "2",
+   "12"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Apply multiplication and floor division first, then add and subtract left to right.",
   "topic_tag": "operator precedence"
  },
@@ -726,12 +726,12 @@
   "difficulty": "medium",
   "question": "In Python, what is the value of int(str(5) + str(5))?",
   "options": [
-   "110",
+   "5",
+   "55",
    "10",
-   "25",
-   "55"
+   "25"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Joining the two texts gives a longer number, not the sum.",
   "topic_tag": "type conversion"
  },
@@ -742,10 +742,10 @@
   "difficulty": "hard",
   "question": "A signed 32-bit integer holds its largest value 2147483647, and the program adds 1. What value does the variable show next?",
   "options": [
-   "-2147483638",
+   "-4294967296",
    "-2147483648",
    "-1073741824",
-   "-4294967296"
+   "-2147483638"
   ],
   "answer_index": 1,
   "explanation": "Signed overflow wraps to the most negative value, which is one below the negation of the maximum.",
@@ -758,12 +758,12 @@
   "difficulty": "hard",
   "question": "With 64-bit two's complement arithmetic, 9223372036854775807 plus 1 wraps to what value?",
   "options": [
-   "-9223372036854775808",
+   "-9223372036854775807",
    "-4.612e18",
-   "-1.845e19",
-   "-9223372036854775807"
+   "-9223372036854775808",
+   "-1.845e19"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Signed overflow wraps to the most negative value, which is one below the negation of the maximum.",
   "topic_tag": "integer overflow"
  },
@@ -774,12 +774,12 @@
   "difficulty": "hard",
   "question": "In C++ the expression -15 / 4 is evaluated with both operands int. What is the result?",
   "options": [
-   "-3",
    "-2",
-   "-4",
-   "-6"
+   "-6",
+   "-3",
+   "-4"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Truncation moves toward zero, so the magnitude is the floor of the positive quotient.",
   "topic_tag": "integer division"
  },
@@ -791,9 +791,9 @@
   "question": "Integer division truncates toward zero, so what does -23 / 5 give in C++?",
   "options": [
    "-4",
+   "-5",
    "-8",
-   "-14",
-   "-5"
+   "-14"
   ],
   "answer_index": 0,
   "explanation": "Truncation moves toward zero, so the magnitude is the floor of the positive quotient.",
@@ -806,12 +806,12 @@
   "difficulty": "easy",
   "question": "In the loop for i in range(3, 12, 3), how many times does the body run?",
   "options": [
-   "9",
-   "3",
    "4",
-   "13"
+   "13",
+   "3",
+   "9"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "range counts up from the start while it is below the stop value.",
   "topic_tag": "for loops"
  },
@@ -822,12 +822,12 @@
   "difficulty": "easy",
   "question": "How many iterations does for i in range(1, 10, 2) perform?",
   "options": [
-   "15",
-   "5",
    "0",
-   "10"
+   "10",
+   "15",
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "range counts up from the start while it is below the stop value.",
   "topic_tag": "for loops"
  },
@@ -838,12 +838,12 @@
   "difficulty": "easy",
   "question": "What is the value of the sum of the numbers in range(5)?",
   "options": [
+   "25",
    "15",
    "20",
-   "10",
-   "25"
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The numbers run from 0 up to 5 minus one, so the total is n(n-1)/2.",
   "topic_tag": "for loops"
  },
@@ -855,11 +855,11 @@
   "question": "Adding every number produced by range(6) gives what total?",
   "options": [
    "21",
-   "15",
    "30",
+   "15",
    "36"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The numbers run from 0 up to 6 minus one, so the total is n(n-1)/2.",
   "topic_tag": "for loops"
  },
@@ -870,12 +870,12 @@
   "difficulty": "easy",
   "question": "What is the value of the sum of the numbers in range(1, 5 + 1)?",
   "options": [
-   "10",
    "30",
-   "25",
-   "15"
+   "10",
+   "15",
+   "25"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The sum from 1 to 5 is n(n+1)/2.",
   "topic_tag": "for loops"
  },
@@ -886,9 +886,9 @@
   "difficulty": "easy",
   "question": "What total comes from adding the numbers in range(1, 6 + 1)?",
   "options": [
-   "15",
-   "36",
    "42",
+   "36",
+   "15",
    "21"
   ],
   "answer_index": 3,
@@ -902,12 +902,12 @@
   "difficulty": "easy",
   "question": "What does the condition 5 > 3 and 5 < 10 evaluate to?",
   "options": [
-   "False",
-   "1",
    "True",
+   "1",
+   "False",
    "0"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Both parts of an and must be true for the whole condition to be true.",
   "topic_tag": "conditions"
  },
@@ -934,12 +934,12 @@
   "difficulty": "easy",
   "question": "In the nested loops for i in range(3) and for j in range(3), how many times does the inner body run?",
   "options": [
+   "9",
    "11",
    "18",
-   "9",
    "10"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The inner loop runs 3 times for each of the 3 outer turns.",
   "topic_tag": "nested loops"
  },
@@ -950,12 +950,12 @@
   "difficulty": "easy",
   "question": "Two nested loops both run range(4). How many inner iterations occur?",
   "options": [
-   "32",
-   "12",
+   "17",
    "16",
-   "17"
+   "12",
+   "32"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The inner loop runs 4 times for each of the 4 outer turns.",
   "topic_tag": "nested loops"
  },
@@ -967,9 +967,9 @@
   "question": "What does 7 % 2 == 0 evaluate to?",
   "options": [
    "0",
-   "1",
+   "True",
    "False",
-   "True"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "A number is even when the remainder on division by two is zero.",
@@ -982,12 +982,12 @@
   "difficulty": "easy",
   "question": "Does the test 9 % 2 == 0 come out true or false?",
   "options": [
+   "False",
    "1",
    "True",
-   "False",
    "0"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "A number is even when the remainder on division by two is zero.",
   "topic_tag": "conditions"
  },
@@ -999,9 +999,9 @@
   "question": "Starting from s = 0 and running for i in range(1, 4 + 1): s += i * i, what is the final value of s?",
   "options": [
    "10",
-   "16",
+   "14",
    "30",
-   "14"
+   "16"
   ],
   "answer_index": 2,
   "explanation": "The loop adds the square of every number from 1 to 4.",
@@ -1014,8 +1014,8 @@
   "difficulty": "medium",
   "question": "A running total s starts at 0 and adds i * i for i in range(1, 6 + 1). What is s at the end?",
   "options": [
-   "101",
    "21",
+   "101",
    "91",
    "182"
   ],
@@ -1031,11 +1031,11 @@
   "question": "Starting from i = 0, how many times does the body of while i < 5: i += 2 run?",
   "options": [
    "4",
-   "13",
    "3",
-   "5"
+   "5",
+   "13"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The counter grows by two each turn until it reaches 5.",
   "topic_tag": "while loops"
  },
@@ -1047,11 +1047,11 @@
   "question": "With i starting at 0 and the loop while i < 7: i += 2, how many iterations happen?",
   "options": [
    "14",
-   "4",
    "6",
-   "7"
+   "7",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The counter grows by two each turn until it reaches 7.",
   "topic_tag": "while loops"
  },
@@ -1063,11 +1063,11 @@
   "question": "Running for i in range(3): if i % 2 == 0: print(i, end=' '), what is printed?",
   "options": [
    "1 2",
-   "0 1 2",
+   "0 2",
    "1",
-   "0 2"
+   "0 1 2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Only the even values of the counter reach the print statement.",
   "topic_tag": "conditions in loops"
  },
@@ -1078,10 +1078,10 @@
   "difficulty": "medium",
   "question": "The loop for i in range(5) prints i only when i % 2 == 0, separated by spaces. What output appears?",
   "options": [
-   "0 1 2 3 4",
+   "1 3",
    "1 2 3 4",
    "0 2 4",
-   "1 3"
+   "0 1 2 3 4"
   ],
   "answer_index": 2,
   "explanation": "Only the even values of the counter reach the print statement.",
@@ -1094,12 +1094,12 @@
   "difficulty": "medium",
   "question": "Starting from s = 1 and running for i in range(1, 4 + 1): s *= i, what is the final value of s?",
   "options": [
-   "10",
    "16",
-   "48",
-   "24"
+   "10",
+   "24",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The loop multiplies the running product by each number up to 4.",
   "topic_tag": "for loops"
  },
@@ -1111,9 +1111,9 @@
   "question": "A product s starts at 1 and multiplies by each i in range(1, 5 + 1). What is s?",
   "options": [
    "120",
-   "180",
+   "130",
    "240",
-   "130"
+   "180"
   ],
   "answer_index": 0,
   "explanation": "The loop multiplies the running product by each number up to 5.",
@@ -1127,8 +1127,8 @@
   "question": "Starting from n = 10, how many times does the body of while n > 1: n = n // 2 run?",
   "options": [
    "9",
-   "5",
    "13",
+   "5",
    "3"
   ],
   "answer_index": 3,
@@ -1142,8 +1142,8 @@
   "difficulty": "medium",
   "question": "Starting from n = 15, how many iterations does while n > 1: n = n // 2 perform?",
   "options": [
-   "7",
    "14",
+   "7",
    "13",
    "3"
   ],
@@ -1158,10 +1158,10 @@
   "difficulty": "medium",
   "question": "In the loop for i in range(10): if i == 3: break, how many times does the body run before the loop ends?",
   "options": [
-   "10",
+   "13",
    "3",
-   "4",
-   "13"
+   "10",
+   "4"
   ],
   "answer_index": 1,
   "explanation": "The loop stops on the turn where the counter reaches the chosen value, so that turn counts.",
@@ -1175,11 +1175,11 @@
   "question": "The loop for i in range(8) stops with break when i == 5. How many iterations run before it stops?",
   "options": [
    "0",
+   "10",
    "5",
-   "15",
-   "10"
+   "15"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The loop stops on the turn where the counter reaches the chosen value, so that turn counts.",
   "topic_tag": "break statement"
  },
@@ -1190,12 +1190,12 @@
   "difficulty": "medium",
   "question": "In the loop for i in range(0, 9): if i % 3 == 0: continue, how many values are printed?",
   "options": [
-   "6",
-   "12",
    "16",
-   "9"
+   "6",
+   "9",
+   "12"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The continue statement skips the multiples of three, so only the rest are printed.",
   "topic_tag": "continue statement"
  },
@@ -1208,10 +1208,10 @@
   "options": [
    "12",
    "9",
-   "16",
-   "6"
+   "6",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The continue statement skips the multiples of three, so only the rest are printed.",
   "topic_tag": "continue statement"
  },
@@ -1222,12 +1222,12 @@
   "difficulty": "hard",
   "question": "The loops for i in range(4) and for j in range(4) run, and the inner body ends with if j == 1: break. How many inner body executions happen?",
   "options": [
-   "12",
    "10",
-   "16",
-   "8"
+   "8",
+   "12",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each outer turn stops the inner loop after the break index, so the count is the outer size times that many turns.",
   "topic_tag": "loop tracing"
  },
@@ -1255,11 +1255,11 @@
   "question": "The code i = -3; do count++; while (i < 0) is run. How many times does count rise?",
   "options": [
    "0",
+   "2",
    "1",
-   "11",
-   "2"
+   "11"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A do-while tests after the body, so the body always runs at least once.",
   "topic_tag": "do while"
  },
@@ -1270,12 +1270,12 @@
   "difficulty": "hard",
   "question": "With i = -1, how many body executions does do count++; while (i < 0) make?",
   "options": [
+   "11",
    "1",
    "2",
-   "0",
-   "11"
+   "0"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A do-while tests after the body, so the body always runs at least once.",
   "topic_tag": "do while"
  },
@@ -1286,10 +1286,10 @@
   "difficulty": "hard",
   "question": "The code i = 0; do count++; while (i < 0) is run. How many times does count rise?",
   "options": [
-   "2",
+   "11",
    "1",
    "0",
-   "11"
+   "2"
   ],
   "answer_index": 1,
   "explanation": "A do-while tests after the body, so the body always runs at least once.",
@@ -1302,12 +1302,12 @@
   "difficulty": "hard",
   "question": "With i = 5, how many body executions does do count++; while (i < 0) make?",
   "options": [
-   "11",
    "1",
+   "2",
    "0",
-   "2"
+   "11"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A do-while tests after the body, so the body always runs at least once.",
   "topic_tag": "do while"
  },
@@ -1318,12 +1318,12 @@
   "difficulty": "hard",
   "question": "A counter starts at 0 and the loop while i != 9: i += 3 runs. How many iterations happen?",
   "options": [
-   "4",
-   "13",
+   "3",
    "9",
-   "3"
+   "13",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Stepping by k reaches n only when k divides n, otherwise the counter jumps past it and the loop never ends.",
   "topic_tag": "loop termination"
  },
@@ -1335,8 +1335,8 @@
   "question": "With i starting at 0 and stepping by 5 while i != 10, how many iterations does the loop make?",
   "options": [
    "12",
-   "3",
    "10",
+   "3",
    "2"
   ],
   "answer_index": 3,
@@ -1367,9 +1367,9 @@
   "question": "How many iterations does for i in range(0, 7, 1) perform?",
   "options": [
    "7",
-   "17",
    "14",
-   "8"
+   "8",
+   "17"
   ],
   "answer_index": 0,
   "explanation": "range counts up from the start while it is below the stop value.",
@@ -1382,12 +1382,12 @@
   "difficulty": "easy",
   "question": "What is the value of the sum of the numbers in range(10)?",
   "options": [
+   "10",
    "45",
    "55",
-   "100",
-   "10"
+   "100"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The numbers run from 0 up to 10 minus one, so the total is n(n-1)/2.",
   "topic_tag": "for loops"
  },
@@ -1398,12 +1398,12 @@
   "difficulty": "easy",
   "question": "Adding every number produced by range(4) gives what total?",
   "options": [
-   "12",
    "6",
+   "12",
    "10",
    "16"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The numbers run from 0 up to 4 minus one, so the total is n(n-1)/2.",
   "topic_tag": "for loops"
  },
@@ -1414,12 +1414,12 @@
   "difficulty": "easy",
   "question": "What is the value of the sum of the numbers in range(1, 4 + 1)?",
   "options": [
-   "11",
-   "10",
+   "20",
    "16",
-   "20"
+   "11",
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The sum from 1 to 4 is n(n+1)/2.",
   "topic_tag": "for loops"
  },
@@ -1430,12 +1430,12 @@
   "difficulty": "easy",
   "question": "What does the condition 4 > 4 and 4 < 10 evaluate to?",
   "options": [
-   "1",
    "0",
    "False",
-   "True"
+   "True",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Both parts of an and must be true for the whole condition to be true.",
   "topic_tag": "conditions"
  },
@@ -1446,12 +1446,12 @@
   "difficulty": "easy",
   "question": "In the nested loops for i in range(5) and for j in range(5), how many times does the inner body run?",
   "options": [
-   "50",
-   "20",
    "10",
-   "25"
+   "5",
+   "25",
+   "20"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The inner loop runs 5 times for each of the 5 outer turns.",
   "topic_tag": "nested loops"
  },
@@ -1462,12 +1462,12 @@
   "difficulty": "easy",
   "question": "What does 15 % 2 == 0 evaluate to?",
   "options": [
-   "False",
-   "True",
+   "1",
    "0",
-   "1"
+   "True",
+   "False"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A number is even when the remainder on division by two is zero.",
   "topic_tag": "conditions"
  },
@@ -1478,12 +1478,12 @@
   "difficulty": "medium",
   "question": "Starting from s = 0 and running for i in range(1, 10 + 1): s += i * i, what is the final value of s?",
   "options": [
+   "285",
+   "1",
    "385",
-   "100",
-   "770",
-   "285"
+   "100"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The loop adds the square of every number from 1 to 10.",
   "topic_tag": "for loops"
  },
@@ -1494,12 +1494,12 @@
   "difficulty": "medium",
   "question": "Starting from i = 0, how many times does the body of while i < 9: i += 2 run?",
   "options": [
-   "5",
-   "0",
    "10",
-   "15"
+   "0",
+   "15",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The counter grows by two each turn until it reaches 9.",
   "topic_tag": "while loops"
  },
@@ -1510,12 +1510,12 @@
   "difficulty": "medium",
   "question": "Running for i in range(6): if i % 2 == 0: print(i, end=' '), what is printed?",
   "options": [
+   "0 1 2 3 4 5",
    "0 2 4",
-   "1 2 3 4 5",
    "1 3 5",
-   "0 1 2 3 4 5"
+   "1 2 3 4 5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Only the even values of the counter reach the print statement.",
   "topic_tag": "conditions in loops"
  },
@@ -1526,12 +1526,12 @@
   "difficulty": "medium",
   "question": "Starting from s = 1 and running for i in range(1, 6 + 1): s *= i, what is the final value of s?",
   "options": [
-   "1440",
    "120",
-   "720",
-   "1080"
+   "1440",
+   "1080",
+   "720"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The loop multiplies the running product by each number up to 6.",
   "topic_tag": "for loops"
  },
@@ -1542,12 +1542,12 @@
   "difficulty": "medium",
   "question": "Starting from n = 20, how many times does the body of while n > 1: n = n // 2 run?",
   "options": [
-   "19",
    "4",
+   "10",
    "14",
-   "10"
+   "19"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Halving the number each turn needs one step per binary digit after the first.",
   "topic_tag": "while loops"
  },
@@ -1558,12 +1558,12 @@
   "difficulty": "medium",
   "question": "In the loop for i in range(6): if i == 2: break, how many times does the body run before the loop ends?",
   "options": [
+   "12",
    "2",
    "3",
-   "12",
    "6"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The loop stops on the turn where the counter reaches the chosen value, so that turn counts.",
   "topic_tag": "break statement"
  },
@@ -1574,12 +1574,12 @@
   "difficulty": "hard",
   "question": "The loops for i in range(6) and for j in range(6) run, and the inner body ends with if j == 0: break. How many inner body executions happen?",
   "options": [
-   "16",
-   "36",
+   "6",
    "12",
-   "6"
+   "16",
+   "36"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each outer turn stops the inner loop after the break index, so the count is the outer size times that many turns.",
   "topic_tag": "loop tracing"
  },
@@ -1590,12 +1590,12 @@
   "difficulty": "hard",
   "question": "An inner loop over range(6) breaks at j == 5 on every outer turn, and the outer loop runs range(6) times. What is the total inner count?",
   "options": [
-   "36",
    "72",
+   "18",
    "46",
-   "18"
+   "36"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each outer turn stops the inner loop after the break index, so the count is the outer size times that many turns.",
   "topic_tag": "loop tracing"
  },
@@ -1606,12 +1606,12 @@
   "difficulty": "easy",
   "question": "def f(x): return x * 2 + 1. What does f(3) return?",
   "options": [
+   "14",
    "6",
    "17",
-   "7",
-   "14"
+   "7"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The argument is doubled first and one is added afterwards.",
   "topic_tag": "function calls"
  },
@@ -1623,9 +1623,9 @@
   "question": "A function is defined as def f(x): return x * 2 + 1. What value comes back from f(5)?",
   "options": [
    "11",
-   "12",
    "10",
-   "22"
+   "22",
+   "12"
   ],
   "answer_index": 0,
   "explanation": "The argument is doubled first and one is added afterwards.",
@@ -1638,12 +1638,12 @@
   "difficulty": "easy",
   "question": "def fact(n): return 1 if n <= 1 else n * fact(n - 1). What does fact(4) return?",
   "options": [
+   "12",
    "24",
    "16",
-   "12",
-   "48"
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The function multiplies every number from one up to its argument.",
   "topic_tag": "recursion"
  },
@@ -1654,12 +1654,12 @@
   "difficulty": "easy",
   "question": "With def fact(n): return 1 if n <= 1 else n * fact(n - 1), what is fact(5)?",
   "options": [
-   "120",
    "180",
    "240",
+   "120",
    "130"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The function multiplies every number from one up to its argument.",
   "topic_tag": "recursion"
  },
@@ -1670,12 +1670,12 @@
   "difficulty": "easy",
   "question": "def add(a, b=2): return a + b. What does the call add(3) return?",
   "options": [
-   "5",
-   "0",
    "15",
-   "10"
+   "10",
+   "5",
+   "0"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The second parameter takes its default value when the call leaves it out.",
   "topic_tag": "default arguments"
  },
@@ -1686,12 +1686,12 @@
   "difficulty": "easy",
   "question": "def add(a, b=2): return a + b. What value does add(10) produce?",
   "options": [
+   "11",
    "12",
-   "20",
    "10",
-   "11"
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The second parameter takes its default value when the call leaves it out.",
   "topic_tag": "default arguments"
  },
@@ -1702,12 +1702,12 @@
   "difficulty": "easy",
   "question": "x = 100. def f(): x = 5; return x. What does f() return?",
   "options": [
-   "5",
-   "0",
    "15",
-   "10"
+   "0",
+   "10",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The assignment inside the function creates a local name, and that local value is returned.",
   "topic_tag": "scope"
  },
@@ -1718,12 +1718,12 @@
   "difficulty": "easy",
   "question": "x = 100 outside, and def f(): x = 7; return x. What does f() give?",
   "options": [
+   "14",
    "7",
    "17",
-   "100",
-   "14"
+   "100"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The assignment inside the function creates a local name, and that local value is returned.",
   "topic_tag": "scope"
  },
@@ -1734,12 +1734,12 @@
   "difficulty": "easy",
   "question": "def f(n): print(n * 2). What does the call f(3) return?",
   "options": [
-   "None",
    "6",
-   "3",
-   "0"
+   "None",
+   "0",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "A function without a return statement hands back None, whatever it prints.",
   "topic_tag": "return values"
  },
@@ -1750,12 +1750,12 @@
   "difficulty": "easy",
   "question": "def f(n): print(n * 2) has no return statement. What does f(4) evaluate to?",
   "options": [
-   "4",
    "None",
    "8",
-   "0"
+   "0",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "A function without a return statement hands back None, whatever it prints.",
   "topic_tag": "return values"
  },
@@ -1766,12 +1766,12 @@
   "difficulty": "easy",
   "question": "def f(n): return n ** 2. How many arguments does a call f(2) pass?",
   "options": [
+   "0",
    "11",
    "1",
-   "2",
-   "0"
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The definition takes one parameter, so the call supplies exactly one argument.",
   "topic_tag": "function arguments"
  },
@@ -1782,12 +1782,12 @@
   "difficulty": "easy",
   "question": "The call f(3) is made to def f(n): return n ** 2. How many arguments are passed?",
   "options": [
-   "11",
    "1",
-   "0",
-   "3"
+   "3",
+   "11",
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The definition takes one parameter, so the call supplies exactly one argument.",
   "topic_tag": "function arguments"
  },
@@ -1798,12 +1798,12 @@
   "difficulty": "easy",
   "question": "def f(x): return x // 2. What does f(9) return?",
   "options": [
-   "4",
-   "14",
    "1",
-   "7"
+   "7",
+   "14",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Floor division throws away the remainder before the value comes back.",
   "topic_tag": "function calls"
  },
@@ -1814,12 +1814,12 @@
   "difficulty": "easy",
   "question": "def f(x): return x // 2 is called with 7. What is the result?",
   "options": [
-   "1",
    "5",
    "3",
+   "1",
    "13"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Floor division throws away the remainder before the value comes back.",
   "topic_tag": "function calls"
  },
@@ -1830,12 +1830,12 @@
   "difficulty": "medium",
   "question": "def f(n): return 0 if n == 0 else 1 + f(n - 1). What does f(5) return?",
   "options": [
-   "15",
-   "5",
+   "0",
    "10",
-   "0"
+   "15",
+   "5"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Each call adds one and drops the argument by one until it reaches zero.",
   "topic_tag": "recursion"
  },
@@ -1846,12 +1846,12 @@
   "difficulty": "medium",
   "question": "def f(n): return 0 if n == 0 else 1 + f(n - 1). What is f(7)?",
   "options": [
+   "8",
    "14",
    "7",
-   "8",
    "17"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Each call adds one and drops the argument by one until it reaches zero.",
   "topic_tag": "recursion"
  },
@@ -1862,12 +1862,12 @@
   "difficulty": "medium",
   "question": "def g(n): return n if n < 2 else g(n - 1) + g(n - 2). What does g(6) return?",
   "options": [
-   "8",
-   "13",
    "12",
-   "36"
+   "36",
+   "13",
+   "8"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The definition builds the Fibonacci sequence, where each value is the sum of the previous two.",
   "topic_tag": "recursion"
  },
@@ -1878,12 +1878,12 @@
   "difficulty": "medium",
   "question": "def g(n): return n if n < 2 else g(n - 1) + g(n - 2). What is g(8)?",
   "options": [
-   "16",
-   "64",
+   "21",
    "34",
-   "21"
+   "16",
+   "64"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The definition builds the Fibonacci sequence, where each value is the sum of the previous two.",
   "topic_tag": "recursion"
  },
@@ -1895,11 +1895,11 @@
   "question": "def f(*args): return sum(args). What does f(1, 2, 3) return?",
   "options": [
    "12",
-   "6",
    "3",
-   "16"
+   "16",
+   "6"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The star collects every argument into a tuple, and the function adds them all.",
   "topic_tag": "variable arguments"
  },
@@ -1910,12 +1910,12 @@
   "difficulty": "medium",
   "question": "def f(*args): return sum(args) is called as f(2, 3, 4). What does it return?",
   "options": [
-   "18",
-   "24",
+   "9",
    "10",
-   "9"
+   "18",
+   "24"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The star collects every argument into a tuple, and the function adds them all.",
   "topic_tag": "variable arguments"
  },
@@ -1926,12 +1926,12 @@
   "difficulty": "medium",
   "question": "f = lambda x: x ** 2 - 1. What does f(3) return?",
   "options": [
-   "16",
    "8",
-   "10",
-   "12"
+   "16",
+   "12",
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The lambda squares its argument and then subtracts one.",
   "topic_tag": "lambda functions"
  },
@@ -1942,8 +1942,8 @@
   "difficulty": "medium",
   "question": "f = lambda x: x ** 2 - 1. What is f(4)?",
   "options": [
-   "30",
    "16",
+   "30",
    "17",
    "15"
   ],
@@ -1958,12 +1958,12 @@
   "difficulty": "medium",
   "question": "def f(n): return 1 if n <= 1 else n * f(n - 2). What does f(5) return?",
   "options": [
-   "30",
    "15",
-   "20",
-   "120"
+   "120",
+   "30",
+   "20"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The recursion steps down by two, so it multiplies every second number.",
   "topic_tag": "recursion"
  },
@@ -1974,12 +1974,12 @@
   "difficulty": "medium",
   "question": "def f(n): return 1 if n <= 1 else n * f(n - 2). What is f(6)?",
   "options": [
-   "720",
-   "30",
    "15",
-   "48"
+   "48",
+   "1",
+   "30"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The recursion steps down by two, so it multiplies every second number.",
   "topic_tag": "recursion"
  },
@@ -1990,12 +1990,12 @@
   "difficulty": "medium",
   "question": "def f(x, y): return x * y + x. What does f(2, 3) return?",
   "options": [
-   "12",
-   "16",
    "10",
-   "8"
+   "8",
+   "16",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The product is formed first, then the first argument is added.",
   "topic_tag": "function calls"
  },
@@ -2006,12 +2006,12 @@
   "difficulty": "medium",
   "question": "def f(x, y): return x * y + x is called as f(4, 2). What comes back?",
   "options": [
+   "13",
    "11",
    "24",
-   "12",
-   "13"
+   "12"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The product is formed first, then the first argument is added.",
   "topic_tag": "function calls"
  },
@@ -2022,9 +2022,9 @@
   "difficulty": "medium",
   "question": "def f(n): return n if n < 10 else f(n - 10). What does f(27) return?",
   "options": [
+   "2",
    "17",
    "14",
-   "2",
    "7"
   ],
   "answer_index": 3,
@@ -2070,12 +2070,12 @@
   "difficulty": "hard",
   "question": "The function f(n) makes two recursive calls unless n is 0. How many f calls does f(2) trigger?",
   "options": [
+   "17",
    "14",
    "7",
-   "4",
-   "17"
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Each level doubles the number of calls and the tree has n plus one levels.",
   "topic_tag": "recursion tree"
  },
@@ -2086,12 +2086,12 @@
   "difficulty": "hard",
   "question": "def f(x, acc=[]): acc.append(x); return len(acc). After 2 separate calls, what does the last call return?",
   "options": [
-   "12",
    "2",
+   "3",
    "1",
-   "3"
+   "12"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The default list is built once at definition time, so every call appends to the same object.",
   "topic_tag": "default argument"
  },
@@ -2102,12 +2102,12 @@
   "difficulty": "hard",
   "question": "Because the default list is created once, what does the 3 th call of def f(x, acc=[]): acc.append(x); return len(acc) return?",
   "options": [
-   "13",
-   "2",
+   "1",
    "3",
-   "1"
+   "2",
+   "13"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The default list is built once at definition time, so every call appends to the same object.",
   "topic_tag": "default argument"
  },
@@ -2118,12 +2118,12 @@
   "difficulty": "hard",
   "question": "def f(n): return 1 if n == 0 else 1 + f(n - 1). How many stack frames are active at the deepest point of f(3)?",
   "options": [
+   "2",
    "3",
-   "14",
-   "4",
-   "2"
+   "1",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "One frame is added per decrement plus the frame that handles the base case.",
   "topic_tag": "call stack"
  },
@@ -2150,12 +2150,12 @@
   "difficulty": "easy",
   "question": "def f(x): return x * 2 + 1. What does f(10) return?",
   "options": [
-   "42",
+   "21",
    "11",
-   "10.5",
-   "21"
+   "2",
+   "10.5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The argument is doubled first and one is added afterwards.",
   "topic_tag": "function calls"
  },
@@ -2166,8 +2166,8 @@
   "difficulty": "easy",
   "question": "def fact(n): return 1 if n <= 1 else n * fact(n - 1). What does fact(6) return?",
   "options": [
+   "1",
    "360",
-   "1440",
    "120",
    "720"
   ],
@@ -2182,12 +2182,12 @@
   "difficulty": "easy",
   "question": "def add(a, b=2): return a + b. What does the call add(0) return?",
   "options": [
-   "12",
-   "4",
    "1",
-   "2"
+   "2",
+   "12",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The second parameter takes its default value when the call leaves it out.",
   "topic_tag": "default arguments"
  },
@@ -2214,12 +2214,12 @@
   "difficulty": "easy",
   "question": "def f(n): print(n * 2). What does the call f(5) return?",
   "options": [
-   "0",
    "5",
-   "None",
-   "10"
+   "10",
+   "0",
+   "None"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "A function without a return statement hands back None, whatever it prints.",
   "topic_tag": "return values"
  },
@@ -2230,9 +2230,9 @@
   "difficulty": "easy",
   "question": "def f(n): return n ** 2. How many arguments does a call f(4) pass?",
   "options": [
-   "2",
    "4",
    "0",
+   "2",
    "1"
   ],
   "answer_index": 3,
@@ -2246,10 +2246,10 @@
   "difficulty": "medium",
   "question": "def f(n): return 0 if n == 0 else 1 + f(n - 1). What does f(9) return?",
   "options": [
-   "10",
-   "9",
    "18",
-   "11"
+   "9",
+   "11",
+   "10"
   ],
   "answer_index": 1,
   "explanation": "Each call adds one and drops the argument by one until it reaches zero.",
@@ -2263,11 +2263,11 @@
   "question": "def g(n): return n if n < 2 else g(n - 1) + g(n - 2). What does g(10) return?",
   "options": [
    "20",
+   "55",
    "100",
-   "89",
-   "55"
+   "89"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The definition builds the Fibonacci sequence, where each value is the sum of the previous two.",
   "topic_tag": "recursion"
  },
@@ -2279,11 +2279,11 @@
   "question": "def f(*args): return sum(args). What does f(5, 1, 2) return?",
   "options": [
    "12",
+   "16",
    "8",
-   "10",
-   "16"
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The star collects every argument into a tuple, and the function adds them all.",
   "topic_tag": "variable arguments"
  },
@@ -2297,7 +2297,7 @@
    "12",
    "16",
    "24",
-   "48"
+   "2"
   ],
   "answer_index": 2,
   "explanation": "The lambda squares its argument and then subtracts one.",
@@ -2310,12 +2310,12 @@
   "difficulty": "medium",
   "question": "def f(n): return 1 if n <= 1 else n * f(n - 2). What does f(7) return?",
   "options": [
+   "105",
    "210",
-   "115",
    "48",
-   "105"
+   "115"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The recursion steps down by two, so it multiplies every second number.",
   "topic_tag": "recursion"
  },
@@ -2328,10 +2328,10 @@
   "options": [
    "19",
    "36",
-   "18",
-   "15"
+   "15",
+   "18"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The product is formed first, then the first argument is added.",
   "topic_tag": "function calls"
  },
@@ -2342,12 +2342,12 @@
   "difficulty": "hard",
   "question": "def f(n): return 1 if n == 0 else f(n - 1) + f(n - 1). How many calls of f happen in total while computing f(3)?",
   "options": [
-   "14",
-   "16",
+   "30",
    "15",
-   "30"
+   "16",
+   "14"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each level doubles the number of calls and the tree has n plus one levels.",
   "topic_tag": "recursion tree"
  },
@@ -2358,12 +2358,12 @@
   "difficulty": "hard",
   "question": "The function f(n) makes two recursive calls unless n is 0. How many f calls does f(4) trigger?",
   "options": [
-   "62",
-   "16",
+   "31",
    "15.5",
-   "31"
+   "4",
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each level doubles the number of calls and the tree has n plus one levels.",
   "topic_tag": "recursion tree"
  },
@@ -2376,10 +2376,10 @@
   "options": [
    "3",
    "1",
-   "4",
-   "14"
+   "2",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The default list is built once at definition time, so every call appends to the same object.",
   "topic_tag": "default argument"
  },
@@ -2599,7 +2599,7 @@
   "question": "a = [1, 2, 3]. After a.append(1), what is len(a)?",
   "options": [
    "3",
-   "14",
+   "2",
    "4",
    "1"
   ],
@@ -2616,7 +2616,7 @@
   "options": [
    "4",
    "2",
-   "14",
+   "1",
    "3"
   ],
   "answer_index": 0,
@@ -3207,11 +3207,11 @@
   "question": "int a = 5; int *p = &a; *p = 8. What is the value of a now?",
   "options": [
    "16",
-   "10",
    "8",
-   "13"
+   "13",
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Writing through the pointer changes the variable it points at.",
   "topic_tag": "dereferencing"
  },
@@ -3222,8 +3222,8 @@
   "difficulty": "easy",
   "question": "int a = 2; int *p = &a; then *p = 9. What does a hold?",
   "options": [
-   "11",
    "18",
+   "11",
    "9",
    "10"
   ],
@@ -3238,12 +3238,12 @@
   "difficulty": "easy",
   "question": "int x = 5. What is the value of *(&x)?",
   "options": [
+   "5",
    "10",
    "15",
-   "5",
    "0"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Taking the address and then dereferencing it returns the same object.",
   "topic_tag": "address operator"
  },
@@ -3254,12 +3254,12 @@
   "difficulty": "easy",
   "question": "int x = 11. The expression *(&x) evaluates to what?",
   "options": [
-   "22",
-   "10",
    "11",
+   "10",
+   "22",
    "12"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Taking the address and then dereferencing it returns the same object.",
   "topic_tag": "address operator"
  },
@@ -3271,11 +3271,11 @@
   "question": "int a[5] = {1, 2, 3, 4, 5}; int *p = a. Which element does p + 0 point at?",
   "options": [
    "0",
-   "11",
    "1",
-   "2"
+   "2",
+   "11"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Pointer arithmetic moves in whole elements, so p + i is a[i], the (i+1)th element.",
   "topic_tag": "pointer arithmetic"
  },
@@ -3286,12 +3286,12 @@
   "difficulty": "easy",
   "question": "With int a[5] = {1, 2, 3, 4, 5} and int *p = a, which element does the pointer p + 2 address?",
   "options": [
-   "3",
    "2",
-   "13",
-   "4"
+   "3",
+   "4",
+   "13"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Pointer arithmetic moves in whole elements, so p + i is a[i], the (i+1)th element.",
   "topic_tag": "pointer arithmetic"
  },
@@ -3303,8 +3303,8 @@
   "question": "int a = 10; int &r = a; r = 20. What is the value of a?",
   "options": [
    "20",
-   "10",
    "30",
+   "10",
    "40"
   ],
   "answer_index": 0,
@@ -3334,12 +3334,12 @@
   "difficulty": "easy",
   "question": "On a 64-bit system, how many bytes does the pointer variable int *p occupy?",
   "options": [
-   "10",
+   "12",
    "16",
-   "8",
-   "12"
+   "10",
+   "8"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Every pointer holds one machine address, which is eight bytes on a 64-bit build.",
   "topic_tag": "pointer size"
  },
@@ -3350,12 +3350,12 @@
   "difficulty": "easy",
   "question": "The pointer variable int *p on a 64-bit machine occupies how many bytes?",
   "options": [
-   "16",
-   "8",
+   "10",
    "12",
-   "10"
+   "8",
+   "16"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Every pointer holds one machine address, which is eight bytes on a 64-bit build.",
   "topic_tag": "pointer size"
  },
@@ -3366,12 +3366,12 @@
   "difficulty": "easy",
   "question": "int a = 3; int *p = nullptr; p = &a. How many variables can be changed through p?",
   "options": [
+   "3",
    "11",
    "1",
-   "0",
-   "3"
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The pointer holds the address of a single variable, so it reaches exactly that one.",
   "topic_tag": "pointers"
  },
@@ -3382,12 +3382,12 @@
   "difficulty": "easy",
   "question": "int a = 6; int *p = nullptr; p = &a. How many variables does p give access to?",
   "options": [
-   "1",
-   "6",
    "0",
-   "11"
+   "1",
+   "11",
+   "6"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The pointer holds the address of a single variable, so it reaches exactly that one.",
   "topic_tag": "pointers"
  },
@@ -3398,12 +3398,12 @@
   "difficulty": "easy",
   "question": "An array is declared as int a[3]. How many int elements does it hold?",
   "options": [
-   "3",
-   "12",
+   "2",
    "13",
-   "2"
+   "12",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The number in the brackets is the element count, and the last valid index is one less.",
   "topic_tag": "arrays"
  },
@@ -3414,12 +3414,12 @@
   "difficulty": "easy",
   "question": "int a[4] holds how many int elements?",
   "options": [
-   "16",
    "14",
-   "3",
-   "4"
+   "16",
+   "4",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The number in the brackets is the element count, and the last valid index is one less.",
   "topic_tag": "arrays"
  },
@@ -3430,12 +3430,12 @@
   "difficulty": "medium",
   "question": "void swap(int *x, int *y) { int t = *x; *x = *y; *y = t; } is called as swap(&a, &b) with a = 3 and b = 7. What is a after the call?",
   "options": [
-   "7",
    "14",
-   "10",
-   "17"
+   "7",
+   "17",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Passing addresses lets the function exchange the values held in the caller's variables.",
   "topic_tag": "pointers"
  },
@@ -3447,8 +3447,8 @@
   "question": "void swap(int *x, int *y) { int t = *x; *x = *y; *y = t; } runs as swap(&a, &b) with a = 5 and b = 2. What does a hold afterwards?",
   "options": [
    "5",
-   "7",
    "12",
+   "7",
    "2"
   ],
   "answer_index": 3,
@@ -3462,12 +3462,12 @@
   "difficulty": "medium",
   "question": "int x = 5; int *p = &x; int **q = &p; **q = 9. What is x now?",
   "options": [
-   "18",
    "10",
-   "14",
-   "9"
+   "9",
+   "18",
+   "14"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Two dereferences reach the int, so the assignment writes through both levels.",
   "topic_tag": "double pointers"
  },
@@ -3478,12 +3478,12 @@
   "difficulty": "medium",
   "question": "The chain int x = 2; int *p = &x; int **q = &p; then receives **q = 3. What does x hold afterwards?",
   "options": [
-   "5",
-   "2",
    "3",
-   "13"
+   "5",
+   "13",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Two dereferences reach the int, so the assignment writes through both levels.",
   "topic_tag": "double pointers"
  },
@@ -3494,12 +3494,12 @@
   "difficulty": "medium",
   "question": "int a[3] = {10, 20, 30}; int *p = a; int v = *(p + 0); What is v?",
   "options": [
-   "10",
-   "12",
    "11",
-   "20"
+   "12",
+   "20",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Adding i to the pointer lands on the element at that index.",
   "topic_tag": "pointer arithmetic"
  },
@@ -3510,12 +3510,12 @@
   "difficulty": "medium",
   "question": "int a[3] = {10, 20, 30}; int *p = a; int v = *(p + 1). What is v?",
   "options": [
-   "20",
-   "10",
    "30",
-   "40"
+   "40",
+   "10",
+   "20"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Adding i to the pointer lands on the element at that index.",
   "topic_tag": "pointer arithmetic"
  },
@@ -3526,12 +3526,12 @@
   "difficulty": "medium",
   "question": "int a[4] = {1, 2, 3, 4}; int *p = a; p += 1; How far has p moved in bytes?",
   "options": [
-   "14",
    "8",
-   "1",
-   "4"
+   "14",
+   "4",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Advancing an int pointer by k moves k ints, and an int takes four bytes.",
   "topic_tag": "pointer arithmetic"
  },
@@ -3542,10 +3542,10 @@
   "difficulty": "medium",
   "question": "int a[4] = {1, 2, 3, 4}; int *p = a; p += 2. How many bytes does p advance?",
   "options": [
-   "10",
+   "12",
    "8",
-   "16",
-   "12"
+   "10",
+   "16"
   ],
   "answer_index": 1,
   "explanation": "Advancing an int pointer by k moves k ints, and an int takes four bytes.",
@@ -3558,12 +3558,12 @@
   "difficulty": "medium",
   "question": "void f(int a[]) { /* body */ } is called with an array of 4 ints. How many bytes does sizeof(a) report inside f?",
   "options": [
-   "12",
    "8",
-   "16",
-   "10"
+   "10",
+   "12",
+   "16"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "An array parameter decays to a pointer, so sizeof reports the pointer size.",
   "topic_tag": "array decay"
  },
@@ -3574,10 +3574,10 @@
   "difficulty": "medium",
   "question": "void f(int a[]) { } receives an array of 6 ints. Inside f, sizeof(a) reports how many bytes?",
   "options": [
-   "24",
+   "10",
    "8",
    "16",
-   "10"
+   "24"
   ],
   "answer_index": 1,
   "explanation": "An array parameter decays to a pointer, so sizeof reports the pointer size.",
@@ -3590,10 +3590,10 @@
   "difficulty": "medium",
   "question": "int a = 3; const int *p = &a; What happens when the program executes *p = 10?",
   "options": [
-   "a becomes 0",
+   "nothing changes",
    "a becomes 10",
    "compile error",
-   "nothing changes"
+   "a becomes 0"
   ],
   "answer_index": 2,
   "explanation": "A pointer to const data cannot be used to write, so the compiler rejects it.",
@@ -3606,12 +3606,12 @@
   "difficulty": "medium",
   "question": "int a = 5; const int *p = &a; the code runs *p = 10. What is the outcome?",
   "options": [
-   "nothing changes",
+   "compile error",
    "a becomes 0",
    "a becomes 10",
-   "compile error"
+   "nothing changes"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "A pointer to const data cannot be used to write, so the compiler rejects it.",
   "topic_tag": "const pointers"
  },
@@ -3622,12 +3622,12 @@
   "difficulty": "medium",
   "question": "int a[3] = {1, 2, 3}; int *p = &a[2]; *p = 3. What is a[2] now?",
   "options": [
-   "6",
-   "13",
    "3",
-   "1"
+   "1",
+   "13",
+   "6"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "The pointer holds the address of the last element, so writing through it replaces that value.",
   "topic_tag": "pointers"
  },
@@ -3638,12 +3638,12 @@
   "difficulty": "medium",
   "question": "int a[3] = {1, 2, 3}; int *p = &a[2]; *p = 5. What does a[2] hold?",
   "options": [
-   "5",
-   "15",
+   "0",
    "10",
-   "0"
+   "15",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The pointer holds the address of the last element, so writing through it replaces that value.",
   "topic_tag": "pointers"
  },
@@ -3654,10 +3654,10 @@
   "difficulty": "hard",
   "question": "int a[3] = {5, 6, 7}; int *p = a; int **q = &p; q[0] += 1; the code then reads *p. Which element of a is read?",
   "options": [
-   "the address of p",
+   "a[0]",
    "a[1]",
    "a[2]",
-   "a[0]"
+   "the address of p"
   ],
   "answer_index": 1,
   "explanation": "q[0] is p itself, so the increment moves p one element forward.",
@@ -3671,11 +3671,11 @@
   "question": "After int a[3] = {5, 6, 7}; int *p = a; int **q = &p; q[0] += 1, which slot does *p address?",
   "options": [
    "a[2]",
-   "a[1]",
+   "the address of p",
    "a[0]",
-   "the address of p"
+   "a[1]"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "q[0] is p itself, so the increment moves p one element forward.",
   "topic_tag": "double pointers"
  },
@@ -3688,10 +3688,10 @@
   "options": [
    "0",
    "10",
-   "18",
-   "9"
+   "9",
+   "18"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The pointer addresses the field itself, so the write lands in that field.",
   "topic_tag": "pointer to field"
  },
@@ -3702,12 +3702,12 @@
   "difficulty": "hard",
   "question": "Writing 14 through a pointer that holds the address of the y field sets y to what?",
   "options": [
+   "0",
    "28",
    "14",
-   "0",
    "15"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The pointer addresses the field itself, so the write lands in that field.",
   "topic_tag": "pointer to field"
  },
@@ -3719,9 +3719,9 @@
   "question": "int a[3] = {4, 4 + 1, 4 + 2}; int *p = a; int r = *p++; What value is stored in r?",
   "options": [
    "4",
-   "6",
+   "5",
    "8",
-   "5"
+   "6"
   ],
   "answer_index": 0,
   "explanation": "The postfix increment returns the old pointer, so the dereference reads the first element.",
@@ -3735,11 +3735,11 @@
   "question": "The expression *p++ is evaluated once on int *p = a where a holds 6, 6 + 1 and 6 + 2. What does it yield?",
   "options": [
    "12",
-   "7",
    "16",
-   "6"
+   "6",
+   "7"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The postfix increment returns the old pointer, so the dereference reads the first element.",
   "topic_tag": "pointer arithmetic"
  },
@@ -3752,10 +3752,10 @@
   "options": [
    "7",
    "11",
-   "1",
-   "0"
+   "0",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Writing through the pointer changes the variable it points at.",
   "topic_tag": "dereferencing"
  },
@@ -3766,12 +3766,12 @@
   "difficulty": "easy",
   "question": "int x = 42. What is the value of *(&x)?",
   "options": [
-   "42",
-   "21",
+   "52",
    "84",
-   "52"
+   "42",
+   "21"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Taking the address and then dereferencing it returns the same object.",
   "topic_tag": "address operator"
  },
@@ -3782,12 +3782,12 @@
   "difficulty": "easy",
   "question": "int a[5] = {1, 2, 3, 4, 5}; int *p = a. Which element does p + 4 point at?",
   "options": [
-   "10",
-   "15",
    "5",
-   "0"
+   "0",
+   "10",
+   "15"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Pointer arithmetic moves in whole elements, so p + i is a[i], the (i+1)th element.",
   "topic_tag": "pointer arithmetic"
  },
@@ -3799,11 +3799,11 @@
   "question": "int a = 6; int &r = a; r = 6. What is the value of a?",
   "options": [
    "12",
-   "16",
+   "6",
    "3",
-   "6"
+   "16"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "A reference is another name for the same variable, so assigning through it changes a.",
   "topic_tag": "references"
  },
@@ -3814,12 +3814,12 @@
   "difficulty": "easy",
   "question": "int a = 9; int *p = nullptr; p = &a. How many variables can be changed through p?",
   "options": [
-   "0",
    "11",
+   "1",
    "9",
-   "1"
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The pointer holds the address of a single variable, so it reaches exactly that one.",
   "topic_tag": "pointers"
  },
@@ -3831,9 +3831,9 @@
   "question": "An array is declared as int a[5]. How many int elements does it hold?",
   "options": [
    "5",
+   "10",
    "15",
-   "20",
-   "10"
+   "20"
   ],
   "answer_index": 0,
   "explanation": "The number in the brackets is the element count, and the last valid index is one less.",
@@ -3846,12 +3846,12 @@
   "difficulty": "medium",
   "question": "void swap(int *x, int *y) { int t = *x; *x = *y; *y = t; } is called as swap(&a, &b) with a = 8 and b = 1. What is a after the call?",
   "options": [
+   "8",
    "0",
-   "1",
    "11",
-   "8"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Passing addresses lets the function exchange the values held in the caller's variables.",
   "topic_tag": "pointers"
  },
@@ -3862,12 +3862,12 @@
   "difficulty": "medium",
   "question": "int x = 7; int *p = &x; int **q = &p; **q = 4. What is x now?",
   "options": [
-   "4",
    "14",
+   "4",
    "11",
    "7"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Two dereferences reach the int, so the assignment writes through both levels.",
   "topic_tag": "double pointers"
  },
@@ -3878,12 +3878,12 @@
   "difficulty": "medium",
   "question": "int a[3] = {10, 20, 30}; int *p = a; int v = *(p + 2); What is v?",
   "options": [
-   "15",
-   "30",
+   "3",
    "10",
-   "60"
+   "30",
+   "15"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Adding i to the pointer lands on the element at that index.",
   "topic_tag": "pointer arithmetic"
  },
@@ -3911,8 +3911,8 @@
   "question": "int a = 8; const int *p = &a; What happens when the program executes *p = 10?",
   "options": [
    "compile error",
-   "nothing changes",
    "a becomes 10",
+   "nothing changes",
    "a becomes 0"
   ],
   "answer_index": 0,
@@ -3926,9 +3926,9 @@
   "difficulty": "medium",
   "question": "int a[3] = {1, 2, 3}; int *p = &a[2]; *p = 7. What is a[2] now?",
   "options": [
+   "3",
    "14",
    "10",
-   "3",
    "7"
   ],
   "answer_index": 3,
@@ -3943,11 +3943,11 @@
   "question": "A struct has int x followed by int y. The pointer int *p = &s.y is set, then *p = 21. What does s.y hold?",
   "options": [
    "42",
+   "10.5",
    "21",
-   "31",
-   "10.5"
+   "31"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The pointer addresses the field itself, so the write lands in that field.",
   "topic_tag": "pointer to field"
  },
@@ -3958,12 +3958,12 @@
   "difficulty": "hard",
   "question": "Writing 33 through a pointer that holds the address of the y field sets y to what?",
   "options": [
-   "0",
+   "33",
    "16.5",
-   "66",
-   "33"
+   "3.3",
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The pointer addresses the field itself, so the write lands in that field.",
   "topic_tag": "pointer to field"
  },
@@ -3990,12 +3990,12 @@
   "difficulty": "hard",
   "question": "The expression *p++ is evaluated once on int *p = a where a holds 15, 15 + 1 and 15 + 2. What does it yield?",
   "options": [
+   "16",
    "30",
-   "15",
    "17",
-   "16"
+   "15"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The postfix increment returns the old pointer, so the dereference reads the first element.",
   "topic_tag": "pointer arithmetic"
  },
@@ -4006,8 +4006,8 @@
   "difficulty": "easy",
   "question": "class A: def __init__(self, x): self.x = x. After a = A(5), what is a.x?",
   "options": [
-   "10",
    "0",
+   "10",
    "6",
    "5"
   ],
@@ -4022,12 +4022,12 @@
   "difficulty": "easy",
   "question": "A constructor stores its argument in self.x. After a = A(9), what does a.x hold?",
   "options": [
-   "18",
    "0",
-   "10",
-   "9"
+   "9",
+   "18",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The constructor stores its argument in the instance attribute x.",
   "topic_tag": "constructors"
  },
@@ -4039,9 +4039,9 @@
   "question": "class A: def __init__(self, v): self.v = v; def double(self): return self.v * 2. What does A(4).double() return?",
   "options": [
    "8",
-   "16",
    "10",
-   "4"
+   "4",
+   "16"
   ],
   "answer_index": 0,
   "explanation": "The method reads the instance attribute and returns twice its value.",
@@ -4086,12 +4086,12 @@
   "difficulty": "easy",
   "question": "3 objects of a class that defines __init__ are created. How many constructor runs happen?",
   "options": [
-   "13",
    "4",
+   "3",
    "1",
-   "3"
+   "13"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each object runs the constructor once when it is created.",
   "topic_tag": "constructors"
  },
@@ -4102,10 +4102,10 @@
   "difficulty": "easy",
   "question": "class A: def __init__(self): self.x = 3; def change(self): x = 99. After a = A(); a.change(), what is a.x?",
   "options": [
+   "13",
    "4",
-   "6",
    "3",
-   "13"
+   "6"
   ],
   "answer_index": 2,
   "explanation": "Assigning a bare name inside the method creates a local variable and leaves the attribute alone.",
@@ -4119,9 +4119,9 @@
   "question": "A method assigns 99 to a bare local name while self.x was set to 8. What is a.x after the call?",
   "options": [
    "10",
-   "16",
+   "99",
    "8",
-   "99"
+   "16"
   ],
   "answer_index": 2,
   "explanation": "Assigning a bare name inside the method creates a local variable and leaves the attribute alone.",
@@ -4134,12 +4134,12 @@
   "difficulty": "easy",
   "question": "class A: x = 2. What is A().x?",
   "options": [
-   "2",
+   "4",
    "12",
    "1",
-   "4"
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A class attribute is visible through every instance until the instance sets its own.",
   "topic_tag": "class attributes"
  },
@@ -4150,12 +4150,12 @@
   "difficulty": "easy",
   "question": "class A: x = 5. What does A().x report?",
   "options": [
-   "5",
    "10",
+   "6",
    "15",
-   "6"
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A class attribute is visible through every instance until the instance sets its own.",
   "topic_tag": "class attributes"
  },
@@ -4166,12 +4166,12 @@
   "difficulty": "easy",
   "question": "class A: def __init__(self, v=0): self.v = v. What is A().v when the argument is left out?",
   "options": [
-   "0",
-   "1",
    "10",
-   "-2"
+   "0",
+   "-2",
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The default in the parameter list is used when the call supplies nothing.",
   "topic_tag": "default arguments"
  },
@@ -4183,9 +4183,9 @@
   "question": "class A: def __init__(self, v=0): self.v = v. When the argument is omitted, what is A().v?",
   "options": [
    "0",
+   "10",
    "1",
-   "-2",
-   "10"
+   "-2"
   ],
   "answer_index": 0,
   "explanation": "The default in the parameter list is used when the call supplies nothing.",
@@ -4198,10 +4198,10 @@
   "difficulty": "easy",
   "question": "class A: def __init__(self, a, b): self.s = a + b. What is A(4, 1).s?",
   "options": [
-   "15",
    "0",
+   "10",
    "5",
-   "10"
+   "15"
   ],
   "answer_index": 2,
   "explanation": "The constructor adds the two arguments and stores the total.",
@@ -4216,8 +4216,8 @@
   "options": [
    "7",
    "14",
-   "17",
-   "6"
+   "6",
+   "17"
   ],
   "answer_index": 0,
   "explanation": "The constructor adds the two arguments and stores the total.",
@@ -4230,12 +4230,12 @@
   "difficulty": "medium",
   "question": "class A: count = 0; def __init__(self): A.count += 1. After creating 2 objects, what is A.count?",
   "options": [
-   "1",
    "12",
-   "2",
-   "4"
+   "1",
+   "4",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The counter lives on the class, so every constructor call adds to the same value.",
   "topic_tag": "class attributes"
  },
@@ -4246,12 +4246,12 @@
   "difficulty": "medium",
   "question": "class A raises a class level count by one in __init__. After creating 3 objects, what is A.count?",
   "options": [
-   "1",
+   "3",
    "13",
-   "2",
-   "3"
+   "1",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The counter lives on the class, so every constructor call adds to the same value.",
   "topic_tag": "class attributes"
  },
@@ -4278,12 +4278,12 @@
   "difficulty": "medium",
   "question": "A class starts self.v at 5 and bump() adds one and returns self. After a = A(); a.bump(); a.bump(), what is a.v?",
   "options": [
-   "7",
-   "14",
    "17",
-   "10"
+   "7",
+   "10",
+   "14"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Each call adds one to the instance attribute, and two calls add two.",
   "topic_tag": "methods"
  },
@@ -4294,12 +4294,12 @@
   "difficulty": "medium",
   "question": "class A: def __init__(self, v): self.v = v; def __str__(self): return 'value ' + str(self.v). After print(A(4)), what is printed?",
   "options": [
-   "value",
    "4",
-   "A object",
-   "value 4"
+   "value",
+   "value 4",
+   "A object"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "print uses the text the __str__ method returns.",
   "topic_tag": "special methods"
  },
@@ -4310,12 +4310,12 @@
   "difficulty": "medium",
   "question": "A class defines __str__ to return 'value ' plus str(self.v). What does print(A(6)) show?",
   "options": [
+   "value 6",
    "6",
    "value",
-   "value 6",
    "A object"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "print uses the text the __str__ method returns.",
   "topic_tag": "special methods"
  },
@@ -4342,12 +4342,12 @@
   "difficulty": "medium",
   "question": "A class starts self.v at 3 and set(k) stores k and returns self. What does A().set(10).get() give?",
   "options": [
-   "13",
-   "11",
+   "20",
    "10",
-   "20"
+   "11",
+   "13"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The setter stores the new value and returns the object, so get reads that new value.",
   "topic_tag": "method chaining"
  },
@@ -4358,12 +4358,12 @@
   "difficulty": "medium",
   "question": "class A: items = []. Two separate objects a and b each call a.items.append(1) 1 times. What is len(A.items) at the end?",
   "options": [
-   "1",
+   "4",
    "12",
-   "2",
-   "4"
+   "1",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The list belongs to the class, so both objects append to the very same list.",
   "topic_tag": "class attributes"
  },
@@ -4374,12 +4374,12 @@
   "difficulty": "medium",
   "question": "class A: items = []. Two objects each append 1 to a.items 2 times. What is len(A.items) at the end?",
   "options": [
-   "4",
+   "1",
    "2",
-   "14",
-   "1"
+   "4",
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The list belongs to the class, so both objects append to the very same list.",
   "topic_tag": "class attributes"
  },
@@ -4390,12 +4390,12 @@
   "difficulty": "medium",
   "question": "class A: def __init__(self, v): self.v = v. a = A(3); b = a; b.v = 100. What is a.v?",
   "options": [
-   "100",
-   "103",
    "200",
+   "103",
+   "100",
    "150"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Both names refer to the same object, so the change shows through either name.",
   "topic_tag": "object references"
  },
@@ -4422,12 +4422,12 @@
   "difficulty": "medium",
   "question": "class A: def __init__(self): self.v = 0; def add(self, k): self.v += k; return self.v. After a = A(); a.add(2); a.add(1), what is a.v?",
   "options": [
-   "13",
-   "2",
    "3",
-   "1"
+   "1",
+   "13",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Both calls add into the same instance attribute, so the totals accumulate.",
   "topic_tag": "methods"
  },
@@ -4438,12 +4438,12 @@
   "difficulty": "medium",
   "question": "A class starts self.v at 0 and add(k) adds k. After a = A(); a.add(3); a.add(1), what is a.v?",
   "options": [
+   "3",
    "1",
    "4",
-   "3",
-   "14"
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Both calls add into the same instance attribute, so the totals accumulate.",
   "topic_tag": "methods"
  },
@@ -4454,12 +4454,12 @@
   "difficulty": "hard",
   "question": "A class defines both __init__ and __del__. 2 objects are created inside a list and then the list is cleared. How many destructor calls happen?",
   "options": [
+   "2",
    "1",
    "12",
-   "4",
-   "2"
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each object is released once when the last reference goes away, so one destructor per object.",
   "topic_tag": "object lifetime"
  },
@@ -4470,9 +4470,9 @@
   "difficulty": "hard",
   "question": "With 3 objects built in a list that is then emptied, how often does __del__ run?",
   "options": [
-   "2",
-   "3",
    "1",
+   "3",
+   "2",
    "13"
   ],
   "answer_index": 1,
@@ -4486,12 +4486,12 @@
   "difficulty": "hard",
   "question": "class A: items = []. 2 separate instances each append one value through self.items.append(1). What is len(A.items) at the end?",
   "options": [
-   "4",
    "2",
+   "4",
    "1",
    "12"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The append never assigns on the instance, so every call reaches the one class level list.",
   "topic_tag": "class attributes"
  },
@@ -4502,12 +4502,12 @@
   "difficulty": "hard",
   "question": "A class level list is shared by every instance, and 3 instances each append once. How long is the shared list?",
   "options": [
-   "1",
-   "3",
    "6",
-   "2"
+   "2",
+   "3",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The append never assigns on the instance, so every call reaches the one class level list.",
   "topic_tag": "class attributes"
  },
@@ -4518,9 +4518,9 @@
   "difficulty": "hard",
   "question": "a = A(3); b = copy.copy(a) where A holds a list attribute. b.items.append(1) then runs. How many items does a.items hold?",
   "options": [
-   "3",
-   "2",
    "4",
+   "2",
+   "3",
    "1"
   ],
   "answer_index": 1,
@@ -4535,11 +4535,11 @@
   "question": "After a shallow copy of an object that holds a list, appending through the copy leaves the original list with how many items?",
   "options": [
    "12",
-   "2",
    "5",
-   "1"
+   "1",
+   "2"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A shallow copy shares the list object, so the append is seen from both names.",
   "topic_tag": "copying"
  },
@@ -4551,11 +4551,11 @@
   "question": "class A: def __init__(self, x): self.x = x. After a = A(12), what is a.x?",
   "options": [
    "24",
+   "0",
    "12",
-   "13",
-   "0"
+   "13"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The constructor stores its argument in the instance attribute x.",
   "topic_tag": "constructors"
  },
@@ -4568,10 +4568,10 @@
   "options": [
    "49",
    "15",
-   "14",
-   "28"
+   "28",
+   "14"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The method reads the instance attribute and returns twice its value.",
   "topic_tag": "methods"
  },
@@ -4599,11 +4599,11 @@
   "question": "class A: def __init__(self): self.x = 11; def change(self): x = 99. After a = A(); a.change(), what is a.x?",
   "options": [
    "110",
-   "22",
+   "11",
    "99",
-   "11"
+   "22"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Assigning a bare name inside the method creates a local variable and leaves the attribute alone.",
   "topic_tag": "attributes"
  },
@@ -4614,12 +4614,12 @@
   "difficulty": "easy",
   "question": "class A: x = 6. What is A().x?",
   "options": [
+   "16",
    "12",
    "6",
-   "3",
-   "16"
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "A class attribute is visible through every instance until the instance sets its own.",
   "topic_tag": "class attributes"
  },
@@ -4630,12 +4630,12 @@
   "difficulty": "easy",
   "question": "class A: def __init__(self, a, b): self.s = a + b. What is A(9, 1).s?",
   "options": [
-   "20",
-   "10",
+   "9",
+   "1",
    "11",
-   "12"
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The constructor adds the two arguments and stores the total.",
   "topic_tag": "constructors"
  },
@@ -4646,12 +4646,12 @@
   "difficulty": "medium",
   "question": "class A: count = 0; def __init__(self): A.count += 1. After creating 4 objects, what is A.count?",
   "options": [
-   "1",
    "14",
    "4",
+   "1",
    "16"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The counter lives on the class, so every constructor call adds to the same value.",
   "topic_tag": "class attributes"
  },
@@ -4662,12 +4662,12 @@
   "difficulty": "medium",
   "question": "class A: def __init__(self): self.v = 9; def bump(self): self.v += 1; return self. After a = A(); a.bump(); a.bump(), what is a.v?",
   "options": [
-   "10",
+   "11",
    "22",
    "18",
-   "11"
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Each call adds one to the instance attribute, and two calls add two.",
   "topic_tag": "methods"
  },
@@ -4678,10 +4678,10 @@
   "difficulty": "medium",
   "question": "class A: def __init__(self, v): self.v = v; def __str__(self): return 'value ' + str(self.v). After print(A(8)), what is printed?",
   "options": [
-   "A object",
-   "value 8",
    "value",
-   "8"
+   "value 8",
+   "8",
+   "A object"
   ],
   "answer_index": 1,
   "explanation": "print uses the text the __str__ method returns.",
@@ -4694,12 +4694,12 @@
   "difficulty": "medium",
   "question": "class A: def __init__(self): self.v = 5; def get(self): return self.v; def set(self, k): self.v = k; return self. After A().set(10).get(), what is returned?",
   "options": [
-   "15",
-   "10",
+   "5",
    "11",
-   "20"
+   "1",
+   "10"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The setter stores the new value and returns the object, so get reads that new value.",
   "topic_tag": "method chaining"
  },
@@ -4710,12 +4710,12 @@
   "difficulty": "medium",
   "question": "class A: items = []. Two separate objects a and b each call a.items.append(1) 3 times. What is len(A.items) at the end?",
   "options": [
-   "6",
    "3",
+   "6",
    "16",
    "12"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The list belongs to the class, so both objects append to the very same list.",
   "topic_tag": "class attributes"
  },
@@ -4726,12 +4726,12 @@
   "difficulty": "medium",
   "question": "class A: def __init__(self, v): self.v = v. a = A(9); b = a; b.v = 100. What is a.v?",
   "options": [
+   "50",
+   "9",
    "109",
-   "100",
-   "150",
-   "200"
+   "100"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Both names refer to the same object, so the change shows through either name.",
   "topic_tag": "object references"
  },
@@ -4742,12 +4742,12 @@
   "difficulty": "hard",
   "question": "A class defines both __init__ and __del__. 4 objects are created inside a list and then the list is cleared. How many destructor calls happen?",
   "options": [
-   "8",
    "1",
-   "3",
-   "4"
+   "4",
+   "2",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each object is released once when the last reference goes away, so one destructor per object.",
   "topic_tag": "object lifetime"
  },
@@ -4759,11 +4759,11 @@
   "question": "With 5 objects built in a list that is then emptied, how often does __del__ run?",
   "options": [
    "15",
-   "0",
+   "5",
    "10",
-   "5"
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each object is released once when the last reference goes away, so one destructor per object.",
   "topic_tag": "object lifetime"
  },
@@ -4774,12 +4774,12 @@
   "difficulty": "hard",
   "question": "class A: items = []. 4 separate instances each append one value through self.items.append(1). What is len(A.items) at the end?",
   "options": [
-   "4",
-   "14",
+   "2",
    "3",
-   "1"
+   "1",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The append never assigns on the instance, so every call reaches the one class level list.",
   "topic_tag": "class attributes"
  },
@@ -4790,12 +4790,12 @@
   "difficulty": "hard",
   "question": "A class level list is shared by every instance, and 5 instances each append once. How long is the shared list?",
   "options": [
+   "5",
    "10",
-   "15",
    "0",
-   "5"
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The append never assigns on the instance, so every call reaches the one class level list.",
   "topic_tag": "class attributes"
  },
@@ -4806,12 +4806,12 @@
   "difficulty": "easy",
   "question": "class A: def f(self): return 4. class B(A): pass. What does B().f() return?",
   "options": [
-   "4",
-   "14",
+   "5",
    "3",
-   "5"
+   "2",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "B adds no method of its own, so the inherited version from A runs.",
   "topic_tag": "inheritance"
  },
@@ -4822,12 +4822,12 @@
   "difficulty": "easy",
   "question": "class B(A) defines nothing and A.f returns 7. What does B().f() give?",
   "options": [
-   "7",
-   "14",
    "17",
-   "8"
+   "14",
+   "8",
+   "7"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "B adds no method of its own, so the inherited version from A runs.",
   "topic_tag": "inheritance"
  },
@@ -4838,12 +4838,12 @@
   "difficulty": "easy",
   "question": "class A: def __init__(self): self.n = 2. class B(A): def __init__(self): super().__init__(); self.n += 1. What is B().n?",
   "options": [
-   "3",
    "13",
+   "3",
    "2",
    "1"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The child constructor runs the parent first, then adds one to the stored value.",
   "topic_tag": "super"
  },
@@ -4854,12 +4854,12 @@
   "difficulty": "easy",
   "question": "A stores n = 5 and B's constructor calls super() then adds one. What is B().n?",
   "options": [
-   "16",
-   "12",
+   "5",
    "6",
-   "10"
+   "10",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The child constructor runs the parent first, then adds one to the stored value.",
   "topic_tag": "super"
  },
@@ -4870,9 +4870,9 @@
   "difficulty": "easy",
   "question": "class A: def f(self): return 3. class B(A): def f(self): return 0. What does A().f() return?",
   "options": [
+   "1",
    "4",
-   "6",
-   "13",
+   "2",
    "3"
   ],
   "answer_index": 3,
@@ -4886,12 +4886,12 @@
   "difficulty": "easy",
   "question": "A.f returns 6 while B overrides f to return 0. What does A().f() give?",
   "options": [
+   "7",
+   "5",
    "6",
-   "16",
-   "12",
-   "7"
+   "3"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Only the child class replaces the method, and A itself still uses its own body.",
   "topic_tag": "overriding"
  },
@@ -4902,12 +4902,12 @@
   "difficulty": "easy",
   "question": "class A: pass. class B(A): pass. How many of these classes is B() an instance of: A and B?",
   "options": [
-   "12",
    "3",
-   "1",
-   "2"
+   "12",
+   "2",
+   "1"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A subclass instance counts as an instance of the subclass and of every class above it.",
   "topic_tag": "isinstance"
  },
@@ -4918,12 +4918,12 @@
   "difficulty": "easy",
   "question": "How many of the two classes A and B does the object B() belong to?",
   "options": [
-   "2",
    "12",
+   "3",
    "1",
-   "3"
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A subclass instance counts as an instance of the subclass and of every class above it.",
   "topic_tag": "isinstance"
  },
@@ -4934,12 +4934,12 @@
   "difficulty": "easy",
   "question": "class A: def __init__(self): self.a = 1; self.b = 2. class B(A): pass. How many attributes does B() have?",
   "options": [
-   "12",
-   "3",
    "1",
-   "2"
+   "3",
+   "2",
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The inherited constructor runs unchanged and sets both attributes.",
   "topic_tag": "inheritance"
  },
@@ -4950,9 +4950,9 @@
   "difficulty": "easy",
   "question": "A's constructor sets two attributes and B adds nothing. How many attributes does B() carry?",
   "options": [
+   "12",
    "1",
    "3",
-   "12",
    "2"
   ],
   "answer_index": 3,
@@ -4967,11 +4967,11 @@
   "question": "class C(A, B): pass. How many direct base classes does C declare?",
   "options": [
    "3",
-   "4",
    "1",
-   "2"
+   "2",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Both names inside the parentheses are direct bases of the new class.",
   "topic_tag": "multiple inheritance"
  },
@@ -4982,12 +4982,12 @@
   "difficulty": "easy",
   "question": "class C(A, B): pass. How many base classes appear in the declaration of C?",
   "options": [
-   "12",
    "2",
+   "1",
    "3",
-   "1"
+   "12"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Both names inside the parentheses are direct bases of the new class.",
   "topic_tag": "multiple inheritance"
  },
@@ -4998,12 +4998,12 @@
   "difficulty": "easy",
   "question": "class A: def f(self): return 5. class B(A): pass. How many methods does B() respond to: f only?",
   "options": [
-   "11",
    "0",
    "1",
-   "2"
+   "2",
+   "11"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "B inherits the single method f and defines nothing of its own.",
   "topic_tag": "inheritance"
  },
@@ -5016,10 +5016,10 @@
   "options": [
    "0",
    "11",
-   "2",
-   "1"
+   "1",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "B inherits the single method f and defines nothing of its own.",
   "topic_tag": "inheritance"
  },
@@ -5031,8 +5031,8 @@
   "question": "class A: def f(self): return 2. class B(A): pass. b = B(); b.f = lambda: 0. What does B().f() return?",
   "options": [
    "3",
-   "12",
    "4",
+   "12",
    "2"
   ],
   "answer_index": 3,
@@ -5046,7 +5046,7 @@
   "difficulty": "easy",
   "question": "A.f returns 5 and B inherits it unchanged. A fresh B() is asked for f(). What comes back?",
   "options": [
-   "15",
+   "4",
    "10",
    "5",
    "0"
@@ -5063,9 +5063,9 @@
   "question": "class A: def f(self): return 1. class B(A): def f(self): return 2. a = A(); b = B(). What is a.f() + b.f()?",
   "options": [
    "3",
-   "4",
+   "1",
    "2",
-   "13"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "Each object runs the version found by its own class, so the two results differ.",
@@ -5080,8 +5080,8 @@
   "options": [
    "7",
    "12",
-   "14",
-   "17"
+   "4",
+   "3"
   ],
   "answer_index": 0,
   "explanation": "Each object runs the version found by its own class, so the two results differ.",
@@ -5094,12 +5094,12 @@
   "difficulty": "medium",
   "question": "class A: def f(self): return 4. class B(A): def f(self): return super().f() + 1. What does B().f() return?",
   "options": [
-   "5",
-   "0",
+   "4",
    "10",
-   "15"
+   "5",
+   "0"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The child calls the parent body and then adds one to its result.",
   "topic_tag": "super"
  },
@@ -5110,12 +5110,12 @@
   "difficulty": "medium",
   "question": "A.f returns 7 and B.f adds one to super().f(). What does B().f() give?",
   "options": [
-   "12",
-   "16",
+   "4",
    "8",
+   "7",
    "10"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The child calls the parent body and then adds one to its result.",
   "topic_tag": "super"
  },
@@ -5126,12 +5126,12 @@
   "difficulty": "medium",
   "question": "class A: def __init__(self): self.n = 0. class B(A): def __init__(self): A.__init__(self); self.n += 5. What is B().n?",
   "options": [
-   "15",
-   "5",
+   "0",
    "10",
-   "0"
+   "5",
+   "4"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "Calling the parent constructor by name sets the field to zero before the addition.",
   "topic_tag": "constructor chain"
  },
@@ -5142,12 +5142,12 @@
   "difficulty": "medium",
   "question": "B's constructor calls A.__init__(self) to set n = 0, then adds 6. What is B().n?",
   "options": [
+   "3",
    "6",
-   "7",
-   "16",
-   "12"
+   "5",
+   "7"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Calling the parent constructor by name sets the field to zero before the addition.",
   "topic_tag": "constructor chain"
  },
@@ -5158,12 +5158,12 @@
   "difficulty": "medium",
   "question": "class A: def __init__(self): self.n = 3. class B(A): def __init__(self): self.n = 0. What is B().n?",
   "options": [
-   "-2",
    "10",
    "0",
+   "-2",
    "1"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The child constructor never calls the parent one, so the parent assignment never runs.",
   "topic_tag": "overriding"
  },
@@ -5174,12 +5174,12 @@
   "difficulty": "medium",
   "question": "A's constructor sets n = 6, and B's constructor sets n = 0 without calling A. What is B().n?",
   "options": [
-   "10",
    "0",
-   "1",
-   "-2"
+   "10",
+   "-2",
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The child constructor never calls the parent one, so the parent assignment never runs.",
   "topic_tag": "overriding"
  },
@@ -5190,12 +5190,12 @@
   "difficulty": "medium",
   "question": "class A: pass. class B(A): pass. class C(A): pass. class D(B, C): pass. How many of A, B, C is D() an instance of?",
   "options": [
-   "13",
    "3",
    "1",
-   "2"
+   "2",
+   "13"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "D sits below B and C, which both sit below A, so all three count.",
   "topic_tag": "isinstance"
  },
@@ -5207,11 +5207,11 @@
   "question": "With A at the top, B and C below it and D below both, how many of A, B and C is D() an instance of?",
   "options": [
    "2",
+   "4",
    "1",
-   "3",
-   "4"
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "D sits below B and C, which both sit below A, so all three count.",
   "topic_tag": "isinstance"
  },
@@ -5222,12 +5222,12 @@
   "difficulty": "medium",
   "question": "class A: def f(self): return 2. class B(A): def f(self): return 2 * 2. a = A(); b = B(). What is a.f() + b.f()?",
   "options": [
-   "6",
-   "16",
+   "2",
+   "12",
    "4",
-   "12"
+   "6"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The base returns v and the child returns twice v, so the total is three v.",
   "topic_tag": "polymorphism"
  },
@@ -5238,10 +5238,10 @@
   "difficulty": "medium",
   "question": "A.f returns 4 and B.f returns twice that value. What is a.f() + b.f()?",
   "options": [
-   "24",
+   "13",
    "12",
-   "16",
-   "13"
+   "4",
+   "6"
   ],
   "answer_index": 1,
   "explanation": "The base returns v and the child returns twice v, so the total is three v.",
@@ -5255,11 +5255,11 @@
   "question": "class A: def f(self, x): return x + 4. class B(A): def f(self, x): return x * 4. What does B().f(2) return?",
   "options": [
    "10",
-   "16",
-   "8",
-   "12"
+   "2",
+   "4",
+   "8"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The child replaces the body, so the multiplication applies instead of the addition.",
   "topic_tag": "overriding"
  },
@@ -5270,10 +5270,10 @@
   "difficulty": "medium",
   "question": "A.f(x) returns x + 6 and B.f(x) returns x * 6. What does B().f(2) give?",
   "options": [
-   "14",
    "13",
+   "2",
    "12",
-   "24"
+   "6"
   ],
   "answer_index": 2,
   "explanation": "The child replaces the body, so the multiplication applies instead of the addition.",
@@ -5286,12 +5286,12 @@
   "difficulty": "medium",
   "question": "class A: n = 5. a = A(); a.n = 0. b = A(). What is b.n?",
   "options": [
-   "10",
    "5",
-   "15",
-   "6"
+   "6",
+   "10",
+   "15"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "Assigning on the instance creates its own attribute and leaves the class attribute alone.",
   "topic_tag": "class attributes"
  },
@@ -5302,12 +5302,12 @@
   "difficulty": "hard",
   "question": "In C++, class A declares virtual void f(), class B overrides f, and the call is made through A *p = new B(); p->f(). Which version of f runs?",
   "options": [
-   "the base version",
-   "both versions",
+   "the derived version",
    "neither, it fails to compile",
-   "the derived version"
+   "the base version",
+   "both versions"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Virtual dispatch follows the object's real type, not the pointer's declared type.",
   "topic_tag": "virtual dispatch"
  },
@@ -5318,12 +5318,12 @@
   "difficulty": "hard",
   "question": "A base pointer holds a derived object and f is virtual. Whose f body executes when the pointer is used?",
   "options": [
-   "both versions",
-   "the derived version",
    "neither, it fails to compile",
-   "the base version"
+   "both versions",
+   "the base version",
+   "the derived version"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Virtual dispatch follows the object's real type, not the pointer's declared type.",
   "topic_tag": "virtual dispatch"
  },
@@ -5336,8 +5336,8 @@
   "options": [
    "the base version",
    "both versions",
-   "neither, it fails to compile",
-   "the derived version"
+   "the derived version",
+   "neither, it fails to compile"
   ],
   "answer_index": 0,
   "explanation": "A non-virtual member is chosen from the static type of the pointer.",
@@ -5350,12 +5350,12 @@
   "difficulty": "hard",
   "question": "Without the virtual keyword, a base pointer that holds a derived object calls which version of f?",
   "options": [
-   "both versions",
-   "the base version",
    "the derived version",
-   "neither, it fails to compile"
+   "both versions",
+   "neither, it fails to compile",
+   "the base version"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "A non-virtual member is chosen from the static type of the pointer.",
   "topic_tag": "static binding"
  },
@@ -5366,12 +5366,12 @@
   "difficulty": "hard",
   "question": "A base class and a derived class both print a marker in their constructor. Creating 2 derived objects prints how many base markers?",
   "options": [
-   "12",
    "2",
    "4",
-   "1"
+   "1",
+   "12"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The base part of each object is built first, once per object.",
   "topic_tag": "constructor order"
  },
@@ -5382,7 +5382,7 @@
   "difficulty": "hard",
   "question": "How many times does the base constructor body run while 3 derived objects are created?",
   "options": [
-   "6",
+   "2",
    "4",
    "3",
    "1"
@@ -5398,10 +5398,10 @@
   "difficulty": "hard",
   "question": "class A: def f(self): return \"A\". class B(A): pass. class C(A): def f(self): return \"C\". class D(B, C): pass. What does D().f() return?",
   "options": [
-   "A",
    "an error",
+   "B",
    "C",
-   "B"
+   "A"
   ],
   "answer_index": 2,
   "explanation": "The lookup skips B because it defines no f, finds C before A, and stops there.",
@@ -5414,12 +5414,12 @@
   "difficulty": "hard",
   "question": "With B silent, C overriding f and D inheriting from B before C, what does D().f() give?",
   "options": [
-   "A",
    "C",
+   "A",
    "B",
    "an error"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The lookup skips B because it defines no f, finds C before A, and stops there.",
   "topic_tag": "method resolution"
  },
@@ -5446,12 +5446,12 @@
   "difficulty": "easy",
   "question": "class A: def __init__(self): self.n = 9. class B(A): def __init__(self): super().__init__(); self.n += 1. What is B().n?",
   "options": [
+   "1",
    "10",
-   "18",
-   "20",
+   "9",
    "11"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The child constructor runs the parent first, then adds one to the stored value.",
   "topic_tag": "super"
  },
@@ -5462,12 +5462,12 @@
   "difficulty": "easy",
   "question": "class A: def f(self): return 10. class B(A): def f(self): return 0. What does A().f() return?",
   "options": [
-   "20",
+   "10",
    "11",
-   "12",
-   "10"
+   "1",
+   "5"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Only the child class replaces the method, and A itself still uses its own body.",
   "topic_tag": "overriding"
  },
@@ -5478,12 +5478,12 @@
   "difficulty": "easy",
   "question": "class A: def f(self): return 12. class B(A): pass. How many methods does B() respond to: f only?",
   "options": [
-   "2",
-   "0",
    "11",
-   "1"
+   "1",
+   "0",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "B inherits the single method f and defines nothing of its own.",
   "topic_tag": "inheritance"
  },
@@ -5495,11 +5495,11 @@
   "question": "class A: def f(self): return 5. class B(A): def f(self): return 2. a = A(); b = B(). What is a.f() + b.f()?",
   "options": [
    "10",
-   "7",
-   "17",
-   "14"
+   "5",
+   "2",
+   "7"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Each object runs the version found by its own class, so the two results differ.",
   "topic_tag": "polymorphism"
  },
@@ -5510,12 +5510,12 @@
   "difficulty": "medium",
   "question": "class A: def f(self): return 10. class B(A): def f(self): return super().f() + 1. What does B().f() return?",
   "options": [
-   "12",
-   "11",
    "10",
-   "22"
+   "12",
+   "1",
+   "11"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The child calls the parent body and then adds one to its result.",
   "topic_tag": "super"
  },
@@ -5526,12 +5526,12 @@
   "difficulty": "medium",
   "question": "class A: def __init__(self): self.n = 0. class B(A): def __init__(self): A.__init__(self); self.n += 7. What is B().n?",
   "options": [
-   "8",
-   "17",
    "7",
-   "14"
+   "8",
+   "14",
+   "17"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Calling the parent constructor by name sets the field to zero before the addition.",
   "topic_tag": "constructor chain"
  },
@@ -5543,11 +5543,11 @@
   "question": "class A: def __init__(self): self.n = 9. class B(A): def __init__(self): self.n = 0. What is B().n?",
   "options": [
    "1",
-   "-2",
    "10",
-   "0"
+   "0",
+   "-2"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The child constructor never calls the parent one, so the parent assignment never runs.",
   "topic_tag": "overriding"
  },
@@ -5561,7 +5561,7 @@
    "10",
    "16",
    "18",
-   "32"
+   "8"
   ],
   "answer_index": 1,
   "explanation": "The child replaces the body, so the multiplication applies instead of the addition.",
@@ -5575,11 +5575,11 @@
   "question": "A base class and a derived class both print a marker in their constructor. Creating 4 derived objects prints how many base markers?",
   "options": [
    "1",
-   "14",
-   "4",
-   "8"
+   "8",
+   "2",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The base part of each object is built first, once per object.",
   "topic_tag": "constructor order"
  },
@@ -5590,12 +5590,12 @@
   "difficulty": "hard",
   "question": "How many times does the base constructor body run while 5 derived objects are created?",
   "options": [
+   "5",
    "1",
-   "10",
-   "15",
-   "5"
+   "4",
+   "10"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The base part of each object is built first, once per object.",
   "topic_tag": "constructor order"
  },
@@ -5606,12 +5606,12 @@
   "difficulty": "easy",
   "question": "A file holds 2 lines. It is opened with mode \"w\" and one line is written. How many lines does it hold now?",
   "options": [
-   "1",
-   "0",
    "11",
-   "2"
+   "2",
+   "1",
+   "0"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Write mode empties the file before anything new is stored.",
   "topic_tag": "file modes"
  },
@@ -5622,12 +5622,12 @@
   "difficulty": "easy",
   "question": "A file of 3 lines is opened with mode \"w\" and one line is written. How many lines remain?",
   "options": [
-   "1",
    "3",
    "0",
+   "1",
    "11"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Write mode empties the file before anything new is stored.",
   "topic_tag": "file modes"
  },
@@ -5638,10 +5638,10 @@
   "difficulty": "easy",
   "question": "A file holds 3 lines. lines = f.readlines() is run. What is len(lines)?",
   "options": [
-   "13",
-   "3",
    "4",
-   "2"
+   "3",
+   "2",
+   "1"
   ],
   "answer_index": 1,
   "explanation": "Each line becomes one element of the returned list.",
@@ -5654,12 +5654,12 @@
   "difficulty": "easy",
   "question": "f.readlines() is run on a file of 5 lines. What is len(lines)?",
   "options": [
+   "0",
    "5",
-   "15",
-   "10",
-   "0"
+   "4",
+   "10"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Each line becomes one element of the returned list.",
   "topic_tag": "reading files"
  },
@@ -5670,12 +5670,12 @@
   "difficulty": "easy",
   "question": "A file holds 2 lines. It is opened with mode \"a\" and one line is written. How many lines does it hold now?",
   "options": [
-   "1",
-   "2",
+   "3",
    "6",
-   "3"
+   "1",
+   "2"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Append mode writes at the end and keeps what was already there.",
   "topic_tag": "file modes"
  },
@@ -5686,12 +5686,12 @@
   "difficulty": "easy",
   "question": "A file of 4 lines is opened in append mode and one line is written. What is the line count now?",
   "options": [
-   "0",
-   "15",
    "5",
-   "10"
+   "10",
+   "4",
+   "0"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Append mode writes at the end and keeps what was already there.",
   "topic_tag": "file modes"
  },
@@ -5703,11 +5703,11 @@
   "question": "try: x = 10 / 2; except ZeroDivisionError: x = 0. What is x?",
   "options": [
    "10",
-   "15",
    "5",
-   "20"
+   "4",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The divisor is not zero, so the division succeeds and the handler never runs.",
   "topic_tag": "exceptions"
  },
@@ -5718,12 +5718,12 @@
   "difficulty": "easy",
   "question": "try: x = 10 / 5; except ZeroDivisionError: x = 0. What does x hold?",
   "options": [
-   "12",
+   "2",
    "4",
    "5",
-   "2"
+   "12"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The divisor is not zero, so the division succeeds and the handler never runs.",
   "topic_tag": "exceptions"
  },
@@ -5734,12 +5734,12 @@
   "difficulty": "easy",
   "question": "try: n = int(\"abc\"); except ValueError: n = 2. What is n?",
   "options": [
-   "2",
    "3",
-   "1",
-   "4"
+   "4",
+   "2",
+   "1"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Converting a non-numeric string raises ValueError, so the handler sets the value.",
   "topic_tag": "exceptions"
  },
@@ -5750,12 +5750,12 @@
   "difficulty": "easy",
   "question": "int(\"abc\") raises inside a try whose handler sets n = 3. What is n?",
   "options": [
-   "13",
+   "2",
+   "1",
    "4",
-   "3",
-   "6"
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Converting a non-numeric string raises ValueError, so the handler sets the value.",
   "topic_tag": "exceptions"
  },
@@ -5782,12 +5782,12 @@
   "difficulty": "easy",
   "question": "After a with block that opened one file finishes, how many handles stay open?",
   "options": [
-   "1",
    "0",
+   "10",
    "2",
-   "10"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The with statement closes the file when the block finishes, even if it fails.",
   "topic_tag": "with statement"
  },
@@ -5798,12 +5798,12 @@
   "difficulty": "easy",
   "question": "A text file holds 4 characters and no newlines. f.read() is called once. What is len(text)?",
   "options": [
-   "4",
    "5",
-   "8",
-   "3"
+   "3",
+   "2",
+   "4"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "One read without arguments returns the whole remaining content.",
   "topic_tag": "reading files"
  },
@@ -5814,10 +5814,10 @@
   "difficulty": "easy",
   "question": "A file of 6 characters with no newlines is read once with f.read(). What is len(text)?",
   "options": [
-   "16",
    "5",
+   "12",
    "6",
-   "12"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "One read without arguments returns the whole remaining content.",
@@ -5830,12 +5830,12 @@
   "difficulty": "medium",
   "question": "try: x = int(\"4\") / 1. except ZeroDivisionError: x = -1. finally: x = x + 1. What is x?",
   "options": [
-   "5",
-   "10",
    "0",
-   "15"
+   "4",
+   "10",
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The try block succeeds and the finally block always runs afterwards.",
   "topic_tag": "finally"
  },
@@ -5846,10 +5846,10 @@
   "difficulty": "medium",
   "question": "try: x = int(\"4\") / 2; except ZeroDivisionError: x = -1; finally: x = x + 1. What is x?",
   "options": [
-   "13",
-   "1.5",
+   "2",
+   "1",
    "3",
-   "2"
+   "1.5"
   ],
   "answer_index": 2,
   "explanation": "The try block succeeds and the finally block always runs afterwards.",
@@ -5862,12 +5862,12 @@
   "difficulty": "medium",
   "question": "def f(): try: return 5; finally: print(\"done\"). How many times does f() print done?",
   "options": [
+   "11",
    "0",
    "2",
-   "1",
-   "11"
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The finally block runs once on the way out, whatever the try block returns.",
   "topic_tag": "finally"
  },
@@ -5878,12 +5878,12 @@
   "difficulty": "medium",
   "question": "def f(): try: return 6; finally: print(\"done\"). How many times is done printed?",
   "options": [
-   "1",
    "0",
-   "2",
-   "11"
+   "1",
+   "11",
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The finally block runs once on the way out, whatever the try block returns.",
   "topic_tag": "finally"
  },
@@ -5894,12 +5894,12 @@
   "difficulty": "medium",
   "question": "try: try: 1 / 0; except TypeError: pass; except ZeroDivisionError: raise. except ZeroDivisionError: pass. How many handlers run in total?",
   "options": [
-   "3",
-   "2",
    "4",
-   "1"
+   "1",
+   "2",
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The inner handler for the division error re-raises, and the outer one catches it.",
   "topic_tag": "exception flow"
  },
@@ -5910,12 +5910,12 @@
   "difficulty": "medium",
   "question": "An inner handler re-raises the division error and an outer one catches it. How many handlers run in total?",
   "options": [
-   "2",
    "12",
+   "2",
    "3",
    "1"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The inner handler for the division error re-raises, and the outer one catches it.",
   "topic_tag": "exception flow"
  },
@@ -5926,12 +5926,12 @@
   "difficulty": "medium",
   "question": "A file holds 2 lines, of which one is empty. text.splitlines() is used and empty strings are skipped. How many items remain?",
   "options": [
-   "2",
+   "1",
    "11",
-   "0",
-   "1"
+   "2",
+   "0"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "Skipping the blank line leaves one item for each line that carries text.",
   "topic_tag": "reading files"
  },
@@ -5942,10 +5942,10 @@
   "difficulty": "medium",
   "question": "A file of 3 lines has one empty line, and blank items are skipped. How many items remain?",
   "options": [
+   "12",
    "1",
-   "3",
    "2",
-   "12"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "Skipping the blank line leaves one item for each line that carries text.",
@@ -5958,12 +5958,12 @@
   "difficulty": "medium",
   "question": "try: 1 / 0. except (ValueError, ZeroDivisionError): x = 3. What is x?",
   "options": [
-   "6",
-   "13",
-   "3",
-   "4"
+   "1",
+   "2",
+   "4",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The tuple lists the types this handler accepts, and the raised type is one of them.",
   "topic_tag": "exceptions"
  },
@@ -5974,12 +5974,12 @@
   "difficulty": "medium",
   "question": "A handler lists (ValueError, ZeroDivisionError) and sets x = 4. What is x after 1 / 0?",
   "options": [
-   "8",
    "4",
+   "5",
    "2",
-   "5"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The tuple lists the types this handler accepts, and the raised type is one of them.",
   "topic_tag": "exceptions"
  },
@@ -5990,10 +5990,10 @@
   "difficulty": "medium",
   "question": "try: raise ValueError(\"bad\"). except ValueError: x = 2. except Exception: x = 0. What is x?",
   "options": [
-   "3",
+   "4",
    "2",
-   "12",
-   "4"
+   "3",
+   "12"
   ],
   "answer_index": 1,
   "explanation": "Handlers are tried in order and the first matching type wins.",
@@ -6006,12 +6006,12 @@
   "difficulty": "medium",
   "question": "A ValueError is raised and the clauses are ValueError first, Exception second. What is x?",
   "options": [
-   "4",
    "2",
-   "3",
-   "6"
+   "4",
+   "1",
+   "3"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "Handlers are tried in order and the first matching type wins.",
   "topic_tag": "exception order"
  },
@@ -6022,12 +6022,12 @@
   "difficulty": "medium",
   "question": "A file holds 3 lines. It is opened with mode \"w\" and two lines are written. How many lines does it hold now?",
   "options": [
+   "4",
    "2",
-   "5",
    "3",
-   "4"
+   "5"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "Write mode removes the old content, so only the new lines remain.",
   "topic_tag": "file modes"
  },
@@ -6040,10 +6040,10 @@
   "options": [
    "12",
    "5",
-   "7",
-   "2"
+   "2",
+   "7"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Write mode removes the old content, so only the new lines remain.",
   "topic_tag": "file modes"
  },
@@ -6055,11 +6055,11 @@
   "question": "def f(): try: return 1; finally: return 9. What does f() return?",
   "options": [
    "10",
-   "18",
-   "11",
-   "9"
+   "9",
+   "1",
+   "8"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "The finally block runs last, so its return replaces the earlier one.",
   "topic_tag": "finally"
  },
@@ -6071,8 +6071,8 @@
   "question": "A function returns 2 in its try block but its finally block returns 9. What value reaches the caller?",
   "options": [
    "9",
-   "18",
    "2",
+   "8",
    "11"
   ],
   "answer_index": 0,
@@ -6086,12 +6086,12 @@
   "difficulty": "hard",
   "question": "A handler for ValueError raises TypeError from inside its own body. What reaches the caller?",
   "options": [
-   "the TypeError",
-   "both exceptions merged",
    "no exception",
-   "the ValueError"
+   "the TypeError",
+   "the ValueError",
+   "both exceptions merged"
   ],
-  "answer_index": 0,
+  "answer_index": 1,
   "explanation": "The new exception is raised inside the handler and is not caught by that same try.",
   "topic_tag": "exception flow"
  },
@@ -6102,10 +6102,10 @@
   "difficulty": "hard",
   "question": "When an except block raises a different exception, what does the caller see?",
   "options": [
-   "the ValueError",
+   "both exceptions merged",
    "the TypeError",
    "no exception",
-   "both exceptions merged"
+   "the ValueError"
   ],
   "answer_index": 1,
   "explanation": "The new exception is raised inside the handler and is not caught by that same try.",
@@ -6118,12 +6118,12 @@
   "difficulty": "hard",
   "question": "A with block opens one file, then raises inside the block. How many handles are still open once the block has finished?",
   "options": [
+   "2",
    "10",
-   "0",
    "1",
-   "2"
+   "0"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The context manager closes the file on the way out, including when an exception escapes.",
   "topic_tag": "with statement"
  },
@@ -6134,12 +6134,12 @@
   "difficulty": "hard",
   "question": "An exception escapes from inside a with statement that opened a single file. How many handles stay open?",
   "options": [
-   "3",
    "0",
    "1",
+   "3",
    "2"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The context manager closes the file on the way out, including when an exception escapes.",
   "topic_tag": "with statement"
  },
@@ -6150,12 +6150,12 @@
   "difficulty": "hard",
   "question": "class Base(Exception) and class Child(Base) exist. A Child is raised and the clauses are except Base first, except Child second. What is x set to?",
   "options": [
-   "neither clause",
-   "both clauses",
    "the child clause",
-   "the base clause"
+   "the base clause",
+   "neither clause",
+   "both clauses"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Clauses are tried in order and a base class matches its subclasses, so the first one wins.",
   "topic_tag": "exception hierarchy"
  },
@@ -6166,9 +6166,9 @@
   "difficulty": "hard",
   "question": "With the base class clause written before the child clause, which handler catches a raised Child exception?",
   "options": [
-   "both clauses",
    "neither clause",
    "the child clause",
+   "both clauses",
    "the base clause"
   ],
   "answer_index": 3,
@@ -6182,12 +6182,12 @@
   "difficulty": "easy",
   "question": "A file holds 4 lines. It is opened with mode \"w\" and one line is written. How many lines does it hold now?",
   "options": [
-   "4",
-   "11",
    "0",
-   "1"
+   "11",
+   "1",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Write mode empties the file before anything new is stored.",
   "topic_tag": "file modes"
  },
@@ -6198,12 +6198,12 @@
   "difficulty": "easy",
   "question": "A file holds 7 lines. lines = f.readlines() is run. What is len(lines)?",
   "options": [
-   "7",
-   "6",
    "17",
-   "14"
+   "6",
+   "14",
+   "7"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "Each line becomes one element of the returned list.",
   "topic_tag": "reading files"
  },
@@ -6214,12 +6214,12 @@
   "difficulty": "easy",
   "question": "A file holds 6 lines. It is opened with mode \"a\" and one line is written. How many lines does it hold now?",
   "options": [
-   "6",
-   "14",
    "17",
-   "7"
+   "7",
+   "6",
+   "14"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Append mode writes at the end and keeps what was already there.",
   "topic_tag": "file modes"
  },
@@ -6230,12 +6230,12 @@
   "difficulty": "easy",
   "question": "try: x = 10 / 8; except ZeroDivisionError: x = 0. What is x?",
   "options": [
-   "1.875",
+   "0.125",
    "0.625",
-   "1.25",
-   "11.25"
+   "0.25",
+   "1.25"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The divisor is not zero, so the division succeeds and the handler never runs.",
   "topic_tag": "exceptions"
  },
@@ -6246,8 +6246,8 @@
   "difficulty": "easy",
   "question": "try: n = int(\"abc\"); except ValueError: n = 5. What is n?",
   "options": [
-   "15",
    "10",
+   "15",
    "0",
    "5"
   ],
@@ -6262,12 +6262,12 @@
   "difficulty": "easy",
   "question": "A text file holds 9 characters and no newlines. f.read() is called once. What is len(text)?",
   "options": [
-   "11",
+   "10",
+   "8",
    "9",
-   "18",
-   "10"
+   "3"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "One read without arguments returns the whole remaining content.",
   "topic_tag": "reading files"
  },
@@ -6278,12 +6278,12 @@
   "difficulty": "medium",
   "question": "try: x = int(\"4\") / 3. except ZeroDivisionError: x = -1. finally: x = x + 1. What is x?",
   "options": [
-   "1.333",
+   "0.3333",
+   "1",
    "2.333",
-   "4.667",
-   "0.3333"
+   "1.333"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The try block succeeds and the finally block always runs afterwards.",
   "topic_tag": "finally"
  },
@@ -6294,12 +6294,12 @@
   "difficulty": "medium",
   "question": "def f(): try: return 8; finally: print(\"done\"). How many times does f() print done?",
   "options": [
-   "11",
+   "2",
    "0",
-   "1",
-   "2"
+   "11",
+   "1"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The finally block runs once on the way out, whatever the try block returns.",
   "topic_tag": "finally"
  },
@@ -6310,12 +6310,12 @@
   "difficulty": "medium",
   "question": "A file holds 5 lines, of which one is empty. text.splitlines() is used and empty strings are skipped. How many items remain?",
   "options": [
-   "3",
-   "5",
    "1",
-   "4"
+   "2",
+   "4",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Skipping the blank line leaves one item for each line that carries text.",
   "topic_tag": "reading files"
  },
@@ -6326,10 +6326,10 @@
   "difficulty": "medium",
   "question": "try: 1 / 0. except (ValueError, ZeroDivisionError): x = 6. What is x?",
   "options": [
-   "16",
+   "3",
    "7",
    "6",
-   "12"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "The tuple lists the types this handler accepts, and the raised type is one of them.",
@@ -6342,10 +6342,10 @@
   "difficulty": "medium",
   "question": "try: raise ValueError(\"bad\"). except ValueError: x = 4. except Exception: x = 0. What is x?",
   "options": [
-   "14",
+   "2",
    "4",
-   "8",
-   "5"
+   "5",
+   "3"
   ],
   "answer_index": 1,
   "explanation": "Handlers are tried in order and the first matching type wins.",
@@ -6358,12 +6358,12 @@
   "difficulty": "medium",
   "question": "A file holds 7 lines. It is opened with mode \"w\" and two lines are written. How many lines does it hold now?",
   "options": [
-   "9",
-   "4",
    "7",
-   "2"
+   "9",
+   "2",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "Write mode removes the old content, so only the new lines remain.",
   "topic_tag": "file modes"
  },
@@ -6374,9 +6374,9 @@
   "difficulty": "hard",
   "question": "def f(): try: return 3; finally: return 9. What does f() return?",
   "options": [
-   "12",
+   "3",
    "9",
-   "18",
+   "8",
    "10"
   ],
   "answer_index": 1,
@@ -6390,12 +6390,12 @@
   "difficulty": "hard",
   "question": "A function returns 4 in its try block but its finally block returns 9. What value reaches the caller?",
   "options": [
-   "13",
-   "18",
-   "9",
-   "4"
+   "3",
+   "4",
+   "8",
+   "9"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The finally block runs last, so its return replaces the earlier one.",
   "topic_tag": "finally"
  },
@@ -6424,8 +6424,8 @@
   "options": [
    "8",
    "10",
-   "16",
-   "12"
+   "4",
+   "7"
   ],
   "answer_index": 0,
   "explanation": "Every item is compared once before the search can report failure.",
@@ -6583,9 +6583,9 @@
   "question": "To verify that 5 items are in order, how many comparisons between neighbours are needed?",
   "options": [
    "5",
-   "14",
+   "2",
    "4",
-   "10"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "Each item is compared with the one after it, and the last has no successor.",
@@ -6615,8 +6615,8 @@
   "question": "a = [5, 1, 2] and b = sorted(a) runs. What does a[0] hold?",
   "options": [
    "5",
-   "10",
-   "15",
+   "2",
+   "1",
    "0"
   ],
   "answer_index": 0,
@@ -6727,8 +6727,8 @@
   "question": "Two sorted lists of 3 and 3 items are merged. What is the largest number of comparisons the merge can make?",
   "options": [
    "5",
-   "15",
-   "10",
+   "3",
+   "4",
    "0"
   ],
   "answer_index": 0,
@@ -6742,10 +6742,10 @@
   "difficulty": "medium",
   "question": "Merging sorted runs of 3 and 4 items costs at most how many comparisons?",
   "options": [
-   "16",
+   "3",
    "6",
    "7",
-   "12"
+   "4"
   ],
   "answer_index": 1,
   "explanation": "The last element needs no comparison, since the other list is already exhausted.",
@@ -6758,7 +6758,7 @@
   "difficulty": "medium",
   "question": "A linear search over 8 items finds its target at index 3. How many comparisons did it make?",
   "options": [
-   "8",
+   "2",
    "3",
    "4",
    "1"
@@ -6774,10 +6774,10 @@
   "difficulty": "medium",
   "question": "A linear search over 10 items stops at index 5. How many comparisons did it make?",
   "options": [
-   "10",
+   "2",
    "6",
    "5",
-   "12"
+   "3"
   ],
   "answer_index": 1,
   "explanation": "Indexes start at zero, so the item at index p is reached on the p plus first comparison.",
@@ -6790,10 +6790,10 @@
   "difficulty": "medium",
   "question": "A sorted list holds 512 items. What is the largest number of comparisons binary search can make?",
   "options": [
-   "12",
+   "1",
    "11",
    "10",
-   "20"
+   "5"
   ],
   "answer_index": 2,
   "explanation": "The worst case is one comparison per halving of the size.",
@@ -6807,9 +6807,9 @@
   "question": "What is the worst case comparison count of binary search on a sorted list of 1000 items?",
   "options": [
    "10",
-   "12",
+   "1",
    "11",
-   "20"
+   "5"
   ],
   "answer_index": 0,
   "explanation": "The worst case is one comparison per halving of the size.",
@@ -6822,8 +6822,8 @@
   "difficulty": "medium",
   "question": "A scan finds the largest value in a list of 5 items. How many comparisons does it need?",
   "options": [
-   "14",
-   "10",
+   "2",
+   "3",
    "5",
    "4"
   ],
@@ -6839,9 +6839,9 @@
   "question": "Finding the largest value in 7 items by scanning takes how many comparisons?",
   "options": [
    "6",
-   "16",
+   "5",
    "12",
-   "21"
+   "3"
   ],
   "answer_index": 0,
   "explanation": "The first item becomes the running maximum and every other item is compared once.",
@@ -6872,8 +6872,8 @@
   "options": [
    "3",
    "4",
-   "8",
-   "13"
+   "2",
+   "1"
   ],
   "answer_index": 0,
   "explanation": "Each probe halves the range, and the count stops when the middle element matches.",
@@ -6886,9 +6886,9 @@
   "difficulty": "hard",
   "question": "Insertion sort runs on 0. How many element shifts does it perform in total?",
   "options": [
-   "12",
+   "3",
    "10",
-   "11",
+   "5",
    "6"
   ],
   "answer_index": 3,
@@ -6903,9 +6903,9 @@
   "question": "Sorting 1 with insertion sort moves elements how many times?",
   "options": [
    "3",
-   "7",
+   "1",
    "4",
-   "6"
+   "2"
   ],
   "answer_index": 0,
   "explanation": "Every inversion is removed by one shift, so the shift count equals the number of inversions.",
@@ -6918,8 +6918,8 @@
   "difficulty": "hard",
   "question": "Bubble sort runs on 0 with no early exit. How many swaps does it make?",
   "options": [
-   "16",
-   "12",
+   "3",
+   "5",
    "6",
    "10"
   ],
@@ -6934,8 +6934,8 @@
   "difficulty": "hard",
   "question": "How many neighbouring swaps does a plain bubble sort perform on 1?",
   "options": [
-   "13",
-   "6",
+   "1",
+   "2",
    "3",
    "4"
   ],
@@ -6951,8 +6951,8 @@
   "question": "A linear search scans a list of 12 items for a value that is not present. How many comparisons does it make?",
   "options": [
    "12",
-   "13",
-   "24",
+   "4",
+   "6",
    "11"
   ],
   "answer_index": 0,
@@ -6967,9 +6967,9 @@
   "question": "A binary search runs on a sorted list of 32 items. What is the largest number of comparisons it can need?",
   "options": [
    "12",
-   "32",
+   "3",
    "6",
-   "16"
+   "5"
   ],
   "answer_index": 2,
   "explanation": "Each comparison halves the range, so the count follows the base-two logarithm of the size.",
@@ -6999,8 +6999,8 @@
   "question": "Bubble sort runs on a list of 9 items. How many passes are needed to guarantee the list is sorted?",
   "options": [
    "8",
-   "16",
-   "12",
+   "4",
+   "7",
    "10"
   ],
   "answer_index": 0,
@@ -7030,8 +7030,8 @@
   "difficulty": "easy",
   "question": "A list of 7 items is checked to confirm it is sorted. How many neighbouring comparisons are needed?",
   "options": [
-   "16",
-   "21",
+   "5",
+   "3",
    "6",
    "12"
   ],
@@ -7048,7 +7048,7 @@
   "options": [
    "2",
    "4",
-   "8",
+   "3",
    "1"
   ],
   "answer_index": 1,
@@ -7094,8 +7094,8 @@
   "difficulty": "medium",
   "question": "Two sorted lists of 4 and 5 items are merged. What is the largest number of comparisons the merge can make?",
   "options": [
-   "16",
-   "20",
+   "5",
+   "4",
    "10",
    "8"
   ],
@@ -7110,9 +7110,9 @@
   "difficulty": "medium",
   "question": "A linear search over 12 items finds its target at index 7. How many comparisons did it make?",
   "options": [
-   "16",
+   "7",
    "10",
-   "12",
+   "4",
    "8"
   ],
   "answer_index": 3,
@@ -7174,10 +7174,10 @@
   "difficulty": "hard",
   "question": "Insertion sort runs on 2. How many element shifts does it perform in total?",
   "options": [
-   "12",
+   "2",
    "6",
    "3",
-   "10"
+   "5"
   ],
   "answer_index": 1,
   "explanation": "Every inversion is removed by one shift, so the shift count equals the number of inversions.",
@@ -7192,8 +7192,8 @@
   "options": [
    "9",
    "4",
-   "14",
-   "10"
+   "3",
+   "2"
   ],
   "answer_index": 1,
   "explanation": "Every inversion is removed by one shift, so the shift count equals the number of inversions.",
@@ -7208,10 +7208,10 @@
   "options": [
    "10",
    "15",
-   "5",
-   "25"
+   "25",
+   "5"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "One pass per item at constant cost gives a total proportional to the count.",
   "topic_tag": "big o"
  },
@@ -7222,12 +7222,12 @@
   "difficulty": "easy",
   "question": "A loop over 10 items with constant work per item performs how many units of work?",
   "options": [
-   "100",
-   "20",
-   "10",
-   "11"
+   "1",
+   "5",
+   "11",
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "One pass per item at constant cost gives a total proportional to the count.",
   "topic_tag": "big o"
  },
@@ -7238,10 +7238,10 @@
   "difficulty": "easy",
   "question": "A block of straight-line code with no loops and no recursion runs. What is its time complexity?",
   "options": [
-   "O(log n)",
+   "O(n^2)",
    "O(1)",
    "O(n)",
-   "O(n^2)"
+   "O(log n)"
   ],
   "answer_index": 1,
   "explanation": "A fixed number of steps does not depend on the input size.",
@@ -7254,12 +7254,12 @@
   "difficulty": "easy",
   "question": "Straight-line code with no loop and no recursion has what time complexity?",
   "options": [
-   "O(n)",
-   "O(log n)",
    "O(n^2)",
-   "O(1)"
+   "O(n)",
+   "O(1)",
+   "O(log n)"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "A fixed number of steps does not depend on the input size.",
   "topic_tag": "big o"
  },
@@ -7270,10 +7270,10 @@
   "difficulty": "easy",
   "question": "Two loops run one after the other, each over all 4 items. How many iterations happen in total?",
   "options": [
-   "12",
+   "7",
    "8",
-   "10",
-   "16"
+   "4",
+   "10"
   ],
   "answer_index": 1,
   "explanation": "Sequential loops add their counts rather than multiply them.",
@@ -7286,8 +7286,8 @@
   "difficulty": "easy",
   "question": "Two separate loops, each over 6 items, run in sequence. How many iterations happen in total?",
   "options": [
-   "36",
-   "24",
+   "6",
+   "11",
    "13",
    "12"
   ],
@@ -7302,12 +7302,12 @@
   "difficulty": "easy",
   "question": "A nested loop has an outer run of 3 and an inner run of 3. How many times does the inner body execute?",
   "options": [
-   "10",
-   "18",
+   "3",
    "9",
-   "11"
+   "8",
+   "10"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The inner loop repeats in full for every outer turn.",
   "topic_tag": "big o"
  },
@@ -7318,12 +7318,12 @@
   "difficulty": "easy",
   "question": "An outer loop of 5 turns holds an inner loop of 5 turns. How many inner body executions occur?",
   "options": [
-   "35",
    "25",
-   "50",
+   "24",
+   "5",
    "10"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The inner loop repeats in full for every outer turn.",
   "topic_tag": "big o"
  },
@@ -7336,8 +7336,8 @@
   "options": [
    "O(n)",
    "O(1)",
-   "O(n log n)",
-   "O(n^2)"
+   "O(n^2)",
+   "O(n log n)"
   ],
   "answer_index": 1,
   "explanation": "The count is a constant, so the cost does not grow with the input.",
@@ -7351,9 +7351,9 @@
   "question": "A loop that always runs 3 times regardless of the input has what complexity?",
   "options": [
    "O(n log n)",
-   "O(n^2)",
+   "O(n)",
    "O(1)",
-   "O(n)"
+   "O(n^2)"
   ],
   "answer_index": 2,
   "explanation": "The count is a constant, so the cost does not grow with the input.",
@@ -7366,12 +7366,12 @@
   "difficulty": "easy",
   "question": "A loop over 4 items prints each one. What is the number of print calls?",
   "options": [
-   "16",
    "1",
-   "4",
-   "14"
+   "3",
+   "2",
+   "4"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "One print happens per item visited.",
   "topic_tag": "big o"
  },
@@ -7398,10 +7398,10 @@
   "difficulty": "easy",
   "question": "An array of 6 items is read at a known index. How many elements must be examined?",
   "options": [
-   "2",
-   "1",
    "3",
-   "6"
+   "1",
+   "6",
+   "2"
   ],
   "answer_index": 1,
   "explanation": "Indexing computes the address directly, so a single element is fetched.",
@@ -7414,12 +7414,12 @@
   "difficulty": "easy",
   "question": "Reading one known index of an array of 8 items examines how many elements?",
   "options": [
-   "2",
-   "8",
    "1",
+   "8",
+   "2",
    "4"
   ],
-  "answer_index": 2,
+  "answer_index": 0,
   "explanation": "Indexing computes the address directly, so a single element is fetched.",
   "topic_tag": "big o"
  },
@@ -7431,11 +7431,11 @@
   "question": "A nested loop has both the outer and the inner run equal to 4. What is the complexity?",
   "options": [
    "O(1)",
-   "O(n^2)",
    "O(n)",
+   "O(n^2)",
    "O(log n)"
   ],
-  "answer_index": 1,
+  "answer_index": 2,
   "explanation": "The inner loop repeats for every outer turn, which multiplies the counts.",
   "topic_tag": "big o"
  },
@@ -7446,12 +7446,12 @@
   "difficulty": "medium",
   "question": "Both loops of a nested pair run 5 times. What is the complexity?",
   "options": [
-   "O(1)",
-   "O(n^2)",
    "O(log n)",
-   "O(n)"
+   "O(1)",
+   "O(n)",
+   "O(n^2)"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "The inner loop repeats for every outer turn, which multiplies the counts.",
   "topic_tag": "big o"
  },
@@ -7462,8 +7462,8 @@
   "difficulty": "medium",
   "question": "A loop halves its counter each pass, starting from 16. How many passes does it make?",
   "options": [
-   "16",
-   "14",
+   "2",
+   "3",
    "8",
    "4"
   ],
@@ -7479,11 +7479,11 @@
   "question": "A counter starts at 32 and is halved on each pass. How many passes happen?",
   "options": [
    "16",
-   "32",
    "5",
+   "32",
    "10"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "Each pass removes half of the remaining range, so the count follows the logarithm.",
   "topic_tag": "big o"
  },
@@ -7494,12 +7494,12 @@
   "difficulty": "medium",
   "question": "A loop doubles its counter from 1 until it reaches 8. How many passes does it make?",
   "options": [
-   "8",
-   "4",
-   "13",
-   "3"
+   "2",
+   "1",
+   "3",
+   "4"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The counter passes 1, 2, 4 and so on, so the step count is the logarithm of the limit.",
   "topic_tag": "big o"
  },
@@ -7510,12 +7510,12 @@
   "difficulty": "medium",
   "question": "A counter starts at 1 and doubles until it reaches 16. How many passes happen?",
   "options": [
-   "16",
-   "14",
+   "8",
    "4",
-   "8"
+   "1",
+   "2"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The counter passes 1, 2, 4 and so on, so the step count is the logarithm of the limit.",
   "topic_tag": "big o"
  },
@@ -7526,9 +7526,9 @@
   "difficulty": "medium",
   "question": "A loop runs 4 times and each pass runs a second loop 4 times with one operation inside. How many operations happen?",
   "options": [
-   "32",
-   "17",
    "12",
+   "4",
+   "8",
    "16"
   ],
   "answer_index": 3,
@@ -7542,10 +7542,10 @@
   "difficulty": "medium",
   "question": "An outer loop of 6 passes contains an inner loop of 6 passes with one operation. How many operations happen?",
   "options": [
-   "30",
+   "12",
    "36",
-   "72",
-   "12"
+   "30",
+   "6"
   ],
   "answer_index": 1,
   "explanation": "The inner count multiplies by the outer count.",
@@ -7559,11 +7559,11 @@
   "question": "A function calls itself once on an input of size n minus one and does constant work. What is the complexity?",
   "options": [
    "O(n^2)",
-   "O(1)",
+   "O(n)",
    "O(log n)",
-   "O(n)"
+   "O(1)"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "One call per unit of input gives linear depth and linear total work.",
   "topic_tag": "recursion"
  },
@@ -7574,12 +7574,12 @@
   "difficulty": "medium",
   "question": "A recursive function makes one call on n minus one and does constant work. What is the complexity?",
   "options": [
-   "O(n)",
-   "O(log n)",
+   "O(n^2)",
    "O(1)",
-   "O(n^2)"
+   "O(n)",
+   "O(log n)"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "One call per unit of input gives linear depth and linear total work.",
   "topic_tag": "recursion"
  },
@@ -7591,9 +7591,9 @@
   "question": "Merge sort runs on 2 items. What is its time complexity?",
   "options": [
    "O(n log n)",
-   "O(n^2)",
    "O(log n)",
-   "O(n)"
+   "O(n)",
+   "O(n^2)"
   ],
   "answer_index": 0,
   "explanation": "The list is halved into log n levels and each level merges n items.",
@@ -7606,9 +7606,9 @@
   "difficulty": "medium",
   "question": "What is the time complexity of merge sort on 3 items?",
   "options": [
-   "O(n)",
-   "O(n^2)",
    "O(log n)",
+   "O(n^2)",
+   "O(n)",
    "O(n log n)"
   ],
   "answer_index": 3,
@@ -7622,12 +7622,12 @@
   "difficulty": "medium",
   "question": "Binary search runs on a sorted array. What is its time complexity?",
   "options": [
-   "O(log n)",
-   "O(1)",
    "O(n)",
+   "O(1)",
+   "O(log n)",
    "O(n log n)"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The range halves with every comparison, which gives a logarithmic number of steps.",
   "topic_tag": "search cost"
  },
@@ -7638,12 +7638,12 @@
   "difficulty": "medium",
   "question": "What is the time complexity of binary search on a sorted array?",
   "options": [
-   "O(n)",
-   "O(1)",
    "O(n log n)",
-   "O(log n)"
+   "O(n)",
+   "O(log n)",
+   "O(1)"
   ],
-  "answer_index": 3,
+  "answer_index": 2,
   "explanation": "The range halves with every comparison, which gives a logarithmic number of steps.",
   "topic_tag": "search cost"
  },
@@ -7654,12 +7654,12 @@
   "difficulty": "medium",
   "question": "An outer loop runs 3 times and an inner loop runs 3 times on every outer pass. How many inner iterations happen?",
   "options": [
-   "9",
-   "11",
-   "18",
-   "10"
+   "8",
+   "10",
+   "3",
+   "9"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "A constant inner count multiplies the outer count, so the total stays linear.",
   "topic_tag": "operation counting"
  },
@@ -7672,8 +7672,8 @@
   "options": [
    "6",
    "10",
-   "12",
-   "16"
+   "3",
+   "4"
   ],
   "answer_index": 0,
   "explanation": "The counts 0 through n minus one form a triangular sum.",
@@ -7688,8 +7688,8 @@
   "options": [
    "10",
    "15",
-   "20",
-   "25"
+   "1",
+   "5"
   ],
   "answer_index": 0,
   "explanation": "The counts 0 through n minus one form a triangular sum.",
@@ -7702,12 +7702,12 @@
   "difficulty": "hard",
   "question": "A recurrence calls itself twice on half the input and does constant work. How many calls happen for n = 4?",
   "options": [
+   "6",
+   "4",
    "7",
-   "16",
-   "17",
    "14"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "The recursion tree has n leaves and n minus one internal nodes.",
   "topic_tag": "recurrence"
  },
@@ -7719,9 +7719,9 @@
   "question": "For T(n) = 2T(n/2) + 1 with n = 8, how many calls of the function run?",
   "options": [
    "15",
-   "64",
-   "16",
-   "30"
+   "2",
+   "1",
+   "16"
   ],
   "answer_index": 0,
   "explanation": "The recursion tree has n leaves and n minus one internal nodes.",
@@ -7734,12 +7734,12 @@
   "difficulty": "hard",
   "question": "A loop does 8 work, then half of that, then a quarter, and so on down to 1. What is the total work?",
   "options": [
-   "16",
-   "64",
+   "1",
    "15",
-   "30"
+   "8",
+   "16"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The geometric series doubles the largest term and loses one.",
   "topic_tag": "series"
  },
@@ -7750,9 +7750,9 @@
   "difficulty": "hard",
   "question": "Summing 16 + 16 / 2 + 16 / 4 and so on down to 1 gives what value?",
   "options": [
-   "256",
+   "2",
    "31",
-   "62",
+   "4",
    "16"
   ],
   "answer_index": 1,
@@ -7766,12 +7766,12 @@
   "difficulty": "easy",
   "question": "A loop runs once for each of 20 items and does constant work inside. How many units of work does it perform?",
   "options": [
+   "10",
+   "19",
    "20",
-   "400",
-   "40",
-   "10"
+   "2"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "One pass per item at constant cost gives a total proportional to the count.",
   "topic_tag": "big o"
  },
@@ -7782,12 +7782,12 @@
   "difficulty": "easy",
   "question": "Two loops run one after the other, each over all 9 items. How many iterations happen in total?",
   "options": [
+   "17",
+   "11",
    "18",
-   "81",
-   "36",
-   "11"
+   "9"
   ],
-  "answer_index": 0,
+  "answer_index": 2,
   "explanation": "Sequential loops add their counts rather than multiply them.",
   "topic_tag": "big o"
  },
@@ -7798,12 +7798,12 @@
   "difficulty": "easy",
   "question": "A nested loop has an outer run of 8 and an inner run of 8. How many times does the inner body execute?",
   "options": [
-   "64",
-   "128",
+   "16",
+   "8",
    "32",
-   "16"
+   "64"
   ],
-  "answer_index": 0,
+  "answer_index": 3,
   "explanation": "The inner loop repeats in full for every outer turn.",
   "topic_tag": "big o"
  },
@@ -7814,10 +7814,10 @@
   "difficulty": "easy",
   "question": "A loop with a fixed count of 5 runs once, independent of the input size. What is its complexity?",
   "options": [
-   "O(n^2)",
    "O(n)",
+   "O(n log n)",
    "O(1)",
-   "O(n log n)"
+   "O(n^2)"
   ],
   "answer_index": 2,
   "explanation": "The count is a constant, so the cost does not grow with the input.",
@@ -7830,12 +7830,12 @@
   "difficulty": "easy",
   "question": "A loop over 10 items prints each one. What is the number of print calls?",
   "options": [
-   "11",
-   "20",
-   "100",
-   "10"
+   "5",
+   "10",
+   "1",
+   "11"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "One print happens per item visited.",
   "topic_tag": "big o"
  },
@@ -7846,12 +7846,12 @@
   "difficulty": "easy",
   "question": "An array of 10 items is read at a known index. How many elements must be examined?",
   "options": [
+   "10",
    "2",
-   "1",
    "11",
-   "10"
+   "1"
   ],
-  "answer_index": 1,
+  "answer_index": 3,
   "explanation": "Indexing computes the address directly, so a single element is fetched.",
   "topic_tag": "big o"
  },
@@ -7862,12 +7862,12 @@
   "difficulty": "medium",
   "question": "A nested loop has both the outer and the inner run equal to 6. What is the complexity?",
   "options": [
-   "O(n)",
    "O(n^2)",
    "O(log n)",
+   "O(n)",
    "O(1)"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The inner loop repeats for every outer turn, which multiplies the counts.",
   "topic_tag": "big o"
  },
@@ -7878,12 +7878,12 @@
   "difficulty": "medium",
   "question": "A loop halves its counter each pass, starting from 64. How many passes does it make?",
   "options": [
-   "64",
    "12",
-   "32",
-   "6"
+   "6",
+   "5",
+   "3"
   ],
-  "answer_index": 3,
+  "answer_index": 1,
   "explanation": "Each pass removes half of the remaining range, so the count follows the logarithm.",
   "topic_tag": "big o"
  },
@@ -7896,8 +7896,8 @@
   "options": [
    "5",
    "10",
-   "16",
-   "32"
+   "4",
+   "1"
   ],
   "answer_index": 0,
   "explanation": "The counter passes 1, 2, 4 and so on, so the step count is the logarithm of the limit.",
@@ -7910,9 +7910,9 @@
   "difficulty": "medium",
   "question": "A loop runs 8 times and each pass runs a second loop 8 times with one operation inside. How many operations happen?",
   "options": [
-   "56",
-   "128",
+   "8",
    "16",
+   "56",
    "64"
   ],
   "answer_index": 3,
@@ -7926,12 +7926,12 @@
   "difficulty": "medium",
   "question": "Merge sort runs on 4 items. What is its time complexity?",
   "options": [
-   "O(n)",
-   "O(n^2)",
+   "O(log n)",
    "O(n log n)",
-   "O(log n)"
+   "O(n)",
+   "O(n^2)"
   ],
-  "answer_index": 2,
+  "answer_index": 1,
   "explanation": "The list is halved into log n levels and each level merges n items.",
   "topic_tag": "sorting cost"
  },
@@ -7942,12 +7942,12 @@
   "difficulty": "hard",
   "question": "The inner loop runs from 0 up to the current outer counter, and the outer loop runs from 0 to 6 minus one. How many inner iterations happen?",
   "options": [
+   "15",
+   "6",
    "21",
-   "30",
-   "36",
-   "15"
+   "14"
   ],
-  "answer_index": 3,
+  "answer_index": 0,
   "explanation": "The counts 0 through n minus one form a triangular sum.",
   "topic_tag": "operation counting"
  },
@@ -7958,12 +7958,12 @@
   "difficulty": "hard",
   "question": "For an outer loop over range(7) whose inner loop runs i times, what is the total inner count?",
   "options": [
-   "49",
    "21",
-   "28",
-   "42"
+   "7",
+   "20",
+   "28"
   ],
-  "answer_index": 1,
+  "answer_index": 0,
   "explanation": "The counts 0 through n minus one form a triangular sum.",
   "topic_tag": "operation counting"
  },
@@ -7975,11 +7975,11 @@
   "question": "A recurrence calls itself twice on half the input and does constant work. How many calls happen for n = 16?",
   "options": [
    "16",
+   "256",
    "62",
-   "31",
-   "256"
+   "31"
   ],
-  "answer_index": 2,
+  "answer_index": 3,
   "explanation": "The recursion tree has n leaves and n minus one internal nodes.",
   "topic_tag": "recurrence"
  },
@@ -7991,9 +7991,9 @@
   "question": "For T(n) = 2T(n/2) + 1 with n = 32, how many calls of the function run?",
   "options": [
    "63",
-   "126",
-   "32",
-   "1024"
+   "2",
+   "1",
+   "32"
   ],
   "answer_index": 0,
   "explanation": "The recursion tree has n leaves and n minus one internal nodes.",
