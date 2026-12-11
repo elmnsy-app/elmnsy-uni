@@ -54,7 +54,7 @@
   "difficulty": "medium",
   "question": "A person with no features of autoimmune disease has a positive antinuclear antibody test. How should this be interpreted?",
   "options": [
-   "Evidence of active nephritis",
+   "Active nephritis",
    "Confirmation of systemic lupus",
    "A common finding in health",
    "An indication to start steroids"
@@ -73,7 +73,7 @@
    "Reduced hepatic synthesis",
    "Dilution from fluid retention",
    "Consumption by complexes",
-   "Renal loss of the proteins"
+   "Renal protein loss"
   ],
   "answer_index": 2,
   "explanation": "Complement is consumed when activated by deposited complexes, so the measured level falls during active disease.",
@@ -232,7 +232,7 @@
   "options": [
    "Bone marrow stroma",
    "Thymic medulla",
-   "Splenic red pulp",
+   "Splenic pulp",
    "Germinal centre"
   ],
   "answer_index": 1,
