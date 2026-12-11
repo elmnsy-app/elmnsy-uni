@@ -56,11 +56,11 @@
   "options": [
    "Incomplete absorption and hepatic first-pass extraction remove part of the dose before it reaches the general circulation",
    "The fraction of an administered dose that reaches the systemic circulation unchanged",
-   "The eliminating enzymes become saturated, so a fixed amount is metabolised per unit time",
+   "It is the fraction of the oral dose that escapes the stomach, so its value is the same for oral and intravenous administration",
    "It explains why the same drug given orally and intravenously can differ greatly in the effect produced"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Zero-order kinetics. Bioavailability is defined as the fraction of an administered dose that reaches the systemic circulation unchanged.",
+  "explanation": "Bioavailability is the fraction of an administered dose that reaches the systemic circulation unchanged. An intravenous dose is taken as the reference and is 100%, so oral and intravenous routes cannot share the same value.",
   "topic_tag": "pharmacokinetics"
  },
  {
@@ -136,11 +136,11 @@
   "options": [
    "The volume of plasma from which drug is completely removed in unit time",
    "It is the parameter that determines maintenance dosing, since it measures capacity to remove drug rather than amount stored",
-   "Small dose increases can then produce disproportionate rises in concentration and toxicity, unlike first-order behaviour",
+   "It is the amount of drug stored in the body at steady state, so a larger volume of distribution always means a larger clearance",
    "Hepatic metabolism and renal excretion act in parallel, and the sum sets the rate of elimination"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Zero-order kinetics. Clearance is defined as the volume of plasma from which drug is completely removed in unit time.",
+  "explanation": "Clearance is the volume of plasma cleared of drug in unit time. It depends on organ blood flow and extraction, not on how much drug is stored, so a large volume of distribution does not raise it.",
   "topic_tag": "pharmacokinetics"
  },
  {
@@ -216,11 +216,11 @@
   "options": [
    "It prolongs the presence of the drug and can be interrupted by agents that alter gut flora or bind bile acids",
    "Reabsorption of a drug or its conjugate after biliary excretion into the intestine",
-   "Enhanced gene transcription raises the amount of cytochrome enzyme available to metabolise substrate drugs",
+   "It removes the drug permanently by trapping bile conjugates in the intestine so that they are never reabsorbed",
    "Gut bacteria hydrolyse conjugates and release the parent drug, which is absorbed again into portal blood"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Enzyme induction. Enterohepatic recycling is defined as reabsorption of a drug or its conjugate after biliary excretion into the intestine.",
+  "explanation": "Enterohepatic recycling returns drug to the circulation: gut bacteria hydrolyse biliary conjugates, the parent drug is reabsorbed into portal blood and exposure is prolonged rather than ended.",
   "topic_tag": "pharmacokinetics"
  },
  {
@@ -297,10 +297,10 @@
    "It develops slowly, accelerates the clearance of co-administered drugs and persists after the inducer is stopped",
    "Enhanced gene transcription raises the amount of cytochrome enzyme available to metabolise substrate drugs",
    "Increase in metabolising enzyme activity after repeated exposure to a chemical",
-   "A very large value indicates drug sequestered outside plasma, which is why removal by dialysis is ineffective"
+   "It appears within minutes of the first dose and fades as soon as the inducer is stopped, so no dose change is needed"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Volume of distribution. Enzyme induction is defined as increase in metabolising enzyme activity after repeated exposure to a chemical.",
+  "explanation": "Induction requires new enzyme synthesis, so it develops over days to weeks and regresses slowly. Substrate clearance rises and doses often need increasing while the inducer continues.",
   "topic_tag": "pharmacokinetics"
  },
  {
@@ -374,13 +374,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about First-order kinetics is INCORRECT?",
   "options": [
-   "Displacement from binding sites raises the free fraction and can intensify effect without any change in dose",
+   "A fixed amount of drug is removed in each unit of time whatever the concentration happens to be",
    "Elimination at a rate proportional to the plasma concentration",
    "It produces the predictable exponential decay that allows steady state to be reached in a few half-lives",
    "Enzyme capacity exceeds the amount of drug presented, so a constant fraction is removed in each interval"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Plasma protein binding. First-order kinetics is defined as elimination at a rate proportional to the plasma concentration.",
+  "explanation": "In first-order kinetics a fixed fraction is removed per unit time because enzymes are not saturated. A fixed amount per unit time describes zero-order kinetics.",
   "topic_tag": "pharmacokinetics"
  },
  {
@@ -456,11 +456,11 @@
   "options": [
    "Portal blood carries the absorbed drug through hepatocytes, where enzymes metabolise it before it reaches the systemic bed",
    "It limits the oral usefulness of heavily extracted drugs and is the reason some agents are given by another route",
-   "Increase in metabolising enzyme activity after repeated exposure to a chemical",
+   "It increases the amount of drug that reaches the systemic circulation after an oral dose, which is why oral doses are smaller than intravenous ones",
    "Presystemic elimination of an orally absorbed drug during its passage through the gut wall and liver"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Enzyme induction. First-pass metabolism is defined as presystemic elimination of an orally absorbed drug during its passage through the gut wall and liver.",
+  "explanation": "First-pass metabolism removes drug during passage through gut wall and liver, so less reaches the circulation. Oral doses of heavily extracted drugs are therefore larger, not smaller, than intravenous doses.",
   "topic_tag": "pharmacokinetics"
  },
  {
@@ -537,10 +537,10 @@
    "The time required for the plasma concentration to fall by one half",
    "It is determined by the ratio of volume of distribution to clearance, so either term can change it",
    "It governs the interval needed to reach steady state and the time taken for effect to fade after stopping",
-   "Portal blood carries the absorbed drug through hepatocytes, where enzymes metabolise it before it reaches the systemic bed"
+   "It is the time needed to eliminate the whole dose, so it equals four times the time to peak concentration"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes First-pass metabolism. Half-life is defined as the time required for the plasma concentration to fall by one half.",
+  "explanation": "Half-life is the time for the plasma concentration to fall by half. Four to five half-lives are needed to remove almost all the drug, and half-life is unrelated to the time to peak.",
   "topic_tag": "pharmacokinetics"
  },
  {
@@ -617,10 +617,10 @@
    "Only the unbound fraction diffuses to receptors and to eliminating organs, so binding acts as a reservoir",
    "Displacement from binding sites raises the free fraction and can intensify effect without any change in dose",
    "Reversible attachment of drug molecules to circulating proteins such as albumin",
-   "It limits the oral usefulness of heavily extracted drugs and is the reason some agents are given by another route"
+   "The bound fraction is the pharmacologically active part, so a fall in binding always weakens the response"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes First-pass metabolism. Plasma protein binding is defined as reversible attachment of drug molecules to circulating proteins such as albumin.",
+  "explanation": "Only unbound drug reaches receptors and eliminating organs. Bound drug acts as a circulating reservoir, so a rise in free fraction can intensify the effect.",
   "topic_tag": "pharmacokinetics"
  },
  {
@@ -694,13 +694,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Volume of distribution is INCORRECT?",
   "options": [
-   "It governs the interval needed to reach steady state and the time taken for effect to fade after stopping",
+   "It is the true anatomical space occupied by the drug, so it can never be larger than the plasma volume",
    "An apparent volume relating the amount of drug in the body to its plasma concentration",
    "Extensive tissue binding or high lipid solubility lowers the plasma concentration and enlarges the calculated volume",
    "A very large value indicates drug sequestered outside plasma, which is why removal by dialysis is ineffective"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Half-life. Volume of distribution is defined as an apparent volume relating the amount of drug in the body to its plasma concentration.",
+  "explanation": "Volume of distribution is an apparent volume obtained by dividing the amount in the body by the plasma concentration. Extensive tissue binding gives values far larger than any anatomical space.",
   "topic_tag": "pharmacokinetics"
  },
  {
@@ -777,10 +777,10 @@
    "Elimination at a constant rate that is independent of plasma concentration",
    "The eliminating enzymes become saturated, so a fixed amount is metabolised per unit time",
    "Small dose increases can then produce disproportionate rises in concentration and toxicity, unlike first-order behaviour",
-   "Reversible attachment of drug molecules to circulating proteins such as albumin"
+   "A fixed fraction of the drug is removed per unit time, so the half-life is the same at every concentration"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Plasma protein binding. Zero-order kinetics is defined as elimination at a constant rate that is independent of plasma concentration.",
+  "explanation": "In zero-order kinetics a fixed amount is removed per unit time because the enzymes are saturated, so the half-life lengthens as the concentration rises. A fixed fraction belongs to first-order kinetics.",
   "topic_tag": "pharmacokinetics"
  },
  {
@@ -855,12 +855,12 @@
   "question": "Which of the following statements about Competitive antagonist is INCORRECT?",
   "options": [
    "Occupancy of the binding site reduces agonist access, and the competition can be overcome by more agonist",
-   "Its speed distinguishes it from tolerance, which develops gradually over longer treatment",
+   "It binds irreversibly at a different site from the agonist and lowers the greatest response the tissue can give",
    "A ligand that binds reversibly at the same site as the agonist without activating the receptor",
    "It shifts the agonist dose-response curve to the right while leaving the maximal response reachable"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Tachyphylaxis. Competitive antagonist is defined as a ligand that binds reversibly at the same site as the agonist without activating the receptor.",
+  "explanation": "A competitive antagonist binds reversibly at the agonist site. Raising the agonist concentration overcomes it, so the maximum response is preserved and only the curve shifts to the right.",
   "topic_tag": "pharmacodynamics"
  },
  {
@@ -935,12 +935,12 @@
   "question": "Which statement about Efficacy is NOT correct?",
   "options": [
    "The maximal effect a drug can produce in a given tissue",
-   "Binding at an allosteric site or irreversible attachment removes functional receptors from the available pool",
+   "It is the dose that produces half of the maximal response, so the more efficacious drug always needs the smaller dose",
    "A drug may be less potent yet more efficacious, so potency ranking does not predict clinical superiority",
    "It depends on the intrinsic activity of the drug-receptor complex and on the receptor reserve of the tissue"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Non-competitive antagonist. Efficacy is defined as the maximal effect a drug can produce in a given tissue.",
+  "explanation": "Efficacy is the greatest effect a drug can produce. The dose producing half the maximal response measures potency, which is independent of efficacy.",
   "topic_tag": "pharmacodynamics"
  },
  {
@@ -1014,13 +1014,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Full agonist is INCORRECT?",
   "options": [
-   "It expresses how far the harmful exposure lies from the effective exposure for the same drug",
+   "It occupies the receptor without producing a response, so it always reduces the effect of any other agonist",
    "Binding stabilises the active receptor conformation and generates full intrinsic activity",
    "Its maximal effect cannot be exceeded by raising the dose, so increased concentration only lengthens the response",
    "A ligand that occupies a receptor and produces the maximal response of which the tissue is capable"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Therapeutic index. Full agonist is defined as a ligand that occupies a receptor and produces the maximal response of which the tissue is capable.",
+  "explanation": "A full agonist occupies the receptor and produces the maximal tissue response. A ligand that occupies without producing a response is an antagonist.",
   "topic_tag": "pharmacodynamics"
  },
  {
@@ -1095,12 +1095,12 @@
   "question": "Which statement about Inverse agonist is NOT correct?",
   "options": [
    "It stabilises the inactive receptor conformation and suppresses the constitutive activity of the receptor",
-   "A narrow index means small changes in concentration can cross from benefit to harm, so such drugs need close monitoring",
+   "It produces the same effect as the natural agonist but at a lower dose",
    "Its effect only becomes visible where receptors are active without ligand, which is why it cannot be detected in every system",
    "A ligand that reduces receptor activity below the level seen in the absence of any ligand"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Therapeutic index. Inverse agonist is defined as a ligand that reduces receptor activity below the level seen in the absence of any ligand.",
+  "explanation": "An inverse agonist lowers the receptor's constitutive activity below the resting level. Producing the agonist effect at a lower dose describes a more potent agonist, not an inverse one.",
   "topic_tag": "pharmacodynamics"
  },
  {
@@ -1174,13 +1174,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Non-competitive antagonist is INCORRECT?",
   "options": [
-   "A drug may be less potent yet more efficacious, so potency ranking does not predict clinical superiority",
+   "Its block can always be overcome by raising the agonist concentration, which restores the maximal response",
    "Raising the agonist concentration cannot restore the response, which distinguishes it from simple competition",
    "A ligand that reduces the maximal response obtainable from a receptor system",
    "Binding at an allosteric site or irreversible attachment removes functional receptors from the available pool"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Efficacy. Non-competitive antagonist is defined as a ligand that reduces the maximal response obtainable from a receptor system.",
+  "explanation": "A non-competitive antagonist lowers the maximal response and cannot be overcome by more agonist. A surmountable block with a preserved maximum describes competitive antagonism.",
   "topic_tag": "pharmacodynamics"
  },
  {
@@ -1254,13 +1254,13 @@
   "difficulty": "medium",
   "question": "Which statement about Partial agonist is NOT correct?",
   "options": [
-   "Continuous stimulation promotes internalisation and reduced synthesis of receptors",
+   "It produces no response at all and only occupies the receptor, so it behaves exactly like a pure antagonist",
    "A ligand that activates a receptor but cannot produce the full tissue response",
    "It can act as a weak agonist when given alone yet blunt the effect of a full agonist given at the same time",
    "It stabilises the active conformation less completely, so intrinsic activity is lower than that of a full agonist"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Receptor downregulation. Partial agonist is defined as a ligand that activates a receptor but cannot produce the full tissue response.",
+  "explanation": "A partial agonist produces a response below the full agonist maximum while occupying the same receptor. A ligand with no intrinsic activity is an antagonist.",
   "topic_tag": "pharmacodynamics"
  },
  {
@@ -1335,12 +1335,12 @@
   "question": "Which of the following statements about Receptor downregulation is INCORRECT?",
   "options": [
    "A decrease in receptor number after sustained exposure to an agonist",
-   "Its maximal effect cannot be exceeded by raising the dose, so increased concentration only lengthens the response",
+   "It means the number of receptors rises after prolonged agonist exposure, which increases tissue sensitivity",
    "Continuous stimulation promotes internalisation and reduced synthesis of receptors",
    "It explains loss of effect during prolonged treatment and the withdrawal reaction when the agonist is suddenly stopped"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Full agonist. Receptor downregulation is defined as a decrease in receptor number after sustained exposure to an agonist.",
+  "explanation": "Downregulation is a fall in receptor number after sustained agonist exposure, which lowers sensitivity. A rise in receptor number is upregulation.",
   "topic_tag": "pharmacodynamics"
  },
  {
@@ -1416,11 +1416,11 @@
   "options": [
    "They mask the true affinity of a drug and allow a maximal effect before all receptors are occupied",
    "A small fractional occupancy generates enough second messenger to saturate the tissue response",
-   "Raising the agonist concentration cannot restore the response, which distinguishes it from simple competition",
+   "They are receptors that cannot bind the drug, so every receptor must be occupied before the maximal response appears",
    "Receptors in excess of the number that must be occupied to produce a maximal response"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Non-competitive antagonist. Spare receptors is defined as receptors in excess of the number that must be occupied to produce a maximal response.",
+  "explanation": "Spare receptors are functional receptors in excess of the number needed for a maximal response, so the maximum is reached with only a fraction occupied.",
   "topic_tag": "pharmacodynamics"
  },
  {
@@ -1494,13 +1494,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Tachyphylaxis is INCORRECT?",
   "options": [
-   "Binding stabilises the active receptor conformation and generates full intrinsic activity",
+   "It is a slow loss of effect over months caused by antibodies destroying the receptors",
    "Its speed distinguishes it from tolerance, which develops gradually over longer treatment",
    "Depletion of a transmitter store or desensitisation of the effector pathway limits the response to further doses",
    "Rapid loss of response after repeated doses of a drug over a short interval"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Full agonist. Tachyphylaxis is defined as rapid loss of response after repeated doses of a drug over a short interval.",
+  "explanation": "Tachyphylaxis is a rapid loss of response after repeated doses, typically from mediator depletion or receptor desensitisation. A slow antibody-mediated loss is a different process.",
   "topic_tag": "pharmacodynamics"
  },
  {
@@ -1576,11 +1576,11 @@
   "options": [
    "A narrow index means small changes in concentration can cross from benefit to harm, so such drugs need close monitoring",
    "The relationship between the dose producing toxicity and the dose producing the desired effect",
-   "Its effect only becomes visible where receptors are active without ligand, which is why it cannot be detected in every system",
+   "It is the ratio of the median effective dose to the median lethal dose, so a larger value means a narrower margin of safety",
    "It expresses how far the harmful exposure lies from the effective exposure for the same drug"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Inverse agonist. Therapeutic index is defined as the relationship between the dose producing toxicity and the dose producing the desired effect.",
+  "explanation": "The therapeutic index divides the toxic or lethal dose by the effective dose. A larger value means a wider margin of safety.",
   "topic_tag": "pharmacodynamics"
  },
  {
@@ -1655,12 +1655,12 @@
   "question": "Which of the following statements about Alpha adrenergic blocker is INCORRECT?",
   "options": [
    "A drug that blocks alpha receptors on vascular smooth muscle",
-   "Enzyme inhibition allows acetylcholine to accumulate at synapses and to act for longer",
+   "It raises the blood pressure by narrowing arterioles, and that narrowing is how it treats hypertension",
    "The fall in resistance is often accompanied by reflex tachycardia, so the net circulatory effect is mixed",
    "Loss of alpha-mediated vasoconstriction leaves the vessels dilated and reduces peripheral resistance"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Cholinesterase inhibitor. Alpha adrenergic blocker is defined as a drug that blocks alpha receptors on vascular smooth muscle.",
+  "explanation": "Alpha blockers prevent alpha-mediated vasoconstriction, so arterioles dilate and pressure falls. A drug that narrows arterioles would raise pressure.",
   "topic_tag": "autonomic"
  },
  {
@@ -1737,10 +1737,10 @@
    "It is used to counter vasodilatation, but the same action reduces mucosal blood flow and can cause reflex bradycardia",
    "Receptor activation contracts vascular smooth muscle and raises peripheral resistance",
    "A drug that stimulates alpha receptors and produces vasoconstriction",
-   "Competitive occupancy prevents acetylcholine from activating the effector cell"
+   "It widens the pupil by relaxing the radial muscle of the iris"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Muscarinic antagonist. Alpha agonist is defined as a drug that stimulates alpha receptors and produces vasoconstriction.",
+  "explanation": "Alpha agonists contract the radial muscle of the iris, which widens the pupil. Relaxation of that muscle would narrow it.",
   "topic_tag": "autonomic"
  },
  {
@@ -1816,11 +1816,11 @@
   "options": [
    "It reverses bronchospasm without touching the underlying inflammation, which is why it is paired with anti-inflammatory control",
    "Receptor occupation raises cyclic AMP in airway muscle and lowers intracellular calcium, producing relaxation",
-   "Loss of alpha-mediated vasoconstriction leaves the vessels dilated and reduces peripheral resistance",
+   "It narrows the airways by contracting bronchial smooth muscle",
    "A drug that relaxes bronchial smooth muscle by stimulating beta receptors"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Alpha adrenergic blocker. Beta agonist bronchodilator is defined as a drug that relaxes bronchial smooth muscle by stimulating beta receptors.",
+  "explanation": "Beta-2 agonists relax bronchial smooth muscle and widen the airways. Contraction of that muscle narrows them, which is the opposite of the intended effect.",
   "topic_tag": "autonomic"
  },
  {
@@ -1896,11 +1896,11 @@
   "options": [
    "A beta blocker that preferentially blocks the cardiac beta receptor at ordinary doses",
    "Selectivity is dose dependent and disappears as the amount given rises, which matters in someone with airway disease",
-   "Its effects reproduce widespread parasympathetic discharge, so glandular secretion and smooth muscle contraction dominate",
+   "It blocks beta-2 receptors in the bronchi more strongly than beta-1 receptors in the heart, which is why it is safe in asthma",
    "Blockade reduces heart rate and contractility while sparing bronchial beta receptors to a degree"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Muscarinic agonist. Cardioselective beta blocker is defined as a beta blocker that preferentially blocks the cardiac beta receptor at ordinary doses.",
+  "explanation": "Cardioselectivity means preferential blockade of cardiac beta-1 receptors with less effect on bronchial beta-2 receptors. Blocking bronchial beta-2 receptors is what worsens asthma.",
   "topic_tag": "autonomic"
  },
  {
@@ -1975,12 +1975,12 @@
   "question": "Which of the following statements about Cholinesterase inhibitor is INCORRECT?",
   "options": [
    "It amplifies transmission wherever acetylcholine is released, so both muscarinic and nicotinic effects appear together",
-   "Receptor occupation raises cyclic AMP in airway muscle and lowers intracellular calcium, producing relaxation",
+   "It destroys acetylcholine at the synapse, so cholinergic transmission falls",
    "Enzyme inhibition allows acetylcholine to accumulate at synapses and to act for longer",
    "A drug that blocks the enzyme breaking down acetylcholine and so prolongs cholinergic action"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Beta agonist bronchodilator. Cholinesterase inhibitor is defined as a drug that blocks the enzyme breaking down acetylcholine and so prolongs cholinergic action.",
+  "explanation": "A cholinesterase inhibitor slows the breakdown of acetylcholine, so cholinergic transmission rises. Destroying the transmitter describes the enzyme itself, not its inhibitor.",
   "topic_tag": "autonomic"
  },
  {
@@ -2054,13 +2054,13 @@
   "difficulty": "medium",
   "question": "Which statement about Ganglion blocker is NOT correct?",
   "options": [
-   "It reverses bronchospasm without touching the underlying inflammation, which is why it is paired with anti-inflammatory control",
+   "It blocks only the parasympathetic ganglion, so sympathetic outflow is left unaffected",
    "The resulting picture is dominated by whatever tone prevails in each organ, so effects appear unpredictable across systems",
    "Nicotinic receptor blockade interrupts both sympathetic and parasympathetic outflow at once",
    "A drug that blocks transmission at autonomic ganglia"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Beta agonist bronchodilator. Ganglion blocker is defined as a drug that blocks transmission at autonomic ganglia.",
+  "explanation": "A ganglion blocker blocks transmission at both sympathetic and parasympathetic ganglia, so effects reflect the dominant outflow in each organ. Blocking one division only is not what these drugs do.",
   "topic_tag": "autonomic"
  },
  {
@@ -2136,11 +2136,11 @@
   "options": [
    "Its effects reproduce widespread parasympathetic discharge, so glandular secretion and smooth muscle contraction dominate",
    "Receptor activation raises intracellular calcium or inhibits adenylate cyclase depending on the tissue",
-   "It is used to counter vasodilatation, but the same action reduces mucosal blood flow and can cause reflex bradycardia",
+   "It slows the heart and constricts the bronchi, so it is used to relieve an asthma attack",
    "A drug that stimulates parasympathetically innervated effector organs by acting on muscarinic receptors"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Alpha agonist. Muscarinic agonist is defined as a drug that stimulates parasympathetically innervated effector organs by acting on muscarinic receptors.",
+  "explanation": "Muscarinic agonists slow the heart but they constrict the bronchi, which worsens asthma. Bronchodilatation in asthma comes from muscarinic antagonists or beta-2 agonists.",
   "topic_tag": "autonomic"
  },
  {
@@ -2215,12 +2215,12 @@
   "question": "Which statement about Muscarinic antagonist is NOT correct?",
   "options": [
    "It relieves spasm and secretion but also dries secretions and blurs vision by paralysing the ciliary muscle",
-   "Direct receptor stimulation or displacement of stored catecholamine raises adrenergic outflow at the synapse",
+   "It increases secretions and slows the heart, which is why it is used before surgery to dry the airway",
    "A drug that blocks muscarinic receptors and reduces parasympathetic effects",
    "Competitive occupancy prevents acetylcholine from activating the effector cell"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Sympathomimetic amine. Muscarinic antagonist is defined as a drug that blocks muscarinic receptors and reduces parasympathetic effects.",
+  "explanation": "Muscarinic antagonists reduce secretions and increase heart rate. Drying the airway before surgery is their use, but the mechanism is a fall in secretions, not a rise.",
   "topic_tag": "autonomic"
  },
  {
@@ -2297,10 +2297,10 @@
    "It produces paralysis without fasciculation and can be reversed by raising the transmitter concentration at the junction",
    "A drug that paralyses skeletal muscle by competing with acetylcholine at the motor end plate",
    "Competitive antagonism at the nicotinic receptor prevents depolarisation of the muscle membrane",
-   "The resulting picture is dominated by whatever tone prevails in each organ, so effects appear unpredictable across systems"
+   "It first causes muscle fasciculations and then a depolarising block that cannot be reversed by cholinesterase inhibitors"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Ganglion blocker. Non-depolarising neuromuscular blocker is defined as a drug that paralyses skeletal muscle by competing with acetylcholine at the motor end plate.",
+  "explanation": "Non-depolarising blockers compete with acetylcholine at the motor end plate without depolarising it, and they can be partly reversed by cholinesterase inhibitors. Fasciculation followed by a depolarising block describes suxamethonium.",
   "topic_tag": "autonomic"
  },
  {
@@ -2374,13 +2374,13 @@
   "difficulty": "medium",
   "question": "Which statement about Sympathomimetic amine is NOT correct?",
   "options": [
-   "It relieves spasm and secretion but also dries secretions and blurs vision by paralysing the ciliary muscle",
+   "It lowers blood pressure and constricts the pupil by stimulating the parasympathetic nerves",
    "Its circulatory effect depends on which receptor subtypes dominate in the tissue reached, so the same drug can constrict one bed and dilate another",
    "Direct receptor stimulation or displacement of stored catecholamine raises adrenergic outflow at the synapse",
    "A drug that mimics sympathetic stimulation at adrenergic receptors"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Muscarinic antagonist. Sympathomimetic amine is defined as a drug that mimics sympathetic stimulation at adrenergic receptors.",
+  "explanation": "Sympathomimetic amines mimic sympathetic activity: they raise blood pressure and widen the pupil. Parasympathetic stimulation would lower the heart rate and constrict the pupil.",
   "topic_tag": "autonomic"
  },
  {
@@ -2454,13 +2454,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Aldosterone antagonist is INCORRECT?",
   "options": [
-   "Predominant venodilatation reduces preload, which is why it relieves ischemic pain without greatly lowering arteriolar resistance",
+   "It raises potassium retention and causes sodium loss, so it is used to treat hyperkalaemia",
    "A drug that blocks the mineralocorticoid receptor in the distal nephron",
    "It conserves potassium, so combining it with other potassium-retaining measures risks hyperkalaemia",
    "Receptor blockade prevents aldosterone-driven sodium retention and potassium loss"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Organic nitrate. Aldosterone antagonist is defined as a drug that blocks the mineralocorticoid receptor in the distal nephron.",
+  "explanation": "Aldosterone antagonists block sodium reabsorption in exchange for potassium, so they retain potassium and can cause hyperkalaemia. They are used to spare potassium, not to treat its excess.",
   "topic_tag": "cardiovascular drugs"
  },
  {
@@ -2536,11 +2536,11 @@
   "options": [
    "Enzyme inhibition lowers angiotensin-mediated vasoconstriction and aldosterone release while bradykinin accumulates",
    "A drug that reduces formation of angiotensin and increases bradykinin by blocking the converting enzyme",
-   "It conserves potassium, so combining it with other potassium-retaining measures risks hyperkalaemia",
+   "It blocks the angiotensin receptor, so angiotensin II can still be formed and still act",
    "The bradykinin rise explains the dry cough and angio-oedema that are not shared by receptor blockers"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Aldosterone antagonist. Angiotensin converting enzyme inhibitor is defined as a drug that reduces formation of angiotensin and increases bradykinin by blocking the converting enzyme.",
+  "explanation": "An ACE inhibitor blocks the conversion of angiotensin I to angiotensin II, so less angiotensin II is formed and bradykinin accumulates. Blocking the receptor describes a different class.",
   "topic_tag": "cardiovascular drugs"
  },
  {
@@ -2616,11 +2616,11 @@
   "options": [
    "Receptor occupancy prevents angiotensin from producing vasoconstriction and aldosterone secretion",
    "It lowers pressure without raising bradykinin, so it avoids the cough associated with enzyme inhibition",
-   "Reduced hepatic cholesterol synthesis upregulates LDL receptors and increases clearance of circulating lipoprotein",
+   "It lowers bradykinin and therefore causes the dry cough that ACE inhibitors avoid",
    "A drug that blocks the receptor through which angiotensin acts"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Statin. Angiotensin receptor blocker is defined as a drug that blocks the receptor through which angiotensin acts.",
+  "explanation": "Angiotensin receptor blockers leave bradykinin metabolism intact, so they cause less cough than ACE inhibitors, which raise bradykinin. A drug that lowered bradykinin would not produce that cough.",
   "topic_tag": "cardiovascular drugs"
  },
  {
@@ -2694,13 +2694,13 @@
   "difficulty": "medium",
   "question": "Which statement about Calcium channel blocker is NOT correct?",
   "options": [
-   "Its effect appears only after the already circulating factors decay, so the onset is delayed despite immediate enzyme inhibition",
+   "It opens the potassium channels of the sinoatrial node and that opening is how it slows the heart",
    "Blockade of the slow channel lowers intracellular calcium and reduces contractile tone",
    "The vascular selectivity of one class produces vasodilatation and oedema, while the cardiac-acting class slows conduction",
    "A drug that reduces entry of calcium into vascular smooth muscle and cardiac cells"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Warfarin. Calcium channel blocker is defined as a drug that reduces entry of calcium into vascular smooth muscle and cardiac cells.",
+  "explanation": "Calcium channel blockers reduce calcium entry through L-type channels in nodal and vascular tissue, which slows conduction and relaxes arterioles. Opening potassium channels is a different mechanism.",
   "topic_tag": "cardiovascular drugs"
  },
  {
@@ -2775,12 +2775,12 @@
   "question": "Which of the following statements about Cardiac glycoside is INCORRECT?",
   "options": [
    "Pump inhibition raises intracellular sodium, which reduces calcium extrusion and increases calcium available for contraction",
-   "Receptor occupancy prevents angiotensin from producing vasoconstriction and aldosterone secretion",
+   "It activates the sodium-potassium pump, which raises intracellular calcium and strengthens contraction",
    "A drug that inhibits the sodium pump in myocardial cells and increases contractile force",
    "The same rise in intracellular calcium enhances automaticity, so toxicity shows as arrhythmia rather than as pump failure"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Angiotensin receptor blocker. Cardiac glycoside is defined as a drug that inhibits the sodium pump in myocardial cells and increases contractile force.",
+  "explanation": "Cardiac glycosides inhibit the sodium-potassium pump, so intracellular sodium rises, calcium is retained and contraction strengthens. Activating the pump would do the opposite.",
   "topic_tag": "cardiovascular drugs"
  },
  {
@@ -2855,12 +2855,12 @@
   "question": "Which statement about Loop diuretic is NOT correct?",
   "options": [
    "A drug that inhibits the sodium-potassium-chloride carrier in the thick ascending limb",
-   "It lowers pressure without raising bradykinin, so it avoids the cough associated with enzyme inhibition",
+   "It acts on the distal tubule and raises calcium loss, so it is used mainly to lower serum calcium",
    "Blocking reabsorption at that segment delivers a large solute load distally and produces powerful diuresis",
    "Its potency comes from acting where the largest fraction of filtered sodium is normally reclaimed"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Angiotensin receptor blocker. Loop diuretic is defined as a drug that inhibits the sodium-potassium-chloride carrier in the thick ascending limb.",
+  "explanation": "Loop diuretics block the sodium-potassium-chloride carrier in the thick ascending limb and increase calcium excretion, but their main use is sodium and water removal in oedema. Acting on the distal tubule describes thiazides.",
   "topic_tag": "cardiovascular drugs"
  },
  {
@@ -2936,11 +2936,11 @@
   "options": [
    "Nitric oxide raises cyclic GMP in smooth muscle, which lowers intracellular calcium and dilates the vessel",
    "Predominant venodilatation reduces preload, which is why it relieves ischemic pain without greatly lowering arteriolar resistance",
-   "Receptor blockade prevents aldosterone-driven sodium retention and potassium loss",
+   "It constricts veins and so increases the workload of the heart",
    "A drug that releases nitric oxide and relaxes vascular smooth muscle"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Aldosterone antagonist. Organic nitrate is defined as a drug that releases nitric oxide and relaxes vascular smooth muscle.",
+  "explanation": "Organic nitrates release nitric oxide, which dilates veins and reduces preload and cardiac work. Venoconstriction would increase preload, the opposite of the therapeutic effect.",
   "topic_tag": "cardiovascular drugs"
  },
  {
@@ -3017,10 +3017,10 @@
    "A drug that inhibits the rate-limiting enzyme of cholesterol synthesis",
    "The benefit extends beyond the lipid change, because the same pathway influences plaque inflammation and stability",
    "Reduced hepatic cholesterol synthesis upregulates LDL receptors and increases clearance of circulating lipoprotein",
-   "The initial diuresis is modest but the sustained fall in resistance is what makes it useful in long-term pressure control"
+   "It raises the number of hepatic LDL receptors, which increases circulating LDL cholesterol"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Thiazide diuretic. Statin is defined as a drug that inhibits the rate-limiting enzyme of cholesterol synthesis.",
+  "explanation": "Statins inhibit HMG-CoA reductase and increase hepatic LDL receptor expression, so LDL is cleared faster and plasma LDL falls. A rise in circulating LDL would be the opposite of the intended effect.",
   "topic_tag": "cardiovascular drugs"
  },
  {
@@ -3097,10 +3097,10 @@
    "Blocking the distal sodium carrier increases excretion and lowers vascular resistance over time",
    "A drug that inhibits sodium reabsorption in the distal convoluted tubule",
    "The initial diuresis is modest but the sustained fall in resistance is what makes it useful in long-term pressure control",
-   "The same rise in intracellular calcium enhances automaticity, so toxicity shows as arrhythmia rather than as pump failure"
+   "It acts in the ascending limb of the loop of Henle and is the most powerful diuretic class"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Cardiac glycoside. Thiazide diuretic is defined as a drug that inhibits sodium reabsorption in the distal convoluted tubule.",
+  "explanation": "Thiazides act on the distal convoluted tubule and are moderate diuretics. The most powerful class acts on the thick ascending limb and is the loop diuretics.",
   "topic_tag": "cardiovascular drugs"
  },
  {
@@ -3175,12 +3175,12 @@
   "question": "Which statement about Warfarin is NOT correct?",
   "options": [
    "Its effect appears only after the already circulating factors decay, so the onset is delayed despite immediate enzyme inhibition",
-   "Blocking reabsorption at that segment delivers a large solute load distally and produces powerful diuresis",
+   "It increases the activity of vitamin K dependent clotting factors, so the INR falls",
    "An oral anticoagulant that interferes with the vitamin K cycle in the liver",
    "Reduced regeneration of the active cofactor limits gamma-carboxylation of clotting factors made in the liver"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Loop diuretic. Warfarin is defined as an oral anticoagulant that interferes with the vitamin K cycle in the liver.",
+  "explanation": "Warfarin blocks vitamin K epoxide reductase, so the synthesis of active clotting factors falls and the INR rises. Increasing factor activity would shorten clotting, the opposite effect.",
   "topic_tag": "cardiovascular drugs"
  },
  {
@@ -3254,13 +3254,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Antiepileptic sodium channel blocker is INCORRECT?",
   "options": [
-   "Enzyme inhibition allows monoamines to accumulate in the presynaptic terminal and at the synapse",
+   "It increases sodium entry into neurons, which raises their excitability and triggers seizures",
    "It suppresses the spread of abnormal discharge without abolishing normal activity, which is why it controls seizures rather than sedation",
    "A drug that stabilises neuronal membranes by prolonging the inactivated state of sodium channels",
    "Reduced sodium current limits the repetitive high-frequency firing that sustains a seizure discharge"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Monoamine oxidase inhibitor. Antiepileptic sodium channel blocker is defined as a drug that stabilises neuronal membranes by prolonging the inactivated state of sodium channels.",
+  "explanation": "Sodium channel blockers used in epilepsy reduce sodium entry and stabilise the inactivated state, which lowers excitability. Raising sodium entry would promote seizures.",
   "topic_tag": "cns drugs"
  },
  {
@@ -3335,12 +3335,12 @@
   "question": "Which statement about Antipsychotic drug is NOT correct?",
   "options": [
    "Blockade of mesolimbic dopamine transmission dampens the abnormal signalling underlying delusions and hallucinations",
-   "It can precipitate a hypertensive reaction when a substrate-rich food or an indirect sympathomimetic is taken",
+   "It acts mainly by blocking dopamine D2 receptors and raising dopamine transmission in the striatum",
    "Blockade of the same receptor in the nigrostriatal pathway explains the movement disorders that accompany treatment",
    "A drug that reduces psychotic symptoms mainly by blocking dopamine receptors in the brain"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Monoamine oxidase inhibitor. Antipsychotic drug is defined as a drug that reduces psychotic symptoms mainly by blocking dopamine receptors in the brain.",
+  "explanation": "Antipsychotics block D2 receptors, so dopamine transmission in the striatum falls, which explains the extrapyramidal effects. Raising transmission would not treat psychosis and would not cause those effects.",
   "topic_tag": "cns drugs"
  },
  {
@@ -3414,13 +3414,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Barbiturate is INCORRECT?",
   "options": [
-   "The delayed clinical response despite immediate transporter blockade suggests downstream adaptation rather than the rise itself",
+   "It raises the frequency of chloride channel opening and has a wide margin of safety in overdose",
    "It increases the duration of channel opening and can act even without the transmitter at higher concentrations",
    "Because its effect does not depend on GABA, the depression can deepen without limit and the margin of safety is narrow",
    "A central depressant that prolongs the opening of the chloride channel at the GABA receptor"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Selective serotonin reuptake inhibitor. Barbiturate is defined as a central depressant that prolongs the opening of the chloride channel at the GABA receptor.",
+  "explanation": "Barbiturates prolong chloride channel opening and, at higher doses, act directly on the channel; they have a narrow margin of safety in overdose. Increased frequency with a wide margin describes benzodiazepines.",
   "topic_tag": "cns drugs"
  },
  {
@@ -3497,10 +3497,10 @@
    "Binding at the benzodiazepine site increases the frequency of chloride channel opening in the presence of GABA",
    "It needs GABA to act, so its effect is self-limiting and respiratory depression is milder than that of older sedatives",
    "A drug that enhances the action of the inhibitory transmitter GABA at its receptor",
-   "An antidepressant that blocks reuptake of noradrenaline and serotonin and also blocks muscarinic and histamine receptors"
+   "It acts only at doses far above those that sedate, so it has a narrow margin of safety"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Tricyclic antidepressant. Benzodiazepine is defined as a drug that enhances the action of the inhibitory transmitter GABA at its receptor.",
+  "explanation": "Benzodiazepines increase the frequency of chloride channel opening and have a wide margin of safety, with sedation appearing well below doses that depress respiration. A narrow margin belongs to barbiturates.",
   "topic_tag": "cns drugs"
  },
  {
@@ -3577,10 +3577,10 @@
    "A drug that produces rapid loss of consciousness when injected",
    "Its short action comes from rapid redistribution away from the brain rather than from elimination, so repeated doses accumulate",
    "Enhanced inhibitory transmission in the brain produces hypnosis within one circulation time",
-   "Peripheral conversion is wasteful and troublesome, which is why it is combined with a peripheral decarboxylase inhibitor"
+   "It produces anaesthesia slowly over about twenty minutes, so it is used for induction by inhalation"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Levodopa. Intravenous general anaesthetic is defined as a drug that produces rapid loss of consciousness when injected.",
+  "explanation": "Intravenous anaesthetics such as thiopentone and propofol act within seconds and are used for induction. A slow onset by inhalation describes an inhaled agent, not an intravenous one.",
   "topic_tag": "cns drugs"
  },
  {
@@ -3657,10 +3657,10 @@
    "Peripheral conversion is wasteful and troublesome, which is why it is combined with a peripheral decarboxylase inhibitor",
    "The amino acid is transported across the blood-brain barrier and decarboxylated by surviving neurons",
    "A dopamine precursor that crosses into the brain and is converted to dopamine there",
-   "Binding at the benzodiazepine site increases the frequency of chloride channel opening in the presence of GABA"
+   "It crosses the blood brain barrier easily and is therefore effective without any peripheral decarboxylase inhibitor"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Benzodiazepine. Levodopa is defined as a dopamine precursor that crosses into the brain and is converted to dopamine there.",
+  "explanation": "Levodopa is decarboxylated in the periphery, so little reaches the brain unless a peripheral decarboxylase inhibitor is given; the combination raises brain delivery and reduces nausea.",
   "topic_tag": "cns drugs"
  },
  {
@@ -3734,13 +3734,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Monoamine oxidase inhibitor is INCORRECT?",
   "options": [
-   "Its short action comes from rapid redistribution away from the brain rather than from elimination, so repeated doses accumulate",
+   "It shortens the action of catecholamines by accelerating their breakdown, so it lowers blood pressure",
    "A drug that blocks the enzyme that degrades noradrenaline, dopamine and serotonin",
    "It can precipitate a hypertensive reaction when a substrate-rich food or an indirect sympathomimetic is taken",
    "Enzyme inhibition allows monoamines to accumulate in the presynaptic terminal and at the synapse"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Intravenous general anaesthetic. Monoamine oxidase inhibitor is defined as a drug that blocks the enzyme that degrades noradrenaline, dopamine and serotonin.",
+  "explanation": "Monoamine oxidase inhibitors block the breakdown of catecholamines and amines such as tyramine, so their effects are prolonged and a hypertensive crisis can follow cheese or wine. Accelerating breakdown would do the reverse.",
   "topic_tag": "cns drugs"
  },
  {
@@ -3817,10 +3817,10 @@
    "The same receptors in the brainstem depress the respiratory rhythm, which is the main danger of overdose",
    "Receptor activation reduces transmitter release from pain-transmitting terminals and hyperpolarises the receiving neuron",
    "A drug that relieves pain by acting on opioid receptors in the central nervous system",
-   "Transporter blockade raises synaptic monoamines while additional receptor blockade produces the side effect profile"
+   "It raises the pain threshold and increases bowel motility, which is why it causes diarrhoea"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Tricyclic antidepressant. Opioid analgesic is defined as a drug that relieves pain by acting on opioid receptors in the central nervous system.",
+  "explanation": "Opioid analgesics raise the pain threshold and reduce bowel motility, which causes constipation. Increased motility is the opposite of the opioid effect.",
   "topic_tag": "cns drugs"
  },
  {
@@ -3894,13 +3894,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Selective serotonin reuptake inhibitor is INCORRECT?",
   "options": [
-   "The amino acid is transported across the blood-brain barrier and decarboxylated by surviving neurons",
+   "It blocks the reuptake of noradrenaline more than serotonin and has strong antimuscarinic effects",
    "An antidepressant that blocks neuronal reuptake of serotonin",
    "Blockade of the transporter raises transmitter in the synaptic cleft over weeks of treatment",
    "The delayed clinical response despite immediate transporter blockade suggests downstream adaptation rather than the rise itself"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Levodopa. Selective serotonin reuptake inhibitor is defined as an antidepressant that blocks neuronal reuptake of serotonin.",
+  "explanation": "Selective serotonin reuptake inhibitors act mainly on the serotonin transporter and have little antimuscarinic action. Noradrenaline-predominant blockade with antimuscarinic effects describes tricyclics.",
   "topic_tag": "cns drugs"
  },
  {
@@ -3977,10 +3977,10 @@
    "Transporter blockade raises synaptic monoamines while additional receptor blockade produces the side effect profile",
    "An antidepressant that blocks reuptake of noradrenaline and serotonin and also blocks muscarinic and histamine receptors",
    "The same additional receptor actions cause the dry mouth, constipation and sedation that limit its use",
-   "Reduced sodium current limits the repetitive high-frequency firing that sustains a seizure discharge"
+   "It blocks serotonin reuptake selectively and has no antimuscarinic or antiarrhythmic actions"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Antiepileptic sodium channel blocker. Tricyclic antidepressant is defined as an antidepressant that blocks reuptake of noradrenaline and serotonin and also blocks muscarinic and histamine receptors.",
+  "explanation": "Tricyclics block noradrenaline and serotonin reuptake and also block muscarinic, alpha-1 and cardiac sodium channels, which explains dry mouth, postural hypotension and arrhythmia in overdose.",
   "topic_tag": "cns drugs"
  },
  {
@@ -4056,11 +4056,11 @@
   "options": [
    "Binding to the small subunit distorts the decoding site so abnormal proteins are produced and inserted into the membrane",
    "It acts on a step that differs from the human ribosome, which gives selectivity, while its renal and auditory toxicity reflects uptake into those cells",
-   "An antimicrobial active against anaerobic organisms through reductive activation inside the cell",
+   "It is safe in renal failure because it is not cleared by the kidney, and it works best in anaerobic infection",
    "A bactericidal antibiotic that binds the bacterial ribosome and causes misreading of the message"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Nitroimidazole. Aminoglycoside is defined as a bactericidal antibiotic that binds the bacterial ribosome and causes misreading of the message.",
+  "explanation": "Aminoglycosides are cleared by the kidney, so they accumulate and become ototoxic and nephrotoxic in renal failure, and they act on aerobic gram-negative organisms, not anaerobes.",
   "topic_tag": "antimicrobials"
  },
  {
@@ -4136,11 +4136,11 @@
   "options": [
    "An antibiotic that inhibits the cross-linking step of bacterial cell wall synthesis",
    "Acylation of the transpeptidase enzymes prevents peptidoglycan strands from being joined",
-   "It concentrates in phagocytes and in respiratory secretions, which is why it is favoured for intracellular and atypical organisms",
+   "It inhibits a step in cholesterol synthesis, which weakens the bacterial wall",
    "The wall weakens and the cell lyses under its own osmotic pressure, so the drug kills growing bacteria rather than resting ones"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Macrolide. Beta-lactam antibiotic is defined as an antibiotic that inhibits the cross-linking step of bacterial cell wall synthesis.",
+  "explanation": "Beta-lactams inhibit the transpeptidase that cross-links peptidoglycan in the bacterial cell wall. Cholesterol synthesis is a mammalian pathway and is not the target.",
   "topic_tag": "antimicrobials"
  },
  {
@@ -4215,12 +4215,12 @@
   "question": "Which of the following statements about Fluoroquinolone is INCORRECT?",
   "options": [
    "It kills bacteria without needing active growth, which is why it works against organisms that multiply slowly",
-   "Binding to the large subunit prevents translocation of the growing peptide chain",
+   "It inhibits bacterial topoisomerase, which is why it is safe in children and in pregnancy",
    "A bactericidal antibiotic that inhibits the enzymes that relieve DNA supercoiling",
    "Trapping the enzyme-DNA complex breaks the chromosome and blocks replication"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Macrolide. Fluoroquinolone is defined as a bactericidal antibiotic that inhibits the enzymes that relieve DNA supercoiling.",
+  "explanation": "Fluoroquinolones do inhibit DNA gyrase, but cartilage and tendon damage in young animals means they are avoided in children and in pregnancy, so the safety claim is false.",
   "topic_tag": "antimicrobials"
  },
  {
@@ -4296,11 +4296,11 @@
   "options": [
    "A bactericidal antibiotic that binds the building block of peptidoglycan rather than the enzyme",
    "Binding to the terminal peptide of the precursor prevents its incorporation and blocks polymerisation",
-   "The nitro group is reduced only in low-oxygen conditions, generating radicals that break microbial DNA",
+   "It binds the bacterial ribosome and stops protein synthesis, which makes it useful against gram-negative septicaemia",
    "Because it acts at a different step from beta-lactams, it remains active against organisms that produce beta-lactamase"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Nitroimidazole. Glycopeptide antibiotic is defined as a bactericidal antibiotic that binds the building block of peptidoglycan rather than the enzyme.",
+  "explanation": "Glycopeptides such as vancomycin bind the D-alanyl-D-alanine terminus of peptidoglycan precursors and cannot cross the gram-negative outer membrane, so they are used against gram-positive organisms.",
   "topic_tag": "antimicrobials"
  },
  {
@@ -4376,11 +4376,11 @@
   "options": [
    "An antituberculous drug that blocks synthesis of the mycobacterial cell wall",
    "Activation is required for the drug to work, so resistance often arises from loss of the activating enzyme",
-   "Its chelation by calcium and iron reduces absorption and explains why it stains growing teeth and bone",
+   "It blocks the synthesis of the mycolic acid of the bacterial wall, so it is inactive against resting bacilli",
    "Activation by a mycobacterial enzyme allows it to inhibit synthesis of the long-chain mycolic acids"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Tetracycline. Isoniazid is defined as an antituberculous drug that blocks synthesis of the mycobacterial cell wall.",
+  "explanation": "Isoniazid inhibits mycolic acid synthesis and is active against actively dividing bacilli; it is a first-line agent precisely because it kills growing organisms. Blocking mycolic acid is correct, but the claim of inactivity against dividing bacilli is false.",
   "topic_tag": "antimicrobials"
  },
  {
@@ -4454,13 +4454,13 @@
   "difficulty": "medium",
   "question": "Which statement about Macrolide is NOT correct?",
   "options": [
-   "The wall weakens and the cell lyses under its own osmotic pressure, so the drug kills growing bacteria rather than resting ones",
+   "It binds the 30S subunit and is bactericidal against gram-negative cocci",
    "Binding to the large subunit prevents translocation of the growing peptide chain",
    "It concentrates in phagocytes and in respiratory secretions, which is why it is favoured for intracellular and atypical organisms",
    "A bacteriostatic antibiotic that blocks movement along the bacterial ribosome"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Beta-lactam antibiotic. Macrolide is defined as a bacteriostatic antibiotic that blocks movement along the bacterial ribosome.",
+  "explanation": "Macrolides bind the 50S subunit and are usually bacteriostatic, with good activity against gram-positive organisms and atypical pathogens, not a 30S bactericidal action on gram-negative cocci.",
   "topic_tag": "antimicrobials"
  },
  {
@@ -4537,10 +4537,10 @@
    "The nitro group is reduced only in low-oxygen conditions, generating radicals that break microbial DNA",
    "An antimicrobial active against anaerobic organisms through reductive activation inside the cell",
    "Its selectivity comes from the anaerobic environment, so organisms living in oxygen-rich sites are unaffected",
-   "Trapping the enzyme-DNA complex breaks the chromosome and blocks replication"
+   "It is activated by oxygen and attacks the bacterial cell wall, so it is useless against anaerobes"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Fluoroquinolone. Nitroimidazole is defined as an antimicrobial active against anaerobic organisms through reductive activation inside the cell.",
+  "explanation": "Nitroimidazoles are activated by the low redox potential of anaerobic organisms and damage their DNA, which is why they are effective against anaerobes and protozoa.",
   "topic_tag": "antimicrobials"
  },
  {
@@ -4614,13 +4614,13 @@
   "difficulty": "medium",
   "question": "Which statement about Polyene antifungal is NOT correct?",
   "options": [
-   "Acylation of the transpeptidase enzymes prevents peptidoglycan strands from being joined",
+   "It blocks the synthesis of ergosterol and therefore attacks the bacterial membrane",
    "The same target is absent from human membranes, but the drug still produces toxicity because it also binds cholesterol",
    "Binding forms pores that make the membrane leaky and allow essential ions to escape",
    "An antifungal that binds ergosterol in the fungal membrane"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Beta-lactam antibiotic. Polyene antifungal is defined as an antifungal that binds ergosterol in the fungal membrane.",
+  "explanation": "Polyene antifungals bind ergosterol in the fungal membrane and form pores. Ergosterol is a fungal sterol, so the target is the fungal membrane, not a bacterial one.",
   "topic_tag": "antimicrobials"
  },
  {
@@ -4695,12 +4695,12 @@
   "question": "Which of the following statements about Sulfonamide is INCORRECT?",
   "options": [
    "Human cells obtain folate preformed and lack the pathway, which is the basis of its selective action",
-   "Binding to the small subunit distorts the decoding site so abnormal proteins are produced and inserted into the membrane",
+   "It blocks dihydrofolate reductase in bacteria and is therefore bactericidal",
    "It mimics a substrate of the first enzyme in the pathway and competitively inhibits it",
    "A bacteriostatic drug that blocks an early step in microbial folate synthesis"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Aminoglycoside. Sulfonamide is defined as a bacteriostatic drug that blocks an early step in microbial folate synthesis.",
+  "explanation": "Sulfonamides compete with para-aminobenzoic acid in the dihydropteroate synthase step and are bacteriostatic; blocking dihydrofolate reductase describes trimethoprim.",
   "topic_tag": "antimicrobials"
  },
  {
@@ -4775,12 +4775,12 @@
   "question": "Which statement about Tetracycline is NOT correct?",
   "options": [
    "Its chelation by calcium and iron reduces absorption and explains why it stains growing teeth and bone",
-   "The same target is absent from human membranes, but the drug still produces toxicity because it also binds cholesterol",
+   "It binds the 50S subunit and is safe in children because it does not affect bone or teeth",
    "Binding to the small subunit blocks the acceptor site so the peptide chain cannot extend",
    "A bacteriostatic antibiotic that prevents attachment of the amino acid to the ribosome"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Polyene antifungal. Tetracycline is defined as a bacteriostatic antibiotic that prevents attachment of the amino acid to the ribosome.",
+  "explanation": "Tetracyclines bind the 30S subunit and chelate calcium, which stains teeth and affects bone growth, so they are avoided in children and in pregnancy.",
   "topic_tag": "antimicrobials"
  },
  {
@@ -4854,13 +4854,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Biguanide is INCORRECT?",
   "options": [
-   "Its effect on the heart is why excess produces tachycardia while deficiency slows every process including growth",
+   "It raises hepatic glucose output and stimulates insulin release from the pancreas",
    "Inhibition of mitochondrial glucose production lowers output while increased muscle uptake lowers circulating glucose",
    "It does not provoke insulin secretion, so it does not cause hypoglycaemia when used alone",
    "An oral hypoglycaemic drug that reduces hepatic glucose production and improves peripheral sensitivity"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Thyroid hormone. Biguanide is defined as an oral hypoglycaemic drug that reduces hepatic glucose production and improves peripheral sensitivity.",
+  "explanation": "Biguanides such as metformin lower hepatic glucose output and increase peripheral insulin sensitivity without stimulating insulin release; a secretagogue action describes sulfonylureas.",
   "topic_tag": "endocrine drugs"
  },
  {
@@ -4934,13 +4934,13 @@
   "difficulty": "medium",
   "question": "Which statement about Bisphosphonate is NOT correct?",
   "options": [
-   "It can only work where beta cells survive, so it loses effectiveness as secretory capacity declines",
+   "It increases the activity of osteoclasts, which raises bone mineral density",
    "A drug that binds to bone mineral and inhibits osteoclast-mediated resorption",
    "Because it stays in bone for years, its effect outlasts the period of administration",
    "Attachment to hydroxyapatite allows uptake by osteoclasts, whose resorptive activity is then impaired"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Sulfonylurea. Bisphosphonate is defined as a drug that binds to bone mineral and inhibits osteoclast-mediated resorption.",
+  "explanation": "Bisphosphonates inhibit osteoclast-mediated bone resorption, which reduces turnover and preserves bone density. Activating osteoclasts would lower density.",
   "topic_tag": "endocrine drugs"
  },
  {
@@ -5016,11 +5016,11 @@
   "options": [
    "Negative feedback on the pituitary lowers gonadotrophin release so no pre-ovulatory surge occurs",
    "It acts by preventing ovulation rather than by preventing implantation, which is why regular intake matters",
-   "Loss of the cotransporter allows filtered glucose to pass into urine instead of returning to blood",
+   "It works by containing a high dose of oestrogen that prevents ovulation only in the second half of the cycle",
    "A preparation containing an oestrogen and a progestogen that suppresses ovulation"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Sodium-glucose cotransport inhibitor. Combined oral contraceptive is defined as a preparation containing an oestrogen and a progestogen that suppresses ovulation.",
+  "explanation": "Combined oral contraceptives suppress ovulation through negative feedback on gonadotrophin release across the whole cycle; they do not act only in the second half, and modern formulations use low-dose oestrogen.",
   "topic_tag": "endocrine drugs"
  },
  {
@@ -5094,13 +5094,13 @@
   "difficulty": "medium",
   "question": "Which statement about Dopamine agonist is NOT correct?",
   "options": [
-   "Inhibition of mitochondrial glucose production lowers output while increased muscle uptake lowers circulating glucose",
+   "It blocks dopamine receptors in the striatum, which relieves parkinsonian rigidity",
    "A drug that stimulates dopamine receptors in the pituitary and suppresses prolactin release",
    "Dopamine acts on pituitary receptors as a tonic inhibitor, so agonism lowers prolactin synthesis and secretion",
    "Its effect on pituitary lactotrophs is opposite to the vomiting produced when the same receptor is stimulated elsewhere"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Biguanide. Dopamine agonist is defined as a drug that stimulates dopamine receptors in the pituitary and suppresses prolactin release.",
+  "explanation": "Dopamine agonists stimulate dopamine receptors, which restores motor control in Parkinson disease. Blocking those receptors is what causes drug-induced parkinsonism.",
   "topic_tag": "endocrine drugs"
  },
  {
@@ -5177,10 +5177,10 @@
    "Receptor complexes enter the nucleus and suppress inflammatory gene expression while activating metabolic genes",
    "The same receptor action raises glucose production and suppresses immunity, so the therapeutic and unwanted effects share one mechanism",
    "A steroid that binds the intracellular glucocorticoid receptor and alters gene transcription",
-   "Attachment to hydroxyapatite allows uptake by osteoclasts, whose resorptive activity is then impaired"
+   "It increases the number of circulating neutrophils and reduces blood glucose, so it is used to treat infection and diabetes"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Bisphosphonate. Glucocorticoid is defined as a steroid that binds the intracellular glucocorticoid receptor and alters gene transcription.",
+  "explanation": "Glucocorticoids raise blood glucose and reduce the number and function of inflammatory cells. They are used for their anti-inflammatory and immunosuppressant effect, not to treat infection or diabetes.",
   "topic_tag": "endocrine drugs"
  },
  {
@@ -5256,11 +5256,11 @@
   "options": [
    "Receptor activation translocates glucose transporters to the cell surface and stimulates glycogen synthesis",
    "A polypeptide hormone that lowers blood glucose by promoting uptake and storage of glucose",
-   "It acts by preventing ovulation rather than by preventing implantation, which is why regular intake matters",
+   "It is a steroid hormone that raises blood glucose by increasing glucose entry into muscle",
    "Its effect depends on the tissue, since muscle and fat take up glucose while the brain does so independently of it"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Combined oral contraceptive. Insulin is defined as a polypeptide hormone that lowers blood glucose by promoting uptake and storage of glucose.",
+  "explanation": "Insulin lowers blood glucose by increasing glucose uptake into muscle and fat. A hormone that raised glucose and reduced muscle uptake would be a counter-regulatory hormone such as glucagon.",
   "topic_tag": "endocrine drugs"
  },
  {
@@ -5337,10 +5337,10 @@
    "Loss of the cotransporter allows filtered glucose to pass into urine instead of returning to blood",
    "The glucose loss is limited by the filtered load, so its effect weakens as renal function declines",
    "An oral hypoglycaemic drug that blocks glucose reabsorption in the proximal tubule",
-   "Receptor complexes enter the nucleus and suppress inflammatory gene expression while activating metabolic genes"
+   "It blocks glucose reabsorption in the proximal tubule, which raises blood glucose and lowers urinary glucose"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Glucocorticoid. Sodium-glucose cotransport inhibitor is defined as an oral hypoglycaemic drug that blocks glucose reabsorption in the proximal tubule.",
+  "explanation": "SGLT2 inhibitors block proximal tubular glucose reabsorption, so glucose is lost in the urine and blood glucose falls. Raising blood glucose would be the opposite of the therapeutic effect.",
   "topic_tag": "endocrine drugs"
  },
  {
@@ -5414,13 +5414,13 @@
   "difficulty": "medium",
   "question": "Which statement about Sulfonylurea is NOT correct?",
   "options": [
-   "Its effect on pituitary lactotrophs is opposite to the vomiting produced when the same receptor is stimulated elsewhere",
+   "It lowers blood glucose by increasing insulin sensitivity in muscle without touching the beta cell",
    "It can only work where beta cells survive, so it loses effectiveness as secretory capacity declines",
    "An oral hypoglycaemic drug that stimulates insulin release from pancreatic beta cells",
    "Closure of the ATP-sensitive potassium channel depolarises the beta cell and opens calcium channels"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Dopamine agonist. Sulfonylurea is defined as an oral hypoglycaemic drug that stimulates insulin release from pancreatic beta cells.",
+  "explanation": "Sulfonylureas close the ATP-sensitive potassium channel of the beta cell, which depolarises it and releases insulin. An insulin-sensitising action without beta cell involvement describes a biguanide or a glitazone.",
   "topic_tag": "endocrine drugs"
  },
  {
@@ -5494,13 +5494,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Thionamide is INCORRECT?",
   "options": [
-   "The same receptor action raises glucose production and suppresses immunity, so the therapeutic and unwanted effects share one mechanism",
+   "It blocks the uptake of iodine by the thyroid and so raises hormone synthesis",
    "Blocking the enzyme prevents iodination of tyrosine residues in thyroglobulin",
    "It blocks new hormone formation but not release of stored hormone, so the response is delayed until the gland is depleted",
    "An antithyroid drug that inhibits the peroxidase step of thyroid hormone synthesis"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Glucocorticoid. Thionamide is defined as an antithyroid drug that inhibits the peroxidase step of thyroid hormone synthesis.",
+  "explanation": "Thionamides inhibit thyroid peroxidase and block the organification of iodine, which lowers hormone synthesis. Raising synthesis would worsen thyrotoxicosis.",
   "topic_tag": "endocrine drugs"
  },
  {
@@ -5574,13 +5574,13 @@
   "difficulty": "medium",
   "question": "Which statement about Thyroid hormone is NOT correct?",
   "options": [
-   "It does not provoke insulin secretion, so it does not cause hypoglycaemia when used alone",
+   "It lowers metabolic rate and is used to treat hypothyroidism by reducing oxygen consumption further",
    "Its effect on the heart is why excess produces tachycardia while deficiency slows every process including growth",
    "Nuclear receptor occupation increases transcription of genes controlling oxygen consumption and protein synthesis",
    "A hormone that increases metabolic rate in most tissues"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Biguanide. Thyroid hormone is defined as a hormone that increases metabolic rate in most tissues.",
+  "explanation": "Thyroid hormone raises basal metabolic rate and oxygen consumption, and replacement reverses the low metabolic state of hypothyroidism.",
   "topic_tag": "endocrine drugs"
  },
  {
@@ -5654,13 +5654,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Antimalarial immunomodulator is INCORRECT?",
   "options": [
-   "It does not lower uric acid at all, so it treats the attack without altering the underlying crystal load",
+   "It raises the acidity of the lysosome and so increases the replication of the malarial parasite",
    "Its slow onset means it is used for long-term disease control rather than for immediate relief of a flare",
    "It raises intracellular pH in lysosomes and reduces antigen processing and inflammatory signalling",
    "An agent originally used against malaria that modifies immune activity in rheumatic disease"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Colchicine. Antimalarial immunomodulator is defined as an agent originally used against malaria that modifies immune activity in rheumatic disease.",
+  "explanation": "Chloroquine raises lysosomal pH and interferes with parasite haem detoxification, which kills the parasite; it also has immunomodulatory use in rheumatology. Aiding replication would be the opposite effect.",
   "topic_tag": "analgesics"
  },
  {
@@ -5735,12 +5735,12 @@
   "question": "Which statement about Colchicine is NOT correct?",
   "options": [
    "Binding to tubulin prevents microtubule assembly and reduces neutrophil migration and activation",
-   "Receptor agonism constricts dilated cranial vessels and inhibits release of vasoactive peptides from nerve terminals",
+   "It stabilises microtubules, which increases the movement of neutrophils into the inflamed joint",
    "An anti-inflammatory drug used in acute gout that acts on microtubules",
    "It does not lower uric acid at all, so it treats the attack without altering the underlying crystal load"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Triptan. Colchicine is defined as an anti-inflammatory drug used in acute gout that acts on microtubules.",
+  "explanation": "Colchicine binds tubulin and inhibits microtubule assembly, which reduces neutrophil migration and inflammasome activation. Stabilising microtubules and increasing migration would worsen the attack.",
   "topic_tag": "analgesics"
  },
  {
@@ -5814,13 +5814,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Local anaesthetic is INCORRECT?",
   "options": [
-   "Its sedative effect is a central action rather than an allergic one, which is why it is used for sleep as much as for allergy",
+   "It blocks sodium channels in the axonal membrane, so it first excites the nerve before blocking it",
    "A drug that produces reversible loss of sensation in a limited area by blocking nerve conduction",
    "Small unmyelinated fibres are blocked before large ones, so pain and temperature go before touch and motor power",
    "Blockade of sodium channels prevents depolarisation and propagation of the action potential"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Sedating antihistamine. Local anaesthetic is defined as a drug that produces reversible loss of sensation in a limited area by blocking nerve conduction.",
+  "explanation": "Local anaesthetics block voltage-gated sodium channels in the axon and prevent the propagation of the action potential. Blocking the channel removes conduction; it does not produce excitation first.",
   "topic_tag": "analgesics"
  },
  {
@@ -5896,11 +5896,11 @@
   "options": [
    "A drug that relieves pain and inflammation by inhibiting cyclo-oxygenase",
    "The same enzyme produces protective prostaglandins in the stomach and in renal vessels, which is why its inhibition causes ulceration and renal impairment",
-   "Binding to tubulin prevents microtubule assembly and reduces neutrophil migration and activation",
+   "It inhibits cyclo-oxygenase and so increases prostaglandin synthesis in the inflamed tissue",
    "Reduced prostaglandin synthesis lowers sensitisation of pain endings and removes vasodilator support for inflammation"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Colchicine. Non-steroidal anti-inflammatory drug is defined as a drug that relieves pain and inflammation by inhibiting cyclo-oxygenase.",
+  "explanation": "NSAIDs inhibit cyclo-oxygenase, which lowers prostaglandin synthesis and reduces pain, fever and inflammation. Increasing prostaglandin synthesis would worsen inflammation.",
   "topic_tag": "analgesics"
  },
  {
@@ -5977,10 +5977,10 @@
    "Competitive occupancy displaces the agonist and restores the depressed respiratory drive",
    "A drug that blocks opioid receptors and reverses opioid effects",
    "Because it reverses the agonist abruptly, it can precipitate an intense withdrawal state in a dependent person",
-   "Enzyme inhibition prevents conversion of purine metabolites into uric acid"
+   "It stimulates opioid receptors and is used to reverse opioid-induced constipation by increasing motility"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Xanthine oxidase inhibitor. Opioid antagonist is defined as a drug that blocks opioid receptors and reverses opioid effects.",
+  "explanation": "Opioid antagonists block opioid receptors; they reverse overdose and are used for opioid-induced constipation precisely because they block, not stimulate, the receptor.",
   "topic_tag": "analgesics"
  },
  {
@@ -6055,12 +6055,12 @@
   "question": "Which statement about Paracetamol is NOT correct?",
   "options": [
    "An analgesic and antipyretic with little anti-inflammatory action",
-   "A drug that produces reversible loss of sensation in a limited area by blocking nerve conduction",
+   "It inhibits cyclo-oxygenase strongly in inflamed tissue, which is why it is free of liver toxicity in overdose",
    "Central inhibition of prostaglandin synthesis raises the pain threshold and resets the temperature set point",
    "Its weak peripheral action explains why it relieves pain and fever but does not reduce swelling"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Local anaesthetic. Paracetamol is defined as an analgesic and antipyretic with little anti-inflammatory action.",
+  "explanation": "Paracetamol acts centrally with little peripheral cyclo-oxygenase inhibition, and in overdose its metabolite saturates glutathione and causes severe hepatic necrosis. Freedom from liver toxicity is the false part.",
   "topic_tag": "analgesics"
  },
  {
@@ -6137,10 +6137,10 @@
    "Its sedative effect is a central action rather than an allergic one, which is why it is used for sleep as much as for allergy",
    "Blockade of central histamine receptors reduces wakefulness while peripheral blockade reduces allergic symptoms",
    "A histamine receptor antagonist that also enters the brain and causes drowsiness",
-   "Small unmyelinated fibres are blocked before large ones, so pain and temperature go before touch and motor power"
+   "It blocks histamine H2 receptors in the brain, which is how it produces sedation"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Local anaesthetic. Sedating antihistamine is defined as a histamine receptor antagonist that also enters the brain and causes drowsiness.",
+  "explanation": "Sedating antihistamines block H1 receptors, and their penetration of the brain is what produces drowsiness. H2 receptors in the parietal cell control acid secretion, not sedation.",
   "topic_tag": "analgesics"
  },
  {
@@ -6216,11 +6216,11 @@
   "options": [
    "Blocking only the inducible enzyme reduces inflammatory prostaglandins while leaving protective synthesis intact",
    "Sparing the platelet enzyme means it does not impair clotting, but the shift favours vasoconstriction and thrombotic risk",
-   "Its vasoconstrictor action is the reason it is avoided where coronary arteries are already narrowed",
+   "It blocks both cyclo-oxygenase enzymes equally, which is why it spares the stomach",
    "An anti-inflammatory drug that spares the constitutive enzyme of the stomach and platelets"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Triptan. Selective cyclo-oxygenase inhibitor is defined as an anti-inflammatory drug that spares the constitutive enzyme of the stomach and platelets.",
+  "explanation": "Selective inhibitors spare cyclo-oxygenase-1 and block cyclo-oxygenase-2 preferentially, and that sparing of COX-1 is what reduces gastric injury. Blocking both equally describes a non-selective NSAID.",
   "topic_tag": "analgesics"
  },
  {
@@ -6297,10 +6297,10 @@
    "A drug that relieves migraine by stimulating serotonin receptors on cranial vessels and nerve endings",
    "Receptor agonism constricts dilated cranial vessels and inhibits release of vasoactive peptides from nerve terminals",
    "Its vasoconstrictor action is the reason it is avoided where coronary arteries are already narrowed",
-   "An agent originally used against malaria that modifies immune activity in rheumatic disease"
+   "It blocks serotonin receptors on the cranial vessels and so reduces the dilation that causes the headache"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Antimalarial immunomodulator. Triptan is defined as a drug that relieves migraine by stimulating serotonin receptors on cranial vessels and nerve endings.",
+  "explanation": "Triptans are agonists, not antagonists, at 5-HT1B/1D receptors; they constrict dilated cranial vessels and inhibit neurogenic inflammation. Blocking the receptor would not relieve the attack.",
   "topic_tag": "analgesics"
  },
  {
@@ -6377,10 +6377,10 @@
    "Enzyme inhibition prevents conversion of purine metabolites into uric acid",
    "It lowers the body pool over weeks, so it does not relieve an attack and may even provoke one when started",
    "A drug that reduces uric acid formation by blocking the enzyme that produces it",
-   "Its slow onset means it is used for long-term disease control rather than for immediate relief of a flare"
+   "It increases the conversion of purines to uric acid, which lowers the urate load in the joint"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Antimalarial immunomodulator. Xanthine oxidase inhibitor is defined as a drug that reduces uric acid formation by blocking the enzyme that produces it.",
+  "explanation": "Xanthine oxidase inhibitors block the enzyme that produces uric acid, so urate formation falls. Increasing conversion would raise urate and worsen gout.",
   "topic_tag": "analgesics"
  },
  {
@@ -6456,11 +6456,11 @@
   "options": [
    "Acid can still be provoked by the other stimuli, so its suppression is partial compared with pump inhibition",
    "A drug that reduces gastric acid by competing with histamine at the parietal cell receptor",
-   "Unabsorbed particles hold fluid osmotically, softening stool and distending the bowel to stimulate propulsion",
+   "It blocks the proton pump of the parietal cell, which is why acid secretion falls",
    "Receptor occupancy removes one of the three stimuli that drive acid secretion"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Osmotic laxative. Histamine receptor blocker of the parietal cell is defined as a drug that reduces gastric acid by competing with histamine at the parietal cell receptor.",
+  "explanation": "H2 receptor blockers reduce acid by competing at the histamine receptor on the parietal cell; blocking the proton pump describes the proton pump inhibitors.",
   "topic_tag": "gi respiratory drugs"
  },
  {
@@ -6536,11 +6536,11 @@
   "options": [
    "Local delivery limits systemic exposure, but the same suppression explains oral candidiasis when the deposit is not rinsed away",
    "A steroid delivered to the airway that suppresses mucosal inflammation locally",
-   "Breaking disulphide bonds in mucus glycoproteins lowers viscosity so secretions can be cleared by cough",
+   "It relieves an acute bronchospasm within minutes by relaxing airway smooth muscle directly",
    "Receptor-mediated suppression of inflammatory gene transcription reduces eosinophils, oedema and mucus"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Mucolytic. Inhaled corticosteroid is defined as a steroid delivered to the airway that suppresses mucosal inflammation locally.",
+  "explanation": "Inhaled corticosteroids suppress the inflammatory response over days and are used for control, not for immediate relief. Rapid relief of bronchospasm is the role of a short-acting beta-2 agonist.",
   "topic_tag": "gi respiratory drugs"
  },
  {
@@ -6614,13 +6614,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Leukotriene receptor antagonist is INCORRECT?",
   "options": [
-   "Local delivery limits systemic exposure, but the same suppression explains oral candidiasis when the deposit is not rinsed away",
+   "It blocks the enzyme that makes leukotrienes, which is how it relieves an acute attack within minutes",
    "A drug that blocks the receptor for cysteinyl leukotrienes in the airway",
    "Receptor blockade prevents leukotriene-driven bronchoconstriction, mucus secretion and oedema",
    "It addresses one mediator only, so it complements rather than replaces inhaled steroid control"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Inhaled corticosteroid. Leukotriene receptor antagonist is defined as a drug that blocks the receptor for cysteinyl leukotrienes in the airway.",
+  "explanation": "Leukotriene receptor antagonists block the receptor rather than the enzyme, and they act slowly as preventers; they do not relieve an acute attack within minutes.",
   "topic_tag": "gi respiratory drugs"
  },
  {
@@ -6697,10 +6697,10 @@
    "An agent that reduces the viscosity of bronchial secretions",
    "Thinning secretions helps only where the cough is effective, since the drug does not itself move mucus out of the lung",
    "Breaking disulphide bonds in mucus glycoproteins lowers viscosity so secretions can be cleared by cough",
-   "A methylxanthine bronchodilator with a narrow margin between benefit and toxicity"
+   "It increases the viscosity of mucus so that it is coughed out more easily"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Theophylline. Mucolytic is defined as an agent that reduces the viscosity of bronchial secretions.",
+  "explanation": "Mucolytics break disulphide bonds and lower mucus viscosity, which makes clearance easier. Raising viscosity would make clearance harder.",
   "topic_tag": "gi respiratory drugs"
  },
  {
@@ -6775,12 +6775,12 @@
   "question": "Which of the following statements about Opioid antidiarrhoeal is INCORRECT?",
   "options": [
    "A drug that slows intestinal transit by acting on opioid receptors in the gut wall",
-   "Covalent inhibition of the proton-potassium pump prevents hydrogen ion secretion into the lumen",
+   "It stimulates opioid receptors in the gut and so increases peristalsis",
    "Receptor activation reduces peristaltic propulsion and increases segmentation and fluid absorption",
    "It does not enter the brain appreciably, so it controls diarrhoea without producing analgesia or dependence"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Proton pump inhibitor. Opioid antidiarrhoeal is defined as a drug that slows intestinal transit by acting on opioid receptors in the gut wall.",
+  "explanation": "Opioid antidiarrhoeals stimulate opioid receptors in the gut wall, which slows peristalsis and allows more water absorption. Increased peristalsis would worsen diarrhoea.",
   "topic_tag": "gi respiratory drugs"
  },
  {
@@ -6857,10 +6857,10 @@
    "It works without acting on nerves or muscle, so it does not produce the dependence seen with stimulant laxatives",
    "A non-absorbable solute that retains water in the bowel lumen",
    "Unabsorbed particles hold fluid osmotically, softening stool and distending the bowel to stimulate propulsion",
-   "Receptor-mediated suppression of inflammatory gene transcription reduces eosinophils, oedema and mucus"
+   "It is absorbed and acted on by gut bacteria, which is why it works slowly over two to three days"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Inhaled corticosteroid. Osmotic laxative is defined as a non-absorbable solute that retains water in the bowel lumen.",
+  "explanation": "Osmotic laxatives are poorly absorbed solutes that hold water in the lumen and act within hours. Bacterial metabolism describes a stimulant or bulk-forming agent.",
   "topic_tag": "gi respiratory drugs"
  },
  {
@@ -6936,11 +6936,11 @@
   "options": [
    "Loss of inhibitory dopamine tone increases cholinergic activity in the myenteric plexus and enhances motility",
    "A drug that accelerates gastric emptying by blocking dopamine receptors in the gut",
-   "It addresses one mediator only, so it complements rather than replaces inhaled steroid control",
+   "It stimulates dopamine receptors in the chemoreceptor trigger zone, which is how it relieves nausea",
    "Blockade of the same receptor in the brain explains the movement disorder that can follow prolonged use"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Leukotriene receptor antagonist. Prokinetic dopamine antagonist is defined as a drug that accelerates gastric emptying by blocking dopamine receptors in the gut.",
+  "explanation": "Prokinetic dopamine antagonists block D2 receptors in the trigger zone and in the gut, which relieves nausea and speeds gastric emptying. Stimulating those receptors would cause nausea.",
   "topic_tag": "gi respiratory drugs"
  },
  {
@@ -7015,12 +7015,12 @@
   "question": "Which statement about Proton pump inhibitor is NOT correct?",
   "options": [
    "A drug that irreversibly blocks the final acid-secreting pump of the parietal cell",
-   "Its metabolism is easily altered by other drugs and by hepatic disease, which is why plasma measurement is used to keep it safe",
+   "It neutralises acid already present in the lumen and works best when taken after meals for immediate relief",
    "It suppresses acid more completely than receptor blockade because it acts on the final common step rather than on one of several stimuli",
    "Covalent inhibition of the proton-potassium pump prevents hydrogen ion secretion into the lumen"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Theophylline. Proton pump inhibitor is defined as a drug that irreversibly blocks the final acid-secreting pump of the parietal cell.",
+  "explanation": "Proton pump inhibitors block the final common step of acid secretion and need to be taken before a meal to act on active pumps; neutralising existing acid describes an antacid.",
   "topic_tag": "gi respiratory drugs"
  },
  {
@@ -7097,10 +7097,10 @@
    "It acts on the pathway triggered by mucosal damage, so it is most effective against vomiting provoked by cytotoxic drugs",
    "A drug that prevents vomiting by blocking serotonin receptors on vagal and central pathways",
    "Blockade of peripheral and central receptors interrupts the emetic signal generated by gut injury",
-   "Receptor activation reduces peristaltic propulsion and increases segmentation and fluid absorption"
+   "It blocks dopamine D2 receptors in the trigger zone, which is how it stops chemotherapy-induced vomiting"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Opioid antidiarrhoeal. Serotonin antagonist antiemetic is defined as a drug that prevents vomiting by blocking serotonin receptors on vagal and central pathways.",
+  "explanation": "Serotonin antagonists block 5-HT3 receptors on vagal afferents and in the trigger zone, which is the mechanism relevant to cytotoxic drugs; D2 blockade describes metoclopramide or the phenothiazines.",
   "topic_tag": "gi respiratory drugs"
  },
  {
@@ -7174,13 +7174,13 @@
   "difficulty": "medium",
   "question": "Which statement about Theophylline is NOT correct?",
   "options": [
-   "It does not enter the brain appreciably, so it controls diarrhoea without producing analgesia or dependence",
+   "It blocks adenosine receptors at low dose and inhibits phosphodiesterase at higher dose, so it widens the therapeutic window as the dose rises",
    "Inhibition of phosphodiesterase raises cyclic AMP in airway muscle and relaxes it",
    "A methylxanthine bronchodilator with a narrow margin between benefit and toxicity",
    "Its metabolism is easily altered by other drugs and by hepatic disease, which is why plasma measurement is used to keep it safe"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Opioid antidiarrhoeal. Theophylline is defined as a methylxanthine bronchodilator with a narrow margin between benefit and toxicity.",
+  "explanation": "Theophylline blocks adenosine receptors and inhibits phosphodiesterase, but its narrow therapeutic index means toxicity rises steeply with dose, so the window narrows rather than widens.",
   "topic_tag": "gi respiratory drugs"
  },
  {
@@ -7257,10 +7257,10 @@
    "Its action does not depend on the phase of the cell cycle, which is why it damages resting as well as dividing cells",
    "Cross-linking prevents strand separation, so replication and transcription halt and the cell dies",
    "A cytotoxic drug that transfers alkyl groups to DNA and cross-links its strands",
-   "Free radical generation in cardiac muscle explains the cumulative heart damage that limits total exposure"
+   "It attaches to the DNA and prevents it from being read, so it acts mainly in the resting phase of the cell cycle"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Anthracycline. Alkylating agent is defined as a cytotoxic drug that transfers alkyl groups to DNA and cross-links its strands.",
+  "explanation": "Alkylating agents cross-link DNA and are cell-cycle non-specific in the sense that they act on cells entering cycle, but they damage DNA of resting cells too; the false part is that they act mainly in the resting phase, since rapidly dividing cells are most vulnerable.",
   "topic_tag": "chemotherapy"
  },
  {
@@ -7337,10 +7337,10 @@
    "Enzyme trapping breaks the DNA backbone while the drug also generates free radicals",
    "Free radical generation in cardiac muscle explains the cumulative heart damage that limits total exposure",
    "A cytotoxic antibiotic that intercalates DNA and inhibits a topoisomerase enzyme",
-   "It acts mainly on cells passing through synthesis, which is why toxicity falls on rapidly renewing tissues"
+   "It intercalates DNA and generates free radicals, and it is free of cardiac toxicity because it does not bind topoisomerase"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Antimetabolite. Anthracycline is defined as a cytotoxic antibiotic that intercalates DNA and inhibits a topoisomerase enzyme.",
+  "explanation": "Anthracyclines do intercalate and generate free radicals, and they cause dose-related cardiac damage through iron-dependent radical formation, so freedom from cardiac toxicity is false.",
   "topic_tag": "chemotherapy"
  },
  {
@@ -7416,11 +7416,11 @@
   "options": [
    "Enzyme inhibition depletes the nucleotide pool needed for DNA synthesis",
    "It acts mainly on cells passing through synthesis, which is why toxicity falls on rapidly renewing tissues",
-   "Occupation of the ATP pocket of the kinase prevents phosphorylation of downstream growth signals",
+   "It substitutes for a normal metabolite and so feeds the dividing cell, which is why it is selective for resting cells",
    "A cytotoxic drug that mimics a normal metabolite and blocks its use in nucleic acid synthesis"
   ],
   "answer_index": 2,
-  "explanation": "The false statement describes Tyrosine kinase inhibitor. Antimetabolite is defined as a cytotoxic drug that mimics a normal metabolite and blocks its use in nucleic acid synthesis.",
+  "explanation": "Antimetabolites are fraudulent analogues that block the use of normal metabolites and kill dividing cells. Feeding the cell and targeting resting cells are both wrong.",
   "topic_tag": "chemotherapy"
  },
  {
@@ -7494,13 +7494,13 @@
   "difficulty": "medium",
   "question": "Which statement about Calcineurin inhibitor is NOT correct?",
   "options": [
-   "The lesion only becomes lethal when the replication fork meets it, so toxicity depends on active DNA synthesis",
+   "It blocks calcineurin and so increases interleukin-2 production, which suppresses the T cell",
    "It suppresses T cell help selectively, which controls rejection while leaving antibody responses less affected",
    "An immunosuppressant that blocks the signalling step leading to T cell activation",
    "Inhibition of the phosphatase prevents dephosphorylation of a transcription factor needed for cytokine production"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Topoisomerase inhibitor. Calcineurin inhibitor is defined as an immunosuppressant that blocks the signalling step leading to T cell activation.",
+  "explanation": "Calcineurin inhibitors block the phosphatase needed for interleukin-2 transcription, so interleukin-2 production falls and T cell activation is suppressed. A rise in interleukin-2 would stimulate, not suppress, the T cell.",
   "topic_tag": "chemotherapy"
  },
  {
@@ -7575,12 +7575,12 @@
   "question": "Which of the following statements about Monoclonal antibody therapy is INCORRECT?",
   "options": [
    "Binding recruits immune effector mechanisms or blocks a receptor that sustains growth",
-   "It suppresses T cell help selectively, which controls rejection while leaving antibody responses less affected",
+   "It is a small molecule that enters the cell and blocks the kinase domain from within, so it is free of infusion reactions",
    "Because the target is a surface molecule, its effect requires the antigen to be present, which is checked before use",
    "A targeted agent that binds a specific surface antigen on tumour or immune cells"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Calcineurin inhibitor. Monoclonal antibody therapy is defined as a targeted agent that binds a specific surface antigen on tumour or immune cells.",
+  "explanation": "Monoclonal antibodies are large proteins that act at the cell surface or in the circulation, are given parenterally and can cause infusion reactions. A small intracellular kinase blocker describes a tyrosine kinase inhibitor.",
   "topic_tag": "chemotherapy"
  },
  {
@@ -7654,13 +7654,13 @@
   "difficulty": "medium",
   "question": "Which statement about Selective oestrogen receptor modulator is NOT correct?",
   "options": [
-   "Enzyme inhibition depletes the nucleotide pool needed for DNA synthesis",
+   "It blocks the oestrogen receptor in breast tissue and also in bone, so it increases bone loss",
    "A drug that blocks oestrogen receptors in breast tissue while acting as an agonist elsewhere",
    "Its tissue-specific behaviour explains why it protects bone yet raises the risk of endometrial proliferation",
    "Receptor occupancy prevents oestrogen-driven transcription in tumour cells but activates bone and endometrial receptors"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Antimetabolite. Selective oestrogen receptor modulator is defined as a drug that blocks oestrogen receptors in breast tissue while acting as an agonist elsewhere.",
+  "explanation": "Selective oestrogen receptor modulators block the receptor in breast tissue but act as agonists in bone, where they preserve density; the claim that they increase bone loss is false.",
   "topic_tag": "chemotherapy"
  },
  {
@@ -7734,13 +7734,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Topoisomerase inhibitor is INCORRECT?",
   "options": [
-   "Receptor occupancy prevents oestrogen-driven transcription in tumour cells but activates bone and endometrial receptors",
+   "It stabilises the enzyme-DNA complex and so protects the DNA from damage during replication",
    "A cytotoxic drug that stabilises the enzyme-DNA complex during strand manipulation",
    "The lesion only becomes lethal when the replication fork meets it, so toxicity depends on active DNA synthesis",
    "The frozen complex converts a normal intermediate into a permanent double-strand break"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Selective oestrogen receptor modulator. Topoisomerase inhibitor is defined as a cytotoxic drug that stabilises the enzyme-DNA complex during strand manipulation.",
+  "explanation": "Topoisomerase inhibitors trap the enzyme-DNA complex and cause double-strand breaks, which kills the cell. Protecting the DNA would be the opposite of the cytotoxic effect.",
   "topic_tag": "chemotherapy"
  },
  {
@@ -7817,10 +7817,10 @@
    "A targeted drug that blocks the kinase activity of a specific oncogenic protein",
    "Occupation of the ATP pocket of the kinase prevents phosphorylation of downstream growth signals",
    "Its selectivity explains its mild toxicity but also its dependence on the tumour carrying the particular kinase it targets",
-   "It opposes the taxanes, which stabilise microtubules, so the two act at the same target from opposite directions"
+   "It is a monoclonal antibody that binds the receptor from outside the cell, which is why it is fully selective for one kinase"
   ],
   "answer_index": 3,
-  "explanation": "The false statement describes Vinca alkaloid. Tyrosine kinase inhibitor is defined as a targeted drug that blocks the kinase activity of a specific oncogenic protein.",
+  "explanation": "Tyrosine kinase inhibitors are small molecules that compete with ATP inside the cell and are not fully selective, which is why they cause off-target effects. Antibody action from outside describes a monoclonal antibody.",
   "topic_tag": "chemotherapy"
  },
  {
@@ -7894,13 +7894,13 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Vinca alkaloid is INCORRECT?",
   "options": [
-   "Its selectivity explains its mild toxicity but also its dependence on the tumour carrying the particular kinase it targets",
+   "It stabilises microtubules and so blocks the mitotic spindle from disassembling, which stops division",
    "Binding to tubulin blocks polymerisation, so the mitotic spindle cannot form and division arrests",
    "It opposes the taxanes, which stabilise microtubules, so the two act at the same target from opposite directions",
    "A plant-derived cytotoxic drug that prevents microtubule assembly"
   ],
   "answer_index": 0,
-  "explanation": "The false statement describes Tyrosine kinase inhibitor. Vinca alkaloid is defined as a plant-derived cytotoxic drug that prevents microtubule assembly.",
+  "explanation": "Vinca alkaloids bind tubulin and prevent microtubule assembly, so the spindle cannot form. Stabilising microtubules and preventing disassembly describes the taxanes.",
   "topic_tag": "chemotherapy"
  },
  {
@@ -7975,12 +7975,12 @@
   "question": "Which statement about mTOR inhibitor is NOT correct?",
   "options": [
    "Kinase inhibition arrests cells in the cycle and reduces proliferation of activated lymphocytes",
-   "Enzyme trapping breaks the DNA backbone while the drug also generates free radicals",
+   "It activates mTOR and so increases protein synthesis, which is why it is used in transplant rejection",
    "It acts downstream of the cytokine signal, so it spares the early activation step that calcineurin inhibitors block",
    "An immunosuppressant that blocks a kinase central to growth factor signalling"
   ],
   "answer_index": 1,
-  "explanation": "The false statement describes Anthracycline. mTOR inhibitor is defined as an immunosuppressant that blocks a kinase central to growth factor signalling.",
+  "explanation": "mTOR inhibitors block the kinase, which reduces protein synthesis and T cell proliferation, and that is how they prevent rejection. Activating mTOR would promote the immune response.",
   "topic_tag": "chemotherapy"
  },
  {
