@@ -22,8 +22,8 @@
   "difficulty": "easy",
   "question": "In most organic compounds a carbon atom forms:",
   "options": [
-   "six bonds",
-   "two bonds",
+   "six single bonds",
+   "two single bonds",
    "three bonds",
    "four bonds"
   ],
@@ -279,7 +279,7 @@
   "question": "Successive members of a homologous series differ by:",
   "options": [
    "one CH2 unit",
-   "one charge",
+   "one positive charge",
    "one oxygen atom",
    "one double bond"
   ],
@@ -583,7 +583,7 @@
   "question": "The stability order of free radicals matches that of:",
   "options": [
    "alkynes",
-   "simple carbanions",
+   "carbanions",
    "alkanes",
    "carbocations"
   ],
@@ -617,7 +617,7 @@
    "dipole moment",
    "bond length",
    "bond energy",
-   "rotation angle"
+   "bond angle"
   ],
   "answer_index": 0,
   "explanation": "The dipole moment measures charge separation.",
@@ -791,9 +791,9 @@
   "question": "A carbanion is stabilised by:",
   "options": [
    "electron release",
-   "more protons",
+   "more protons nearby",
    "electron pull",
-   "alkyl groups"
+   "bulky alkyl groups"
   ],
   "answer_index": 2,
   "explanation": "Groups that pull density away ease the negative charge.",
@@ -1017,7 +1017,7 @@
    "alkanes",
    "unsaturation",
    "acidity",
-   "aromatic character"
+   "aromatics"
   ],
   "answer_index": 1,
   "explanation": "The orange tint fades at a double or triple bond.",
@@ -1224,7 +1224,7 @@
   "options": [
    "sp3 hybridised",
    "sp2 hybridised",
-   "unhybridised",
+   "not hybridised",
    "sp hybridised"
   ],
   "answer_index": 3,
@@ -1849,7 +1849,7 @@
    "stops reaction",
    "activates it",
    "deactivates it",
-   "no effect"
+   "has no effect"
   ],
   "answer_index": 1,
   "explanation": "Donor groups feed density into the ring.",
@@ -1895,7 +1895,7 @@
   "question": "A nitro group sends the next substituent to the:",
   "options": [
    "side chain",
-   "ortho and para",
+   "ortho/para",
    "meta position",
    "both rings"
   ],
@@ -2153,7 +2153,7 @@
    "steric bulk",
    "ring strain",
    "resonance donation",
-   "The inductive effect"
+   "inductive effect"
   ],
   "answer_index": 2,
   "explanation": "Donation steadies the cation at those positions.",
@@ -2473,7 +2473,7 @@
    "alpha carbon",
    "beta carbon",
    "ring carbon",
-   "carbonyl carbon"
+   "carbonyl"
   ],
   "answer_index": 0,
   "explanation": "The alpha carbon is the one bonded to the halogen.",
@@ -3192,8 +3192,8 @@
   "options": [
    "alcohol",
    "alkene",
-   "amine",
-   "ether"
+   "an amine",
+   "an ether"
   ],
   "answer_index": 1,
   "explanation": "A bulky base takes the proton instead of the carbon.",
@@ -3238,7 +3238,7 @@
   "difficulty": "easy",
   "question": "In an ether the oxygen is bonded to:",
   "options": [
-   "one carbon and one H",
+   "one carbon and H",
    "two carbon groups",
    "two hydrogens",
    "three carbons"
@@ -3415,7 +3415,7 @@
   "question": "The Lucas test uses concentrated:",
   "options": [
    "nitric acid",
-   "sulphuric acid",
+   "H2SO4",
    "HCl and ZnCl2",
    "acetic acid"
   ],
@@ -3574,7 +3574,7 @@
   "difficulty": "medium",
   "question": "Alcohols act as nucleophiles through their:",
   "options": [
-   "OH bond",
+   "the OH bond",
    "carbon chain",
    "lone pair",
    "alpha proton"
@@ -3671,7 +3671,7 @@
   "question": "A phenol is weaker than a carboxylic acid because the ring:",
   "options": [
    "donates density",
-   "pulls density out",
+   "pulls density",
    "adds a charge",
    "blocks the OH"
   ],
@@ -3897,7 +3897,7 @@
    "shielded by the ring",
    "poorly polar overall",
    "sp2 and blocked",
-   "weakly bonded"
+   "only weakly bonded"
   ],
   "answer_index": 2,
   "explanation": "A flat sp2 ring carbon blocks the back side attack.",
@@ -3993,7 +3993,7 @@
    "gas pressure",
    "salt deposit",
    "old peroxides",
-   "acid formation"
+   "acid build up"
   ],
   "answer_index": 2,
   "explanation": "Stored peroxides can detonate on handling.",
@@ -4103,7 +4103,7 @@
   "question": "Reduction of a ketone gives a:",
   "options": [
    "carboxylic acid",
-   "ester",
+   "an ester group",
    "secondary",
    "primary alcohol"
   ],
@@ -4153,7 +4153,7 @@
    "red solid",
    "silver mirror",
    "white gas",
-   "green solution"
+   "green liquid"
   ],
   "answer_index": 1,
   "explanation": "Silver ions are reduced onto the glass.",
@@ -4313,7 +4313,7 @@
    "methanal",
    "propanone",
    "butanone",
-   "ethanal itself"
+   "ethanal"
   ],
   "answer_index": 1,
   "explanation": "Three carbons are needed to flank a carbonyl.",
@@ -4456,7 +4456,7 @@
   "options": [
    "hydrazine and base",
    "acid and zinc",
-   "hydrogen and nickel",
+   "H2 and nickel",
    "a borohydride"
   ],
   "answer_index": 0,
@@ -4662,7 +4662,7 @@
   "difficulty": "hard",
   "question": "An aldehyde with no alpha hydrogen and strong base undergoes:",
   "options": [
-   "haloform",
+   "haloform reaction",
    "Cannizzaro",
    "esterification",
    "aldol addition"
@@ -4760,7 +4760,7 @@
   "options": [
    "methane",
    "acetaldehyde",
-   "acetic acid first",
+   "acetic acid",
    "acetone"
   ],
   "answer_index": 1,
@@ -4774,7 +4774,7 @@
   "difficulty": "hard",
   "question": "Aromatic aldehydes are less reactive than aliphatic ones because the ring:",
   "options": [
-   "adds a proton",
+   "adds a proton to the ring",
    "donates density",
    "pulls density out",
    "blocks the oxygen"
@@ -4950,7 +4950,7 @@
   "difficulty": "easy",
   "question": "The most reactive acid derivative is the:",
   "options": [
-   "amide",
+   "an amide",
    "ester",
    "chloride",
    "anhydride"
@@ -5288,7 +5288,7 @@
   "options": [
    "an acid chloride",
    "an amide",
-   "a cyclic anhydride",
+   "an anhydride",
    "an ester"
   ],
   "answer_index": 0,
@@ -5336,7 +5336,7 @@
   "options": [
    "an anhydride",
    "an amide",
-   "a simple ketone",
+   "a ketone",
    "an ester"
   ],
   "answer_index": 0,
@@ -5352,7 +5352,7 @@
   "options": [
    "esters",
    "fatty acids",
-   "long chain alcohols",
+   "alcohols",
    "amines"
   ],
   "answer_index": 1,
@@ -5846,8 +5846,8 @@
   "difficulty": "easy",
   "question": "Diazonium salts survive only when kept:",
   "options": [
-   "hot",
-   "dry",
+   "when hot",
+   "when dry",
    "cold",
    "in light"
   ],
@@ -5943,9 +5943,9 @@
   "question": "In the gas phase the strongest base is the:",
   "options": [
    "tertiary",
-   "ammonia",
+   "ammonia gas",
    "secondary",
-   "primary"
+   "primary amine"
   ],
   "answer_index": 0,
   "explanation": "Without solvent, three donors help most.",
@@ -5958,7 +5958,7 @@
   "difficulty": "medium",
   "question": "Aniline is a weaker base than ammonia because the ring:",
   "options": [
-   "adds a proton",
+   "adds a proton to nitrogen",
    "pushes the pair out",
    "blocks the nitrogen",
    "shares the pair"
@@ -6214,7 +6214,7 @@
   "difficulty": "medium",
   "question": "Aromatic amines are weaker bases than aliphatic ones because of:",
   "options": [
-   "low mass",
+   "its low mass",
    "ring strain",
    "steric bulk",
    "resonance"
@@ -6342,7 +6342,7 @@
   "difficulty": "hard",
   "question": "An azo dye is tinted because of its:",
   "options": [
-   "The salt form",
+   "salt form",
    "lone pair",
    "ring size",
    "conjugation"
@@ -6663,7 +6663,7 @@
   "question": "The specific rotation depends on the:",
   "options": [
    "mass of the sample",
-   "The lamp used",
+   "The lamp that is used",
    "shape of the flask",
    "strength and path"
   ],
@@ -6744,7 +6744,7 @@
   "options": [
    "four",
    "eight",
-   "two",
+   "only two",
    "three"
   ],
   "answer_index": 0,
@@ -6760,7 +6760,7 @@
   "options": [
    "one",
    "two",
-   "four groups",
+   "four",
    "three"
   ],
   "answer_index": 3,
@@ -6936,7 +6936,7 @@
   "options": [
    "fastest product",
    "racemic product",
-   "least stable product",
+   "least stable one",
    "most stable product"
   ],
   "answer_index": 3,
@@ -6982,7 +6982,7 @@
   "difficulty": "medium",
   "question": "A base catalyst removes a proton to form a:",
   "options": [
-   "carbocation",
+   "cation",
    "radical",
    "carbene",
    "carbanion"
@@ -7001,7 +7001,7 @@
    "acid",
    "base",
    "initiator",
-   "chelating agent"
+   "chelator"
   ],
   "answer_index": 2,
   "explanation": "The initiator supplies the first radical.",
@@ -7286,7 +7286,7 @@
   "difficulty": "easy",
   "question": "Indole is formed from benzene fused to a:",
   "options": [
-   "pyridine ring",
+   "pyridine",
    "pyran ring",
    "pyrrole ring",
    "furan ring"
@@ -7415,9 +7415,9 @@
   "question": "The two rings of naphthalene are fused and share:",
   "options": [
    "three atoms",
-   "one atom",
+   "only one atom",
    "two atoms",
-   "no atoms"
+   "share no atoms"
   ],
   "answer_index": 2,
   "explanation": "A shared bond means two shared carbons.",
