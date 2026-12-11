@@ -3222,7 +3222,7 @@
   "difficulty": "easy",
   "question": "Which of the following is the best example of Antimicrobial resistance in critical care?",
   "options": [
-   "Treatment started before the organism is known",
+   "Treatment started before the organism is known or grown",
    "Blood samples sent to grow organisms",
    "Infection traced to a line in a vein",
    "An organism no longer responding to the usual drug"
@@ -3286,7 +3286,7 @@
   "difficulty": "easy",
   "question": "Which statement correctly defines Antimicrobial therapy in critical illness?",
   "options": [
-   "The loss of susceptibility of organisms to drugs",
+   "The loss of susceptibility of organisms to several common drugs",
    "Drugs given to treat infection in a seriously ill person",
    "Samples of blood taken to grow organisms",
    "Infection arising from an intravascular device"
@@ -3336,7 +3336,7 @@
   "options": [
    "When the fever exceeds two days",
    "After the white cell count rises",
-   "After the culture result returns",
+   "After the culture result has returned",
    "Within the first hour of suspicion"
   ],
   "answer_index": 3,
@@ -3494,7 +3494,7 @@
   "difficulty": "medium",
   "question": "A central line has been in for ten days and the patient has a new fever. Which diagnosis must be considered?",
   "options": [
-   "An infection of the urinary tract",
+   "An infection of the urinary tract in the ward",
    "Line related bloodstream infection",
    "Ventilator associated pneumonia",
    "Aspiration of stomach content"
@@ -3574,7 +3574,7 @@
   "difficulty": "medium",
   "question": "Why is early recognition of deterioration important?",
   "options": [
-   "It reduces the number of beds used",
+   "It reduces the number of beds used in the unit",
    "It shortens the hospital paperwork",
    "It prevents cardiac arrest and death",
    "It avoids the need for monitoring"
@@ -3816,7 +3816,7 @@
   "options": [
    "Infection with organ dysfunction",
    "Infection with a high fever",
-   "Infection with a low pressure",
+   "Infection with a low blood pressure",
    "Infection with a raised pulse"
   ],
   "answer_index": 0,
@@ -3862,7 +3862,7 @@
   "difficulty": "easy",
   "question": "Which of the following is a classic example of Septic shock?",
   "options": [
-   "An organism no longer responding to the usual drug",
+   "An organism no longer responding to the usual drug given",
    "Treatment started before the organism is known",
    "Sepsis with pressure that does not respond to fluid",
    "Blood samples sent to grow organisms"
@@ -3896,7 +3896,7 @@
   "options": [
    "Sepsis with a pressure that needs drugs",
    "Sepsis with a temperature above 38",
-   "Sepsis with a raised white cell count",
+   "Sepsis with a raised white cell count in blood",
    "Sepsis with a normal lactate level"
   ],
   "answer_index": 0,
@@ -4809,7 +4809,7 @@
    "Pain relief given during breathing support",
    "The determination that brain function has irreversibly ceased",
    "Planned lifting of sedation to assess the neurological state",
-   "Acute fluctuating disturbance of attention during illness"
+   "Acute fluctuating disturbance of attention"
   ],
   "answer_index": 0,
   "explanation": "Analgesia in the ventilated person is defined as pain relief given during breathing support.",
@@ -5062,7 +5062,7 @@
   "difficulty": "easy",
   "question": "Which of the following is the best example of Delirium in critical illness?",
   "options": [
-   "Pain relief given before sedation is increased",
+   "Pain relief before sedation is increased",
    "Fluctuating confusion during a stay in a unit",
    "Formal testing after all brain activity has ceased",
    "Sedation paused to see how the person responds"
@@ -5142,7 +5142,7 @@
   "difficulty": "easy",
   "question": "Which of the following illustrates Neurological observation in critical care?",
   "options": [
-   "Pain relief given before sedation is increased",
+   "Pain relief before more sedation",
    "Formal testing after all brain activity has ceased",
    "Regular checks of pupils and response",
    "Sedation paused to see how the person responds"
@@ -5222,7 +5222,7 @@
   "difficulty": "easy",
   "question": "Which of the following is a classic example of Neuromuscular weakness of critical illness?",
   "options": [
-   "Pain relief given before sedation is increased",
+   "Pain relief before sedation rises",
    "Weakness that appears after a long illness",
    "Formal testing after all brain activity has ceased",
    "Sedation paused to see how the person responds"
@@ -5574,7 +5574,7 @@
   "difficulty": "medium",
   "question": "Why is sleep disturbed in the intensive care unit?",
   "options": [
-   "Too much darkness at night",
+   "Too much darkness",
    "Noise and light at night",
    "A lack of the usual monitoring",
    "Long unbroken sleep periods"

@@ -56,7 +56,7 @@
   "options": [
    "Activation of caspases through intrinsic mitochondrial or extrinsic receptor pathways, without inflammation",
    "Severe ATP depletion that denatures proteins before lysosomal enzymes can digest the dead tissue",
-   "Programmed single-cell death with cell shrinkage, chromatin condensation and membrane-bound bodies",
+   "Programmed single-cell death with cell shrinkage and chromatin condensation",
    "It removes unwanted or genetically damaged cells quietly, so it provokes no inflammatory response and no scarring"
   ],
   "answer_index": 1,
@@ -200,7 +200,7 @@
   "options": [
    "Activation of caspases through intrinsic mitochondrial or extrinsic receptor pathways, without inflammation",
    "Severe ATP depletion that denatures proteins before lysosomal enzymes can digest the dead tissue",
-   "A combination of coagulative and liquefactive destruction produced by a cell-mediated immune reaction",
+   "A combination of coagulative and liquefactive destruction from a cell-mediated immune reaction",
    "Exposed acidic membrane phospholipids and mitochondrial debris nucleate calcium phosphate crystal formation"
   ],
   "answer_index": 1,
@@ -248,7 +248,7 @@
   "options": [
    "Calcium deposition in dead or degenerating tissue with normal systemic calcium levels",
    "Programmed single-cell death with cell shrinkage, chromatin condensation and membrane-bound bodies",
-   "Cheesy friable yellow-white material with amorphous granular debris and lost cellular outlines",
+   "Cheesy friable yellow-white material with granular debris and lost cell outlines",
    "Denaturation of structural proteins with preservation of tissue architecture in ischemic solid organs"
   ],
   "answer_index": 0,
@@ -296,7 +296,7 @@
   "options": [
    "It marks old necrotic foci such as caseous scars and atheromatous plaques and does not reflect a calcium disorder",
    "Exposed acidic membrane phospholipids and mitochondrial debris nucleate calcium phosphate crystal formation",
-   "Calcium deposition in dead or degenerating tissue with normal systemic calcium levels",
+   "Calcium deposition in dead tissue with normal systemic calcium levels",
    "Bright eosinophilic deposits of fibrin within the walls of damaged vessels"
   ],
   "answer_index": 3,
@@ -328,7 +328,7 @@
   "options": [
    "Programmed single-cell death with cell shrinkage, chromatin condensation and membrane-bound bodies",
    "Denaturation of structural proteins with preservation of tissue architecture in ischemic solid organs",
-   "Cheesy friable yellow-white material with amorphous granular debris and lost cellular outlines",
+   "Cheesy friable yellow-white material with granular debris and no cell outlines",
    "Focal destruction of adipose tissue with saponification of released fatty acids"
   ],
   "answer_index": 3,
@@ -408,7 +408,7 @@
   "options": [
    "Programmed single-cell death with cell shrinkage, chromatin condensation and membrane-bound bodies",
    "Bright eosinophilic deposits of fibrin within the walls of damaged vessels",
-   "Cheesy friable yellow-white material with amorphous granular debris and lost cellular outlines",
+   "Cheesy yellow-white material with granular debris and lost cell outlines",
    "Denaturation of structural proteins with preservation of tissue architecture in ischemic solid organs"
   ],
   "answer_index": 1,
@@ -488,7 +488,7 @@
   "options": [
    "Denaturation of structural proteins with preservation of tissue architecture in ischemic solid organs",
    "Programmed single-cell death with cell shrinkage, chromatin condensation and membrane-bound bodies",
-   "Cheesy friable yellow-white material with amorphous granular debris and lost cellular outlines",
+   "Cheesy friable yellow-white material with granular debris and lost outlines",
    "Oxidative damage to membranes, proteins and nucleic acids by reactive oxygen species"
   ],
   "answer_index": 3,

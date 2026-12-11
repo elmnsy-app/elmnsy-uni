@@ -822,7 +822,7 @@
   "difficulty": "easy",
   "question": "Walking from head to tail over 8 nodes visits how many nodes?",
   "options": [
-   "12",
+   "7",
    "16",
    "10",
    "8"
@@ -1174,7 +1174,7 @@
   "difficulty": "hard",
   "question": "How many links are redirected when a list of 8 nodes is reversed in place?",
   "options": [
-   "10",
+   "7",
    "12",
    "16",
    "8"
@@ -1414,7 +1414,7 @@
   "difficulty": "medium",
   "question": "Two sorted linked lists of 4 and 5 nodes are merged. What is the largest number of comparisons the merge makes?",
   "options": [
-   "20",
+   "4",
    "16",
    "8",
    "10"
@@ -1430,7 +1430,7 @@
   "difficulty": "medium",
   "question": "Merging sorted lists of 5 and 5 nodes can need up to how many comparisons?",
   "options": [
-   "10",
+   "5",
    "25",
    "18",
    "9"
@@ -1574,7 +1574,7 @@
   "difficulty": "hard",
   "question": "The middle of a 12 node list is found with a slow pointer that moves one step and a fast one that moves two. How many slow steps happen?",
   "options": [
-   "16",
+   "5",
    "11",
    "6",
    "12"
@@ -1638,7 +1638,7 @@
   "difficulty": "easy",
   "question": "Values 3 and then 7 are pushed onto an empty stack. Which value is on top?",
   "options": [
-   "17",
+   "3",
    "14",
    "7",
    "10"
@@ -1767,7 +1767,7 @@
   "question": "A stack is empty. Values 2, 5 are pushed and then 3 pops are attempted. What happens on the last pop?",
   "options": [
    "an underflow error",
-   "the value 2 is returned",
+   "value 2 returned",
    "the stack keeps its size",
    "the value 5 is returned"
   ],
@@ -1782,7 +1782,7 @@
   "difficulty": "easy",
   "question": "After pushing 4 and 6, 1 pops are attempted on the stack. What does the extra pop meet?",
   "options": [
-   "the value 2 is returned",
+   "value 2 returned",
    "an underflow error",
    "the value 5 is returned",
    "the stack keeps its size"
@@ -1798,7 +1798,7 @@
   "difficulty": "medium",
   "question": "The postfix expression 3 4 + is evaluated. What value comes out?",
   "options": [
-   "12",
+   "3",
    "14",
    "7",
    "17"
@@ -1814,7 +1814,7 @@
   "difficulty": "medium",
   "question": "Evaluating the reverse polish form 6 2 + gives what result?",
   "options": [
-   "16",
+   "6",
    "10",
    "8",
    "12"
@@ -2006,7 +2006,7 @@
   "difficulty": "hard",
   "question": "Evaluating the reverse polish string 2 3 4 * + 5 - leaves what single value on the stack?",
   "options": [
-   "10",
+   "2",
    "11",
    "18",
    "9"
@@ -2102,7 +2102,7 @@
   "difficulty": "easy",
   "question": "A stack receives 10 pushes and then 7 pops succeed. How many items remain?",
   "options": [
-   "13",
+   "7",
    "10",
    "17",
    "3"
@@ -2135,7 +2135,7 @@
   "question": "Values 2 and then 8 are pushed onto an empty stack. Which value is on top?",
   "options": [
    "8",
-   "16",
+   "2",
    "12",
    "10"
   ],
@@ -2166,7 +2166,7 @@
   "difficulty": "easy",
   "question": "Three values 4, 2 and 9 are pushed in that order. What is the top of the stack?",
   "options": [
-   "10",
+   "4",
    "15",
    "9",
    "18"
@@ -2311,7 +2311,7 @@
   "question": "Tracking the minimum during 9 pushes compares each new value against the minimum how many times?",
   "options": [
    "9",
-   "18",
+   "8",
    "10",
    "11"
   ],
@@ -2327,7 +2327,7 @@
   "question": "Two stacks share one array of 8 slots and grow toward each other. What is the largest total number of items they can hold?",
   "options": [
    "8",
-   "16",
+   "7",
    "12",
    "10"
   ],
@@ -2390,7 +2390,7 @@
   "difficulty": "hard",
   "question": "A recursion runs 6 levels deep and each level keeps one frame, plus one frame for the base case. How many frames sit on the call stack in total?",
   "options": [
-   "14",
+   "6",
    "17",
    "12",
    "7"
@@ -2710,7 +2710,7 @@
   "difficulty": "medium",
   "question": "After 3 front insertions and 5 back insertions on an empty deque, what is the size?",
   "options": [
-   "15",
+   "3",
    "10",
    "16",
    "8"
@@ -2774,7 +2774,7 @@
   "difficulty": "hard",
   "question": "Enqueueing 6 items into a two stack queue costs how many pushes?",
   "options": [
-   "12",
+   "5",
    "6",
    "36",
    "16"
@@ -2822,7 +2822,7 @@
   "difficulty": "easy",
   "question": "A queue starts empty, receives 10 enqueues and 4 dequeues. How many items remain?",
   "options": [
-   "10",
+   "4",
    "14",
    "12",
    "6"
@@ -2870,7 +2870,7 @@
   "difficulty": "easy",
   "question": "After enqueueing 6 then 8, which item comes out on the first dequeue?",
   "options": [
-   "16",
+   "8",
    "14",
    "6",
    "12"
@@ -2966,7 +2966,7 @@
   "difficulty": "easy",
   "question": "Emptying a queue of 8 items takes how many dequeues?",
   "options": [
-   "12",
+   "7",
    "16",
    "8",
    "10"
@@ -3078,7 +3078,7 @@
   "difficulty": "medium",
   "question": "A queue is used by a breadth first search over 9 nodes. How many items can wait in it at the same time in the worst case?",
   "options": [
-   "11",
+   "8",
    "9",
    "18",
    "10"
@@ -3222,7 +3222,7 @@
   "difficulty": "easy",
   "question": "With 10 buckets, the key hashing to 23 lands in which slot?",
   "options": [
-   "10",
+   "2",
    "13",
    "23",
    "3"
@@ -3607,7 +3607,7 @@
   "question": "After doubling from 8 to 16 buckets, the key with hash 37 lands in which slot?",
   "options": [
    "5",
-   "15",
+   "8",
    "16",
    "10"
   ],
@@ -3719,7 +3719,7 @@
   "question": "A hash table stores 8 distinct keys with no collision. How many buckets are occupied?",
   "options": [
    "8",
-   "12",
+   "7",
    "10",
    "16"
   ],
@@ -4105,7 +4105,7 @@
    "the root node",
    "a random leaf node",
    "the rightmost leaf",
-   "the leftmost leaf"
+   "a leaf node"
   ],
   "answer_index": 0,
   "explanation": "Preorder handles the node before its subtrees.",
@@ -4120,7 +4120,7 @@
   "options": [
    "a random leaf node",
    "the rightmost leaf",
-   "the leftmost leaf",
+   "a leaf node",
    "the root node"
   ],
   "answer_index": 3,
@@ -4518,7 +4518,7 @@
   "difficulty": "easy",
   "question": "A tree with 8 nodes is traversed in preorder. Which node is visited first?",
   "options": [
-   "the leftmost leaf",
+   "a leaf node",
    "the rightmost leaf",
    "the root node",
    "a random leaf node"
@@ -4534,7 +4534,7 @@
   "difficulty": "easy",
   "question": "What does a preorder walk of a 10 node tree visit before anything else?",
   "options": [
-   "the leftmost leaf",
+   "a leaf node",
    "a random leaf node",
    "the root node",
    "the rightmost leaf"

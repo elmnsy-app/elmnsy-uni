@@ -1623,7 +1623,7 @@
   "question": "Which of the following is the best example of Immunisation schedule?",
   "options": [
    "A series of vaccines given at set ages",
-   "A check offered during an unrelated visit",
+   "A check at an unrelated visit",
    "The chance that a positive result is truly positive",
    "Discussing activity and smoking at a routine visit"
   ],
@@ -1687,7 +1687,7 @@
   "question": "Which statement correctly defines Lifestyle counselling?",
   "options": [
    "Testing offered when a person attends for another reason",
-   "The planned timing of vaccines for an individual",
+   "Planned timing of vaccines",
    "The proportion of positive results that are correct",
    "Advice on behaviour that affects health"
   ],
@@ -1927,7 +1927,7 @@
   "question": "Which statement correctly defines Primary prevention?",
   "options": [
    "Action taken before a disease develops",
-   "Advice on behaviour that affects health",
+   "Advice on behaviour",
    "The planned timing of vaccines for an individual",
    "Testing offered when a person attends for another reason"
   ],
@@ -2025,7 +2025,7 @@
    "A check offered during an unrelated visit",
    "A test offered to a whole age group",
    "Discussing activity and smoking at a routine visit",
-   "A series of vaccines given at set ages"
+   "Vaccines at set ages"
   ],
   "answer_index": 1,
   "explanation": "A test offered to a whole age group is a classic example of Screening programme.",
@@ -2087,7 +2087,7 @@
   "question": "Which of the following best describes Secondary prevention?",
   "options": [
    "Detection of disease at an early stage",
-   "Advice on behaviour that affects health",
+   "Advice on behaviour",
    "The planned timing of vaccines for an individual",
    "Testing offered when a person attends for another reason"
   ],
@@ -2345,7 +2345,7 @@
    "Rehabilitation after a stroke",
    "A check offered during an unrelated visit",
    "Discussing activity and smoking at a routine visit",
-   "A series of vaccines given at set ages"
+   "Vaccines at set ages"
   ],
   "answer_index": 0,
   "explanation": "Rehabilitation after a stroke is a classic example of Tertiary prevention.",

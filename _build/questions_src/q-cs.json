@@ -935,7 +935,7 @@
   "question": "In the nested loops for i in range(3) and for j in range(3), how many times does the inner body run?",
   "options": [
    "9",
-   "11",
+   "3",
    "18",
    "10"
   ],
@@ -1222,7 +1222,7 @@
   "difficulty": "hard",
   "question": "The loops for i in range(4) and for j in range(4) run, and the inner body ends with if j == 1: break. How many inner body executions happen?",
   "options": [
-   "10",
+   "4",
    "8",
    "12",
    "16"
@@ -1399,7 +1399,7 @@
   "question": "Adding every number produced by range(4) gives what total?",
   "options": [
    "6",
-   "12",
+   "4",
    "10",
    "16"
   ],
@@ -1543,7 +1543,7 @@
   "question": "Starting from n = 20, how many times does the body of while n > 1: n = n // 2 run?",
   "options": [
    "4",
-   "10",
+   "1",
    "14",
    "19"
   ],
@@ -1575,7 +1575,7 @@
   "question": "The loops for i in range(6) and for j in range(6) run, and the inner body ends with if j == 0: break. How many inner body executions happen?",
   "options": [
    "6",
-   "12",
+   "0",
    "16",
    "36"
   ],
@@ -1718,7 +1718,7 @@
   "difficulty": "easy",
   "question": "x = 100 outside, and def f(): x = 7; return x. What does f() give?",
   "options": [
-   "14",
+   "6",
    "7",
    "17",
    "100"
@@ -1862,7 +1862,7 @@
   "difficulty": "medium",
   "question": "def g(n): return n if n < 2 else g(n - 1) + g(n - 2). What does g(6) return?",
   "options": [
-   "12",
+   "2",
    "36",
    "13",
    "8"
@@ -1911,7 +1911,7 @@
   "question": "def f(*args): return sum(args) is called as f(2, 3, 4). What does it return?",
   "options": [
    "9",
-   "10",
+   "2",
    "18",
    "24"
   ],
@@ -1927,7 +1927,7 @@
   "question": "f = lambda x: x ** 2 - 1. What does f(3) return?",
   "options": [
    "8",
-   "16",
+   "2",
    "12",
    "10"
   ],
@@ -1990,7 +1990,7 @@
   "difficulty": "medium",
   "question": "def f(x, y): return x * y + x. What does f(2, 3) return?",
   "options": [
-   "10",
+   "2",
    "8",
    "16",
    "12"
@@ -2199,7 +2199,7 @@
   "question": "x = 100. def f(): x = 9; return x. What does f() return?",
   "options": [
    "9",
-   "11",
+   "8",
    "18",
    "10"
   ],
@@ -2246,7 +2246,7 @@
   "difficulty": "medium",
   "question": "def f(n): return 0 if n == 0 else 1 + f(n - 1). What does f(9) return?",
   "options": [
-   "18",
+   "0",
    "9",
    "11",
    "10"
@@ -2278,7 +2278,7 @@
   "difficulty": "medium",
   "question": "def f(*args): return sum(args). What does f(5, 1, 2) return?",
   "options": [
-   "12",
+   "5",
    "16",
    "8",
    "10"
@@ -3206,7 +3206,7 @@
   "difficulty": "easy",
   "question": "int a = 5; int *p = &a; *p = 8. What is the value of a now?",
   "options": [
-   "16",
+   "5",
    "8",
    "13",
    "10"
@@ -3222,7 +3222,7 @@
   "difficulty": "easy",
   "question": "int a = 2; int *p = &a; then *p = 9. What does a hold?",
   "options": [
-   "18",
+   "2",
    "11",
    "9",
    "10"
@@ -3334,7 +3334,7 @@
   "difficulty": "easy",
   "question": "On a 64-bit system, how many bytes does the pointer variable int *p occupy?",
   "options": [
-   "12",
+   "7",
    "16",
    "10",
    "8"
@@ -3350,7 +3350,7 @@
   "difficulty": "easy",
   "question": "The pointer variable int *p on a 64-bit machine occupies how many bytes?",
   "options": [
-   "10",
+   "7",
    "12",
    "8",
    "16"
@@ -3430,7 +3430,7 @@
   "difficulty": "medium",
   "question": "void swap(int *x, int *y) { int t = *x; *x = *y; *y = t; } is called as swap(&a, &b) with a = 3 and b = 7. What is a after the call?",
   "options": [
-   "14",
+   "3",
    "7",
    "17",
    "10"
@@ -3462,7 +3462,7 @@
   "difficulty": "medium",
   "question": "int x = 5; int *p = &x; int **q = &p; **q = 9. What is x now?",
   "options": [
-   "10",
+   "5",
    "9",
    "18",
    "14"
@@ -3542,7 +3542,7 @@
   "difficulty": "medium",
   "question": "int a[4] = {1, 2, 3, 4}; int *p = a; p += 2. How many bytes does p advance?",
   "options": [
-   "12",
+   "4",
    "8",
    "10",
    "16"
@@ -3559,7 +3559,7 @@
   "question": "void f(int a[]) { /* body */ } is called with an array of 4 ints. How many bytes does sizeof(a) report inside f?",
   "options": [
    "8",
-   "10",
+   "4",
    "12",
    "16"
   ],
@@ -3574,7 +3574,7 @@
   "difficulty": "medium",
   "question": "void f(int a[]) { } receives an array of 6 ints. Inside f, sizeof(a) reports how many bytes?",
   "options": [
-   "10",
+   "6",
    "8",
    "16",
    "24"
@@ -3831,7 +3831,7 @@
   "question": "An array is declared as int a[5]. How many int elements does it hold?",
   "options": [
    "5",
-   "10",
+   "4",
    "15",
    "20"
   ],
@@ -3894,7 +3894,7 @@
   "difficulty": "medium",
   "question": "void f(int a[]) { /* body */ } is called with an array of 9 ints. How many bytes does sizeof(a) report inside f?",
   "options": [
-   "36",
+   "9",
    "16",
    "10",
    "8"
@@ -3974,7 +3974,7 @@
   "difficulty": "hard",
   "question": "int a[3] = {9, 9 + 1, 9 + 2}; int *p = a; int r = *p++; What value is stored in r?",
   "options": [
-   "18",
+   "3",
    "10",
    "11",
    "9"

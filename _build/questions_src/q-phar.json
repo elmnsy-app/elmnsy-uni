@@ -3239,7 +3239,7 @@
   "question": "Which mechanism is central to Antiepileptic sodium channel blocker?",
   "options": [
    "Binding at the benzodiazepine site increases the frequency of chloride channel opening in the presence of GABA",
-   "Blockade of mesolimbic dopamine transmission dampens the abnormal signalling underlying delusions and hallucinations",
+   "Blockade of mesolimbic dopamine dampens psychotic signalling",
    "It increases the duration of channel opening and can act even without the transmitter at higher concentrations",
    "Reduced sodium current limits the repetitive high-frequency firing that sustains a seizure discharge"
   ],
@@ -3255,7 +3255,7 @@
   "question": "Which of the following statements about Antiepileptic sodium channel blocker is INCORRECT?",
   "options": [
    "It increases sodium entry into neurons, which raises their excitability and triggers seizures",
-   "It suppresses the spread of abnormal discharge without abolishing normal activity, which is why it controls seizures rather than sedation",
+   "It suppresses spread of abnormal discharge without abolishing normal activity",
    "A drug that stabilises neuronal membranes by prolonging the inactivated state of sodium channels",
    "Reduced sodium current limits the repetitive high-frequency firing that sustains a seizure discharge"
   ],
@@ -3351,7 +3351,7 @@
   "question": "Which of the following statements about the importance of Antipsychotic drug is correct?",
   "options": [
    "Blockade of the same receptor in the nigrostriatal pathway explains the movement disorders that accompany treatment",
-   "It suppresses the spread of abnormal discharge without abolishing normal activity, which is why it controls seizures rather than sedation",
+   "It suppresses spread of abnormal discharge without abolishing normal activity",
    "Because its effect does not depend on GABA, the depression can deepen without limit and the margin of safety is narrow",
    "It needs GABA to act, so its effect is self-limiting and respiratory depression is milder than that of older sedatives"
   ],
@@ -3561,7 +3561,7 @@
    "Enhanced inhibitory transmission in the brain produces hypnosis within one circulation time",
    "Reduced sodium current limits the repetitive high-frequency firing that sustains a seizure discharge",
    "It increases the duration of channel opening and can act even without the transmitter at higher concentrations",
-   "Blockade of mesolimbic dopamine transmission dampens the abnormal signalling underlying delusions and hallucinations"
+   "Blockade of mesolimbic dopamine dampens psychotic signalling"
   ],
   "answer_index": 0,
   "explanation": "Enhanced inhibitory transmission in the brain produces hypnosis within one circulation time. This mechanism underlies Intravenous general anaesthetic.",
@@ -3718,7 +3718,7 @@
   "difficulty": "medium",
   "question": "Which mechanism is central to Monoamine oxidase inhibitor?",
   "options": [
-   "Blockade of mesolimbic dopamine transmission dampens the abnormal signalling underlying delusions and hallucinations",
+   "Blockade of mesolimbic dopamine dampens psychotic signalling",
    "Reduced sodium current limits the repetitive high-frequency firing that sustains a seizure discharge",
    "It increases the duration of channel opening and can act even without the transmitter at higher concentrations",
    "Enzyme inhibition allows monoamines to accumulate in the presynaptic terminal and at the synapse"
@@ -3750,7 +3750,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Monoamine oxidase inhibitor?",
   "options": [
-   "It suppresses the spread of abnormal discharge without abolishing normal activity, which is why it controls seizures rather than sedation",
+   "It suppresses spread of abnormal discharge without abolishing normal activity",
    "It can precipitate a hypertensive reaction when a substrate-rich food or an indirect sympathomimetic is taken",
    "Blockade of the same receptor in the nigrostriatal pathway explains the movement disorders that accompany treatment",
    "Because its effect does not depend on GABA, the depression can deepen without limit and the margin of safety is narrow"
@@ -3833,7 +3833,7 @@
    "The same receptors in the brainstem depress the respiratory rhythm, which is the main danger of overdose",
    "Blockade of the same receptor in the nigrostriatal pathway explains the movement disorders that accompany treatment",
    "Because its effect does not depend on GABA, the depression can deepen without limit and the margin of safety is narrow",
-   "It suppresses the spread of abnormal discharge without abolishing normal activity, which is why it controls seizures rather than sedation"
+   "It suppresses spread of abnormal discharge without abolishing normal activity"
   ],
   "answer_index": 0,
   "explanation": "The same receptors in the brainstem depress the respiratory rhythm, which is the main danger of overdose. Opioid analgesic is defined as a drug that relieves pain by acting on opioid receptors in the central nervous system.",
@@ -3878,7 +3878,7 @@
   "difficulty": "medium",
   "question": "Which of the following mechanisms best accounts for Selective serotonin reuptake inhibitor?",
   "options": [
-   "It increases the duration of channel opening and can act even without the transmitter at higher concentrations",
+   "Blockade of mesolimbic dopamine dampens psychotic signalling",
    "Reduced sodium current limits the repetitive high-frequency firing that sustains a seizure discharge",
    "Blockade of mesolimbic dopamine transmission dampens the abnormal signalling underlying delusions and hallucinations",
    "Blockade of the transporter raises transmitter in the synaptic cleft over weeks of treatment"
@@ -3991,7 +3991,7 @@
   "question": "Which of the following statements about the importance of Tricyclic antidepressant is correct?",
   "options": [
    "Because its effect does not depend on GABA, the depression can deepen without limit and the margin of safety is narrow",
-   "It suppresses the spread of abnormal discharge without abolishing normal activity, which is why it controls seizures rather than sedation",
+   "It suppresses spread of abnormal discharge without abolishing normal activity",
    "The same additional receptor actions cause the dry mouth, constipation and sedation that limit its use",
    "Blockade of the same receptor in the nigrostriatal pathway explains the movement disorders that accompany treatment"
   ],

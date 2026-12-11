@@ -6,7 +6,7 @@
   "difficulty": "easy",
   "question": "Organic chemistry studies the compounds of:",
   "options": [
-   "the metals",
+   "metal",
    "carbon",
    "metals of group two",
    "boron and silicon"
@@ -246,7 +246,7 @@
   "difficulty": "easy",
   "question": "Stereoisomers differ in their:",
   "options": [
-   "number of atoms",
+   "atom count",
    "spatial layout",
    "molecular formula",
    "functional group"
@@ -294,7 +294,7 @@
   "difficulty": "easy",
   "question": "A saturated hydrocarbon contains:",
   "options": [
-   "a triple bond",
+   "triple bond",
    "single bonds",
    "one double bond",
    "an aromatic ring"
@@ -312,7 +312,7 @@
   "options": [
    "molecular formula",
    "empirical formula",
-   "the molar mass",
+   "molar wt",
    "structural"
   ],
   "answer_index": 3,
@@ -393,7 +393,7 @@
    "the pi bond breaks",
    "the sigma bond breaks",
    "the atoms are charged",
-   "hydrogen bonds form"
+   "H bonds form"
   ],
   "answer_index": 0,
   "explanation": "Turning the bond would rupture the pi overlap.",

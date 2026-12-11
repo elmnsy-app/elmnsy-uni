@@ -4806,7 +4806,7 @@
   "difficulty": "easy",
   "question": "Which of the following best describes Acute urinary retention?",
   "options": [
-   "Malignant tumour of the urothelial lining of the bladder",
+   "Malignant tumour of the urothelium",
    "Accumulation of fluid in the tunica vaginalis around the testis",
    "Sudden inability to pass urine with a distended bladder",
    "Non-malignant enlargement of the transition zone of the prostate"
@@ -4935,7 +4935,7 @@
   "question": "Which statement about Benign prostatic hyperplasia is NOT correct?",
   "options": [
    "A narrow preputial ring or scarring prevents retraction",
-   "Non-malignant enlargement of the transition zone of the prostate",
+   "Enlargement of the transition zone",
    "Glandular proliferation narrows the urethra and increases resistance to outflow",
    "The obstruction is at the bladder outlet, which is why the bladder wall thickens and then fails rather than the kidney being the first to suffer"
   ],
@@ -4982,7 +4982,7 @@
   "difficulty": "easy",
   "question": "Which of the following is a classic example of Bladder cancer?",
   "options": [
-   "Poor stream with hesitancy and night-time urination",
+   "Poor stream and hesitancy",
    "Painless blood in the urine",
    "A scrotal swelling that glows when a light is applied",
    "A painful lower abdominal swelling with no urine passed"
@@ -5015,7 +5015,7 @@
   "question": "Which of the following statements about Bladder cancer is INCORRECT?",
   "options": [
    "Inability to retract the foreskin over the glans",
-   "Malignant tumour of the urothelial lining of the bladder",
+   "Malignant tumour of the urothelium",
    "Carcinogens excreted in urine contact the urothelium for prolonged periods and cause malignant change",
    "The bladder is a storage organ, which is why the exposure of its lining is longer than that of any other urinary surface"
   ],
@@ -5128,7 +5128,7 @@
   "options": [
    "Inability to retract the foreskin over the glans",
    "Non-malignant enlargement of the transition zone of the prostate",
-   "Sudden inability to pass urine with a distended bladder",
+   "Sudden retention of urine",
    "Malignant tumour of the urothelial lining of the bladder"
   ],
   "answer_index": 0,
@@ -5447,7 +5447,7 @@
   "question": "Which of the following is the best description of Urethral stricture?",
   "options": [
    "Narrowing of the urethra from scarring",
-   "Sudden inability to pass urine with a distended bladder",
+   "Sudden retention of urine",
    "Non-malignant enlargement of the transition zone of the prostate",
    "Malignant tumour of the urothelial lining of the bladder"
   ],
@@ -5526,7 +5526,7 @@
   "difficulty": "easy",
   "question": "Which of the following best describes Varicocele?",
   "options": [
-   "Sudden inability to pass urine with a distended bladder",
+   "Sudden retention of urine",
    "Malignant tumour of the urothelial lining of the bladder",
    "Dilatation of the veins of the pampiniform plexus",
    "Non-malignant enlargement of the transition zone of the prostate"
