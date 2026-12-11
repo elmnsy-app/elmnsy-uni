@@ -63,12 +63,19 @@ def text_review(rows):
 
 
 def length_metrics(qs, mode=None):
-    """qs: [(qid, options, answer_index)] -> dict or None"""
+    """qs: [(qid, options, answer_index)] -> dict or None
+
+    §٢٤ المصحّحة: كل استراتيجية بتتقارن بخط أساسها هي، مش بـ٢٥٪.
+      pick_long / pick_short : اختيار من ٤ ← الأساس ٢٥٪
+      drop_ends              : استبعاد الأطول والأقصر ثم اختيار من اللي فضل ← الأساس 1/|R|
+    gain = أكبر صافي من التلاتة.
+    """
     mode = mode or LEN_MODE
     if mode == "off" or not qs:
         return None
     n = len(qs)
     pl = ps = de = 0.0
+    el = es = ee = 0.0
     for qid, opts, a in qs:
         L = [len(str(x)) for x in opts]
         mn, mx = min(L), max(L)
@@ -83,9 +90,14 @@ def length_metrics(qs, mode=None):
             pl += (1.0 / len(c)) if a in c else 0
             ps += (1.0 / len(d)) if a in d else 0
             de += ((1.0 / len(R)) if a in R else 0) if R else 0.25
+        el += 1.0 / len(c)
+        es += 1.0 / len(d)
+        ee += (1.0 / len(R)) if R else 0.25
     pct = {"long": 100 * pl / n, "short": 100 * ps / n, "drop": 100 * de / n}
-    gain = max(pl, ps, de) / n * 100 - 25
-    return dict(n=n, pct=pct, gain=gain, mode=mode,
+    exp = {"long": 100 * el / n, "short": 100 * es / n, "drop": 100 * ee / n}
+    net = {"long": pct["long"] - 25, "short": pct["short"] - 25, "drop": pct["drop"] - exp["drop"]}
+    gain = max(net.values())
+    return dict(n=n, pct=pct, exp=exp, net=net, gain=gain, mode=mode,
                 verdict=("REJECT" if gain >= LEN_BLOCK else ("WARN" if gain >= LEN_WARN else "ok")))
 
 
