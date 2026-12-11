@@ -59,6 +59,7 @@ DISPLAY = {
     "Emergency Medicine": "طب الطوارئ",
     "Intensive Care": "الرعاية المركزة",
     "Computer Networks": "شبكات الحاسب",
+    "Algorithms": "الخوارزميات وتركيب البيانات",
     "Critical Care": "الرعاية المركزة",
     "Programming Fundamentals": "أساسيات البرمجة",
     "CS": "أساسيات البرمجة",
