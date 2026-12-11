@@ -9,13 +9,14 @@
 - الترتيب: الفصول بترتيب أول ظهور في الملف المصدر، والأسئلة بترتيب المصدر.
 - مفتاح التخزين المختصر لتقليل حجم الملف على نت ضعيف.
 """
-import os, json, glob, re, datetime, hashlib, unicodedata
+import os, sys, json, glob, re, datetime, hashlib, unicodedata
 
 ROOT = "/downloads/elmnsy-uni"
 SRC = os.path.join(ROOT, "_build", "questions_src")
 OUT = os.path.join(ROOT, "questions")
 DIFF = {"easy": "e", "medium": "m", "hard": "h"}
 ARABIC = re.compile(r"[\u0600-\u06FF]")
+FORCE = "--force" in sys.argv  # تجاوز بوابة الحشو مع تسجيل العدد
 MISSING = []  # مواد من غير اسم عربي: البناء بيرفض لو فيه حاجة هنا
 DIFF_AR = {"easy": "سهل", "medium": "متوسط", "hard": "صعب"}
 # أسماء عربية واضحة في الواجهة للمواد اللي اسمها في الملف إنجليزي (الاسم الأصلي بيفضل محفوظ في src_n)
@@ -266,6 +267,7 @@ def main():
         return h.hexdigest()[:10]
     violations = []
     lenres = {}
+    padhits = {}
     for subj, box in by_subject.items():
         chmap = {}
         for r in box["rows"]:
@@ -278,7 +280,19 @@ def main():
             print("   طول %-10s gain %5.1f%%  src %s  %s" % (subj[:10], res["length"]["gain"], src_md5(box["files"]), res["length"]["verdict"]))
         ph = qa_gate.padding_check([(r["id"], r["o"]) for r in box["rows"]])
         if ph:
-            print("   حشو  %-10s %d خيار في %d سؤال" % (subj[:10], len(ph), len({x[0] for x in ph})))
+            padhits[subj] = ph
+            print("   حشو  %-10s %d خيار في %d سؤال · مثال: %s" % (subj[:10], len(ph), len({x[0] for x in ph}), ph[0][2][:50]))
+    if padhits:
+        line = " · ".join("%s %d" % (s2, len(v)) for s2, v in sorted(padhits.items()))
+        if not FORCE:
+            print("⛔ البناء موقوف — حشو آخر الخيار في: " + line)
+            for s2, v in sorted(padhits.items()):
+                for qid, idx, txt in v[:3]:
+                    print("   %-14s خيار %d: %s" % (qid, idx, txt[:70]))
+            print("   صلّح الحشو، أو شغّل بـ --force لو البنك قديم ومحتاج ينشر — العدد هيفضل في اللوج")
+            raise SystemExit(1)
+        print("⚠️  حشو مع --force: " + line)
+
     if violations:
         print("⛔ البناء موقوف — بوابات النص رفضت: " + " · ".join("%s %d" % (s2, len(bl)) for s2, bl in violations))
         for subj, bl in violations:
