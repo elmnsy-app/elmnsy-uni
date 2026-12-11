@@ -62,6 +62,7 @@ DISPLAY = {
     "Algorithms": "الخوارزميات وتركيب البيانات",
     "Clinical Pharmacy and Practice": "الصيدلة الإكلينيكية",
     "Software Engineering": "هندسة البرمجيات",
+    "Fundamentals of Nursing": "أساسيات التمريض",
     "Critical Care": "الرعاية المركزة",
     "Programming Fundamentals": "أساسيات البرمجة",
     "CS": "أساسيات البرمجة",
