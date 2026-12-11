@@ -38,7 +38,9 @@ for fn in qfiles:
     with open(os.path.join(ROOT, "questions", fn), "rb") as fh:
         qhash.append(hashlib.sha256(fh.read()).hexdigest())
 
-version = "elmnsy-uni-" + hashlib.sha256(("".join(hashes.values()) + "|" + "|".join(qhash)).encode()).hexdigest()[:10]
+# اي تغيير في منطق الـservice worker نفسه لازم يغير رقم الاصدار
+SWLOGIC = "gen2-cache-generations"
+version = "elmnsy-uni-" + hashlib.sha256((SWLOGIC + "|" + "".join(hashes.values()) + "|" + "|".join(qhash)).encode()).hexdigest()[:10]
 
 manifest = {
     "id": "./index.html",
@@ -77,6 +79,15 @@ sw = '''/* ELMNSY — مناهج الجامعات المصرية | service worke
    - تحديث في الخلفية (stale-while-revalidate) + إعلان للصفحة إن فيه نسخة جديدة.
    © 2026 ELMNSY — كل الحقوق محفوظة */
 const VERSION = "%(version)s";
+const META = "elmnsy-meta";
+async function readMeta() {
+  try { const c = await caches.open(META); const r = await c.match("./meta.json"); return r ? await r.json() : {}; }
+  catch (e) { return {}; }
+}
+async function writeMeta(o) {
+  try { const c = await caches.open(META); await c.put("./meta.json", new Response(JSON.stringify(o), { headers: { "content-type": "application/json" } })); }
+  catch (e) {}
+}
 const HASHES = %(hashes)s;
 const FILES = Object.keys(HASHES);
 const SCOPE = new URL(self.registration.scope).pathname;
@@ -126,14 +137,23 @@ self.addEventListener("install", event => {
     }
     const shell = await cache.match("./index.html");
     if (shell) await cache.put("./", shell.clone());
+    const meta = await readMeta();
+    if (meta.current && meta.current !== VERSION) meta.previous = meta.current;
+    meta.current = VERSION;
+    await writeMeta(meta);
     await self.skipWaiting();
   })());
 });
 
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {
+    /* بنسيب الجيل اللي قبله: تاب قديم لسه شغال بيلاقي ملفاته فيه بدل ما يشوف 504 */
+    const meta = await readMeta();
+    const keep = {};
+    keep[VERSION] = 1; keep[META] = 1;
+    if (meta.previous) keep[meta.previous] = 1;
     const keys = await caches.keys();
-    await Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)));
+    await Promise.all(keys.filter(k => !keep[k]).map(k => caches.delete(k)));
     await self.clients.claim();
   })());
 });
@@ -159,6 +179,14 @@ self.addEventListener("fetch", event => {
         if (res && res.ok) cache.put(rel, res.clone());
         return res;
       } catch (e) {
+        const meta = await readMeta();
+        if (meta.previous) {
+          try {
+            const prev = await caches.open(meta.previous);
+            const old = await prev.match(rel);
+            if (old) return old;
+          } catch (e2) {}
+        }
         return new Response('{"error":"offline"}', { status: 504, headers: { "content-type": "application/json" } });
       }
     })());
@@ -170,7 +198,7 @@ self.addEventListener("fetch", event => {
       const cache = await caches.open(VERSION);
       const hit = await cache.match("./index.html");
       if (hit) {
-        fetch(new Request("./index.html", { cache: "reload" })).then(r => { if (r && r.ok) cache.put("./index.html", r.clone()); }).catch(() => {});
+        fetch("./index.html").then(r => { if (r && r.ok) cache.put("./index.html", r.clone()); }).catch(() => {});
         return hit;
       }
       try { return await fetch(req); } catch (e) { return new Response(OFFLINE_HTML, { headers: { "content-type": "text/html; charset=utf-8" } }); }
@@ -183,7 +211,7 @@ self.addEventListener("fetch", event => {
     const key = rel === "./" ? "./index.html" : rel;
     const hit = await cache.match(key);
     if (hit) {
-      fetch(new Request(key, { cache: "reload" })).then(async r => {
+      fetch(key).then(async r => {
         if (r && r.ok) {
           const buf = await r.clone().arrayBuffer();
           const want = expectedFor(key);
