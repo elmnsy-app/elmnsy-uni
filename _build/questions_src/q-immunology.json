@@ -1062,10 +1062,10 @@
   "difficulty": "easy",
   "question": "The first antibody in a primary response is:",
   "options": [
-   "IgG",
-   "IgM",
-   "IgA",
-   "IgE"
+   "monomeric IgG",
+   "pentameric IgM",
+   "secretory IgA",
+   "monomeric IgE"
   ],
   "answer_index": 1,
   "explanation": "Naive B cells carry IgM and switch class only after help.",
@@ -2136,7 +2136,7 @@
   "options": [
    "cytotoxic granzymes",
    "activated caspases",
-   "complement C3b",
+   "C3b of complement",
    "Src family kinases"
   ],
   "answer_index": 3,
@@ -5060,15 +5060,15 @@
   "subject": "علم المناعة",
   "chapter": "Cytokines",
   "difficulty": "easy",
-  "question": "Interferon gamma acts mainly on:",
+  "question": "Interferon gamma is classified as:",
   "options": [
-   "hepatocytes",
-   "eosinophils",
-   "fibroblasts",
-   "macrophages"
+   "an interferon of type one",
+   "a type three interferon",
+   "a colony stimulating factor",
+   "a type two interferon"
   ],
   "answer_index": 3,
-  "explanation": "It activates macrophages and increases class one and class two expression.",
+  "explanation": "Interferon gamma is the only type two interferon.",
   "topic_tag": "ifn"
  },
  {
@@ -5174,7 +5174,7 @@
   "difficulty": "medium",
   "question": "Interleukin-6 drives the liver to make:",
   "options": [
-   "complement C1q",
+   "the C1q fragment",
    "immunoglobulin E",
    "acute phase proteins",
    "creatine kinase"
@@ -5529,7 +5529,7 @@
    "caspase three",
    "caspase one",
    "granzyme B",
-   "complement C1s"
+   "the C1s protease"
   ],
   "answer_index": 1,
   "explanation": "The inflammasome activates caspase one, which cuts pro interleukin-1 beta.",
@@ -5671,7 +5671,7 @@
   "question": "The main mediator released by mast cells in type one is:",
   "options": [
    "leukotriene B4",
-   "complement C3a",
+   "the C3a piece",
    "histamine",
    "interleukin-12"
   ],
@@ -7336,7 +7336,7 @@
   "options": [
    "NADPH oxidase",
    "immunoglobulin production",
-   "complement C3",
+   "C3 of complement",
    "the thymus"
   ],
   "answer_index": 0,
@@ -7718,10 +7718,10 @@
   "difficulty": "medium",
   "question": "Splenectomy predisposes to infection with:",
   "options": [
-   "fungi only",
+   "catalase positive organisms",
    "neisserial species only",
    "encapsulated bacteria",
-   "viruses only"
+   "fungal species only"
   ],
   "answer_index": 2,
   "explanation": "Loss of splenic clearance and opsonin production is the reason.",
