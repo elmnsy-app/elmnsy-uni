@@ -38,9 +38,9 @@
   "difficulty": "easy",
   "question": "A relation holds 5 tuples and has 3 attributes. What is its degree?",
   "options": [
-   "15",
+   "6",
    "3",
-   "13",
+   "4",
    "5"
   ],
   "answer_index": 1,
@@ -57,7 +57,7 @@
    "4",
    "32",
    "8",
-   "14"
+   "2"
   ],
   "answer_index": 0,
   "explanation": "Degree is the number of attributes in the schema.",
@@ -249,7 +249,7 @@
    "1",
    "2",
    "3",
-   "12"
+   "6"
   ],
   "answer_index": 1,
   "explanation": "Storage organisation belongs to the internal level.",
@@ -263,7 +263,7 @@
   "question": "A table holds 40 rows and 5 columns. How many field values does the stored relation contain?",
   "options": [
    "100",
-   "400",
+   "40",
    "200",
    "300"
   ],
@@ -297,7 +297,7 @@
    "600",
    "55",
    "40",
-   "110"
+   "56"
   ],
   "answer_index": 1,
   "explanation": "Insertion adds the new tuples to the existing ones.",
@@ -327,7 +327,7 @@
   "question": "The definition of the Students table with 4 columns is kept by the DBMS itself. Where is it stored?",
   "options": [
    "0",
-   "11",
+   "4",
    "1",
    "2"
   ],
@@ -360,7 +360,7 @@
   "options": [
    "2",
    "1",
-   "11",
+   "5",
    "0"
   ],
   "answer_index": 1,
@@ -407,7 +407,7 @@
   "question": "With 6 fixed columns in Orders, what is the current content of the table called?",
   "options": [
    "2",
-   "12",
+   "6",
    "3",
    "1"
   ],
@@ -439,7 +439,7 @@
   "question": "With 3 fixed columns in Staff, what is the current content of the table called?",
   "options": [
    "3",
-   "12",
+   "4",
    "1",
    "2"
   ],
@@ -536,8 +536,8 @@
   "options": [
    "8",
    "2",
-   "12",
-   "10"
+   "1",
+   "4"
   ],
   "answer_index": 1,
   "explanation": "Only the external to conceptual and conceptual to internal mappings are needed.",
@@ -567,7 +567,7 @@
   "question": "With 200 rows, 50 deleted and 60 inserted, what is the final row count?",
   "options": [
    "210",
-   "150",
+   "50",
    "420",
    "260"
   ],
@@ -582,7 +582,7 @@
   "difficulty": "hard",
   "question": "The change 'a clustered index on a column is dropped' is made to a table. Which schema level does it belong to?",
   "options": [
-   "12",
+   "4",
    "1",
    "2",
    "3"
@@ -600,7 +600,7 @@
   "options": [
    "1",
    "2",
-   "12",
+   "4",
    "3"
   ],
   "answer_index": 1,
@@ -616,7 +616,7 @@
   "options": [
    "60",
    "24",
-   "17",
+   "5",
    "12"
   ],
   "answer_index": 3,
@@ -647,9 +647,9 @@
   "question": "A relation holds 12 tuples and has 5 attributes. What is its degree?",
   "options": [
    "5",
-   "10",
+   "6",
    "60",
-   "12"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "Degree is the number of attributes in the schema.",
@@ -664,8 +664,8 @@
   "options": [
    "20",
    "6",
-   "12",
-   "14"
+   "3",
+   "7"
   ],
   "answer_index": 1,
   "explanation": "Degree is the number of attributes in the schema.",
@@ -678,9 +678,9 @@
   "difficulty": "medium",
   "question": "A table holds 25 rows and 4 columns. How many field values does the stored relation contain?",
   "options": [
-   "200",
-   "150",
-   "110",
+   "25",
+   "4",
+   "50",
    "100"
   ],
   "answer_index": 3,
@@ -711,7 +711,7 @@
   "question": "A table holds 25 rows and 10 rows are inserted. How many rows does it hold now?",
   "options": [
    "35",
-   "10",
+   "70",
    "25",
    "34"
   ],
@@ -742,8 +742,8 @@
   "difficulty": "hard",
   "question": "A database has 12 external views, one conceptual schema and 4 storage files. How many levels of mapping must the DBMS maintain?",
   "options": [
-   "12",
-   "16",
+   "1",
+   "3",
    "4",
    "2"
   ],
@@ -759,7 +759,7 @@
   "question": "With 6 views over one conceptual schema and 6 storage files, how many mappings are needed?",
   "options": [
    "4",
-   "12",
+   "1",
    "2",
    "6"
   ],
@@ -791,7 +791,7 @@
   "question": "With 500 rows, 100 deleted and 90 inserted, what is the final row count?",
   "options": [
    "490",
-   "400",
+   "500",
    "310",
    "100"
   ],
@@ -807,8 +807,8 @@
   "question": "Relation A has 3 tuples and relation B has 4 tuples. What is the cardinality of their Cartesian product?",
   "options": [
    "24",
-   "11",
-   "13",
+   "3",
+   "4",
    "12"
   ],
   "answer_index": 3,
@@ -822,8 +822,8 @@
   "difficulty": "easy",
   "question": "With 5 tuples in A and 2 in B, how many tuples does A times B hold?",
   "options": [
-   "11",
-   "12",
+   "5",
+   "2",
    "20",
    "10"
   ],
@@ -839,9 +839,9 @@
   "question": "Two relations with the same schema hold 3 and 4 tuples and share no tuple. How many tuples does their union hold?",
   "options": [
    "1",
-   "14",
+   "3",
    "7",
-   "12"
+   "4"
   ],
   "answer_index": 2,
   "explanation": "Union merges both sets, and duplicates do not arise when they are disjoint.",
@@ -855,9 +855,9 @@
   "question": "With 5 and 2 disjoint tuples in two union compatible relations, what does the union contain?",
   "options": [
    "7",
-   "17",
-   "10",
-   "14"
+   "5",
+   "2",
+   "8"
   ],
   "answer_index": 0,
   "explanation": "Union merges both sets, and duplicates do not arise when they are disjoint.",
@@ -870,10 +870,10 @@
   "difficulty": "easy",
   "question": "Relation A holds 10 tuples and relation B holds 4 tuples, all of which also appear in A. How many tuples does A minus B hold?",
   "options": [
-   "10",
+   "3",
    "6",
    "4",
-   "14"
+   "7"
   ],
   "answer_index": 1,
   "explanation": "Difference removes from A every tuple that also appears in B.",
@@ -888,8 +888,8 @@
   "options": [
    "0",
    "5",
-   "15",
-   "10"
+   "2",
+   "7"
   ],
   "answer_index": 1,
   "explanation": "Difference removes from A every tuple that also appears in B.",
@@ -905,7 +905,7 @@
    "5",
    "3",
    "2",
-   "12"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "Projection returns exactly the attributes named in its list.",
@@ -919,9 +919,9 @@
   "question": "With 3 of the 7 attributes listed in a projection, what degree results?",
   "options": [
    "7",
-   "10",
+   "6",
    "3",
-   "13"
+   "4"
   ],
   "answer_index": 2,
   "explanation": "Projection returns exactly the attributes named in its list.",
@@ -950,7 +950,7 @@
   "difficulty": "easy",
   "question": "With 60 of 200 tuples satisfying a condition, what is the size of the selection?",
   "options": [
-   "200",
+   "30",
    "140",
    "260",
    "60"
@@ -966,8 +966,8 @@
   "difficulty": "medium",
   "question": "Relation A has 4 tuples and relation B has 6 tuples. A natural join on a foreign key of A matches exactly one B tuple for every A tuple. How many tuples does the join return?",
   "options": [
-   "10",
-   "14",
+   "6",
+   "2",
    "24",
    "4"
   ],
@@ -983,9 +983,9 @@
   "question": "With 5 tuples in A each matching one of the 9 tuples in B, what does the natural join produce?",
   "options": [
    "5",
-   "10",
-   "14",
-   "45"
+   "9",
+   "6",
+   "4"
   ],
   "answer_index": 0,
   "explanation": "A many to one join keeps the cardinality of the referencing side.",
@@ -999,8 +999,8 @@
   "question": "A relation has 3 attributes. How many non-empty subsets of the attributes could serve as a superkey?",
   "options": [
    "3",
-   "17",
-   "14",
+   "8",
+   "6",
    "7"
   ],
   "answer_index": 3,
@@ -1016,7 +1016,7 @@
   "options": [
    "30",
    "15",
-   "14",
+   "4",
    "16"
   ],
   "answer_index": 1,
@@ -1048,8 +1048,8 @@
   "options": [
    "36",
    "18",
-   "11",
-   "45"
+   "2",
+   "9"
   ],
   "answer_index": 1,
   "explanation": "Each A tuple contributes one output tuple per matching B tuple.",
@@ -1063,7 +1063,7 @@
   "question": "The Enrollment table holds 3 foreign key columns. How many referential constraints must the DBMS enforce for it?",
   "options": [
    "6",
-   "13",
+   "2",
    "4",
    "3"
   ],
@@ -1081,7 +1081,7 @@
    "4",
    "3",
    "2",
-   "12"
+   "1"
   ],
   "answer_index": 2,
   "explanation": "Each foreign key column carries its own referential constraint.",
@@ -1113,7 +1113,7 @@
    "2",
    "4",
    "3",
-   "12"
+   "1"
   ],
   "answer_index": 0,
   "explanation": "Each foreign key column carries its own referential constraint.",
@@ -1126,7 +1126,7 @@
   "difficulty": "medium",
   "question": "Two relations are union compatible with 5 and 3 tuples, and 3 of the tuples are shared. How many tuples does their intersection hold?",
   "options": [
-   "13",
+   "6",
    "8",
    "5",
    "3"
@@ -1142,10 +1142,10 @@
   "difficulty": "medium",
   "question": "With 4 and 6 tuples and all 6 of them present in both, what is the intersection size?",
   "options": [
-   "16",
+   "4",
    "6",
-   "10",
-   "12"
+   "3",
+   "7"
   ],
   "answer_index": 1,
   "explanation": "Intersection keeps the tuples present in both relations.",
@@ -1190,7 +1190,7 @@
   "difficulty": "hard",
   "question": "Relation A has 10 tuples and B has 5. A theta join keeps only pairs that satisfy a predicate true for 2 pairs per A tuple. How many tuples result?",
   "options": [
-   "10",
+   "5",
    "20",
    "40",
    "50"
@@ -1206,9 +1206,9 @@
   "difficulty": "hard",
   "question": "With 5 qualifying pairs per A tuple over 20 tuples, what is the theta join size?",
   "options": [
-   "200",
-   "150",
-   "110",
+   "5",
+   "20",
+   "50",
    "100"
   ],
   "answer_index": 3,
@@ -1224,7 +1224,7 @@
   "options": [
    "1",
    "0",
-   "10",
+   "2",
    "3"
   ],
   "answer_index": 0,
@@ -1240,8 +1240,8 @@
   "options": [
    "1",
    "0",
-   "12",
-   "11"
+   "4",
+   "2"
   ],
   "answer_index": 0,
   "explanation": "Division asks which values are associated with every divisor tuple, and here only one is.",
@@ -1257,7 +1257,7 @@
    "6",
    "21",
    "42",
-   "13"
+   "7"
   ],
   "answer_index": 2,
   "explanation": "Every tuple of one relation pairs with every tuple of the other.",
@@ -1270,9 +1270,9 @@
   "difficulty": "easy",
   "question": "With 10 tuples in A and 3 in B, how many tuples does A times B hold?",
   "options": [
-   "13",
+   "60",
    "3",
-   "10",
+   "31",
    "30"
   ],
   "answer_index": 3,
@@ -1287,7 +1287,7 @@
   "question": "Two relations with the same schema hold 6 and 7 tuples and share no tuple. How many tuples does their union hold?",
   "options": [
    "42",
-   "14",
+   "6",
    "13",
    "26"
   ],
@@ -1304,7 +1304,7 @@
   "options": [
    "13",
    "30",
-   "10",
+   "3",
    "26"
   ],
   "answer_index": 0,
@@ -1318,9 +1318,9 @@
   "difficulty": "easy",
   "question": "Relation A holds 15 tuples and relation B holds 5 tuples, all of which also appear in A. How many tuples does A minus B hold?",
   "options": [
-   "15",
+   "5",
    "20",
-   "11",
+   "9",
    "10"
   ],
   "answer_index": 3,
@@ -1352,8 +1352,8 @@
   "options": [
    "4",
    "6",
-   "10",
-   "14"
+   "2",
+   "8"
   ],
   "answer_index": 0,
   "explanation": "Projection returns exactly the attributes named in its list.",
@@ -1366,9 +1366,9 @@
   "difficulty": "easy",
   "question": "With 5 of the 9 attributes listed in a projection, what degree results?",
   "options": [
-   "14",
-   "15",
-   "10",
+   "9",
+   "6",
+   "4",
    "5"
   ],
   "answer_index": 3,
@@ -1416,7 +1416,7 @@
   "options": [
    "3",
    "8",
-   "11",
+   "6",
    "24"
   ],
   "answer_index": 0,
@@ -1430,8 +1430,8 @@
   "difficulty": "medium",
   "question": "With 7 tuples in A each matching one of the 10 tuples in B, what does the natural join produce?",
   "options": [
-   "10",
-   "17",
+   "8",
+   "6",
    "7",
    "70"
   ],
@@ -1447,7 +1447,7 @@
   "question": "A relation has 5 attributes. How many non-empty subsets of the attributes could serve as a superkey?",
   "options": [
    "31",
-   "10",
+   "62",
    "15.5",
    "5"
   ],
@@ -1463,7 +1463,7 @@
   "question": "With 6 attributes, how many non-empty attribute subsets exist in total?",
   "options": [
    "31.5",
-   "15",
+   "126",
    "63",
    "6"
   ],
@@ -1480,7 +1480,7 @@
   "options": [
    "8",
    "24",
-   "12",
+   "3",
    "32"
   ],
   "answer_index": 3,
@@ -1494,7 +1494,7 @@
   "difficulty": "medium",
   "question": "With 5 matching B tuples for each of the 10 A tuples, what is the join size?",
   "options": [
-   "10",
+   "5",
    "50",
    "60",
    "100"
@@ -1512,7 +1512,7 @@
   "options": [
    "2",
    "9",
-   "12",
+   "1",
    "7"
   ],
   "answer_index": 0,
@@ -1526,10 +1526,10 @@
   "difficulty": "medium",
   "question": "With 6 and 5 tuples and all 5 of them present in both, what is the intersection size?",
   "options": [
-   "10",
-   "11",
+   "6",
+   "4",
    "5",
-   "15"
+   "50"
   ],
   "answer_index": 2,
   "explanation": "Intersection keeps the tuples present in both relations.",
@@ -1575,7 +1575,7 @@
   "question": "Relation A has 12 tuples and B has 6. A theta join keeps only pairs that satisfy a predicate true for 2 pairs per A tuple. How many tuples result?",
   "options": [
    "24",
-   "12",
+   "6",
    "48",
    "72"
   ],
@@ -1591,7 +1591,7 @@
   "question": "With 6 qualifying pairs per A tuple over 30 tuples, what is the theta join size?",
   "options": [
    "180",
-   "150",
+   "6",
    "270",
    "360"
   ],
@@ -1606,7 +1606,7 @@
   "difficulty": "easy",
   "question": "A relation of 50 tuples is filtered by a condition true for 20 tuples. How many tuples does the selection return?",
   "options": [
-   "50",
+   "10",
    "20",
    "30",
    "70"
@@ -1657,7 +1657,7 @@
    "30",
    "60",
    "90",
-   "15"
+   "31"
   ],
   "answer_index": 0,
   "explanation": "Projection removes duplicate tuples, so only distinct values survive.",
@@ -1673,7 +1673,7 @@
    "24",
    "10",
    "20",
-   "11"
+   "4"
   ],
   "answer_index": 1,
   "explanation": "The product carries the attributes of both operands.",
@@ -1687,8 +1687,8 @@
   "question": "With 5 attributes in A and 3 in B, what degree does A times B have?",
   "options": [
    "10",
-   "15",
-   "16",
+   "5",
+   "3",
    "8"
   ],
   "answer_index": 3,
@@ -1702,7 +1702,7 @@
   "difficulty": "easy",
   "question": "Relation A has 30 tuples and relation B has 12 tuples, all contained in A. What is the size of A minus B?",
   "options": [
-   "12",
+   "9",
    "18",
    "30",
    "42"
@@ -1736,7 +1736,7 @@
   "options": [
    "2",
    "4",
-   "8",
+   "120",
    "30"
   ],
   "answer_index": 1,
@@ -1753,7 +1753,7 @@
    "6",
    "90",
    "96",
-   "15"
+   "3"
   ],
   "answer_index": 0,
   "explanation": "A grouped aggregate returns one tuple per group.",
@@ -1833,7 +1833,7 @@
    "5",
    "10",
    "2",
-   "15"
+   "6"
   ],
   "answer_index": 0,
   "explanation": "One group exists per distinct combination of grouping attributes.",
@@ -1846,8 +1846,8 @@
   "difficulty": "medium",
   "question": "With 6 distinct combinations of the 3 grouping attributes, how many result rows appear?",
   "options": [
-   "12",
-   "16",
+   "3",
+   "7",
    "6",
    "18"
   ],
@@ -1862,10 +1862,10 @@
   "difficulty": "medium",
   "question": "A relation of 100 tuples is joined with itself on a key that matches exactly one tuple each. How many tuples does the self join return?",
   "options": [
-   "200",
+   "101",
    "100",
-   "150",
-   "110"
+   "99",
+   "1000"
   ],
   "answer_index": 1,
   "explanation": "A key to key self join keeps the original cardinality.",
@@ -1913,7 +1913,7 @@
    "30",
    "180",
    "60",
-   "15"
+   "6"
   ],
   "answer_index": 0,
   "explanation": "The quotient can never hold more tuples than the dividend's candidate values.",
@@ -1960,7 +1960,7 @@
   "options": [
    "5",
    "10",
-   "15",
+   "6",
    "2"
   ],
   "answer_index": 0,
@@ -1975,9 +1975,9 @@
   "question": "With 6 groups all satisfying a HAVING condition set at 3, how many rows does the query return?",
   "options": [
    "18",
-   "16",
+   "3",
    "6",
-   "12"
+   "7"
   ],
   "answer_index": 2,
   "explanation": "HAVING filters whole groups, and none is removed here.",
@@ -2040,8 +2040,8 @@
   "options": [
    "90",
    "290",
-   "200",
-   "110"
+   "45",
+   "180"
   ],
   "answer_index": 0,
   "explanation": "Selection keeps the tuples that satisfy the predicate.",
@@ -2073,7 +2073,7 @@
    "75",
    "25",
    "100",
-   "50"
+   "26"
   ],
   "answer_index": 1,
   "explanation": "Projection removes duplicate tuples, so only distinct values survive.",
@@ -2087,7 +2087,7 @@
   "question": "Relation A has 7 attributes and relation B has 2. What is the degree of their Cartesian product?",
   "options": [
    "18",
-   "14",
+   "7",
    "2",
    "9"
   ],
@@ -2104,7 +2104,7 @@
   "options": [
    "40",
    "26",
-   "14",
+   "5",
    "13"
   ],
   "answer_index": 3,
@@ -2167,8 +2167,8 @@
   "question": "With 10 groups formed from 150 tuples, how many tuples does the result hold?",
   "options": [
    "20",
-   "150",
-   "15",
+   "5",
+   "9",
    "10"
   ],
   "answer_index": 3,
@@ -2247,9 +2247,9 @@
   "question": "A grouped query partitions a relation on 1 grouping attributes that have 4 distinct combinations in the data. How many groups appear?",
   "options": [
    "4",
-   "8",
+   "2",
    "1",
-   "14"
+   "5"
   ],
   "answer_index": 0,
   "explanation": "One group exists per distinct combination of grouping attributes.",
@@ -2264,7 +2264,7 @@
   "options": [
    "2",
    "17",
-   "14",
+   "6",
    "7"
   ],
   "answer_index": 3,
@@ -2327,7 +2327,7 @@
   "question": "With 25 candidate values and 5 divisor tuples, what is the maximum size of the quotient?",
   "options": [
    "35",
-   "50",
+   "5",
    "125",
    "25"
   ],
@@ -2391,7 +2391,7 @@
   "question": "With 8 groups all satisfying a HAVING condition set at 5, how many rows does the query return?",
   "options": [
    "5",
-   "16",
+   "4",
    "40",
    "8"
   ],
@@ -2409,7 +2409,7 @@
    "6",
    "3",
    "2",
-   "13"
+   "4"
   ],
   "answer_index": 1,
   "explanation": "The statement defines exactly the columns it lists.",
@@ -2424,7 +2424,7 @@
   "options": [
    "5",
    "0",
-   "15",
+   "6",
    "10"
   ],
   "answer_index": 0,
@@ -2439,9 +2439,9 @@
   "question": "A table is created with 4 columns using CREATE TABLE Courses. How many columns does the new table have?",
   "options": [
    "3",
-   "14",
+   "2",
    "4",
-   "8"
+   "5"
   ],
   "answer_index": 2,
   "explanation": "The statement defines exactly the columns it lists.",
@@ -2455,9 +2455,9 @@
   "question": "After CREATE TABLE Staff with 6 columns, what is the table's degree?",
   "options": [
    "6",
-   "16",
+   "3",
    "5",
-   "12"
+   "7"
   ],
   "answer_index": 0,
   "explanation": "The statement defines exactly the columns it lists.",
@@ -2470,7 +2470,7 @@
   "difficulty": "easy",
   "question": "An INSERT statement with a single VALUES row that lists 3 values is executed once. How many rows are added?",
   "options": [
-   "11",
+   "2",
    "3",
    "1",
    "0"
@@ -2489,7 +2489,7 @@
    "1",
    "7",
    "0",
-   "11"
+   "2"
   ],
   "answer_index": 0,
   "explanation": "One VALUES row inserts one tuple regardless of how many columns it fills.",
@@ -2503,7 +2503,7 @@
   "question": "A table holds 100 rows and a DELETE with a WHERE clause removes 25 of them. How many rows remain?",
   "options": [
    "100",
-   "150",
+   "25",
    "125",
    "75"
   ],
@@ -2519,7 +2519,7 @@
   "question": "With 60 of 200 rows deleted, what is the remaining row count?",
   "options": [
    "140",
-   "200",
+   "60",
    "260",
    "280"
   ],
@@ -2598,7 +2598,7 @@
   "difficulty": "easy",
   "question": "A PRIMARY KEY is declared on a table with 2 candidate columns available. How many columns can a single primary key constraint cover?",
   "options": [
-   "12",
+   "3",
    "2",
    "4",
    "1"
@@ -2616,7 +2616,7 @@
   "options": [
    "3",
    "1",
-   "13",
+   "6",
    "2"
   ],
   "answer_index": 0,
@@ -2646,10 +2646,10 @@
   "difficulty": "medium",
   "question": "With one condition true for 50 rows and another true for every row, how many rows satisfy the AND?",
   "options": [
-   "150",
+   "25",
    "50",
    "100",
-   "200"
+   "51"
   ],
   "answer_index": 1,
   "explanation": "AND requires both conditions, so it keeps the intersection.",
@@ -2678,7 +2678,7 @@
   "difficulty": "medium",
   "question": "With 50 rows meeting P and 40 meeting Q and no overlap, how many meet P OR Q?",
   "options": [
-   "200",
+   "40",
    "135",
    "180",
    "90"
@@ -2713,7 +2713,7 @@
    "40",
    "80",
    "120",
-   "200"
+   "160"
   ],
   "answer_index": 1,
   "explanation": "DISTINCT removes duplicate rows from the result.",
@@ -2744,7 +2744,7 @@
   "options": [
    "120",
    "140",
-   "200",
+   "30",
    "60"
   ],
   "answer_index": 3,
@@ -2792,7 +2792,7 @@
   "options": [
    "10",
    "4",
-   "14",
+   "20",
    "40"
   ],
   "answer_index": 3,
@@ -2840,7 +2840,7 @@
   "options": [
    "55",
    "45",
-   "50",
+   "5",
    "90"
   ],
   "answer_index": 1,
@@ -2854,9 +2854,9 @@
   "difficulty": "hard",
   "question": "A table holds 100 rows with 10 NULL values in a column. A query computes COUNT(*) on the table. What value does it return?",
   "options": [
-   "110",
-   "200",
-   "150",
+   "10",
+   "101",
+   "99",
    "100"
   ],
   "answer_index": 3,
@@ -2886,10 +2886,10 @@
   "difficulty": "easy",
   "question": "An INSERT statement with a single VALUES row that lists 12 values is executed once. How many rows are added?",
   "options": [
-   "11",
+   "2",
    "1",
    "0",
-   "12"
+   "10"
   ],
   "answer_index": 1,
   "explanation": "One VALUES row inserts one tuple regardless of how many columns it fills.",
@@ -2902,7 +2902,7 @@
   "difficulty": "easy",
   "question": "With one VALUES clause of 20 values, how many rows does the INSERT add?",
   "options": [
-   "11",
+   "2",
    "0",
    "20",
    "1"
@@ -2936,7 +2936,7 @@
   "options": [
    "350",
    "650",
-   "150",
+   "175",
    "500"
   ],
   "answer_index": 0,
@@ -2966,7 +2966,7 @@
   "difficulty": "easy",
   "question": "With 5 columns available, how many of them may one PRIMARY KEY constraint include?",
   "options": [
-   "15",
+   "6",
    "5",
    "10",
    "1"
@@ -2982,7 +2982,7 @@
   "difficulty": "medium",
   "question": "A table holds 80 rows and a query has two conditions joined by AND that hold for 25 and for all rows respectively. How many rows does the query return?",
   "options": [
-   "50",
+   "26",
    "80",
    "25",
    "55"
@@ -3015,7 +3015,7 @@
   "question": "A table holds 80 rows. Condition P is true for 25 rows and condition Q for 15 rows, with no row satisfying both. How many rows satisfy P OR Q?",
   "options": [
    "25",
-   "15",
+   "80",
    "10",
    "40"
   ],
@@ -3062,9 +3062,9 @@
   "difficulty": "medium",
   "question": "With 100 distinct values among 300 rows, what does DISTINCT return?",
   "options": [
-   "150",
+   "101",
    "300",
-   "200",
+   "99",
    "100"
   ],
   "answer_index": 3,
@@ -3142,10 +3142,10 @@
   "difficulty": "hard",
   "question": "A parent table holds 8 rows and a child table has a foreign key with ON DELETE CASCADE, with 3 child rows referencing each parent row. How many child rows are deleted when all parent rows are deleted?",
   "options": [
-   "11",
+   "3",
    "24",
-   "8",
-   "12"
+   "48",
+   "25"
   ],
   "answer_index": 1,
   "explanation": "Cascade delete removes the referencing rows of every deleted parent.",
@@ -3177,7 +3177,7 @@
    "360",
    "180",
    "270",
-   "200"
+   "20"
   ],
   "answer_index": 1,
   "explanation": "COUNT on a column ignores null values.",
@@ -3208,8 +3208,8 @@
   "options": [
    "6",
    "20",
-   "12",
-   "16"
+   "120",
+   "3"
   ],
   "answer_index": 0,
   "explanation": "GROUP BY returns one row per distinct group value.",
@@ -3239,7 +3239,7 @@
   "question": "Table A holds 40 rows and table B holds 12 rows. An inner join on a key matches every A row exactly once. How many rows does the join return?",
   "options": [
    "480",
-   "12",
+   "20",
    "40",
    "52"
   ],
@@ -3270,7 +3270,7 @@
   "difficulty": "easy",
   "question": "Table A holds 40 rows and table B holds 12 rows, and only 12 A rows find a match in B. A LEFT JOIN is run. How many rows does it return?",
   "options": [
-   "12",
+   "80",
    "40",
    "28",
    "20"
@@ -3350,9 +3350,9 @@
   "difficulty": "easy",
   "question": "With 6 groups all exceeding a HAVING threshold of 3, how many rows does the query return?",
   "options": [
-   "16",
+   "7",
    "3",
-   "12",
+   "5",
    "6"
   ],
   "answer_index": 3,
@@ -3416,7 +3416,7 @@
   "options": [
    "15",
    "30",
-   "14",
+   "150",
    "5"
   ],
   "answer_index": 0,
@@ -3497,7 +3497,7 @@
    "5",
    "10",
    "1",
-   "11"
+   "50"
   ],
   "answer_index": 1,
   "explanation": "LIMIT caps the number of returned rows.",
@@ -3575,7 +3575,7 @@
   "question": "With 50 rows matching two rows in 40 and one in 25, what is the join size?",
   "options": [
    "40",
-   "110",
+   "25",
    "50",
    "100"
   ],
@@ -3622,7 +3622,7 @@
   "difficulty": "easy",
   "question": "A query groups 200 rows by a column with 8 distinct values. How many rows does the result contain?",
   "options": [
-   "16",
+   "200",
    "8",
    "25",
    "4"
@@ -3673,7 +3673,7 @@
    "40",
    "8",
    "80",
-   "110"
+   "160"
   ],
   "answer_index": 2,
   "explanation": "An inner join returns only matching pairs, one per A row here.",
@@ -3702,7 +3702,7 @@
   "difficulty": "easy",
   "question": "With 30 matches among 80 A rows in a LEFT JOIN, what is the row count?",
   "options": [
-   "110",
+   "160",
    "30",
    "40",
    "80"
@@ -3719,7 +3719,7 @@
   "question": "A query runs COUNT(*) over 120 rows of a table with no WHERE clause. What value is returned?",
   "options": [
    "240",
-   "180",
+   "121",
    "120",
    "60"
   ],
@@ -3766,7 +3766,7 @@
   "difficulty": "easy",
   "question": "With 10 groups all exceeding a HAVING threshold of 5, how many rows does the query return?",
   "options": [
-   "11",
+   "20",
    "1",
    "5",
    "10"
@@ -3911,7 +3911,7 @@
   "question": "Table A holds 40 rows and table B holds 10. An ORDER BY with LIMIT 10 is applied to the join result of 40 times 10 rows. How many rows are returned?",
   "options": [
    "1",
-   "11",
+   "40",
    "10",
    "5"
   ],
@@ -4008,7 +4008,7 @@
   "options": [
    "4",
    "3",
-   "13",
+   "6",
    "2"
   ],
   "answer_index": 1,
@@ -4022,7 +4022,7 @@
   "difficulty": "easy",
   "question": "With an M to N relationship between Doctor and Patient, how many relations result from the mapping?",
   "options": [
-   "13",
+   "6",
    "2",
    "3",
    "4"
@@ -4040,7 +4040,7 @@
   "options": [
    "3",
    "2",
-   "13",
+   "6",
    "4"
   ],
   "answer_index": 0,
@@ -4056,7 +4056,7 @@
   "options": [
    "2",
    "3",
-   "13",
+   "6",
    "4"
   ],
   "answer_index": 1,
@@ -4070,7 +4070,7 @@
   "difficulty": "easy",
   "question": "A one to many relationship links Department to Employee. How many tables does the relational mapping need for the two entities and the relationship?",
   "options": [
-   "12",
+   "1",
    "4",
    "2",
    "3"
@@ -4086,7 +4086,7 @@
   "difficulty": "easy",
   "question": "With a 1 to N relationship between Customer and Order, how many relations does the mapping produce?",
   "options": [
-   "12",
+   "1",
    "4",
    "3",
    "2"
@@ -4102,7 +4102,7 @@
   "difficulty": "easy",
   "question": "A one to many relationship links Manager to Branch. How many tables does the relational mapping need for the two entities and the relationship?",
   "options": [
-   "12",
+   "1",
    "2",
    "4",
    "3"
@@ -4119,7 +4119,7 @@
   "question": "With a 1 to N relationship between Team and Player, how many relations does the mapping produce?",
   "options": [
    "2",
-   "12",
+   "1",
    "4",
    "3"
   ],
@@ -4169,7 +4169,7 @@
    "1",
    "0",
    "2",
-   "11"
+   "10"
   ],
   "answer_index": 0,
   "explanation": "The full key is the owner key plus the partial key of the weak entity.",
@@ -4185,7 +4185,7 @@
    "4",
    "2",
    "3",
-   "12"
+   "1"
   ],
   "answer_index": 1,
   "explanation": "The full key is the owner key plus the partial key of the weak entity.",
@@ -4198,7 +4198,7 @@
   "difficulty": "easy",
   "question": "The entity Student has 4 attributes and no relationships. How many attributes does its relation hold in the relational mapping?",
   "options": [
-   "14",
+   "2",
    "5",
    "4",
    "3"
@@ -4233,7 +4233,7 @@
    "3",
    "2",
    "4",
-   "13"
+   "6"
   ],
   "answer_index": 0,
   "explanation": "An entity with no relationships maps to a relation holding just its attributes.",
@@ -4263,7 +4263,7 @@
   "question": "A ternary many to many relationship joins Supplier, Part and Project. How many tables does the relational mapping need in total?",
   "options": [
    "3",
-   "14",
+   "2",
    "5",
    "4"
   ],
@@ -4279,7 +4279,7 @@
   "question": "With a many to many relationship among Student, Course and Term, how many relations result?",
   "options": [
    "5",
-   "14",
+   "2",
    "4",
    "3"
   ],
@@ -4297,7 +4297,7 @@
    "4",
    "5",
    "3",
-   "14"
+   "2"
   ],
   "answer_index": 0,
   "explanation": "Three entity relations plus one relation for the ternary relationship.",
@@ -4310,7 +4310,7 @@
   "difficulty": "medium",
   "question": "With a many to many relationship among Driver, Truck and Route, how many relations result?",
   "options": [
-   "14",
+   "2",
    "5",
    "4",
    "3"
@@ -4327,7 +4327,7 @@
   "question": "A one to one relationship between two entities of 2 attributes each is merged into one relation where both participate totally. How many relations does the mapping need for the pair and the relationship?",
   "options": [
    "0",
-   "11",
+   "10",
    "2",
    "1"
   ],
@@ -4344,7 +4344,7 @@
   "options": [
    "1",
    "0",
-   "11",
+   "3",
    "2"
   ],
   "answer_index": 0,
@@ -4359,7 +4359,7 @@
   "question": "An entity with 4 attributes takes part in 2 one to many relationships on the many side. How many foreign keys does its relation hold?",
   "options": [
    "6",
-   "12",
+   "1",
    "2",
    "4"
   ],
@@ -4408,7 +4408,7 @@
   "options": [
    "4",
    "7",
-   "12",
+   "8",
    "3"
   ],
   "answer_index": 1,
@@ -4438,7 +4438,7 @@
   "difficulty": "medium",
   "question": "With 6 attributes, 2 partial key attributes and one owner key, what is the degree of the weak entity relation?",
   "options": [
-   "14",
+   "2",
    "17",
    "6",
    "7"
@@ -4457,7 +4457,7 @@
    "2",
    "3",
    "1",
-   "12"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "Each multivalued attribute becomes its own relation.",
@@ -4470,7 +4470,7 @@
   "difficulty": "hard",
   "question": "With 3 multivalued attributes on Employee, how many additional relations must be created?",
   "options": [
-   "13",
+   "6",
    "4",
    "1",
    "3"
@@ -4486,7 +4486,7 @@
   "difficulty": "hard",
   "question": "The entity Course takes part in 1 multivalued attributes. How many extra relations does the mapping need for them?",
   "options": [
-   "11",
+   "10",
    "0",
    "2",
    "1"
@@ -4502,7 +4502,7 @@
   "difficulty": "hard",
   "question": "With 2 multivalued attributes on Product, how many additional relations must be created?",
   "options": [
-   "12",
+   "4",
    "3",
    "2",
    "1"
@@ -4519,7 +4519,7 @@
   "question": "Two entities A and B are linked by 2 many to many relationships. How many relations does the mapping need in total?",
   "options": [
    "4",
-   "14",
+   "8",
    "2",
    "3"
   ],
@@ -4550,7 +4550,7 @@
   "difficulty": "hard",
   "question": "Two entities E and F are linked by 1 many to many relationships. How many relations does the mapping need in total?",
   "options": [
-   "13",
+   "6",
    "2",
    "3",
    "1"
@@ -4568,8 +4568,8 @@
   "options": [
    "3",
    "6",
-   "16",
-   "12"
+   "4",
+   "7"
   ],
   "answer_index": 1,
   "explanation": "Each many to many relationship adds its own relation to the two entity relations.",
@@ -4584,7 +4584,7 @@
   "options": [
    "2",
    "0",
-   "11",
+   "10",
    "1"
   ],
   "answer_index": 3,
@@ -4599,7 +4599,7 @@
   "question": "With a 1 to 3 cardinality, how many foreign keys does the many side receive from that relationship?",
   "options": [
    "3",
-   "11",
+   "2",
    "0",
    "1"
   ],
@@ -4633,7 +4633,7 @@
    "4",
    "5",
    "8",
-   "13"
+   "7"
   ],
   "answer_index": 2,
   "explanation": "Many to many relationships are mapped to their own relation, so they add no attributes here.",
@@ -4681,7 +4681,7 @@
    "2",
    "0",
    "1",
-   "11"
+   "4"
   ],
   "answer_index": 2,
   "explanation": "A one to one relationship can be merged so the two entities share one relation.",
@@ -4696,7 +4696,7 @@
   "options": [
    "0",
    "1",
-   "11",
+   "5",
    "2"
   ],
   "answer_index": 1,
@@ -4712,7 +4712,7 @@
   "options": [
    "2",
    "8",
-   "12",
+   "1",
    "6"
   ],
   "answer_index": 0,
@@ -4760,7 +4760,7 @@
   "options": [
    "4",
    "6",
-   "11",
+   "5",
    "10"
   ],
   "answer_index": 3,
@@ -4774,8 +4774,8 @@
   "difficulty": "medium",
   "question": "A weak entity has 5 attributes, 2 relationships and a partial key of 3 attributes. How many attributes does its mapped relation hold, counting the owner key?",
   "options": [
-   "16",
-   "12",
+   "2",
+   "3",
    "6",
    "5"
   ],
@@ -4806,7 +4806,7 @@
   "difficulty": "easy",
   "question": "A relation has 4 attributes and the functional dependency set is empty. What is the size of the closure of a single attribute?",
   "options": [
-   "11",
+   "2",
    "4",
    "1",
    "0"
@@ -4825,7 +4825,7 @@
    "0",
    "1",
    "5",
-   "11"
+   "2"
   ],
   "answer_index": 1,
   "explanation": "With no dependencies the closure of an attribute holds only itself.",
@@ -4871,7 +4871,7 @@
   "question": "A relation has 4 attributes and no non-trivial dependencies. How many candidate keys does it have?",
   "options": [
    "1",
-   "11",
+   "2",
    "0",
    "4"
   ],
@@ -4888,7 +4888,7 @@
   "options": [
    "5",
    "1",
-   "11",
+   "2",
    "0"
   ],
   "answer_index": 1,
@@ -4903,7 +4903,7 @@
   "question": "A relation has 4 attributes and one candidate key of 4 minus one attributes. How many prime attributes does it have?",
   "options": [
    "4",
-   "13",
+   "2",
    "3",
    "1"
   ],
@@ -4919,7 +4919,7 @@
   "question": "With a candidate key covering all but one of the 5 attributes, how many attributes are prime?",
   "options": [
    "4",
-   "14",
+   "2",
    "1",
    "5"
   ],
@@ -4937,7 +4937,7 @@
    "2",
    "3",
    "1",
-   "12"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "Removing partial dependencies from first normal form gives second normal form.",
@@ -4999,7 +4999,7 @@
   "question": "A relation has 4 attributes with two independent candidate keys, one of two attributes and one of three. How many candidate keys does the relation have?",
   "options": [
    "3",
-   "12",
+   "4",
    "2",
    "1"
   ],
@@ -5080,7 +5080,7 @@
   "options": [
    "3",
    "1",
-   "12",
+   "4",
    "2"
   ],
   "answer_index": 3,
@@ -5129,7 +5129,7 @@
    "2",
    "3",
    "1",
-   "12"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "Splitting off the partially dependent attributes leaves two relations.",
@@ -5160,7 +5160,7 @@
   "options": [
    "3",
    "2",
-   "5",
+   "1",
    "4"
   ],
   "answer_index": 0,
@@ -5174,7 +5174,7 @@
   "difficulty": "hard",
   "question": "With the chain B to C to D among 6 attributes, how many attributes lie in the closure of B?",
   "options": [
-   "13",
+   "1",
    "4",
    "3",
    "2"
@@ -5192,7 +5192,7 @@
   "options": [
    "1",
    "2",
-   "12",
+   "4",
    "3"
   ],
   "answer_index": 1,
@@ -5238,9 +5238,9 @@
   "difficulty": "hard",
   "question": "With 4 attributes where each determines all the rest, how many candidate keys exist?",
   "options": [
-   "14",
+   "2",
    "4",
-   "15",
+   "3",
    "1"
   ],
   "answer_index": 1,
@@ -5272,7 +5272,7 @@
   "options": [
    "1",
    "0",
-   "11",
+   "2",
    "6"
   ],
   "answer_index": 0,
@@ -5286,7 +5286,7 @@
   "difficulty": "easy",
   "question": "With no functional dependencies over 7 attributes, how many attributes does the closure of one attribute hold?",
   "options": [
-   "11",
+   "2",
    "0",
    "7",
    "1"
@@ -5302,7 +5302,7 @@
   "difficulty": "easy",
   "question": "A relation has 5 attributes and a single functional dependency from the first attribute to all the others. What is the size of the closure of that attribute?",
   "options": [
-   "15",
+   "4",
    "5",
    "10",
    "0"
@@ -5319,7 +5319,7 @@
   "question": "With one dependency from an attribute to the remaining 6 minus one, how large is its closure?",
   "options": [
    "3",
-   "12",
+   "5",
    "1",
    "6"
   ],
@@ -5334,7 +5334,7 @@
   "difficulty": "easy",
   "question": "A relation has 6 attributes and no non-trivial dependencies. How many candidate keys does it have?",
   "options": [
-   "11",
+   "2",
    "0",
    "6",
    "1"
@@ -5352,7 +5352,7 @@
   "options": [
    "1",
    "0",
-   "11",
+   "2",
    "8"
   ],
   "answer_index": 0,
@@ -5385,7 +5385,7 @@
    "7",
    "17",
    "8",
-   "14"
+   "6"
   ],
   "answer_index": 0,
   "explanation": "Every attribute inside a candidate key is prime.",
@@ -5399,7 +5399,7 @@
   "question": "A relation has 4 attributes in its only candidate key and every non-key attribute depends on the whole key. What normal form does it at least satisfy?",
   "options": [
    "2",
-   "12",
+   "4",
    "1",
    "3"
   ],
@@ -5462,7 +5462,7 @@
   "difficulty": "medium",
   "question": "A relation has 6 attributes with two independent candidate keys, one of two attributes and one of three. How many candidate keys does the relation have?",
   "options": [
-   "12",
+   "6",
    "2",
    "3",
    "1"
@@ -5543,7 +5543,7 @@
   "question": "A relation of 6 attributes is in first normal form but has one partial dependency on part of its composite key. What is the minimum number of relations in a decomposition that removes it?",
   "options": [
    "1",
-   "12",
+   "6",
    "3",
    "2"
   ],
@@ -5575,7 +5575,7 @@
   "question": "A relation has 6 attributes and a dependency set whose minimal cover holds two dependencies. What is the minimum number of relations in a dependency preserving third normal form decomposition?",
   "options": [
    "1",
-   "12",
+   "6",
    "3",
    "2"
   ],
@@ -5609,7 +5609,7 @@
    "256",
    "128",
    "16",
-   "384"
+   "255"
   ],
   "answer_index": 0,
   "explanation": "The block size divided by the entry size gives the entries per block.",
@@ -5624,7 +5624,7 @@
   "options": [
    "32",
    "64",
-   "138",
+   "127",
    "128"
   ],
   "answer_index": 3,
@@ -5640,7 +5640,7 @@
   "options": [
    "10",
    "5",
-   "11",
+   "9",
    "1"
   ],
   "answer_index": 0,
@@ -5657,7 +5657,7 @@
    "10",
    "5",
    "1",
-   "11"
+   "9"
   ],
   "answer_index": 0,
   "explanation": "The block count is the record count divided by the records per block, rounded up.",
@@ -5670,7 +5670,7 @@
   "difficulty": "easy",
   "question": "An index has a fanout of 100 and holds 10 leaf entries. How many leaf blocks does the index need?",
   "options": [
-   "11",
+   "100",
    "10",
    "1",
    "0"
@@ -5688,7 +5688,7 @@
   "options": [
    "0",
    "20",
-   "11",
+   "2",
    "1"
   ],
   "answer_index": 3,
@@ -5704,7 +5704,7 @@
   "options": [
    "5",
    "1",
-   "11",
+   "9",
    "10"
   ],
   "answer_index": 3,
@@ -5736,7 +5736,7 @@
   "options": [
    "5",
    "1",
-   "11",
+   "9",
    "10"
   ],
   "answer_index": 3,
@@ -5750,7 +5750,7 @@
   "difficulty": "easy",
   "question": "With 200 blocks scanned for 20 records, what is the average number of blocks read per record?",
   "options": [
-   "11",
+   "9",
    "1",
    "10",
    "5"
@@ -5767,7 +5767,7 @@
   "question": "A B plus tree has a fanout of 100 and holds 10000 entries in its leaves. What is the height of the tree above the leaves in levels?",
   "options": [
    "4",
-   "12",
+   "100",
    "3",
    "2"
   ],
@@ -5785,7 +5785,7 @@
    "2",
    "4",
    "3",
-   "12"
+   "1"
   ],
   "answer_index": 0,
   "explanation": "Each level divides the entry count by the fanout.",
@@ -5801,7 +5801,7 @@
    "256",
    "128",
    "10",
-   "409"
+   "6"
   ],
   "answer_index": 0,
   "explanation": "Each entry needs room for its key plus its pointer.",
@@ -5816,7 +5816,7 @@
   "options": [
    "146",
    "292",
-   "409",
+   "8",
    "20"
   ],
   "answer_index": 1,
@@ -5831,7 +5831,7 @@
   "question": "With 30 byte keys and 6 byte pointers in a 4096 byte block, what fanout results?",
   "options": [
    "6",
-   "136",
+   "112",
    "30",
    "113"
   ],
@@ -5848,7 +5848,7 @@
   "options": [
    "50",
    "10",
-   "110",
+   "99",
    "100"
   ],
   "answer_index": 3,
@@ -5863,7 +5863,7 @@
   "question": "With selectivity 0.02 over 50000 records, what is the expected result size?",
   "options": [
    "1000",
-   "1010",
+   "999",
    "100",
    "500"
   ],
@@ -5878,7 +5878,7 @@
   "difficulty": "medium",
   "question": "A clustered index has 10000 records and holds 4 records per leaf block. How many leaf blocks does the index read for a full scan?",
   "options": [
-   "5000",
+   "250",
    "2500",
    "4",
    "1250"
@@ -5894,7 +5894,7 @@
   "difficulty": "medium",
   "question": "With 20000 records at 5 per leaf block, how many leaf blocks does a scan read?",
   "options": [
-   "8000",
+   "400",
    "5",
    "2000",
    "4000"
@@ -5942,7 +5942,7 @@
   "difficulty": "hard",
   "question": "A block nested loop join reads 100 blocks of the outer relation and 500 blocks of the inner relation with 10 buffer blocks available. Taking the inner relation as the outer loop, how many block reads does the join cost?",
   "options": [
-   "10200",
+   "3400",
    "100",
    "6800",
    "500"
@@ -5960,7 +5960,7 @@
   "options": [
    "200",
    "800",
-   "10400",
+   "4900",
    "9800"
   ],
   "answer_index": 3,
@@ -5974,7 +5974,7 @@
   "difficulty": "hard",
   "question": "A B plus tree of fanout 100 indexes 100000 records and the data records are scattered, so each match costs one extra block. A range query returns 3 records. What is the total block read cost?",
   "options": [
-   "12",
+   "2",
    "5",
    "6",
    "3"
@@ -5991,7 +5991,7 @@
   "question": "With fanout 50, 50000 records and 4 matched records fetched separately, what does the range query cost in blocks?",
   "options": [
    "4",
-   "14",
+   "50",
    "6",
    "7"
   ],
@@ -6007,7 +6007,7 @@
   "question": "A hash index holds 10000 records in 1000 buckets with no overflow area. On average, how many records does one bucket chain hold?",
   "options": [
    "1",
-   "11",
+   "9",
    "5",
    "10"
   ],
@@ -6056,7 +6056,7 @@
   "options": [
    "256",
    "128",
-   "384",
+   "255",
    "8"
   ],
   "answer_index": 0,
@@ -6073,7 +6073,7 @@
    "50",
    "100",
    "10",
-   "110"
+   "99"
   ],
   "answer_index": 1,
   "explanation": "The block count is the record count divided by the records per block, rounded up.",
@@ -6086,7 +6086,7 @@
   "difficulty": "easy",
   "question": "With 800 records and 40 records per block, how many blocks are required?",
   "options": [
-   "30",
+   "19",
    "10",
    "20",
    "2"
@@ -6105,7 +6105,7 @@
    "0",
    "5",
    "1",
-   "11"
+   "50"
   ],
   "answer_index": 2,
   "explanation": "Leaf entries are packed into blocks of fanout size.",
@@ -6121,7 +6121,7 @@
    "0",
    "1",
    "2",
-   "11"
+   "25"
   ],
   "answer_index": 1,
   "explanation": "Leaf entries are packed into blocks of fanout size.",
@@ -6137,7 +6137,7 @@
    "10",
    "20",
    "2",
-   "40"
+   "19"
   ],
   "answer_index": 1,
   "explanation": "The bucket count is the record count divided by the bucket capacity.",
@@ -6151,7 +6151,7 @@
   "question": "With 500 records and 50 records per bucket, how many buckets are required?",
   "options": [
    "10",
-   "11",
+   "9",
    "1",
    "5"
   ],
@@ -6166,7 +6166,7 @@
   "difficulty": "easy",
   "question": "A full table scan reads 50 blocks for a table of 5 records. How many blocks are read per record on average?",
   "options": [
-   "11",
+   "9",
    "10",
    "1",
    "5"
@@ -6184,7 +6184,7 @@
   "options": [
    "5",
    "1",
-   "11",
+   "9",
    "10"
   ],
   "answer_index": 3,
@@ -6232,7 +6232,7 @@
   "options": [
    "8",
    "4",
-   "256",
+   "85",
    "170"
   ],
   "answer_index": 3,
@@ -6248,7 +6248,7 @@
   "options": [
    "100",
    "10",
-   "150",
+   "99",
    "50"
   ],
   "answer_index": 0,
@@ -6264,7 +6264,7 @@
   "options": [
    "100",
    "10",
-   "110",
+   "99",
    "50"
   ],
   "answer_index": 0,
@@ -6279,7 +6279,7 @@
   "question": "A clustered index has 5000 records and holds 4 records per leaf block. How many leaf blocks does the index read for a full scan?",
   "options": [
    "4",
-   "1875",
+   "125",
    "1250",
    "625"
   ],
@@ -6297,7 +6297,7 @@
    "5000",
    "2500",
    "8",
-   "10000"
+   "500"
   ],
   "answer_index": 0,
   "explanation": "A clustered index scan reads one leaf block per group of records.",
@@ -6311,7 +6311,7 @@
   "question": "A table occupies 500 blocks and its index has height 2. A lookup through the index costs the height plus one block read. How many block reads does one lookup cost?",
   "options": [
    "6",
-   "13",
+   "1",
    "3",
    "2"
   ],
@@ -6328,7 +6328,7 @@
   "options": [
    "3",
    "4",
-   "14",
+   "2",
    "8"
   ],
   "answer_index": 1,
@@ -6345,7 +6345,7 @@
    "2900",
    "50",
    "400",
-   "3200"
+   "1450"
   ],
   "answer_index": 0,
   "explanation": "The outer relation is scanned once for each group of inner blocks that fits in the buffers.",
@@ -6361,7 +6361,7 @@
    "1000",
    "14200",
    "300",
-   "15000"
+   "7100"
   ],
   "answer_index": 1,
   "explanation": "The outer relation is scanned once for each group of inner blocks that fits in the buffers.",
@@ -6391,7 +6391,7 @@
   "question": "With fanout 10, 10000 records and 5 matched records fetched separately, what does the range query cost in blocks?",
   "options": [
    "5",
-   "10",
+   "3",
    "9",
    "8"
   ],
@@ -6489,7 +6489,7 @@
    "2000",
    "400",
    "4000",
-   "1000"
+   "3999"
   ],
   "answer_index": 2,
   "explanation": "Both relations are sorted before merging.",
@@ -6520,7 +6520,7 @@
   "options": [
    "5",
    "120",
-   "130",
+   "12",
    "60"
   ],
   "answer_index": 1,
@@ -6566,7 +6566,7 @@
   "difficulty": "medium",
   "question": "A join of two tables of 10000 tuples each uses selectivity 0.01 for the join predicate. How many output tuples does the optimiser estimate?",
   "options": [
-   "1000010",
+   "100000",
    "10000",
    "1000000",
    "500000"
@@ -6601,7 +6601,7 @@
    "1",
    "5",
    "10",
-   "11"
+   "9"
   ],
   "answer_index": 2,
   "explanation": "The group estimate follows the distinct values of the grouping column.",
@@ -6615,7 +6615,7 @@
   "question": "With 2000 tuples over 20 distinct values, how many groups does the estimate give?",
   "options": [
    "10",
-   "40",
+   "19",
    "2",
    "20"
   ],
@@ -6632,7 +6632,7 @@
   "options": [
    "14",
    "63",
-   "50",
+   "10",
    "7"
   ],
   "answer_index": 3,
@@ -6647,7 +6647,7 @@
   "question": "With 100 outer blocks and 20 buffers, how many passes over the 1000 inner blocks are made?",
   "options": [
    "6",
-   "12",
+   "2",
    "5",
    "3"
   ],
@@ -6727,8 +6727,8 @@
   "question": "A table occupies 1000 blocks. An index of height 3 returns 50 matching rows, each in its own block. Which access path is cheaper: the full scan of 1000 blocks or the index path?",
   "options": [
    "53",
+   "54",
    "50",
-   "106",
    "3"
   ],
   "answer_index": 0,
@@ -6838,7 +6838,7 @@
   "difficulty": "easy",
   "question": "With 10000 tuples and selectivity 0.001, what is the expected number of output tuples?",
   "options": [
-   "11",
+   "9",
    "10",
    "5",
    "1"
@@ -6873,7 +6873,7 @@
    "360",
    "372",
    "186",
-   "12"
+   "30"
   ],
   "answer_index": 1,
   "explanation": "Each outer block triggers a full scan of the inner relation.",
@@ -6985,7 +6985,7 @@
    "5000",
    "625000",
    "1250000",
-   "1250010"
+   "125000"
   ],
   "answer_index": 2,
   "explanation": "The estimate multiplies both cardinalities by the join selectivity.",
@@ -7143,7 +7143,7 @@
   "question": "A table occupies 500 blocks. An index of height 2 returns 100 matching rows, each in its own block. Which access path is cheaper: the full scan of 500 blocks or the index path?",
   "options": [
    "2",
-   "204",
+   "51",
    "100",
    "102"
   ],
@@ -7209,7 +7209,7 @@
    "2",
    "1",
    "4",
-   "12"
+   "3"
   ],
   "answer_index": 0,
   "explanation": "Each permutation of the transactions is a different serial order.",
@@ -7270,7 +7270,7 @@
   "difficulty": "easy",
   "question": "A schedule interleaves 2 transactions and is conflict equivalent to exactly one serial order. How many serial orders is it equivalent to?",
   "options": [
-   "11",
+   "10",
    "2",
    "1",
    "0"
@@ -7287,7 +7287,7 @@
   "question": "With 3 interleaved transactions and a single equivalent serial order, how many such orders exist?",
   "options": [
    "0",
-   "11",
+   "2",
    "3",
    "1"
   ],
@@ -7302,7 +7302,7 @@
   "difficulty": "easy",
   "question": "A transaction reads 2 data items and writes none. How many shared locks does it need if it locks every item it reads?",
   "options": [
-   "12",
+   "3",
    "2",
    "4",
    "1"
@@ -7320,7 +7320,7 @@
   "options": [
    "3",
    "2",
-   "13",
+   "1",
    "6"
   ],
   "answer_index": 0,
@@ -7337,7 +7337,7 @@
    "2",
    "1",
    "4",
-   "12"
+   "3"
   ],
   "answer_index": 0,
   "explanation": "Write ahead logging forces the log records before the commit.",
@@ -7352,7 +7352,7 @@
   "options": [
    "6",
    "3",
-   "13",
+   "1",
    "2"
   ],
   "answer_index": 1,
@@ -7465,7 +7465,7 @@
    "1",
    "4",
    "2",
-   "12"
+   "3"
   ],
   "answer_index": 2,
   "explanation": "Exclusive locks are held until the transaction commits.",
@@ -7480,7 +7480,7 @@
   "options": [
    "2",
    "6",
-   "13",
+   "1",
    "3"
   ],
   "answer_index": 3,
@@ -7528,7 +7528,7 @@
   "options": [
    "3",
    "1",
-   "11",
+   "10",
    "2"
   ],
   "answer_index": 1,
@@ -7543,7 +7543,7 @@
   "question": "With 4 transactions in a chain of 3 edges and no cycle, how many serial orders are conflict equivalent?",
   "options": [
    "1",
-   "11",
+   "3",
    "4",
    "2"
   ],
@@ -7638,7 +7638,7 @@
   "difficulty": "easy",
   "question": "With 5 non-overlapping transactions, how many distinct serial schedules exist?",
   "options": [
-   "130",
+   "12",
    "60",
    "120",
    "5"
@@ -7687,7 +7687,7 @@
   "question": "A schedule interleaves 4 transactions and is conflict equivalent to exactly one serial order. How many serial orders is it equivalent to?",
   "options": [
    "0",
-   "11",
+   "2",
    "4",
    "1"
   ],
@@ -7702,7 +7702,7 @@
   "difficulty": "easy",
   "question": "With 5 interleaved transactions and a single equivalent serial order, how many such orders exist?",
   "options": [
-   "11",
+   "2",
    "1",
    "0",
    "5"
@@ -7718,7 +7718,7 @@
   "difficulty": "easy",
   "question": "A transaction reads 4 data items and writes none. How many shared locks does it need if it locks every item it reads?",
   "options": [
-   "14",
+   "2",
    "4",
    "3",
    "8"
@@ -7735,7 +7735,7 @@
   "question": "With 5 items read and no writes, how many shared locks are taken?",
   "options": [
    "0",
-   "15",
+   "4",
    "5",
    "10"
   ],
@@ -7750,7 +7750,7 @@
   "difficulty": "easy",
   "question": "A log records 4 operations for a transaction before it commits. How many log records must be forced to disk before the commit record is written?",
   "options": [
-   "14",
+   "2",
    "8",
    "4",
    "3"
@@ -7769,7 +7769,7 @@
    "5",
    "10",
    "0",
-   "15"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "Write ahead logging forces the log records before the commit.",
@@ -7849,7 +7849,7 @@
    "5",
    "0",
    "10",
-   "15"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "Strict schedules cascade the rollback to every dependent transaction.",
@@ -7881,7 +7881,7 @@
    "8",
    "4",
    "3",
-   "14"
+   "2"
   ],
   "answer_index": 1,
   "explanation": "Exclusive locks are held until the transaction commits.",
@@ -7896,7 +7896,7 @@
   "options": [
    "0",
    "5",
-   "15",
+   "4",
    "10"
   ],
   "answer_index": 1,
@@ -7945,7 +7945,7 @@
    "1",
    "5",
    "2",
-   "11"
+   "4"
   ],
   "answer_index": 0,
   "explanation": "A chain fixes the relative order of every pair, leaving one serial order.",
@@ -7960,7 +7960,7 @@
   "options": [
    "6",
    "2",
-   "11",
+   "10",
    "1"
   ],
   "answer_index": 3,
