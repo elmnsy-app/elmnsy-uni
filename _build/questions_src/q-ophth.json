@@ -297,7 +297,7 @@
    "The drainage route explains why a blocked duct causes watering while a dry eye causes irritation",
    "The glands and ducts that produce and drain tears",
    "The lacrimal gland secretes tears that spread over the surface and drain through canaliculi into the nose",
-   "It is the only place where retinal nerve fibres are visible, which is why swelling there reflects pressure inside the head"
+   "It is the one place where retinal nerve fibres are visible, which is why swelling there does not reflect pressure inside the head"
   ],
   "answer_index": 3,
   "explanation": "The false statement describes Optic nerve head. Lacrimal apparatus is defined as the glands and ducts that produce and drain tears.",
@@ -376,7 +376,7 @@
   "options": [
    "The point where ganglion cell axons leave the eye",
    "The transparent gel filling the large cavity behind the lens",
-   "It is the only place where retinal nerve fibres are visible, which is why swelling there reflects pressure inside the head",
+   "It is the mainly place where retinal nerve fibres are visible, which is why swelling there reflects pressure inside the head",
    "Axons converge and pass through the scleral canal, carrying signals to the brain"
   ],
   "answer_index": 1,
@@ -393,7 +393,7 @@
    "The arrangement means a single nerve palsy produces a characteristic deviation, which is why the pattern localises the lesion",
    "Its clarity depends on the ordered arrangement of collagen, which is why scarring after injury scatters light permanently",
    "The balance between secretion and outflow sets the pressure, which is why an obstructed outflow raises it",
-   "It is the only place where retinal nerve fibres are visible, which is why swelling there reflects pressure inside the head"
+   "It is the one place where retinal nerve fibres are visible, which is why swelling there reflects pressure inside the head"
   ],
   "answer_index": 3,
   "explanation": "It is the only place where retinal nerve fibres are visible, which is why swelling there reflects pressure inside the head. Optic nerve head is defined as the point where ganglion cell axons leave the eye.",
@@ -872,7 +872,7 @@
   "options": [
    "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children",
    "The two focal lines cannot both be sharp at once, which is why the blur is directional",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window",
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works mainly during the developmental window",
    "The mechanism depends on lens elasticity, which is why the capacity declines as the lens stiffens"
   ],
   "answer_index": 3,
@@ -937,7 +937,7 @@
    "Reduced vision in an eye that is structurally normal",
    "Ciliary muscle contraction slackens the zonules so the lens becomes more convex",
    "Abnormal visual experience during development prevents normal maturation of the visual pathway",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window"
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works mainly during the developmental window"
   ],
   "answer_index": 1,
   "explanation": "The false statement describes Accommodation. Amblyopia is defined as reduced vision in an eye that is structurally normal.",
@@ -952,7 +952,7 @@
   "options": [
    "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children",
    "The mechanism depends on lens elasticity, which is why the capacity declines as the lens stiffens",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window",
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works within the developmental window",
    "The two focal lines cannot both be sharp at once, which is why the blur is directional"
   ],
   "answer_index": 2,
@@ -1033,7 +1033,7 @@
    "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children",
    "The mechanism depends on lens elasticity, which is why the capacity declines as the lens stiffens",
    "The two focal lines cannot both be sharp at once, which is why the blur is directional",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window"
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works mainly during the developmental window"
   ],
   "answer_index": 0,
   "explanation": "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children. Anisometropia is defined as a significant difference in refractive error between the two eyes.",
@@ -1112,7 +1112,7 @@
   "options": [
    "The two focal lines cannot both be sharp at once, which is why the blur is directional",
    "The mechanism depends on lens elasticity, which is why the capacity declines as the lens stiffens",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window",
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works mainly during the developmental window",
    "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children"
   ],
   "answer_index": 0,
@@ -1143,7 +1143,7 @@
   "question": "Which of the following illustrates Hypermetropia?",
   "options": [
    "One eye with poor vision despite a normal examination",
-   "Clear vision at distance only with effort",
+   "Clear vision at distance, with effort",
    "One eye needing a very different lens",
    "The eye focusing from far to near"
   ],
@@ -1193,7 +1193,7 @@
    "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children",
    "Young people compensate by accommodating, which is why the problem can remain hidden until the effort causes symptoms",
    "The mechanism depends on lens elasticity, which is why the capacity declines as the lens stiffens",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window"
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works mainly during the developmental window"
   ],
   "answer_index": 1,
   "explanation": "Young people compensate by accommodating, which is why the problem can remain hidden until the effort causes symptoms. Hypermetropia is defined as long-sightedness in which the resting eye must accommodate to see clearly.",
@@ -1272,7 +1272,7 @@
   "options": [
    "The irregularity rather than the power is the problem, which is why spectacle correction becomes inadequate",
    "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window",
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works mainly during the developmental window",
    "The mechanism depends on lens elasticity, which is why the capacity declines as the lens stiffens"
   ],
   "answer_index": 0,
@@ -1351,7 +1351,7 @@
   "question": "Which statement best explains the significance of Myopia?",
   "options": [
    "The mechanism depends on lens elasticity, which is why the capacity declines as the lens stiffens",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window",
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works mainly during the developmental window",
    "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children",
    "The eye is relatively long, which is why the condition progresses as the globe grows in childhood"
   ],
@@ -1432,7 +1432,7 @@
   "options": [
    "It is a change in the lens rather than in the eye length, which is why it appears in everyone at a similar age",
    "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window",
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works mainly during the developmental window",
    "The mechanism depends on lens elasticity, which is why the capacity declines as the lens stiffens"
   ],
   "answer_index": 0,
@@ -1512,7 +1512,7 @@
   "options": [
    "It changes the cornea permanently, which is why corneal thickness and stability are assessed before it is offered",
    "The mechanism depends on lens elasticity, which is why the capacity declines as the lens stiffens",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window",
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works mainly during the developmental window",
    "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children"
   ],
   "answer_index": 0,
@@ -1593,7 +1593,7 @@
    "The mechanism depends on lens elasticity, which is why the capacity declines as the lens stiffens",
    "It does not depend on the person answers, which is why it is used in children and in those unable to cooperate",
    "The suppression can cause permanent amblyopia in childhood, which is why the difference matters more in children",
-   "The eye is healthy but the brain has not learned to see with it, which is why treatment works only during the developmental window"
+   "The eye is healthy but the brain has not learned to see with it, which is why treatment works mainly during the developmental window"
   ],
   "answer_index": 1,
   "explanation": "It does not depend on the person answers, which is why it is used in children and in those unable to cooperate. Retinoscopy is defined as objective estimation of refractive error from the movement of light reflected from the retina.",
@@ -2216,7 +2216,7 @@
   "options": [
    "A wedge of fibrovascular tissue growing from the conjunctiva onto the cornea",
    "Conjunctival infection with watery discharge and follicles",
-   "Its growth crosses the limbus onto clear cornea, which is why it can distort vision rather than only redden the eye",
+   "Its growth crosses the limbus onto clear cornea, which is why it can distort vision rather than mainly redden the eye",
    "Degenerative change with exposure allows tissue to proliferate across the limbus"
   ],
   "answer_index": 1,
@@ -2232,7 +2232,7 @@
   "options": [
    "The discharge is thick and the eye is sticky on waking, which distinguishes it from the watery discharge of viral infection",
    "The itching is the feature that identifies an allergic cause, since infection rarely itches",
-   "Its growth crosses the limbus onto clear cornea, which is why it can distort vision rather than only redden the eye",
+   "Its growth crosses the limbus onto clear cornea, which is why it can distort vision rather than merely redden the eye",
    "It is a granuloma rather than an infection, which is why it is a firm painless lump rather than a tender one"
   ],
   "answer_index": 2,
@@ -4070,7 +4070,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Aphakia?",
   "options": [
-   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than only a visual problem",
+   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than mainly a visual problem",
    "The opacity blocks normal visual development, which is why it is treated as urgent in infancy",
    "The loss is of focusing power rather than of clarity, which is why vision can be restored with a strong lens or implant",
    "The capsule is left in place to hold the implant, which is why it can later opacify"
@@ -4153,7 +4153,7 @@
    "The capsule is left in place to hold the implant, which is why it can later opacify",
    "The opacity blocks normal visual development, which is why it is treated as urgent in infancy",
    "The loss is of focusing power rather than of clarity, which is why vision can be restored with a strong lens or implant",
-   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than only a visual problem"
+   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than mainly a visual problem"
   ],
   "answer_index": 0,
   "explanation": "The capsule is left in place to hold the implant, which is why it can later opacify. Cataract surgery is defined as removal of the opaque lens and replacement with an implant.",
@@ -4233,7 +4233,7 @@
    "The capsule is left in place to hold the implant, which is why it can later opacify",
    "The loss is of focusing power rather than of clarity, which is why vision can be restored with a strong lens or implant",
    "The opacity blocks normal visual development, which is why it is treated as urgent in infancy",
-   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than only a visual problem"
+   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than mainly a visual problem"
   ],
   "answer_index": 2,
   "explanation": "The opacity blocks normal visual development, which is why it is treated as urgent in infancy. Congenital cataract is defined as lens opacity present at or shortly after birth.",
@@ -4297,7 +4297,7 @@
    "Disturbed lens development from genetic or intrauterine causes leaves opaque lens fibres",
    "A swollen lens with a soft cortex from retained water",
    "Osmotic movement of water into the lens enlarges it and raises pressure within the capsule",
-   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than only a visual problem"
+   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than mainly a visual problem"
   ],
   "answer_index": 0,
   "explanation": "The false statement describes Congenital cataract. Intumescent cataract is defined as a swollen lens with a soft cortex from retained water.",
@@ -4312,7 +4312,7 @@
   "options": [
    "The capsule is left in place to hold the implant, which is why it can later opacify",
    "The loss is of focusing power rather than of clarity, which is why vision can be restored with a strong lens or implant",
-   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than only a visual problem",
+   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than merely a visual problem",
    "The opacity blocks normal visual development, which is why it is treated as urgent in infancy"
   ],
   "answer_index": 2,
@@ -4695,7 +4695,7 @@
   "question": "Which of the following statements about Senile cataract is INCORRECT?",
   "options": [
    "Opacity of the lens developing with age",
-   "The swelling can raise the pressure in the eye, which is why such a lens is a risk before surgery rather than only a visual problem",
+   "The lens shrinks and the anterior chamber deepens as the cataract matures",
    "Cumulative oxidative damage alters lens proteins so they aggregate and scatter light",
    "The lens has no blood supply and does not shed cells, which is why the damage accumulates irreversibly"
   ],
@@ -5336,7 +5336,7 @@
   "options": [
    "Loss of nerve fibres allows the remaining tissue to be displaced backward",
    "Enlargement of the central depression of the optic disc",
-   "The cupping reflects fibre loss rather than pressure alone, which is why the disc is examined for progression",
+   "The cupping reflects fibre loss rather than pressure by itself, which is why the disc is examined for progression",
    "Fluid passes through the meshwork into a canal and then into the venous system"
   ],
   "answer_index": 3,
@@ -5351,7 +5351,7 @@
   "question": "Which statement best explains the significance of Optic disc cupping?",
   "options": [
    "The rise in pressure is abrupt because outflow stops at once, which is why the presentation is painful and urgent",
-   "The cupping reflects fibre loss rather than pressure alone, which is why the disc is examined for progression",
+   "The cupping reflects fibre loss rather than pressure by itself, which is why the disc is examined for progression",
    "The body tends to scar the new channel closed, which is why long-term success depends on wound healing",
    "The pressure rises faster than the cornea can clear fluid, which is why the cornea becomes hazy and vision falls"
   ],
@@ -5495,7 +5495,7 @@
   "question": "Which of the following statements about Tonometry is INCORRECT?",
   "options": [
    "The resistance of the cornea to a known force indicates the pressure within the globe",
-   "Corneal thickness alters the reading, which is why the measurement is interpreted with the eye rather than alone",
+   "Corneal thickness alters the reading, which is why the measurement is interpreted with the eye rather than by itself",
    "Measurement of the pressure inside the eye",
    "Secretion by the ciliary body and drainage through the angle determine the steady state"
   ],
@@ -5513,7 +5513,7 @@
    "The body tends to scar the new channel closed, which is why long-term success depends on wound healing",
    "The pressure rises faster than the cornea can clear fluid, which is why the cornea becomes hazy and vision falls",
    "The rise in pressure is abrupt because outflow stops at once, which is why the presentation is painful and urgent",
-   "Corneal thickness alters the reading, which is why the measurement is interpreted with the eye rather than alone"
+   "Corneal thickness alters the reading, which is why the measurement is interpreted with the eye rather than by itself"
   ],
   "answer_index": 3,
   "explanation": "Corneal thickness alters the reading, which is why the measurement is interpreted with the eye rather than alone. Tonometry is defined as measurement of the pressure inside the eye.",
@@ -5670,7 +5670,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Age-related macular degeneration?",
   "options": [
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding",
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding",
    "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness",
    "The sequence from leakage to ischaemia explains why the disease has two distinct phases with different threats",
    "Peripheral vision is spared because the disease affects the macula, which is why navigation is possible despite severe disability"
@@ -5753,7 +5753,7 @@
    "Peripheral vision is spared because the disease affects the macula, which is why navigation is possible despite severe disability",
    "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness",
    "The sequence from leakage to ischaemia explains why the disease has two distinct phases with different threats",
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding"
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding"
   ],
   "answer_index": 1,
   "explanation": "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness. Central retinal artery occlusion is defined as interruption of the arterial supply to the inner retina.",
@@ -5817,7 +5817,7 @@
    "Raised venous pressure causes haemorrhage, oedema and impaired perfusion",
    "Obstruction of the venous drainage of the retina",
    "Retinal vascular damage from chronic hyperglycaemia",
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding"
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding"
   ],
   "answer_index": 2,
   "explanation": "The false statement describes Diabetic retinopathy. Central retinal vein occlusion is defined as obstruction of the venous drainage of the retina.",
@@ -5833,7 +5833,7 @@
    "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness",
    "Peripheral vision is spared because the disease affects the macula, which is why navigation is possible despite severe disability",
    "The sequence from leakage to ischaemia explains why the disease has two distinct phases with different threats",
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding"
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding"
   ],
   "answer_index": 3,
   "explanation": "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding. Central retinal vein occlusion is defined as obstruction of the venous drainage of the retina.",
@@ -5910,7 +5910,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Diabetic retinopathy is correct?",
   "options": [
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding",
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding",
    "The sequence from leakage to ischaemia explains why the disease has two distinct phases with different threats",
    "Peripheral vision is spared because the disease affects the macula, which is why navigation is possible despite severe disability",
    "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness"
@@ -5991,7 +5991,7 @@
   "question": "Which statement best explains the significance of Hypertensive retinopathy?",
   "options": [
    "The vessel changes are visible evidence of systemic disease, which is why the fundus is examined in hypertension",
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding",
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding",
    "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness",
    "Peripheral vision is spared because the disease affects the macula, which is why navigation is possible despite severe disability"
   ],
@@ -6071,7 +6071,7 @@
   "question": "Which of the following statements about the importance of Macular oedema is correct?",
   "options": [
    "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness",
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding",
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding",
    "The swelling distorts the retina rather than destroying it, which is why vision can improve when the fluid resolves",
    "Peripheral vision is spared because the disease affects the macula, which is why navigation is possible despite severe disability"
   ],
@@ -6153,7 +6153,7 @@
    "The separation deprives the outer retina of support, which is why the visual loss becomes permanent if it is not repaired",
    "Peripheral vision is spared because the disease affects the macula, which is why navigation is possible despite severe disability",
    "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness",
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding"
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding"
   ],
   "answer_index": 0,
   "explanation": "The separation deprives the outer retina of support, which is why the visual loss becomes permanent if it is not repaired. Retinal detachment is defined as separation of the neural retina from the pigment epithelium.",
@@ -6231,7 +6231,7 @@
   "question": "Which of the following statements about the importance of Retinitis pigmentosa is correct?",
   "options": [
    "The rods are affected first, which is why night blindness precedes the loss of central vision",
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding",
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding",
    "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness",
    "Peripheral vision is spared because the disease affects the macula, which is why navigation is possible despite severe disability"
   ],
@@ -6311,7 +6311,7 @@
   "question": "Which statement best explains the significance of Retinopathy of prematurity?",
   "options": [
    "The vessels grow where the retina was not yet vascularised, which is why the risk depends on how premature the infant is",
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding",
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding",
    "Peripheral vision is spared because the disease affects the macula, which is why navigation is possible despite severe disability",
    "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness"
   ],
@@ -6390,7 +6390,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Vitreous haemorrhage is correct?",
   "options": [
-   "The picture is of congestion rather than of ischaemia alone, which is why the fundus shows widespread bleeding",
+   "The picture is of congestion rather than of ischaemia by itself, which is why the fundus shows widespread bleeding",
    "Peripheral vision is spared because the disease affects the macula, which is why navigation is possible despite severe disability",
    "The loss is sudden and painless because the retina has no pain fibres, which is why the history is of instant blindness",
    "The loss is sudden and painless and obscures the view of the retina, which is why the source may be hidden until the blood clears"
@@ -7737,7 +7737,7 @@
    "A white pupillary reflex",
    "A light-coloured mass or opacity in the eye reflects light instead of the normal red reflex",
    "The brain suppresses the image from the misaligned eye to avoid confusion, and the pathway fails to develop",
-   "Its causes include a malignant tumour in childhood, which is why it is never dismissed as a photographic artefact"
+   "Its causes include a malignant tumour in childhood, which is why it is rarely dismissed as a photographic artefact"
   ],
   "answer_index": 2,
   "explanation": "The false statement describes Amblyopia from strabismus. Leukocoria is defined as a white pupillary reflex.",
@@ -7750,7 +7750,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Leukocoria?",
   "options": [
-   "Its causes include a malignant tumour in childhood, which is why it is never dismissed as a photographic artefact",
+   "Its causes include a malignant tumour in childhood, which is why it is not dismissed as a photographic artefact",
    "The extent depends on the substance rather than on the amount, which is why irrigation begins before any assessment",
    "A rust ring may remain after removal, which is why the surface is re-examined rather than assumed clean",
    "The suppression protects against double vision but costs vision, which is why alignment matters in childhood"
@@ -7894,7 +7894,7 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Orbital blowout fracture is INCORRECT?",
   "options": [
-   "Its causes include a malignant tumour in childhood, which is why it is never dismissed as a photographic artefact",
+   "The globe is displaced forward because the floor gives way and the contents herniate into the maxillary sinus",
    "The globe itself may be unharmed, which is why restricted eye movement follows an injury that looks trivial",
    "A fracture of the orbital floor with herniation of orbital contents",
    "A blow to the globe raises pressure that breaks the thinnest part of the floor and pushes tissue into the sinus"
@@ -7975,7 +7975,7 @@
   "question": "Which statement about Strabismus is NOT correct?",
   "options": [
    "Misalignment of the eyes so that the visual axes are not parallel",
-   "In children the deviated eye is suppressed, which is why the misalignment threatens vision rather than appearance alone",
+   "In children the deviated eye is suppressed, which is why the misalignment threatens vision rather than appearance by itself",
    "Perception of two images of a single object",
    "An imbalance of muscle action or of innervation deviates one eye from the target"
   ],
@@ -7993,7 +7993,7 @@
    "The suppression protects against double vision but costs vision, which is why alignment matters in childhood",
    "The extent depends on the substance rather than on the amount, which is why irrigation begins before any assessment",
    "A rust ring may remain after removal, which is why the surface is re-examined rather than assumed clean",
-   "In children the deviated eye is suppressed, which is why the misalignment threatens vision rather than appearance alone"
+   "In children the deviated eye is suppressed, which is why the misalignment threatens vision rather than appearance by itself"
   ],
   "answer_index": 3,
   "explanation": "In children the deviated eye is suppressed, which is why the misalignment threatens vision rather than appearance alone. Strabismus is defined as misalignment of the eyes so that the visual axes are not parallel.",

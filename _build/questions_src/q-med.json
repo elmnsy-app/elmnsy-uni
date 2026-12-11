@@ -41,7 +41,7 @@
    "Calcium deposits on the cusps over decades and narrows the orifice while the ventricle thickens",
    "Multiple atrial wavelets bombard the atrioventricular node, and the atria lose coordinated contraction",
    "Plaque rupture with thrombus formation reduces flow suddenly, and the extent of injury depends on how complete the occlusion is",
-   "The coronary flow falls only when the patient is asleep and the heart rate is lowest"
+   "The coronary flow falls mainly when the patient is asleep and the heart rate is lowest"
   ],
   "answer_index": 2,
   "explanation": "Plaque rupture with thrombus formation reduces flow suddenly, and the extent of injury depends on how complete the occlusion is. This mechanism underlies Acute coronary syndrome.",
@@ -55,7 +55,7 @@
   "question": "Which of the following statements about Acute coronary syndrome is INCORRECT?",
   "options": [
    "The spectrum of myocardial ischaemia caused by abrupt reduction of coronary flow",
-   "The pain of an acute coronary syndrome always settles within twenty minutes because the clot dissolves on its own",
+   "The pain of an acute coronary syndrome settles within twenty minutes because the clot dissolves on its own",
    "Sudden severe chest pain with sweating at rest",
    "Plaque rupture with thrombus reduces flow suddenly, and the injury depends on how complete the block is"
   ],
@@ -71,7 +71,7 @@
   "question": "Which statement best explains the significance of Acute coronary syndrome?",
   "options": [
    "The injured muscle heals within a week and the tracing returns to normal, so the diagnosis cannot be made later",
-   "The diagnosis is made by the resting tracing alone, which is abnormal in every case",
+   "The diagnosis is made by the resting tracing by itself, which is abnormal in every case",
    "Loss of atrial contraction allows blood to stagnate in the appendage, which is why clot can form there and embolise",
    "The same underlying event produces unstable angina or infarction depending on whether occlusion is partial, transient or complete"
   ],
@@ -230,7 +230,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Aortic stenosis?",
   "options": [
-   "The obstruction is well tolerated for life and never causes symptoms",
+   "The obstruction is well tolerated for life and rarely causes symptoms",
    "Loss of atrial contraction allows blood to stagnate in the appendage, which is why clot can form there and embolise",
    "The murmur becomes louder and longer as the stenosis becomes more severe, until the flow falls and the murmur softens again late",
    "The hypertrophy maintains output for years until the muscle cannot keep pace, which is why symptoms appear late and suddenly"
@@ -310,10 +310,10 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Atrial fibrillation is correct?",
   "options": [
-   "The rhythm always returns to sinus on its own, so anticoagulation is never needed",
+   "The rhythm usually returns to sinus on its own, so anticoagulation is rarely needed",
    "Loss of atrial contraction allows blood to stagnate in the appendage, which is why clot can form there and embolise",
    "The loss of atrial contraction reduces the filling of the ventricle at the end of diastole, which is why the stroke volume falls when the rhythm changes",
-   "The rate is the only thing that matters, so the rhythm itself is never treated"
+   "The rate is the mainly thing that matters, so the rhythm itself is rarely treated"
   ],
   "answer_index": 1,
   "explanation": "Loss of atrial contraction allows blood to stagnate in the appendage, which is why clot can form there and embolise. Atrial fibrillation is defined as an irregularly irregular rhythm arising from chaotic atrial activation.",
@@ -342,7 +342,7 @@
   "difficulty": "easy",
   "question": "Which of the following illustrates Diastolic dysfunction?",
   "options": [
-   "A thick ventricle that fills only at high pressure",
+   "A thick ventricle that needs a high filling pressure",
    "A dilated thin-walled ventricle that contracts weakly on the scan",
    "A third heart sound with a low blood pressure and cold peripheries",
    "A large quiet heart on the film with electrical alternans"
@@ -375,9 +375,9 @@
   "question": "Which of the following statements about Diastolic dysfunction is INCORRECT?",
   "options": [
    "Impaired relaxation and filling of the ventricle with preserved contraction",
-   "A thick ventricle that fills only at a high pressure, with a normal cavity size and a vigorous contraction that empties it almost fully",
+   "A thick ventricle that fills mainly at a high pressure, with a normal cavity size and a vigorous contraction that empties it almost fully",
    "A stiff thick wall resists filling, so pressure rises for any given volume",
-   "The ejection fraction is always reduced in diastolic dysfunction because contraction is impaired"
+   "The ejection fraction is reduced in diastolic dysfunction because contraction is impaired"
   ],
   "answer_index": 3,
   "explanation": "Contraction is preserved in diastolic dysfunction; the problem is filling, so the ejection fraction is typically normal.",
@@ -390,7 +390,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Diastolic dysfunction?",
   "options": [
-   "The ejection fraction is the only measure that matters, so a normal one excludes the diagnosis",
+   "The ejection fraction is the mainly measure that matters, so a normal one excludes the diagnosis",
    "The congestion clears once the blood pressure falls, so no diuretic is needed",
    "The ventricle dilates and the wall thins as the muscle fails, so the chamber holds more volume and empties a smaller fraction of it",
    "Symptoms appear despite normal pumping because congestion comes from high filling pressure rather than from low output"
@@ -406,7 +406,7 @@
   "difficulty": "easy",
   "question": "Which of the following is the best description of Essential hypertension?",
   "options": [
-   "A rise in pressure that is always caused by a narrow renal artery",
+   "A rise in pressure that is usually caused by a narrow renal artery",
    "Persistently raised arterial pressure without an identifiable secondary cause",
    "A pressure that falls below normal whenever the patient stands up",
    "A pressure that is high in the legs and normal in the arms, which is the pattern seen when the narrowing lies in the aortic arch"
@@ -423,9 +423,9 @@
   "question": "Which of the following is a classic example of Essential hypertension?",
   "options": [
    "A young woman with a pressure of 170/110 and a bruit over the flank",
-   "A pressure that rises only during a panic attack and is normal otherwise",
+   "A pressure that rises mainly during a panic attack and is normal otherwise",
    "Raised pressure found on routine examination",
-   "A pressure of 150/95 found only in the last month of pregnancy"
+   "A pressure of 150/95 found mainly in the last month of pregnancy"
   ],
   "answer_index": 2,
   "explanation": "Raised pressure found on routine examination is a classic example of Essential hypertension.",
@@ -439,9 +439,9 @@
   "question": "Which of the following mechanisms best accounts for Essential hypertension?",
   "options": [
    "Increased peripheral resistance with variable salt handling keeps pressure elevated over years",
-   "The kidney retains sodium only when the pressure falls below normal",
+   "The kidney retains sodium mainly when the pressure falls below normal",
    "The baroreceptors reset to a lower pressure and the heart slows down",
-   "A single gene defect explains the pressure in most patients, and the family history alone is enough to make the diagnosis in a young person"
+   "A single gene defect explains the pressure in most patients, and the family history by itself is enough to make the diagnosis in a young person"
   ],
   "answer_index": 0,
   "explanation": "Increased peripheral resistance with variable salt handling keeps pressure elevated over years. This mechanism underlies Essential hypertension.",
@@ -472,7 +472,7 @@
   "options": [
    "The pressure returns to normal once the patient relaxes, so no treatment is needed",
    "The risk depends on the reading taken on one day rather than on the average",
-   "Only the systolic figure matters, so the diastolic is ignored and the treatment is judged by one number taken in a busy clinic",
+   "mainly the systolic figure matters, so the diastolic is ignored and the treatment is judged by one number taken in a busy clinic",
    "It is silent until it damages target organs, which is why detection depends on measurement rather than on symptoms"
   ],
   "answer_index": 3,
@@ -551,7 +551,7 @@
   "question": "Which statement best explains the significance of Heart failure?",
   "options": [
    "The failure is a single event that settles, so the treatment can be stopped",
-   "The prognosis depends only on the age of the patient, so the same treatment is offered whatever the function of the ventricle happens to be",
+   "The prognosis depends mainly on the age of the patient, so the same treatment is offered whatever the function of the ventricle happens to be",
    "The salt and water retention is harmless because it protects the kidney",
    "The compensatory response sustains pressure at the cost of congestion, which is why the syndrome progresses once it begins"
   ],
@@ -632,7 +632,7 @@
   "options": [
    "The obstruction is harmless until the patient is over seventy",
    "The atrial pressure stays normal because the atrium dilates, which is why the pressure in the neck does not rise until very late",
-   "The only risk is infection, which is why antibiotics are the whole treatment",
+   "The mainly risk is infection, which is why antibiotics are the whole treatment",
    "The obstruction is to filling rather than to ejection, which is why the ventricle is small and the lungs congested"
   ],
   "answer_index": 3,
@@ -681,7 +681,7 @@
    "The fluid collects because the pressure inside the sac falls below zero",
    "The sac fills with air that cannot escape through the chest wall",
    "Fluid collects between the layers of the sac and raises the pressure surrounding the heart",
-   "The fluid always comes from an infection of the pericardium, which is why a sample is taken and antibiotics are started at once"
+   "The fluid usually comes from an infection of the pericardium, which is why a sample is taken and antibiotics are started at once"
   ],
   "answer_index": 2,
   "explanation": "Fluid collects between the layers of the sac and raises the pressure surrounding the heart. This mechanism underlies Pericardial effusion.",
@@ -711,7 +711,7 @@
   "question": "Which statement best explains the significance of Pericardial effusion?",
   "options": [
    "A slow accumulation is more dangerous than a rapid one, because the sac stretches and the pressure inside rises before any symptom appears",
-   "The pressure inside the sac never rises because the sac stretches easily",
+   "The pressure inside the sac rarely rises because the sac stretches easily",
    "The condition is harmless once the fluid has been seen on the film",
    "A rapid accumulation is dangerous at a small volume because the sac cannot stretch quickly, unlike a slow one"
   ],
@@ -792,7 +792,7 @@
   "options": [
    "The dilated chamber raises wall stress, which further impairs contraction and creates a self-sustaining decline",
    "The ejection fraction rises as the muscle fails, because the chamber dilates more than the stroke volume falls with each beat",
-   "The failure affects only the left side, so the right side is spared",
+   "The failure affects mainly the left side, so the right side is spared",
    "The prognosis is unrelated to how weak the muscle has become"
   ],
   "answer_index": 0,
@@ -871,7 +871,7 @@
   "question": "Which statement best explains the significance of Bronchial asthma?",
   "options": [
    "The airway stays wide and holds secretions, which keeps the infection going for weeks",
-   "The obstruction never changes once it appears, which is what confirms the diagnosis",
+   "The obstruction rarely changes once it appears, which is what confirms the diagnosis",
    "The site of acquisition predicts the likely organisms, which is why it changes the approach to a new infection",
    "The variability is the diagnostic feature, since obstruction comes and goes rather than being fixed"
   ],
@@ -902,7 +902,7 @@
   "difficulty": "easy",
   "question": "Which of the following illustrates Bronchiectasis?",
   "options": [
-   "Breathlessness that appears only during exercise",
+   "Breathlessness that appears mainly during exercise",
    "Chronic cough with copious purulent sputum",
    "Fever with productive cough and a shadow on the film",
    "A dry night cough with a normal chest film"
@@ -950,7 +950,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Bronchiectasis is correct?",
   "options": [
-   "The amount of sputum falls when the patient is treated, which is the only sign worth following",
+   "The amount of sputum falls when the patient is treated, which is the mainly sign worth following",
    "The site of acquisition predicts the likely organisms, which is why it changes the approach to a new infection",
    "A dilated airway clears secretions poorly, which invites further infection and closes a self-perpetuating cycle",
    "The breathlessness is worst in the morning and improves by noon, which is the typical pattern"
@@ -966,10 +966,10 @@
   "difficulty": "easy",
   "question": "Which of the following is the best description of Chronic obstructive pulmonary disease?",
   "options": [
-   "The airway narrows only when the patient is exposed to cold air, exercise or tobacco smoke",
+   "The airway narrows mainly when the patient is exposed to cold air, exercise or tobacco smoke",
    "Infection of the lung acquired outside hospital with fever, cough and consolidation on the film",
    "Persistent airflow obstruction from emphysema and chronic bronchitis, usually related to smoking",
-   "Widening of the bronchi that never returns to its normal size after infection"
+   "Widening of the bronchi that rarely returns to its normal size after infection"
   ],
   "answer_index": 2,
   "explanation": "Chronic obstructive pulmonary disease is defined as persistent airflow obstruction from emphysema and chronic bronchitis, usually related to smoking.",
@@ -1113,7 +1113,7 @@
    "The way the obstruction varies is what identifies the condition rather than the scan",
    "The site of acquisition predicts the likely organisms, which is why it changes the approach to a new infection",
    "The fever settles within a day, which is why the antibiotic is stopped early in most patients",
-   "The chest film is normal in every case, which is why it is never repeated during the illness"
+   "The chest film is normal in every case, which is why it is rarely repeated during the illness"
   ],
   "answer_index": 1,
   "explanation": "The site of acquisition predicts the likely organisms, which is why it changes the approach to a new infection. Community-acquired pneumonia is defined as infection of the lung acquired outside hospital with fever, cough and consolidation.",
@@ -1191,7 +1191,7 @@
   "question": "Which statement best explains the significance of Interstitial lung disease?",
   "options": [
    "The obstruction is fixed, which is what separates it from a variable one",
-   "The transfer of gas is normal, which is why the diagnosis rests on the scan alone",
+   "The transfer of gas is normal, which is why the diagnosis rests on the scan by itself",
    "The lung volumes rise because the air is trapped, which is the pattern to expect",
    "The lung becomes stiff and small rather than obstructed, which is why volumes fall and transfer of gas is impaired"
   ],
@@ -1270,8 +1270,8 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Obstructive sleep apnoea is correct?",
   "options": [
-   "The oxygen level is low all night, which is the only measure that matters when treatment is judged",
-   "The arousals fragment sleep, so the daytime sleepiness comes from disturbed sleep rather than from low oxygen alone",
+   "The oxygen level is low all night, which is the mainly measure that matters when treatment is judged",
+   "The arousals fragment sleep, so the daytime sleepiness comes from disturbed sleep rather than from the low oxygen level by itself",
    "The snoring is the risk that is treated, since the sleep itself is undisturbed and restful",
    "The obstruction is fixed, which separates it from a reversible one, whatever the history suggests"
   ],
@@ -1352,8 +1352,8 @@
   "options": [
    "The obstruction changes from hour to hour, which is the feature to look for in the history and the diary",
    "Whether the fluid is protein-rich separates an inflammatory cause from a pressure cause, which directs the next step",
-   "The amount of fluid alone decides the cause, which is why it is measured every day on the ward round",
-   "The fluid always clears with antibiotics, which is why no sample is taken from the pleural space"
+   "The amount of fluid by itself decides the cause, which is why it is measured every day on the ward round",
+   "The fluid usually clears with antibiotics, which is why no sample is taken from the pleural space"
   ],
   "answer_index": 1,
   "explanation": "Whether the fluid is protein-rich separates an inflammatory cause from a pressure cause, which directs the next step. Pleural effusion is defined as accumulation of fluid in the pleural space.",
@@ -1432,7 +1432,7 @@
   "options": [
    "The lung re-expands on its own within hours, which is why observation is enough and no drain is ever needed",
    "The way the obstruction varies from hour to hour is what identifies the condition rather than the chest film",
-   "The pain settles with a strong painkiller, which is the only treatment that is needed at any stage of the illness",
+   "The pain settles with a strong painkiller, which is the mainly treatment that is needed at any stage of the illness",
    "A one-way leak raises pressure and collapses the circulation, which is why a tension pneumothorax is a mechanical emergency"
   ],
   "answer_index": 3,
@@ -1542,7 +1542,7 @@
   "difficulty": "easy",
   "question": "Which of the following is the best example of Type II respiratory failure?",
   "options": [
-   "Breathlessness that appears only during exercise and settles at rest within minutes",
+   "Breathlessness that appears mainly during exercise and settles at rest within minutes",
    "Progressive breathlessness in a long-term smoker with a daily cough and sputum every day",
    "Drowsiness with a raised carbon dioxide level in a tired person with respiratory disease",
    "A cough with a cupful of pus-like sputum each morning"
@@ -1575,7 +1575,7 @@
   "question": "Which statement about Type II respiratory failure is NOT correct?",
   "options": [
    "Failure of ventilation with retention of carbon dioxide as well as low oxygen",
-   "High-flow oxygen is safe in type II respiratory failure because the carbon dioxide always falls",
+   "High-flow oxygen is safe in type II respiratory failure because the carbon dioxide falls",
    "Drowsiness with a raised carbon dioxide level in a tired person with respiratory disease",
    "Inadequate alveolar ventilation from pump or airway failure prevents clearance of carbon dioxide"
   ],
@@ -1590,7 +1590,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Type II respiratory failure is correct?",
   "options": [
-   "Oxygen alone can worsen it in some cases because the drive to breathe depends on low oxygen, which is why the distinction from type I matters",
+   "Oxygen given by itself can worsen it in some cases because the drive to breathe depends on low oxygen, which is why the distinction from type I matters",
    "High-flow oxygen is safe in every patient, which is why the distinction does not change practice",
    "The carbon dioxide falls when oxygen is given, which is why it is used freely in every case",
    "The obstruction changes from hour to hour, which is the feature to look for in the history"
@@ -1654,7 +1654,7 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Achalasia is INCORRECT?",
   "options": [
-   "Achalasia causes difficulty with liquids alone while solid food passes normally",
+   "Achalasia causes difficulty with liquids while solid food passes normally",
    "Failure of the lower oesophageal sphincter to relax with absent peristalsis",
    "A dilated oesophagus tapering smoothly at the junction",
    "Loss of inhibitory ganglion cells prevents relaxation of the sphincter, so the column of food cannot pass"
@@ -1769,7 +1769,7 @@
    "Accumulation of fluid within the peritoneal cavity",
    "Outpouchings of the colonic wall through its muscular layer",
    "An infection of the small bowel with vomiting and loose stools after bad food",
-   "The muscle ring at the lower end of the gullet never opens while the body stops squeezing"
+   "The muscle ring at the lower end of the gullet rarely opens while the body stops squeezing"
   ],
   "answer_index": 0,
   "explanation": "Ascites is defined as accumulation of fluid within the peritoneal cavity.",
@@ -1880,7 +1880,7 @@
   "options": [
    "Raised intraluminal pressure pushes mucosa through weak points where vessels pierce the muscle",
    "Toxins from contaminated food injure the lining so water pours into the bowel lumen and is lost",
-   "The inhibitory nerve cells are destroyed, so the ring never opens for the bolus of swallowed food",
+   "The inhibitory nerve cells are destroyed, so the ring rarely opens for the bolus of swallowed food",
    "A high portal pressure with a low albumin pushes fluid out into the abdominal cavity"
   ],
   "answer_index": 0,
@@ -1977,7 +1977,7 @@
    "Difficulty in swallowing",
    "Food sticking behind the breastbone",
    "Obstruction or disordered motility prevents the bolus from passing from pharynx to stomach",
-   "Difficulty with solids alone points to a motility disorder rather than a narrowing"
+   "Difficulty with solids by itself points to a motility disorder rather than a narrowing"
   ],
   "answer_index": 3,
   "explanation": "Solids alone point to a mechanical narrowing; a motility disorder usually affects solids and liquids together from the start.",
@@ -1990,7 +1990,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Dysphagia?",
   "options": [
-   "Difficulty with solids alone suggests a mechanical narrowing, while difficulty with both suggests a motility disorder",
+   "Difficulty with solids by itself suggests a mechanical narrowing, while difficulty with both suggests a motility disorder",
    "The same fluid can follow liver disease, cancer or heart failure, so its protein is measured",
    "Secretory and inflammatory diarrhoea are separated by the character of the stool",
    "Nothing solid narrows the gullet, yet it dilates because the sphincter will not open"
@@ -2070,7 +2070,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Gastro-oesophageal reflux disease is correct?",
   "options": [
-   "Symptoms do not always mean damage and damage can exist without symptoms, so the two are assessed separately",
+   "Symptoms do not mean damage and damage can exist without symptoms, so the two are assessed separately",
    "Whether the stool is watery or bloody depends on how the diarrhoea arose",
    "Ascites may arise from a scarred liver, a malignant growth or a weak heart",
    "The gullet dilates above a sphincter that fails to open, with no growth present"
@@ -2137,7 +2137,7 @@
    "Chronic immune-mediated inflammation of the bowel",
    "Chronic bloody diarrhoea in a young adult",
    "Dysregulated mucosal immunity produces persistent inflammation with relapses and remissions",
-   "Crohn disease affects only the mucosa and never the full thickness of the bowel wall"
+   "Crohn disease affects the mucosa and spares the full thickness of the bowel wall"
   ],
   "answer_index": 3,
   "explanation": "Crohn disease is transmural and can affect any part of the gut, which is why fistulas and strictures occur.",
@@ -2295,7 +2295,7 @@
   "question": "Which of the following statements about Malabsorption is INCORRECT?",
   "options": [
    "Defective absorption of nutrients from the small bowel",
-   "Malabsorption is confirmed by the stool weight alone, since the fat content does not change",
+   "Malabsorption is confirmed by the stool weight by itself, since the fat content does not change",
    "Weight loss with fatty stools and anaemia",
    "Damage to the absorptive surface, enzyme deficiency or bile salt loss prevents uptake of nutrients"
   ],
@@ -2329,7 +2329,7 @@
    "Accumulation of fluid within the peritoneal cavity",
    "A mucosal defect of stomach or duodenum extending through the muscular layer",
    "Bacterial or viral infection of the bowel causing vomiting and loose stools",
-   "Loss of peristalsis together with a sphincter that never relaxes"
+   "Loss of peristalsis together with a sphincter that rarely relaxes"
   ],
   "answer_index": 1,
   "explanation": "Peptic ulcer disease is defined as a mucosal defect of stomach or duodenum extending through the muscular layer.",
@@ -2422,7 +2422,7 @@
   "difficulty": "easy",
   "question": "Which of the following is the best example of Acute viral hepatitis?",
   "options": [
-   "Jaundice that appears only after many years of heavy drinking",
+   "Jaundice that appears mainly after many years of heavy drinking",
    "Jaundice with tender hepatomegaly after a flu-like illness",
    "Deep jaundice with a palpable gall bladder and no fever",
    "Persistently abnormal liver tests with no complaints"
@@ -2470,7 +2470,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Acute viral hepatitis?",
   "options": [
-   "The infection always becomes chronic, which is why every patient needs lifelong surveillance",
+   "The infection usually becomes chronic, which is why every patient needs lifelong surveillance",
    "Much of the damage is immune-mediated rather than direct, which is why the illness can worsen as immunity responds",
    "The illness is treated with antibiotics, which is why the choice of drug decides the outcome",
    "It is often asymptomatic while scarring progresses, which is why surveillance rather than symptoms detects it"
@@ -2535,7 +2535,7 @@
   "question": "Which statement about Autoimmune hepatitis is NOT correct?",
   "options": [
    "Chronic hepatitis produced by the immune system attacking hepatocytes",
-   "Autoimmune hepatitis never responds to immune suppression, which is why the diagnosis changes nothing",
+   "Autoimmune hepatitis does not respond to immune suppression, which is why the diagnosis changes nothing",
    "Chronic hepatitis with raised immunoglobulins and autoantibodies",
    "Loss of tolerance generates T cell and antibody responses against liver antigens"
   ],
@@ -2550,7 +2550,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Autoimmune hepatitis is correct?",
   "options": [
-   "It is diagnosed only when the virus is found in the blood, which is why serology is repeated every year",
+   "It is diagnosed mainly when the virus is found in the blood, which is why serology is repeated every year",
    "It runs in families with a single gene defect, which is why siblings are screened at birth",
    "It is often asymptomatic while scarring progresses, which is why surveillance rather than symptoms detects it",
    "It responds to immune suppression, which is why recognising it changes management entirely"
@@ -2616,7 +2616,7 @@
   "options": [
    "Bile is formed in reduced amount or cannot flow out of the liver",
    "Pale stools and itching with dark urine",
-   "Cholestasis raises the bilirubin alone and leaves the alkaline phosphatase normal",
+   "Cholestasis raises the bilirubin and leaves the alkaline phosphatase normal",
    "Obstruction at any level from hepatocyte to duct prevents bile reaching the bowel, so its components accumulate in blood"
   ],
   "answer_index": 2,
@@ -2630,8 +2630,8 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Cholestasis?",
   "options": [
-   "The obstruction always resolves without treatment, which is why imaging can be delayed",
-   "Only the alkaline phosphatase changes, which is why the other liver tests need not be sent",
+   "The obstruction usually resolves without treatment, which is why imaging can be delayed",
+   "mainly the alkaline phosphatase changes, which is why the other liver tests need not be sent",
    "The retained substances cause itching and pale stools, which are the clinical signature of the biliary problem",
    "It is often asymptomatic while scarring progresses, which is why surveillance rather than symptoms detects it"
   ],
@@ -2696,7 +2696,7 @@
   "options": [
    "Persistent hepatic inflammation continuing beyond the acute phase",
    "Persistently abnormal liver tests with no complaints",
-   "Chronic hepatitis always causes pain in the right upper abdomen in its early stage",
+   "Chronic hepatitis causes pain in the right upper abdomen in its early stage",
    "The agent is not cleared, so inflammation continues and fibrosis accumulates silently"
   ],
   "answer_index": 2,
@@ -2710,8 +2710,8 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Chronic hepatitis is correct?",
   "options": [
-   "The inflammation always causes pain, which is why patients present early",
-   "It resolves once the virus is cleared from the blood, so treatment is never needed",
+   "The inflammation usually causes pain, which is why patients present early",
+   "It resolves once the virus is cleared from the blood, so treatment is rarely needed",
    "The disease is harmless until the liver fails, so no monitoring is required",
    "It is often asymptomatic while scarring progresses, which is why surveillance rather than symptoms detects it"
   ],
@@ -2791,8 +2791,8 @@
   "question": "Which statement best explains the significance of Drug-induced liver injury?",
   "options": [
    "The pattern of injury rather than the drug name is what suggests the diagnosis, since one drug can injure the liver in several ways",
-   "The injury always appears within the first hour of the first dose",
-   "The injury settles only after the drug has been stopped for a year, which is why the liver is biopsied twice",
+   "The injury usually appears within the first hour of the first dose",
+   "The injury settles mainly after the drug has been stopped for a year, which is why the liver is biopsied twice",
    "The drug can be continued once the enzymes rise, because the rise is expected"
   ],
   "answer_index": 0,
@@ -2870,7 +2870,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Fatty liver disease is correct?",
   "options": [
-   "The fat is painful, which is why the diagnosis is usually made on symptoms alone",
+   "The fat is painful, which is why the diagnosis is usually made on symptoms by itself",
    "The fat itself is silent, but the inflammation it triggers can progress to fibrosis without any change in symptoms",
    "It resolves completely once the patient loses weight, so follow-up is not needed",
    "It is treated with steroids, which is why the biopsy decides the dose"
@@ -2951,9 +2951,9 @@
   "question": "Which statement best explains the significance of Hepatic encephalopathy?",
   "options": [
    "It is reversible when the precipitant is corrected, which is why it is distinguished from structural brain disease",
-   "It always leaves permanent damage, which is why the patient is not reassessed after treatment",
-   "It is treated by lowering the protein in the diet for life, which is why diet alone is enough",
-   "It is diagnosed by the ammonia level alone, which is why no other cause is looked for"
+   "It usually leaves permanent damage, which is why the patient is not reassessed after treatment",
+   "It is treated by lowering the protein in the diet for life, which is why diet by itself is enough",
+   "It is diagnosed by the ammonia level by itself, which is why no other cause is looked for"
   ],
   "answer_index": 0,
   "explanation": "It is reversible when the precipitant is corrected, which is why it is distinguished from structural brain disease. Hepatic encephalopathy is defined as disturbance of brain function arising from liver failure or shunting.",
@@ -3030,9 +3030,9 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Hepatocellular carcinoma is correct?",
   "options": [
-   "It is curable with chemotherapy alone, which is why surgery is not offered",
+   "It is curable with chemotherapy by itself, which is why surgery is not offered",
    "It grows slowly enough that surveillance can start once symptoms appear",
-   "It always raises the alpha-fetoprotein, which is why imaging is not needed",
+   "It usually raises the alpha-fetoprotein, which is why imaging is not needed",
    "It usually arises in an already diseased liver, which is why surveillance is directed at those with cirrhosis"
   ],
   "answer_index": 3,
@@ -3095,7 +3095,7 @@
   "question": "Which of the following statements about Jaundice is INCORRECT?",
   "options": [
    "Yellow discolouration of skin and eyes from raised bilirubin",
-   "The bilirubin level alone separates a prehepatic from an obstructive cause",
+   "The bilirubin level by itself separates a prehepatic from an obstructive cause",
    "Yellow eyes with dark urine",
    "Bilirubin accumulates when production rises, uptake or conjugation fails, or excretion is obstructed"
   ],
@@ -3110,8 +3110,8 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Jaundice?",
   "options": [
-   "The level alone decides the cause, which is why imaging is never needed",
-   "The bilirubin always falls within a week, which is why the patient can be sent home",
+   "The level by itself decides the cause, which is why imaging is rarely needed",
+   "The bilirubin usually falls within a week, which is why the patient can be sent home",
    "The pattern of bilirubin and enzymes separates the prehepatic, hepatic and obstructive causes before any imaging",
    "It is treated with a low-fat diet, which is why the cause is not investigated"
   ],
@@ -3177,7 +3177,7 @@
    "Infection of ascitic fluid without an obvious surgical source",
    "Fever and abdominal discomfort in a person with ascites",
    "Bacteria cross the gut wall into fluid that has poor defensive activity",
-   "Spontaneous bacterial peritonitis always causes a high fever, so a normal temperature excludes it"
+   "Spontaneous bacterial peritonitis causes a high fever, so a normal temperature excludes it"
   ],
   "answer_index": 3,
   "explanation": "It can present with only a deterioration in the general state, which is why the fluid is sampled whenever a patient with ascites declines.",
@@ -3191,8 +3191,8 @@
   "question": "Which of the following statements about the importance of Spontaneous bacterial peritonitis is correct?",
   "options": [
    "It settles without antibiotics once the ascites is drained, which is why a sample is not needed",
-   "It always causes shivering and a high fever, which is why a normal temperature excludes it",
-   "It can present with only deterioration of the general state, which is why fluid is sampled whenever a person with ascites declines",
+   "It usually causes shivering and a high fever, which is why a normal temperature excludes it",
+   "It can present with nothing more than deterioration of the general state, which is why fluid is sampled whenever a person with ascites declines",
    "It is diagnosed by the white cell count in the blood, which is why the fluid is not tapped"
   ],
   "answer_index": 2,
@@ -3511,7 +3511,7 @@
   "question": "Which of the following statements about the importance of Metabolic acidosis is correct?",
   "options": [
    "Infection of solid kidney tissue explains the systemic upset",
-   "Cardiac effect, not the figure alone, decides how urgent the problem is",
+   "Cardiac effect, not the figure by itself, decides how urgent the problem is",
    "The respiratory response lowers carbon dioxide to compensate, which is why breathing deepens before any other sign appears",
    "Where the fault lies decides the treatment, so the cause is sorted first"
   ],
@@ -3656,7 +3656,7 @@
   "options": [
    "Reduced urine output relative to fluid intake over the previous twenty-four hours",
    "Very little urine passed over a day, far below the volume of fluid taken in over the same day",
-   "A urine output below 400 ml a day always means the kidney itself has been damaged",
+   "A urine output below 400 ml a day means the kidney itself has been damaged",
    "Low filtration or obstructed outflow means little urine reaches the bladder"
   ],
   "answer_index": 2,
@@ -3734,7 +3734,7 @@
   "difficulty": "medium",
   "question": "Which of the following statements about Proteinuria is INCORRECT?",
   "options": [
-   "Protein in the urine is only significant when the dipstick is positive, because the quantity does not matter",
+   "Protein in the urine is significant when the dipstick is positive, because the quantity does not matter",
    "Excretion of abnormal amounts of protein in urine",
    "Frothy urine with heavy protein loss",
    "Damage to the glomerular barrier allows protein to pass into the filtrate"
@@ -3753,7 +3753,7 @@
    "Where the fault lies decides the treatment, so the cause is sorted first",
    "Infection of solid kidney tissue explains the systemic upset",
    "Its selectivity indicates the type of glomerular injury, which is why the pattern of proteins is examined",
-   "Cardiac effect, not the figure alone, decides how urgent the problem is"
+   "Cardiac effect, not the figure by itself, decides how urgent the problem is"
   ],
   "answer_index": 2,
   "explanation": "Its selectivity indicates the type of glomerular injury, which is why the pattern of proteins is examined. Proteinuria is defined as excretion of abnormal amounts of protein in urine.",
@@ -3990,7 +3990,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Uraemia is correct?",
   "options": [
-   "Cardiac effect, not the figure alone, decides how urgent the problem is",
+   "Cardiac effect, not the figure by itself, decides how urgent the problem is",
    "Where the fault lies decides the treatment, so the cause is sorted first",
    "Infection of solid kidney tissue explains the systemic upset",
    "The features are systemic rather than renal, which is why advanced kidney disease can present with itching, nausea or confusion"
@@ -4150,7 +4150,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Diabetes mellitus is correct?",
   "options": [
-   "Ketones, not glucose itself, produce the acidosis, which is why the breath smells of acetone and the bicarbonate falls while the glucose may be only moderately raised",
+   "Ketones, not glucose itself, produce the acidosis, which is why the breath smells of acetone and the bicarbonate falls while the glucose may be mainly moderately raised",
    "The complications arise from sustained exposure of vessels and nerves to glucose rather than from any single high reading",
    "Dilute urine in the face of a high plasma osmolality is the clue",
    "Vague features across gut, kidney and brain make it easy to miss"
@@ -4217,7 +4217,7 @@
    "A metabolic emergency of severe insulin lack with ketone accumulation",
    "Fruity breath with sighing deep breaths in a diabetic",
    "Without insulin, fat is broken down rapidly and ketones accumulate while glucose cannot enter cells",
-   "The potassium in diabetic ketoacidosis is always low, so potassium is never given"
+   "The potassium in diabetic ketoacidosis is low, so potassium is not given"
   ],
   "answer_index": 3,
   "explanation": "The measured potassium may be normal or high while the total body store is low, so potassium is replaced once insulin is started.",
@@ -4310,7 +4310,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Hypercalcaemia is correct?",
   "options": [
-   "The acid comes from ketone bodies rather than from sugar, which is why the breath smells of acetone and the bicarbonate is low while the glucose may be only moderately raised",
+   "The acid comes from ketone bodies rather than from sugar, which is why the breath smells of acetone and the bicarbonate is low while the glucose may be mainly moderately raised",
    "A high plasma osmolality with urine that stays dilute points to the diagnosis",
    "The features are vague and affect gut, kidney, brain and bone together, which is why it is described as stones, bones and groans",
    "Long exposure of small vessels and nerves to glucose drives the complications"
@@ -4614,7 +4614,7 @@
   "difficulty": "medium",
   "question": "Which statement about Metabolic syndrome is NOT correct?",
   "options": [
-   "Metabolic syndrome is defined by a single measurement of fasting glucose alone",
+   "Metabolic syndrome is defined by a single fasting glucose measurement by itself",
    "A cluster of central obesity, disturbed glucose, raised pressure and abnormal lipids",
    "Central obesity with raised pressure and abnormal glucose",
    "Insulin resistance in fat and muscle links the components, and each worsens the others"
@@ -4776,7 +4776,7 @@
   "options": [
    "A benign tumour of the anterior pituitary that may secrete hormone or compress surrounding tissue",
    "Loss of peripheral vision with hormone excess",
-   "A pituitary adenoma raises prolactin only when it is a prolactinoma, so pressure on the stalk never does",
+   "A pituitary adenoma raises prolactin when it is a prolactinoma, so pressure on the stalk does not",
    "Clonal expansion of one cell type produces excess hormone or presses on the optic pathway"
   ],
   "answer_index": 2,
@@ -4953,7 +4953,7 @@
    "The symptoms come from marrow failure rather than from the cells themselves, which is why infection and bleeding bring the person to care",
    "The involvement of all three lines points to the marrow rather than to the blood",
    "A fall in all three lines means the fault is in the marrow",
-   "The marrow can compensate for a considerable loss, so anaemia appears only when destruction outpaces production"
+   "The marrow can compensate for a considerable loss, so anaemia appears once destruction outpaces production"
   ],
   "answer_index": 3,
   "explanation": "The marrow can compensate for a considerable loss, so anaemia appears only when destruction outpaces production. Haemolytic anaemia is defined as anaemia from premature destruction of red cells.",
@@ -5112,7 +5112,7 @@
   "options": [
    "The symptoms come from marrow failure rather than from the cells themselves, which is why infection and bleeding bring the person to care",
    "When every line drops, the marrow is the site of the problem",
-   "The marrow can compensate for a considerable loss, so anaemia appears only when it is exhausted",
+   "The marrow can compensate for a considerable loss, so anaemia appears mainly when it is exhausted",
    "Compensation hides the loss until the marrow gives out"
   ],
   "answer_index": 0,
@@ -5366,7 +5366,7 @@
   "difficulty": "easy",
   "question": "Which statement correctly defines Sickle cell disease?",
   "options": [
-   "Too few platelets in the blood, so that bruising appears without any injury at all",
+   "Too few platelets in the blood, so that bruising appears without any injury",
    "Low platelets leaving bruises and bleeding from the gums, the nose and the gut",
    "A haemoglobin disorder in which deoxygenated cells deform and occlude vessels",
    "A shortened red cell lifespan as the cause of the anaemia, with jaundice and dark urine"
@@ -5511,7 +5511,7 @@
   "question": "Which statement best explains the significance of Thalassaemia?",
   "options": [
    "The imbalance rather than the shortage of haemoglobin is what injures the cell, which is why the anaemia is disproportionate",
-   "The marrow can compensate for a considerable loss, so anaemia appears only when destruction outpaces production",
+   "The marrow can compensate for a considerable loss, so anaemia appears mainly when destruction outpaces production",
    "The involvement of all three lines points to the marrow rather than to a single cell line problem",
    "In an adult it indicates blood loss until proved otherwise, which is why the cause rather than the anaemia is the priority"
   ],
@@ -5591,7 +5591,7 @@
   "question": "Which of the following statements about the importance of Thrombocytopenia is correct?",
   "options": [
    "Failing marrow brings infection and bleeding before any mass",
-   "Spontaneous bleeding appears only when the fall is substantial, which is why bruising rather than bleeding is the earlier sign",
+   "Spontaneous bleeding appears when the fall is substantial, which is why bruising rather than bleeding is the earlier sign",
    "The behaviour ranges from indolent to aggressive, which is why the type is classified",
    "The type matters because behaviour varies from slow to aggressive"
   ],
@@ -5672,7 +5672,7 @@
   "options": [
    "Widespread muscular pain with unrefreshing sleep and normal joints, and no sign of inflammation anywhere",
    "The process begins where ligament meets bone, which is why the stiffness is in the spine rather than in the small joints",
-   "It is a disease of the whole joint rather than of cartilage alone, which is why bone and synovium also change",
+   "It is a disease of the whole joint rather than of cartilage by itself, which is why bone and synovium also change",
    "An arthritis provoked by urate crystals deposited in and around the joint, with a red hot swollen first toe"
   ],
   "answer_index": 1,
@@ -5751,7 +5751,7 @@
   "question": "Which of the following statements about the importance of Fibromyalgia is correct?",
   "options": [
    "The process begins where ligament meets bone, which is why the spine stiffens",
-   "It is a disease of the whole joint rather than of cartilage alone, which is why bone and synovium also change",
+   "It is a disease of the whole joint rather than of cartilage by itself, which is why bone and synovium also change",
    "Starting at the enthesis explains the spinal stiffening",
    "The examination is normal because the abnormality is in processing rather than in tissue, which is why it is not a diagnosis of exclusion by imaging"
   ],
@@ -5830,7 +5830,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Gout?",
   "options": [
-   "It is a disease of the whole joint rather than of cartilage alone, which is why bone and synovium also change",
+   "It is a disease of the whole joint rather than of cartilage by itself, which is why bone and synovium also change",
    "Wear of the cartilage with new bone at the joint margins",
    "The attack is caused by the crystals rather than by the urate level at that moment, which is why the level can appear normal during an attack",
    "Loss of articular cartilage with sclerosis and osteophytes"
@@ -5912,7 +5912,7 @@
   "options": [
    "Entheseal disease is why the spine fuses, the chest wall stiffens and the movement is lost over years",
    "The examination is normal because the abnormality is in the processing of pain, not in the tissue",
-   "It is a disease of the whole joint rather than of cartilage alone, which is why bone and synovium also change",
+   "It is a disease of the whole joint rather than of cartilage by itself, which is why bone and synovium also change",
    "Nothing is found on examination because the fault lies in pain processing rather than in tissue"
   ],
   "answer_index": 2,
@@ -6150,7 +6150,7 @@
   "difficulty": "hard",
   "question": "Which statement best explains the significance of Sjogren syndrome?",
   "options": [
-   "The loss is of secretion rather than of gland structure alone, which is why dryness precedes visible enlargement",
+   "The loss is of secretion rather than of gland structure by itself, which is why dryness precedes visible enlargement",
    "Fibrosis of the skin and the internal organs in a connective tissue disease, with tight fingers and Raynaud attacks",
    "Thickening of the skin and the internal organs from fibrosis, with loss of movement in the fingers",
    "Inflammation of blood vessel walls with resulting ischaemia of the tissue supplied by those vessels"
@@ -6231,9 +6231,9 @@
   "question": "Which of the following statements about the importance of Systemic lupus erythematosus is correct?",
   "options": [
    "Crystals trigger the flare whatever the serum urate shows",
-   "It is a disease of the whole joint rather than of cartilage alone",
+   "It is a disease of the whole joint rather than of cartilage by itself",
    "The diversity of organs involved follows from a single mechanism of immune complex deposition, which is why no two cases look alike",
-   "The whole joint is involved, not only the cartilage"
+   "The whole joint is involved, not mainly the cartilage"
   ],
   "answer_index": 2,
   "explanation": "The diversity of organs involved follows from a single mechanism of immune complex deposition, which is why no two cases look alike. Systemic lupus erythematosus is defined as a multisystem autoimmune disease with antibodies against nuclear components.",
@@ -6295,7 +6295,7 @@
   "question": "Which of the following statements about Systemic sclerosis is INCORRECT?",
   "options": [
    "A connective tissue disease with fibrosis of skin and internal organs",
-   "Systemic sclerosis spares the skin of the fingers and never causes Raynaud",
+   "Systemic sclerosis spares the skin of the fingers and does not cause Raynaud",
    "Tight skin of the fingers with cold-induced blanching",
    "Endothelial injury and immune activation drive fibroblasts to deposit excess collagen, and small vessels narrow"
   ],
@@ -6374,7 +6374,7 @@
   "difficulty": "medium",
   "question": "Which statement about Vasculitis is NOT correct?",
   "options": [
-   "Vasculitis raises the complement in every case and never affects the kidney",
+   "Vasculitis raises the complement and spares the kidney",
    "Inflammation of blood vessel walls with resulting ischemia",
    "Palpable purpura with nerve and kidney involvement",
    "Inflammatory cells damage the vessel wall, narrowing the lumen and sometimes rupturing it"
@@ -6390,7 +6390,7 @@
   "difficulty": "hard",
   "question": "Which of the following statements about the importance of Vasculitis is correct?",
   "options": [
-   "Every tissue of the joint takes part in the process, not only the cartilage at the surface of the bone",
+   "Every tissue of the joint takes part in the process, not mainly the cartilage at the surface of the bone",
    "The weakness is proximal and symmetrical, which is why the enzymes are checked before anything else is done",
    "The symptoms depend on which vessels are affected, which is why one disease can present in skin, nerve, kidney or lung",
    "Proximal symmetry is the clue, and the enzymes confirm it in almost every case that presents this way"
@@ -7271,7 +7271,7 @@
   "question": "Which statement best explains the significance of Acid-base compensation?",
   "options": [
    "The two systems work at different speeds, which is why the pattern of change reveals whether the disorder is acute or chronic",
-   "The concentration alone does not reveal the total body sodium, which is why the volume state must be assessed separately",
+   "The concentration by itself does not reveal the total body sodium, which is why the volume state must be assessed separately",
    "Sodium in the blood raised above normal",
    "Plasma sodium above the normal range"
   ],
@@ -7351,7 +7351,7 @@
   "question": "Which of the following statements about the importance of Fever of unknown origin is correct?",
   "options": [
    "The brain swells as water enters it, which is why seizures occur",
-   "The concentration alone does not reveal the total body sodium, which is why the volume state must be assessed separately",
+   "The concentration by itself does not reveal the total body sodium, which is why the volume state must be assessed separately",
    "The absence of localising signs is the defining problem, which is why the approach is systematic rather than directed",
    "Water entering the brain swells it and provokes fits"
   ],
@@ -7416,7 +7416,7 @@
   "options": [
    "A high sodium concentration in the blood, with thirst, confusion and a raised plasma osmolality",
    "Intense thirst with confusion in a person unable to drink, and a small volume of very concentrated urine",
-   "Hypernatraemia means there is too much total body sodium, so it is always corrected with a diuretic",
+   "Hypernatraemia means there is too much total body sodium, so it is corrected with a diuretic",
    "Water loss exceeding sodium loss concentrates the plasma and raises the sodium concentration in the blood"
   ],
   "answer_index": 2,
@@ -7432,7 +7432,7 @@
   "options": [
    "Depletion of the circulating volume",
    "The brain shrinks as water leaves it, which is why neurological signs dominate and correction must be gradual",
-   "The concentration alone does not reveal the total body sodium, which is why the volume state must be assessed separately",
+   "The concentration by itself does not reveal the total body sodium, which is why the volume state must be assessed separately",
    "Infection of the endocardium and valves"
   ],
   "answer_index": 1,
@@ -7513,7 +7513,7 @@
    "Where the swelling sits suggests the underlying mechanism",
    "The pattern of oedema narrows the cause",
    "Organ dysfunction rather than the infection itself defines the danger",
-   "The concentration alone does not reveal the total body sodium, which is why the volume state must be assessed separately"
+   "The concentration by itself does not reveal the total body sodium, which is why the volume state must be assessed separately"
   ],
   "answer_index": 3,
   "explanation": "The concentration alone does not reveal the total body sodium, which is why the volume state must be assessed separately. Hyponatraemia is defined as a low sodium concentration in the blood.",
@@ -7657,7 +7657,7 @@
    "Infection of the endocardial surface, usually a valve",
    "Fever with a new murmur in a person with a prosthetic valve",
    "Organisms from the blood settle on a damaged or prosthetic surface and multiply within a platelet-fibrin mass",
-   "Blood cultures in infective endocarditis are positive only if taken during a fever"
+   "Blood cultures in infective endocarditis are positive if taken during a fever, and not otherwise"
   ],
   "answer_index": 3,
   "explanation": "The bacteraemia is continuous, so cultures are positive whether or not there is a fever at the time.",
@@ -7897,7 +7897,7 @@
    "Circulatory failure in sepsis with persistent hypotension despite fluid replacement",
    "Low pressure with warm peripheries in a severely ill person",
    "Widespread vasodilatation with capillary leak makes the circulation unable to maintain perfusion pressure",
-   "Septic shock is present when the pressure responds to a small fluid bolus alone"
+   "Septic shock is present when the pressure responds to a small fluid bolus by itself"
   ],
   "answer_index": 3,
   "explanation": "Shock is defined by the need for vasopressors to keep the pressure up after adequate fluid, so a response to fluid alone is not septic shock.",
@@ -7992,7 +7992,7 @@
   "options": [
    "The fluid is still in the body, which is why weight may be unchanged while the circulation is depleted",
    "It is the organ failure, not the germ, that threatens life in the septic patient at the bedside",
-   "The harm comes from organ dysfunction, not from the organism alone, which is why several organs fail",
+   "The harm comes from organ dysfunction, not from the organism by itself, which is why several organs fail",
    "The pressure falls because vessels dilate, not because the pump has failed"
   ],
   "answer_index": 0,

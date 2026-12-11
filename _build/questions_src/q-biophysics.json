@@ -2486,7 +2486,7 @@
   "difficulty": "easy",
   "question": "An isolated system exchanges with its surroundings:",
   "options": [
-   "Neither matter nor energy at all",
+   "Neither matter nor energy",
    "Both matter and energy freely",
    "Energy but no matter at any time",
    "Matter but no energy at any time"
@@ -2983,7 +2983,7 @@
   "question": "Energy transduction in a cell is never completely efficient because:",
   "options": [
    "Cells create energy",
-   "Heat is always lost",
+   "Heat is lost as a by-product",
    "ATP has no energy",
    "Entropy decreases"
   ],
@@ -3638,7 +3638,7 @@
   "difficulty": "medium",
   "question": "In a beta sheet, hydrogen bonds form between:",
   "options": [
-   "Backbone groups only, not side chains",
+   "Backbone groups, not side chains",
    "Bases of the two DNA strands in it",
    "Side chains along a single protein strand",
    "Phosphate groups along the backbone"
@@ -4536,8 +4536,8 @@
   "options": [
    "Neither elastic nor viscous",
    "Partly elastic and partly viscous",
-   "Purely viscous in its own nature",
-   "Purely elastic in its own nature"
+   "chiefly viscous in its own nature",
+   "chiefly elastic in its own nature"
   ],
   "answer_index": 1,
   "explanation": "Their response depends on the rate of loading.",
@@ -4646,7 +4646,7 @@
   "difficulty": "hard",
   "question": "Bone is anisotropic, meaning its mechanical properties:",
   "options": [
-   "Are purely viscous in their nature",
+   "Are chiefly viscous in their nature",
    "Are the same in the directions tested",
    "Do not depend on its own structure",
    "Depend on the direction of the load"
@@ -5286,7 +5286,7 @@
   "difficulty": "medium",
   "question": "Magnification differs from resolution in that magnification:",
   "options": [
-   "Only enlarges the image and adds no detail",
+   "Enlarges the image and adds no detail",
    "Reduces the field of view",
    "Adds detail to the image formed",
    "Depends on the wavelength of the light"
@@ -5559,7 +5559,7 @@
   "question": "Two photon microscopy allows deeper imaging because:",
   "options": [
    "It needs no fluorescent label",
-   "Excitation happens only at the focus point",
+   "Excitation happens at the focus point, not elsewhere",
    "It avoids scattering of light",
    "It uses much brighter lamps than confocal"
   ],
@@ -5768,7 +5768,7 @@
   "options": [
    "Nuclear reactors during their operation",
    "Medical equipment that is used in hospitals",
-   "Natural sources around us at all times",
+   "Natural sources around us continuously",
    "Accidents in laboratories in the past"
   ],
   "answer_index": 2,
@@ -7769,7 +7769,7 @@
    "Deliver a shock that stops the rhythm",
    "Stimulate continuously at a fixed rate",
    "Image the heart with the ultrasound waves",
-   "Stimulate only when the rate falls too low"
+   "Stimulate when the rate falls too low"
   ],
   "answer_index": 3,
   "explanation": "Demand pacing avoids competing with natural beats.",
