@@ -5687,7 +5687,7 @@
   "question": "Which statement correctly defines Fibromyalgia?",
   "options": [
    "Inflammation of the spine and the sacroiliac joints, worst at rest",
-   "Inflammatory disease of the spine and sacroiliac joints, eased by movement",
+   "Inflammatory disease of the spine and sacroiliac joints, eased by movement and rest",
    "Degenerative joint disease with cartilage loss and new bone formation",
    "Chronic widespread pain with fatigue and disturbed sleep without inflammation"
   ],
@@ -5878,7 +5878,7 @@
   "difficulty": "medium",
   "question": "Which mechanism is central to Osteoarthritis?",
   "options": [
-   "Supersaturated urate crystallises, and the crystals trigger inflammation in the joint",
+   "Supersaturated urate crystallises, and the crystals trigger inflammation in the joint space",
    "Mechanical loading with impaired repair wears the cartilage, and the bone beneath remodels",
    "Urate crystals form and set off an inflammatory response in the synovial lining",
    "Crystals of urate provoke a neutrophil-driven attack in the joint space itself"
@@ -5945,7 +5945,7 @@
    "Joint pain that worsens with use and eases with rest",
    "Difficulty rising from a chair with raised muscle enzymes",
    "Pain on weight bearing with crepitus and bony knobs",
-   "Swollen symmetrical hand joints with morning stiffness"
+   "Swollen symmetrical hand joints with morning stiffness and swelling"
   ],
   "answer_index": 1,
   "explanation": "Difficulty rising from a chair with raised muscle enzymes is a classic example of Polymyositis.",
@@ -5960,7 +5960,7 @@
   "options": [
    "Repair falls behind the mechanical demands on the joint surface over the years",
    "Load outstrips the cartilage's ability to repair itself as the years pass",
-   "Repeated loading with poor repair thins the cartilage until the bone is exposed",
+   "Repeated loading with poor repair thins the cartilage until the bare bone is exposed",
    "Cytotoxic lymphocytes attack muscle fibres, so proximal muscles weaken without pain"
   ],
   "answer_index": 3,
@@ -6039,7 +6039,7 @@
   "question": "Which of the following mechanisms best accounts for Rheumatoid arthritis?",
   "options": [
    "Cytotoxic lymphocytes attack muscle fibres, so weakness follows within weeks",
-   "T cells destroy muscle fibres and weakness results in the shoulder and hip girdles",
+   "T cells destroy muscle fibres and weakness results in the shoulder and hip girdles over weeks",
    "Cytotoxic cells invade muscle and break down the fibres, so the enzymes rise",
    "Autoimmune synovitis erodes cartilage and bone, with systemic inflammation alongside"
   ],
@@ -6087,7 +6087,7 @@
   "question": "Which of the following best describes Sjogren syndrome?",
   "options": [
    "Multisystem autoimmunity driven by antinuclear antibodies and complement",
-   "An autoimmune disorder with antinuclear antibodies affecting many organs",
+   "An autoimmune disorder with antinuclear antibodies affecting many organs and tissues",
    "Autoimmune disease with dryness of eyes and mouth from glandular destruction",
    "A connective tissue disease with fibrosis of skin and internal organs"
   ],
@@ -6121,7 +6121,7 @@
    "Autoimmune synovitis erodes cartilage and bone at the margins of the joint space",
    "Lymphocytic infiltration destroys the secretory epithelium of lacrimal and salivary glands",
    "Immune inflammation of the synovium eats into cartilage and bone over many years",
-   "Synovial autoimmunity destroys the joint surface and the bone beneath it over years"
+   "Synovial autoimmunity destroys the joint surface and the bone beneath it over many long years"
   ],
   "answer_index": 1,
   "explanation": "Lymphocytic infiltration destroys the secretory epithelium of lacrimal and salivary glands. This mechanism underlies Sjogren syndrome.",
@@ -6280,7 +6280,7 @@
   "options": [
    "Immune complexes deposit in the skin, the kidney and the joints and set off inflammation there",
    "Complexes of antigen and antibody lodge in the tissues and inflame them wherever they settle",
-   "Deposited immune complexes injure skin, kidney and joints, which is why several organs fail together",
+   "Deposited immune complexes injure skin, kidney and joints, which is why several organs fail together in the same illness",
    "Endothelial injury and immune activation drive fibroblasts to deposit excess collagen, and small vessels narrow"
   ],
   "answer_index": 3,
