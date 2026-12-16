@@ -34,6 +34,7 @@ DISPLAY = {
     "Plastic Surgery and Burns": "جراحة التجميل والحروق",
     "Pharmacology": "علم الأدوية",
     "Microbiology": "علم الأحياء الدقيقة",
+    "Pharmaceutical Microbiology": "الميكروبيولوجيا الصيدلانية",
     "Parasitology": "علم الطفيليات",
     "Histology": "علم الأنسجة",
     "Forensic Medicine and Toxicology": "الطب الشرعي والسموم",
